@@ -1,0 +1,22 @@
+---
+title: 'Why I Built My Own Corner of the Internet'
+description: 'From registering my first domain to deploying a self-owned blog—what I learned along the way.'
+pubDate: 'Dec 07 2026'
+heroImage: '../../assets/blog-placeholder-1.jpg'
+---
+
+Welcome to my blog! Instead of signing up for an off-the-shelf social media account or blogging platform, I decided to build and own this website from the ground up.
+
+## Why Build Instead of Rent?
+When you write on third-party platforms, you are renting space on someone else's servers. By registering my own domain, writing posts as plain Markdown files, and deploying the code myself, I have complete control over how my work looks, loads, and lives online.
+
+## What I Learned Setting This Up
+Getting this site live taught me how several foundational pieces of the web actually fit together:
+* **Domain Names & DNS:** How a human-readable web address translates into server routing behind the scenes.
+* **Git & Version Control:** Tracking changes to my code locally and pushing updates to a remote repository.
+* **Static Site Generation:** Turning clean text files into fast, lightweight web pages with Astro.
+
+## What You Can Expect Here
+I plan to use this space to document what I am learning, share notes on computer science and technology, and break down interesting problems I run into along the way.
+
+Thanks for stopping by—more posts coming soon!
