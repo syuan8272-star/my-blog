@@ -1,0 +1,138 @@
+---
+interface Props {
+  scrolled?: boolean;
+}
+const { scrolled = false } = Astro.props;
+---
+<header class="header" data-scrolled={scrolled} style="position: fixed; top: 0; left: 0; right: 0; z-index: 100; height: var(--header-height); background: var(--color-bg); border-bottom: 1px solid var(--color-border); transition: all var(--transition-base);">
+  <div class="container flex items-center justify-between" style="height: 100%;">
+    <!-- Logo -->
+    <a href="/" class="flex items-center gap-2" aria-label="Tally Home" style="text-decoration: none; color: inherit;">
+      <svg width="28" height="28" viewBox="0 0 28 28" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" style="color: var(--color-accent);">
+        <rect width="28" height="28" rx="6" fill="currentColor"/>
+        <path d="M9 10h10M9 14h7M9 18h4" stroke="var(--color-bg)" stroke-width="2.5" stroke-linecap="round"/>
+      </svg>
+      <span style="font-size: var(--text-xl); font-weight: 700; letter-spacing: -0.02em;">Tally</span>
+    </a>
+
+    <!-- Desktop Navigation -->
+    <nav class="hidden" style="display: none;" aria-label="Main navigation">
+      <ul class="flex items-center gap-6" style="list-style: none;">
+        <li><a href="#features" class="btn-ghost" style="font-size: var(--text-sm);">Features</a></li>
+        <li><a href="#how-it-works" class="btn-ghost" style="font-size: var(--text-sm);">How it works</a></li>
+        <li><a href="#pricing" class="btn-ghost" style="font-size: var(--text-sm);">Pricing</a></li>
+        <li><a href="#about" class="btn-ghost" style="font-size: var(--text-sm);">About</a></li>
+      </ul>
+    </nav>
+
+    <!-- Desktop Actions -->
+    <div class="hidden flex items-center gap-3" style="display: none;">
+      <a href="#login" class="btn-ghost btn-sm">Sign in</a>
+      <a href="#signup" class="btn-primary btn-sm">Get Started</a>
+    </div>
+
+    <!-- Mobile Menu Button -->
+    <button class="flex items-center justify-center" style="width: 40px; height: 40px; border: none; background: transparent; cursor: pointer; border-radius: var(--radius-base); color: var(--color-text); display: flex;" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
+      <svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+        <line x1="3" y1="6" x2="21" y2="6"></line>
+        <line x1="3" y1="12" x2="21" y2="12"></line>
+        <line x1="3" y1="18" x2="21" y2="18"></line>
+      </svg>
+    </button>
+  </div>
+
+  <!-- Mobile Menu -->
+  <div id="mobile-menu" class="hidden" style="display: none; border-top: 1px solid var(--color-border); background: var(--color-bg); padding: var(--space-4) 0;" role="navigation" aria-label="Mobile navigation">
+    <div class="container flex flex-col gap-4">
+      <nav>
+        <ul class="flex flex-col gap-2" style="list-style: none;">
+          <li><a href="#features" class="btn-ghost justify-start" style="font-size: var(--text-base);">Features</a></li>
+          <li><a href="#how-it-works" class="btn-ghost justify-start" style="font-size: var(--text-base);">How it works</a></li>
+          <li><a href="#pricing" class="btn-ghost justify-start" style="font-size: var(--text-base);">Pricing</a></li>
+          <li><a href="#about" class="btn-ghost justify-start" style="font-size: var(--text-base);">About</a></li>
+        </ul>
+      </nav>
+      <div class="flex flex-col gap-2 pt-2" style="border-top: 1px solid var(--color-border);">
+        <a href="#login" class="btn-secondary justify-center">Sign in</a>
+        <a href="#signup" class="btn-primary justify-center">Get Started</a>
+      </div>
+    </div>
+  </div>
+</header>
+
+<script is:inline>
+  // Header scroll effect
+  const header = document.querySelector('.header');
+  let lastScroll = 0;
+  
+  window.addEventListener('scroll', () => {
+    const currentScroll = window.scrollY;
+    if (currentScroll > 20) {
+      header.setAttribute('data-scrolled', 'true');
+      header.style.boxShadow = 'var(--shadow-sm)';
+      header.style.background = 'rgb(from var(--color-bg) r g b / 0.95)';
+      header.style.backdropFilter = 'blur(8px)';
+    } else {
+      header.setAttribute('data-scrolled', 'false');
+      header.style.boxShadow = 'none';
+      header.style.background = 'var(--color-bg)';
+      header.style.backdropFilter = 'none';
+    }
+    lastScroll = currentScroll;
+  }, { passive: true });
+
+  // Mobile menu toggle
+  const menuBtn = header.querySelector('button[aria-controls="mobile-menu"]');
+  const mobileMenu = document.getElementById('mobile-menu');
+  let isOpen = false;
+
+  menuBtn?.addEventListener('click', () => {
+    isOpen = !isOpen;
+    mobileMenu.style.display = isOpen ? 'block' : 'none';
+    menuBtn.setAttribute('aria-expanded', isOpen);
+    menuBtn.innerHTML = isOpen 
+      ? '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg>'
+      : '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>';
+  });
+
+  // Close mobile menu on link click
+  mobileMenu?.querySelectorAll('a').forEach(link => {
+    link.addEventListener('click', () => {
+      isOpen = false;
+      mobileMenu.style.display = 'none';
+      menuBtn.setAttribute('aria-expanded', 'false');
+      menuBtn.innerHTML = '<svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><line x1="3" y1="6" x2="21" y2="6"></line><line x1="3" y1="12" x2="21" y2="12"></line><line x1="3" y1="18" x2="21" y2="18"></line></svg>';
+    });
+  });
+
+  // Show desktop nav on larger screens
+  const mediaQuery = window.matchMedia('(min-width: 768px)');
+  const desktopNav = header.querySelector('nav');
+  const desktopActions = header.querySelector('.hidden.flex');
+
+  function handleWidthChange(e) {
+    if (e.matches) {
+      desktopNav.style.display = 'block';
+      desktopActions.style.display = 'flex';
+      menuBtn.style.display = 'none';
+      mobileMenu.style.display = 'none';
+    } else {
+      desktopNav.style.display = 'none';
+      desktopActions.style.display = 'none';
+      menuBtn.style.display = 'flex';
+    }
+  }
+
+  mediaQuery.addEventListener('change', handleWidthChange);
+  handleWidthChange(mediaQuery);
+</script>
+
+<style>
+  .header a:hover {
+    opacity: 0.7;
+  }
+  
+  .header button:hover {
+    background: var(--color-bg-alt);
+  }
+</style>
