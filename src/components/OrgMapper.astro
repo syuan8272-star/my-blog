@@ -1,0 +1,1347 @@
+test--- 
+// OrgMapper: Interactive organisation mapping tool 
+// Step 1: Select layers (1-10) 
+// Step 2: Set group count per layer 
+// Step 3: Visual tree diagram with SVG connectors 
+// Step 4: Group panel for personnel management 
+// State persisted in localStorage 
+--- 
+
+<div id="org-mapper" class="org-mapper"> 
+	<!-- Step 1: Layer count --> 
+	<div class="step step-1" data-step="1" role="region" aria-labelledby="step1-title"> 
+		<h2 id="step1-title" class="step-title">How many layers of leadership are there in your organisation?</h2> 
+		<div class="layer-buttons" role="group" aria-label="Number of layers"> 
+			<button type="button" class="layer-btn" data-layers="1" aria-label="1 layer">1</button> 
+			<button type="button" class="layer-btn" data-layers="2" aria-label="2 layers">2</button> 
+			<button type="button" class="layer-btn" data-layers="3" aria-label="3 layers">3</button> 
+			<button type="button" class="layer-btn" data-layers="4" aria-label="4 layers">4</button> 
+			<button type="button" class="layer-btn" data-layers="5" aria-label="5 layers">5</button> 
+			<button type="button" class="layer-btn" data-layers="6" aria-label="6 layers">6</button> 
+			<button type="button" class="layer-btn" data-layers="7" aria-label="7 layers">7</button> 
+			<button type="button" class="layer-btn" data-layers="8" aria-label="8 layers">8</button> 
+			<button type="button" class="layer-btn" data-layers="9" aria-label="9 layers">9</button> 
+			<button type="button" class="layer-btn" data-layers="10" aria-label="10 layers">10</button> 
+		</div> 
+	</div> 
+
+	<!-- Step 2: Group counts per layer --> 
+	<div class="step step-2" data-step="2" role="region" aria-labelledby="step2-title" hidden> 
+		<div class="step-header"> 
+			<h2 id="step2-title" class="step-title">How many groups in each layer?</h2> 
+			<button type="button" class="back-btn" data-back="1" aria-label="Back to layer selection">← Back</button> 
+		</div> 
+		<div class="layer-inputs" id="layer-inputs" role="group" aria-label="Group counts per layer"></div> 
+		<div class="error-message" id="layer-error" role="alert" hidden></div> 
+		<button type="button" class="generate-btn" id="generate-btn" disabled>Generate</button> 
+	</div> 
+
+	<!-- Step 3: Org tree diagram --> 
+	<div class="step step-3" data-step="3" role="region" aria-labelledby="step3-title" hidden> 
+		<div class="step-header"> 
+			<h2 id="step3-title" class="step-title">Organisation Map</h2> 
+			<button type="button" class="back-btn" data-back="2" aria-label="Back to group counts">← Back</button> 
+			<button type="button" class="reset-btn" id="reset-btn" aria-label="Reset entire map">Reset</button> 
+		</div> 
+		<div class="tree-container" id="tree-container" role="img" aria-label="Organisation tree diagram"> 
+			<svg class="tree-svg" id="tree-svg" aria-hidden="true"></svg> 
+			<div class="tree-nodes" id="tree-nodes" role="list"></div> 
+		</div> 
+	</div> 
+
+	<!-- Step 4: Group detail panel (side drawer / bottom sheet) --> 
+	<div class="panel" id="group-panel" role="dialog" aria-modal="true" aria-labelledby="panel-title" hidden> 
+		<div class="panel-backdrop" id="panel-backdrop"></div> 
+		<div class="panel-content"> 
+			<div class="panel-header"> 
+				<h3 id="panel-title" class="panel-title">Group</h3> 
+				<button type="button" class="panel-close" aria-label="Close panel">×</button> 
+			</div> 
+			<div class="panel-body"> 
+				<!-- Group rename --> 
+				<div class="panel-section"> 
+					<label for="group-name-input" class="panel-label">Group name</label> 
+					<input type="text" id="group-name-input" class="panel-input" aria-label="Group name"> 
+				</div> 
+
+				<!-- Personnel list --> 
+				<div class="panel-section"> 
+					<div class="panel-section-header"> 
+						<span class="panel-label">Personnel</span> 
+						<span class="panel-count" id="panel-count">0 / 0 present</span> 
+					</div> 
+					<ul class="personnel-list" id="personnel-list" role="list"></ul> 
+					<button type="button" class="add-person-btn" id="add-person-btn" aria-label="Add person">+ Add person</button> 
+				</div> 
+			</div> 
+		</div> 
+	</div> 
+
+	<!-- Add/Edit person modal --> 
+	<div class="modal" id="person-modal" role="dialog" aria-modal="true" aria-labelledby="modal-title" hidden> 
+		<div class="modal-backdrop" id="modal-backdrop"></div> 
+		<div class="modal-content"> 
+			<div class="modal-header"> 
+				<h3 id="modal-title" class="modal-title">Add person</h3> 
+				<button type="button" class="modal-close" aria-label="Close">×</button> 
+			</div> 
+			<form class="modal-form" id="person-form"> 
+				<div class="modal-field"> 
+					<label for="person-name" class="modal-label">Name</label> 
+					<input type="text" id="person-name" class="modal-input" required aria-required="true"> 
+				</div> 
+				<div class="modal-field"> 
+					<label for="person-role" class="modal-label">Role / Identity</label> 
+					<input type="text" id="person-role" class="modal-input"> 
+				</div> 
+				<div class="modal-field"> 
+					<label for="person-status" class="modal-label">Status</label> 
+					<select id="person-status" class="modal-select" required aria-required="true"> 
+						<option value="on-site">On-Site</option> 
+						<option value="off-site">Off-Site Task</option> 
+						<option value="medical">Medical/Leave</option> 
+						<option value="transferred">Transferred</option> 
+					</select> 
+				</div> 
+				<div class="modal-actions"> 
+					<button type="button" class="modal-cancel" id="modal-cancel">Cancel</button> 
+					<button type="submit" class="modal-submit" id="modal-submit">Save</button> 
+				</div> 
+				<input type="hidden" id="person-id" name="person-id"> 
+				<input type="hidden" id="person-group-id" name="person-group-id"> 
+			</form> 
+		</div> 
+	</div> 
+
+	<!-- Confirmation modal for structure change --> 
+	<div class="modal" id="confirm-modal" role="dialog" aria-modal="true" aria-labelledby="confirm-title" hidden> 
+		<div class="modal-backdrop" id="confirm-backdrop"></div> 
+		<div class="modal-content modal-confirm"> 
+			<h3 id="confirm-title" class="modal-title">Change structure?</h3> 
+			<p class="confirm-text">Changing layers or group counts will discard all personnel data. Continue?</p> 
+			<div class="modal-actions"> 
+				<button type="button" class="modal-cancel" id="confirm-cancel">Cancel</button> 
+				<button type="button" class="modal-submit modal-destructive" id="confirm-ok">Discard &amp; continue</button> 
+			</div> 
+		</div> 
+	</div> 
+</div> 
+
+<script is:inline> 
+/* ============================================================ 
+   OrgMapper - State & Persistence 
+   ============================================================ */ 
+const STORAGE_KEY = "tally-org-map-v1"; 
+
+const defaultState = { 
+	step: 1, 
+	layers: 3, 
+	groupCounts: [1, 1, 1], 
+	groups: [], 
+	selectedGroupId: null, 
+	editingPersonId: null, 
+}; 
+
+let state = loadState(); 
+
+function loadState() { 
+	try { 
+		const stored = localStorage.getItem(STORAGE_KEY); 
+		if (stored) { 
+			const parsed = JSON.parse(stored); 
+			return { ...defaultState, ...parsed }; 
+		} 
+	} catch (e) { 
+		console.warn("Failed to load state:", e); 
+	} 
+	return { ...defaultState }; 
+} 
+
+function saveState() { 
+	try { 
+		localStorage.setItem(STORAGE_KEY, JSON.stringify(state)); 
+	} catch (e) { 
+		console.warn("Failed to save state:", e); 
+	} 
+} 
+
+/* ============================================================ 
+   DOM References 
+   ============================================================ */ 
+const steps = { 
+	1: document.querySelector("[data-step=\\"\1\\"]"),
+	2: document.querySelector("[data-step=\\"\1\\"]"),
+	3: document.querySelector("[data-step=\\"\1\\"]"),
+}; 
+const layerInputsEl = document.getElementById("layer-inputs"); 
+const layerErrorEl = document.getElementById("layer-error"); 
+const generateBtn = document.getElementById("generate-btn"); 
+const treeContainer = document.getElementById("tree-container"); 
+const treeSvg = document.getElementById("tree-svg"); 
+const treeNodesEl = document.getElementById("tree-nodes"); 
+const resetBtn = document.getElementById("reset-btn"); 
+const groupPanel = document.getElementById("group-panel"); 
+const panelBackdrop = document.getElementById("panel-backdrop"); 
+const panelTitle = document.getElementById("panel-title"); 
+const panelClose = document.querySelector(".panel-close"); 
+const groupNameInput = document.getElementById("group-name-input"); 
+const personnelListEl = document.getElementById("personnel-list"); 
+const panelCountEl = document.getElementById("panel-count"); 
+const addPersonBtn = document.getElementById("add-person-btn"); 
+const personModal = document.getElementById("person-modal"); 
+const modalBackdrop = document.getElementById("modal-backdrop"); 
+const modalTitle = document.getElementById("modal-title"); 
+const modalClose = document.querySelector(".modal-close"); 
+const personForm = document.getElementById("person-form"); 
+const personNameInput = document.getElementById("person-name"); 
+const personRoleInput = document.getElementById("person-role"); 
+const personStatusSelect = document.getElementById("person-status"); 
+const personIdInput = document.getElementById("person-id"); 
+const personGroupIdInput = document.getElementById("person-group-id"); 
+const modalCancel = document.getElementById("modal-cancel"); 
+const modalSubmit = document.getElementById("modal-submit"); 
+const confirmModal = document.getElementById("confirm-modal"); 
+const confirmBackdrop = document.getElementById("confirm-backdrop"); 
+const confirmCancel = document.getElementById("confirm-cancel"); 
+const confirmOk = document.getElementById("confirm-ok"); 
+let confirmResolve = null; 
+
+/* ============================================================ 
+   Status helpers 
+   ============================================================ */ 
+const STATUS_LABELS = { 
+	"on-site": "On-Site", 
+	"off-site": "Off-Site Task", 
+	"medical": "Medical/Leave", 
+	"transferred": "Transferred", 
+}; 
+
+const STATUS_COLORS = { 
+	"on-site": "#10B981", 
+	"off-site": "#38BDF8", 
+	"medical": "#F59E0B", 
+	"transferred": "#EF4444", 
+}; 
+
+/* ============================================================ 
+   Step Navigation 
+   ============================================================ */ 
+function showStep(step) { 
+	Object.values(steps).forEach(function(el, i) { 
+		el.hidden = (i + 1) !== step; 
+	}); 
+	state.step = step; 
+	saveState(); 
+
+	if (step === 2) renderLayerInputs(); 
+	if (step === 3) renderTree(); 
+} 
+
+function goBack(targetStep) { 
+	if (targetStep < state.step && state.step === 3 && (state.groups.length > 0)) { 
+		showConfirm(function() { 
+			state.groups.forEach(function(g) { g.personnel = []; }); 
+			saveState(); 
+			showStep(targetStep); 
+		}); 
+	} else { 
+		showStep(targetStep); 
+	} 
+} 
+
+/* ============================================================ 
+   Step 1: Layer selection 
+   ============================================================ */ 
+document.querySelectorAll(".layer-btn").forEach(function(btn) { 
+	btn.addEventListener("click", function() { 
+		var layers = parseInt(btn.dataset.layers, 10); 
+		state.layers = layers; 
+		state.groupCounts = Array(layers).fill(1); 
+		saveState(); 
+		showStep(2); 
+	}); 
+}); 
+
+/* ============================================================ 
+   Step 2: Group count inputs 
+   ============================================================ */ 
+function renderLayerInputs() { 
+	layerInputsEl.innerHTML = ""; 
+	state.groupCounts = state.groupCounts.slice(0, state.layers); 
+	while (state.groupCounts.length < state.layers) state.groupCounts.push(1); 
+
+	state.groupCounts.forEach(function(count, i) { 
+		var layerNum = i + 1; 
+		var label = layerNum === 1 ? "Layer " + layerNum + " (top)" : "Layer " + layerNum; 
+		var wrapper = document.createElement("div"); 
+		wrapper.className = "layer-input-wrapper"; 
+		wrapper.innerHTML = "" 
+			+ "            <label for="layer-" + layerNum + "" class="layer-input-label">" + label + "</label>
+" 
+			+ "            <input type="number" id="layer-" + layerNum + "" class="layer-input" min="1" max="50" value="" + count + "" data-layer="" + layerNum + "" aria-label="" + label + " groups">
+" 
+			+ "        "; 
+		layerInputsEl.appendChild(wrapper); 
+	}); 
+
+	layerInputsEl.querySelectorAll(".layer-input").forEach(function(input) { 
+		input.addEventListener("input", function() { 
+			var layer = parseInt(input.dataset.layer, 10) - 1; 
+			var val = parseInt(input.value, 10); 
+			if (isNaN(val) || val < 1) val = 1; 
+			if (val > 50) val = 50; 
+			input.value = val; 
+			state.groupCounts[layer] = val; 
+			saveState(); 
+			validateLayerInputs(); 
+		}); 
+		input.addEventListener("blur", function() { 
+			if (input.value === "") input.value = 1; 
+			var layer = parseInt(input.dataset.layer, 10) - 1; 
+			state.groupCounts[layer] = parseInt(input.value, 10); 
+			saveState(); 
+			validateLayerInputs(); 
+		}); 
+	}); 
+
+	validateLayerInputs(); 
+} 
+
+function validateLayerInputs() { 
+	var invalid = state.groupCounts.some(function(c) { return c < 1 || c > 50; }); 
+	generateBtn.disabled = invalid; 
+	layerErrorEl.hidden = !invalid; 
+	if (invalid) { 
+		layerErrorEl.textContent = "Each layer must have 1-50 groups"; 
+	} 
+} 
+
+generateBtn.addEventListener("click", function() { 
+	if (!generateBtn.disabled) { 
+		buildGroups(); 
+		showStep(3); 
+	} 
+}); 
+
+function buildGroups() { 
+	state.groups = []; 
+	var groupId = 0; 
+	state.groupCounts.forEach(function(count, layerIdx) { 
+		for (var i = 0; i < count; i++) { 
+			state.groups.push({ 
+				id: "g-" + groupId++, 
+				layer: layerIdx + 1, 
+				index: i, 
+				name: "L" + (layerIdx + 1) + "-G" + (i + 1), 
+				personnel: [], 
+			}); 
+		} 
+	}); 
+	saveState(); 
+} 
+/* ============================================================ 
+   Step 3: Tree rendering 
+   ============================================================ */ 
+const NODE_W = 160; 
+const NODE_H = 72; 
+const LAYER_GAP = 120; 
+const NODE_GAP = 24; 
+
+function renderTree() { 
+	treeNodesEl.innerHTML = ""; 
+	treeSvg.innerHTML = ""; 
+
+	if (state.groups.length === 0) return; 
+
+	var layers = {}; 
+	state.groups.forEach(function(g) { 
+		if (!layers[g.layer]) layers[g.layer] = []; 
+		layers[g.layer].push(g); 
+	}); 
+
+	var maxLayers = state.layers; 
+	var totalWidth = Math.max.apply(null, Object.values(layers).map(function(arr) { return arr.length; })) * (NODE_W + NODE_GAP) + 80; 
+
+	var positions = {}; 
+	Object.entries(layers).forEach(function(entry) { 
+		var layerStr = entry[0]; 
+		var groups = entry[1]; 
+		var layer = parseInt(layerStr, 10); 
+		var count = groups.length; 
+		var startX = (totalWidth - (count * (NODE_W + NODE_GAP) - NODE_GAP)) / 2; 
+		groups.forEach(function(g, i) { 
+			positions[g.id] = { 
+				x: startX + i * (NODE_W + NODE_GAP), 
+				y: 60 + (layer - 1) * LAYER_GAP, 
+				layer: layer, 
+				index: i, 
+			}; 
+		}); 
+	}); 
+
+	var svgNS = "http://www.w3.org/2000/svg"; 
+	treeSvg.setAttribute("viewBox", "0 0 " + totalWidth + " " + (maxLayers * LAYER_GAP + 100)); 
+	treeSvg.style.width = "100%"; 
+	treeSvg.style.height = "auto"; 
+
+	var sortedLayers = Object.keys(layers).map(Number).sort(function(a, b) { return a - b; }); 
+	for (var li = 1; li < sortedLayers.length; li++) { 
+		var childLayer = sortedLayers[li]; 
+		var parentLayer = sortedLayers[li - 1]; 
+		var children = layers[childLayer]; 
+		var parents = layers[parentLayer]; 
+		var P = parents.length; 
+		var C = children.length; 
+
+		children.forEach(function(child, i) { 
+			var parentIdx = Math.floor(i * P / C); 
+			var parent = parents[parentIdx]; 
+			var pc = positions[parent.id]; 
+			var cc = positions[child.id]; 
+
+			var path = document.createElementNS(svgNS, "path"); 
+			var midY = pc.y + NODE_H + (cc.y - (pc.y + NODE_H)) / 2; 
+			path.setAttribute("d", "M" + (pc.x + NODE_W / 2) + " " + (pc.y + NODE_H) + " C" + (pc.x + NODE_W / 2) + " " + midY + ", " + (cc.x + NODE_W / 2) + " " + midY + ", " + (cc.x + NODE_W / 2) + " " + cc.y); 
+			path.setAttribute("stroke", "rgba(212, 175, 55, 0.35)"); 
+			path.setAttribute("stroke-width", "1.5"); 
+			path.setAttribute("fill", "none"); 
+			treeSvg.appendChild(path); 
+		}); 
+	} 
+
+	state.groups.forEach(function(g) { 
+		var pos = positions[g.id]; 
+		var present = g.personnel.filter(function(p) { return p.status === "on-site"; }).length; 
+		var total = g.personnel.length; 
+
+		var node = document.createElement("div"); 
+		node.className = "tree-node"; 
+		node.dataset.groupId = g.id; 
+		node.style.left = pos.x + "px"; 
+		node.style.top = pos.y + "px"; 
+		node.setAttribute("role", "listitem"); 
+		node.setAttribute("tabindex", "0"); 
+		node.setAttribute("aria-label", g.name + ", " + present + " of " + total + " present"); 
+
+		node.innerHTML = "" 
+			+ "            <div class="node-name">" + escapeHtml(g.name) + "</div>
+" 
+			+ "            <div class="node-count">" + present + " / " + total + "</div>
+" 
+			+ "        "; 
+
+		node.addEventListener("click", function() { return openPanel(g.id); }); 
+		node.addEventListener("keydown", function(e) { 
+		if (e.key === "Enter" || e.key === " ") { 
+			e.preventDefault(); 
+			openPanel(g.id); 
+		} 
+	}); 
+
+		treeNodesEl.appendChild(node); 
+	}); 
+
+	treeContainer.style.maxWidth = "100%"; 
+	treeContainer.style.overflowX = "auto"; 
+} 
+
+/* ============================================================ 
+   Step 4: Group Panel 
+   ============================================================ */ 
+function openPanel(groupId) { 
+	var group = state.groups.find(function(g) { return g.id === groupId; }); 
+	if (!group) return; 
+
+	state.selectedGroupId = groupId; 
+	saveState(); 
+
+	panelTitle.textContent = group.name; 
+	groupNameInput.value = group.name; 
+	renderPersonnelList(group); 
+	groupPanel.hidden = false; 
+	panelBackdrop.hidden = false; 
+	document.body.style.overflow = "hidden"; 
+	groupNameInput.focus(); 
+} 
+
+function closePanel() { 
+	groupPanel.hidden = true; 
+	panelBackdrop.hidden = true; 
+	document.body.style.overflow = ""; 
+	state.selectedGroupId = null; 
+	saveState(); 
+} 
+
+function renderPersonnelList(group) { 
+	personnelListEl.innerHTML = ""; 
+	var present = group.personnel.filter(function(p) { return p.status === "on-site"; }).length; 
+	panelCountEl.textContent = present + " / " + group.personnel.length + " present"; 
+
+	group.personnel.forEach(function(person) { 
+		var li = document.createElement("li"); 
+		li.className = "personnel-item"; 
+		li.dataset.personId = person.id; 
+		var statusColor = STATUS_COLORS[person.status] || "#fff"; 
+		li.innerHTML = "" 
+			+ "            <div class="personnel-main">
+" 
+			+ "                <span class="personnel-name">" + escapeHtml(person.name) + "</span>
+" 
+			+ (person.role ? "                <span class="personnel-role">" + escapeHtml(person.role) + "</span>
+" : "") 
+			+ "            </div>
+" 
+			+ "            <div class="personnel-status" style="background: " + statusColor + "20; color: " + statusColor + "; border: 1px solid " + statusColor + "40;">
+" 
+			+ "                " + STATUS_LABELS[person.status] + "
+" 
+			+ "            </div>
+" 
+			+ "            <div class="personnel-actions">
+" 
+			+ "                <button type="button" class="personnel-edit" aria-label="Edit " + escapeHtml(person.name) + "">✎</button>
+" 
+			+ "                <button type="button" class="personnel-delete" aria-label="Delete " + escapeHtml(person.name) + "">✕</button>
+" 
+			+ "            </div>
+" 
+			+ "        "; 
+
+		li.querySelector(".personnel-edit").addEventListener("click", function(e) { 
+			e.stopPropagation(); 
+			openPersonModal(person.id, group.id); 
+		}); 
+		li.querySelector(".personnel-delete").addEventListener("click", function(e) { 
+			e.stopPropagation(); 
+			deletePerson(person.id, group.id); 
+		}); 
+
+		personnelListEl.appendChild(li); 
+	}); 
+} 
+
+panelClose.addEventListener("click", closePanel); 
+panelBackdrop.addEventListener("click", closePanel); 
+
+document.addEventListener("keydown", function(e) { 
+	if (e.key === "Escape" && !groupPanel.hidden) closePanel(); 
+}); 
+
+groupNameInput.addEventListener("input", function() { 
+	if (state.selectedGroupId) { 
+		var group = state.groups.find(function(g) { return g.id === state.selectedGroupId; }); 
+		if (group) { 
+			group.name = groupNameInput.value || ("L" + group.layer + "-G" + (group.index + 1)); 
+			saveState(); 
+			panelTitle.textContent = group.name; 
+			renderTree(); 
+		} 
+	} 
+}); 
+
+/* ============================================================ 
+   Personnel Modal 
+   ============================================================ */ 
+function openPersonModal(personId, groupId) { 
+	var group = state.groups.find(function(g) { return g.id === groupId; }); 
+	var person = group ? group.personnel.find(function(p) { return p.id === personId; }) : null; 
+	var isEdit = !!person; 
+
+	modalTitle.textContent = isEdit ? "Edit person" : "Add person"; 
+	personNameInput.value = person ? person.name : ""; 
+	personRoleInput.value = person ? person.role : ""; 
+	personStatusSelect.value = person ? person.status : "on-site"; 
+	personIdInput.value = personId || ""; 
+	personGroupIdInput.value = groupId; 
+	state.editingPersonId = personId || null; 
+
+	personModal.hidden = false; 
+	modalBackdrop.hidden = false; 
+	document.body.style.overflow = "hidden"; 
+	personNameInput.focus(); 
+} 
+
+function closePersonModal() { 
+	personModal.hidden = true; 
+	modalBackdrop.hidden = true; 
+	document.body.style.overflow = ""; 
+	state.editingPersonId = null; 
+	personForm.reset(); 
+} 
+
+function deletePerson(personId, groupId) { 
+	var group = state.groups.find(function(g) { return g.id === groupId; }); 
+	if (!group) return; 
+	group.personnel = group.personnel.filter(function(p) { return p.id !== personId; }); 
+	saveState(); 
+	if (!groupPanel.hidden && state.selectedGroupId === groupId) { 
+		renderPersonnelList(group); 
+	} 
+	renderTree(); 
+} 
+
+personForm.addEventListener("submit", function(e) { 
+	e.preventDefault(); 
+	var name = personNameInput.value.trim(); 
+	if (!name) return; 
+
+	var groupId = personGroupIdInput.value; 
+	var group = state.groups.find(function(g) { return g.id === groupId; }); 
+	if (!group) return; 
+
+	var personId = state.editingPersonId || ("p-" + Date.now()); 
+	var existingIdx = group.personnel.findIndex(function(p) { return p.id === personId; }); 
+
+	var personData = { 
+		id: personId, 
+		name: name, 
+		role: personRoleInput.value.trim(), 
+		status: personStatusSelect.value, 
+	}; 
+
+	if (existingIdx >= 0) { 
+		group.personnel[existingIdx] = personData; 
+	} else { 
+		group.personnel.push(personData); 
+	} 
+
+	saveState(); 
+	closePersonModal(); 
+
+	if (!groupPanel.hidden && state.selectedGroupId === groupId) { 
+		renderPersonnelList(group); 
+	} 
+	renderTree(); 
+}); 
+
+modalCancel.addEventListener("click", closePersonModal); 
+modalClose.addEventListener("click", closePersonModal); 
+modalBackdrop.addEventListener("click", closePersonModal); 
+addPersonBtn.addEventListener("click", function() { return openPersonModal(null, state.selectedGroupId); }); 
+
+/* ============================================================ 
+   Reset 
+   ============================================================ */ 
+resetBtn.addEventListener("click", function() { 
+	if (confirm("Reset everything? This cannot be undone.")) { 
+		localStorage.removeItem(STORAGE_KEY); 
+		state = { ...defaultState }; 
+		showStep(1); 
+	} 
+}); 
+
+/* ============================================================ 
+   Confirm Modal (for structure change with data loss) 
+   ============================================================ */ 
+function showConfirm(onConfirm) { 
+	confirmResolve = onConfirm; 
+	confirmModal.hidden = false; 
+	confirmBackdrop.hidden = false; 
+	document.body.style.overflow = "hidden"; 
+	confirmCancel.focus(); 
+} 
+
+confirmCancel.addEventListener("click", function() { 
+	confirmModal.hidden = true; 
+	confirmBackdrop.hidden = true; 
+	document.body.style.overflow = ""; 
+	confirmResolve = null; 
+}); 
+
+confirmOk.addEventListener("click", function() { 
+	if (confirmResolve) confirmResolve(); 
+	confirmModal.hidden = true; 
+	confirmBackdrop.hidden = true; 
+	document.body.style.overflow = ""; 
+	confirmResolve = null; 
+}); 
+
+confirmBackdrop.addEventListener("click", function() { 
+	confirmModal.hidden = true; 
+	confirmBackdrop.hidden = true; 
+	document.body.style.overflow = ""; 
+	confirmResolve = null; 
+}); 
+
+document.addEventListener("keydown", function(e) { 
+	if (e.key === "Escape" && !confirmModal.hidden) { 
+		confirmModal.hidden = true; 
+		confirmBackdrop.hidden = true; 
+		document.body.style.overflow = ""; 
+		confirmResolve = null; 
+	} 
+}); 
+
+/* ============================================================ 
+   Utility 
+   ============================================================ */ 
+function escapeHtml(str) { 
+	return String(str) 
+		.replace(/&/g, "&amp;") 
+		.replace(/</g, "&lt;") 
+		.replace(/>/g, "&gt;") 
+		.replace(/"/g, "&quot;") 
+		.replace(/'/g, "&#039;"); 
+} 
+
+/* ============================================================ 
+   Initial render 
+   ============================================================ */ 
+if (state.step > 1) { 
+	if (state.step === 2) { 
+		showStep(2); 
+	} else if (state.step === 3) { 
+		buildGroups(); 
+		showStep(3); 
+	} 
+} 
+</script> 
+
+<style> 
+/* ============================================================ 
+   OrgMapper Layout 
+   ============================================================ */ 
+.org-mapper { 
+	max-width: 100%; 
+	padding: 0 1.5rem 4rem; 
+} 
+
+.step { 
+	animation: fadeIn 0.2s ease; 
+} 
+
+@keyframes fadeIn { 
+	from { opacity: 0; transform: translateY(8px); } 
+	to { opacity: 1; transform: translateY(0); } 
+} 
+
+.step-title { 
+	margin: 0 0 2rem; 
+	font-size: clamp(1.5rem, 3vw, 2rem); 
+	font-weight: 600; 
+	letter-spacing: -0.02em; 
+	color: #fff; 
+} 
+
+.step-header { 
+	display: flex; 
+	align-items: center; 
+	justify-content: space-between; 
+	margin-bottom: 2rem; 
+	gap: 1rem; 
+	flex-wrap: wrap; 
+} 
+
+.step-header .step-title { 
+	margin: 0; 
+} 
+
+/* Buttons */ 
+.back-btn, .reset-btn { 
+	padding: 0.625rem 1rem; 
+	background: transparent; 
+	color: rgba(255, 255, 255, 0.6); 
+	font-size: 0.875rem; 
+	font-weight: 500; 
+	border: 1px solid rgba(255, 255, 255, 0.15); 
+	border-radius: 6px; 
+	cursor: pointer; 
+	transition: background 0.15s, color 0.15s, border-color 0.15s; 
+	white-space: nowrap; 
+} 
+
+.back-btn:hover, .reset-btn:hover { 
+	background: rgba(255, 255, 255, 0.05); 
+	color: #fff; 
+	border-color: rgba(255, 255, 255, 0.3); 
+} 
+
+.reset-btn { 
+	color: #D4AF37; 
+	border-color: rgba(212, 175, 55, 0.3); 
+} 
+.reset-btn:hover { 
+	background: rgba(212, 175, 55, 0.1); 
+	border-color: #D4AF37; 
+	color: #D4AF37; 
+} 
+
+/* Step 1: Layer buttons */ 
+.layer-buttons { 
+	display: flex; 
+	flex-wrap: wrap; 
+	gap: 0.75rem; 
+} 
+
+.layer-btn { 
+	flex: 1 0 calc(20% - 0.6rem); 
+	min-width: 60px; 
+	aspect-ratio: 1; 
+	display: flex; 
+	align-items: center; 
+	justify-content: center; 
+	background: #141414; 
+	color: #fff; 
+	font-size: 1.25rem; 
+	font-weight: 600; 
+	border: 1px solid rgba(255, 255, 255, 0.1); 
+	border-radius: 10px; 
+	cursor: pointer; 
+	transition: background 0.15s, border-color 0.15s, transform 0.1s; 
+} 
+
+.layer-btn:hover { 
+	background: #1a1a1a; 
+	border-color: rgba(212, 175, 55, 0.5); 
+} 
+.layer-btn:active { 
+	transform: scale(0.97); 
+} 
+.layer-btn:focus-visible { 
+	outline: 2px solid #D4AF37; 
+	outline-offset: 2px; 
+} 
+
+@media (max-width: 480px) { 
+	.layer-btn { 
+		flex: 1 0 calc(33.33% - 0.5rem); 
+	} 
+} 
+
+/* Step 2: Layer inputs */ 
+.layer-inputs { 
+	display: grid; 
+	grid-template-columns: repeat(auto-fit, minmax(180px, 1fr)); 
+	gap: 1rem; 
+	margin-bottom: 1.5rem; 
+} 
+
+.layer-input-wrapper { 
+	display: flex; 
+	flex-direction: column; 
+	gap: 0.5rem; 
+} 
+
+.layer-input-label { 
+	font-size: 0.875rem; 
+	font-weight: 500; 
+	color: rgba(255, 255, 255, 0.7); 
+} 
+
+.layer-input { 
+	padding: 0.75rem 1rem; 
+	background: #141414; 
+	color: #fff; 
+	font-size: 1.125rem; 
+	font-weight: 500; 
+	border: 1px solid rgba(255, 255, 255, 0.1); 
+	border-radius: 8px; 
+	text-align: center; 
+	transition: border-color 0.15s, box-shadow 0.15s; 
+} 
+
+.layer-input:focus { 
+	outline: none; 
+	border-color: #D4AF37; 
+	box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15); 
+} 
+
+.error-message { 
+	margin: 0 0 1rem; 
+	padding: 0.75rem 1rem; 
+	background: rgba(239, 68, 68, 0.1); 
+	color: #EF4444; 
+	font-size: 0.875rem; 
+	border: 1px solid rgba(239, 68, 68, 0.3); 
+	border-radius: 8px; 
+} 
+
+.generate-btn { 
+	width: 100%; 
+	max-width: 320px; 
+	padding: 1rem 2rem; 
+	background: #D4AF37; 
+	color: #0a0a0a; 
+	font-size: 1rem; 
+	font-weight: 600; 
+	border: none; 
+	border-radius: 8px; 
+	cursor: pointer; 
+	transition: background 0.15s, transform 0.1s; 
+} 
+
+.generate-btn:hover:not(:disabled) { 
+	background: #e6c35a; 
+	transform: translateY(-1px); 
+} 
+.generate-btn:active:not(:disabled) { 
+	transform: translateY(0); 
+} 
+.generate-btn:disabled { 
+	opacity: 0.5; 
+	cursor: not-allowed; 
+} 
+
+/* Step 3: Tree container */ 
+.tree-container { 
+	position: relative; 
+	min-height: 400px; 
+	background: #0a0a0a; 
+	border: 1px solid rgba(255, 255, 255, 0.05); 
+	border-radius: 12px; 
+	overflow: hidden; 
+} 
+
+.tree-svg { 
+	position: absolute; 
+	top: 0; 
+	left: 0; 
+	width: 100%; 
+	height: 100%; 
+	pointer-events: none; 
+} 
+
+.tree-nodes { 
+	position: relative; 
+	min-height: 100%; 
+} 
+
+.tree-node { 
+	position: absolute; 
+	width: 160px; 
+	padding: 1rem; 
+	background: #141414; 
+	border: 1px solid rgba(255, 255, 255, 0.08); 
+	border-radius: 10px; 
+	cursor: pointer; 
+	transition: border-color 0.15s, box-shadow 0.15s, transform 0.1s; 
+} 
+
+.tree-node:hover { 
+	border-color: rgba(212, 175, 55, 0.5); 
+	box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4); 
+	transform: translateY(-2px); 
+	z-index: 10; 
+} 
+.tree-node:focus-visible { 
+	outline: 2px solid #D4AF37; 
+	outline-offset: 2px; 
+	z-index: 10; 
+} 
+
+.node-name { 
+	font-weight: 600; 
+	font-size: 0.9375rem; 
+	color: #fff; 
+	margin-bottom: 0.375rem; 
+	white-space: nowrap; 
+	overflow: hidden; 
+	text-overflow: ellipsis; 
+} 
+
+.node-count { 
+	font-size: 0.8125rem; 
+	color: rgba(255, 255, 255, 0.5); 
+	font-variant-numeric: tabular-nums; 
+} 
+
+/* Panel (drawer / sheet) */ 
+.panel { 
+	position: fixed; 
+	top: 0; 
+	right: 0; 
+	bottom: 0; 
+	z-index: 2000; 
+	display: flex; 
+} 
+
+.panel-backdrop { 
+	position: fixed; 
+	inset: 0; 
+	background: rgba(0, 0, 0, 0.6); 
+	backdrop-filter: blur(4px); 
+} 
+
+.panel-content { 
+	position: relative; 
+	width: 100%; 
+	max-width: 420px; 
+	height: 100%; 
+	background: #0a0a0a; 
+	border-left: 1px solid rgba(255, 255, 255, 0.08); 
+	display: flex; 
+	flex-direction: column; 
+	animation: slideInRight 0.25s ease; 
+	overflow-y: auto; 
+} 
+
+@keyframes slideInRight { 
+	from { transform: translateX(100%); } 
+	to { transform: translateX(0); } 
+} 
+
+@media (max-width: 640px) { 
+	.panel-content { 
+		max-width: 100%; 
+		border-left: none; 
+		border-top: 1px solid rgba(255, 255, 255, 0.08); 
+		border-radius: 16px 16px 0 0; 
+		animation: slideUp 0.25s ease; 
+	} 
+	@keyframes slideUp { 
+		from { transform: translateY(100%); } 
+		to { transform: translateY(0); } 
+	} 
+} 
+
+.panel-header { 
+	display: flex; 
+	align-items: center; 
+	justify-content: space-between; 
+	padding: 1rem 1.25rem; 
+	border-bottom: 1px solid rgba(255, 255, 255, 0.08); 
+	position: sticky; 
+	top: 0; 
+	background: #0a0a0a; 
+	z-index: 1; 
+} 
+
+.panel-title { 
+	margin: 0; 
+	font-size: 1.125rem; 
+	font-weight: 600; 
+	color: #fff; 
+} 
+
+.panel-close { 
+	width: 40px; 
+	height: 40px; 
+	display: flex; 
+	align-items: center; 
+	justify-content: center; 
+	background: transparent; 
+	color: rgba(255, 255, 255, 0.5); 
+	font-size: 1.5rem; 
+	border: none; 
+	border-radius: 8px; 
+	cursor: pointer; 
+	transition: background 0.15s, color 0.15s; 
+} 
+.panel-close:hover { 
+	background: rgba(255, 255, 255, 0.05); 
+	color: #fff; 
+} 
+
+.panel-body { 
+	flex: 1; 
+	padding: 1.25rem; 
+	display: flex; 
+	flex-direction: column; 
+	gap: 1.5rem; 
+} 
+
+.panel-section { 
+	display: flex; 
+	flex-direction: column; 
+	gap: 0.5rem; 
+} 
+
+.panel-section-header { 
+	display: flex; 
+	align-items: center; 
+	justify-content: space-between; 
+} 
+
+.panel-label { 
+	margin: 0; 
+	font-size: 0.875rem; 
+	font-weight: 500; 
+	color: rgba(255, 255, 255, 0.7); 
+} 
+
+.panel-count { 
+	font-size: 0.8125rem; 
+	color: rgba(255, 255, 255, 0.4); 
+	font-variant-numeric: tabular-nums; 
+} 
+
+.panel-input { 
+	padding: 0.75rem 1rem; 
+	background: #141414; 
+	color: #fff; 
+	font-size: 1rem; 
+	border: 1px solid rgba(255, 255, 255, 0.1); 
+	border-radius: 8px; 
+	transition: border-color 0.15s, box-shadow 0.15s; 
+} 
+.panel-input:focus { 
+	outline: none; 
+	border-color: #D4AF37; 
+	box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15); 
+} 
+
+.personnel-list { 
+	list-style: none; 
+	margin: 0; 
+	padding: 0; 
+	display: flex; 
+	flex-direction: column; 
+	gap: 0.5rem; 
+	max-height: 300px; 
+	overflow-y: auto; 
+} 
+
+.personnel-item { 
+	display: flex; 
+	align-items: center; 
+	gap: 0.75rem; 
+	padding: 0.75rem; 
+	background: #141414; 
+	border: 1px solid rgba(255, 255, 255, 0.08); 
+	border-radius: 8px; 
+} 
+
+.personnel-main { 
+	flex: 1; 
+	min-width: 0; 
+	display: flex; 
+	flex-direction: column; 
+	gap: 0.125rem; 
+} 
+
+.personnel-name { 
+	font-weight: 500; 
+	color: #fff; 
+	white-space: nowrap; 
+	overflow: hidden; 
+	text-overflow: ellipsis; 
+} 
+
+.personnel-role { 
+	font-size: 0.75rem; 
+	color: rgba(255, 255, 255, 0.5); 
+	white-space: nowrap; 
+	overflow: hidden; 
+	text-overflow: ellipsis. 
+} 
+
+.personnel-status { 
+	padding: 0.25rem 0.625rem; 
+	font-size: 0.6875rem; 
+	font-weight: 600; 
+	border-radius: 999px; 
+	white-space: nowrap; 
+	flex-shrink: 0; 
+} 
+
+.personnel-actions { 
+	display: flex; 
+	gap: 0.375rem; 
+	flex-shrink: 0; 
+} 
+
+.personnel-edit, .personnel-delete { 
+	width: 32px; 
+	height: 32px; 
+	display: flex; 
+	align-items: center; 
+	justify-content: center; 
+	background: transparent; 
+	color: rgba(255, 255, 255, 0.5); 
+	border: 1px solid rgba(255, 255, 255, 0.1); 
+	border-radius: 6px; 
+	cursor: pointer; 
+	font-size: 0.875rem; 
+	transition: background 0.15s, color 0.15s, border-color 0.15s; 
+} 
+.personnel-edit:hover { 
+	background: rgba(212, 175, 55, 0.1); 
+	color: #D4AF37; 
+	border-color: rgba(212, 175, 55, 0.3); 
+} 
+.personnel-delete:hover { 
+	background: rgba(239, 68, 68, 0.1); 
+	color: #EF4444; 
+	border-color: rgba(239, 68, 68, 0.3); 
+} 
+
+.add-person-btn { 
+	width: 100%; 
+	padding: 0.75rem 1rem; 
+	background: transparent; 
+	color: #D4AF37; 
+	font-size: 0.9375rem; 
+	font-weight: 500; 
+	border: 1px dashed rgba(212, 175, 55, 0.4); 
+	border-radius: 8px; 
+	cursor: pointer; 
+	transition: background 0.15s, border-style 0.15s; 
+	margin-top: 0.5rem; 
+} 
+.add-person-btn:hover { 
+	background: rgba(212, 175, 55, 0.1); 
+	border-style: solid; 
+} 
+
+/* Modal */ 
+.modal { 
+	position: fixed; 
+	inset: 0; 
+	z-index: 3000; 
+	display: flex; 
+	align-items: center; 
+	justify-content: center; 
+	padding: 1.5rem; 
+} 
+
+.modal-backdrop { 
+	position: fixed; 
+	inset: 0; 
+	background: rgba(0, 0, 0, 0.7); 
+	backdrop-filter: blur(4px); 
+} 
+
+.modal-content { 
+	position: relative; 
+	width: 100%; 
+	max-width: 400px; 
+	background: #0a0a0a; 
+	border: 1px solid rgba(255, 255, 255, 0.08); 
+	border-radius: 12px; 
+	overflow: hidden; 
+	animation: modalIn 0.2s ease; 
+} 
+
+@keyframes modalIn { 
+	from { opacity: 0; transform: scale(0.95); } 
+	to { opacity: 1; transform: scale(1); } 
+} 
+
+.modal-header { 
+	display: flex; 
+	align-items: center; 
+	justify-content: space-between; 
+	padding: 1rem 1.25rem; 
+	border-bottom: 1px solid rgba(255, 255, 255, 0.08); 
+} 
+
+.modal-title { 
+	margin: 0; 
+	font-size: 1.125rem; 
+	font-weight: 600; 
+	color: #fff; 
+} 
+
+.modal-close { 
+	width: 40px; 
+	height: 40px; 
+	display: flex; 
+	align-items: center; 
+	justify-content: center; 
+	background: transparent; 
+	color: rgba(255, 255, 255, 0.5); 
+	font-size: 1.5rem; 
+	border: none; 
+	border-radius: 8px; 
+	cursor: pointer; 
+	transition: background 0.15s, color 0.15s; 
+} 
+.modal-close:hover { 
+	background: rgba(255, 255, 255, 0.05); 
+	color: #fff; 
+} 
+
+.modal-form { 
+	padding: 1.25rem; 
+	display: flex; 
+	flex-direction: column; 
+	gap: 1rem; 
+} 
+
+.modal-field { 
+	display: flex; 
+	flex-direction: column; 
+	gap: 0.375rem; 
+} 
+
+.modal-label { 
+	font-size: 0.8125rem; 
+	font-weight: 500; 
+	color: rgba(255, 255, 255, 0.7); 
+} 
+
+.modal-input, .modal-select { 
+	padding: 0.75rem 1rem; 
+	background: #141414; 
+	color: #fff; 
+	font-size: 1rem; 
+	font-family: inherit; 
+	border: 1px solid rgba(255, 255, 255, 0.1); 
+	border-radius: 8px; 
+	transition: border-color 0.15s, box-shadow 0.15s; 
+} 
+.modal-input:focus, .modal-select:focus { 
+	outline: none; 
+	border-color: #D4AF37; 
+	box-shadow: 0 0 0 3px rgba(212, 175, 55, 0.15); 
+} 
+
+.modal-select { 
+	cursor: pointer; 
+} 
+
+.modal-actions { 
+	display: flex; 
+	justify-content: flex-end; 
+	gap: 0.75rem; 
+	margin-top: 0.5rem; 
+} 
+
+.modal-cancel, .modal-submit { 
+	padding: 0.625rem 1.25rem; 
+	font-size: 0.875rem; 
+	font-weight: 600; 
+	border-radius: 8px; 
+	cursor: pointer; 
+	transition: background 0.15s, transform 0.1s; 
+} 
+.modal-cancel { 
+	background: transparent; 
+	color: rgba(255, 255, 255, 0.7); 
+	border: 1px solid rgba(255, 255, 255, 0.15); 
+} 
+.modal-cancel:hover { 
+	background: rgba(255, 255, 255, 0.05); 
+	color: #fff; 
+} 
+.modal-submit { 
+	background: #D4AF37; 
+	color: #0a0a0a; 
+	border: none; 
+} 
+.modal-submit:hover { 
+	background: #e6c35a; 
+} 
+.modal-submit:active { 
+	transform: scale(0.98); 
+} 
+.modal-destructive { 
+	background: #EF4444; 
+	color: #fff; 
+} 
+.modal-destructive:hover { 
+	background: #f87171; 
+} 
+
+.modal-confirm .modal-form { 
+	flex-direction: column; 
+	align-items: stretch; 
+} 
+
+.confirm-text { 
+	margin: 0; 
+	font-size: 0.9375rem; 
+	line-height: 1.6; 
+	color: rgba(255, 255, 255, 0.7); 
+} 
+</style>

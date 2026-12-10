@@ -1,831 +1,108 @@
 ---
 import BaseHead from '../components/BaseHead.astro';
+import Header from '../components/Header.astro';
+import Footer from '../components/Footer.astro';
+import OrgMapper from '../components/OrgMapper.astro';
+import { SITE_TITLE, SITE_DESCRIPTION } from '../consts';
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead
-			title="RosterGrid — Precision Headcount Today. Total Personnel Mapping Tomorrow."
-			description="Exception-based fixed-roster attendance for on-site and residential teams. Declare changes, not check-ins. Scale from a single crew to a 50,000-person enterprise with live organizational topology."
-		/>
+		<BaseHead title={SITE_TITLE} description={SITE_DESCRIPTION} />
 		<style>
-			:root {
-				--bg-deep: #090D16;
-				--bg-card: #0F172A;
-				--bg-elevated: #172134;
-				--border-subtle: #1E293B;
-				--border-glow: #38BDF8;
-				--text-primary: #F8FAFC;
-				--text-secondary: #94A3B8;
-				--text-muted: #64748B;
-				--accent-cyan: #38BDF8;
-				--accent-cyan-dim: rgba(56, 189, 248, 0.15);
-				--accent-emerald: #10B981;
-				--accent-emerald-dim: rgba(16, 185, 129, 0.15);
-				--accent-amber: #F59E0B;
-				--accent-amber-dim: rgba(245, 158, 11, 0.15);
-				--accent-rose: #F43F5E;
-				--accent-rose-dim: rgba(244, 63, 94, 0.15);
-				--font-sans: var(--font-atkinson), system-ui, -apple-system, sans-serif;
-				--container-max: 1200px;
-				--transition-fast: 150ms ease;
-				--transition-normal: 250ms ease;
+			/* Hero specific styles */
+			.hero {
+				min-height: 100vh;
+				display: flex;
+				flex-direction: column;
+				justify-content: center;
+				align-items: center;
+				text-align: center;
+				padding: 6rem 1.5rem 4rem;
+				position: relative;
 			}
 
-			* { box-sizing: border-box; }
+			.hero-greeting {
+				margin: 0 0 2rem;
+				font-size: clamp(1rem, 2vw, 1.25rem);
+				font-weight: 400;
+				color: var(--text-muted);
+				letter-spacing: 0.02em;
+			}
 
-			body { margin: 0; padding: 0; font-family: var(--font-sans); background: var(--bg-deep); color: var(--text-primary); line-height: 1.6; font-size: 16px; -webkit-font-smoothing: antialiased; -moz-osx-font-smoothing: grayscale; }
+			.hero-lines {
+				display: flex;
+				flex-direction: column;
+				gap: 1rem;
+				margin-bottom: 3rem;
+				max-width: 70ch;
+			}
 
-			.skip-link { position: absolute; top: -100%; left: 1rem; padding: 0.75rem 1rem; background: var(--accent-cyan); color: var(--bg-deep); font-weight: 600; border-radius: 0 0 8px 8px; z-index: 10000; transition: top var(--transition-fast); }
-			.skip-link:focus { top: 0; }
+			.hero-line {
+				margin: 0;
+				font-size: clamp(1.25rem, 2.5vw, 2rem);
+				font-weight: 400;
+				line-height: 1.4;
+				color: var(--text);
+			}
 
-			.nav { position: fixed; top: 0; left: 0; right: 0; z-index: 1000; background: rgba(9, 13, 22, 0.85); backdrop-filter: blur(20px); border-bottom: 1px solid var(--border-subtle); transition: background var(--transition-normal), border-color var(--transition-normal); }
-			.nav.scrolled { background: rgba(9, 13, 22, 0.95); }
-			.nav-inner { max-width: var(--container-max); margin: 0 auto; padding: 0 1.5rem; height: 64px; display: flex; align-items: center; justify-content: space-between; gap: 2rem; }
-			.nav-brand { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: var(--text-primary); flex-shrink: 0; }
-			.nav-logo { width: 36px; height: 36px; display: block; }
-			.nav-wordmark { font-size: 1.125rem; font-weight: 700; letter-spacing: -0.02em; background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent-cyan) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-			.nav-tagline { font-size: 0.625rem; font-weight: 600; color: var(--accent-cyan); text-transform: uppercase; letter-spacing: 0.08em; margin-top: -0.25rem; }
-			.nav-links { display: none; gap: 0.5rem; list-style: none; margin: 0; padding: 0; }
-			.nav-links a { display: block; padding: 0.5rem 1rem; color: var(--text-secondary); text-decoration: none; font-size: 0.875rem; font-weight: 500; border-radius: 8px; transition: color var(--transition-fast), background var(--transition-fast); }
-			.nav-links a:hover { color: var(--text-primary); background: var(--bg-elevated); }
-			.nav-cta { display: none; align-items: center; gap: 0.75rem; }
-			.nav-cta .btn { padding: 0.625rem 1.25rem; font-size: 0.875rem; }
-			.mobile-menu-btn { display: flex; align-items: center; justify-content: center; width: 40px; height: 40px; background: transparent; border: 1px solid var(--border-subtle); border-radius: 8px; color: var(--text-primary); cursor: pointer; transition: border-color var(--transition-fast), background var(--transition-fast); }
-			.mobile-menu-btn:hover { border-color: var(--border-glow); background: var(--bg-elevated); }
-			.mobile-menu-btn svg { width: 22px; height: 22px; }
-			@media (min-width: 768px) { .nav-links { display: flex; } .nav-cta { display: flex; } .mobile-menu-btn { display: none; } }
+			.hero-cta {
+				padding: 1rem 2.5rem;
+				background: var(--gold);
+				color: var(--bg);
+				font-size: 1rem;
+				font-weight: 600;
+				border: none;
+				border-radius: 8px;
+				cursor: pointer;
+				transition: background 0.15s, transform 0.1s;
+				white-space: nowrap;
+			}
+			.hero-cta:hover {
+				background: var(--gold-strong);
+				transform: translateY(-1px);
+			}
+			.hero-cta:active {
+				transform: translateY(0);
+			}
+			.hero-cta:focus-visible {
+				outline: 2px solid var(--gold);
+				outline-offset: 3px;
+			}
 
-			.btn { display: inline-flex; align-items: center; justify-content: center; gap: 0.5rem; padding: 0.75rem 1.5rem; font-family: inherit; font-size: 0.9375rem; font-weight: 600; line-height: 1; border-radius: 10px; border: none; cursor: pointer; text-decoration: none; transition: transform var(--transition-fast), box-shadow var(--transition-fast), background var(--transition-fast), border-color var(--transition-fast); white-space: nowrap; }
-			.btn:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
-			.btn:active { transform: scale(0.98); }
-			.btn-primary { background: linear-gradient(135deg, var(--accent-cyan) 0%, #0EA5E9 100%); color: var(--bg-deep); box-shadow: 0 4px 20px rgba(56, 189, 248, 0.3); }
-			.btn-primary:hover { transform: translateY(-2px); box-shadow: 0 8px 30px rgba(56, 189, 248, 0.4); }
-			.btn-secondary { background: transparent; color: var(--text-primary); border: 1px solid var(--border-subtle); }
-			.btn-secondary:hover { background: var(--bg-elevated); border-color: var(--border-glow); }
-			.btn-ghost { background: transparent; color: var(--text-secondary); border: 1px solid transparent; }
-			.btn-ghost:hover { color: var(--text-primary); background: var(--bg-elevated); }
-			.btn-sm { padding: 0.5rem 1rem; font-size: 0.8125rem; }
-			.btn-lg { padding: 1rem 2rem; font-size: 1rem; }
-
-			.hero { min-height: 100vh; display: flex; flex-direction: column; justify-content: center; padding: 120px 1.5rem 4rem; position: relative; overflow: hidden; }
-			.hero::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse 80% 50% at 50% -10%, rgba(56, 189, 248, 0.08) 0%, transparent 70%), radial-gradient(ellipse 60% 40% at 100% 100%, rgba(16, 185, 129, 0.06) 0%, transparent 60%); pointer-events: none; }
-			.hero-inner { max-width: var(--container-max); margin: 0 auto; width: 100%; position: relative; z-index: 1; }
-			.hero-badge { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.375rem 0.875rem; background: var(--accent-cyan-dim); border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 100px; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-cyan); margin-bottom: 1.5rem; width: fit-content; }
-			.hero-badge::before { content: ''; width: 6px; height: 6px; background: var(--accent-cyan); border-radius: 50%; animation: pulse 2s ease-in-out infinite; }
-			@keyframes pulse { 0%, 100% { opacity: 1; transform: scale(1); } 50% { opacity: 0.5; transform: scale(0.9); } }
-			.hero-headline { font-size: clamp(2.25rem, 5vw, 4rem); font-weight: 800; line-height: 1.1; letter-spacing: -0.03em; margin: 0 0 1.5rem; color: var(--text-primary); }
-			.hero-headline .highlight { background: linear-gradient(135deg, var(--accent-cyan) 0%, var(--accent-emerald) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-			.hero-subheadline { font-size: clamp(1rem, 1.5vw, 1.1875rem); line-height: 1.7; color: var(--text-secondary); max-width: 60ch; margin: 0 0 2.5rem; }
-			.hero-ctas { display: flex; flex-wrap: wrap; gap: 1rem; margin-bottom: 3rem; }
-
-			.hero-visual { margin-top: 1rem; }
-			.preview-card { background: linear-gradient(145deg, var(--bg-card) 0%, var(--bg-elevated) 100%); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 1.5rem; position: relative; overflow: hidden; box-shadow: 0 4px 24px rgba(0, 0, 0, 0.3), 0 0 0 1px rgba(56, 189, 248, 0.05) inset; }
-			.preview-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 1px; background: linear-gradient(90deg, transparent, var(--accent-cyan), transparent); opacity: 0.5; }
-			.preview-header { display: flex; align-items: center; justify-content: space-between; margin-bottom: 1.25rem; }
-			.preview-title { font-size: 0.875rem; font-weight: 600; color: var(--text-secondary); text-transform: uppercase; letter-spacing: 0.05em; }
-			.preview-status { display: flex; align-items: center; gap: 0.5rem; font-size: 0.75rem; font-weight: 600; color: var(--accent-emerald); }
-			.preview-status::before { content: ''; width: 8px; height: 8px; background: var(--accent-emerald); border-radius: 50%; box-shadow: 0 0 12px var(--accent-emerald); animation: pulse 2s ease-in-out infinite; }
-			.preview-metrics { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border-subtle); }
-			.metric { text-align: center; padding: 0.5rem; }
-			.metric-value { font-size: 1.75rem; font-weight: 800; line-height: 1; color: var(--text-primary); }
-			.metric-label { font-size: 0.6875rem; font-weight: 500; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; margin-top: 0.375rem; }
-			.metric.accent-cyan .metric-value { color: var(--accent-cyan); }
-			.metric.accent-emerald .metric-value { color: var(--accent-emerald); }
-			.metric.accent-amber .metric-value { color: var(--accent-amber); }
-			.preview-topology { display: flex; flex-direction: column; gap: 0.75rem; }
-			.topology-row { display: flex; align-items: center; gap: 0.75rem; flex-wrap: wrap; }
-			.topology-node { display: flex; align-items: center; justify-content: center; min-width: 44px; height: 44px; border-radius: 12px; font-size: 0.75rem; font-weight: 700; color: var(--bg-deep); flex-shrink: 0; }
-			.topology-node.cyan { background: linear-gradient(135deg, var(--accent-cyan), #0EA5E9); }
-			.topology-node.emerald { background: linear-gradient(135deg, var(--accent-emerald), #059669); }
-			.topology-node.amber { background: linear-gradient(135deg, var(--accent-amber), #D97706); }
-			.topology-connector { flex: 1; height: 2px; background: linear-gradient(90deg, var(--border-subtle), var(--accent-cyan), var(--border-subtle)); min-width: 60px; max-width: 120px; }
-			.topology-label { font-size: 0.75rem; color: var(--text-secondary); white-space: nowrap; }
-
-			.section { padding: 5rem 1.5rem; position: relative; }
-			.section-inner { max-width: var(--container-max); margin: 0 auto; }
-			.section-header { text-align: center; margin-bottom: 3rem; }
-			.section-badge { display: inline-block; padding: 0.25rem 0.75rem; background: var(--accent-cyan-dim); border: 1px solid rgba(56, 189, 248, 0.3); border-radius: 100px; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-cyan); margin-bottom: 1rem; }
-			.section-title { font-size: clamp(1.75rem, 3.5vw, 2.5rem); font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; margin: 0 0 1rem; color: var(--text-primary); }
-			.section-description { font-size: 1.0625rem; line-height: 1.7; color: var(--text-secondary); max-width: 55ch; margin: 0 auto; }
-
-			.features { background: linear-gradient(180deg, var(--bg-deep) 0%, var(--bg-card) 100%); border-top: 1px solid var(--border-subtle); border-bottom: 1px solid var(--border-subtle); }
-			.features-grid { display: grid; grid-template-columns: 1fr; gap: 1.5rem; }
-			@media (min-width: 768px) { .features-grid { grid-template-columns: repeat(3, 1fr); } }
-			.feature-card { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 2rem; transition: border-color var(--transition-normal), transform var(--transition-normal), box-shadow var(--transition-normal); position: relative; overflow: hidden; }
-			.feature-card::before { content: ''; position: absolute; top: 0; left: 0; right: 0; height: 3px; background: var(--card-accent, var(--accent-cyan)); transform: scaleX(0); transform-origin: left; transition: transform var(--transition-normal); }
-			.feature-card:hover { border-color: var(--card-accent, var(--accent-cyan)); transform: translateY(-4px); box-shadow: 0 16px 48px rgba(0, 0, 0, 0.4); }
-			.feature-card:hover::before { transform: scaleX(1); }
-			.feature-icon { width: 48px; height: 48px; border-radius: 12px; display: flex; align-items: center; justify-content: center; margin-bottom: 1.25rem; background: var(--card-accent-dim, var(--accent-cyan-dim)); }
-			.feature-icon svg { width: 24px; height: 24px; color: var(--card-accent, var(--accent-cyan)); }
-			.feature-title { font-size: 1.125rem; font-weight: 700; margin: 0 0 0.75rem; color: var(--text-primary); }
-			.feature-description { font-size: 0.9375rem; line-height: 1.7; color: var(--text-secondary); margin: 0; }
-
-			.sandbox { background: var(--bg-deep); }
-			.sandbox-container { display: grid; grid-template-columns: 1fr; gap: 2rem; }
-			@media (min-width: 1024px) { .sandbox-container { grid-template-columns: 1fr 1fr; align-items: start; } }
-			.sandbox-panel { background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px; overflow: hidden; }
-			.sandbox-header { display: flex; align-items: center; justify-content: space-between; padding: 1.25rem 1.5rem; background: var(--bg-elevated); border-bottom: 1px solid var(--border-subtle); }
-			.sandbox-title { font-size: 1rem; font-weight: 700; margin: 0; }
-			.sandbox-subtitle { font-size: 0.8125rem; color: var(--text-muted); margin: 0; }
-			.sandbox-content { padding: 1.5rem; }
-			.sandbox-stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1rem; margin-bottom: 1.5rem; padding-bottom: 1.5rem; border-bottom: 1px solid var(--border-subtle); }
-			.stat-box { background: var(--bg-deep); border: 1px solid var(--border-subtle); border-radius: 12px; padding: 1rem; text-align: center; transition: border-color var(--transition-fast); }
-			.stat-box:hover { border-color: var(--border-glow); }
-			.stat-value { font-size: 2rem; font-weight: 800; line-height: 1; margin-bottom: 0.25rem; }
-			.stat-label { font-size: 0.6875rem; font-weight: 600; color: var(--text-muted); text-transform: uppercase; letter-spacing: 0.05em; }
-			.stat-box.baseline .stat-value { color: var(--accent-cyan); }
-			.stat-box.present .stat-value { color: var(--accent-emerald); }
-			.stat-box.exceptions .stat-value { color: var(--accent-amber); }
-
-			.baseline-control { display: flex; align-items: center; justify-content: center; gap: 1rem; padding: 1rem; background: var(--bg-deep); border: 1px solid var(--border-subtle); border-radius: 12px; margin-bottom: 1.5rem; }
-			.baseline-control label { font-size: 0.8125rem; font-weight: 500; color: var(--text-secondary); }
-			.baseline-input-group { display: flex; align-items: center; gap: 0.5rem; }
-			.baseline-btn { width: 36px; height: 36px; display: flex; align-items: center; justify-content: center; background: var(--bg-elevated); border: 1px solid var(--border-subtle); border-radius: 8px; color: var(--text-primary); font-size: 1.25rem; font-weight: 600; cursor: pointer; transition: border-color var(--transition-fast), background var(--transition-fast), color var(--transition-fast); }
-			.baseline-btn:hover { border-color: var(--accent-cyan); color: var(--accent-cyan); background: var(--accent-cyan-dim); }
-			.baseline-btn:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
-			.baseline-value { min-width: 60px; text-align: center; font-size: 1.25rem; font-weight: 700; color: var(--text-primary); font-variant-numeric: tabular-nums; }
-
-			.personnel-list { display: flex; flex-direction: column; gap: 0.5rem; }
-			.personnel-card { display: flex; align-items: center; gap: 1rem; padding: 0.875rem 1rem; background: var(--bg-deep); border: 1px solid var(--border-subtle); border-radius: 10px; transition: border-color var(--transition-fast), background var(--transition-fast); cursor: pointer; }
-			.personnel-card:hover { border-color: var(--border-glow); background: var(--accent-cyan-dim); }
-			.personnel-card:focus-visible { outline: 2px solid var(--accent-cyan); outline-offset: 2px; }
-			.personnel-card[data-status="on-site"] { border-left: 3px solid var(--accent-emerald); }
-			.personnel-card[data-status="off-site"] { border-left: 3px solid var(--accent-cyan); }
-			.personnel-card[data-status="medical"] { border-left: 3px solid var(--accent-amber); }
-			.personnel-card[data-status="transferred"] { border-left: 3px solid var(--accent-rose); opacity: 0.6; }
-			.personnel-avatar { width: 40px; height: 40px; border-radius: 10px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.875rem; color: var(--bg-deep); flex-shrink: 0; }
-			.personnel-info { flex: 1; min-width: 0; }
-			.personnel-name { font-weight: 600; font-size: 0.9375rem; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
-			.personnel-role { font-size: 0.75rem; color: var(--text-muted); }
-			.personnel-status { display: flex; align-items: center; gap: 0.5rem; padding: 0.375rem 0.75rem; border-radius: 100px; font-size: 0.6875rem; font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em; white-space: nowrap; }
-			.personnel-status.on-site { background: var(--accent-emerald-dim); color: var(--accent-emerald); }
-			.personnel-status.off-site { background: var(--accent-cyan-dim); color: var(--accent-cyan); }
-			.personnel-status.medical { background: var(--accent-amber-dim); color: var(--accent-amber); }
-			.personnel-status.transferred { background: var(--accent-rose-dim); color: var(--accent-rose); }
-
-			.status-selector { display: none; position: absolute; z-index: 100; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 10px; padding: 0.5rem; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4); }
-			.status-selector.visible { display: flex; flex-direction: column; gap: 0.25rem; }
-			.status-option { display: flex; align-items: center; gap: 0.75rem; padding: 0.625rem 1rem; background: transparent; border: none; border-radius: 8px; color: var(--text-primary); font-size: 0.8125rem; font-weight: 500; cursor: pointer; width: 100%; text-align: left; transition: background var(--transition-fast); }
-			.status-option:hover { background: var(--bg-elevated); }
-			.status-option .status-dot { width: 10px; height: 10px; border-radius: 50%; flex-shrink: 0; }
-			.status-option.on-site .status-dot { background: var(--accent-emerald); }
-			.status-option.off-site .status-dot { background: var(--accent-cyan); }
-			.status-option.medical .status-dot { background: var(--accent-amber); }
-			.status-option.transferred .status-dot { background: var(--accent-rose); }
-
-			.declare-change-form { margin-top: 1.5rem; padding-top: 1.5rem; border-top: 1px solid var(--border-subtle); }
-			.declare-change-form h4 { font-size: 0.875rem; font-weight: 600; margin: 0 0 1rem; color: var(--text-secondary); }
-			.form-row { display: flex; gap: 0.75rem; flex-wrap: wrap; }
-			.form-input { flex: 1; min-width: 180px; padding: 0.75rem 1rem; background: var(--bg-deep); border: 1px solid var(--border-subtle); border-radius: 8px; color: var(--text-primary); font-family: inherit; font-size: 0.875rem; transition: border-color var(--transition-fast), box-shadow var(--transition-fast); }
-			.form-input:focus { outline: none; border-color: var(--accent-cyan); box-shadow: 0 0 0 3px var(--accent-cyan-dim); }
-			.form-input::placeholder { color: var(--text-muted); }
-			.form-select { padding: 0.75rem 1rem; background: var(--bg-deep); border: 1px solid var(--border-subtle); border-radius: 8px; color: var(--text-primary); font-family: inherit; font-size: 0.875rem; cursor: pointer; transition: border-color var(--transition-fast); }
-			.form-select:focus { outline: none; border-color: var(--accent-cyan); }
-
-			.org-visual { height: 100%; min-height: 400px; display: flex; flex-direction: column; }
-			.org-header { padding: 1.25rem 1.5rem; background: var(--bg-elevated); border-bottom: 1px solid var(--border-subtle); }
-			.org-title { font-size: 1rem; font-weight: 700; margin: 0 0 0.25rem; }
-			.org-subtitle { font-size: 0.8125rem; color: var(--text-muted); margin: 0; }
-			.org-canvas { flex: 1; padding: 1.5rem; display: flex; flex-direction: column; align-items: center; justify-content: center; position: relative; }
-			.org-tree { display: flex; flex-direction: column; align-items: center; gap: 1.5rem; width: 100%; max-width: 400px; }
-			.org-level { display: flex; align-items: center; justify-content: center; gap: 1.5rem; flex-wrap: wrap; }
-			.org-node { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
-			.org-node-circle { width: 56px; height: 56px; border-radius: 16px; display: flex; align-items: center; justify-content: center; font-weight: 700; font-size: 0.875rem; color: var(--bg-deep); box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3); transition: transform var(--transition-fast), box-shadow var(--transition-fast); }
-			.org-node:hover .org-node-circle { transform: scale(1.05); box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4); }
-			.org-node.cyan .org-node-circle { background: linear-gradient(135deg, var(--accent-cyan), #0EA5E9); }
-			.org-node.emerald .org-node-circle { background: linear-gradient(135deg, var(--accent-emerald), #059669); }
-			.org-node.amber .org-node-circle { background: linear-gradient(135deg, var(--accent-amber), #D97706); }
-			.org-node-label { font-size: 0.75rem; font-weight: 600; color: var(--text-primary); text-align: center; max-width: 90px; }
-			.org-node-count { font-size: 0.6875rem; color: var(--text-muted); }
-
-			.roadmap { background: linear-gradient(180deg, var(--bg-card) 0%, var(--bg-deep) 100%); border-top: 1px solid var(--border-subtle); }
-			.roadmap-timeline { display: flex; flex-direction: column; gap: 2rem; position: relative; }
-			.roadmap-timeline::before { content: ''; position: absolute; left: 1.5rem; top: 0; bottom: 0; width: 2px; background: linear-gradient(180deg, var(--accent-cyan), var(--accent-emerald)); opacity: 0.3; }
-			@media (min-width: 768px) { .roadmap-timeline::before { left: 50%; transform: translateX(-50%); } }
-			.roadmap-phase { display: flex; gap: 1.5rem; position: relative; padding-left: 4rem; }
-			@media (min-width: 768px) { .roadmap-phase:nth-child(odd) { flex-direction: row-reverse; padding-left: 0; padding-right: 4rem; text-align: right; } .roadmap-phase:nth-child(even) { padding-left: 4rem; padding-right: 0; text-align: left; } }
-			.roadmap-marker { position: absolute; left: 1.5rem; top: 1rem; width: 36px; height: 36px; border-radius: 50%; display: flex; align-items: center; justify-content: center; font-weight: 800; font-size: 1rem; color: var(--bg-deep); z-index: 1; box-shadow: 0 0 0 4px var(--bg-deep), 0 4px 20px rgba(0, 0, 0, 0.3); flex-shrink: 0; }
-			@media (min-width: 768px) { .roadmap-marker { left: 50%; transform: translateX(-50%); } }
-			.roadmap-phase:nth-child(1) .roadmap-marker { background: linear-gradient(135deg, var(--accent-cyan), #0EA5E9); }
-			.roadmap-phase:nth-child(2) .roadmap-marker { background: linear-gradient(135deg, var(--accent-amber), #D97706); }
-			.roadmap-phase:nth-child(3) .roadmap-marker { background: linear-gradient(135deg, var(--accent-emerald), #059669); }
-			.roadmap-card { flex: 1; background: var(--bg-card); border: 1px solid var(--border-subtle); border-radius: 16px; padding: 2rem; transition: border-color var(--transition-normal), transform var(--transition-normal); }
-			.roadmap-card:hover { border-color: var(--phase-accent, var(--accent-cyan)); transform: translateY(-4px); }
-			.roadmap-phase:nth-child(1) .roadmap-card { --phase-accent: var(--accent-cyan); }
-			.roadmap-phase:nth-child(2) .roadmap-card { --phase-accent: var(--accent-amber); }
-			.roadmap-phase:nth-child(3) .roadmap-card { --phase-accent: var(--accent-emerald); }
-			.roadmap-phase-title { display: flex; align-items: center; gap: 0.75rem; font-size: 1.125rem; font-weight: 700; margin: 0 0 1rem; }
-			.roadmap-phase-title .phase-number { font-size: 0.75rem; font-weight: 800; padding: 0.25rem 0.625rem; border-radius: 100px; text-transform: uppercase; letter-spacing: 0.05em; }
-			.roadmap-phase:nth-child(1) .phase-number { background: var(--accent-cyan-dim); color: var(--accent-cyan); }
-			.roadmap-phase:nth-child(2) .phase-number { background: var(--accent-amber-dim); color: var(--accent-amber); }
-			.roadmap-phase:nth-child(3) .phase-number { background: var(--accent-emerald-dim); color: var(--accent-emerald); }
-			.roadmap-phase-description { font-size: 0.9375rem; line-height: 1.7; color: var(--text-secondary); margin: 0 0 1.5rem; }
-			.roadmap-highlights { display: flex; flex-direction: column; gap: 0.5rem; }
-			.roadmap-highlight { display: flex; align-items: flex-start; gap: 0.625rem; font-size: 0.8125rem; color: var(--text-secondary); }
-			.roadmap-highlight::before { content: ''; width: 6px; height: 6px; border-radius: 50%; margin-top: 0.375rem; flex-shrink: 0; background: var(--phase-accent, var(--accent-cyan)); box-shadow: 0 0 8px var(--phase-accent, var(--accent-cyan)); }
-
-			.cta-section { background: var(--bg-deep); border-top: 1px solid var(--border-subtle); }
-			.cta-card { background: linear-gradient(145deg, var(--bg-card) 0%, var(--bg-elevated) 100%); border: 1px solid var(--border-subtle); border-radius: 20px; padding: clamp(2rem, 4vw, 3rem); text-align: center; position: relative; overflow: hidden; max-width: 640px; margin: 0 auto; }
-			.cta-card::before { content: ''; position: absolute; inset: 0; background: radial-gradient(ellipse at 30% 20%, rgba(56, 189, 248, 0.1) 0%, transparent 50%), radial-gradient(ellipse at 70% 80%, rgba(16, 185, 129, 0.08) 0%, transparent 50%); pointer-events: none; }
-			.cta-badge { display: inline-flex; align-items: center; gap: 0.5rem; padding: 0.375rem 0.875rem; background: var(--accent-emerald-dim); border: 1px solid rgba(16, 185, 129, 0.3); border-radius: 100px; font-size: 0.6875rem; font-weight: 700; letter-spacing: 0.1em; text-transform: uppercase; color: var(--accent-emerald); margin-bottom: 1.5rem; }
-			.cta-title { font-size: clamp(1.5rem, 3vw, 2.25rem); font-weight: 800; line-height: 1.2; margin: 0 0 1rem; color: var(--text-primary); }
-			.cta-description { font-size: 1.0625rem; line-height: 1.7; color: var(--text-secondary); margin: 0 0 2rem; }
-			.cta-form { display: flex; flex-direction: column; gap: 1rem; max-width: 420px; margin: 0 auto; }
-			@media (min-width: 480px) { .cta-form { flex-direction: row; } }
-			.cta-form .form-input { flex: 1; }
-			.cta-form .btn { flex-shrink: 0; white-space: nowrap; }
-			.cta-form .form-input.success, .cta-form .form-select.success { border-color: var(--accent-emerald); background: var(--accent-emerald-dim); }
-			.cta-privacy { font-size: 0.75rem; color: var(--text-muted); margin-top: 0.5rem; }
-			.cta-privacy a { color: var(--accent-cyan); text-decoration: none; }
-			.cta-privacy a:hover { text-decoration: underline; }
-			.toast { position: fixed; bottom: 2rem; right: 2rem; padding: 1rem 1.5rem; background: var(--bg-card); border: 1px solid var(--accent-emerald); border-radius: 12px; display: flex; align-items: center; gap: 0.75rem; color: var(--accent-emerald); font-weight: 500; box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4); transform: translateY(100px); opacity: 0; transition: transform var(--transition-normal), opacity var(--transition-normal); z-index: 10000; }
-			.toast.visible { transform: translateY(0); opacity: 1; }
-
-			.footer { background: var(--bg-deep); border-top: 1px solid var(--border-subtle); padding: 3rem 1.5rem 2rem; }
-			.footer-inner { max-width: var(--container-max); margin: 0 auto; display: flex; flex-direction: column; align-items: center; gap: 1.5rem; text-align: center; }
-			.footer-brand { display: flex; align-items: center; gap: 0.75rem; text-decoration: none; color: var(--text-primary); }
-			.footer-logo { width: 32px; height: 32px; }
-			.footer-wordmark { font-size: 1rem; font-weight: 700; background: linear-gradient(135deg, var(--text-primary) 0%, var(--accent-cyan) 100%); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; }
-			.footer-links { display: flex; flex-wrap: wrap; justify-content: center; gap: 1.5rem; list-style: none; margin: 0; padding: 0; }
-			.footer-links a { color: var(--text-secondary); text-decoration: none; font-size: 0.875rem; transition: color var(--transition-fast); }
-			.footer-links a:hover { color: var(--accent-cyan); }
-			.footer-copyright { font-size: 0.8125rem; color: var(--text-muted); }
-
-			@media (max-width: 767px) { .hero { padding-top: 100px; } .section { padding: 3.5rem 1rem; } .preview-metrics { grid-template-columns: 1fr; gap: 0.75rem; } .metric { display: flex; align-items: center; justify-content: space-between; text-align: left; padding: 0.75rem 1rem; background: var(--bg-deep); border-radius: 10px; border: 1px solid var(--border-subtle); } .metric-value { font-size: 1.5rem; } .metric-label { margin: 0; } .topology-connector { display: none; } .topology-row { justify-content: space-between; } .baseline-control { flex-wrap: wrap; } .roadmap-phase { padding-left: 3rem; } .roadmap-marker { left: 1.5rem; transform: none; } }
+			@media (max-width: 640px) {
+				.hero {
+					padding: 5rem 1rem 3rem;
+				}
+				.hero-line {
+					font-size: clamp(1.125rem, 5vw, 1.5rem);
+				}
+			}
 		</style>
 	</head>
 	<body>
 		<a href="#main-content" class="skip-link">Skip to main content</a>
 
-		<nav class="nav" role="navigation" aria-label="Main navigation">
-			<div class="nav-inner">
-				<a href="/" class="nav-brand" aria-label="RosterGrid Home">
-					<svg class="nav-logo" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-						<rect width="36" height="36" rx="8" fill="url(#gridGrad)"/>
-						<path d="M9 18H27M18 9V27" stroke="#090D16" stroke-width="2.5" stroke-linecap="round"/>
-						<defs>
-							<linearGradient id="gridGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
-								<stop offset="0%" stop-color="#38BDF8"/>
-								<stop offset="100%" stop-color="#10B981"/>
-							</linearGradient>
-						</defs>
-					</svg>
-					<span class="nav-wordmark">RosterGrid</span>
-					<span class="nav-tagline">Precision Headcount</span>
-				</a>
-				<ul class="nav-links">
-					<li><a href="#how-it-works">How It Works</a></li>
-					<li><a href="#sandbox">Live Sandbox</a></li>
-					<li><a href="#roadmap">Enterprise Vision</a></li>
-				</ul>
-				<div class="nav-cta">
-					<a href="#sandbox" class="btn btn-primary">Try Live Roster</a>
-				</div>
-				<button class="mobile-menu-btn" aria-label="Toggle menu" aria-expanded="false" aria-controls="mobile-menu">
-					<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-						<line x1="3" y1="6" x2="21" y2="6"></line>
-						<line x1="3" y1="12" x2="21" y2="12"></line>
-						<line x1="3" y1="18" x2="21" y2="18"></line>
-					</svg>
-				</button>
-			</div>
-		</nav>
+		<Header />
 
 		<header class="hero" role="banner">
-			<div class="hero-inner">
-				<span class="hero-badge">ON-SITE WORKFORCE ACCOUNTABILITY &amp; TOPOLOGY</span>
-				<h1 class="hero-headline">Account for Every Person in Seconds.<br><span class="highlight">Map Every Organization at Scale.</span></h1>
-				<p class="hero-subheadline">RosterGrid replaces tedious daily roll calls with exception-based baseline tracking — built for residential crews, construction sites, dormitories, and field operations. Declare changes as they happen, instantly recalculate live strength, and scale seamlessly into a real-time visual map of your entire workforce topology.</p>
-				<div class="hero-ctas">
-					<a href="#sandbox" class="btn btn-primary btn-lg">Test Live Headcount Sandbox</a>
-					<a href="#roadmap" class="btn btn-secondary btn-lg">Explore the Roadmap</a>
-				</div>
-				<div class="hero-visual">
-					<div class="preview-card" role="img" aria-label="RosterGrid executive summary preview showing baseline strength 48, active on-site 45, declared changes 3, with topology visualization">
-						<div class="preview-header">
-							<span class="preview-title">Executive Summary — Sector B</span>
-							<span class="preview-status">Live</span>
-						</div>
-						<div class="preview-metrics">
-							<div class="metric accent-cyan"><div class="metric-value" id="hero-baseline">48</div><div class="metric-label">Baseline Strength</div></div>
-							<div class="metric accent-emerald"><div class="metric-value" id="hero-present">45</div><div class="metric-label">Active On-Site</div></div>
-							<div class="metric accent-amber"><div class="metric-value" id="hero-exceptions">3</div><div class="metric-label">Declared Changes</div></div>
-						</div>
-						<div class="preview-topology">
-							<div class="topology-row"><div class="topology-node cyan">HQ</div><div class="topology-connector"></div><span class="topology-label">Command</span></div>
-							<div class="topology-row"><div class="topology-node emerald">A</div><div class="topology-connector"></div><span class="topology-label">Alpha Squad</span></div>
-							<div class="topology-row"><div class="topology-node emerald">B</div><div class="topology-connector"></div><span class="topology-label">Bravo Squad</span></div>
-							<div class="topology-row"><div class="topology-node amber">C</div><div class="topology-connector"></div><span class="topology-label">Charlie Squad</span></div>
-						</div>
-					</div>
-				</div>
+			<p class="hero-greeting">Dear managers,</p>
+			<div class="hero-lines">
+				<p class="hero-line">Know who is where.</p>
+				<p class="hero-line">Declare changes, not check-ins.</p>
+				<p class="hero-line">See your whole organisation as one map.</p>
 			</div>
+			<a class="hero-cta" data-smooth-scroll href="#map">Map your organisation now!</a>
 		</header>
 
 		<main id="main-content">
-			<section id="how-it-works" class="section features" aria-labelledby="features-title">
-				<div class="section-inner">
-					<div class="section-header">
-						<span class="section-badge">Core Philosophy</span>
-						<h2 class="section-title" id="features-title">Why Exception-Based Tracking Works</h2>
-						<p class="section-description">Stop counting people who haven’t moved. Start declaring the ones who have.</p>
-					</div>
-					<div class="features-grid">
-						<article class="feature-card" style="--card-accent: var(--accent-cyan); --card-accent-dim: var(--accent-cyan-dim);">
-							<div class="feature-icon">
-								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-									<rect x="3" y="3" width="18" height="18" rx="2"/>
-									<path d="M9 3v18M15 3v18M3 9h18M3 15h18"/>
-								</svg>
-							</div>
-							<h3 class="feature-title">Constant Baseline, Zero Friction</h3>
-							<p class="feature-description">Maintain a locked roster count for residential or fixed teams — no repetitive daily check-ins when nothing has changed. Your baseline is your truth until you declare otherwise.</p>
-						</article>
-						<article class="feature-card" style="--card-accent: var(--accent-emerald); --card-accent-dim: var(--accent-emerald-dim);">
-							<div class="feature-icon">
-								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-									<path d="M20 6L9 17l-5-5"/>
-									<circle cx="12" cy="12" r="10"/>
-								</svg>
-							</div>
-							<h3 class="feature-title">Leader-Declared Status Changes</h3>
-							<p class="feature-description">Declare transfers, medical leave, off-site tasks, or new arrivals in two taps with full audit clarity. Every change is timestamped, attributed, and instantly reflected in live strength.</p>
-						</article>
-						<article class="feature-card" style="--card-accent: var(--accent-amber); --card-accent-dim: var(--accent-amber-dim);">
-							<div class="feature-icon">
-								<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-									<circle cx="12" cy="12" r="3"/>
-									<path d="M12 2v4M12 18v4M2 12h4M18 12h4M4.93 4.93l2.83 2.83M16.24 16.24l2.83 2.83M2 12h4M18 12h4"/>
-								</svg>
-							</div>
-							<h3 class="feature-title">Live Organizational Topology</h3>
-							<p class="feature-description">Automatically roll up individual unit counts into department trees and full enterprise personnel maps. Zoom from a 30-person crew to a 50,000-person organization in real time.</p>
-						</article>
-					</div>
-				</div>
-			</section>
-
-			<section id="sandbox" class="section sandbox" aria-labelledby="sandbox-title">
-				<div class="section-inner">
-					<div class="section-header">
-						<span class="section-badge">Interactive Demo</span>
-						<h2 class="section-title" id="sandbox-title">Live RosterGrid Sandbox</h2>
-						<p class="section-description">Experience how RosterGrid works — adjust the baseline, toggle personnel statuses, and declare changes in real time.</p>
-					</div>
-					<div class="sandbox-container">
-						<div class="sandbox-panel">
-							<div class="sandbox-header">
-								<div>
-									<h3 class="sandbox-title">Sector B — Structural Crew</h3>
-									<p class="sandbox-subtitle">Exception-based headcount simulator</p>
-								</div>
-							</div>
-							<div class="sandbox-content">
-								<div class="sandbox-stats" role="region" aria-label="Live headcount statistics" aria-live="polite">
-									<div class="stat-box baseline"><div class="stat-value" id="stat-baseline">25</div><div class="stat-label">Baseline Strength</div></div>
-									<div class="stat-box present"><div class="stat-value" id="stat-present">25</div><div class="stat-label">Present On-Site</div></div>
-									<div class="stat-box exceptions"><div class="stat-value" id="stat-exceptions">0</div><div class="stat-label">Declared Exceptions</div></div>
-								</div>
-
-								<div class="baseline-control">
-									<label for="baseline-input">Baseline Headcount</label>
-									<div class="baseline-input-group">
-										<button type="button" class="baseline-btn" id="baseline-decrement" aria-label="Decrease baseline" data-action="decrement">−</button>
-										<span class="baseline-value" id="baseline-value">25</span>
-										<button type="button" class="baseline-btn" id="baseline-increment" aria-label="Increase baseline" data-action="increment">+</button>
-									</div>
-								</div>
-
-								<div class="personnel-list" role="list" aria-label="Crew personnel"></div>
-
-								<div class="declare-change-form">
-									<h4>Declare New Change</h4>
-									<div class="form-row">
-										<input type="text" class="form-input" id="new-person-name" placeholder="Person name" aria-label="Person name" autocomplete="off">
-										<select class="form-select" id="new-person-status" aria-label="Status">
-											<option value="on-site">On-Site</option>
-											<option value="off-site">Off-Site Task</option>
-											<option value="medical">Medical / Leave</option>
-											<option value="transferred">Transferred</option>
-										</select>
-										<button type="button" class="btn btn-primary" id="declare-change-btn">Declare</button>
-									</div>
-								</div>
-							</div>
-						</div>
-
-						<div class="sandbox-panel org-visual">
-							<div class="org-header">
-								<h3 class="org-title">Live Organizational Status</h3>
-								<p class="org-subtitle">Real-time topology of Sector B</p>
-							</div>
-							<div class="org-canvas">
-								<div class="org-tree" role="img" aria-label="Organizational tree showing Sector B command structure with squad nodes">
-									<div class="org-level">
-										<div class="org-node cyan"><div class="org-node-circle">HQ</div><span class="org-node-label">Command</span><span class="org-node-count" id="org-hq-count">3/3</span></div>
-									</div>
-									<div class="org-level">
-										<div class="org-node emerald"><div class="org-node-circle">A</div><span class="org-node-label">Alpha Squad</span><span class="org-node-count" id="org-a-count">8/8</span></div>
-										<div class="org-node emerald"><div class="org-node-circle">B</div><span class="org-node-label">Bravo Squad</span><span class="org-node-count" id="org-b-count">7/8</span></div>
-										<div class="org-node amber"><div class="org-node-circle">C</div><span class="org-node-label">Charlie Squad</span><span class="org-node-count" id="org-c-count">7/8</span></div>
-									</div>
-								</div>
-							</div>
-						</div>
-					</div>
-				</div>
-			</section>
-
-			<section id="roadmap" class="section roadmap" aria-labelledby="roadmap-title">
-				<div class="section-inner">
-					<div class="section-header">
-						<span class="section-badge">Scaling Vision</span>
-						<h2 class="section-title" id="roadmap-title">From One Crew to Every Organization</h2>
-						<p class="section-description">RosterGrid evolves from single-unit accountability into a universal personnel mapping platform.</p>
-					</div>
-					<div class="roadmap-timeline">
-						<article class="roadmap-phase">
-							<span class="roadmap-marker">1</span>
-							<div class="roadmap-card">
-								<h3 class="roadmap-phase-title"><span class="phase-number">Phase 1</span>Single Unit &amp; Residential Crews</h3>
-								<p class="roadmap-phase-description">Instant daily strength verification and exception logging for field teams and site leaders. Replace paper roll calls with a digital baseline that only requires action when something changes.</p>
-								<div class="roadmap-highlights">
-									<span class="roadmap-highlight">Baseline roster management with persistent identity</span>
-									<span class="roadmap-highlight">Four-status exception model (On-Site, Off-Site, Medical, Transferred)</span>
-									<span class="roadmap-highlight">Audit trail with timestamps and leader attribution</span>
-									<span class="roadmap-highlight">Offline-first PWA for remote site connectivity</span>
-								</div>
-							</div>
-						</article>
-						<article class="roadmap-phase">
-							<span class="roadmap-marker">2</span>
-							<div class="roadmap-card">
-								<h3 class="roadmap-phase-title"><span class="phase-number">Phase 2</span>Multi-Site &amp; Department Roll-Ups</h3>
-								<p class="roadmap-phase-description">Connect multiple supervisors so upper management sees live headcount across every site simultaneously. Aggregate exceptions into departmental dashboards with drill-down capability.</p>
-								<div class="roadmap-highlights">
-									<span class="roadmap-highlight">Real-time cross-site aggregation dashboard</span>
-									<span class="roadmap-highlight">Role-based access: Crew Lead → Site Manager → Operations Director</span>
-									<span class="roadmap-highlight">Automated shift handover summaries and exception carry-forward</span>
-									<span class="roadmap-highlight">Integration APIs for HRIS, scheduling, and safety systems</span>
-								</div>
-							</div>
-						</article>
-						<article class="roadmap-phase">
-							<span class="roadmap-marker">3</span>
-							<div class="roadmap-card">
-								<h3 class="roadmap-phase-title"><span class="phase-number">Phase 3</span>Universal Organizational Mapping</h3>
-								<p class="roadmap-phase-description">Interactive, zoomable personnel maps charting reporting lines, live presence, and structure for massive organizations. From a 30-person crew to a 50,000-person enterprise — one coherent topology.</p>
-								<div class="roadmap-highlights">
-									<span class="roadmap-highlight">Force-directed graph visualization of reporting relationships</span>
-									<span class="roadmap-highlight">Live presence overlays with geospatial site mapping</span>
-									<span class="roadmap-highlight">Scenario planning: reorganizations, surge staffing, evacuations</span>
-									<span class="roadmap-highlight">Enterprise SSO, audit compliance, and data residency controls</span>
-								</div>
-							</div>
-						</article>
-					</div>
-				</div>
-			</section>
-
-			<section class="section cta-section" aria-labelledby="cta-title">
-				<div class="section-inner">
-					<div class="cta-card" role="region" aria-label="Early access registration">
-						<span class="cta-badge">Early Access Program</span>
-						<h2 class="cta-title" id="cta-title">Join the Founding Cohort</h2>
-						<p class="cta-description">We’re onboarding a select group of site leaders and operations managers. Get priority access, direct input on the roadmap, and lifetime founding-member pricing.</p>
-						<form class="cta-form" id="early-access-form" novalidate>
-							<input type="email" class="form-input" id="email-input" placeholder="your@organization.com" aria-label="Email address" required autocomplete="email">
-							<select class="form-select" id="org-size" aria-label="Organization size" required>
-								<option value="">Organization size</option>
-								<option value="1-50">1–50 people (Single crew/site)</option>
-								<option value="51-200">51–200 people (Multi-site)</option>
-								<option value="201-1000">201–1,000 people (Department)</option>
-								<option value="1000-5000">1,001–5,000 people (Division)</option>
-								<option value="5000+">5,000+ people (Enterprise)</option>
-							</select>
-							<button type="submit" class="btn btn-primary" id="submit-btn">Request Access</button>
-						</form>
-						<p class="cta-privacy">By submitting, you agree to our <a href="#">Privacy Policy</a> and consent to receive updates from RosterGrid. No spam, ever.</p>
-					</div>
-					<div class="toast" id="toast" role="status" aria-live="polite" aria-hidden="true">
-						<svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-							<path d="M20 6L9 17l-5-5"/>
-							<circle cx="12" cy="12" r="10"/>
-						</svg>
-						<span id="toast-message">Thanks! You’re on the list.</span>
-					</div>
-				</div>
+			<section id="map" aria-labelledby="map-title">
+				<h2 id="map-title" class="sr-only">Organisation Mapper</h2>
+				<OrgMapper />
 			</section>
 		</main>
 
-		<footer class="footer" role="contentinfo">
-			<div class="footer-inner">
-				<a href="/" class="footer-brand" aria-label="RosterGrid Home">
-					<svg class="footer-logo" viewBox="0 0 36 36" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true">
-						<rect width="36" height="36" rx="8" fill="url(#footerGridGrad)"/>
-						<path d="M9 18H27M18 9V27" stroke="#090D16" stroke-width="2.5" stroke-linecap="round"/>
-						<defs>
-							<linearGradient id="footerGridGrad" x1="0" y1="0" x2="36" y2="36" gradientUnits="userSpaceOnUse">
-								<stop offset="0%" stop-color="#38BDF8"/>
-								<stop offset="100%" stop-color="#10B981"/>
-							</linearGradient>
-						</defs>
-					</svg>
-					<span class="footer-wordmark">RosterGrid</span>
-				</a>
-				<nav aria-label="Footer navigation">
-					<ul class="footer-links">
-						<li><a href="/blog">Blog</a></li>
-						<li><a href="/about">About</a></li>
-						<li><a href="#">Privacy</a></li>
-						<li><a href="#">Terms</a></li>
-					</ul>
-				</nav>
-				<p class="footer-copyright">&copy; 2025 RosterGrid. Precision Headcount Today. Total Personnel Mapping Tomorrow.</p>
-			</div>
-		</footer>
-
-		<script is:inline>
-			const nav = document.querySelector('.nav');
-			window.addEventListener('scroll', () => {
-				if (window.scrollY > 20) nav.classList.add('scrolled');
-				else nav.classList.remove('scrolled');
-			}, { passive: true });
-
-			document.querySelectorAll('a[href^="#"]').forEach(anchor => {
-				anchor.addEventListener('click', function(e) {
-					const targetId = this.getAttribute('href');
-					if (targetId === '#') return;
-					const target = document.querySelector(targetId);
-					if (target) {
-						e.preventDefault();
-						const navHeight = nav.offsetHeight;
-						const targetPosition = target.getBoundingClientRect().top + window.scrollY - navHeight;
-						window.scrollTo({ top: targetPosition, behavior: 'smooth' });
-					}
-				});
-			});
-
-			const sandboxState = {
-				baseline: 25,
-				personnel: [
-					{ id: 1, name: 'Marcus Chen', role: 'Squad Lead', squad: 'HQ', status: 'on-site', avatar: 'MC' },
-					{ id: 2, name: 'Sarah Okafor', role: 'Comms Officer', squad: 'HQ', status: 'on-site', avatar: 'SO' },
-					{ id: 3, name: 'James Whitaker', role: 'Safety Lead', squad: 'HQ', status: 'on-site', avatar: 'JW' },
-					{ id: 4, name: 'Aisha Rahman', role: 'Squad Lead', squad: 'A', status: 'on-site', avatar: 'AR' },
-					{ id: 5, name: 'Diego Santos', role: 'Structural Tech', squad: 'A', status: 'on-site', avatar: 'DS' },
-					{ id: 6, name: 'Priya Nair', role: 'Crane Operator', squad: 'A', status: 'on-site', avatar: 'PN' },
-					{ id: 7, name: 'Tommy Eriksson', role: 'Rigger', squad: 'A', status: 'on-site', avatar: 'TE' },
-					{ id: 8, name: 'Leila Costa', role: 'Welder', squad: 'A', status: 'on-site', avatar: 'LC' },
-					{ id: 9, name: 'Kenji Tanaka', role: 'Concrete Lead', squad: 'A', status: 'on-site', avatar: 'KT' },
-					{ id: 10, name: 'Fatima Al-Zahra', role: 'Surveyor', squad: 'A', status: 'on-site', avatar: 'FA' },
-					{ id: 11, name: 'Roberto Silva', role: 'Squad Lead', squad: 'B', status: 'on-site', avatar: 'RS' },
-					{ id: 12, name: 'Emma Lundqvist', role: 'Excavator Op', squad: 'B', status: 'on-site', avatar: 'EL' },
-					{ id: 13, name: 'Ahmed Hassan', role: 'Formwork', squad: 'B', status: 'on-site', avatar: 'AH' },
-					{ id: 14, name: 'Nina Kowalski', role: 'Steel Fixer', squad: 'B', status: 'off-site', avatar: 'NK' },
-					{ id: 15, name: 'Carlos Mendez', role: 'Laborer', squad: 'B', status: 'on-site', avatar: 'CM' },
-					{ id: 16, name: 'Sofia Andersson', role: 'Laborer', squad: 'B', status: 'on-site', avatar: 'SA' },
-					{ id: 17, name: 'Yusuf Demir', role: 'Squad Lead', squad: 'C', status: 'on-site', avatar: 'YD' },
-					{ id: 18, name: 'Chloe Martin', role: 'Electrician', squad: 'C', status: 'on-site', avatar: 'CM2' },
-					{ id: 19, name: 'Rajesh Kumar', role: 'Plumber', squad: 'C', status: 'medical', avatar: 'RK' },
-					{ id: 20, name: 'Mei Lin', role: 'HVAC Tech', squad: 'C', status: 'on-site', avatar: 'ML' },
-					{ id: 21, name: 'Omar Hassan', role: 'Laborer', squad: 'C', status: 'transferred', avatar: 'OH' },
-					{ id: 22, name: 'Zara Petrov', role: 'Laborer', squad: 'C', status: 'on-site', avatar: 'ZP' },
-					{ id: 23, name: 'Luke Bradley', role: 'Apprentice', squad: 'C', status: 'on-site', avatar: 'LB' },
-					{ id: 24, name: 'Hannah Park', role: 'Apprentice', squad: 'C', status: 'on-site', avatar: 'HP' },
-					{ id: 25, name: 'New Recruit', role: 'Apprentice', squad: 'C', status: 'on-site', avatar: 'NR' },
-				],
-				statusOrder: ['on-site', 'off-site', 'medical', 'transferred'],
-				statusLabels: { 'on-site': 'On-Site', 'off-site': 'Off-Site Task', 'medical': 'Medical / Leave', 'transferred': 'Transferred' },
-				squadColors: { 'HQ': 'cyan', 'A': 'emerald', 'B': 'emerald', 'C': 'amber' }
-			};
-
-			const statBaseline = document.getElementById('stat-baseline');
-			const statPresent = document.getElementById('stat-present');
-			const statExceptions = document.getElementById('stat-exceptions');
-			const heroBaseline = document.getElementById('hero-baseline');
-			const heroPresent = document.getElementById('hero-present');
-			const heroExceptions = document.getElementById('hero-exceptions');
-			const baselineValue = document.getElementById('baseline-value');
-			const baselineDecrement = document.getElementById('baseline-decrement');
-			const baselineIncrement = document.getElementById('baseline-increment');
-			const personnelList = document.querySelector('.personnel-list');
-			const declareChangeBtn = document.getElementById('declare-change-btn');
-			const newPersonName = document.getElementById('new-person-name');
-			const newPersonStatus = document.getElementById('new-person-status');
-			const orgHQCount = document.getElementById('org-hq-count');
-			const orgACount = document.getElementById('org-a-count');
-			const orgBCount = document.getElementById('org-b-count');
-			const orgCCount = document.getElementById('org-c-count');
-			const earlyAccessForm = document.getElementById('early-access-form');
-			const emailInput = document.getElementById('email-input');
-			const orgSize = document.getElementById('org-size');
-			const submitBtn = document.getElementById('submit-btn');
-			const toast = document.getElementById('toast');
-			const toastMessage = document.getElementById('toast-message');
-
-			let activeStatusSelector = null;
-			let activePersonnelCard = null;
-
-			function getAvatarColor(name) {
-				let hash = 0;
-				for (let i = 0; i < name.length; i++) hash = name.charCodeAt(i) + ((hash << 5) - hash);
-				const hues = [199, 174, 45, 346, 291, 262];
-				return `hsl(${hues[hash % hues.length]}, 70%, 45%)`;
-			}
-
-			function createStatusSelector(personnel, card) {
-				const selector = document.createElement('div');
-				selector.className = 'status-selector';
-				selector.setAttribute('role', 'menu');
-				selector.setAttribute('aria-label', 'Select status');
-
-				sandboxState.statusOrder.forEach(status => {
-					const option = document.createElement('button');
-					type = 'button';
-					option.className = `status-option ${status}`;
-					option.setAttribute('role', 'menuitem');
-					option.setAttribute('data-status', status);
-					option.innerHTML = `<span class="status-dot" aria-hidden="true"></span><span>${sandboxState.statusLabels[status]}</span>`;
-					option.addEventListener('click', () => { updatePersonnelStatus(personnel, status); hideStatusSelector(); });
-					selector.appendChild(option);
-				});
-
-				document.body.appendChild(selector);
-				return selector;
-			}
-
-			function showStatusSelector(personnel, card) {
-				hideStatusSelector();
-				activePersonnelCard = card;
-				activeStatusSelector = createStatusSelector(personnel, card);
-
-				const rect = card.getBoundingClientRect();
-				activeStatusSelector.style.top = `${rect.bottom + window.scrollY + 4}px`;
-				activeStatusSelector.style.left = `${rect.left + window.scrollX}px`;
-
-				requestAnimationFrame(() => activeStatusSelector.classList.add('visible'));
-				setTimeout(() => document.addEventListener('click', closeSelectorOnOutsideClick, { once: true }), 0);
-			}
-
-			function hideStatusSelector() {
-				if (activeStatusSelector) { activeStatusSelector.remove(); activeStatusSelector = null; activePersonnelCard = null; }
-			}
-
-			function closeSelectorOnOutsideClick(e) {
-				if (activeStatusSelector && !activeStatusSelector.contains(e.target) && e.target !== activePersonnelCard) hideStatusSelector();
-			}
-
-			function renderPersonnel() {
-				personnelList.innerHTML = '';
-				sandboxState.personnel.forEach(personnel => {
-					const card = document.createElement('article');
-					card.className = 'personnel-card';
-					card.dataset.status = personnel.status;
-					card.setAttribute('role', 'listitem');
-					card.setAttribute('tabindex', '0');
-					card.setAttribute('aria-label', `${personnel.name}, ${personnel.role}, ${sandboxState.statusLabels[personnel.status]}`);
-
-					card.innerHTML = `
-						<div class="personnel-avatar" style="background: ${getAvatarColor(personnel.name)}" aria-hidden="true">${personnel.avatar}</div>
-						<div class="personnel-info">
-							<div class="personnel-name">${personnel.name}</div>
-							<div class="personnel-role">${personnel.role} • ${personnel.squad}</div>
-						</div>
-						<span class="personnel-status ${personnel.status}" data-status="${personnel.status}">${sandboxState.statusLabels[personnel.status]}</span>
-					`;
-
-					const toggleStatus = (e) => { if (e.target.closest('.personnel-status')) { e.stopPropagation(); showStatusSelector(personnel, card); } };
-					card.addEventListener('click', toggleStatus);
-					card.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); showStatusSelector(personnel, card); } });
-
-					personnelList.appendChild(card);
-				});
-			}
-
-			function updateStats() {
-				const present = sandboxState.personnel.filter(p => p.status === 'on-site').length;
-				const exceptions = sandboxState.personnel.filter(p => p.status !== 'on-site').length;
-
-				statBaseline.textContent = sandboxState.baseline;
-				statPresent.textContent = present;
-				statExceptions.textContent = exceptions;
-
-				if (heroBaseline) heroBaseline.textContent = sandboxState.baseline;
-				if (heroPresent) heroPresent.textContent = present;
-				if (heroExceptions) heroExceptions.textContent = exceptions;
-				baselineValue.textContent = sandboxState.baseline;
-			}
-
-			function updateOrgCounts() {
-				const squads = { HQ: [], A: [], B: [], C: [] };
-				sandboxState.personnel.forEach(p => { if (squads[p.squad]) squads[p.squad].push(p); });
-
-				Object.entries(squads).forEach(([squad, members]) => {
-					const present = members.filter(m => m.status === 'on-site').length;
-					const total = members.length;
-					const el = document.getElementById(`org-${squad.toLowerCase()}-count`);
-					if (el) el.textContent = `${present}/${total}`;
-				});
-			}
-
-			function updatePersonnelStatus(personnel, newStatus) {
-				if (personnel.status === newStatus) return;
-				personnel.status = newStatus;
-				renderPersonnel();
-				updateStats();
-				updateOrgCounts();
-			}
-
-			function adjustBaseline(delta) {
-				const newBaseline = Math.max(1, sandboxState.baseline + delta);
-				const diff = newBaseline - sandboxState.baseline;
-
-				if (diff > 0) {
-					for (let i = 0; i < diff; i++) {
-						const newId = sandboxState.personnel.length > 0 ? Math.max(...sandboxState.personnel.map(p => p.id)) + 1 : 1;
-						const squads = ['A', 'B', 'C'];
-						const squad = squads[Math.floor(Math.random() * squads.length)];
-						sandboxState.personnel.push({ id: newId, name: `Recruit ${newId}`, role: 'Apprentice', squad, status: 'on-site', avatar: `R${newId}` });
-					}
-				} else if (diff < 0) {
-					let removed = 0;
-					for (let i = sandboxState.personnel.length - 1; i >= 0 && removed < Math.abs(diff); i--) {
-						if (sandboxState.personnel[i].squad !== 'HQ') { sandboxState.personnel.splice(i, 1); removed++; }
-					}
-				}
-
-				sandboxState.baseline = newBaseline;
-				renderPersonnel();
-				updateStats();
-				updateOrgCounts();
-			}
-
-			function declareNewChange() {
-				const name = newPersonName.value.trim();
-				const status = newPersonStatus.value;
-				if (!name) return;
-
-				const newId = sandboxState.personnel.length > 0 ? Math.max(...sandboxState.personnel.map(p => p.id)) + 1 : 1;
-				const squads = ['A', 'B', 'C'];
-				const squad = squads[Math.floor(Math.random() * squads.length)];
-
-				sandboxState.personnel.push({ id: newId, name, role: 'Team Member', squad, status, avatar: name.split(' ').map(n => n[0]).join('').toUpperCase().slice(0, 2) });
-
-				if (status !== 'on-site') sandboxState.baseline++;
-
-				newPersonName.value = '';
-				newPersonStatus.value = 'on-site';
-
-				renderPersonnel();
-				updateStats();
-				updateOrgCounts();
-			}
-
-			baselineDecrement.addEventListener('click', () => adjustBaseline(-1));
-			baselineIncrement.addEventListener('click', () => adjustBaseline(1));
-			declareChangeBtn.addEventListener('click', declareNewChange);
-
-			newPersonName.addEventListener('keydown', (e) => { if (e.key === 'Enter') declareNewChange(); });
-
-			function showToast(message) {
-				toastMessage.textContent = message;
-				toast.classList.add('visible');
-				toast.setAttribute('aria-hidden', 'false');
-				setTimeout(() => { toast.classList.remove('visible'); toast.setAttribute('aria-hidden', 'true'); }, 4000);
-			}
-
-			earlyAccessForm.addEventListener('submit', async (e) => {
-				e.preventDefault();
-				const email = emailInput.value.trim();
-				const size = orgSize.value;
-				if (!email || !size) return;
-
-				if (!/^[^\s@]+@[^\s@]+\.[^\s@]+$/.test(email)) { showToast('Please enter a valid email address'); return; }
-
-				submitBtn.disabled = true;
-				submitBtn.textContent = 'Registering...';
-
-				await new Promise(resolve => setTimeout(resolve, 1000));
-
-				emailInput.value = '';
-				orgSize.value = '';
-				emailInput.classList.add('success');
-				orgSize.classList.add('success');
-
-				showToast('Welcome aboard! We\'ll be in touch soon.');
-
-				submitBtn.disabled = false;
-				submitBtn.textContent = 'Request Access';
-
-				setTimeout(() => { emailInput.classList.remove('success'); orgSize.classList.remove('success'); }, 3000);
-			});
-
-			renderPersonnel();
-			updateStats();
-			updateOrgCounts();
-		</script>
+		<Footer />
 	</body>
 </html>
