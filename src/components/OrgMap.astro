@@ -65,31 +65,31 @@
 
     <!-- Org Chart Visualization (hidden until generated) -->
     <div id="org-chart-container" class="reveal delay-2 animate-slide-up" style="max-width: 1200px; margin: 0 auto; display: none;">
-      <!-- Summary Stats - Three boxes now -->
-      <div style="display: flex; gap: var(--space-3); justify-content: center; flex-wrap: wrap; margin-bottom: var(--space-6);">
+      <!-- Summary Stats - Ultra compact boxes -->
+      <div style="display: flex; gap: var(--space-1); justify-content: center; flex-wrap: wrap; margin-bottom: var(--space-3);">
         <!-- Total Strength -->
-        <div class="card" style="padding: var(--space-3) var(--space-5); min-width: 140px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
-          <p style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-text);" id="total-strength">0</p>
-          <p style="font-size: var(--text-xs); color: var(--color-text-muted); margin-top: var(--space-1);">Total Strength</p>
-          <p style="font-size: var(--text-xs); color: var(--color-text-muted);">(incl. you + all groups)</p>
+        <div class="card" style="padding: var(--space-1) var(--space-2); text-align: center; background: var(--color-bg); border-color: var(--color-border);">
+          <p style="font-size: var(--text-lg); font-weight: 700; color: var(--color-text); line-height: 1.2;" id="total-strength">0</p>
+          <p style="font-size: 10px; color: var(--color-text-muted); margin-top: 2px; line-height: 1.2;">Total Strength</p>
+          <p style="font-size: 9px; color: var(--color-text-muted); line-height: 1.1;">(incl. you + all groups)</p>
         </div>
         <!-- Present Strength -->
-        <div class="card" style="padding: var(--space-3) var(--space-5); min-width: 140px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
-          <p style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-accent);" id="present-strength">0</p>
-          <p style="font-size: var(--text-xs); color: var(--color-text-muted); margin-top: var(--space-1);">Present Strength</p>
-          <p style="font-size: var(--text-xs); color: var(--color-text-muted);">(fit for work)</p>
+        <div class="card" style="padding: var(--space-1) var(--space-2); text-align: center; background: var(--color-bg); border-color: var(--color-border);">
+          <p style="font-size: var(--text-lg); font-weight: 700; color: var(--color-accent); line-height: 1.2;" id="present-strength">0</p>
+          <p style="font-size: 10px; color: var(--color-text-muted); margin-top: 2px; line-height: 1.2;">Present Strength</p>
+          <p style="font-size: 9px; color: var(--color-text-muted); line-height: 1.1;">(fit for work)</p>
         </div>
         <!-- Absent Strength -->
-        <div class="card" style="padding: var(--space-3) var(--space-5); min-width: 140px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
-          <p style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-error);" id="absent-strength">0</p>
-          <p style="font-size: var(--text-xs); color: var(--color-text-muted); margin-top: var(--space-1);">Absent</p>
-          <p style="font-size: var(--text-xs); color: var(--color-text-muted);">(MC, leave, appt, etc.)</p>
+        <div class="card" style="padding: var(--space-1) var(--space-2); text-align: center; background: var(--color-bg); border-color: var(--color-border);">
+          <p style="font-size: var(--text-lg); font-weight: 700; color: var(--color-error); line-height: 1.2;" id="absent-strength">0</p>
+          <p style="font-size: 10px; color: var(--color-text-muted); margin-top: 2px; line-height: 1.2;">Absent</p>
+          <p style="font-size: 9px; color: var(--color-text-muted); line-height: 1.1;">(MC, leave, appt, etc.)</p>
         </div>
       </div>
 
-      <!-- Org Chart SVG -->
-      <div class="card" style="position: relative; overflow: hidden; background: var(--color-bg); border-color: var(--color-border);">
-        <svg id="org-chart" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Organisational chart with headcount numbers" style="width: 100%; height: auto; display: block;" preserveAspectRatio="xMidYMid meet">
+      <!-- Org Chart SVG - fill container -->
+      <div class="card" style="position: relative; overflow: hidden; background: var(--color-bg); border-color: var(--color-border); min-height: 600px; width: 100%;">
+        <svg id="org-chart" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Organisational chart with headcount numbers" style="width: 100%; height: 100%; min-height: 600px; display: block;" preserveAspectRatio="xMidYMid meet">
           <!-- Definitions -->
           <defs>
             <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
@@ -459,8 +459,10 @@
     nodesGroup.innerHTML = '';
     legendContainer.innerHTML = '';
     
-    // Chart dimensions
-    const svgWidth = 1200;
+    // Chart dimensions - responsive to container
+    const container = document.getElementById('org-chart-container');
+    const containerWidth = container ? container.offsetWidth : 1200;
+    const svgWidth = Math.max(containerWidth, 800); // minimum 800px
     const layerHeight = 140; // vertical spacing between layers
     const nodeMinWidth = 140; // minimum node width
     const nodeHeight = 60;
@@ -1075,6 +1077,14 @@
       if (input) config.groupsPerLayer[i] = parseInt(input.value) || 1;
     }
     
+    // Calculate total groups and resize individualsPerGroup array
+    const totalGroups = config.groupsPerLayer.reduce((sum, g) => sum + g, 0);
+    if (config.individualsPerGroup.length < totalGroups) {
+      config.individualsPerGroup = [...config.individualsPerGroup, ...Array(totalGroups - config.individualsPerGroup.length).fill(5)];
+    } else if (config.individualsPerGroup.length > totalGroups) {
+      config.individualsPerGroup = config.individualsPerGroup.slice(0, totalGroups);
+    }
+    
     let groupIndex = 0;
     for (let layerIdx = 0; layerIdx < config.numLayers; layerIdx++) {
       const numGroups = config.groupsPerLayer[layerIdx];
@@ -1115,6 +1125,17 @@
   numLayersInput.addEventListener('change', updateGroupsPerLayerInputs);
   updateGroupsPerLayerInputs();
 })();
+  // Make chart responsive to container resize
+  let resizeTimeout;
+  const resizeObserver = new ResizeObserver(() => {
+    if (chartContainer.style.display !== 'none') {
+      clearTimeout(resizeTimeout);
+      resizeTimeout = setTimeout(() => {
+        generateOrgChart();
+      }, 150);
+    }
+  });
+  resizeObserver.observe(chartContainer);
 </script>
 
 <style>
