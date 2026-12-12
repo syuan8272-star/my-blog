@@ -7,18 +7,81 @@
       <p style="font-size: var(--text-sm); font-weight: 500; color: var(--color-text-muted); text-transform: uppercase; letter-spacing: 0.1em; margin-bottom: var(--space-4);">Free Organisational Mapping Tool</p>
       <h1 style="font-size: var(--text-5xl); line-height: 1.05; margin-bottom: var(--space-6);">
         Map your organisation.<br />
-        <span style="color: var(--color-text-muted);">Visualise headcount & structure.</span>
+        <span style="color: var(--color-text-muted);">Visualise headcount &amp; structure.</span>
       </h1>
       <p style="font-size: var(--text-lg); color: var(--color-text-muted); margin-bottom: var(--space-8); max-width: 48ch; margin-left: auto; margin-right: auto;">
         Create interactive org charts with live headcount numbers. No sign-up, no credit card, completely free.
       </p>
     </div>
 
-    <!-- Main Tool: Interactive Org Chart -->
-    <div class="reveal delay-1 animate-slide-up" style="position: relative; max-width: 900px; margin: 0 auto;">
-      <div class="card" style="position: relative; overflow: hidden; background: var(--color-bg); border-color: var(--color-border); aspect-ratio: 16/9; min-height: 500px;">
-        <!-- Org Chart Visualization -->
-        <svg id="org-chart" viewBox="0 0 800 450" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Organisational chart with headcount numbers" style="width: 100%; height: 100%;" preserveAspectRatio="xMidYMid meet">
+    <!-- Customise Your Organisation Form -->
+    <div class="reveal delay-1 animate-slide-up" style="max-width: 700px; margin: 0 auto var(--space-16);">
+      <div class="card" style="padding: var(--space-8); background: var(--color-bg); border-color: var(--color-border);">
+        <h2 style="text-align: center; margin-bottom: var(--space-6); font-size: var(--text-2xl);">Customise Your Organisation</h2>
+        <p style="text-align: center; color: var(--color-text-muted); margin-bottom: var(--space-8);">
+          Define your leadership structure and we'll generate the org chart with live headcount numbers.
+        </p>
+        
+        <form id="org-customise-form">
+          <!-- Leadership Layers -->
+          <div style="margin-bottom: var(--space-6);">
+            <label for="num-layers" style="display: block; font-weight: 600; margin-bottom: var(--space-2); color: var(--color-text);">
+              1. How many leadership layers are under you?
+            </label>
+            <input 
+              type="number" 
+              id="num-layers" 
+              name="numLayers" 
+              min="1" 
+              max="5" 
+              value="2"
+              style="width: 100%; max-width: 120px; padding: var(--space-3); font-size: var(--text-lg); border: 2px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg-alt); color: var(--color-text);"
+              required
+            />
+            <p style="font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-2);">e.g., 2 = VP layer + Director layer</p>
+          </div>
+
+          <!-- Groups per Layer (dynamic) -->
+          <div id="groups-per-layer-container" style="margin-bottom: var(--space-6);">
+            <!-- Groups per layer inputs will be generated here -->
+          </div>
+
+          <!-- Individuals per Group (dynamic) -->
+          <div id="individuals-per-group-container" style="margin-bottom: var(--space-6);">
+            <!-- Individuals per group inputs will be generated here -->
+          </div>
+
+          <div style="text-align: center;">
+            <button 
+              type="submit"
+              style="padding: var(--space-4) var(--space-8); font-size: var(--text-lg); font-weight: 600; background: var(--color-accent); color: var(--color-bg); border: none; border-radius: var(--radius-md); cursor: pointer; transition: background var(--transition-fast);"
+            >
+              Generate Org Chart
+            </button>
+          </div>
+        </form>
+      </div>
+    </div>
+
+    <!-- Org Chart Visualization (hidden until generated) -->
+    <div id="org-chart-container" class="reveal delay-2 animate-slide-up" style="max-width: 1200px; margin: 0 auto; display: none;">
+      <!-- Summary Stats -->
+      <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap; margin-bottom: var(--space-8);">
+        <div class="card" style="padding: var(--space-4) var(--space-6); min-width: 180px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
+          <p style="font-size: var(--text-3xl); font-weight: 700; color: var(--color-text);" id="total-strength">0</p>
+          <p style="font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-1);">Total Strength</p>
+          <p style="font-size: var(--text-xs); color: var(--color-text-muted);">(all layers under you)</p>
+        </div>
+        <div class="card" style="padding: var(--space-4) var(--space-6); min-width: 180px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
+          <p style="font-size: var(--text-3xl); font-weight: 700; color: var(--color-accent);" id="present-strength">0</p>
+          <p style="font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-1);">Present Strength</p>
+          <p style="font-size: var(--text-xs); color: var(--color-text-muted);">(fit for work, no MC/appointments)</p>
+        </div>
+      </div>
+
+      <!-- Org Chart SVG -->
+      <div class="card" style="position: relative; overflow: hidden; background: var(--color-bg); border-color: var(--color-border);">
+        <svg id="org-chart" fill="none" xmlns="http://www.w3.org/2000/svg" aria-label="Organisational chart with headcount numbers" style="width: 100%; height: auto; display: block;" preserveAspectRatio="xMidYMid meet">
           <!-- Definitions -->
           <defs>
             <marker id="arrowhead" markerWidth="10" markerHeight="7" refX="9" refY="3.5" orient="auto">
@@ -32,282 +95,515 @@
               <stop offset="0%" stop-color="var(--color-accent)" />
               <stop offset="100%" stop-color="var(--color-accent)" />
             </linearGradient>
+            <linearGradient id="layerGradient1" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="var(--color-accent)" />
+              <stop offset="100%" stop-color="var(--color-accent)" />
+              <stop offset="100%" stop-opacity="0.85" />
+            </linearGradient>
+            <linearGradient id="layerGradient2" x1="0%" y1="0%" x2="0%" y2="100%">
+              <stop offset="0%" stop-color="var(--color-accent)" />
+              <stop offset="100%" stop-color="var(--color-accent)" />
+              <stop offset="100%" stop-opacity="0.7" />
+            </linearGradient>
           </defs>
 
-          <!-- Connections -->
-          <g stroke="var(--color-border)" stroke-width="2" fill="none" marker-end="url(#arrowhead)">
-            <line x1="400" y1="80" x2="400" y2="130" />
-            <line x1="400" y1="130" x2="120" y2="200" />
-            <line x1="400" y1="130" x2="400" y2="200" />
-            <line x1="400" y1="130" x2="680" y2="200" />
-            <line x1="120" y1="230" x2="40" y2="300" />
-            <line x1="120" y1="230" x2="120" y2="300" />
-            <line x1="120" y1="230" x2="200" y2="300" />
-            <line x1="400" y1="230" x2="320" y2="300" />
-            <line x1="400" y1="230" x2="400" y2="300" />
-            <line x1="400" y1="230" x2="480" y2="300" />
-            <line x1="680" y1="230" x2="600" y2="300" />
-            <line x1="680" y1="230" x2="680" y2="300" />
-            <line x1="680" y1="230" x2="760" y2="300" />
-          </g>
+          <!-- Connections will be generated here -->
+          <g id="connections" stroke="var(--color-border)" stroke-width="2" fill="none" marker-end="url(#arrowhead)"></g>
 
-          <!-- Nodes -->
-          <g font-family="var(--font-sans)">
-            <g class="org-node" data-role="CEO" data-count="1" data-dept="Executive" style="cursor: pointer;">
-              <rect x="365" y="40" width="70" height="40" rx="8" fill="url(#rootGradient)" />
-              <text x="400" y="66" text-anchor="middle" fill="var(--color-bg)" font-size="12" font-weight="700">CEO</text>
-              <text x="400" y="82" text-anchor="middle" fill="var(--color-bg)" font-size="18" font-weight="700">1</text>
-            </g>
-            <g class="org-node" data-role="VP Engineering" data-count="47" data-dept="Engineering" style="cursor: pointer;">
-              <rect x="85" y="160" width="70" height="40" rx="8" fill="url(#nodeGradient)" stroke="var(--color-border)" stroke-width="1.5" />
-              <text x="120" y="186" text-anchor="middle" fill="var(--color-text)" font-size="10" font-weight="600">VP Eng</text>
-              <text x="120" y="202" text-anchor="middle" fill="var(--color-accent)" font-size="16" font-weight="700">47</text>
-            </g>
-            <g class="org-node" data-role="VP Product" data-count="32" data-dept="Product" style="cursor: pointer;">
-              <rect x="365" y="160" width="70" height="40" rx="8" fill="url(#nodeGradient)" stroke="var(--color-border)" stroke-width="1.5" />
-              <text x="400" y="186" text-anchor="middle" fill="var(--color-text)" font-size="10" font-weight="600">VP Prod</text>
-              <text x="400" y="202" text-anchor="middle" fill="var(--color-accent)" font-size="16" font-weight="700">32</text>
-            </g>
-            <g class="org-node" data-role="VP Sales" data-count="28" data-dept="Sales" style="cursor: pointer;">
-              <rect x="645" y="160" width="70" height="40" rx="8" fill="url(#nodeGradient)" stroke="var(--color-border)" stroke-width="1.5" />
-              <text x="680" y="186" text-anchor="middle" fill="var(--color-text)" font-size="10" font-weight="600">VP Sales</text>
-              <text x="680" y="202" text-anchor="middle" fill="var(--color-accent)" font-size="16" font-weight="700">28</text>
-            </g>
-            <g class="org-node" data-role="Dir Backend" data-count="18" data-dept="Engineering" style="cursor: pointer; opacity: 0.85;">
-              <rect x="5" y="260" width="70" height="40" rx="8" fill="url(#nodeGradient)" stroke="var(--color-border)" stroke-width="1.5" />
-              <text x="40" y="286" text-anchor="middle" fill="var(--color-text)" font-size="9" font-weight="500">Dir Backend</text>
-              <text x="40" y="300" text-anchor="middle" fill="var(--color-accent)" font-size="14" font-weight="700">18</text>
-            </g>
-            <g class="org-node" data-role="Dir Frontend" data-count="15" data-dept="Engineering" style="cursor: pointer; opacity: 0.85;">
-              <rect x="85" y="260" width="70" height="40" rx="8" fill="url(#nodeGradient)" stroke="var(--color-border)" stroke-width="1.5" />
-              <text x="120" y="286" text-anchor="middle" fill="var(--color-text)" font-size="9" font-weight="500">Dir Frontend</text>
-              <text x="120" y="300" text-anchor="middle" fill="var(--color-accent)" font-size="14" font-weight="700">15</text>
-            </g>
-            <g class="org-node" data-role="Dir Platform" data-count="14" data-dept="Engineering" style="cursor: pointer; opacity: 0.85;">
-              <rect x="165" y="260" width="70" height="40" rx="8" fill="url(#nodeGradient)" stroke="var(--color-border)" stroke-width="1.5" />
-              <text x="200" y="286" text-anchor="middle" fill="var(--color-text)" font-size="9" font-weight="500">Dir Platform</text>
-              <text x="200" y="300" text-anchor="middle" fill="var(--color-accent)" font-size="14" font-weight="700">14</text>
-            </g>
-            <g class="org-node" data-role="Dir Design" data-count="12" data-dept="Product" style="cursor: pointer; opacity: 0.85;">
-              <rect x="285" y="260" width="70" height="40" rx="8" fill="url(#nodeGradient)" stroke="var(--color-border)" stroke-width="1.5" />
-              <text x="320" y="286" text-anchor="middle" fill="var(--color-text)" font-size="9" font-weight="500">Dir Design</text>
-              <text x="320" y="300" text-anchor="middle" fill="var(--color-accent)" font-size="14" font-weight="700">12</text>
-            </g>
-            <g class="org-node" data-role="Dir Product" data-count="11" data-dept="Product" style="cursor: pointer; opacity: 0.85;">
-              <rect x="365" y="260" width="70" height="40" rx="8" fill="url(#nodeGradient)" stroke="var(--color-border)" stroke-width="1.5" />
-              <text x="400" y="286" text-anchor="middle" fill="var(--color-text)" font-size="9" font-weight="500">Dir Product</text>
-              <text x="400" y="300" text-anchor="middle" fill="var(--color-accent)" font-size="14" font-weight="700">11</text>
-            </g>
-            <g class="org-node" data-role="Dir Research" data-count="9" data-dept="Product" style="cursor: pointer; opacity: 0.85;">
-              <rect x="445" y="260" width="70" height="40" rx="8" fill="url(#nodeGradient)" stroke="var(--color-border)" stroke-width="1.5" />
-              <text x="480" y="286" text-anchor="middle" fill="var(--color-text)" font-size="9" font-weight="500">Dir Research</text>
-              <text x="480" y="300" text-anchor="middle" fill="var(--color-accent)" font-size="14" font-weight="700">9</text>
-            </g>
-            <g class="org-node" data-role="Dir Enterprise" data-count="10" data-dept="Sales" style="cursor: pointer; opacity: 0.85;">
-              <rect x="565" y="260" width="70" height="40" rx="8" fill="url(#nodeGradient)" stroke="var(--color-border)" stroke-width="1.5" />
-              <text x="600" y="286" text-anchor="middle" fill="var(--color-text)" font-size="9" font-weight="500">Dir Enterprise</text>
-              <text x="600" y="300" text-anchor="middle" fill="var(--color-accent)" font-size="14" font-weight="700">10</text>
-            </g>
-            <g class="org-node" data-role="Dir SMB" data-count="12" data-dept="Sales" style="cursor: pointer; opacity: 0.85;">
-              <rect x="645" y="260" width="70" height="40" rx="8" fill="url(#nodeGradient)" stroke="var(--color-border)" stroke-width="1.5" />
-              <text x="680" y="286" text-anchor="middle" fill="var(--color-text)" font-size="9" font-weight="500">Dir SMB</text>
-              <text x="680" y="300" text-anchor="middle" fill="var(--color-accent)" font-size="14" font-weight="700">12</text>
-            </g>
-            <g class="org-node" data-role="Dir Growth" data-count="6" data-dept="Sales" style="cursor: pointer; opacity: 0.85;">
-              <rect x="725" y="260" width="70" height="40" rx="8" fill="url(#nodeGradient)" stroke="var(--color-border)" stroke-width="1.5" />
-              <text x="760" y="286" text-anchor="middle" fill="var(--color-text)" font-size="9" font-weight="500">Dir Growth</text>
-              <text x="760" y="300" text-anchor="middle" fill="var(--color-accent)" font-size="14" font-weight="700">6</text>
-            </g>
-          </g>
+          <!-- Nodes will be generated here -->
+          <g id="nodes" font-family="var(--font-sans)"></g>
         </svg>
+      </div>
 
-        <!-- Summary Stats -->
-        <div style="position: absolute; bottom: var(--space-6); left: var(--space-6); right: var(--space-6); display: flex; gap: var(--space-4); flex-wrap: wrap; justify-content: center;">
-          <div class="card" style="padding: var(--space-3) var(--space-5); min-width: 120px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
-            <p style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-text);" id="total-count">108</p>
-            <p style="font-size: var(--text-xs); color: var(--color-text-muted);">Total Headcount</p>
-          </div>
-          <div class="card" style="padding: var(--space-3) var(--space-5); min-width: 120px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
-            <p style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-text);" id="dept-count">3</p>
-            <p style="font-size: var(--text-xs); color: var(--color-text-muted);">Departments</p>
-          </div>
-          <div class="card" style="padding: var(--space-3) var(--space-5); min-width: 120px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
-            <p style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-text);" id="role-count">10</p>
-            <p style="font-size: var(--text-xs); color: var(--color-text-muted);">Roles</p>
-          </div>
-          <div class="card" style="padding: var(--space-3) var(--space-5); min-width: 140px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
-            <p style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-accent);" id="eng-count">47</p>
-            <p style="font-size: var(--text-xs); color: var(--color-text-muted);">Engineering</p>
-          </div>
-          <div class="card" style="padding: var(--space-3) var(--space-5); min-width: 140px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
-            <p style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-accent);" id="prod-count">32</p>
-            <p style="font-size: var(--text-xs); color: var(--color-text-muted);">Product</p>
-          </div>
-          <div class="card" style="padding: var(--space-3) var(--space-5); min-width: 140px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
-            <p style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-accent);" id="sales-count">28</p>
-            <p style="font-size: var(--text-xs); color: var(--color-text-muted);">Sales</p>
-          </div>
-        </div>
+      <!-- Layer Legend -->
+      <div id="layer-legend" style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap; margin-top: var(--space-6); padding: var(--space-4);">
+        <!-- Legend items generated dynamically -->
       </div>
     </div>
 
-    <!-- Department Breakdown -->
-    <div class="reveal delay-2" style="margin-top: var(--space-16); max-width: 900px; margin-left: auto; margin-right: auto;">
-      <h2 style="text-align: center; margin-bottom: var(--space-8);">Department Breakdown</h2>
-      <div class="grid grid-3" style="gap: var(--space-4);">
-        <article class="card" style="padding: var(--space-6); border-left: 4px solid var(--color-accent);">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-4);">
-            <h3 style="font-size: var(--text-lg);">Engineering</h3>
-            <span style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-accent);">47</span>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: var(--space-2); font-size: var(--text-sm);">
-            <div style="display: flex; justify-content: space-between; padding: var(--space-2) 0; border-bottom: 1px solid var(--color-border);">
-              <span style="color: var(--color-text-muted);">Backend</span>
-              <span style="font-weight: 600; color: var(--color-text);">18</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; padding: var(--space-2) 0; border-bottom: 1px solid var(--color-border);">
-              <span style="color: var(--color-text-muted);">Frontend</span>
-              <span style="font-weight: 600; color: var(--color-text);">15</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; padding: var(--space-2) 0;">
-              <span style="color: var(--color-text-muted);">Platform</span>
-              <span style="font-weight: 600; color: var(--color-text);">14</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="card" style="padding: var(--space-6); border-left: 4px solid var(--color-accent);">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-4);">
-            <h3 style="font-size: var(--text-lg);">Product</h3>
-            <span style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-accent);">32</span>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: var(--space-2); font-size: var(--text-sm);">
-            <div style="display: flex; justify-content: space-between; padding: var(--space-2) 0; border-bottom: 1px solid var(--color-border);">
-              <span style="color: var(--color-text-muted);">Design</span>
-              <span style="font-weight: 600; color: var(--color-text);">12</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; padding: var(--space-2) 0; border-bottom: 1px solid var(--color-border);">
-              <span style="color: var(--color-text-muted);">Product Mgmt</span>
-              <span style="font-weight: 600; color: var(--color-text);">11</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; padding: var(--space-2) 0;">
-              <span style="color: var(--color-text-muted);">Research</span>
-              <span style="font-weight: 600; color: var(--color-text);">9</span>
-            </div>
-          </div>
-        </article>
-
-        <article class="card" style="padding: var(--space-6); border-left: 4px solid var(--color-accent);">
-          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-4);">
-            <h3 style="font-size: var(--text-lg);">Sales</h3>
-            <span style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-accent);">28</span>
-          </div>
-          <div style="display: flex; flex-direction: column; gap: var(--space-2); font-size: var(--text-sm);">
-            <div style="display: flex; justify-content: space-between; padding: var(--space-2) 0; border-bottom: 1px solid var(--color-border);">
-              <span style="color: var(--color-text-muted);">Enterprise</span>
-              <span style="font-weight: 600; color: var(--color-text);">10</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; padding: var(--space-2) 0; border-bottom: 1px solid var(--color-border);">
-              <span style="color: var(--color-text-muted);">SMB</span>
-              <span style="font-weight: 600; color: var(--color-text);">12</span>
-            </div>
-            <div style="display: flex; justify-content: space-between; padding: var(--space-2) 0;">
-              <span style="color: var(--color-text-muted);">Growth</span>
-              <span style="font-weight: 600; color: var(--color-text);">6</span>
-            </div>
-          </div>
-        </article>
-      </div>
+    <!-- Reset Button -->
+    <div id="reset-container" style="text-align: center; margin-top: var(--space-8); display: none;">
+      <button 
+        id="reset-btn"
+        style="padding: var(--space-3) var(--space-6); font-size: var(--text-base); font-weight: 500; background: transparent; color: var(--color-text-muted); border: 1px solid var(--color-border); border-radius: var(--radius-md); cursor: pointer; transition: all var(--transition-fast);"
+      >
+        ← Customise Again
+      </button>
     </div>
   </div>
 </section>
 
 <script is:inline>
-// Interactive org chart functionality
+// Org Chart Generator
 (function() {
-  const nodes = document.querySelectorAll('.org-node');
-  const totalCount = document.getElementById('total-count');
-  const deptCount = document.getElementById('dept-count');
-  const roleCount = document.getElementById('role-count');
-  const engCount = document.getElementById('eng-count');
-  const prodCount = document.getElementById('prod-count');
-  const salesCount = document.getElementById('sales-count');
-
-  // Department totals
-  const deptTotals = {
-    Engineering: 47,
-    Product: 32,
-    Sales: 28
+  // Configuration
+  let config = {
+    numLayers: 2,
+    groupsPerLayer: [3, 3], // groups in each layer
+    individualsPerGroup: [] // individuals in each group (flattened)
   };
 
-  // Highlight department on hover
-  nodes.forEach(node => {
-    node.addEventListener('mouseenter', () => {
-      const dept = node.dataset.dept;
-      const count = node.dataset.count;
-      const role = node.dataset.role;
-      
-      // Update summary cards
-      if (totalCount) totalCount.textContent = '108';
-      if (deptCount) deptCount.textContent = '3';
-      if (roleCount) roleCount.textContent = '10';
-      
-      // Highlight the relevant department card
-      document.querySelectorAll('.grid-3 article').forEach(card => {
-        const title = card.querySelector('h3');
-        if (title && title.textContent === dept) {
-          card.style.transform = 'scale(1.02)';
-          card.style.boxShadow = 'var(--shadow-lg)';
-          card.style.zIndex = '10';
-        }
-      });
-    });
+  // DOM Elements
+  const form = document.getElementById('org-customise-form');
+  const numLayersInput = document.getElementById('num-layers');
+  const groupsContainer = document.getElementById('groups-per-layer-container');
+  const individualsContainer = document.getElementById('individuals-per-group-container');
+  const chartContainer = document.getElementById('org-chart-container');
+  const resetContainer = document.getElementById('reset-container');
+  const resetBtn = document.getElementById('reset-btn');
+  const totalStrengthEl = document.getElementById('total-strength');
+  const presentStrengthEl = document.getElementById('present-strength');
+  const connectionsGroup = document.getElementById('connections');
+  const nodesGroup = document.getElementById('nodes');
+  const legendContainer = document.getElementById('layer-legend');
+  const svg = document.getElementById('org-chart');
 
-    node.addEventListener('mouseleave', () => {
-      // Reset department cards
-      document.querySelectorAll('.grid-3 article').forEach(card => {
-        card.style.transform = 'none';
-        card.style.boxShadow = 'none';
-        card.style.zIndex = 'auto';
-      });
-    });
+  // Layer colors for visual distinction
+  const layerColors = [
+    'url(#rootGradient)',      // Layer 0 (You) - accent
+    'url(#layerGradient1)',    // Layer 1 - accent with opacity
+    'url(#layerGradient2)',    // Layer 2 - accent with more opacity
+    'url(#nodeGradient)',      // Layer 3 - default
+    'url(#nodeGradient)',      // Layer 4 - default
+    'url(#nodeGradient)'       // Layer 5 - default
+  ];
 
-    // Click to show tooltip with details
-    node.addEventListener('click', (e) => {
-      const role = node.dataset.role;
-      const count = node.dataset.count;
-      const dept = node.dataset.dept;
+  const layerLabels = ['You', 'Layer 1', 'Layer 2', 'Layer 3', 'Layer 4', 'Layer 5'];
+
+  // Initialize groups per layer inputs
+  function updateGroupsPerLayerInputs() {
+    const numLayers = parseInt(numLayersInput.value) || 1;
+    config.numLayers = numLayers;
+    
+    // Ensure groupsPerLayer array matches numLayers
+    if (config.groupsPerLayer.length < numLayers) {
+      config.groupsPerLayer = [...config.groupsPerLayer, ...Array(numLayers - config.groupsPerLayer.length).fill(1)];
+    } else if (config.groupsPerLayer.length > numLayers) {
+      config.groupsPerLayer = config.groupsPerLayer.slice(0, numLayers);
+    }
+
+    let html = '<label style="display: block; font-weight: 600; margin-bottom: var(--space-2); color: var(--color-text);">2. How many groups in each leadership layer?</label>';
+    html += '<div style="display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: flex-end;">';    
+    for (let i = 0; i < numLayers; i++) {
+      html += `
+        <div style="flex: 1; min-width: 140px;">
+          <label for="groups-layer-${i}" style="display: block; font-size: var(--text-sm); font-weight: 500; margin-bottom: var(--space-1); color: var(--color-text);">
+            ${layerLabels[i + 1]} Groups
+          </label>
+          <input 
+            type="number" 
+            id="groups-layer-${i}" 
+            name="groupsLayer${i}" 
+            min="1" 
+            max="8" 
+            value="${config.groupsPerLayer[i] || 1}"
+            style="width: 100%; padding: var(--space-2); font-size: var(--text-base); border: 2px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg-alt); color: var(--color-text);"
+            required
+          >
+        </div>
+      `;
+    }
+    html += '</div>';
+    html += '<p style="font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-2);">Each group represents a team/department under that leadership layer.</p>';
+    
+    groupsContainer.innerHTML = html;
+
+    // Add event listeners to new inputs
+    for (let i = 0; i < numLayers; i++) {
+      const input = document.getElementById(`groups-layer-${i}`);
+      if (input) {
+        input.addEventListener('change', () => {
+          config.groupsPerLayer[i] = parseInt(input.value) || 1;
+          updateIndividualsPerGroupInputs();
+        });
+      }
+    }
+
+    updateIndividualsPerGroupInputs();
+  }
+
+  // Initialize individuals per group inputs
+  function updateIndividualsPerGroupInputs() {
+    const numLayers = config.numLayers;
+    const groupsPerLayer = config.groupsPerLayer;
+
+    // Calculate total groups
+    const totalGroups = groupsPerLayer.reduce((sum, g) => sum + g, 0);
+    
+    // Ensure individualsPerGroup array matches total groups
+    if (config.individualsPerGroup.length < totalGroups) {
+      config.individualsPerGroup = [...config.individualsPerGroup, ...Array(totalGroups - config.individualsPerGroup.length).fill(5)];
+    } else if (config.individualsPerGroup.length > totalGroups) {
+      config.individualsPerGroup = config.individualsPerGroup.slice(0, totalGroups);
+    }
+
+    let html = '<label style="display: block; font-weight: 600; margin-bottom: var(--space-2); color: var(--color-text);">3. How many individuals in each group?</label>';
+    html += '<div style="display: flex; flex-wrap: wrap; gap: var(--space-3);">';
+    
+    let groupIndex = 0;
+    for (let layerIdx = 0; layerIdx < numLayers; layerIdx++) {
+      const numGroups = groupsPerLayer[layerIdx];
+      html += `<div style="width: 100%; padding: var(--space-3); background: var(--color-bg-alt); border-radius: var(--radius-md); border: 1px solid var(--color-border);">`;
+      html += `<p style="font-weight: 600; margin-bottom: var(--space-2); color: var(--color-text);">${layerLabels[layerIdx + 1]} (${numGroups} group${numGroups > 1 ? 's' : ''})</p>`;
+      html += '<div style="display: flex; flex-wrap: wrap; gap: var(--space-2);">';
       
-      // Create or update tooltip
-      let tooltip = document.getElementById('org-tooltip');
-      if (!tooltip) {
-        tooltip = document.createElement('div');
-        tooltip.id = 'org-tooltip';
-        tooltip.style.cssText = `position: fixed; background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius-lg); padding: var(--space-4); box-shadow: var(--shadow-lg); z-index: 1000; min-width: 200px; pointer-events: none;`;
-        document.body.appendChild(tooltip);
+      for (let g = 0; g < numGroups; g++) {
+        html += `
+          <div style="flex: 1; min-width: 120px;">
+            <label for="individuals-group-${groupIndex}" style="display: block; font-size: var(--text-xs); font-weight: 500; margin-bottom: var(--space-1); color: var(--color-text-muted);">
+              Group ${g + 1}
+            </label>
+            <input 
+              type="number" 
+              id="individuals-group-${groupIndex}" 
+              name="individualsGroup${groupIndex}" 
+              min="1" 
+              max="50" 
+              value="${config.individualsPerGroup[groupIndex] || 5}"
+              style="width: 100%; padding: var(--space-2); font-size: var(--text-base); border: 2px solid var(--color-border); border-radius: var(--radius-md); background: var(--color-bg-alt); color: var(--color-text);"
+              required
+            >
+          </div>
+        `;
+        groupIndex++;
       }
       
-      tooltip.innerHTML = `<strong style="color: var(--color-text);">${role}</strong><div style="margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted);"><div>Department: ${dept}</div><div>Headcount: <strong style="color: var(--color-accent);">${count}</strong></div></div>`;
-      
-      const rect = node.getBoundingClientRect();
-      tooltip.style.left = (rect.left + rect.width / 2 - 100) + 'px';
-      tooltip.style.top = (rect.top - 120) + 'px';
-      tooltip.style.opacity = '1';
-      
-      // Hide after 3 seconds
-      setTimeout(() => {
-        tooltip.style.opacity = '0';
-      }, 3000);
-    });
-  });
+      html += '</div></div>';
+    }
+    html += '</div>';
+    html += '<p style="font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-2);">Total individuals across all groups will be calculated as Total Strength.</p>';
+    
+    individualsContainer.innerHTML = html;
 
-  // Keyboard navigation
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape') {
-      const tooltip = document.getElementById('org-tooltip');
+    // Add event listeners to new inputs
+    groupIndex = 0;
+    for (let layerIdx = 0; layerIdx < numLayers; layerIdx++) {
+      const numGroups = groupsPerLayer[layerIdx];
+      for (let g = 0; g < numGroups; g++) {
+        const input = document.getElementById(`individuals-group-${groupIndex}`);
+        if (input) {
+          input.addEventListener('change', () => {
+            config.individualsPerGroup[groupIndex] = parseInt(input.value) || 1;
+          });
+        }
+        groupIndex++;
+      }
+    }
+  }
+
+  // Calculate total and present strength
+  function calculateStrengths() {
+    // Total strength = sum of all individuals in all groups (excluding "You")
+    const totalStrength = config.individualsPerGroup.reduce((sum, count) => sum + count, 0);
+    
+    // Present strength = ~90% of total (assuming ~10% on MC/appointments)
+    // Using a slightly variable percentage for realism
+    const presentRate = 0.88 + Math.random() * 0.08; // 88-96%
+    const presentStrength = Math.round(totalStrength * presentRate);
+    
+    return { totalStrength, presentStrength };
+  }
+
+  // Generate the org chart SVG
+  function generateOrgChart() {
+    const { totalStrength, presentStrength } = calculateStrengths();
+    
+    // Update summary stats
+    totalStrengthEl.textContent = totalStrength.toLocaleString();
+    presentStrengthEl.textContent = presentStrength.toLocaleString();
+
+    // Clear previous chart
+    connectionsGroup.innerHTML = '';
+    nodesGroup.innerHTML = '';
+    legendContainer.innerHTML = '';
+
+    // Chart dimensions
+    const svgWidth = 1200;
+    const layerHeight = 140; // vertical spacing between layers
+    const nodeMinWidth = 140; // minimum node width
+    const nodeHeight = 60;
+    const horizontalGap = 40;
+
+    // Build node data structure
+    const layers = [];
+    
+    // Layer 0: You (root)
+    layers.push([{
+      id: 'root',
+      label: 'You',
+      count: 1,
+      layer: 0,
+      groupIndex: -1
+    }]);
+
+    // Subsequent layers
+    let groupIndex = 0;
+    for (let layerIdx = 0; layerIdx < config.numLayers; layerIdx++) {
+      const numGroups = config.groupsPerLayer[layerIdx];
+      const layerNodes = [];
+      
+      for (let g = 0; g < numGroups; g++) {
+        const count = config.individualsPerGroup[groupIndex] || 1;
+        layerNodes.push({
+          id: `layer${layerIdx + 1}-group${g}`,
+          label: `Group ${g + 1}`,
+          count: count,
+          layer: layerIdx + 1,
+          groupIndex: groupIndex
+        });
+        groupIndex++;
+      }
+      
+      layers.push(layerNodes);
+    }
+
+    // Calculate positions
+    const totalHeight = (layers.length - 1) * layerHeight + 100;
+    const startY = 60;
+
+    // Set viewBox
+    svg.setAttribute('viewBox', `0 0 ${svgWidth} ${totalHeight}`);
+
+    // Calculate X positions for each layer
+    layers.forEach((layerNodes, layerIdx) => {
+      const numNodes = layerNodes.length;
+      const totalNodesWidth = numNodes * nodeMinWidth;
+      const totalGaps = (numNodes - 1) * horizontalGap;
+      const totalWidth = totalNodesWidth + totalGaps;
+      const startX = (svgWidth - totalWidth) / 2 + nodeMinWidth / 2;
+
+      layerNodes.forEach((node, nodeIdx) => {
+        node.x = startX + nodeIdx * (nodeMinWidth + horizontalGap);
+        node.y = startY + layerIdx * layerHeight;
+        node.width = nodeMinWidth;
+        node.height = nodeHeight;
+      });
+    });
+
+    // Draw connections (lines between layers)
+    for (let layerIdx = 0; layerIdx < layers.length - 1; layerIdx++) {
+      const currentLayer = layers[layerIdx];
+      const nextLayer = layers[layerIdx + 1];
+      
+      currentLayer.forEach(parent => {
+        nextLayer.forEach(child => {
+          const line = document.createElementNS('http://www.w3.org/2000/svg', 'line');
+          line.setAttribute('x1', parent.x);
+          line.setAttribute('y1', parent.y + parent.height / 2);
+          line.setAttribute('x2', child.x);
+          line.setAttribute('y2', child.y - child.height / 2);
+          line.setAttribute('stroke', 'var(--color-border)');
+          line.setAttribute('stroke-width', '2');
+          line.setAttribute('marker-end', 'url(#arrowhead)');
+          connectionsGroup.appendChild(line);
+        });
+      });
+    }
+
+    // Draw nodes
+    layers.forEach((layerNodes, layerIdx) => {
+      layerNodes.forEach(node => {
+        const g = document.createElementNS('http://www.w3.org/2000/svg', 'g');
+        g.classList.add('org-node');
+        g.setAttribute('data-role', node.label);
+        g.setAttribute('data-count', node.count);
+        g.setAttribute('data-layer', node.layer);
+        g.style.cursor = 'pointer';
+
+        // Determine fill based on layer
+        const fill = layerIdx < layerColors.length ? layerColors[layerIdx] : layerColors[layerColors.length - 1];
+        const isRoot = layerIdx === 0;
+        const textColor = isRoot ? 'var(--color-bg)' : 'var(--color-text)';
+        const countColor = isRoot ? 'var(--color-bg)' : 'var(--color-accent)';
+        const stroke = isRoot ? 'none' : 'var(--color-border)';
+        const strokeWidth = isRoot ? '0' : '1.5';
+
+        // Calculate text size based on label length
+        const labelLength = node.label.length;
+        const fontSize = Math.max(10, Math.min(14, 16 - labelLength * 0.3));
+        const countFontSize = Math.max(18, Math.min(24, 28 - String(node.count).length * 1.5));
+
+        // Rect
+        const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
+        rect.setAttribute('x', node.x - node.width / 2);
+        rect.setAttribute('y', node.y - node.height / 2);
+        rect.setAttribute('width', node.width);
+        rect.setAttribute('height', node.height);
+        rect.setAttribute('rx', '10');
+        rect.setAttribute('fill', fill);
+        if (stroke !== 'none') {
+          rect.setAttribute('stroke', stroke);
+          rect.setAttribute('stroke-width', strokeWidth);
+        }
+        g.appendChild(rect);
+
+        // Label text
+        const labelText = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+        labelText.setAttribute('x', node.x);
+        labelText.setAttribute('y', node.y - 4);
+        labelText.setAttribute('text-anchor', 'middle');
+        labelText.setAttribute('fill', textColor);
+        labelText.setAttribute('font-size', fontSize);
+        labelText.setAttribute('font-weight', '600');
+        labelText.setAttribute('dominant-baseline', 'middle');
+        labelText.textContent = node.label;
+        g.appendChild(labelText);
+
+        // Count text
+        const countText = document.createElementNS('http://www.w3.org/2000/svg', 'text');
+        countText.setAttribute('x', node.x);
+        countText.setAttribute('y', node.y + 18);
+        countText.setAttribute('text-anchor', 'middle');
+        countText.setAttribute('fill', countColor);
+        countText.setAttribute('font-size', countFontSize);
+        countText.setAttribute('font-weight', '700');
+        countText.setAttribute('dominant-baseline', 'middle');
+        countText.textContent = node.count.toLocaleString();
+        g.appendChild(countText);
+
+        // Tooltip on hover/click
+        g.addEventListener('mouseenter', () => {
+          g.style.filter = 'brightness(1.1)';
+        });
+        g.addEventListener('mouseleave', () => {
+          g.style.filter = 'none';
+        });
+
+        g.addEventListener('click', (e) => {
+          showTooltip(e, node);
+        });
+
+        nodesGroup.appendChild(g);
+      });
+    });
+
+    // Generate legend
+    layers.forEach((layerNodes, layerIdx) => {
+      if (layerIdx === 0) return; // Skip "You" in legend
+      
+      const totalInLayer = layerNodes.reduce((sum, n) => sum + n.count, 0);
+      const numGroups = layerNodes.length;
+      
+      const legendItem = document.createElement('div');
+      legendItem.style.cssText = `display: flex; align-items: center; gap: var(--space-2); padding: var(--space-2) var(--space-3); background: var(--color-bg); border: 1px solid var(--color-border); border-radius: var(--radius-md); font-size: var(--text-sm);`;
+      
+      const colorBox = document.createElement('div');
+      colorBox.style.cssText = `width: 16px; height: 16px; border-radius: 4px; background: ${layerColors[layerIdx] || layerColors[layerColors.length - 1]}; border: 1px solid var(--color-border);`;
+      
+      legendItem.innerHTML = `
+        <span style="font-weight: 600; color: var(--color-text);">${layerLabels[layerIdx]}</span>
+        <span style="color: var(--color-text-muted);">${numGroups} group${numGroups > 1 ? 's' : ''}</span>
+        <span style="font-weight: 600; color: var(--color-accent);">${totalInLayer.toLocaleString()} people</span>
+      `;
+      legendItem.prepend(colorBox);
+      legendContainer.appendChild(legendItem);
+    });
+
+    // Add tooltip styles if not present
+    if (!document.getElementById('org-tooltip-styles')) {
+      const style = document.createElement('style');
+      style.id = 'org-tooltip-styles';
+      style.textContent = `
+        #org-tooltip {
+          position: fixed;
+          background: var(--color-bg);
+          border: 1px solid var(--color-border);
+          border-radius: var(--radius-lg);
+          padding: var(--space-4);
+          box-shadow: var(--shadow-lg);
+          z-index: 1000;
+          min-width: 220px;
+          pointer-events: none;
+          transition: opacity var(--transition-fast);
+          opacity: 0;
+        }
+        .org-node:focus {
+          outline: 2px solid var(--color-accent);
+          outline-offset: 2px;
+        }
+      `;
+      document.head.appendChild(style);
+    }
+  }
+
+  // Show tooltip
+  let tooltip = null;
+  function showTooltip(event, node) {
+    if (!tooltip) {
+      tooltip = document.createElement('div');
+      tooltip.id = 'org-tooltip';
+      document.body.appendChild(tooltip);
+    }
+
+    const layerName = node.layer === 0 ? 'You' : layerLabels[node.layer];
+    tooltip.innerHTML = `
+      <strong style="color: var(--color-text);">${node.label}</strong>
+      <div style="margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted);">
+        <div>Layer: ${layerName}</div>
+        <div>Headcount: <strong style="color: var(--color-accent);">${node.count.toLocaleString()}</strong></div>
+      </div>
+    `;
+
+    const rect = event.target.getBoundingClientRect();
+    tooltip.style.left = (rect.left + rect.width / 2 - 110) + 'px';
+    tooltip.style.top = (rect.top - 140) + 'px';
+    tooltip.style.opacity = '1';
+
+    setTimeout(() => {
       if (tooltip) tooltip.style.opacity = '0';
+    }, 3000);
+  }
+
+  // Hide tooltip on escape
+  document.addEventListener('keydown', (e) => {
+    if (e.key === 'Escape' && tooltip) {
+      tooltip.style.opacity = '0';
     }
   });
+
+  // Form submission
+  form.addEventListener('submit', (e) => {
+    e.preventDefault();
+    
+    // Collect final values from inputs
+    config.numLayers = parseInt(numLayersInput.value) || 1;
+    
+    for (let i = 0; i < config.numLayers; i++) {
+      const input = document.getElementById(`groups-layer-${i}`);
+      if (input) config.groupsPerLayer[i] = parseInt(input.value) || 1;
+    }
+    
+    let groupIndex = 0;
+    for (let layerIdx = 0; layerIdx < config.numLayers; layerIdx++) {
+      const numGroups = config.groupsPerLayer[layerIdx];
+      for (let g = 0; g < numGroups; g++) {
+        const input = document.getElementById(`individuals-group-${groupIndex}`);
+        if (input) config.individualsPerGroup[groupIndex] = parseInt(input.value) || 1;
+        groupIndex++;
+      }
+    }
+
+    // Show chart, hide form
+    form.closest('.reveal').style.display = 'none';
+    chartContainer.style.display = 'block';
+    resetContainer.style.display = 'block';
+    
+    generateOrgChart();
+  });
+
+  // Reset button
+  resetBtn.addEventListener('click', () => {
+    form.closest('.reveal').style.display = 'block';
+    chartContainer.style.display = 'none';
+    resetContainer.style.display = 'none';
+    
+    // Scroll to form
+    form.closest('.reveal').scrollIntoView({ behavior: 'smooth' });
+  });
+
+  // Initialize
+  numLayersInput.addEventListener('change', updateGroupsPerLayerInputs);
+  updateGroupsPerLayerInputs();
 })();
 </script>
 
@@ -321,28 +617,30 @@
       padding: var(--space-4);
     }
     
-    .grid-3 {
-      grid-template-columns: 1fr !important;
+    #groups-per-layer-container > div,
+    #individuals-per-group-container > div > div {
+      flex-direction: column !important;
+    }
+    
+    #groups-per-layer-container input,
+    #individuals-per-group-container input {
+      width: 100% !important;
     }
   }
   
   @media (max-width: 1024px) {
-    .orgmap .grid-3 {
-      grid-template-columns: repeat(2, 1fr);
+    #groups-per-layer-container > div {
+      flex-direction: column;
     }
   }
   
-  .org-node:hover {
-    filter: brightness(1.1);
+  #org-chart-container .card {
+    min-height: 400px;
   }
   
-  .org-node:focus {
-    outline: 2px solid var(--color-accent);
-    outline-offset: 2px;
-  }
-  
-  #org-tooltip {
-    transition: opacity var(--transition-fast);
-    opacity: 0;
+  #layer-legend {
+    max-width: 1200px;
+    margin-left: auto;
+    margin-right: auto;
   }
 </style>
