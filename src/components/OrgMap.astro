@@ -65,17 +65,25 @@
 
     <!-- Org Chart Visualization (hidden until generated) -->
     <div id="org-chart-container" class="reveal delay-2 animate-slide-up" style="max-width: 1200px; margin: 0 auto; display: none;">
-      <!-- Summary Stats -->
-      <div style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap; margin-bottom: var(--space-8);">
-        <div class="card" style="padding: var(--space-4) var(--space-6); min-width: 180px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
-          <p style="font-size: var(--text-3xl); font-weight: 700; color: var(--color-text);" id="total-strength">0</p>
-          <p style="font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-1);">Total Strength</p>
-          <p style="font-size: var(--text-xs); color: var(--color-text-muted);">(all layers under you)</p>
+      <!-- Summary Stats - Three boxes now -->
+      <div style="display: flex; gap: var(--space-3); justify-content: center; flex-wrap: wrap; margin-bottom: var(--space-6);">
+        <!-- Total Strength -->
+        <div class="card" style="padding: var(--space-3) var(--space-5); min-width: 140px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
+          <p style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-text);" id="total-strength">0</p>
+          <p style="font-size: var(--text-xs); color: var(--color-text-muted); margin-top: var(--space-1);">Total Strength</p>
+          <p style="font-size: var(--text-xs); color: var(--color-text-muted);">(incl. you + all groups)</p>
         </div>
-        <div class="card" style="padding: var(--space-4) var(--space-6); min-width: 180px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
-          <p style="font-size: var(--text-3xl); font-weight: 700; color: var(--color-accent);" id="present-strength">0</p>
-          <p style="font-size: var(--text-sm); color: var(--color-text-muted); margin-top: var(--space-1);">Present Strength</p>
-          <p style="font-size: var(--text-xs); color: var(--color-text-muted);">(fit for work, no MC/appointments)</p>
+        <!-- Present Strength -->
+        <div class="card" style="padding: var(--space-3) var(--space-5); min-width: 140px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
+          <p style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-accent);" id="present-strength">0</p>
+          <p style="font-size: var(--text-xs); color: var(--color-text-muted); margin-top: var(--space-1);">Present Strength</p>
+          <p style="font-size: var(--text-xs); color: var(--color-text-muted);">(fit for work)</p>
+        </div>
+        <!-- Absent Strength -->
+        <div class="card" style="padding: var(--space-3) var(--space-5); min-width: 140px; text-align: center; background: var(--color-bg); border-color: var(--color-border);">
+          <p style="font-size: var(--text-2xl); font-weight: 700; color: var(--color-error);" id="absent-strength">0</p>
+          <p style="font-size: var(--text-xs); color: var(--color-text-muted); margin-top: var(--space-1);">Absent</p>
+          <p style="font-size: var(--text-xs); color: var(--color-text-muted);">(MC, leave, appt, etc.)</p>
         </div>
       </div>
 
@@ -119,6 +127,17 @@
       <div id="layer-legend" style="display: flex; gap: var(--space-4); justify-content: center; flex-wrap: wrap; margin-top: var(--space-6); padding: var(--space-4);">
         <!-- Legend items generated dynamically -->
       </div>
+
+      <!-- Absent Personnel List Panel -->
+      <div id="absent-panel" style="display: none; margin-top: var(--space-6);">
+        <div class="card" style="padding: var(--space-4); background: var(--color-bg); border-color: var(--color-border);">
+          <div style="display: flex; justify-content: space-between; align-items: center; margin-bottom: var(--space-4);">
+            <h3 style="font-size: var(--text-lg); font-weight: 600; color: var(--color-text);">Personnel Not Present</h3>
+            <button id="close-absent-panel" style="padding: var(--space-1) var(--space-3); font-size: var(--text-sm); background: transparent; color: var(--color-text-muted); border: 1px solid var(--color-border); border-radius: var(--radius-md); cursor: pointer;">Close</button>
+          </div>
+          <div id="absent-list" style="max-height: 300px; overflow-y: auto;"></div>
+        </div>
+      </div>
     </div>
 
     <!-- Reset Button -->
@@ -134,14 +153,67 @@
 </section>
 
 <script is:inline>
-// Org Chart Generator
+// Org Chart Generator with Individual Details
 (function() {
-  // Configuration
+  // Configuration - now includes individual data
   let config = {
     numLayers: 2,
-    groupsPerLayer: [3, 3], // groups in each layer
-    individualsPerGroup: [] // individuals in each group (flattened)
+    groupsPerLayer: [3, 3],
+    individualsPerGroup: [],
+    // New: store detailed individual data
+    individualsData: {} // key: groupIndex, value: array of individual objects
   };
+
+  // Generate default individual data
+  function generateDefaultIndividual(groupIndex, individualIndex, totalInGroup) {
+    const statuses = ['Present', 'MC', 'Annual Leave', 'Medical Appointment', 'Compassionate Leave', 'Course/Training'];
+    const weights = [0.85, 0.05, 0.04, 0.03, 0.02, 0.01]; // 85% present
+    let rand = Math.random();
+    let cumulative = 0;
+    let status = 'Present';
+    for (let i = 0; i < statuses.length; i++) {
+      cumulative += weights[i];
+      if (rand <= cumulative) {
+        status = statuses[i];
+        break;
+      }
+    }
+    const isPresent = status === 'Present';
+    
+    return {
+      id: `ind-${groupIndex}-${individualIndex}`,
+      name: `Person ${individualIndex + 1}`,
+      identificationNumber: `ID${String(groupIndex * 100 + individualIndex + 1).padStart(4, '0')}`,
+      age: 25 + Math.floor(Math.random() * 35),
+      status: status,
+      excuse: isPresent ? '' : (status === 'MC' ? 'Medical Certificate submitted' : 
+                                  status === 'Annual Leave' ? 'Approved annual leave' :
+                                  status === 'Medical Appointment' ? 'Specialist appointment' :
+                                  status === 'Compassionate Leave' ? 'Family matter' :
+                                  'Training course'),
+      present: isPresent,
+      groupIndex: groupIndex
+    };
+  }
+
+  // Initialize individuals data for a group
+  function initializeGroupIndividuals(groupIndex, count) {
+    if (!config.individualsData[groupIndex] || config.individualsData[groupIndex].length !== count) {
+      config.individualsData[groupIndex] = [];
+      for (let i = 0; i < count; i++) {
+        config.individualsData[groupIndex].push(generateDefaultIndividual(groupIndex, i, count));
+      }
+    } else if (config.individualsData[groupIndex].length < count) {
+      // Add more individuals
+      const startIdx = config.individualsData[groupIndex].length;
+      for (let i = startIdx; i < count; i++) {
+        config.individualsData[groupIndex].push(generateDefaultIndividual(groupIndex, i, count));
+      }
+    } else if (config.individualsData[groupIndex].length > count) {
+      // Remove excess
+      config.individualsData[groupIndex] = config.individualsData[groupIndex].slice(0, count);
+    }
+  }
 
   // DOM Elements
   const form = document.getElementById('org-customise-form');
@@ -153,10 +225,14 @@
   const resetBtn = document.getElementById('reset-btn');
   const totalStrengthEl = document.getElementById('total-strength');
   const presentStrengthEl = document.getElementById('present-strength');
+  const absentStrengthEl = document.getElementById('absent-strength');
   const connectionsGroup = document.getElementById('connections');
   const nodesGroup = document.getElementById('nodes');
   const legendContainer = document.getElementById('layer-legend');
   const svg = document.getElementById('org-chart');
+  const absentPanel = document.getElementById('absent-panel');
+  const absentList = document.getElementById('absent-list');
+  const closeAbsentPanel = document.getElementById('close-absent-panel');
 
   // Layer colors for visual distinction
   const layerColors = [
@@ -183,7 +259,7 @@
     }
 
     let html = '<label style="display: block; font-weight: 600; margin-bottom: var(--space-2); color: var(--color-text);">2. How many groups in each leadership layer?</label>';
-    html += '<div style="display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: flex-end;">';    
+    html += '<div style="display: flex; flex-wrap: wrap; gap: var(--space-4); align-items: flex-end;">';   
     for (let i = 0; i < numLayers; i++) {
       html += `
         <div style="flex: 1; min-width: 140px;">
@@ -237,6 +313,11 @@
       config.individualsPerGroup = config.individualsPerGroup.slice(0, totalGroups);
     }
 
+    // Initialize individual data for each group
+    config.individualsPerGroup.forEach((count, groupIndex) => {
+      initializeGroupIndividuals(groupIndex, count);
+    });
+
     let html = '<label style="display: block; font-weight: 600; margin-bottom: var(--space-2); color: var(--color-text);">3. How many individuals in each group?</label>';
     html += '<div style="display: flex; flex-wrap: wrap; gap: var(--space-3);">';
     
@@ -284,6 +365,7 @@
         if (input) {
           input.addEventListener('change', () => {
             config.individualsPerGroup[groupIndex] = parseInt(input.value) || 1;
+            initializeGroupIndividuals(groupIndex, config.individualsPerGroup[groupIndex]);
           });
         }
         groupIndex++;
@@ -291,39 +373,99 @@
     }
   }
 
-  // Calculate total and present strength
+  // Calculate total, present, and absent strength
   function calculateStrengths() {
-    // Total strength = sum of all individuals in all groups (excluding "You")
-    const totalStrength = config.individualsPerGroup.reduce((sum, count) => sum + count, 0);
+    // Total strength = 1 (You) + sum of all individuals in all groups
+    const totalIndividuals = config.individualsPerGroup.reduce((sum, count) => sum + count, 0);
+    const totalStrength = 1 + totalIndividuals; // Include "You"
     
-    // Present strength = ~90% of total (assuming ~10% on MC/appointments)
-    // Using a slightly variable percentage for realism
-    const presentRate = 0.88 + Math.random() * 0.08; // 88-96%
-    const presentStrength = Math.round(totalStrength * presentRate);
+    // Present strength = 1 (You, assumed present) + count of present individuals
+    let presentCount = 1; // You
+    let absentCount = 0;
     
-    return { totalStrength, presentStrength };
+    Object.values(config.individualsData).forEach(groupIndividuals => {
+      groupIndividuals.forEach(ind => {
+        if (ind.present) {
+          presentCount++;
+        } else {
+          absentCount++;
+        }
+      });
+    });
+    
+    return { totalStrength, presentStrength: presentCount, absentStrength: absentCount };
+  }
+
+  // Get all absent individuals with details
+  function getAbsentIndividuals() {
+    const absent = [];
+    Object.values(config.individualsData).forEach(groupIndividuals => {
+      groupIndividuals.forEach(ind => {
+        if (!ind.present) {
+          absent.push(ind);
+        }
+      });
+    });
+    return absent;
+  }
+
+  // Render absent panel
+  function renderAbsentPanel() {
+    const absent = getAbsentIndividuals();
+    
+    if (absent.length === 0) {
+      absentList.innerHTML = '<p style="color: var(--color-text-muted); text-align: center; padding: var(--space-4);">Everyone is present!</p>';
+    } else {
+      absentList.innerHTML = absent.map(ind => `
+        <div style="display: flex; gap: var(--space-3); padding: var(--space-3); background: var(--color-bg-alt); border: 1px solid var(--color-border); border-radius: var(--radius-md); margin-bottom: var(--space-2); align-items: flex-start;">
+          <div style="flex: 1; min-width: 0;">
+            <div style="font-weight: 600; color: var(--color-text);">${ind.name}</div>
+            <div style="font-size: var(--text-xs); color: var(--color-text-muted);">ID: ${ind.identificationNumber} | Age: ${ind.age}</div>
+            <div style="font-size: var(--text-xs); color: var(--color-error); margin-top: var(--space-1);">Status: ${ind.status}</div>
+            <div style="font-size: var(--text-xs); color: var(--color-text-muted); margin-top: var(--space-1);">Reason: ${ind.excuse}</div>
+            <div style="font-size: var(--text-xs); color: var(--color-text-muted); margin-top: var(--space-1);">Group: ${ind.groupIndex >= 0 ? `Group ${ind.groupIndex + 1}` : 'N/A'}</div>
+          </div>
+          <button class="edit-individual-btn" data-individual-id="${ind.id}" style="padding: var(--space-1) var(--space-2); font-size: var(--text-xs); background: var(--color-accent); color: var(--color-bg); border: none; border-radius: var(--radius-md); cursor: pointer; white-space: nowrap;">Edit</button>
+        </div>
+      `).join('');
+      
+      // Add click listeners for edit buttons
+      absentList.querySelectorAll('.edit-individual-btn').forEach(btn => {
+        btn.addEventListener('click', (e) => {
+          e.stopPropagation();
+          const individualId = btn.getAttribute('data-individual-id');
+          openIndividualDetailModal(individualId);
+        });
+      });
+    }
+    
+    absentPanel.style.display = 'block';
   }
 
   // Generate the org chart SVG
   function generateOrgChart() {
-    const { totalStrength, presentStrength } = calculateStrengths();
+    const { totalStrength, presentStrength, absentStrength } = calculateStrengths();
     
     // Update summary stats
     totalStrengthEl.textContent = totalStrength.toLocaleString();
     presentStrengthEl.textContent = presentStrength.toLocaleString();
-
+    absentStrengthEl.textContent = absentStrength.toLocaleString();
+    
+    // Render absent panel
+    renderAbsentPanel();
+    
     // Clear previous chart
     connectionsGroup.innerHTML = '';
     nodesGroup.innerHTML = '';
     legendContainer.innerHTML = '';
-
+    
     // Chart dimensions
     const svgWidth = 1200;
     const layerHeight = 140; // vertical spacing between layers
     const nodeMinWidth = 140; // minimum node width
     const nodeHeight = 60;
     const horizontalGap = 40;
-
+    
     // Build node data structure
     const layers = [];
     
@@ -333,9 +475,19 @@
       label: 'You',
       count: 1,
       layer: 0,
-      groupIndex: -1
+      groupIndex: -1,
+      individuals: [{
+        id: 'root-ind',
+        name: 'You',
+        identificationNumber: 'ROOT',
+        age: 35,
+        status: 'Present',
+        excuse: '',
+        present: true,
+        groupIndex: -1
+      }]
     }]);
-
+    
     // Subsequent layers
     let groupIndex = 0;
     for (let layerIdx = 0; layerIdx < config.numLayers; layerIdx++) {
@@ -349,21 +501,22 @@
           label: `Group ${g + 1}`,
           count: count,
           layer: layerIdx + 1,
-          groupIndex: groupIndex
+          groupIndex: groupIndex,
+          individuals: config.individualsData[groupIndex] || []
         });
         groupIndex++;
       }
       
       layers.push(layerNodes);
     }
-
+    
     // Calculate positions
     const totalHeight = (layers.length - 1) * layerHeight + 100;
     const startY = 60;
-
+    
     // Set viewBox
     svg.setAttribute('viewBox', `0 0 ${svgWidth} ${totalHeight}`);
-
+    
     // Calculate X positions for each layer
     layers.forEach((layerNodes, layerIdx) => {
       const numNodes = layerNodes.length;
@@ -371,7 +524,7 @@
       const totalGaps = (numNodes - 1) * horizontalGap;
       const totalWidth = totalNodesWidth + totalGaps;
       const startX = (svgWidth - totalWidth) / 2 + nodeMinWidth / 2;
-
+      
       layerNodes.forEach((node, nodeIdx) => {
         node.x = startX + nodeIdx * (nodeMinWidth + horizontalGap);
         node.y = startY + layerIdx * layerHeight;
@@ -379,7 +532,7 @@
         node.height = nodeHeight;
       });
     });
-
+    
     // Draw connections (lines between layers)
     for (let layerIdx = 0; layerIdx < layers.length - 1; layerIdx++) {
       const currentLayer = layers[layerIdx];
@@ -399,7 +552,7 @@
         });
       });
     }
-
+    
     // Draw nodes
     layers.forEach((layerNodes, layerIdx) => {
       layerNodes.forEach(node => {
@@ -408,8 +561,9 @@
         g.setAttribute('data-role', node.label);
         g.setAttribute('data-count', node.count);
         g.setAttribute('data-layer', node.layer);
+        g.setAttribute('data-group-index', node.groupIndex);
         g.style.cursor = 'pointer';
-
+        
         // Determine fill based on layer
         const fill = layerIdx < layerColors.length ? layerColors[layerIdx] : layerColors[layerColors.length - 1];
         const isRoot = layerIdx === 0;
@@ -417,12 +571,12 @@
         const countColor = isRoot ? 'var(--color-bg)' : 'var(--color-accent)';
         const stroke = isRoot ? 'none' : 'var(--color-border)';
         const strokeWidth = isRoot ? '0' : '1.5';
-
+        
         // Calculate text size based on label length
         const labelLength = node.label.length;
         const fontSize = Math.max(10, Math.min(14, 16 - labelLength * 0.3));
         const countFontSize = Math.max(18, Math.min(24, 28 - String(node.count).length * 1.5));
-
+        
         // Rect
         const rect = document.createElementNS('http://www.w3.org/2000/svg', 'rect');
         rect.setAttribute('x', node.x - node.width / 2);
@@ -436,7 +590,7 @@
           rect.setAttribute('stroke-width', strokeWidth);
         }
         g.appendChild(rect);
-
+        
         // Label text
         const labelText = document.createElementNS('http://www.w3.org/2000/svg', 'text');
         labelText.setAttribute('x', node.x);
@@ -448,7 +602,7 @@
         labelText.setAttribute('dominant-baseline', 'middle');
         labelText.textContent = node.label;
         g.appendChild(labelText);
-
+        
         // Count text
         const countText = document.createElementNS('http://www.w3.org/2000/svg', 'text');
         countText.setAttribute('x', node.x);
@@ -460,23 +614,28 @@
         countText.setAttribute('dominant-baseline', 'middle');
         countText.textContent = node.count.toLocaleString();
         g.appendChild(countText);
-
-        // Tooltip on hover/click
+        
+        // Hover effect
         g.addEventListener('mouseenter', () => {
           g.style.filter = 'brightness(1.1)';
         });
         g.addEventListener('mouseleave', () => {
           g.style.filter = 'none';
         });
-
+        
+        // Click handler - show group members for non-root nodes
         g.addEventListener('click', (e) => {
-          showTooltip(e, node);
+          if (node.layer > 0 && node.individuals && node.individuals.length > 0) {
+            showGroupMembersModal(node);
+          } else if (node.layer === 0) {
+            showIndividualDetailModal(node.individuals[0]);
+          }
         });
-
+        
         nodesGroup.appendChild(g);
       });
     });
-
+    
     // Generate legend
     layers.forEach((layerNodes, layerIdx) => {
       if (layerIdx === 0) return; // Skip "You" in legend
@@ -498,7 +657,7 @@
       legendItem.prepend(colorBox);
       legendContainer.appendChild(legendItem);
     });
-
+    
     // Add tooltip styles if not present
     if (!document.getElementById('org-tooltip-styles')) {
       const style = document.createElement('style');
@@ -521,45 +680,388 @@
           outline: 2px solid var(--color-accent);
           outline-offset: 2px;
         }
+        .modal-overlay {
+          position: fixed;
+          top: 0; left: 0; right: 0; bottom: 0;
+          background: rgba(0, 0, 0, 0.5);
+          z-index: 1000;
+          display: flex;
+          align-items: center;
+          justify-content: center;
+          padding: var(--space-4);
+        }
+        .modal-content {
+          background: var(--color-bg);
+          border: 1px solid var(--color-border);
+          border-radius: var(--radius-lg);
+          padding: var(--space-6);
+          max-width: 500px;
+          width: 100%;
+          max-height: 80vh;
+          overflow-y: auto;
+          box-shadow: var(--shadow-xl);
+        }
+        .modal-header {
+          display: flex;
+          justify-content: space-between;
+          align-items: center;
+          margin-bottom: var(--space-4);
+          padding-bottom: var(--space-3);
+          border-bottom: 1px solid var(--color-border);
+        }
+        .modal-title {
+          font-size: var(--text-lg);
+          font-weight: 600;
+          color: var(--color-text);
+        }
+        .modal-close {
+          background: transparent;
+          border: none;
+          font-size: var(--text-xl);
+          color: var(--color-text-muted);
+          cursor: pointer;
+          padding: var(--space-1);
+          line-height: 1;
+        }
+        .modal-close:hover {
+          color: var(--color-text);
+        }
+        .individual-list {
+          display: flex;
+          flex-direction: column;
+          gap: var(--space-2);
+        }
+        .individual-item {
+          display: flex;
+          gap: var(--space-3);
+          padding: var(--space-3);
+          background: var(--color-bg-alt);
+          border: 1px solid var(--color-border);
+          border-radius: var(--radius-md);
+          align-items: center;
+        }
+        .individual-item.present {
+          border-left: 3px solid var(--color-success);
+        }
+        .individual-item.absent {
+          border-left: 3px solid var(--color-error);
+        }
+        .individual-info {
+          flex: 1;
+          min-width: 0;
+        }
+        .individual-name {
+          font-weight: 600;
+          color: var(--color-text);
+        }
+        .individual-meta {
+          font-size: var(--text-xs);
+          color: var(--color-text-muted);
+          margin-top: var(--space-1);
+        }
+        .individual-status {
+          font-size: var(--text-xs);
+          margin-top: var(--space-1);
+        }
+        .individual-status.present {
+          color: var(--color-success);
+        }
+        .individual-status.absent {
+          color: var(--color-error);
+        }
+        .individual-excuse {
+          font-size: var(--text-xs);
+          color: var(--color-text-muted);
+          margin-top: var(--space-1);
+        }
+        .btn-individual {
+          padding: var(--space-1) var(--space-3);
+          font-size: var(--text-sm);
+          background: var(--color-accent);
+          color: var(--color-bg);
+          border: none;
+          border-radius: var(--radius-md);
+          cursor: pointer;
+          white-space: nowrap;
+        }
+        .btn-individual:hover {
+          opacity: 0.9;
+        }
+        .detail-form {
+          display: flex;
+          flex-direction: column;
+          gap: var(--space-3);
+        }
+        .form-field {
+          display: flex;
+          flex-direction: column;
+          gap: var(--space-1);
+        }
+        .form-field label {
+          font-size: var(--text-sm);
+          font-weight: 500;
+          color: var(--color-text);
+        }
+        .form-field input,
+        .form-field select,
+        .form-field textarea {
+          padding: var(--space-2);
+          font-size: var(--text-base);
+          border: 1px solid var(--color-border);
+          border-radius: var(--radius-md);
+          background: var(--color-bg-alt);
+          color: var(--color-text);
+        }
+        .form-field input:focus,
+        .form-field select:focus,
+        .form-field textarea:focus {
+          outline: none;
+          border-color: var(--color-accent);
+        }
+        .form-field textarea {
+          min-height: 60px;
+          resize: vertical;
+        }
+        .checkbox-field {
+          display: flex;
+          align-items: center;
+          gap: var(--space-2);
+        }
+        .checkbox-field input[type="checkbox"] {
+          width: 18px;
+          height: 18px;
+          accent-color: var(--color-accent);
+        }
+        .form-actions {
+          display: flex;
+          gap: var(--space-3);
+          justify-content: flex-end;
+          margin-top: var(--space-4);
+          padding-top: var(--space-4);
+          border-top: 1px solid var(--color-border);
+        }
+        .btn-save {
+          padding: var(--space-2) var(--space-4);
+          font-size: var(--text-base);
+          font-weight: 600;
+          background: var(--color-accent);
+          color: var(--color-bg);
+          border: none;
+          border-radius: var(--radius-md);
+          cursor: pointer;
+        }
+        .btn-cancel {
+          padding: var(--space-2) var(--space-4);
+          font-size: var(--text-base);
+          background: transparent;
+          color: var(--color-text);
+          border: 1px solid var(--color-border);
+          border-radius: var(--radius-md);
+          cursor: pointer;
+        }
       `;
       document.head.appendChild(style);
     }
   }
-
-  // Show tooltip
-  let tooltip = null;
-  function showTooltip(event, node) {
-    if (!tooltip) {
-      tooltip = document.createElement('div');
-      tooltip.id = 'org-tooltip';
-      document.body.appendChild(tooltip);
-    }
-
-    const layerName = node.layer === 0 ? 'You' : layerLabels[node.layer];
-    tooltip.innerHTML = `
-      <strong style="color: var(--color-text);">${node.label}</strong>
-      <div style="margin-top: var(--space-2); font-size: var(--text-sm); color: var(--color-text-muted);">
-        <div>Layer: ${layerName}</div>
-        <div>Headcount: <strong style="color: var(--color-accent);">${node.count.toLocaleString()}</strong></div>
+  
+  // Show group members modal
+  function showGroupMembersModal(groupNode) {
+    // Remove existing modal
+    const existingModal = document.querySelector('.modal-overlay');
+    if (existingModal) existingModal.remove();
+    
+    const modal = document.createElement('div');
+    modal.className = 'modal-overlay';
+    modal.innerHTML = `
+      <div class="modal-content">
+        <div class="modal-header">
+          <h3 class="modal-title">${groupNode.label} - Members (${groupNode.count} people)</h3>
+          <button class="modal-close" aria-label="Close">&times;</button>
+        </div>
+        <div class="individual-list" id="group-members-list"></div>
       </div>
     `;
-
-    const rect = event.target.getBoundingClientRect();
-    tooltip.style.left = (rect.left + rect.width / 2 - 110) + 'px';
-    tooltip.style.top = (rect.top - 140) + 'px';
-    tooltip.style.opacity = '1';
-
-    setTimeout(() => {
-      if (tooltip) tooltip.style.opacity = '0';
-    }, 3000);
+    document.body.appendChild(modal);
+    
+    const listContainer = modal.querySelector('#group-members-list');
+    const individuals = groupNode.individuals || [];
+    
+    listContainer.innerHTML = individuals.map(ind => `
+      <div class="individual-item ${ind.present ? 'present' : 'absent'}">
+        <div class="individual-info">
+          <div class="individual-name">${ind.name}</div>
+          <div class="individual-meta">ID: ${ind.identificationNumber} | Age: ${ind.age}</div>
+          <div class="individual-status ${ind.present ? 'present' : 'absent'}">Status: ${ind.status}</div>
+          ${!ind.present ? `<div class="individual-excuse">Reason: ${ind.excuse}</div>` : ''}
+        </div>
+        <button class="btn-individual edit-individual-btn" data-individual-id="${ind.id}">Edit Details</button>
+      </div>
+    `).join('');
+    
+    // Add click listeners for edit buttons
+    listContainer.querySelectorAll('.edit-individual-btn').forEach(btn => {
+      btn.addEventListener('click', () => {
+        const individualId = btn.getAttribute('data-individual-id');
+        modal.remove();
+        openIndividualDetailModal(individualId);
+      });
+    });
+    
+    // Close modal handlers
+    modal.querySelector('.modal-close').addEventListener('click', () => modal.remove());
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.remove();
+    });
+    document.addEventListener('keydown', function escHandler(e) {
+      if (e.key === 'Escape') {
+        modal.remove();
+        document.removeEventListener('keydown', escHandler);
+      }
+    });
   }
-
-  // Hide tooltip on escape
-  document.addEventListener('keydown', (e) => {
-    if (e.key === 'Escape' && tooltip) {
-      tooltip.style.opacity = '0';
+  
+  // Open individual detail modal
+  function openIndividualDetailModal(individualId) {
+    // Find the individual
+    let individual = null;
+    Object.values(config.individualsData).forEach(group => {
+      const found = group.find(ind => ind.id === individualId);
+      if (found) individual = found;
+    });
+    // Also check root
+    if (!individual && individualId === 'root-ind') {
+      individual = { id: 'root-ind', name: 'You', identificationNumber: 'ROOT', age: 35, status: 'Present', excuse: '', present: true, groupIndex: -1 };
     }
-  });
+    
+    if (!individual) return;
+    
+    const existingModal = document.querySelector('.modal-overlay');
+    if (existingModal) existingModal.remove();
+    
+    const modal = document.createElement('div');
+    modal.className = 'modal-overlay';
+    modal.innerHTML = `
+      <div class="modal-content" style="max-width: 450px;">
+        <div class="modal-header">
+          <h3 class="modal-title">Edit Individual Details</h3>
+          <button class="modal-close" aria-label="Close">&times;</button>
+        </div>
+        <form class="detail-form" id="individual-detail-form">
+          <input type="hidden" name="individualId" value="${individual.id}">
+          <input type="hidden" name="groupIndex" value="${individual.groupIndex}">
+          
+          <div class="form-field">
+            <label for="detail-name">Name</label>
+            <input type="text" id="detail-name" name="name" value="${individual.name}" required>
+          </div>
+          
+          <div class="form-field">
+            <label for="detail-id">Identification Number</label>
+            <input type="text" id="detail-id" name="identificationNumber" value="${individual.identificationNumber}" required>
+          </div>
+          
+          <div class="form-field">
+            <label for="detail-age">Age</label>
+            <input type="number" id="detail-age" name="age" value="${individual.age}" min="18" max="100" required>
+          </div>
+          
+          <div class="form-field">
+            <label for="detail-status">Status</label>
+            <select id="detail-status" name="status" required>
+              <option value="Present" ${individual.status === 'Present' ? 'selected' : ''}>Present</option>
+              <option value="MC" ${individual.status === 'MC' ? 'selected' : ''}>Medical Certificate (MC)</option>
+              <option value="Annual Leave" ${individual.status === 'Annual Leave' ? 'selected' : ''}>Annual Leave</option>
+              <option value="Medical Appointment" ${individual.status === 'Medical Appointment' ? 'selected' : ''}>Medical Appointment</option>
+              <option value="Compassionate Leave" ${individual.status === 'Compassionate Leave' ? 'selected' : ''}>Compassionate Leave</option>
+              <option value="Course/Training" ${individual.status === 'Course/Training' ? 'selected' : ''}>Course/Training</option>
+            </select>
+          </div>
+          
+          <div class="form-field" id="excuse-field" style="${individual.present ? 'display: none;' : ''}">
+            <label for="detail-excuse">Excuse / Reason</label>
+            <textarea id="detail-excuse" name="excuse" placeholder="Enter reason for absence...">${individual.excuse}</textarea>
+          </div>
+          
+          <div class="form-field checkbox-field">
+            <input type="checkbox" id="detail-present" name="present" ${individual.present ? 'checked' : ''}>
+            <label for="detail-present" style="font-weight: 500; color: var(--color-text);">Present (fit for work)</label>
+          </div>
+          
+          <div class="form-actions">
+            <button type="button" class="btn-cancel" id="cancel-detail">Cancel</button>
+            <button type="submit" class="btn-save">Save Changes</button>
+          </div>
+        </form>
+      </div>
+    `;
+    document.body.appendChild(modal);
+    
+    // Toggle excuse field based on present checkbox
+    const presentCheckbox = modal.querySelector('#detail-present');
+    const excuseField = modal.querySelector('#excuse-field');
+    const statusSelect = modal.querySelector('#detail-status');
+    
+    function updateExcuseVisibility() {
+      const isPresent = presentCheckbox.checked;
+      excuseField.style.display = isPresent ? 'none' : 'block';
+      if (isPresent) {
+        statusSelect.value = 'Present';
+      }
+    }
+    
+    presentCheckbox.addEventListener('change', updateExcuseVisibility);
+    statusSelect.addEventListener('change', () => {
+      if (statusSelect.value !== 'Present') {
+        presentCheckbox.checked = false;
+      } else {
+        presentCheckbox.checked = true;
+      }
+      updateExcuseVisibility();
+    });
+    
+    // Form submission
+    const form = modal.querySelector('#individual-detail-form');
+    form.addEventListener('submit', (e) => {
+      e.preventDefault();
+      const formData = new FormData(form);
+      const updatedData = {
+        id: formData.get('individualId'),
+        name: formData.get('name'),
+        identificationNumber: formData.get('identificationNumber'),
+        age: parseInt(formData.get('age')),
+        status: formData.get('status'),
+        excuse: formData.get('excuse'),
+        present: formData.get('present') === 'on',
+        groupIndex: parseInt(formData.get('groupIndex'))
+      };
+      
+      // Update in config
+      if (updatedData.groupIndex >= 0 && config.individualsData[updatedData.groupIndex]) {
+        const idx = config.individualsData[updatedData.groupIndex].findIndex(ind => ind.id === updatedData.id);
+        if (idx >= 0) {
+          config.individualsData[updatedData.groupIndex][idx] = updatedData;
+        }
+      }
+      
+      modal.remove();
+      generateOrgChart(); // Refresh chart with new data
+    });
+    
+    // Cancel handler
+    modal.querySelector('#cancel-detail').addEventListener('click', () => modal.remove());
+    
+    // Close modal handlers
+    modal.querySelector('.modal-close').addEventListener('click', () => modal.remove());
+    modal.addEventListener('click', (e) => {
+      if (e.target === modal) modal.remove();
+    });
+    document.addEventListener('keydown', function escHandler(e) {
+      if (e.key === 'Escape') {
+        modal.remove();
+        document.removeEventListener('keydown', escHandler);
+      }
+    });
+  }
 
   // Form submission
   form.addEventListener('submit', (e) => {
@@ -579,10 +1081,12 @@
       for (let g = 0; g < numGroups; g++) {
         const input = document.getElementById(`individuals-group-${groupIndex}`);
         if (input) config.individualsPerGroup[groupIndex] = parseInt(input.value) || 1;
+        // Re-initialize individuals data for this group
+        initializeGroupIndividuals(groupIndex, config.individualsPerGroup[groupIndex]);
         groupIndex++;
       }
     }
-
+    
     // Show chart, hide form
     form.closest('.reveal').style.display = 'none';
     chartContainer.style.display = 'block';
@@ -590,17 +1094,23 @@
     
     generateOrgChart();
   });
-
+  
   // Reset button
   resetBtn.addEventListener('click', () => {
     form.closest('.reveal').style.display = 'block';
     chartContainer.style.display = 'none';
     resetContainer.style.display = 'none';
+    absentPanel.style.display = 'none';
     
     // Scroll to form
     form.closest('.reveal').scrollIntoView({ behavior: 'smooth' });
   });
-
+  
+  // Absent panel close button
+  closeAbsentPanel.addEventListener('click', () => {
+    absentPanel.style.display = 'none';
+  });
+  
   // Initialize
   numLayersInput.addEventListener('change', updateGroupsPerLayerInputs);
   updateGroupsPerLayerInputs();
@@ -626,6 +1136,11 @@
     #individuals-per-group-container input {
       width: 100% !important;
     }
+    
+    .modal-content {
+      margin: var(--space-2) !important;
+      max-height: 90vh !important;
+    }
   }
   
   @media (max-width: 1024px) {
@@ -642,5 +1157,17 @@
     max-width: 1200px;
     margin-left: auto;
     margin-right: auto;
+  }
+  
+  /* Stats boxes responsive */
+  @media (max-width: 600px) {
+    #org-chart-container > div:first-child {
+      flex-direction: column;
+      align-items: center;
+    }
+    #org-chart-container > div:first-child > .card {
+      width: 100%;
+      min-width: unset;
+    }
   }
 </style>
