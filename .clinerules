@@ -1,0 +1,4 @@
+# Strict File Editing Rules
+- NEVER use `python`, `python3`, `node`, `bash`, `cat`, `echo`, or `base64` via `execute_command` to create, read, or modify files.
+- ALWAYS use `write_to_file` or `replace_in_file` directly for all file edits.
+- If a file edit fails, retry using `replace_in_file` on a smaller section of the file instead of using terminal commands.

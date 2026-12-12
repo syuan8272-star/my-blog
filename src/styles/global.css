@@ -1,9 +1,21 @@
 /* Tally - Global Styles */
-/* Black & White Minimalist Design System */
+/* Gold & Professional Design System */
 
 :root {
-  /* Colors - Pure Black & White */
-  --color-black: #000000;
+  /* Colors - Gold Professional Palette */
+  --color-gold-50: #fdf8f0;
+  --color-gold-100: #faf0e0;
+  --color-gold-200: #f5e1c4;
+  --color-gold-300: #eccfa1;
+  --color-gold-400: #e3b870;
+  --color-gold-500: #d4a54a;
+  --color-gold-600: #c08d35;
+  --color-gold-700: #9d6f2a;
+  --color-gold-800: #7d5524;
+  --color-gold-900: #644420;
+  --color-gold-950: #342210;
+
+  --color-black: #0a0a0a;
   --color-white: #ffffff;
   --color-gray-50: #fafafa;
   --color-gray-100: #f5f5f5;
@@ -17,16 +29,18 @@
   --color-gray-900: #171717;
   --color-gray-950: #0a0a0a;
 
-  /* Semantic Colors */
+  /* Semantic Colors - Gold Professional Theme */
   --color-bg: var(--color-white);
-  --color-bg-alt: var(--color-gray-50);
+  --color-bg-alt: var(--color-gold-50);
   --color-bg-dark: var(--color-black);
   --color-text: var(--color-black);
-  --color-text-muted: var(--color-gray-500);
+  --color-text-muted: var(--color-gray-600);
   --color-text-light: var(--color-gray-400);
-  --color-border: var(--color-gray-200);
-  --color-border-dark: var(--color-gray-300);
-  --color-accent: var(--color-black);
+  --color-border: var(--color-gold-200);
+  --color-border-dark: var(--color-gold-300);
+  --color-accent: var(--color-gold-600);
+  --color-accent-hover: var(--color-gold-700);
+  --color-accent-light: var(--color-gold-100);
 
   /* Typography */
   --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
@@ -85,45 +99,51 @@
   --radius-full: 9999px;
 }
 
-/* Dark mode - inverted */
+/* Dark mode - Gold Professional */
 @media (prefers-color-scheme: dark) {
   :root {
     --color-bg: var(--color-black);
-    --color-bg-alt: var(--color-gray-950);
+    --color-bg-alt: var(--color-gold-950);
     --color-bg-dark: var(--color-white);
     --color-text: var(--color-white);
-    --color-text-muted: var(--color-gray-400);
-    --color-text-light: var(--color-gray-500);
-    --color-border: var(--color-gray-800);
-    --color-border-dark: var(--color-gray-700);
-    --color-accent: var(--color-white);
+    --color-text-muted: var(--color-gold-300);
+    --color-text-light: var(--color-gold-400);
+    --color-border: var(--color-gold-800);
+    --color-border-dark: var(--color-gold-700);
+    --color-accent: var(--color-gold-400);
+    --color-accent-hover: var(--color-gold-300);
+    --color-accent-light: var(--color-gold-900);
   }
 }
 
 /* Forced dark mode class */
 .dark {
   --color-bg: var(--color-black);
-  --color-bg-alt: var(--color-gray-950);
+  --color-bg-alt: var(--color-gold-950);
   --color-bg-dark: var(--color-white);
   --color-text: var(--color-white);
-  --color-text-muted: var(--color-gray-400);
-  --color-text-light: var(--color-gray-500);
-  --color-border: var(--color-gray-800);
-  --color-border-dark: var(--color-gray-700);
-  --color-accent: var(--color-white);
+  --color-text-muted: var(--color-gold-300);
+  --color-text-light: var(--color-gold-400);
+  --color-border: var(--color-gold-800);
+  --color-border-dark: var(--color-gold-700);
+  --color-accent: var(--color-gold-400);
+  --color-accent-hover: var(--color-gold-300);
+  --color-accent-light: var(--color-gold-900);
 }
 
 /* Forced light mode class */
 .light {
   --color-bg: var(--color-white);
-  --color-bg-alt: var(--color-gray-50);
+  --color-bg-alt: var(--color-gold-50);
   --color-bg-dark: var(--color-black);
   --color-text: var(--color-black);
-  --color-text-muted: var(--color-gray-500);
+  --color-text-muted: var(--color-gray-600);
   --color-text-light: var(--color-gray-400);
-  --color-border: var(--color-gray-200);
-  --color-border-dark: var(--color-gray-300);
-  --color-accent: var(--color-black);
+  --color-border: var(--color-gold-200);
+  --color-border-dark: var(--color-gold-300);
+  --color-accent: var(--color-gold-600);
+  --color-accent-hover: var(--color-gold-700);
+  --color-accent-light: var(--color-gold-100);
 }
 
 /* Reset & Base */
@@ -254,7 +274,8 @@ code, pre {
 }
 
 .btn-primary:hover {
-  opacity: 0.9;
+  background-color: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
   transform: translateY(-1px);
 }
 
