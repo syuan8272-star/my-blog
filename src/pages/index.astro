@@ -10,35 +10,107 @@ const completedCardIds = prefs.completedCardIds || [];
 
 // Generate initial cards for server render
 const initialCards = selectedTopics.length > 0
-  ? generateFeed({ selectedTopics, completedCardIds, count: 3 })
-  : generateFeed({ selectedTopics: [], completedCardIds, count: 3 });
+  ? generateFeed({ selectedTopics, completedCardIds, count: 5 })
+  : generateFeed({ selectedTopics: [], completedCardIds, count: 5 });
 
 const topicMeta = (topicKey) => {
   const t = TOPICS[topicKey];
   return t ? { color: t.color, icon: t.icon, name: t.name } : { color: '#888', icon: '⬜', name: topicKey };
 };
 
-const renderCards = (cards) => cards.map(card => {
+const renderCard = (card) => {
   const m = topicMeta(card.topic);
+  const topicColor = m.color;
+  
+  let cardContent = '';
+  switch (card.type) {
+    case 'quiz':
+      cardContent = `<p class="card-question">${card.content.question}</p>
+        <div class="card-options" role="radiogroup">
+          ${card.content.options.map((o, i) => `<button class="option-btn" data-i="${i}" role="radio"><span class="option-letter">${String.fromCharCode(65+i)}</span><span class="option-text">${o}</span></button>`).join('')}
+        </div>
+        <div class="feedback hid"><div class="feedback-icon"></div><div class="feedback-text"><div class="feedback-title"></div><div class="feedback-desc"></div></div></div>
+        <button class="btn btn-primary btn-next hid" disabled>Submit</button>
+        <button class="btn btn-primary btn-next hid">Next →</button>`;
+      break;
+    case 'flashcard':
+      cardContent = `<div class="flashcard-container" data-side="front">
+        <div class="flashcard-inner">
+          <div class="flashcard-side flashcard-front"><p>${card.content.front}</p>${card.content.hint ? `<p class="flashcard-hint">💡 ${card.content.hint}</p>` : ''}</div>
+          <div class="flashcard-side flashcard-back"><p>${card.content.back}</p></div>
+        </div>
+      </div>
+      <button class="btn btn-primary flashcard-flip-btn">Flip</button>
+      <div class="feedback hid"><div class="feedback-icon">✓</div><div class="feedback-text"><div class="feedback-title">Got it!</div></div></div>
+      <button class="btn btn-primary btn-next hid">Next →</button>`;
+      break;
+    case 'fact':
+      cardContent = `<div class="fact-icon">💡</div>
+        <p class="fact-text">${card.content.factText}</p>
+        ${card.content.source ? `<p class="fact-source">Source: ${card.content.source}</p>` : ''}
+        ${card.content.relatedFacts?.length ? `<details class="fact-related"><summary>Related facts</summary><ul>${card.content.relatedFacts.map(f => `<li>${f}</li>`).join('')}</ul></details>` : ''}
+        <div class="feedback"><div class="feedback-icon">✓</div><div class="feedback-text"><div class="feedback-title">Learned!</div></div></div>
+        <button class="btn btn-primary btn-next">Next →</button>`;
+      break;
+    case 'scenario':
+      cardContent = `<div class="scenario-icon">🎭</div>
+        <p class="scenario-text">${card.content.scenarioText}</p>
+        <div class="scenario-choices">
+          ${card.content.choices?.map((ch, i) => `<button class="scenario-choice" data-i="${i}"><span>${ch.text}</span></button>`).join('') || ''}
+        </div>
+        <div class="scenario-outcome hid"><div class="scenario-outcome-title"></div><div class="scenario-outcome-desc"></div><span class="scenario-trait"></span></div>
+        <button class="btn btn-primary btn-next hid">Next →</button>`;
+      break;
+    case 'poll':
+      cardContent = `<div class="poll-icon">📊</div>
+        <p class="poll-question">${card.content.pollQuestion}</p>
+        <div class="poll-options" role="radiogroup">
+          ${card.content.pollOptions.map((o, i) => `<button class="option-btn poll-option-btn" data-i="${i}" role="radio"><span class="option-text">${o}</span><span class="poll-pct">0%</span></button>`).join('')}
+        </div>
+        <button class="btn btn-primary btn-next vote-btn hid" disabled>Vote</button>
+        <div class="poll-results hid">
+          <p class="poll-results-title">Community Results:</p>
+          <div class="poll-results-bars">
+            ${card.content.pollOptions.map((o, i) => `<div class="poll-result-bar"><span>${o}</span><div class="poll-option-bar"><div class="poll-option-fill" style="width:0%"></div></div><span class="poll-option-pct">0%</span></div>`).join('')}
+          </div>
+        </div>
+        <button class="btn btn-primary btn-next hid">Next →</button>`;
+      break;
+    case 'quote':
+      cardContent = `<div class="quote-icon">💭</div>
+        <blockquote class="quote-text">"${card.content.quoteText}"</blockquote>
+        <cite class="quote-author">— ${card.content.author}</cite>
+        ${card.content.reflectionPrompt ? `<p class="quote-reflection">🤔 ${card.content.reflectionPrompt}</p>` : ''}
+        <div class="feedback"><div class="feedback-icon">✓</div><div class="feedback-text"><div class="feedback-title">Reflected!</div></div></div>
+        <button class="btn btn-primary btn-next">Next →</button>`;
+      break;
+    case 'micro-lesson':
+      const steps = card.content.lessonSteps || [];
+      cardContent = `<div class="progress-bar"><div class="progress-track"><div class="progress-fill" style="width:0%"></div></div><span class="progress-label">1/${steps.length}</span></div>
+        <div class="lesson-content" data-step="0"><p>${steps[0]?.content || ''}</p></div>
+        <div class="lesson-nav"><button class="btn btn-secondary lesson-nav-btn lesson-prev hid" disabled>Back</button><button class="btn btn-primary lesson-nav-btn lesson-next">Continue →</button></div>
+        <div class="feedback hid"><div class="feedback-icon">✓</div><div class="feedback-text"><div class="feedback-title">Done!</div></div></div>
+        <button class="btn btn-primary btn-next hid">Next →</button>`;
+      break;
+  }
+  
   return `
-    <article class="feed-card" data-card-id="${card.id}">
+    <article class="card-interactive feed-card" data-card-id="${card.id}" data-card-type="${card.type}" data-topic-color="${topicColor}" data-xp="${card.xpReward}" data-correct="${card.content.correctAnswer ?? ''}" data-choices="${card.content.choices ? encodeURIComponent(JSON.stringify(card.content.choices)) : ''}" data-steps="${card.content.lessonSteps ? encodeURIComponent(JSON.stringify(card.content.lessonSteps)) : ''}" data-poll-options="${card.content.pollOptions ? encodeURIComponent(JSON.stringify(card.content.pollOptions)) : ''}">
       <div class="card-header">
-        <span class="topic-badge" style="--tc:${m.color}">${m.icon} ${m.name}</span>
-        <span class="diff-badge ${card.difficulty}">${card.difficulty}</span>
+        <span class="badge badge-topic" style="--topic-color: ${topicColor}">${m.icon} ${m.name}</span>
+        <span class="badge badge-difficulty ${card.difficulty}">${card.difficulty}</span>
       </div>
-      <div class="card-body">
-        <h3 class="card-title">${card.title}</h3>
-        ${card.type === 'quiz' ? `<p class="card-content">${card.content.question}</p>` : `<p class="card-content">${card.content.factText || card.content.front || ''}</p>`}
-      </div>
+      <h3 class="card-title">${card.title}</h3>
+      <div class="card-body">${cardContent}</div>
       <div class="card-footer">
         <span class="xp-reward">+${card.xpReward} XP</span>
         <span class="est-time">⏱ ${card.estimatedTime}s</span>
       </div>
     </article>
   `;
-}).join('');
+};
 
-const initialHTML = initialCards.length ? renderCards(initialCards) : '';
+const initialHTML = initialCards.map(renderCard).join('');
 ---
 
 <Layout title="ShengYuan — Learn Something New Every Day">
@@ -57,71 +129,88 @@ const initialHTML = initialCards.length ? renderCards(initialCards) : '';
         <button class="icon-btn" id="settings-btn" aria-label="Settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle></svg></button>
       </div>
     </div>
-    <div class="xp-bar"><div class="xp-fill" id="xp-fill"></div></div>
+    <div class="xp-bar-container"><div class="xp-bar"><div class="xp-fill" id="xp-fill"></div></div></div>
   </header>
 
   <main class="feed-container" id="feed-container" role="feed">
-    <div set:html={initialHTML}></div>
-    <div class="feed-loader hidden" id="feed-loader">Loading more…</div>
+    <div class="feed-list" id="feed-list">{initialHTML}</div>
+    <div class="feed-loader hidden" id="feed-loader"><div class="spinner"></div>Loading more…</div>
     <div class="feed-end hidden" id="feed-end">You caught up ✨</div>
   </main>
 
+  <!-- Onboarding Modal - Multi-step -->
   <div class="modal-overlay hidden" id="onboarding-modal">
     <div class="modal">
-      <div class="modal-header"><h2>Choose your topics</h2><button class="icon-btn" style="padding:0">✕</button></div>
+      <div class="modal-header"><h2>Welcome to ShengYuan</h2></div>
       <div class="modal-body">
-        <p style="color:var(--text-secondary);margin-bottom:16px;text-align:center;">Pick at least 3 topics you love</p>
-        <div class="topic-grid" id="topic-grid">
-          {Object.entries(TOPICS).map(([key, t]) => (
-            <button class="topic-pill" data-topic={key}>
-              <span class="topic-icon">{t.icon}</span>
-              <span>{t.name}</span>
-            </button>
-          ))}
+        <div class="onboarding-progress" id="onboarding-progress">
+          <div class="onboarding-progress-step active"><div class="onboarding-progress-fill"></div></div>
+          <div class="onboarding-progress-step"><div class="onboarding-progress-fill"></div></div>
+          <div class="onboarding-progress-step"><div class="onboarding-progress-fill"></div></div>
         </div>
-      </div>
-      <div class="modal-footer">
-        <button class="btn btn-primary btn-lg start-learning" id="start-learning" disabled>Start Learning</button>
-      </div>
-    </div>
-  </div>
-
-  <div class="modal-overlay hidden" id="settings-modal">
-    <div class="modal">
-      <div class="modal-header"><h2>Settings</h2><button class="icon-btn" id="close-settings" style="padding:0">✕</button></div>
-      <div class="modal-body">
-        <div class="setting-row">
-          <label>Sound</label>
-          <div class="toggle checked" id="sound-toggle"></div>
-        </div>
-        <div class="setting-row">
-          <label>Haptics</label>
-          <div class="toggle checked" id="haptics-toggle"></div>
-        </div>
-        <div class="setting-row">
-          <label>Reduced Motion</label>
-          <div class="toggle" id="reduced-motion-toggle"></div>
-        </div>
-        <div style="margin-top:24px">
-          <h3 style="font-size:13px;color:var(--text-secondary);margin-bottom:12px;">Topics</h3>
-          <div class="topic-grid" id="settings-topic-grid">
-            {Object.entries(TOPICS).map(([key, t]) => (
-              <button class="topic-pill" data-topic={key}>
-                <span class="topic-icon">{t.icon}</span>
-                <span>{t.name}</span>
-              </button>
-            ))}
+        <div class="onboarding-steps" id="onboarding-steps">
+          <!-- Step 1: Welcome -->
+          <div class="onboarding-step" data-step="1">
+            <h3 class="onboarding-title">Learn something new every day</h3>
+            <p class="onboarding-subtitle">Bite-sized lessons that fit in your pocket</p>
+            <div class="onboarding-features">
+              <div class="onboarding-feature"><span class="onboarding-feature-icon">🎯</span><div class="onboarding-feature-text"><div class="onboarding-feature-title">Micro-learning</div><div class="onboarding-feature-desc">15-60 second cards you can complete anywhere</div></div></div>
+              <div class="onboarding-feature"><span class="onboarding-feature-icon">🧠</span><div class="onboarding-feature-text"><div class="onboarding-feature-title">Smart feed</div><div class="onboarding-feature-desc">Personalized based on your interests & progress</div></div></div>
+              <div class="onboarding-feature"><span class="onboarding-feature-icon">🏆</span><div class="onboarding-feature-text"><div class="onboarding-feature-title">Track progress</div><div class="onboarding-feature-desc">Streaks, XP, levels & achievements</div></div></div>
+            </div>
+            <button class="btn btn-primary btn-lg" id="onboarding-next-1">Get Started</button>
+          </div>
+          <!-- Step 2: Topic Selection -->
+          <div class="onboarding-step hidden" data-step="2">
+            <h3 class="onboarding-title">What interests you?</h3>
+            <p class="onboarding-subtitle">Pick at least 3 topics to personalize your feed</p>
+            <div class="topic-grid" id="topic-grid">
+              {Object.entries(TOPICS).map(([key, t]) => (
+                <button class="topic-pill" data-topic={key}>
+                  <span class="topic-pill-icon">{t.icon}</span>
+                  <span class="topic-pill-name">{t.name}</span>
+                </button>
+              ))}
+            </div>
+            <button class="btn btn-primary btn-lg" id="onboarding-next-2" disabled>Continue</button>
+          </div>
+          <!-- Step 3: Ready -->
+          <div class="onboarding-step hidden" data-step="3">
+            <h3 class="onboarding-title">You're all set! 🎉</h3>
+            <p class="onboarding-subtitle">Start your learning journey now</p>
+            <button class="btn btn-primary btn-lg" id="onboarding-complete">Start Learning</button>
           </div>
         </div>
-        <div class="setting-row" style="margin-top:24px">
-          <button class="danger-btn" id="reset-data">Reset all progress</button>
-        </div>
       </div>
-      <div class="modal-footer"></div>
     </div>
   </div>
 
+  <!-- Settings Modal -->
+  <div class="modal-overlay hidden" id="settings-modal">
+    <div class="modal">
+      <div class="modal-header"><h2>Settings</h2><button class="icon-btn" id="close-settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button></div>
+      <div class="modal-body">
+        <div class="setting-row"><span class="setting-label">Sound</span><div class="toggle checked" id="sound-toggle"></div></div>
+        <div class="setting-row"><span class="setting-label">Haptics</span><div class="toggle checked" id="haptics-toggle"></div></div>
+        <div class="setting-row"><span class="setting-label">Reduced Motion</span><div class="toggle" id="reduced-motion-toggle"></div></div>
+        <div class="setting-row"><span class="setting-label">Dark Mode</span><div class="toggle checked" id="dark-mode-toggle"></div></div>
+        <div style="margin-top:24px"><h3 style="font-size:13px;color:var(--text-tertiary);margin-bottom:12px;">Topics</h3><div class="topic-grid" id="settings-topic-grid">{Object.entries(TOPICS).map(([key, t]) => (<button class="topic-pill" data-topic={key}><span class="topic-pill-icon">{t.icon}</span><span class="topic-pill-name">{t.name}</span></button>))}</div></div>
+        <div class="setting-row" style="margin-top:24px"><button class="btn-danger" id="reset-data">Reset all progress</button></div>
+      </div>
+    </div>
+  </div>
+
+  <!-- Celebration Overlay -->
+  <div class="celebration-overlay hidden" id="celebration-overlay"></div>
+
   <footer class="site-footer"><p>ShengYuan — Free microlearning</p><p class="footer-links"><a href="#">Privacy</a> · <a href="#">Terms</a></p></footer>
+
+  <!-- Bottom Navigation -->
+  <nav class="bottom-nav" id="bottom-nav">
+    <button class="bottom-nav-item active" data-nav="feed" aria-label="Feed"><span class="bottom-nav-icon">🏠</span><span class="bottom-nav-label">Home</span></button>
+    <button class="bottom-nav-fab" id="fab-topics" aria-label="Topics"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></button>
+    <button class="bottom-nav-item" data-nav="profile" aria-label="Profile"><span class="bottom-nav-icon">👤</span><span class="bottom-nav-label">Profile</span></button>
+  </nav>
 
   <script type="module" src="/src/scripts/index.js"></script>
 </Layout>
