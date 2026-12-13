@@ -4,7 +4,7 @@ interface Props {
   description?: string;
   canonicalURL?: string;
 }
-const { title, description = 'Tally — Professional organisational mapping tool. Visualise headcount, structure, and departments.', canonicalURL } = Astro.props;
+const { title, description = 'ShengYuan — Free microlearning platform. Learn something new in minutes every day.', canonicalURL } = Astro.props;
 ---
 <!doctype html>
 <html lang="en" class="light">
@@ -29,7 +29,7 @@ const { title, description = 'Tally — Professional organisational mapping tool
   <body>
     <slot />
     <script is:inline>
-      // Theme initialization - respect system preference
+      // Theme initialization
       (function() {
         const stored = localStorage.getItem('theme');
         if (stored) {
@@ -39,13 +39,12 @@ const { title, description = 'Tally — Professional organisational mapping tool
         }
       })();
       
-      // Intersection Observer for reveal animations
+      // Intersection Observer for animations
       (function() {
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
           document.querySelectorAll('.reveal').forEach(el => el.classList.add('visible'));
           return;
         }
-        
         const observer = new IntersectionObserver((entries) => {
           entries.forEach(entry => {
             if (entry.isIntersecting) {
@@ -54,7 +53,6 @@ const { title, description = 'Tally — Professional organisational mapping tool
             }
           });
         }, { threshold: 0.1, rootMargin: '0px 0px -50px 0px' });
-        
         document.querySelectorAll('.reveal').forEach(el => observer.observe(el));
       })();
     </script>

@@ -1,14 +1,127 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import Header from '../components/Header.astro';
-import OrgMap from '../components/OrgMap.astro';
-import Footer from '../components/Footer.astro';
-import '../styles/global.css';
+import { allCards, cardsByTopic, TOPICS } from '../data/index';
+import { getPreferences } from '../lib/preferences';
+import { generateFeed } from '../lib/feed';
+
+const prefs = getPreferences();
+const selectedTopics = prefs.selectedTopics || [];
+const completedCardIds = prefs.completedCardIds || [];
+
+// Generate initial cards for server render
+const initialCards = selectedTopics.length > 0
+  ? generateFeed({ selectedTopics, completedCardIds, count: 3 })
+  : generateFeed({ selectedTopics: [], completedCardIds, count: 3 });
+
+const topicMeta = (topicKey) => {
+  const t = TOPICS[topicKey];
+  return t ? { color: t.color, icon: t.icon, name: t.name } : { color: '#888', icon: '⬜', name: topicKey };
+};
+
+const renderCards = (cards) => cards.map(card => {
+  const m = topicMeta(card.topic);
+  return `
+    <article class="feed-card" data-card-id="${card.id}">
+      <div class="card-header">
+        <span class="topic-badge" style="--tc:${m.color}">${m.icon} ${m.name}</span>
+        <span class="diff-badge ${card.difficulty}">${card.difficulty}</span>
+      </div>
+      <div class="card-body">
+        <h3 class="card-title">${card.title}</h3>
+        ${card.type === 'quiz' ? `<p class="card-content">${card.content.question}</p>` : `<p class="card-content">${card.content.factText || card.content.front || ''}</p>`}
+      </div>
+      <div class="card-footer">
+        <span class="xp-reward">+${card.xpReward} XP</span>
+        <span class="est-time">⏱ ${card.estimatedTime}s</span>
+      </div>
+    </article>
+  `;
+}).join('');
+
+const initialHTML = initialCards.length ? renderCards(initialCards) : '';
 ---
-<Layout title="OrgMap — Free Organisational Mapping Tool" description="Create and visualise organisational charts with headcount numbers. Free, no sign-up required.">
-  <Header />
-  <main>
-    <OrgMap />
+
+<Layout title="ShengYuan — Learn Something New Every Day">
+  <header class="top-bar">
+    <div class="top-bar-inner">
+      <a href="/" class="logo"><span class="logo-icon">🧠</span><span class="logo-text">Sheng<span class="gold">Yuan</span></span></a>
+      <div class="top-bar-stats">
+        <div class="stat"><span class="stat-value" id="streak-count">0</span><span class="stat-label">Streak</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-value" id="xp-count">0</span><span class="stat-label">XP</span></div>
+        <div class="stat-divider"></div>
+        <div class="stat"><span class="stat-value" id="level-badge">Lv.1</span><span class="stat-label">Level</span></div>
+      </div>
+      <div class="top-bar-actions">
+        <button class="icon-btn" id="topic-btn" aria-label="Topics"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></button>
+        <button class="icon-btn" id="settings-btn" aria-label="Settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle></svg></button>
+      </div>
+    </div>
+    <div class="xp-bar"><div class="xp-fill" id="xp-fill"></div></div>
+  </header>
+
+  <main class="feed-container" id="feed-container" role="feed">
+    <div set:html={initialHTML}></div>
+    <div class="feed-loader hidden" id="feed-loader">Loading more…</div>
+    <div class="feed-end hidden" id="feed-end">You caught up ✨</div>
   </main>
-  <Footer />
+
+  <div class="modal-overlay hidden" id="onboarding-modal">
+    <div class="modal">
+      <div class="modal-header"><h2>Choose your topics</h2><button class="icon-btn" style="padding:0">✕</button></div>
+      <div class="modal-body">
+        <p style="color:var(--text-secondary);margin-bottom:16px;text-align:center;">Pick at least 3 topics you love</p>
+        <div class="topic-grid" id="topic-grid">
+          {Object.entries(TOPICS).map(([key, t]) => (
+            <button class="topic-pill" data-topic={key}>
+              <span class="topic-icon">{t.icon}</span>
+              <span>{t.name}</span>
+            </button>
+          ))}
+        </div>
+      </div>
+      <div class="modal-footer">
+        <button class="btn btn-primary btn-lg start-learning" id="start-learning" disabled>Start Learning</button>
+      </div>
+    </div>
+  </div>
+
+  <div class="modal-overlay hidden" id="settings-modal">
+    <div class="modal">
+      <div class="modal-header"><h2>Settings</h2><button class="icon-btn" id="close-settings" style="padding:0">✕</button></div>
+      <div class="modal-body">
+        <div class="setting-row">
+          <label>Sound</label>
+          <div class="toggle checked" id="sound-toggle"></div>
+        </div>
+        <div class="setting-row">
+          <label>Haptics</label>
+          <div class="toggle checked" id="haptics-toggle"></div>
+        </div>
+        <div class="setting-row">
+          <label>Reduced Motion</label>
+          <div class="toggle" id="reduced-motion-toggle"></div>
+        </div>
+        <div style="margin-top:24px">
+          <h3 style="font-size:13px;color:var(--text-secondary);margin-bottom:12px;">Topics</h3>
+          <div class="topic-grid" id="settings-topic-grid">
+            {Object.entries(TOPICS).map(([key, t]) => (
+              <button class="topic-pill" data-topic={key}>
+                <span class="topic-icon">{t.icon}</span>
+                <span>{t.name}</span>
+              </button>
+            ))}
+          </div>
+        </div>
+        <div class="setting-row" style="margin-top:24px">
+          <button class="danger-btn" id="reset-data">Reset all progress</button>
+        </div>
+      </div>
+      <div class="modal-footer"></div>
+    </div>
+  </div>
+
+  <footer class="site-footer"><p>ShengYuan — Free microlearning</p><p class="footer-links"><a href="#">Privacy</a> · <a href="#">Terms</a></p></footer>
+
+  <script type="module" src="/src/scripts/index.js"></script>
 </Layout>

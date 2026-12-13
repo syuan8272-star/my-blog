@@ -1,0 +1,22 @@
+---
+interface Props { card: any; topicColor: string; topicIcon: string; topicName: string; }
+const { card, topicColor, topicIcon, topicName } = Astro.props;
+---
+<div class="c qt" data-id="{card.id}" data-xp="{card.xpReward}">
+  <div class="hd"><span class="tp" style="--tc:{topicColor}">{topicIcon} {topicName}</span><span class="df {card.difficulty}">{card.difficulty}</span></div>
+  <div class="qt-icon">💭</div>
+  <blockquote class="qt-txt">"{card.content.quoteText}"</blockquote>
+  <cite class="qt-auth">— {card.content.author}</cite>
+  {card.content.reflectionPrompt?<p class="qt-refl">🤔 {card.content.reflectionPrompt}</p>:''}
+  <div class="fb"><div class="fi co">✓</div><div class="ft co">Reflected!</div></div>
+  <button class="nb">Next →</button>
+  <div class="ft"><span class="xp">+{card.xpReward} XP</span><span class="et">⏱ {card.estimatedTime}s</span></div>
+</div>
+
+<script is:inline>
+const e=document.currentScript?.parentElement;if(!e)return;const id=e.dataset.id,xp=+e.dataset.xp,fb=e.querySelector('.fb'),nb=e.querySelector('.nb');let dn=!1;if(fb)fb.onclick=()=>{if(dn)return;dn=!0;fb.classList.add('hid');nb?.classList.remove('hid');dispatchEvent(new CustomEvent('card:complete',{detail:{cardId:id,xp}}))};if(nb)nb.onclick=()=>dispatchEvent(new CustomEvent('card:next',{detail:{cardId:id}}))
+</script>
+
+<style>
+.c{background:var(--bg,#fff);border-radius:16px;padding:24px;box-shadow:0 2px 8px #00000014;border:1px solid var(--bd,#e5e5e5)}.hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.tp{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--tc);background:color-mix(in srgb,var(--tc) 15%,transparent);padding:4px 10px;border-radius:20px}.df{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;padding:3px 8px;border-radius:6px}.df.easy{background:#dcfce7;color:#166534}.df.medium{background:#fef3c7;color:#92400e}.df.hard{background:#fee2e2;color:#991b1b}.qt-icon{font-size:48px;text-align:center;margin:16px 0}.qt-txt{font-size:20px;line-height:1.5;text-align:center;color:var(--t1,#1a1a1a);margin:16px 0;font-style:italic}.qt-auth{display:block;text-align:right;margin-top:8px;font-size:14px;color:var(--t2,#525252);font-style:normal}.qt-refl{margin-top:20px;padding:16px;background:var(--obg,#fafafa);border-radius:12px;border-left:4px solid var(--acc,#3b82f6);font-size:14px;color:var(--t1)}.fb{display:flex;align-items:center;gap:12px;padding:16px;background:#ecfdf5;border:1px solid #a7f3d0;border-radius:12px;margin-top:16px}.fi{width:32px;height:32px;border-radius:50%;background:#10b981;color:#fff;display:flex;align-items:center;justify-content:center;font-weight:700}.ft{font-weight:600;font-size:15px}.nb{width:100%;padding:14px;border-radius:12px;font-weight:600;font-size:15px;cursor:pointer;background:var(--bg);color:var(--acc);border:2px solid var(--acc);margin-top:16px}.nb:hover{background:var(--acc);color:#fff}.ft{display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:16px;border-top:1px solid var(--bd)}.xp{font-weight:700;color:var(--acc);font-size:14px}.et{font-size:13px;color:var(--t2)}@media(prefers-color-scheme:dark){.c{--bg:#1e1e1e;--bd:#333;--obg:#2a2a2a;--obd:#404040;--t1:#fafafa;--t2:#a3a3a3}}
+</style>

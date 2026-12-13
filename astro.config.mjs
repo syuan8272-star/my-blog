@@ -1,7 +1,7 @@
 import { defineConfig } from 'astro/config';
 
 export default defineConfig({
-  site: 'https://tally.app',
+  site: 'https://shengyuan.app',
   trailingSlash: 'never',
   build: {
     inlineStylesheets: 'auto',

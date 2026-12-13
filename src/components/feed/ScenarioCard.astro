@@ -1,0 +1,22 @@
+---
+interface Props { card: any; topicColor: string; topicIcon: string; topicName: string; }
+const { card, topicColor, topicIcon, topicName } = Astro.props;
+---
+<div class="c sc" data-id="{card.id}" data-xp="{card.xpReward}" data-choices="{Buffer.from(JSON.stringify(card.content.choices||[])).toString('base64')}">
+  <div class="hd"><span class="tp" style="--tc:{topicColor}">{topicIcon} {topicName}</span><span class="df {card.difficulty}">{card.difficulty}</span></div>
+  <h3>{card.title}</h3>
+  <div class="sc-icon">🎭</div>
+  <p class="sc-txt">{card.content.scenarioText}</p>
+  <div class="ch">{card.content.choices?.map((ch:any,i:number)=>`<button class="ch" data-i="${i}"><span class="ch-txt">${ch.text}</span></button>`).join('')||''}</div>
+  <div class="out hid"><div class="out-txt"></div></div>
+  <button class="nb hid">Next →</button>
+  <div class="ft"><span class="xp">+{card.xpReward} XP</span><span class="et">⏱ {card.estimatedTime}s</span></div>
+</div>
+
+<script is:inline>
+const e=document.currentScript?.parentElement;if(!e)return;const id=e.dataset.id,xp=+e.dataset.xp,chs=e.querySelectorAll('.ch'),out=e.querySelector('.out'),ot=e.querySelector('.out-txt'),nb=e.querySelector('.nb');let dn=!1;const cs=JSON.parse(atob(e.dataset.choices)||'[]');chs.forEach((b,i)=>b.onclick=()=>{if(dn)return;dn=!0;const c=cs[i];chs.forEach(x=>x.classList.add('dis'));b.classList.add('sel');ot.innerHTML=`<strong>Result:</strong> ${c.outcome}<br><small>Trait: ${c.trait||'—'}</small>`;out.classList.remove('hid');dispatchEvent(new CustomEvent('card:complete',{detail:{cardId:id,xp:xp+c.xpBonus}}))});if(nb)nb.onclick=()=>dispatchEvent(new CustomEvent('card:next',{detail:{cardId:id}}))
+</script>
+
+<style>
+.c{background:var(--bg,#fff);border-radius:16px;padding:24px;box-shadow:0 2px 8px #00000014;border:1px solid var(--bd,#e5e5e5)}.hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.tp{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--tc);background:color-mix(in srgb,var(--tc) 15%,transparent);padding:4px 10px;border-radius:20px}.df{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;padding:3px 8px;border-radius:6px}.df.easy{background:#dcfce7;color:#166534}.df.medium{background:#fef3c7;color:#92400e}.df.hard{background:#fee2e2;color:#991b1b}h3{font-size:18px;font-weight:700;margin:0 0 12px;line-height:1.3}.sc-icon{font-size:48px;text-align:center;margin:16px 0}.sc-txt{font-size:16px;line-height:1.7;color:var(--t1,#1a1a1a)}.ch{display:flex;flex-direction:column;gap:10px;margin-top:20px}.ch button{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--obg,#fafafa);border:2px solid var(--obd,#e5e5e5);border-radius:12px;cursor:pointer;transition:all .15s;text-align:left}.ch button:hover:not(.dis){background:var(--ohv,#f0f0f0)}.ch button.sel{border-color:var(--acc,#3b82f6);background:color-mix(in srgb,var(--acc) 10%,var(--obg))}.ch button.dis{cursor:not-allowed}.ch-txt{font-size:15px;flex:1}.out{margin-top:16px;padding:16px;background:var(--obg,#fafafa);border-radius:12px;border:1px solid var(--obd,#e5e5e5);display:none}.out-txt{font-size:14px;line-height:1.6}.nb{width:100%;padding:14px;border-radius:12px;font-weight:600;font-size:15px;cursor:pointer;background:var(--bg);color:var(--acc);border:2px solid var(--acc);display:none;margin-top:16px}.nb:hover{background:var(--acc);color:#fff}.ft{display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:16px;border-top:1px solid var(--bd)}.xp{font-weight:700;color:var(--acc);font-size:14px}.et{font-size:13px;color:var(--t2)}@media(prefers-color-scheme:dark){.c{--bg:#1e1e1e;--bd:#333;--obg:#2a2a2a;--obd:#404040;--ohv:#333;--t1:#fafafa;--t2:#a3a3a3}}
+</style>

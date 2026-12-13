@@ -1,0 +1,28 @@
+---
+interface Props { card: any; topicColor: string; topicIcon: string; topicName: string; }
+const { card, topicColor, topicIcon, topicName } = Astro.props;
+---
+<div class="card poll" data-id="{card.id}" data-xp="{card.xpReward}">
+  <div class="hd"><span class="topic" style="--tc:{topicColor}">{topicIcon} {topicName}</span><span class="diff {card.difficulty}">{card.difficulty}</span></div>
+  <h3>{card.title}</h3>
+  <div class="poll-icon">📊</div>
+  <p class="poll-q">{card.content.pollQuestion}</p>
+  <div class="poll-opts" role="radiogroup">
+    {card.content.pollOptions.map((o,i)=><button class="popt" data-i={i} role="radio"><span class="pbar"><span class="pfill" style="width:0%"></span></span><span class="ptxt">{o}</span><span class="pct">0%</span></button>)}
+  </div>
+  <button class="vote hid" disabled>Vote</button>
+  <div class="results hid">
+    <p class="res-title">Community Results:</p>
+    <div class="res-bars">{card.content.pollOptions.map((o,i)=><div class="rbar"><span>{o}</span><div class="rbar-bg"><span class="rfill" style="width:0%"></span></div><span class="rpct">0%</span></div>)}</div>
+  </div>
+  <button class="nb hid">Next →</button>
+  <div class="ftr"><span class="xp">+{card.xpReward} XP</span><span class="et">⏱ {card.estimatedTime}s</span></div>
+</div>
+
+<script is:inline>
+const e=document.currentScript?.parentElement;if(!e)return;const id=e.dataset.id,xp=+e.dataset.xp,opts=e.querySelectorAll('.popt'),vote=e.querySelector('.vote'),res=e.querySelector('.results'),nb=e.querySelector('.nb');let sel=-1,voted=!1;const mock=[Math.random(),Math.random(),Math.random(),Math.random()];const sum=mock.reduce((a,b)=>a+b,0);const pct=mock.map(x=>Math.round(x/sum*100));opts.forEach((o,i)=>o.onclick=()=>{if(voted)return;opts.forEach(x=>x.classList.remove('sel'));o.classList.add('sel');sel=i;vote.disabled=!1});if(vote)vote.onclick=()=>{if(voted||sel===-1)return;voted=!0;opts.forEach((o,i)=>{o.classList.add('dis');const f=o.querySelector('.pfill');if(f)f.style.width=pct[i]+'%';o.querySelector('.pct').textContent=pct[i]+'%'});vote.classList.add('hid');res?.classList.remove('hid');res.querySelectorAll('.rfill').forEach((f,i)=>f.style.width=pct[i]+'%');res.querySelectorAll('.rpct').forEach((s,i)=>s.textContent=pct[i]+'%');dispatchEvent(new CustomEvent('card:complete',{detail:{cardId:id,xp}}))};if(nb)nb.onclick=()=>dispatchEvent(new CustomEvent('card:next',{detail:{cardId:id}}))
+</script>
+
+<style>
+.card{background:var(--bg,#fff);border-radius:16px;padding:24px;box-shadow:0 2px 8px #00000014;border:1px solid var(--bd,#e5e5e5)}.hd{display:flex;justify-content:space-between;align-items:center;margin-bottom:16px}.topic{display:flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--tc);background:color-mix(in srgb,var(--tc) 15%,transparent);padding:4px 10px;border-radius:20px}.diff{font-size:11px;font-weight:700;text-transform:uppercase;letter-spacing:.5px;padding:3px 8px;border-radius:6px}.diff.easy{background:#dcfce7;color:#166534}.diff.medium{background:#fef3c7;color:#92400e}.diff.hard{background:#fee2e2;color:#991b1b}h3{font-size:18px;font-weight:700;margin:0 0 12px;line-height:1.3}.poll-icon{font-size:48px;text-align:center;margin:16px 0}.poll-q{font-size:16px;font-weight:500;text-align:center;margin-bottom:20px}.poll-opts{display:flex;flex-direction:column;gap:10px}.popt{display:flex;align-items:center;gap:12px;padding:14px 16px;background:var(--obg,#fafafa);border:2px solid var(--obd,#e5e5e5);border-radius:12px;cursor:pointer;transition:all .15s;width:100%;text-align:left}.popt:hover:not(.dis){background:var(--ohv,#f0f0f0)}.popt.sel{border-color:var(--acc,#3b82f6);background:color-mix(in srgb,var(--acc) 10%,var(--obg))}.popt.dis{cursor:not-allowed}.pbar{flex:1;height:8px;background:var(--obd,#e5e5e5);border-radius:4px;overflow:hidden}.pfill{height:100%;background:var(--acc,#3b82f6);transition:width .3s ease}.ptxt{font-size:15px;flex:1}.pct{font-size:13px;font-weight:600;color:var(--t2,#525252);min-width:40px;text-align:right}.vote{width:100%;padding:14px;border-radius:12px;font-weight:600;font-size:15px;background:var(--acc,#3b82f6);color:#fff;border:none;cursor:pointer;margin-top:16px}.vote:disabled{opacity:.5;cursor:not-allowed}.results{margin-top:16px;padding:16px;background:var(--obg,#fafafa);border-radius:12px;border:1px solid var(--obd,#e5e5e5)}.res-title{font-weight:600;margin-bottom:12px}.res-bars{display:flex;flex-direction:column;gap:10px}.rbar{display:flex;align-items:center;gap:12px}.rbar span:first-child{font-size:14px;min-width:120px}.rbar-bg{flex:1;height:8px;background:var(--obd,#e5e5e5);border-radius:4px;overflow:hidden}.rfill{height:100%;background:var(--acc,#3b82f6);transition:width .3s ease}.rpct{font-size:13px;font-weight:600;color:var(--t2,#525252);min-width:40px;text-align:right}.nb{width:100%;padding:14px;border-radius:12px;font-weight:600;font-size:15px;cursor:pointer;background:var(--bg,#fff);color:var(--acc,#3b82f6);border:2px solid var(--acc,#3b82f6);display:none;margin-top:16px}.nb:hover{background:var(--acc,#3b82f6);color:#fff}.ftr{display:flex;justify-content:space-between;align-items:center;margin-top:20px;padding-top:16px;border-top:1px solid var(--bd,#e5e5e5)}.xp{font-weight:700;color:var(--acc,#3b82f6);font-size:14px}.et{font-size:13px;color:var(--t2,#525252)}@media(prefers-color-scheme:dark){.card{--bg:#1e1e1e;--bd:#333;--obg:#2a2a2a;--obd:#404040;--ohv:#333;--t1:#fafafa;--t2:#a3a3a3}}
+</style>
