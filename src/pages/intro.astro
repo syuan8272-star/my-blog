@@ -1,0 +1,54 @@
+---
+import Layout from '../layouts/Layout.astro';
+---
+<Layout title="ShengYuan | Free Micro-Learning — Turn your scroll into a skill">
+  <main class="intro">
+    <header>
+      <span class="brand">SHENGYUAN</span><span class="rule"></span><span class="tag">Turn your scroll into a skill</span>
+      <span class="spacer"></span>
+      <span class="steps"><i class="on"></i><i></i></span>
+      <a href="/feed" class="skip">Skip</a>
+    </header>
+    <section>
+      <p class="eyebrow">TWO AND A HALF HOURS A DAY</p>
+      <h1>You were going to<br /><span>scroll anyway.</span></h1>
+      <p class="lede">That's the average time spent in a feed. ShengYuan keeps the motion and replaces the noise — one idea per card, drawn from psychology, science, and decision-making.</p>
+      <dl>
+        <div><dt>1,240+</dt><dd>Cards in the feed</dd></div>
+        <div><dt>3</dt><dd>Reading levels</dd></div>
+        <div><dt>$0</dt><dd>Subscription, ever</dd></div>
+      </dl>
+      <a href="/feed" class="cta">Show me a card <span aria-hidden="true">→</span></a>
+      <p class="fine">Free. No account required.</p>
+    </section>
+  </main>
+</Layout>
+
+<style is:global>
+  body { margin: 0; background: #0A0A0B; }
+</style>
+<style>
+  .intro { min-height: 100vh; color: #fff; background: radial-gradient(ellipse at 50% 0%, #1a1a1c 0%, #0A0A0B 60%); -webkit-font-smoothing: antialiased;
+    font-family: -apple-system, system-ui, "Segoe UI", Roboto, "Helvetica Neue", sans-serif; }
+  header { display: flex; align-items: center; gap: 12px; padding: 28px 40px; font-size: 11px; }
+  .brand { letter-spacing: .42em; font-weight: 600; color: rgba(255,255,255,.45); }
+  .rule { width: 32px; height: 1px; background: rgba(255,255,255,.2); }
+  .tag { color: rgba(255,255,255,.25); letter-spacing: .025em; }
+  .spacer { flex: 1; }
+  .steps { display: flex; gap: 4px; margin-right: 8px; }
+  .steps i { width: 24px; height: 2px; border-radius: 2px; background: rgba(255,255,255,.2); }
+  .steps i.on { background: rgba(255,255,255,.8); }
+  .skip { color: rgba(255,255,255,.35); text-decoration: none; font-weight: 500; letter-spacing: .025em; }
+  section { max-width: 520px; margin: 0 auto; padding: 100px 20px 60px; }
+  .eyebrow { font-size: 11px; font-weight: 500; letter-spacing: .3em; color: rgba(200,168,124,.7); margin: 0 0 28px; }
+  h1 { font-size: clamp(38px, 6vw, 54px); line-height: 1.1; font-weight: 600; letter-spacing: -.03em; margin: 0 0 28px; }
+  h1 span { color: rgba(255,255,255,.4); }
+  .lede { font-size: 16px; line-height: 1.5; color: rgba(255,255,255,.55); max-width: 380px; margin: 0 0 40px; }
+  dl { display: flex; margin: 0 0 40px; padding: 24px 0; border-block: 1px solid rgba(255,255,255,.08); }
+  dl div { flex: 1; }
+  dt { font-size: 20px; font-weight: 600; letter-spacing: -.025em; color: rgba(255,255,255,.9); }
+  dd { margin: 4px 0 0; font-size: 11px; color: rgba(255,255,255,.35); }
+  .cta { display: flex; justify-content: center; gap: 10px; padding: 16px 0; border-radius: 9999px; background: #F5F0E8; color: #0A0A0B; font-size: 14px; font-weight: 500; text-decoration: none; }
+  .fine { text-align: center; font-size: 11px; color: rgba(255,255,255,.25); margin: 20px 0 0; }
+  @media (max-width: 600px) { header { padding: 20px; } .tag, .rule { display: none; } section { padding-top: 60px; } }
+</style>

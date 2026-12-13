@@ -1,216 +1,130 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { allCards, cardsByTopic, TOPICS } from '../data/index';
-import { getPreferences } from '../lib/preferences';
-import { generateFeed } from '../lib/feed';
+import { allCards, TOPICS } from '../data/index';
 
-const prefs = getPreferences();
-const selectedTopics = prefs.selectedTopics || [];
-const completedCardIds = prefs.completedCardIds || [];
-
-// Generate initial cards for server render
-const initialCards = selectedTopics.length > 0
-  ? generateFeed({ selectedTopics, completedCardIds, count: 5 })
-  : generateFeed({ selectedTopics: [], completedCardIds, count: 5 });
-
-const topicMeta = (topicKey) => {
-  const t = TOPICS[topicKey];
-  return t ? { color: t.color, icon: t.icon, name: t.name } : { color: '#888', icon: '⬜', name: topicKey };
-};
-
-const renderCard = (card) => {
-  const m = topicMeta(card.topic);
-  const topicColor = m.color;
-  
-  let cardContent = '';
-  switch (card.type) {
-    case 'quiz':
-      cardContent = `<p class="card-question">${card.content.question}</p>
-        <div class="card-options" role="radiogroup">
-          ${card.content.options.map((o, i) => `<button class="option-btn" data-i="${i}" role="radio"><span class="option-letter">${String.fromCharCode(65+i)}</span><span class="option-text">${o}</span></button>`).join('')}
-        </div>
-        <div class="feedback hid"><div class="feedback-icon"></div><div class="feedback-text"><div class="feedback-title"></div><div class="feedback-desc"></div></div></div>
-        <button class="btn btn-primary btn-next hid" disabled>Submit</button>
-        <button class="btn btn-primary btn-next hid">Next →</button>`;
-      break;
-    case 'flashcard':
-      cardContent = `<div class="flashcard-container" data-side="front">
-        <div class="flashcard-inner">
-          <div class="flashcard-side flashcard-front"><p>${card.content.front}</p>${card.content.hint ? `<p class="flashcard-hint">💡 ${card.content.hint}</p>` : ''}</div>
-          <div class="flashcard-side flashcard-back"><p>${card.content.back}</p></div>
-        </div>
-      </div>
-      <button class="btn btn-primary flashcard-flip-btn">Flip</button>
-      <div class="feedback hid"><div class="feedback-icon">✓</div><div class="feedback-text"><div class="feedback-title">Got it!</div></div></div>
-      <button class="btn btn-primary btn-next hid">Next →</button>`;
-      break;
-    case 'fact':
-      cardContent = `<div class="fact-icon">💡</div>
-        <p class="fact-text">${card.content.factText}</p>
-        ${card.content.source ? `<p class="fact-source">Source: ${card.content.source}</p>` : ''}
-        ${card.content.relatedFacts?.length ? `<details class="fact-related"><summary>Related facts</summary><ul>${card.content.relatedFacts.map(f => `<li>${f}</li>`).join('')}</ul></details>` : ''}
-        <div class="feedback"><div class="feedback-icon">✓</div><div class="feedback-text"><div class="feedback-title">Learned!</div></div></div>
-        <button class="btn btn-primary btn-next">Next →</button>`;
-      break;
-    case 'scenario':
-      cardContent = `<div class="scenario-icon">🎭</div>
-        <p class="scenario-text">${card.content.scenarioText}</p>
-        <div class="scenario-choices">
-          ${card.content.choices?.map((ch, i) => `<button class="scenario-choice" data-i="${i}"><span>${ch.text}</span></button>`).join('') || ''}
-        </div>
-        <div class="scenario-outcome hid"><div class="scenario-outcome-title"></div><div class="scenario-outcome-desc"></div><span class="scenario-trait"></span></div>
-        <button class="btn btn-primary btn-next hid">Next →</button>`;
-      break;
-    case 'poll':
-      cardContent = `<div class="poll-icon">📊</div>
-        <p class="poll-question">${card.content.pollQuestion}</p>
-        <div class="poll-options" role="radiogroup">
-          ${card.content.pollOptions.map((o, i) => `<button class="option-btn poll-option-btn" data-i="${i}" role="radio"><span class="option-text">${o}</span><span class="poll-pct">0%</span></button>`).join('')}
-        </div>
-        <button class="btn btn-primary btn-next vote-btn hid" disabled>Vote</button>
-        <div class="poll-results hid">
-          <p class="poll-results-title">Community Results:</p>
-          <div class="poll-results-bars">
-            ${card.content.pollOptions.map((o, i) => `<div class="poll-result-bar"><span>${o}</span><div class="poll-option-bar"><div class="poll-option-fill" style="width:0%"></div></div><span class="poll-option-pct">0%</span></div>`).join('')}
-          </div>
-        </div>
-        <button class="btn btn-primary btn-next hid">Next →</button>`;
-      break;
-    case 'quote':
-      cardContent = `<div class="quote-icon">💭</div>
-        <blockquote class="quote-text">"${card.content.quoteText}"</blockquote>
-        <cite class="quote-author">— ${card.content.author}</cite>
-        ${card.content.reflectionPrompt ? `<p class="quote-reflection">🤔 ${card.content.reflectionPrompt}</p>` : ''}
-        <div class="feedback"><div class="feedback-icon">✓</div><div class="feedback-text"><div class="feedback-title">Reflected!</div></div></div>
-        <button class="btn btn-primary btn-next">Next →</button>`;
-      break;
-    case 'micro-lesson':
-      const steps = card.content.lessonSteps || [];
-      cardContent = `<div class="progress-bar"><div class="progress-track"><div class="progress-fill" style="width:0%"></div></div><span class="progress-label">1/${steps.length}</span></div>
-        <div class="lesson-content" data-step="0"><p>${steps[0]?.content || ''}</p></div>
-        <div class="lesson-nav"><button class="btn btn-secondary lesson-nav-btn lesson-prev hid" disabled>Back</button><button class="btn btn-primary lesson-nav-btn lesson-next">Continue →</button></div>
-        <div class="feedback hid"><div class="feedback-icon">✓</div><div class="feedback-text"><div class="feedback-title">Done!</div></div></div>
-        <button class="btn btn-primary btn-next hid">Next →</button>`;
-      break;
-  }
-  
-  return `
-    <article class="card-interactive feed-card" data-card-id="${card.id}" data-card-type="${card.type}" data-topic-color="${topicColor}" data-xp="${card.xpReward}" data-correct="${card.content.correctAnswer ?? ''}" data-choices="${card.content.choices ? encodeURIComponent(JSON.stringify(card.content.choices)) : ''}" data-steps="${card.content.lessonSteps ? encodeURIComponent(JSON.stringify(card.content.lessonSteps)) : ''}" data-poll-options="${card.content.pollOptions ? encodeURIComponent(JSON.stringify(card.content.pollOptions)) : ''}">
-      <div class="card-header">
-        <span class="badge badge-topic" style="--topic-color: ${topicColor}">${m.icon} ${m.name}</span>
-        <span class="badge badge-difficulty ${card.difficulty}">${card.difficulty}</span>
-      </div>
-      <h3 class="card-title">${card.title}</h3>
-      <div class="card-body">${cardContent}</div>
-      <div class="card-footer">
-        <span class="xp-reward">+${card.xpReward} XP</span>
-        <span class="est-time">⏱ ${card.estimatedTime}s</span>
-      </div>
-    </article>
-  `;
-};
-
-const initialHTML = initialCards.map(renderCard).join('');
+// Flatten every card type into prompt + hidden insight for tap-to-reveal.
+const cards = allCards.map((c) => {
+  const k = c.content;
+  const prompt = k.question ?? k.front ?? k.pollQuestion ?? k.scenarioText ?? k.quoteText ?? k.factText ?? c.title;
+  const answer = k.options && k.correctAnswer !== undefined ? k.options[k.correctAnswer] : '';
+  const reveal = [answer, k.back, k.explanation, k.choices?.[0]?.outcome, k.reflectionPrompt, k.relatedFacts?.join(' · '), k.source].filter(Boolean).join(' — ');
+  return { id: c.id, topic: c.topic, title: c.title, prompt, reveal };
+});
+const shelves = Object.entries(TOPICS).map(([id, t]) => ({ id, name: t.name, n: cards.filter((c) => c.topic === id).length })).filter((s) => s.n);
 ---
-
-<Layout title="ShengYuan — Learn Something New Every Day">
-  <header class="top-bar">
-    <div class="top-bar-inner">
-      <a href="/" class="logo"><span class="logo-icon">🧠</span><span class="logo-text">Sheng<span class="gold">Yuan</span></span></a>
-      <div class="top-bar-stats">
-        <div class="stat"><span class="stat-value" id="streak-count">0</span><span class="stat-label">Streak</span></div>
-        <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-value" id="xp-count">0</span><span class="stat-label">XP</span></div>
-        <div class="stat-divider"></div>
-        <div class="stat"><span class="stat-value" id="level-badge">Lv.1</span><span class="stat-label">Level</span></div>
-      </div>
-      <div class="top-bar-actions">
-        <button class="icon-btn" id="topic-btn" aria-label="Topics"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></button>
-        <button class="icon-btn" id="settings-btn" aria-label="Settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="3"></circle></svg></button>
-      </div>
-    </div>
-    <div class="xp-bar-container"><div class="xp-bar"><div class="xp-fill" id="xp-fill"></div></div></div>
+<Layout title="ShengYuan | Free Micro-Learning — Beat doomscrolling with knowledge">
+  <header class="top">
+    <a href="/" class="logo">Sheng<b>Yuan</b> <span class="v">v2</span></a>
+    <nav class="pills" id="tabs">
+      <button data-tab="home" class="on">Home</button>
+      <button data-tab="saved">Saved</button>
+      <a href="/intro">About</a>
+    </nav>
+    <a href="/feed" class="signin">Classic feed</a>
   </header>
 
-  <main class="feed-container" id="feed-container" role="feed">
-    <div class="feed-list" id="feed-list">{initialHTML}</div>
-    <div class="feed-loader hidden" id="feed-loader"><div class="spinner"></div>Loading more…</div>
-    <div class="feed-end hidden" id="feed-end">You caught up ✨</div>
-  </main>
+  <div class="shell">
+    <aside id="shelves">
+      <input id="q" type="search" placeholder="Search cards and topics" aria-label="Search cards and topics" />
+      <p class="lab">SHELVES</p>
+      <button data-shelf="" class="on">For You</button>
+      {shelves.map((s) => <button data-shelf={s.id}>{s.name}<span>{s.n}</span></button>)}
+    </aside>
 
-  <!-- Onboarding Modal - Multi-step -->
-  <div class="modal-overlay hidden" id="onboarding-modal">
-    <div class="modal">
-      <div class="modal-header"><h2>Welcome to ShengYuan</h2></div>
-      <div class="modal-body">
-        <div class="onboarding-progress" id="onboarding-progress">
-          <div class="onboarding-progress-step active"><div class="onboarding-progress-fill"></div></div>
-          <div class="onboarding-progress-step"><div class="onboarding-progress-fill"></div></div>
-          <div class="onboarding-progress-step"><div class="onboarding-progress-fill"></div></div>
-        </div>
-        <div class="onboarding-steps" id="onboarding-steps">
-          <!-- Step 1: Welcome -->
-          <div class="onboarding-step" data-step="1">
-            <h3 class="onboarding-title">Learn something new every day</h3>
-            <p class="onboarding-subtitle">Bite-sized lessons that fit in your pocket</p>
-            <div class="onboarding-features">
-              <div class="onboarding-feature"><span class="onboarding-feature-icon">🎯</span><div class="onboarding-feature-text"><div class="onboarding-feature-title">Micro-learning</div><div class="onboarding-feature-desc">15-60 second cards you can complete anywhere</div></div></div>
-              <div class="onboarding-feature"><span class="onboarding-feature-icon">🧠</span><div class="onboarding-feature-text"><div class="onboarding-feature-title">Smart feed</div><div class="onboarding-feature-desc">Personalized based on your interests & progress</div></div></div>
-              <div class="onboarding-feature"><span class="onboarding-feature-icon">🏆</span><div class="onboarding-feature-text"><div class="onboarding-feature-title">Track progress</div><div class="onboarding-feature-desc">Streaks, XP, levels & achievements</div></div></div>
-            </div>
-            <button class="btn btn-primary btn-lg" id="onboarding-next-1">Get Started</button>
+    <main id="feed">
+      {cards.map((c) => (
+        <article class="card" data-topic={c.topic} data-id={c.id} data-text={`${c.title} ${c.prompt} ${TOPICS[c.topic].name}`.toLowerCase()}>
+          <div class="body">
+            <p class="kicker">{TOPICS[c.topic].name}</p>
+            <h2>{c.title}</h2>
+            <p class="prompt">{c.prompt}</p>
+            <p class="reveal" hidden>{c.reveal}</p>
+            {c.reveal && <button class="tap">Tap to reveal insight</button>}
           </div>
-          <!-- Step 2: Topic Selection -->
-          <div class="onboarding-step hidden" data-step="2">
-            <h3 class="onboarding-title">What interests you?</h3>
-            <p class="onboarding-subtitle">Pick at least 3 topics to personalize your feed</p>
-            <div class="topic-grid" id="topic-grid">
-              {Object.entries(TOPICS).map(([key, t]) => (
-                <button class="topic-pill" data-topic={key}>
-                  <span class="topic-pill-icon">{t.icon}</span>
-                  <span class="topic-pill-name">{t.name}</span>
-                </button>
-              ))}
-            </div>
-            <button class="btn btn-primary btn-lg" id="onboarding-next-2" disabled>Continue</button>
+          <div class="actions">
+            <button data-a="share" aria-label="Share">↗</button>
+            <button data-a="dislike" aria-label="Dislike">👎</button>
+            <button data-a="like" aria-label="Like">👍</button>
+            <button data-a="save" aria-label="Save">🔖</button>
           </div>
-          <!-- Step 3: Ready -->
-          <div class="onboarding-step hidden" data-step="3">
-            <h3 class="onboarding-title">You're all set! 🎉</h3>
-            <p class="onboarding-subtitle">Start your learning journey now</p>
-            <button class="btn btn-primary btn-lg" id="onboarding-complete">Start Learning</button>
-          </div>
-        </div>
-      </div>
-    </div>
+        </article>
+      ))}
+      <p id="empty" hidden>Nothing here yet.</p>
+    </main>
   </div>
-
-  <!-- Settings Modal -->
-  <div class="modal-overlay hidden" id="settings-modal">
-    <div class="modal">
-      <div class="modal-header"><h2>Settings</h2><button class="icon-btn" id="close-settings"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><line x1="18" y1="6" x2="6" y2="18"></line><line x1="6" y1="6" x2="18" y2="18"></line></svg></button></div>
-      <div class="modal-body">
-        <div class="setting-row"><span class="setting-label">Sound</span><div class="toggle checked" id="sound-toggle"></div></div>
-        <div class="setting-row"><span class="setting-label">Haptics</span><div class="toggle checked" id="haptics-toggle"></div></div>
-        <div class="setting-row"><span class="setting-label">Reduced Motion</span><div class="toggle" id="reduced-motion-toggle"></div></div>
-        <div class="setting-row"><span class="setting-label">Dark Mode</span><div class="toggle checked" id="dark-mode-toggle"></div></div>
-        <div style="margin-top:24px"><h3 style="font-size:13px;color:var(--text-tertiary);margin-bottom:12px;">Topics</h3><div class="topic-grid" id="settings-topic-grid">{Object.entries(TOPICS).map(([key, t]) => (<button class="topic-pill" data-topic={key}><span class="topic-pill-icon">{t.icon}</span><span class="topic-pill-name">{t.name}</span></button>))}</div></div>
-        <div class="setting-row" style="margin-top:24px"><button class="btn-danger" id="reset-data">Reset all progress</button></div>
-      </div>
-    </div>
-  </div>
-
-  <!-- Celebration Overlay -->
-  <div class="celebration-overlay hidden" id="celebration-overlay"></div>
-
-  <footer class="site-footer"><p>ShengYuan — Free microlearning</p><p class="footer-links"><a href="#">Privacy</a> · <a href="#">Terms</a></p></footer>
-
-  <!-- Bottom Navigation -->
-  <nav class="bottom-nav" id="bottom-nav">
-    <button class="bottom-nav-item active" data-nav="feed" aria-label="Feed"><span class="bottom-nav-icon">🏠</span><span class="bottom-nav-label">Home</span></button>
-    <button class="bottom-nav-fab" id="fab-topics" aria-label="Topics"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.5"><path d="M3 9l9-7 9 7v11a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2z"></path><polyline points="9 22 9 12 15 12 15 22"></polyline></svg></button>
-    <button class="bottom-nav-item" data-nav="profile" aria-label="Profile"><span class="bottom-nav-icon">👤</span><span class="bottom-nav-label">Profile</span></button>
-  </nav>
-
-  <script type="module" src="/src/scripts/index.js"></script>
 </Layout>
+
+<script>
+  const $ = (s: string) => [...document.querySelectorAll<HTMLElement>(s)];
+  const store = (k: string) => new Set<string>(JSON.parse(localStorage.getItem(k) || '[]'));
+  const saved = store('saved'), liked = store('liked');
+  let shelf = '', tab = 'home';
+
+  function render() {
+    const q = (document.getElementById('q') as HTMLInputElement).value.toLowerCase();
+    let shown = 0;
+    $('.card').forEach((c) => {
+      const ok = (!shelf || c.dataset.topic === shelf) && c.dataset.text!.includes(q) && (tab === 'home' || saved.has(c.dataset.id!));
+      c.hidden = !ok; shown += +ok;
+      c.querySelector('[data-a=save]')!.classList.toggle('on', saved.has(c.dataset.id!));
+      c.querySelector('[data-a=like]')!.classList.toggle('on', liked.has(c.dataset.id!));
+    });
+    document.getElementById('empty')!.hidden = shown > 0;
+  }
+  const persist = () => { localStorage.setItem('saved', JSON.stringify([...saved])); localStorage.setItem('liked', JSON.stringify([...liked])); };
+
+  document.getElementById('shelves')!.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>('button'); if (!b) return;
+    shelf = b.dataset.shelf!; $('#shelves button').forEach((x) => x.classList.toggle('on', x === b)); render();
+  });
+  document.getElementById('q')!.addEventListener('input', render);
+  document.getElementById('tabs')!.addEventListener('click', (e) => {
+    const b = (e.target as HTMLElement).closest<HTMLElement>('button'); if (!b) return;
+    tab = b.dataset.tab!; $('#tabs button').forEach((x) => x.classList.toggle('on', x === b)); render();
+  });
+  document.getElementById('feed')!.addEventListener('click', (e) => {
+    const t = e.target as HTMLElement, card = t.closest<HTMLElement>('.card'); if (!card) return;
+    if (t.classList.contains('tap')) { card.querySelector<HTMLElement>('.reveal')!.hidden = false; t.remove(); }
+    const a = t.closest<HTMLElement>('[data-a]')?.dataset.a, id = card.dataset.id!;
+    if (a === 'save') saved.has(id) ? saved.delete(id) : saved.add(id);
+    if (a === 'like') liked.has(id) ? liked.delete(id) : liked.add(id);
+    if (a === 'share') navigator.share?.({ title: card.querySelector('h2')!.textContent!, url: location.href }).catch(() => {});
+    persist(); render();
+  });
+  render();
+</script>
+
+<style is:global>
+  body { margin: 0; background: #f9fafb; color: #111827; font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
+</style>
+<style>
+  .top { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; padding: 12px 32px; background: #fff; border-bottom: 1px solid #e5e7eb; }
+  .logo { font-weight: 800; font-size: 20px; color: #111827; text-decoration: none; letter-spacing: -.02em; }
+  .logo b { background: linear-gradient(90deg, #0ea5a4, #2563eb); -webkit-background-clip: text; color: transparent; }
+  .v { font-size: 10px; font-weight: 700; padding: 2px 6px; margin-left: 6px; border-radius: 6px; background: #eef2ff; color: #4b5563; vertical-align: middle; }
+  .pills { display: flex; gap: 4px; padding: 4px; border: 1px solid #e5e7eb; border-radius: 16px; background: #f3f4f6; }
+  .pills button, .pills a { padding: 8px 20px; border: 0; border-radius: 12px; background: none; font: 600 14px inherit; color: #6b7280; cursor: pointer; text-decoration: none; }
+  .pills .on { background: #fff; color: #111827; box-shadow: 0 1px 3px #0001; }
+  .signin { padding: 8px 16px; border: 1px solid #e5e7eb; border-radius: 12px; font-size: 14px; font-weight: 600; color: #374151; text-decoration: none; }
+  .shell { display: flex; min-height: calc(100vh - 62px); }
+  aside { width: 264px; flex: none; padding: 16px; background: #fff; border-right: 1px solid #e5e7eb; position: sticky; top: 62px; height: calc(100vh - 62px); overflow-y: auto; box-sizing: border-box; }
+  aside input { width: 100%; box-sizing: border-box; padding: 12px 14px; border: 1px solid #e5e7eb; border-radius: 14px; font-size: 14px; margin-bottom: 20px; }
+  .lab { font-size: 11px; letter-spacing: .15em; color: #9ca3af; font-weight: 600; margin: 0 0 8px 4px; }
+  aside button { display: flex; justify-content: space-between; width: 100%; padding: 12px 14px; margin-bottom: 4px; border: 0; border-radius: 12px; background: none; font: 600 14px inherit; color: #4b5563; cursor: pointer; text-align: left; }
+  aside button span { font-size: 12px; color: #9ca3af; }
+  aside button.on { background: #0f172a; color: #fff; }
+  main { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 28px; padding: 40px 20px 100px; }
+  .card { width: 100%; max-width: 760px; border-radius: 32px; background: #fff; box-shadow: 0 20px 50px -20px #0002; overflow: hidden; }
+  .card[hidden], #empty[hidden] { display: none; }
+  .body { padding: 28px 32px; background: linear-gradient(160deg, #03140f, #020617 60%); color: #e5e7eb; min-height: 260px; }
+  .kicker { margin: 0 0 6px; font: 700 11px ui-monospace, monospace; letter-spacing: .2em; text-transform: uppercase; color: #34d399; }
+  h2 { margin: 0 0 16px; font-size: 22px; color: #fff; }
+  .prompt { margin: 0 0 20px; line-height: 1.55; color: #9ca3af; }
+  .reveal { margin: 0; padding: 16px; border: 1px solid #064e3b; border-radius: 14px; background: #022c22; color: #a7f3d0; line-height: 1.55; }
+  .tap { width: 100%; padding: 14px; border: 1px solid #065f46; border-radius: 14px; background: #06281f; color: #34d399; font: 700 12px ui-monospace, monospace; letter-spacing: .15em; text-transform: uppercase; cursor: pointer; }
+  .actions { display: flex; justify-content: space-around; margin: 10px 14px; padding: 6px; border: 1px solid #e5e7eb; border-radius: 999px; background: #f8fafc; }
+  .actions button { padding: 8px 18px; border: 0; background: none; border-radius: 999px; font-size: 16px; cursor: pointer; opacity: .5; }
+  .actions button.on { opacity: 1; background: #e0f2fe; }
+  #empty { color: #9ca3af; }
+  @media (max-width: 767px) { aside { display: none; } .top { padding: 10px 16px; } .signin { display: none; } main { padding-top: 20px; } }
+</style>
