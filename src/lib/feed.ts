@@ -3,7 +3,7 @@
  * Balances: topic preferences, difficulty progression, spacing, variety
  */
 
-import { LearningCard, Topic } from '../data/types';
+import type { LearningCard, Topic } from '../data/types';
 import { allCards, cardsByTopic } from '../data';
 
 interface FeedOptions {

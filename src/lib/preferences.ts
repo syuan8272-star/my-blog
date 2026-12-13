@@ -3,7 +3,7 @@
  * Uses localStorage for persistence without requiring sign-in
  */
 
-import { Topic } from '../data/types';
+import type { Topic } from '../data/types';
 
 export interface UserPreferences {
   selectedTopics: Topic[];

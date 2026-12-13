@@ -1,4 +1,4 @@
-import { LearningCard } from './types';
+import type { LearningCard } from './types';
 
 export const scienceCards: LearningCard[] = [
   {

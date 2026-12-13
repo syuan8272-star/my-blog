@@ -928,6 +928,25 @@ function closeModal(modal) {
 // ========================================
 // Bottom Navigation
 // ========================================
+function initShelves() {
+  const shelves = document.querySelectorAll('.shelf');
+  shelves.forEach(btn => btn.addEventListener('click', () => {
+    shelves.forEach(b => b.classList.toggle('active', b === btn));
+    const topic = btn.dataset.topic;
+    savePrefs({ selectedTopics: topic ? [topic] : [] });
+    feedList.innerHTML = '';
+    currentFeed = [];
+    hasMore = true;
+    feedEnd.classList.add('hidden');
+    loadMore();
+  }));
+  document.getElementById('shelf-search')?.addEventListener('input', e => {
+    const q = e.target.value.toLowerCase();
+    shelves.forEach(b => { b.hidden = !!q && !b.textContent.toLowerCase().includes(q) && b.dataset.topic !== ''; });
+    feedList.querySelectorAll('.feed-card').forEach(c => { c.hidden = !!q && !c.textContent.toLowerCase().includes(q); });
+  });
+}
+
 function initBottomNav() {
   const navItems = bottomNav?.querySelectorAll('.bottom-nav-item');
   
@@ -1021,6 +1040,7 @@ function init() {
   
   // Initialize bottom nav
   initBottomNav();
+  initShelves();
   
   // Show onboarding if needed
   if (!prefs.hasCompletedOnboarding) {

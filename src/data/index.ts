@@ -2,7 +2,7 @@
  * Content Database - Core Types & Topic Config
  */
 
-import { LearningCard, Topic } from './types';
+import type { LearningCard, Topic } from './types';
 import { scienceCards } from './science';
 import { technologyCards } from './technology';
 import { historyCards } from './history';

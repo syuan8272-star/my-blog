@@ -605,3 +605,54 @@ a:hover { opacity: 0.8; }
    High Contrast Mode
    ======================================== */
 @media (prefers-contrast: high) { :root { --border: #ffffff; --border-hover: #ffffff; --text-secondary: #cccccc; --text-tertiary: #999999; } .light { --border: #000000; --border-hover: #000000; --text-secondary: #333333; --text-tertiary: #666666; } }
+
+/* ========================================
+   App shell: light chrome, dark centered card
+   ======================================== */
+body { background: #f9fafb; color: #111827; }
+.top-bar { background: #fff; border-bottom: 1px solid #e5e7eb; height: 64px; padding: 0 32px; backdrop-filter: none; }
+.top-bar-inner { height: 100%; max-width: none; display: grid; grid-template-columns: 1fr auto 1fr; align-items: center; }
+.top-bar .logo { color: #0f172a; gap: 10px; }
+.logo-badge { font-size: 10px; font-weight: 700; padding: 2px 8px; border-radius: 6px; background: #eef2ff; color: #475569; border: 1px solid #e2e8f0; }
+.pill-nav { display: flex; gap: 8px; padding: 6px; border-radius: 16px; background: #f8fafc; border: 1px solid #e2e8f0; }
+.pill-nav-item { display: flex; align-items: center; gap: 8px; padding: 9px 22px; border: 0; border-radius: 12px; background: transparent; color: #64748b; font: 600 14px var(--font-sans); cursor: pointer; }
+.pill-nav-item.active { background: #fff; color: #0f172a; box-shadow: 0 1px 3px rgba(15,23,42,.1); }
+.top-bar-stats { justify-self: end; color: #0f172a; }
+.top-bar-stats .stat-label { color: #94a3b8; }
+.top-bar-stats .stat-divider { background: #e5e7eb; }
+
+.app-shell { display: flex; align-items: flex-start; }
+.shelves { position: sticky; top: 64px; width: 300px; flex-shrink: 0; height: calc(100vh - 64px); overflow-y: auto; background: #fff; border-right: 1px solid #e5e7eb; padding: 24px 16px; }
+.shelf-search { display: flex; align-items: center; gap: 12px; padding: 0 16px; height: 44px; border: 1px solid #e2e8f0; border-radius: 12px; color: #94a3b8; box-shadow: 0 1px 2px rgba(15,23,42,.05); }
+.shelf-search input { flex: 1; border: 0; outline: 0; background: transparent; font: 500 14px var(--font-sans); color: #0f172a; }
+.shelves-label { margin: 22px 4px 12px; font-size: 11px; font-weight: 700; letter-spacing: .2em; color: #94a3b8; }
+.shelf { display: flex; justify-content: space-between; align-items: center; width: 100%; height: 40px; padding: 0 14px; margin-bottom: 4px; border: 0; border-radius: 12px; background: transparent; color: #374151; font: 600 14px var(--font-sans); cursor: pointer; text-align: left; }
+.shelf:hover { background: #f1f5f9; }
+.shelf.active { background: #0f172a; color: #fff; }
+.shelf-count { font-size: 12px; color: #94a3b8; }
+
+.feed-container { flex: 1; max-width: none; padding: 40px 24px 80px; }
+.feed-list { max-width: 760px; margin: 0 auto; gap: 40px; }
+.feed-card { --bg: #050a14; --bg-elevated: #0b1220; --text: #fff; --text-secondary: #b3b3b3; --text-tertiary: #737373; --border: #1e293b;
+  background: #050a14; color: #fff; border: 0; border-radius: 28px; min-height: 466px; display: flex; flex-direction: column; box-shadow: 0 20px 50px rgba(15,23,42,.18); transform: none !important; position: relative; padding-bottom: 64px; }
+.feed-card .action-bar { position: absolute; left: 10px; right: 10px; bottom: 10px; display: flex; justify-content: space-around; align-items: center; height: 44px; border-radius: 22px; background: #f1f5f9; }
+.feed-card .action-bar button { background: none; border: 0; font-size: 16px; opacity: .7; cursor: pointer; }
+.feed-card .action-bar button:hover { opacity: 1; }
+.bottom-nav { display: none; }
+@media (max-width: 900px) {
+  .shelves { display: none; }
+  .top-bar { padding: 0 12px; }
+  .top-bar-stats { display: none; }
+  .pill-nav-item { padding: 8px 12px; }
+  .bottom-nav { display: flex; }
+}
+.top-bar .stat { background: transparent; padding: 0 10px; }
+.top-bar .stat-value { color: #0f172a; }
+.top-bar .xp-bar-container { display: none; }
+.bottom-nav, .bottom-nav-fab { display: none !important; }
+@media (max-width: 900px) { .bottom-nav { display: flex !important; } }
+.feed-card .card-header { border-bottom: 1px solid #1e293b; padding: 14px 20px; }
+.feed-card .card-title { padding: 16px 20px 0; }
+.feed-card .card-body { padding: 8px 20px; flex: 1; }
+.feed-card .card-footer { padding: 8px 20px; }
+.hid { display: none !important; }
