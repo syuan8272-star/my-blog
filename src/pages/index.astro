@@ -57,21 +57,24 @@ const shelves = Object.entries(TOPICS).map(([id, t]) => ({ id, name: t.name, n: 
 <script>
   const $ = (s: string) => [...document.querySelectorAll<HTMLElement>(s)];
   const store = (k: string) => new Set<string>(JSON.parse(localStorage.getItem(k) || '[]'));
-  const saved = store('saved'), liked = store('liked');
+  const saved = store('saved'), liked = store('liked'), disliked = store('disliked');
   let shelf = '', tab = 'home';
 
   function render() {
     const q = (document.getElementById('q') as HTMLInputElement).value.toLowerCase();
     let shown = 0;
     $('.card').forEach((c) => {
-      const ok = (!shelf || c.dataset.topic === shelf) && c.dataset.text!.includes(q) && (tab === 'home' || saved.has(c.dataset.id!));
+      const id = c.dataset.id!;
+      const ok = (!shelf || c.dataset.topic === shelf) && c.dataset.text!.includes(q) && (tab === 'home' ? !disliked.has(id) : saved.has(id));
       c.hidden = !ok; shown += +ok;
-      c.querySelector('[data-a=save]')!.classList.toggle('on', saved.has(c.dataset.id!));
-      c.querySelector('[data-a=like]')!.classList.toggle('on', liked.has(c.dataset.id!));
+      c.querySelector('[data-a=save]')!.classList.toggle('on', saved.has(id));
+      c.querySelector('[data-a=like]')!.classList.toggle('on', liked.has(id));
     });
-    document.getElementById('empty')!.hidden = shown > 0;
+    const empty = document.getElementById('empty')!;
+    empty.hidden = shown > 0;
+    empty.textContent = tab === 'saved' && !saved.size ? 'Nothing saved yet — tap 🔖 on any card.' : 'Nothing here yet.';
   }
-  const persist = () => { localStorage.setItem('saved', JSON.stringify([...saved])); localStorage.setItem('liked', JSON.stringify([...liked])); };
+  const persist = () => { for (const [k, s] of [['saved', saved], ['liked', liked], ['disliked', disliked]] as const) localStorage.setItem(k, JSON.stringify([...s])); };
 
   document.getElementById('shelves')!.addEventListener('click', (e) => {
     const b = (e.target as HTMLElement).closest<HTMLElement>('button'); if (!b) return;
@@ -88,7 +91,12 @@ const shelves = Object.entries(TOPICS).map(([id, t]) => ({ id, name: t.name, n: 
     const a = t.closest<HTMLElement>('[data-a]')?.dataset.a, id = card.dataset.id!;
     if (a === 'save') saved.has(id) ? saved.delete(id) : saved.add(id);
     if (a === 'like') liked.has(id) ? liked.delete(id) : liked.add(id);
-    if (a === 'share') navigator.share?.({ title: card.querySelector('h2')!.textContent!, url: location.href }).catch(() => {});
+    if (a === 'dislike') disliked.add(id);
+    if (a === 'share') {
+      const title = card.querySelector('h2')!.textContent!, btn = t.closest('button')!;
+      if (navigator.share) navigator.share({ title, url: location.href }).catch(() => {});
+      else navigator.clipboard?.writeText(location.href).then(() => { btn.textContent = '✓'; setTimeout(() => (btn.textContent = '↗'), 1200); });
+    }
     persist(); render();
   });
   render();
@@ -126,5 +134,12 @@ const shelves = Object.entries(TOPICS).map(([id, t]) => ({ id, name: t.name, n: 
   .actions button { padding: 8px 18px; border: 0; background: none; border-radius: 999px; font-size: 16px; cursor: pointer; opacity: .5; }
   .actions button.on { opacity: 1; background: #e0f2fe; }
   #empty { color: #9ca3af; }
-  @media (max-width: 767px) { aside { display: none; } .top { padding: 10px 16px; } .signin { display: none; } main { padding-top: 20px; } }
+  /* mobile: keep topic nav as a horizontal strip instead of hiding it */
+  @media (max-width: 767px) {
+    .shell { flex-direction: column; }
+    aside { width: auto; height: auto; position: static; display: flex; gap: 6px; align-items: center; overflow-x: auto; border-right: 0; border-bottom: 1px solid #e5e7eb; }
+    aside input { width: 160px; flex: none; margin: 0; } .lab { display: none; }
+    aside button { width: auto; flex: none; gap: 8px; margin: 0; white-space: nowrap; }
+    .top { padding: 10px 16px; } .signin { padding: 6px 10px; font-size: 12px; } main { padding-top: 20px; }
+  }
 </style>

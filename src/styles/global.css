@@ -656,3 +656,4 @@ body { background: #f9fafb; color: #111827; }
 .feed-card .card-body { padding: 8px 20px; flex: 1; }
 .feed-card .card-footer { padding: 8px 20px; }
 .hid { display: none !important; }
+.feed-card .action-bar button.on { opacity: 1; filter: drop-shadow(0 0 4px #38bdf8); }

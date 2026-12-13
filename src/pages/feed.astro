@@ -30,7 +30,7 @@ const renderCard = (card) => {
           ${card.content.options.map((o, i) => `<button class="option-btn" data-i="${i}" role="radio"><span class="option-letter">${String.fromCharCode(65+i)}</span><span class="option-text">${o}</span></button>`).join('')}
         </div>
         <div class="feedback hid"><div class="feedback-icon"></div><div class="feedback-text"><div class="feedback-title"></div><div class="feedback-desc"></div></div></div>
-        <button class="btn btn-primary btn-next hid" disabled>Submit</button>
+        <button class="btn btn-primary btn-next" disabled>Submit</button>
         <button class="btn btn-primary btn-next hid">Next →</button>`;
       break;
     case 'flashcard':
@@ -101,12 +101,12 @@ const renderCard = (card) => {
         <span class="badge badge-difficulty ${card.difficulty}">${card.difficulty}</span>
       </div>
       <h3 class="card-title">${card.title}</h3>
-      <div class="card-body">${cardContent}</div>
+      <div class="card-body" data-explanation="${String(card.content.explanation || '').replace(/"/g, '&quot;')}">${cardContent}</div>
       <div class="card-footer">
         <span class="xp-reward">+${card.xpReward} XP</span>
         <span class="est-time">⏱ ${card.estimatedTime}s</span>
       </div>
-      <div class="action-bar"><button aria-label="Share">⤴</button><button aria-label="Dislike">👎</button><button aria-label="Comment">💬</button><button aria-label="Like">👍</button><button aria-label="Save">🔖</button></div>
+      <div class="action-bar"><button data-a="share" aria-label="Share">⤴</button><button data-a="dislike" aria-label="Not interested">👎</button><button data-a="like" aria-label="Like">👍</button><button data-a="save" aria-label="Save">🔖</button></div>
     </article>
   `;
 };
@@ -217,7 +217,7 @@ const initialHTML = initialCards.map(renderCard).join('');
   <!-- Celebration Overlay -->
   <div class="celebration-overlay hidden" id="celebration-overlay"></div>
 
-  <footer class="site-footer"><p>ShengYuan — Free microlearning</p><p class="footer-links"><a href="#">Privacy</a> · <a href="#">Terms</a></p></footer>
+  <footer class="site-footer"><p>ShengYuan — Free microlearning</p><p class="footer-links"><a href="/intro">About</a></p></footer>
 
   <!-- Bottom Navigation -->
   <nav class="bottom-nav" id="bottom-nav">
@@ -226,5 +226,5 @@ const initialHTML = initialCards.map(renderCard).join('');
     <button class="bottom-nav-item" data-nav="profile" aria-label="Profile"><span class="bottom-nav-icon">👤</span><span class="bottom-nav-label">Profile</span></button>
   </nav>
 
-  <script type="module" src="/src/scripts/index.js"></script>
+  <script>import '../scripts/index.js';</script>
 </Layout>

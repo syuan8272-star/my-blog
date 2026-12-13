@@ -1,9 +1,15 @@
 // ShengYuan Feed Page Logic - Premium Microlearning Experience
 import { getPreferences, savePreferences, updateStreak, getLevelFromXP, getXPProgress } from '../lib/preferences.js';
 import { generateFeed } from '../lib/feed.js';
-import { TOPICS } from '../data/index.js';
+import { TOPICS, allCards } from '../data/index.js';
 
 // State
+let view = 'home';        // content view: 'home' | 'saved'
+let activeShelf = '';     // sidebar topic filter ('' = For You, i.e. the user's chosen topics)
+let feedGen = 0;          // bumped on every feed reset so stale loadMore calls bail
+let topicsDirty = false;  // settings topics changed since the feed was built
+const lsSet = k => new Set(JSON.parse(localStorage.getItem(k) || '[]'));
+const lsToggle = (k, id) => { const s = lsSet(k); s.has(id) ? s.delete(id) : s.add(id); localStorage.setItem(k, JSON.stringify([...s])); };
 let currentFeed = [];
 let isLoading = false;
 let hasMore = true;
@@ -307,6 +313,10 @@ function initFlashcard(card, cardId, xp) {
     flipped = !flipped;
     container.classList.toggle('flipped', flipped);
     flipBtn.textContent = flipped ? 'Show Front' : 'Flip';
+    if (flipped && feedback) { // reveal the "Got it!" confirmation, which completes the card
+      feedback.classList.remove('hid');
+      feedback.setAttribute('role', 'button'); feedback.tabIndex = 0; feedback.style.cursor = 'pointer';
+    }
     playSound('click');
     haptic('light');
   };
@@ -616,6 +626,8 @@ function handleNext(cardId) {
     setTimeout(() => {
       card.remove();
       currentFeed = currentFeed.filter(id => id !== cardId);
+      // The scroll observer only fires on visibility changes, so refill when the batch runs low.
+      if (view === 'home' && feedList.children.length < 3) loadMore();
     }, 300);
   }
 }
@@ -625,19 +637,22 @@ async function loadMore() {
   isLoading = true;
   loader.classList.remove('hidden');
   
+  const gen = feedGen;
   await new Promise(r => setTimeout(r, 400));
-  
+  if (gen !== feedGen) return; // feed was reset (shelf/tab switch) while waiting
+
   const prefs = getPreferences();
   const newCards = generateFeed({
-    selectedTopics: prefs.selectedTopics || [],
+    selectedTopics: activeShelf ? [activeShelf] : prefs.selectedTopics || [],
     completedCardIds: prefs.completedCardIds || [],
-    excludeIds: currentFeed,
+    excludeIds: [...currentFeed, ...lsSet('disliked')],
     count: 5
   });
-  
+
   if (newCards.length === 0) {
     hasMore = false;
     loader.classList.add('hidden');
+    feedEnd.textContent = 'You caught up ✨';
     feedEnd.classList.remove('hidden');
     isLoading = false;
     return;
@@ -648,17 +663,27 @@ async function loadMore() {
     const article = document.createElement('article');
     article.className = 'card-interactive feed-card entering';
     article.style.animationDelay = `${i * 60}ms`;
-    article.innerHTML = renderCardHTML(card);
+    mountCard(article, card);
     fragment.appendChild(article);
     currentFeed.push(card.id);
-    
-    // Initialize card interactions after DOM insertion
-    setTimeout(() => initCard(article), 0);
   });
-  
+
   feedList.appendChild(fragment);
   loader.classList.add('hidden');
   isLoading = false;
+}
+
+// Mirrors the data-* attributes feed.astro puts on server-rendered cards; initCard reads them.
+function mountCard(article, card) {
+  const enc = v => (v ? encodeURIComponent(JSON.stringify(v)) : '');
+  const d = article.dataset;
+  d.cardId = card.id; d.topic = card.topic; d.cardType = card.type;
+  d.topicColor = (TOPICS[card.topic] || {}).color || '#888';
+  d.xp = card.xpReward; d.correct = card.content.correctAnswer ?? '';
+  d.choices = enc(card.content.choices); d.steps = enc(card.content.lessonSteps); d.pollOptions = enc(card.content.pollOptions);
+  article.innerHTML = renderCardHTML(card);
+  initCard(article);
+  syncActions(article);
 }
 
 function renderCardHTML(card) {
@@ -673,7 +698,7 @@ function renderCardHTML(card) {
           ${card.content.options.map((o, i) => `<button class="option-btn" data-i="${i}" role="radio"><span class="option-letter">${String.fromCharCode(65+i)}</span><span class="option-text">${o}</span></button>`).join('')}
         </div>
         <div class="feedback hid"><div class="feedback-icon"></div><div class="feedback-text"><div class="feedback-title"></div><div class="feedback-desc"></div></div></div>
-        <button class="btn btn-primary btn-next hid" disabled>Submit</button>
+        <button class="btn btn-primary btn-next" disabled>Submit</button>
         <button class="btn btn-primary btn-next hid">Next →</button>`;
       break;
     case 'flashcard':
@@ -743,11 +768,12 @@ function renderCardHTML(card) {
       <span class="badge badge-difficulty ${card.difficulty}">${card.difficulty}</span>
     </div>
     <h3 class="card-title">${card.title}</h3>
-    <div class="card-body">${cardContent}</div>
+    <div class="card-body" data-explanation="${String(card.content.explanation || '').replace(/"/g, '&quot;')}">${cardContent}</div>
     <div class="card-footer">
       <span class="xp-reward">+${card.xpReward} XP</span>
       <span class="est-time">⏱ ${card.estimatedTime}s</span>
     </div>
+    <div class="action-bar"><button data-a="share" aria-label="Share">⤴</button><button data-a="dislike" aria-label="Not interested">👎</button><button data-a="like" aria-label="Like">👍</button><button data-a="save" aria-label="Save">🔖</button></div>
   `;
 }
 
@@ -857,6 +883,7 @@ function initSettings() {
         }
         
         savePrefs({ selectedTopics });
+        topicsDirty = true;
         playSound('click');
         haptic('light');
       });
@@ -915,14 +942,18 @@ function initSettings() {
 // ========================================
 function openModal(modal) {
   modal.classList.remove('hidden');
-  modal.querySelector('.modal-overlay')?.classList.add('visible');
+  modal.classList.add('visible'); // the modal element is itself the .modal-overlay
   document.body.style.overflow = 'hidden';
 }
 
 function closeModal(modal) {
   modal.classList.add('hidden');
-  modal.querySelector('.modal-overlay')?.classList.remove('visible');
+  modal.classList.remove('visible');
   document.body.style.overflow = '';
+  if (modal === settingsModal) {
+    highlightNav(view); // leave "Profile" highlighted no longer
+    if (topicsDirty) { topicsDirty = false; activeShelf = ''; document.querySelectorAll('.shelf').forEach(b => b.classList.toggle('active', b.dataset.topic === '')); if (view === 'home') showHome(true); }
+  }
 }
 
 // ========================================
@@ -932,13 +963,8 @@ function initShelves() {
   const shelves = document.querySelectorAll('.shelf');
   shelves.forEach(btn => btn.addEventListener('click', () => {
     shelves.forEach(b => b.classList.toggle('active', b === btn));
-    const topic = btn.dataset.topic;
-    savePrefs({ selectedTopics: topic ? [topic] : [] });
-    feedList.innerHTML = '';
-    currentFeed = [];
-    hasMore = true;
-    feedEnd.classList.add('hidden');
-    loadMore();
+    activeShelf = btn.dataset.topic;
+    showHome(true);
   }));
   document.getElementById('shelf-search')?.addEventListener('input', e => {
     const q = e.target.value.toLowerCase();
@@ -947,30 +973,92 @@ function initShelves() {
   });
 }
 
-function initBottomNav() {
-  const navItems = bottomNav?.querySelectorAll('.bottom-nav-item');
-  
-  navItems?.forEach(item => {
-    item.addEventListener('click', () => {
-      const nav = item.dataset.nav;
-      
-      navItems?.forEach(i => i.classList.remove('active'));
-      item.classList.add('active');
-      
-      playSound('click');
-      haptic('light');
-      
-      if (nav === 'profile') {
-        openModal(settingsModal);
-      }
-    });
+// Highlight one entry in both the top pill nav and the mobile bottom nav.
+function highlightNav(name) {
+  document.querySelectorAll('.pill-nav-item').forEach(i => i.classList.toggle('active', i.dataset.view === name));
+  bottomNav?.querySelectorAll('.bottom-nav-item').forEach(i => i.classList.toggle('active', (i.dataset.nav === 'feed' ? 'home' : i.dataset.nav) === name));
+}
+
+function resetFeed() {
+  feedGen++;
+  isLoading = false;
+  feedList.innerHTML = '';
+  currentFeed = [];
+  feedEnd.classList.add('hidden');
+}
+
+// force = rebuild even if already on Home (new shelf / changed topics)
+function showHome(force = false) {
+  const wasHome = view === 'home';
+  view = 'home';
+  highlightNav('home');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+  if (wasHome && !force) return;
+  resetFeed();
+  hasMore = true;
+  loadMore();
+}
+
+function showSaved() {
+  view = 'saved';
+  highlightNav('saved');
+  resetFeed();
+  hasMore = false; // saved list is finite; stop infinite scroll
+  loader.classList.add('hidden');
+  const ids = getPreferences().bookmarkedCardIds || [];
+  ids.map(id => allCards.find(c => c.id === id)).filter(Boolean).forEach(card => {
+    const article = document.createElement('article');
+    article.className = 'card-interactive feed-card';
+    mountCard(article, card);
+    feedList.appendChild(article);
+    currentFeed.push(card.id);
   });
-  
-  // FAB opens topics modal
-  fabTopics?.addEventListener('click', () => {
-    openModal(settingsModal);
-    playSound('click');
-    haptic('medium');
+  feedEnd.textContent = ids.length ? 'That’s everything you saved.' : 'Nothing saved yet — tap 🔖 on any card.';
+  feedEnd.classList.remove('hidden');
+  window.scrollTo({ top: 0, behavior: 'smooth' });
+}
+
+function syncActions(card) {
+  const id = card.dataset.cardId;
+  card.querySelector('[data-a=save]')?.classList.toggle('on', (getPreferences().bookmarkedCardIds || []).includes(id));
+  card.querySelector('[data-a=like]')?.classList.toggle('on', lsSet('liked').has(id));
+}
+
+function initNav() {
+  const go = name => {
+    playSound('click'); haptic('light');
+    if (name === 'home') showHome();
+    else if (name === 'saved') showSaved();
+    else { highlightNav('profile'); openModal(settingsModal); }
+  };
+  document.querySelectorAll('.pill-nav-item').forEach(i => i.addEventListener('click', () => go(i.dataset.view)));
+  bottomNav?.querySelectorAll('.bottom-nav-item').forEach(i => i.addEventListener('click', () => go(i.dataset.nav === 'feed' ? 'home' : i.dataset.nav)));
+  // FAB opens the settings modal, which holds the topic picker
+  fabTopics?.addEventListener('click', () => { openModal(settingsModal); playSound('click'); haptic('medium'); });
+
+  // Card action bar (share / dislike / like / save), delegated so it works for every card
+  feedList.addEventListener('click', e => {
+    const btn = e.target.closest('[data-a]');
+    const card = btn?.closest('.feed-card');
+    if (!card) return;
+    const id = card.dataset.cardId, a = btn.dataset.a;
+    if (a === 'like') lsToggle('liked', id);
+    if (a === 'save') {
+      const ids = getPreferences().bookmarkedCardIds || [];
+      savePreferences({ bookmarkedCardIds: ids.includes(id) ? ids.filter(x => x !== id) : [...ids, id] });
+      if (view === 'saved') { card.remove(); if (!feedList.children.length) showSaved(); return; }
+    }
+    if (a === 'dislike') {
+      lsToggle('disliked', id); card.remove();
+      if (view === 'home' && feedList.children.length < 3) loadMore();
+      return;
+    }
+    if (a === 'share') {
+      const url = `${location.origin}/feed`, title = card.querySelector('.card-title')?.textContent || 'ShengYuan';
+      if (navigator.share) navigator.share({ title, url }).catch(() => {});
+      else navigator.clipboard?.writeText(url).then(() => { btn.textContent = '✓'; setTimeout(() => (btn.textContent = '⤴'), 1200); });
+    }
+    syncActions(card);
   });
 }
 
@@ -1016,7 +1104,6 @@ window.addEventListener('keydown', e => {
 
 // Topic/Settings buttons
 topicBtn?.addEventListener('click', () => openModal(settingsModal));
-settingsBtn?.addEventListener('click', () => openModal(settingsModal));
 closeSettings?.addEventListener('click', () => closeModal(settingsModal));
 
 // ========================================
@@ -1026,6 +1113,7 @@ function init() {
   // Initialize all cards
   document.querySelectorAll('.feed-card[data-card-id]').forEach(card => {
     initCard(card);
+    syncActions(card);
     currentFeed.push(card.dataset.cardId);
   });
   
@@ -1039,7 +1127,7 @@ function init() {
   initSettings();
   
   // Initialize bottom nav
-  initBottomNav();
+  initNav();
   initShelves();
   
   // Show onboarding if needed
