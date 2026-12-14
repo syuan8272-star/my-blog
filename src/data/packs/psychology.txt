@@ -1,0 +1,112 @@
+@topic psychology
+@sub How we think
+What is a bias in thinking? | A mental shortcut that can lead us to wrong conclusions without us noticing.
+What is confirmation bias? | Noticing and remembering only the things that agree with what we already believe.
+What is the Dunning-Kruger effect? | People who know little about something often feel more sure of themselves than they should, while real experts doubt themselves more.
+What is the halo effect? | Liking one thing about someone, like their looks, makes us think they are good at other things too.
+What is the sunk cost trap? | Carrying on with something because of the time or money already spent, even when quitting is smarter.
+What is anchoring? | Letting the first number you hear, like a high price, sway your later decisions.
+What is the spotlight effect? | Overestimating how much other people notice us. Most are busy thinking about themselves.
+What is the availability bias? | Judging how common something is by how easily examples come to mind, like fearing plane crashes because they make the news.
+What is hindsight bias? | Feeling after the fact that "I knew it all along" when you really didn't.
+What is the bandwagon effect? | Doing or believing something just because many others do.
+What is groupthink? | When a group agrees too quickly to avoid arguments, so bad ideas go unchallenged.
+What is the placebo effect? | Feeling better because you believe a treatment works, even when it has no medicine in it.
+What is a self-fulfilling prophecy? | A belief that makes itself come true because you act in a way that causes it.
+What is the Pygmalion effect? | People often do better when others expect them to do well.
+What is framing? | How information is presented changes how we react. "90% fat-free" sounds better than "10% fat".
+What is the endowment effect? | Valuing something more just because you own it.
+What is loss aversion? | Losing something hurts more than gaining the same thing feels good.
+What is the mere exposure effect? | We tend to like things more the more often we see them.
+What is the fundamental attribution error? | Blaming other people's mistakes on their character but our own on the situation.
+What is optimism bias? | Believing good things are more likely to happen to us than to others.
+What is the planning fallacy? | Underestimating how long a task will take, even when we have been late before.
+What is "System 1" thinking? | Fast, automatic thinking that works on gut feeling.
+What is "System 2" thinking? | Slow, careful thinking used for hard problems.
+Why do we remember bad things more than good? | The brain pays extra attention to threats. This is called negativity bias.
+What is the Barnum effect? | Feeling that vague descriptions, like horoscopes, were written just for you.
+What is the illusion of control? | Believing we can influence things that are really down to chance, like lucky dice throws.
+What is the gambler's fallacy? | Thinking that after many reds, black is "due". Each spin of a fair wheel is independent.
+What is survivorship bias? | Looking only at the winners and forgetting the many who failed.
+What is the false consensus effect? | Assuming most people think the way we do.
+What is cognitive dissonance? | The uncomfortable feeling of holding two ideas that clash, which we try to remove, often by changing our story.
+
+@sub Memory and learning
+How much can short-term memory hold? | About seven things, give or take two, for around half a minute.
+What is long-term memory? | Memory that lasts from hours to a lifetime.
+Why do we forget? | Memories fade if we don't use them, and new things can crowd out old ones.
+What is the forgetting curve? | We forget much of what we learn within days unless we review it.
+What is spaced repetition? | Reviewing things at growing gaps, like a day, a week, then a month, so they stick.
+Why is testing yourself better than rereading? | Pulling facts from memory strengthens it more than just looking at them again.
+What is chunking? | Grouping items into bigger units, like remembering 0412 345 678 as three chunks.
+What is a mnemonic? | A trick, like a rhyme or a phrase, that helps you remember.
+What is the memory palace? | Picturing items placed along a familiar route, like rooms in your house, to recall them in order.
+Why do we remember the first and last items in a list best? | The first goes into long-term memory, and the last is still fresh. This is called the serial position effect.
+Why is sleep important for memory? | The brain replays and stores the day's learning during sleep.
+What is the Zeigarnik effect? | We remember unfinished tasks better than finished ones.
+What is a flashbulb memory? | A very vivid memory of a shocking event, though it can still be wrong in details.
+Are memories like video recordings? | No. We rebuild them each time, so they can change slightly.
+What is déjà vu? | The odd feeling that you have been in a new situation before.
+What is the tip-of-the-tongue feeling? | Knowing a word but being unable to say it right now.
+What helps you learn best? | Short sessions, testing yourself, spacing out practice and mixing topics.
+Is multitasking efficient? | Mostly not. The brain switches between jobs, which costs time and mistakes.
+What is the "learning by teaching" trick? | Explaining something to someone else shows you what you don't yet understand.
+What is a growth mindset? | Believing abilities can be developed with effort, so mistakes are chances to learn.
+What is a fixed mindset? | Believing talent is set at birth, so failure feels like proof you're not good enough.
+What is the "10,000 hours" idea? | That mastering a skill takes lots of practice. The exact number is not magic, though.
+Why do we learn better after a walk? | Moving gets more blood to the brain and can lift attention and mood.
+What is context-dependent memory? | We recall better in the same place or mood where we learned.
+
+@sub Feelings and behaviour
+What are the basic human emotions? | Commonly listed as joy, sadness, fear, anger, surprise and disgust.
+Why do we feel fear? | It prepares the body to flee or fight. It is an alarm system for danger.
+What is the "fight or flight" response? | Your body's quick rush of energy to face danger or run from it.
+What is empathy? | Understanding and sharing another person's feelings.
+What is emotional intelligence? | Knowing your own feelings and others', and handling them well.
+What is the difference between sympathy and empathy? | Sympathy is feeling sorry for someone. Empathy is feeling with them.
+Why is it good to name your feelings? | Putting a word on a feeling, like "I'm anxious", can make it weaker.
+What is resilience? | Bouncing back after hard times.
+What is procrastination? | Putting off a task even though you know it will cost you later.
+Why do we procrastinate? | Mostly to avoid unpleasant feelings about a task, not from laziness.
+What is a habit? | An action you do so often it happens almost without thinking.
+How long does a habit take to form? | On average about two months, but it varies from 18 days to over 250.
+What is the habit loop? | A cue, a routine and a reward. Spot these and you can change the habit.
+What is motivation? | The reason that gets you to act.
+What is intrinsic motivation? | Doing something because you enjoy it.
+What is extrinsic motivation? | Doing something for a reward or to avoid trouble.
+What is "flow"? | A state of full focus on something you enjoy, when time seems to disappear.
+Why do we compare ourselves to others? | It is natural, but social media shows only highlights, so the comparison is unfair.
+What is imposter syndrome? | Feeling like a fraud even though you are doing well.
+What is the bystander effect? | People are less likely to help in an emergency when many others are around, each assuming someone else will.
+What is peer pressure? | Feeling pushed to act like the people around you.
+What is conformity? | Changing what you say or do to fit in with a group.
+What is first impression bias? | The first thing we notice about someone colours our view of them.
+How quickly do we judge a stranger? | Often within a few seconds, even though this is unreliable.
+Why does smiling make you feel better? | Facial expression can feed back to the brain and slightly lift mood.
+What is a love language? | A popular idea that people prefer to give and get affection in different ways, such as words, time or gifts.
+What is attachment? | The emotional bond between a child and carer that shapes later relationships.
+Why do babies cry? | It is their only way to say they need something, like food, sleep or comfort.
+What is nostalgia? | A warm, wistful feeling about the past.
+What is boredom for? | It nudges us to look for something new or meaningful to do.
+
+@sub Famous experiments
+What did Pavlov's dogs show? | Dogs learned to drool at the sound of a bell that came before food, called conditioning.
+What was the marshmallow test? | Children who could wait for a bigger treat tended to do better later, though family background matters a lot.
+What is the Stanford prison experiment known for? | Students acting as guards became cruel. Its methods and findings are now widely criticised.
+What did the Milgram experiment show? | Many ordinary people were willing to follow orders to hurt someone when told to by an authority.
+What did the "invisible gorilla" test show? | When we focus on one task, we can miss something obvious, like a person in a gorilla suit.
+What did Asch's line experiment show? | Many people would give an obviously wrong answer to go along with the group.
+What is a "double-blind" study? | Neither the volunteers nor the researchers know who got the real treatment, to avoid bias.
+What is a "control group"? | A group that doesn't get the treatment, used as a fair comparison.
+Why can't you tell cause from a link? | Two things can go together without one causing the other. Ice cream sales and sunburn both rise in summer.
+What is a sample size? | The number of people in a study. Bigger samples give more reliable answers.
+What is the "replication crisis"? | Many famous psychology results failed when other scientists repeated them.
+Who was Sigmund Freud? | An Austrian doctor who started psychoanalysis and made the unconscious mind famous.
+What is the unconscious mind? | The part of the mind working below your awareness.
+Who was B.F. Skinner? | A psychologist famous for studying how rewards and punishments shape behaviour.
+Who was Carl Jung? | A Swiss psychologist who described ideas like introverts and extroverts.
+What are introverts and extroverts? | Introverts recharge alone, extroverts gain energy around people. Most of us are somewhere between.
+What is the "Big Five" personality model? | Five traits: openness, conscientiousness, extraversion, agreeableness and neuroticism.
+Is a personality test like MBTI scientific? | It is popular but weak scientifically. The Big Five is better supported.
+What is Maslow's hierarchy of needs? | A pyramid idea: food and safety first, then belonging and esteem, then fulfilling your potential.
+What is cognitive behavioural therapy (CBT)? | A talking therapy that helps people notice and change unhelpful thoughts and habits.

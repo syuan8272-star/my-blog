@@ -1,0 +1,106 @@
+@topic productivity
+@sub Focus
+What is deep work? | Focused, distraction-free work on something hard. It is where your best output comes from.
+What is the Pomodoro technique? | Work for 25 minutes, take a 5-minute break, repeat. After four rounds take a longer break.
+Why does the Pomodoro method work? | A short deadline makes it easier to start, and breaks keep your mind fresh.
+Why is multitasking a trap? | Your brain switches rather than doing both at once, which makes you slower and more error-prone.
+What is a "context switch"? | Moving from one kind of task to another. It takes time to get your mind back on track.
+How long does it take to refocus after a distraction? | Often over 20 minutes to get back fully into what you were doing.
+What is the best way to avoid phone distractions? | Put it in another room or turn on do-not-disturb. Out of sight really helps.
+Why turn off notifications? | Every buzz pulls your attention away and breaks your focus.
+What is "single-tasking"? | Doing one thing at a time, fully.
+What is a distraction-free workspace? | A tidy desk, one screen tab and a phone out of reach.
+What is the "two-minute rule"? | If a task takes less than two minutes, do it now instead of putting it on a list.
+What is "eating the frog"? | Doing your hardest, most dreaded task first, so the rest of the day feels easier.
+What time of day are you most focused? | It differs by person. Notice your own peak hours and put important work there.
+Why take breaks? | Short rests restore attention. Working non-stop makes you slower.
+What is a good kind of break? | A walk, stretch or some water. Scrolling social media doesn't rest your brain.
+What is the "20-minute rule" for starting? | Promise yourself just a few minutes. Starting is the hard part, and you will often carry on.
+Why does music without words help focus? | Lyrics compete with the words you read or write. Calm, steady sound can help.
+How can you start when you don't feel like it? | Make the first step tiny, like opening the document and writing one sentence.
+What is "time blocking"? | Setting aside blocks of time in your calendar for specific tasks.
+What is "batching"? | Doing similar tasks together, like answering all emails at set times.
+Why check email only a few times a day? | Constant checking breaks focus and rarely makes anything faster.
+What does "boil the ocean" mean? | Taking on a task so big it can't be finished. Break it down instead.
+What is a "brain dump"? | Writing down everything on your mind so you can stop trying to remember it.
+What is "analysis paralysis"? | Overthinking choices until you do nothing.
+What is "good enough" thinking? | Accepting a decent result instead of chasing perfect, so you finish more.
+
+@sub Habits
+What is a habit? | A behaviour you do automatically after repeating it enough.
+How do you build a new habit? | Make it small, attach it to something you already do, and repeat it every day.
+What is "habit stacking"? | Linking a new habit to an existing one, such as "after I pour my coffee, I'll write one line in my journal".
+What are "atomic habits"? | Tiny habits that, repeated, add up to big change.
+What is the "1% rule"? | Getting just 1% better each day adds up to a huge improvement over a year.
+Why make a habit easy at first? | When it takes almost no effort, you'll keep doing it even on bad days.
+Why make a bad habit harder? | Adding friction, like hiding the biscuits, makes you less likely to do it.
+What is a "cue"? | The trigger that starts a habit, like a time, place or feeling.
+What is a "streak"? | Doing something for days in a row. Don't break the chain, but if you miss once, restart quickly.
+What does "never miss twice" mean? | Missing one day is fine, but make sure you get back on track the next day.
+Why track habits? | Seeing your progress is motivating and keeps you honest.
+What is an "implementation intention"? | A plan like "When X happens, I will do Y", which makes you more likely to act.
+What is "temptation bundling"? | Pairing something you need to do with something you enjoy, like a podcast while you walk.
+Why do New Year's resolutions fail? | They are often too big and vague. Small, specific plans last longer.
+What is a "keystone habit"? | One habit, like exercise, that makes other good habits easier.
+How do you replace a bad habit? | Keep the same cue and reward, but swap the routine for a better one.
+What is willpower? | Your ability to resist urges in the moment. It is limited, so rely on habits and setup instead.
+Why should you design your environment? | What you see and can reach easily shapes what you do. Put good choices in sight.
+What is an "identity-based habit"? | Seeing yourself as "a reader" or "a runner", so you act like one.
+What is the best time to start a habit? | Now, in a tiny way, rather than waiting for Monday.
+
+@sub Getting organised
+What is a to-do list? | A written list of things you plan to do.
+Why write things down? | Your brain is for thinking, not remembering. Writing frees up your mind.
+What is the Eisenhower matrix? | A box that sorts tasks by urgent and important so you know what to do, schedule, hand off or drop.
+What is "urgent but not important"? | Things that demand attention now but don't matter much, like many messages.
+What is "important but not urgent"? | Things like exercise, learning and planning that matter long term but are easy to put off.
+What is the Pareto principle (80/20 rule)? | About 80% of results come from 20% of the effort or causes.
+Why prioritise? | You can't do everything, so choose what matters most.
+What is a "MIT"? | Most Important Task. Pick one to three for the day and do them first.
+Why plan tomorrow tonight? | You wake up knowing what to do, so you save time and worry.
+What is "Getting Things Done" (GTD)? | A system by David Allen: capture everything, decide what's next, and review often.
+What is a "weekly review"? | A short weekly check-in to see what's done, what's next and what to drop.
+What is a Kanban board? | A board with columns like "To do", "Doing" and "Done" to see work moving.
+What is a "deadline"? | The time by which something must be finished. Deadlines make us act.
+What is Parkinson's law? | Work expands to fill the time you give it, so shorter deadlines help.
+Why say "no"? | Every yes uses your limited time. Saying no protects what matters most.
+How do you say no politely? | "Thanks for thinking of me, but I can't take this on right now."
+What is delegating? | Handing a task to someone else who can do it, to free your time.
+What is "inbox zero"? | A way of keeping your email inbox empty by sorting every message once.
+Why tidy your desk? | A clutter-free space makes it easier to focus and find things.
+What is a "done list"? | A list of what you finished today. It boosts motivation more than only looking at what's left.
+What is a "second brain"? | A notes system where you save ideas and facts so you can find them later.
+What does "work smarter, not harder" mean? | Look for better ways to do things instead of just putting in more hours.
+What is the "ABCDE method"? | Rank tasks A to E by importance, and do the A tasks first.
+What is "just-in-time" learning? | Learning something when you need it, rather than far in advance.
+Why set small goals? | Small goals are easier to reach, and each win builds momentum.
+What is a SMART goal? | One that is Specific, Measurable, Achievable, Relevant and Time-bound.
+What is a "stretch goal"? | A goal that is hard to reach, set to push you to grow.
+What is the difference between a goal and a system? | A goal is the result you want. A system is the daily process that gets you there.
+Why review your goals? | Needs change, so checking in keeps your plans on track.
+
+@sub Energy and mindset
+Why does energy matter more than time? | A rested mind does in an hour what a tired one can't do in three.
+How does sleep affect work? | Poor sleep hurts attention, memory and mood, so sleeping well makes you more productive.
+How does exercise help work? | It boosts mood and focus and can make you more creative.
+Why eat well for work? | Steady meals keep energy level, while sugar crashes make you sluggish.
+What is "ultradian rhythm"? | A cycle of roughly 90 minutes of higher focus, followed by a dip. Work in blocks, then rest.
+What is burnout? | Deep exhaustion from too much stress, often leaving you drained and cynical. Rest and boundaries help.
+What is a "growth mindset"? | Believing you can improve through effort, so you keep going after setbacks.
+What is perfectionism? | Insisting on flawless work. It often leads to delay and stress.
+What is "done is better than perfect"? | Finishing and improving beats waiting for perfect.
+What is "failing forward"? | Treating failure as useful feedback, then trying again.
+What is a "morning routine"? | A set of things you do each morning to start the day steady.
+Should you check your phone first thing? | Better not. Starting with other people's demands makes you reactive.
+What is a "shutdown ritual"? | A set of end-of-day steps, like noting tomorrow's tasks, that tells your brain work is over.
+Why is rest productive? | Your brain consolidates learning and solves problems while you rest.
+What is "decision fatigue"? | Making many decisions wears you out, so keep routine choices (like meals or clothes) simple.
+What is the "Zeigarnik effect" for work? | Unfinished tasks nag at you. Writing down a plan for them eases the pull.
+Why teach others what you know? | Explaining a topic forces you to understand it and makes it stick.
+Why does saying thanks help at work? | It builds trust and makes people want to help you.
+What is a "mentor"? | An experienced person who gives guidance on your path.
+What is networking? | Meeting people and building relationships that might help you both over time.
+How can you learn faster? | Practise actively, get feedback soon and focus on your weakest areas.
+What is "deliberate practice"? | Practice aimed at the parts you find hard, with feedback, not just repeating what you already do well.
+What is "the 5 whys"? | Asking "why?" five times to get to the root of a problem.
+What is "Pareto for time"? | Find the 20% of your tasks that give most results and give them the best hours.

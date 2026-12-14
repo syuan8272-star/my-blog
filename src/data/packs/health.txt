@@ -1,0 +1,117 @@
+@topic health
+@sub Sleep
+How much sleep do most adults need? | About 7 to 9 hours a night.
+How much sleep do teenagers need? | About 8 to 10 hours.
+How much sleep do young children need? | Around 9 to 12 hours, plus naps for the youngest.
+Why does a regular bedtime help? | Your body clock likes routine, so you fall asleep faster and sleep deeper.
+Why is phone light bad before bed? | Bright screens tell your brain it is still daytime, which delays sleepiness.
+What does caffeine do? | It blocks the signal that makes you feel tired. It can stay in your body for 6 hours or more.
+Should you have coffee late in the day? | Better not. Caffeine from the afternoon can still keep you awake at night.
+What is a good room for sleeping? | Cool, dark and quiet.
+What happens if you do not sleep enough? | You get grumpy, forget things, react slower and get ill more easily.
+Does sleeping in on weekends fix a lack of sleep? | Only partly. Keeping a steady schedule works better.
+What is a power nap? | A short nap of 10 to 20 minutes. It refreshes you without leaving you groggy.
+Why do we dream? | Scientists are not sure. Dreaming may help the brain sort memories and feelings.
+What can you do if you cannot sleep? | Get up, do something calm in dim light, and go back when sleepy. Staring at the clock makes it worse.
+What is a good wind-down habit? | Dim the lights, put your phone away and do something calm, like reading, for 30 minutes.
+Does alcohol help sleep? | It makes you drowsy but ruins the quality of your sleep later in the night.
+Is it bad to eat a big meal right before bed? | It can be. A heavy meal may cause heartburn and restless sleep.
+
+@sub Food and drink
+How much water should most adults drink a day? | Roughly 6 to 8 glasses of fluid, more if it is hot or you exercise.
+What colour is a healthy sign in urine? | Pale yellow means you are well hydrated. Dark yellow means drink more.
+Why is fibre good for you? | It keeps your gut moving, helps you feel full and can lower cholesterol.
+Which foods have fibre? | Vegetables, fruit, beans, nuts and whole grains.
+What is a whole grain? | A grain that still has all its parts, like brown rice or oats, so it keeps more fibre and nutrients.
+What is protein for? | It helps build and repair muscles and other body tissue.
+Which foods have protein? | Meat, fish, eggs, beans, tofu, nuts and dairy.
+What are carbohydrates for? | They give your body quick energy. Bread, rice, pasta and fruit are carbs.
+Are all fats bad? | No. Fats in fish, nuts and olive oil are good for you. Too much fried and processed fat is not.
+What is sugar's main problem? | Too much gives quick energy then a crash, and over time causes tooth decay and weight gain.
+What does a vitamin do? | Vitamins are small amounts of nutrients your body needs to work properly.
+Which vitamin do we get from sunshine? | Vitamin D. Your skin makes it in sunlight.
+What is vitamin C good for? | Healthy skin and helping your body fight illness. Oranges, peppers and kiwis are full of it.
+What is scurvy? | A disease from not having enough vitamin C. Sailors used to get it on long trips.
+What does calcium do? | It builds strong bones and teeth. Milk, cheese and leafy greens have lots.
+What does iron do for the body? | It helps your blood carry oxygen. Red meat, beans and spinach have iron.
+What does "eat the rainbow" mean? | Eat fruit and vegetables of many colours, because each colour gives different nutrients.
+How many portions of fruit and veg are suggested daily? | At least five.
+What is a good breakfast? | One with protein and fibre, like eggs or oatmeal with fruit, keeps you full longer.
+Is skipping meals a good way to lose weight? | Usually not. You get very hungry and tend to overeat later.
+Why does your stomach rumble? | Muscles in your gut squeeze air and food along, which is louder when it is empty.
+Does eating carrots really help you see in the dark? | Not really. Vitamin A helps your eyes, but carrots will not give you night vision.
+How can you check how salty your diet is? | Read the label. Packaged and fast food often has far more salt than you would add yourself.
+What is a calorie? | A unit of energy in food. Your body burns calories to keep you alive and moving.
+What does "processed food" mean? | Food changed from its natural form, often with added salt, sugar or fat.
+Do fizzy drinks hydrate you? | Not as well as water, and they usually have a lot of sugar.
+Why should you wash fruit and vegetables? | To remove dirt and germs from the surface.
+Why do we cook meat all the way through? | Heat kills harmful germs that can make you sick.
+How long can you leave cooked food out? | No more than about two hours. After that germs can multiply.
+What is a food allergy? | When the body wrongly treats a food, like peanuts, as dangerous and reacts, sometimes seriously.
+
+@sub Exercise
+How much exercise do adults need each week? | About 150 minutes of moderate activity, such as brisk walking.
+How much exercise do children need each day? | About 60 minutes.
+What counts as moderate exercise? | Something that raises your heart rate but still lets you talk, like brisk walking or cycling.
+What are the benefits of walking? | It helps your heart, mood, sleep and joints, and costs nothing.
+How many steps a day is a good target? | Around 7,000 to 10,000 is linked with better health.
+Why do you warm up before exercise? | It slowly raises your heart rate and loosens muscles, which lowers the chance of injury.
+Why do muscles feel sore a day or two after a hard workout? | Tiny tears in the muscle are being repaired. This makes them stronger.
+What is cardio? | Exercise that gets your heart pumping, like running, swimming or cycling.
+What is strength training? | Exercise that makes muscles work against weight or resistance, like push-ups or lifting.
+Why do older adults need strength exercises? | They keep muscles and bones strong, which helps prevent falls.
+Do you need a gym to get fit? | No. Walking, stairs, push-ups, squats and dancing all work.
+Does stretching stop soreness? | Not really, but it helps you stay flexible.
+What is a rest day? | A day off from hard exercise so your body can recover and get stronger.
+How can exercise improve your mood? | It releases chemicals in the brain that make you feel better and lowers stress.
+Why drink water during exercise? | You lose water through sweat, and being dried out makes you tired and slow.
+What is a stitch? | A sharp pain in the side while running. Slowing down and breathing deeply usually helps.
+What is posture? | How you hold your body when standing or sitting. Good posture eases strain on your back and neck.
+Why is sitting all day bad? | Your body gets stiff and burns fewer calories. Standing up and moving every hour helps.
+What is the best exercise? | The one you will actually keep doing.
+How can you start exercising if you are out of shape? | Start small, like a ten-minute walk, and add a little each week.
+
+@sub Mind and stress
+What is stress? | The body's alarm response to pressure. A little can help you perform, but too much for too long is harmful.
+How can breathing calm you down? | Slow, deep breaths tell your body it is safe, which slows your heart rate.
+What is a simple calming breath? | Breathe in for four counts, hold for four, then out for six.
+What is mindfulness? | Paying calm attention to the present moment without judging it.
+How does talking to a friend help? | Sharing worries makes them feel lighter and helps you see them differently.
+Why is time in nature good for you? | It lowers stress and improves mood, even a short walk in a park.
+What is burnout? | Deep exhaustion from long stress, often from work, that makes you feel empty and unmotivated.
+When should you speak to a professional about your mood? | If sadness or worry lasts for weeks and stops you from enjoying or doing normal things.
+Is it normal to feel anxious sometimes? | Yes. Everyone does. It becomes a problem when it is constant or takes over your day.
+What does gratitude do for you? | Noticing good things in your day, even small ones, can lift your mood over time.
+Why does a good laugh help? | It eases tension and releases feel-good chemicals.
+Is it healthy to have friends? | Yes. Good friendships are linked with longer, happier lives.
+What is a healthy way to handle anger? | Pause, breathe, step away and come back when calm, rather than reacting at once.
+What is loneliness? | The painful feeling of wanting more connection than you have. Reaching out, even a little, helps.
+Why is a regular routine good for mental health? | Predictable habits make days feel steady and cut down on decisions.
+Can you "worry less" by writing things down? | Often yes. Putting worries on paper gets them out of your head.
+
+@sub Everyday health
+How long should you wash your hands? | At least 20 seconds with soap, about the time to sing "Happy Birthday" twice.
+When should you wash your hands? | Before eating or cooking, after the toilet and after coughing or sneezing.
+How often should you brush your teeth? | Twice a day for two minutes.
+How often should you replace a toothbrush? | About every three months.
+Why floss? | To clean between teeth where your brush cannot reach and stop gum disease.
+What is sunscreen for? | It blocks harmful sun rays that cause sunburn and skin damage.
+What SPF is generally recommended? | SPF 30 or higher, put on again every two hours outdoors.
+When is the sun strongest? | Around midday, roughly 11am to 3pm.
+How can you cover a cough? | Into your elbow or a tissue, not your bare hand.
+Why do we get colds more in winter? | People spend more time close together indoors, so viruses pass around more easily.
+Do antibiotics work on colds? | No. Antibiotics fight bacteria, but colds are caused by viruses.
+What helps most with a cold? | Rest, water and time. Most colds clear up in a week or so.
+What is a good way to clean a small cut? | Wash it with clean water, cover it with a clean plaster and keep it dry.
+What should you do for a minor burn? | Hold it under cool running water for about 20 minutes.
+Why shouldn't you pop a spot? | It can push germs deeper and leave a scar.
+Why do you need a flu shot every year? | The flu virus keeps changing, so the vaccine is updated.
+How often should you have a health check-up? | Many doctors suggest about once a year, or as your doctor advises.
+What are the signs of dehydration? | Thirst, dark urine, headache, dizziness and feeling very tired.
+Is smoking bad for you? | Yes. It harms lungs and heart and is one of the biggest causes of early death.
+What does "BMI" mean? | Body mass index, a rough guide to weight compared with height. It does not show fitness or muscle.
+How loud is too loud for your ears? | Prolonged sound above about 85 decibels (heavy traffic) can damage hearing.
+What is the 20-20-20 rule for screens? | Every 20 minutes, look at something 20 feet (6 metres) away for 20 seconds to rest your eyes.
+Why should you wear a seatbelt? | It greatly lowers your risk of serious injury in a crash.
+Why should you wear a helmet when cycling? | It protects your head if you fall.
+What number do you call in an emergency? | It depends on the country, such as 911 in the US, 999 in the UK, 112 in much of Europe and 000 in Australia.

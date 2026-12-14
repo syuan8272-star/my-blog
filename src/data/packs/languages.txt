@@ -1,0 +1,529 @@
+@topic languages
+@sub Spanish
+@fwd How do you say “{0}” in Spanish? => {1}
+@rev What does the Spanish word “{1}” mean? => {0}
+hello | hola
+goodbye | adiós
+please | por favor
+thank you | gracias
+you're welcome | de nada
+yes | sí
+good morning | buenos días
+good afternoon | buenas tardes
+good night | buenas noches
+excuse me | perdón
+sorry | lo siento
+how are you? | ¿cómo estás?
+I am fine | estoy bien
+my name is | me llamo
+nice to meet you | mucho gusto
+I don't understand | no entiendo
+do you speak English? | ¿hablas inglés?
+where is the bathroom? | ¿dónde está el baño?
+how much is it? | ¿cuánto cuesta?
+water | agua
+food | comida
+bread | pan
+milk | leche
+coffee | café
+rice | arroz
+apple | manzana
+chicken | pollo
+fish | pescado
+cheese | queso
+egg | huevo
+house | casa
+car | coche
+book | libro
+friend | amigo
+family | familia
+mother | madre
+father | padre
+brother | hermano
+sister | hermana
+child | niño
+man | hombre
+woman | mujer
+dog | perro
+cat | gato
+sun | sol
+moon | luna
+day | día
+night | noche
+week | semana
+year | año
+today | hoy
+tomorrow | mañana
+yesterday | ayer
+big | grande
+small | pequeño
+good | bueno
+bad | malo
+hot | caliente
+cold | frío
+happy | feliz
+beautiful | hermoso
+red | rojo
+blue | azul
+green | verde
+yellow | amarillo
+white | blanco
+black | negro
+one | uno
+two | dos
+three | tres
+four | cuatro
+five | cinco
+six | seis
+seven | siete
+eight | ocho
+nine | nueve
+ten | diez
+love | amor
+time | tiempo
+city | ciudad
+street | calle
+school | escuela
+work | trabajo
+money | dinero
+help | ayuda
+I want | quiero
+I need | necesito
+left | izquierda
+right | derecha
+
+@sub French
+@fwd How do you say “{0}” in French? => {1}
+@rev What does the French word “{1}” mean? => {0}
+hello | bonjour
+goodbye | au revoir
+please | s'il vous plaît
+thank you | merci
+you're welcome | de rien
+yes | oui
+no | non
+good evening | bonsoir
+good night | bonne nuit
+excuse me | excusez-moi
+sorry | désolé
+how are you? | comment allez-vous ?
+my name is | je m'appelle
+nice to meet you | enchanté
+I don't understand | je ne comprends pas
+do you speak English? | parlez-vous anglais ?
+where is the toilet? | où sont les toilettes ?
+how much is it? | combien ça coûte ?
+water | eau
+bread | pain
+milk | lait
+coffee | café
+apple | pomme
+chicken | poulet
+fish | poisson
+cheese | fromage
+egg | œuf
+house | maison
+car | voiture
+book | livre
+friend | ami
+family | famille
+mother | mère
+father | père
+brother | frère
+sister | sœur
+child | enfant
+man | homme
+woman | femme
+dog | chien
+cat | chat
+sun | soleil
+moon | lune
+day | jour
+night | nuit
+week | semaine
+year | année
+today | aujourd'hui
+tomorrow | demain
+yesterday | hier
+big | grand
+small | petit
+good | bon
+bad | mauvais
+hot | chaud
+cold | froid
+happy | heureux
+beautiful | beau
+red | rouge
+blue | bleu
+green | vert
+yellow | jaune
+white | blanc
+black | noir
+one | un
+two | deux
+three | trois
+four | quatre
+five | cinq
+six | six
+seven | sept
+eight | huit
+nine | neuf
+ten | dix
+love | amour
+time | temps
+city | ville
+street | rue
+school | école
+work | travail
+money | argent
+help | aide
+left | gauche
+right | droite
+
+@sub German
+@fwd How do you say “{0}” in German? => {1}
+@rev What does the German word “{1}” mean? => {0}
+hello | hallo
+goodbye | auf Wiedersehen
+please | bitte
+thank you | danke
+you're welcome | gern geschehen
+yes | ja
+no | nein
+good morning | guten Morgen
+good evening | guten Abend
+good night | gute Nacht
+excuse me | Entschuldigung
+how are you? | wie geht's?
+my name is | ich heiße
+I don't understand | ich verstehe nicht
+do you speak English? | sprechen Sie Englisch?
+where is the toilet? | wo ist die Toilette?
+how much does it cost? | wie viel kostet das?
+water | Wasser
+bread | Brot
+milk | Milch
+coffee | Kaffee
+apple | Apfel
+cheese | Käse
+egg | Ei
+house | Haus
+car | Auto
+book | Buch
+friend | Freund
+family | Familie
+mother | Mutter
+father | Vater
+brother | Bruder
+sister | Schwester
+child | Kind
+man | Mann
+woman | Frau
+dog | Hund
+cat | Katze
+sun | Sonne
+moon | Mond
+day | Tag
+night | Nacht
+week | Woche
+year | Jahr
+today | heute
+tomorrow | morgen
+yesterday | gestern
+big | groß
+small | klein
+good | gut
+bad | schlecht
+hot | heiß
+cold | kalt
+happy | glücklich
+beautiful | schön
+red | rot
+blue | blau
+green | grün
+yellow | gelb
+white | weiß
+black | schwarz
+one | eins
+two | zwei
+three | drei
+four | vier
+five | fünf
+six | sechs
+seven | sieben
+eight | acht
+nine | neun
+ten | zehn
+love | Liebe
+time | Zeit
+city | Stadt
+street | Straße
+school | Schule
+work | Arbeit
+money | Geld
+help | Hilfe
+left | links
+right | rechts
+
+@sub Italian
+@fwd How do you say “{0}” in Italian? => {1}
+@rev What does the Italian word “{1}” mean? => {0}
+hello | ciao
+goodbye | arrivederci
+please | per favore
+thank you | grazie
+you're welcome | prego
+yes | sì
+good morning | buongiorno
+good evening | buonasera
+good night | buonanotte
+excuse me | scusi
+how are you? | come stai?
+my name is | mi chiamo
+nice to meet you | piacere
+I don't understand | non capisco
+do you speak English? | parli inglese?
+where is the toilet? | dov'è il bagno?
+how much is it? | quanto costa?
+water | acqua
+bread | pane
+milk | latte
+coffee | caffè
+apple | mela
+chicken | pollo
+fish | pesce
+cheese | formaggio
+egg | uovo
+house | casa
+car | macchina
+book | libro
+friend | amico
+family | famiglia
+mother | madre
+father | padre
+brother | fratello
+sister | sorella
+child | bambino
+dog | cane
+cat | gatto
+sun | sole
+moon | luna
+day | giorno
+night | notte
+today | oggi
+tomorrow | domani
+yesterday | ieri
+big | grande
+small | piccolo
+good | buono
+bad | cattivo
+hot | caldo
+cold | freddo
+happy | felice
+beautiful | bello
+red | rosso
+blue | blu
+green | verde
+yellow | giallo
+white | bianco
+black | nero
+one | uno
+two | due
+three | tre
+four | quattro
+five | cinque
+six | sei
+seven | sette
+eight | otto
+nine | nove
+ten | dieci
+love | amore
+city | città
+school | scuola
+money | soldi
+help | aiuto
+
+@sub Portuguese
+@fwd How do you say “{0}” in Portuguese? => {1}
+@rev What does the Portuguese word “{1}” mean? => {0}
+hello | olá
+goodbye | tchau
+please | por favor
+thank you | obrigado (said by a man) or obrigada (by a woman)
+you're welcome | de nada
+yes | sim
+no | não
+good morning | bom dia
+good afternoon | boa tarde
+good night | boa noite
+excuse me | com licença
+how are you? | como vai?
+my name is | meu nome é
+I don't understand | não entendo
+where is the toilet? | onde fica o banheiro?
+how much is it? | quanto custa?
+water | água
+bread | pão
+milk | leite
+coffee | café
+apple | maçã
+fish | peixe
+cheese | queijo
+egg | ovo
+house | casa
+car | carro
+book | livro
+friend | amigo
+family | família
+mother | mãe
+father | pai
+brother | irmão
+sister | irmã
+child | criança
+dog | cachorro
+cat | gato
+sun | sol
+moon | lua
+day | dia
+night | noite
+today | hoje
+tomorrow | amanhã
+yesterday | ontem
+big | grande
+small | pequeno
+good | bom
+bad | mau
+hot | quente
+cold | frio
+happy | feliz
+beautiful | bonito
+red | vermelho
+blue | azul
+green | verde
+yellow | amarelo
+white | branco
+black | preto
+one | um
+two | dois
+three | três
+four | quatro
+five | cinco
+love | amor
+city | cidade
+school | escola
+money | dinheiro
+help | ajuda
+
+@sub Japanese
+@fwd How do you say “{0}” in Japanese? => {1}
+@rev What does the Japanese word “{1}” mean? => {0}
+hello | konnichiwa
+good morning | ohayō gozaimasu
+good evening | konbanwa
+goodbye | sayōnara
+please | onegaishimasu
+thank you | arigatō
+thank you very much | arigatō gozaimasu
+you're welcome | dō itashimashite
+yes | hai
+no | iie
+excuse me / sorry | sumimasen
+I'm sorry | gomen nasai
+nice to meet you | hajimemashite
+I don't understand | wakarimasen
+delicious | oishii
+cheers | kanpai
+water | mizu
+tea | ocha
+rice | gohan
+fish | sakana
+meat | niku
+egg | tamago
+apple | ringo
+dog | inu
+cat | neko
+house | ie
+car | kuruma
+book | hon
+friend | tomodachi
+mother | okāsan
+father | otōsan
+sun | taiyō
+moon | tsuki
+mountain | yama
+river | kawa
+sea | umi
+tree | ki
+flower | hana
+big | ōkii
+small | chiisai
+hot | atsui
+cold (weather) | samui
+beautiful | kirei
+red | aka
+blue | ao
+white | shiro
+black | kuro
+one | ichi
+two | ni
+three | san
+four | shi (or yon)
+five | go
+six | roku
+seven | shichi (or nana)
+eight | hachi
+nine | kyū
+ten | jū
+today | kyō
+tomorrow | ashita
+yesterday | kinō
+school | gakkō
+station | eki
+money | okane
+
+@sub Words from other languages used in English
+@plain
+Which language does "kindergarten" come from? | German. It means "children's garden".
+Which language does "tsunami" come from? | Japanese. It means "harbour wave".
+Which language does "ballet" come from? | French (and earlier Italian).
+Which language does "pyjamas" come from? | Hindi/Urdu, from a word for loose trousers.
+Which language does "robot" come from? | Czech, from "robota" meaning forced work.
+Which language does "safari" come from? | Swahili, meaning "journey".
+Which language does "ketchup" come from? | Chinese Hokkien, from a fish sauce called "kê-tsiap".
+Which language does "shampoo" come from? | Hindi, from a word meaning "to press or massage".
+Which language does "cookie" come from? | Dutch, from "koekje" meaning "little cake".
+Which language does "karaoke" come from? | Japanese, meaning "empty orchestra".
+Which language does "umbrella" come from? | Italian, from "ombra" meaning "shade".
+Which language does "yoga" come from? | Sanskrit, meaning "union".
+Which language does "pizza" come from? | Italian.
+Which language does "alcohol" come from? | Arabic, "al-kuhl".
+Which language does "sugar" come from? | Ultimately Sanskrit, through Arabic.
+Which language does "boomerang" come from? | An Aboriginal Australian language.
+Which language does "bungalow" come from? | Hindi, from "bangla" meaning "of Bengal".
+
+@sub Language facts
+@plain
+Which language has the most native speakers? | Mandarin Chinese.
+Which language is spoken in the most countries? | English.
+How many languages are there in the world? | About 7,000.
+What is the most common language in Brazil? | Portuguese.
+What language do they speak in Austria? | German.
+What languages are spoken in Switzerland? | German, French, Italian and Romansh.
+What is the oldest written language still in use? | Chinese and Greek are among the oldest, with writing going back thousands of years.
+Which alphabet does Russian use? | Cyrillic.
+How many letters are in the English alphabet? | 26.
+Which language is written from right to left? | Arabic, Hebrew and Urdu.
+What does "bilingual" mean? | Able to speak two languages well.
+What does "polyglot" mean? | A person who speaks many languages.
+What is Esperanto? | A language invented in 1887 to be easy to learn and to help people talk across borders.
+Which language has the biggest alphabet? | Khmer (Cambodia) has about 74 letters.
+How many Japanese writing systems are there? | Three: hiragana, katakana and kanji, used together.
+What is the most spoken second language? | English.
+What is a "false friend"? | A word that looks like one in your language but means something else, like Spanish "embarazada", which means pregnant, not embarrassed.
+What does "lingua franca" mean? | A shared language used between people with different mother tongues.
+What is the longest word in English? | It depends who you ask. The longest in major dictionaries is "pneumonoultramicroscopicsilicovolcanoconiosis", a lung disease from fine dust.
+Why does English spelling seem odd? | English has borrowed words from many languages and pronunciation has changed since the spelling was fixed.
+What is the best way to learn a new language? | Practice a little every day, speak out loud and use it in real conversations.
+What is an accent? | The way a person's pronunciation shows where they come from.
+What is slang? | Informal words used by a group, like "cool" or "chill".
+What is a proverb? | A short saying that gives advice, like "A stitch in time saves nine".

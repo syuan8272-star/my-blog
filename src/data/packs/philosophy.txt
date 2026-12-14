@@ -1,0 +1,100 @@
+@topic philosophy
+@sub Big ideas
+What is philosophy? | The love of wisdom. It asks big questions about life, truth, right and wrong, and tries to answer them by reasoning.
+What does "philosophy" mean in Greek? | "Love of wisdom".
+What is ethics? | The study of what is right and wrong and how we should live.
+What is logic? | The study of good reasoning, so that conclusions follow properly from reasons.
+What is metaphysics? | The study of what reality is and what exists, such as time, mind and the self.
+What is epistemology? | The study of knowledge: what we can know and how we know it.
+What is an argument in philosophy? | Not a fight, but a set of reasons meant to support a conclusion.
+What is a premise? | A starting statement in an argument that the conclusion rests on.
+What is a fallacy? | A mistake in reasoning that makes an argument seem stronger than it is.
+What is the "ad hominem" fallacy? | Attacking the person instead of their argument.
+What is a "straw man"? | Twisting someone's view into a weaker version so it is easy to knock down.
+What is a "slippery slope" argument? | Claiming one small step will lead to a terrible chain of events, without good proof.
+What is a false dilemma? | Presenting only two options when there are really more.
+What is the "appeal to authority" fallacy? | Saying something is true just because an important person said it.
+What is circular reasoning? | When the conclusion is already hidden in the starting point, such as "It's true because it's true".
+What is Occam's razor? | When you have competing explanations, the simplest one that fits is usually best.
+What is a thought experiment? | An imagined situation used to test ideas.
+What does "I think, therefore I am" mean? | René Descartes' point: even if I doubt everything, the fact that I am doubting proves I exist.
+What does "the unexamined life is not worth living" mean? | Socrates said we should think hard about how we live, not just follow habits.
+What did Socrates mean by "I know that I know nothing"? | Real wisdom starts with admitting how much you don't know.
+What is the Socratic method? | Learning by asking questions that lead people to examine their own beliefs.
+What did Aristotle say about happiness? | That it comes from living well and using our abilities, which he called "flourishing".
+What is Stoicism? | An ancient school teaching that we should focus on what we can control and accept what we can't.
+Who were famous Stoics? | Seneca, Epictetus and the Roman emperor Marcus Aurelius.
+What is the Stoic "dichotomy of control"? | Some things are up to us (our actions and attitude) and others are not (the weather, other people).
+What is Epicureanism? | An ancient view that the good life is a calm life with friends, simple pleasures and little fear.
+What is Taoism? | A Chinese philosophy about living in harmony with the natural flow of things, called the Tao ("the way").
+What is Confucianism? | A Chinese philosophy of respect for family and elders, good manners and being a good person.
+What is existentialism? | The idea that there's no ready-made meaning to life, so we must create our own through our choices.
+What did Sartre mean by "existence precedes essence"? | We aren't born with a fixed purpose. We become who we are by what we do.
+What is nihilism? | The view that life has no inherent meaning or value.
+What is absurdism? | The idea, from Albert Camus, that life has no clear meaning, yet we can still live fully and joyfully.
+What is Sisyphus' story about? | A man forced to push a boulder up a hill forever. Camus said we should imagine him happy.
+What is utilitarianism? | The idea that the right action is the one that brings the most happiness to the most people.
+What is deontology? | The idea that some actions are right or wrong in themselves, whatever the results.
+What is virtue ethics? | The idea that being good means building good character, like honesty and courage.
+What is the Golden Rule? | Treat others as you would like to be treated.
+What is relativism? | The view that right and wrong depend on culture or the person.
+What is free will? | The idea that we can truly choose our actions rather than being fully determined by causes.
+What is determinism? | The view that everything, including our choices, is the result of earlier causes.
+What is the mind-body problem? | How does the physical brain produce thoughts and feelings? Nobody has settled it.
+What is consciousness? | Your inner experience of being aware, like what it feels like to see red.
+What is "the self"? | Your sense of who you are over time. Some thinkers say it is a story we tell ourselves.
+What is skepticism? | Doubting claims until there is good evidence.
+What is empiricism? | The view that knowledge comes mainly from experience through the senses.
+What is rationalism? | The view that reason, rather than experience, is the main source of knowledge.
+What is pragmatism? | Judging ideas by their practical results.
+What is idealism? | The view that reality is mostly made of minds or ideas.
+What is a paradox? | A statement that seems to contradict itself yet may still be true.
+What is the "ship of Theseus"? | If you replace every plank of a ship, is it still the same ship? It asks what makes something stay the same.
+What is the "trolley problem"? | Would you pull a lever to divert a runaway trolley so it kills one person instead of five? It shows how hard moral choices can be.
+What is Plato's cave? | Prisoners chained in a cave see only shadows and think they are real. It stands for how limited our view of reality can be.
+What is "the veil of ignorance"? | John Rawls' idea: design society without knowing your own place in it, and you'd make it fair for everyone.
+What is the "brain in a vat"? | A thought experiment asking how you know you aren't just a brain being fed fake experiences.
+What is Pascal's wager? | An argument that it's wise to believe in God because the possible gain is large and the cost is small.
+What is the problem of evil? | If a good and all-powerful God exists, why is there suffering?
+What is the "experience machine"? | Robert Nozick asked if you'd plug into a machine giving perfect pleasure forever. Most say no, so we value more than feeling good.
+What does "carpe diem" mean? | Latin for "seize the day".
+What does "memento mori" mean? | Latin for "remember you will die". It reminds us to value our time.
+What is amor fati? | Latin for "love of fate": accepting everything that happens, even the hard parts.
+What is the meaning of life? | Philosophers disagree. Some say we find it, some say we make it, and some say asking is the point.
+What is wisdom? | Knowing how to use knowledge well, especially in hard choices.
+What is happiness according to Aristotle? | A lifelong activity of living virtuously, not a quick feeling.
+What is a "good life"? | One of meaning, relationships and doing worthwhile things. People disagree about the exact recipe.
+Why do philosophers ask "why?" so much? | Because simple-looking beliefs often rest on assumptions we haven't checked.
+
+@sub Famous thinkers
+Who was Socrates? | An Athenian thinker who taught by asking questions. He was sentenced to death in 399 BC.
+Who was Plato? | Socrates' student, who wrote about justice, truth and an ideal state, and founded the Academy in Athens.
+Who was Aristotle? | Plato's student and Alexander the Great's tutor, who wrote on logic, science, ethics and politics.
+Who was Confucius? | A Chinese teacher (about 551 to 479 BC) who stressed respect, duty and kindness.
+Who was Laozi? | The legendary author of the Tao Te Ching, the main text of Taoism.
+Who was Marcus Aurelius? | A Roman emperor who wrote private notes called Meditations on staying calm and doing his duty.
+Who was Seneca? | A Roman Stoic who wrote letters on living wisely and using time well.
+Who was Epictetus? | A former slave who became a Stoic teacher. He taught that we can't control events, only how we respond.
+Who was Thomas Aquinas? | A medieval monk who blended Christian faith with Aristotle's ideas.
+Who was René Descartes? | A French thinker ("I think, therefore I am") who tried to rebuild knowledge on certain foundations.
+Who was John Locke? | An English thinker who said people have natural rights to life, liberty and property.
+Who was David Hume? | A Scottish thinker who said we know the world through experience and should doubt big claims.
+Who was Immanuel Kant? | A German thinker who said we should only act in ways we would want everyone to act.
+Who was Jean-Jacques Rousseau? | A French thinker who said people are born good and society corrupts them.
+Who was Friedrich Nietzsche? | A German thinker who said "God is dead" and urged people to create their own values.
+Who was Søren Kierkegaard? | A Danish thinker seen as the first existentialist, who stressed personal choice and faith.
+Who was Simone de Beauvoir? | A French thinker who wrote "The Second Sex" and argued "one is not born, but becomes, a woman".
+Who was Jean-Paul Sartre? | A French existentialist who said we are free and fully responsible for our choices.
+Who was Albert Camus? | A French writer who explored the absurd and how to live without ready-made meaning.
+Who was Hannah Arendt? | A thinker who wrote about power, evil and how ordinary people can take part in terrible things.
+Who was John Stuart Mill? | An English thinker who said we should be free to do as we like as long as we don't harm others.
+Who was Mary Wollstonecraft? | An 1700s writer who argued that women deserve the same education as men.
+Who was Buddha? | A teacher in ancient India who taught that letting go of craving ends suffering.
+Who was Avicenna (Ibn Sina)? | A Persian thinker and doctor from the 1000s whose medical book was used in Europe for centuries.
+Who was Averroes (Ibn Rushd)? | A thinker in Muslim Spain who wrote explanations of Aristotle that influenced Europe.
+Who was Peter Singer? | A modern thinker known for arguing that we should help people in need and care about animals.
+Who was Thomas Hobbes? | An English thinker who said that, without government, life would be "nasty, brutish and short".
+Who was Karl Marx? | A German thinker who wrote about class and capitalism, and inspired communist movements.
+Who was Adam Smith? | A Scottish thinker called the father of economics, who wrote "The Wealth of Nations" in 1776.
+Who was Ludwig Wittgenstein? | An Austrian thinker who argued that many philosophical puzzles come from confusion about language.
+Who was Zhuangzi? | A Chinese Taoist known for playful stories, such as dreaming he was a butterfly and wondering which was real.

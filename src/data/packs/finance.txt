@@ -1,0 +1,115 @@
+@topic finance
+@sub Money basics
+What is money? | Something everyone accepts in exchange for goods and services, so we don't have to swap things directly.
+What is barter? | Trading goods for goods without money, like a chicken for a bag of rice.
+What is inflation? | When prices rise over time, so the same money buys less.
+What is deflation? | When prices fall over time.
+What is an interest rate? | The price of borrowing money, or the reward for saving it, shown as a percentage.
+What is the difference between income and wealth? | Income is what you earn. Wealth is what you own after paying what you owe.
+What is a budget? | A plan for how you will spend and save your money.
+What is the 50/30/20 rule? | Put about 50% of income to needs, 30% to wants and 20% to savings.
+What is a need versus a want? | A need is something you can't do without, like food. A want is nice to have, like a new gadget.
+What is an emergency fund? | Savings, often three to six months of costs, kept for surprises like losing a job.
+Why is it good to pay yourself first? | Moving money into savings as soon as you're paid means you save before you can spend.
+What is net pay? | What you take home after tax and other deductions.
+What is gross pay? | What you earn before tax and deductions.
+What is a salary? | A fixed yearly amount paid for your job, usually in monthly chunks.
+What is a tax? | Money you pay to the government to fund things like roads, schools and hospitals.
+What is a bank for? | To keep money safe, lend it out and move it between people.
+What is a savings account? | A bank account that pays you a little interest for keeping money in it.
+What is a current (checking) account? | An everyday account for pay and bills.
+What is a debit card? | A card that spends money straight from your bank account.
+What is a credit card? | A card that lets you borrow money to spend now and pay back later.
+What is an ATM? | A cash machine where you can take out or deposit money.
+What is a cheque? | A paper note that tells your bank to pay someone from your account.
+What is a mortgage? | A big loan for buying a home, paid back over many years.
+What is rent? | Money you pay regularly to live in a home you don't own.
+What is a deposit? | An upfront payment, like for a home, or money you put into the bank.
+What is a receipt? | Paper or digital proof of what you bought.
+What is a subscription? | A regular payment, like monthly, for a service such as music or video.
+Why check your subscriptions? | Forgotten ones quietly drain your money each month.
+What is a coupon? | A voucher that gives you money off.
+What is a warranty? | A promise by the seller to fix or replace a product if it breaks within some time.
+What is insurance? | You pay a small fee regularly, and the company pays for a big loss if it happens, like a car crash.
+What is a pension? | Money set aside during your working life to live on when you retire.
+What is the difference between cash and digital payments? | Cash is physical notes and coins. Digital payments move money by phone, card or bank transfer.
+
+@sub Saving and investing
+What is compound interest? | Interest that earns interest. Your money grows faster and faster over time.
+What is the Rule of 72? | Divide 72 by your yearly return to estimate how many years it takes to double. At 8%, about 9 years.
+Why start saving early? | Time lets compounding work. Small amounts early can beat larger amounts later.
+What is a stock? | A tiny slice of ownership in a company.
+What is a bond? | A loan you give to a company or government, which pays you interest.
+What is a share price? | The price at which people trade a single share, which changes all day.
+What is a stock market? | A place where people buy and sell shares in companies.
+What is a dividend? | A share of a company's profit paid to its owners.
+What is a mutual fund? | A basket of many investments pooled together and managed by professionals.
+What is an index fund? | A low-cost fund that copies a whole market, like the biggest 500 US companies, instead of picking winners.
+Why diversify? | Spreading money across many things means one bad investment won't ruin you.
+What does "don't put all your eggs in one basket" mean? | Don't risk everything on a single thing.
+What is risk? | The chance that you lose some or all of your money.
+Is higher return usually higher risk? | Yes. Bigger possible rewards usually come with a bigger chance of loss.
+What is a bull market? | A time when stock prices rise broadly.
+What is a bear market? | A time when stock prices fall broadly.
+What is a recession? | A period when the economy shrinks, often with more people losing jobs.
+What is a portfolio? | All the investments you own.
+What is an expense ratio? | The yearly fee a fund charges. Small differences add up to a lot over decades.
+What is a "pump and dump"? | Hyping a cheap asset so the price rises, then the schemers sell and leave others with losses.
+What does "if it sounds too good to be true" mean for investing? | Promises of big, guaranteed returns are usually a scam.
+What is a Ponzi scheme? | A fraud that pays old investors with money from new ones, until it collapses.
+What is cryptocurrency? | Digital money kept on a shared computer record, whose price can swing wildly.
+Why can crypto be risky? | Prices can swing wildly, and you can lose all you put in.
+What is gold often used for? | A store of value people buy when they are worried about money losing its worth.
+What is real estate? | Land and buildings, which people buy to live in or to rent out.
+What is a retirement account? | A special account, often with tax benefits, for saving toward life after work.
+What is dollar-cost averaging? | Investing the same amount regularly, whatever the price, so you don't need to guess the best moment.
+What is "timing the market"? | Trying to guess highs and lows. Even experts struggle to do it well.
+What is an ETF? | An exchange-traded fund: a basket of investments you can buy like a single share.
+What is liquidity? | How fast you can turn something into cash. Cash is very liquid, a house is not.
+What is net worth? | What you own minus what you owe.
+
+@sub Debt and credit
+What is debt? | Money you owe to someone else.
+What is a loan? | Money you borrow and pay back, usually with interest.
+What is APR? | The yearly cost of borrowing, shown as a percentage.
+Why are credit card rates so high? | Because lenders take more risk, so cards often charge 20% or more a year.
+What happens if you pay only the minimum on a credit card? | The debt lasts for years and you pay a lot of extra interest.
+What is a credit score? | A number that shows lenders how reliably you repay debts.
+How can you build a good credit score? | Pay bills on time, borrow only what you need and keep card balances low.
+What is a "good debt" versus "bad debt"? | Good debt might help you earn more later, like education. Bad debt funds things that lose value, like on a credit card.
+What is the snowball method for debts? | Pay off the smallest debt first, then roll that payment into the next. It builds motivation.
+What is the avalanche method for debts? | Pay off the debt with the highest interest first. It saves the most money.
+What is "buy now, pay later"? | A way to split a purchase into instalments. Missing payments can bring fees.
+What is a payday loan? | A very expensive short loan that often traps people in debt.
+What is bankruptcy? | A legal process for people or companies who can't pay their debts.
+What is a guarantor? | Someone who promises to repay your loan if you can't.
+What is collateral? | Something valuable, like a car, you offer so the lender can take it if you don't repay.
+What is a default? | Failing to repay a loan as agreed.
+What is a credit report? | A record of your borrowing history that lenders look at.
+What should you do if you can't pay a bill? | Contact the company early. They are often willing to agree a payment plan.
+
+@sub Economics
+What is supply and demand? | When many people want something scarce, its price goes up. When there's lots of it and little interest, price falls.
+What is scarcity? | There isn't enough of everything for everyone, so we must choose.
+What is opportunity cost? | What you give up when you pick one option over another.
+What is GDP? | The total value of everything a country makes in a year. It shows how big its economy is.
+What is a central bank? | A country's main bank that sets interest rates and controls the money supply.
+Why do central banks raise interest rates? | To slow spending and cool inflation.
+What is unemployment? | When people who want a job cannot find one.
+What is a monopoly? | When one company controls a whole market, so there is no competition.
+What is competition good for? | It pushes companies to offer better prices and quality.
+What is a trade deficit? | When a country buys more from abroad than it sells.
+What is an exchange rate? | The price of one country's money in terms of another's.
+What is a tariff? | A tax on goods that come in from other countries.
+What is a startup? | A new company, often trying to grow fast with a new idea.
+What is profit? | What's left of a business's income after all its costs.
+What is revenue? | The total money a business takes in from sales, before costs.
+What is a franchise? | A business that pays to use a bigger brand's name and methods, like many fast-food restaurants.
+What is the gig economy? | Short jobs or tasks, like delivery or driving for apps, instead of regular jobs.
+What is a cooperative? | A business owned and run by its members.
+What is a charity? | An organisation that raises money for a good cause rather than profit.
+What is the "invisible hand"? | Adam Smith's idea that people pursuing their own interests can end up helping society, through markets.
+What is "trickle-down"? | The theory that helping the rich or companies leads to benefits for everyone. People disagree about whether it works.
+What is the difference between a market and a planned economy? | In a market, buyers and sellers set prices. In a planned economy, the government decides.
+What is a "bubble"? | When prices soar far above real value, then crash.
+What was the 2008 financial crisis? | A crash caused by risky home loans, which shook banks worldwide.

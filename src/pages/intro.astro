@@ -1,5 +1,6 @@
 ---
 import Layout from '../layouts/Layout.astro';
+import { allCards, TOPICS } from '../data/cards';
 ---
 <Layout title="ShengYuan | Free Micro-Learning — Turn your scroll into a skill">
   <main class="intro">
@@ -7,18 +8,18 @@ import Layout from '../layouts/Layout.astro';
       <span class="brand">SHENGYUAN</span><span class="rule"></span><span class="tag">Turn your scroll into a skill</span>
       <span class="spacer"></span>
       <span class="steps"><i class="on"></i><i></i></span>
-      <a href="/feed" class="skip">Skip</a>
+      <a href="/topics" class="skip">Skip</a>
     </header>
     <section>
       <p class="eyebrow">TWO AND A HALF HOURS A DAY</p>
       <h1>You were going to<br /><span>scroll anyway.</span></h1>
-      <p class="lede">That's the average time spent in a feed. ShengYuan keeps the motion and replaces the noise — one idea per card, drawn from psychology, science, and decision-making.</p>
+      <p class="lede">That's the average time spent in a feed. ShengYuan keeps the motion and replaces the noise — one idea per card, in plain English, from science to money to history.</p>
       <dl>
-        <div><dt>1,240+</dt><dd>Cards in the feed</dd></div>
-        <div><dt>3</dt><dd>Reading levels</dd></div>
+        <div><dt>{allCards.length.toLocaleString('en-US')}</dt><dd>Cards in the feed</dd></div>
+        <div><dt>{Object.keys(TOPICS).length}</dt><dd>Topics</dd></div>
         <div><dt>$0</dt><dd>Subscription, ever</dd></div>
       </dl>
-      <a href="/feed" class="cta">Show me a card <span aria-hidden="true">→</span></a>
+      <a href="/topics" class="cta">Show me a card <span aria-hidden="true">→</span></a>
       <p class="fine">Free. No account required.</p>
     </section>
   </main>

@@ -1,0 +1,137 @@
+@topic technology
+@sub How things work
+What is the internet? | A giant network of connected computers around the world that share information.
+What is the difference between the internet and the web? | The internet is the network itself. The web is the pages and sites you view on it.
+What is Wi-Fi? | A way to connect to the internet without cables, using radio waves.
+What is a browser? | A program, like Chrome, Safari or Firefox, that lets you view websites.
+What is a website address (URL)? | The unique "street address" of a page on the internet.
+What is a server? | A powerful computer that stores websites and sends them to you when you ask.
+What is "the cloud"? | Other people's computers, in big buildings, that store your files and run apps over the internet.
+What is an app? | A program designed to do a certain job on your phone or computer.
+What is software? | The instructions that tell a computer what to do. You can't touch it.
+What is hardware? | The parts of a computer you can touch, like the screen, keyboard and chips.
+What is a processor (CPU)? | The "brain" of a computer that follows instructions.
+What is memory (RAM)? | A computer's short-term workspace. It forgets everything when the power goes off.
+What is storage? | Where files are kept for good, such as a hard drive or flash drive.
+What is an operating system? | The main program, such as Windows, macOS, Android or iOS, that runs the device and other apps.
+What is a pixel? | The smallest dot on a screen. Millions of them make up a picture.
+What is a megapixel? | One million pixels. More megapixels means a more detailed photo.
+What is a bit? | The smallest piece of computer information, either a 0 or a 1.
+What is a byte? | Eight bits. A single letter takes about one byte.
+How big is a gigabyte? | About a billion bytes, enough for hundreds of photos.
+What is a file extension? | The ending of a file name, like .jpg or .pdf, that says what kind of file it is.
+What is a screenshot? | A picture of what is on your screen.
+What does "reboot" mean? | Turning a device off and on again to clear problems.
+Why does restarting often fix problems? | It clears the memory and stops stuck programs.
+What is a GPS? | A system using satellites to tell your phone where you are.
+How does GPS know where you are? | Your phone listens to signals from several satellites and works out your position from the timing.
+What is Bluetooth? | A short-range wireless link for things like earbuds and speakers.
+What is NFC? | A very short-range wireless tech that lets you tap your phone to pay.
+What is a QR code? | A square pattern that your phone camera can read to open a link or info.
+What is a barcode? | The stripes on a product that a scanner reads to tell what it is and its price.
+What is a touchscreen? | A screen that senses your finger, usually by feeling small electrical changes.
+What is an LED? | A tiny light that uses very little power and lasts a long time.
+What is a battery? | A device that stores energy chemically and releases it as electricity.
+What battery type is in most phones? | Lithium-ion.
+Why do phone batteries wear out? | Each charge cycle slowly damages the chemicals inside, so they hold less over time.
+What is fast charging? | Using more power to refill a battery quicker.
+What is a microwave oven? | An oven that heats food by shaking the water inside it with waves.
+What is a smart speaker? | A speaker with a built-in assistant that you can talk to.
+What is a drone? | A flying machine controlled remotely or by itself.
+What is 3D printing? | Building an object layer by layer from plastic or other material.
+What is a robot? | A machine that can sense things and do tasks, sometimes by itself.
+What is a self-driving car? | A car that uses cameras and sensors to drive with little or no help from a person.
+What is virtual reality? | A headset that surrounds you with a computer-made world.
+What is augmented reality? | Computer images placed on top of the real world through your phone or glasses.
+What is a smartwatch? | A watch that also tracks your steps and heart and shows phone alerts.
+What is a hard drive? | A storage device that keeps files, often on spinning discs.
+What is an SSD? | A faster drive with no moving parts, using chips to store files.
+What is a USB? | A common plug and port used to connect devices and charge them.
+What is the dark web? | A hidden part of the internet reached with special software. Most of the web is not part of it.
+
+@sub Staying safe online
+What is a strong password? | A long one, with many random words or characters, that you don't use anywhere else.
+Why shouldn't you reuse passwords? | If one site is hacked, criminals try that password on all your other accounts.
+What is a password manager? | A safe app that remembers all your passwords so you only need one.
+What is two-factor authentication? | A second check, like a code sent to your phone, in addition to your password.
+What is phishing? | A fake message pretending to be from a bank or company to trick you into giving away details.
+How can you spot a phishing email? | Look for urgency, odd links, spelling mistakes, and sender addresses that don't match.
+Should you click links in unexpected messages? | No. Go to the official site yourself instead.
+What is malware? | Harmful software, such as viruses, made to damage or spy on your device.
+What is a virus? | A harmful program that spreads from one computer to another.
+What is ransomware? | Malware that locks your files and demands money to unlock them.
+What is a firewall? | A guard that blocks unwanted traffic between your device and the internet.
+What is a VPN? | A service that hides your internet traffic from others on the same network, like at a café.
+Is public Wi-Fi safe? | It is riskier. Avoid logging in to banks or shopping on it unless you use a VPN.
+What does "https" mean? | The site's connection is encrypted, so others can't easily read what you send.
+What is encryption? | Scrambling information so only the right person can read it.
+Why should you update your phone and apps? | Updates fix security holes that criminals use.
+What is a data breach? | When criminals steal private information from a company's computers.
+What are cookies? | Small files a website puts on your device to remember you.
+What is a scam call? | A call from a fraudster trying to get your money or details. Hang up if it feels wrong.
+What should you do if a stranger online asks for money? | Don't send it. Scams often use made-up stories.
+What is a deepfake? | A fake video or audio made with computers to look and sound like a real person.
+How can you check if a news story is real? | See if trusted sources report it, and look at the date, author and original source.
+Why check app permissions? | Some apps ask for things they don't need, like your contacts or microphone.
+Should you share your location publicly? | It's safer not to. Strangers can use it to find out where you live or when you're away.
+What is a backup? | An extra copy of your files kept somewhere else in case you lose the originals.
+What is the "3-2-1" backup idea? | Keep 3 copies, on 2 kinds of storage, with 1 stored away from home.
+What is a digital footprint? | The trail of information you leave online. Think before you post.
+What is cyberbullying? | Using the internet to hurt or embarrass someone. Block, report and tell someone you trust.
+What should you do when you see an odd pop-up saying "your device is infected"? | Close it. It is likely a scam.
+Why log out of shared computers? | Otherwise the next person could use your accounts.
+
+@sub AI and the future
+What is artificial intelligence (AI)? | Computer programs that can do things we think need human smarts, like understanding speech or spotting patterns.
+How does a chatbot answer you? | It has learned patterns from huge amounts of text and predicts a useful reply.
+Can AI be wrong? | Yes. It can sound very sure and still be mistaken, so check important facts.
+What is machine learning? | Teaching a computer by showing it lots of examples instead of writing every rule.
+What is a "prompt"? | The question or instruction you give to an AI.
+What is generative AI? | AI that creates new things, such as text, pictures or music.
+What does AI use to learn? | Data, which is lots of examples such as text, photos and sounds.
+Why can AI show bias? | It learns from human-made data, so it can copy unfairness hidden in it.
+What is a voice assistant? | A program such as Siri or Alexa that answers spoken questions.
+How do recommendation systems work? | They look at what you liked before and suggest similar things.
+Why does your feed show certain posts? | Algorithms pick what you are most likely to keep watching.
+What is an algorithm? | A step-by-step set of instructions to solve a problem, like a recipe.
+What is a computer program? | A set of instructions written for a computer to follow.
+What is coding? | Writing instructions for computers in a language they understand.
+What is a bug? | A mistake in a program that makes it behave wrongly.
+Where does the word "bug" come from? | In 1947 engineers found a real moth stuck in a computer relay.
+What is blockchain? | A shared record book that many computers keep, which is very hard to change after it is written.
+What is Bitcoin? | A digital currency not controlled by any bank or government.
+What is 5G? | The latest mobile network generation, with faster downloads and less delay.
+What is the Internet of Things? | Everyday objects, like fridges and lights, that connect to the internet.
+What is a smart home? | A home where lights, heating and locks can be controlled by phone or voice.
+What is quantum computing? | A new kind of computer that uses quantum physics. It may be very fast at some jobs but is still being developed.
+What is a chip? | A tiny piece of silicon with millions or billions of switches that does the computing in devices.
+What is Moore's law? | The old observation that the number of switches on a chip doubled about every two years.
+What is a renewable energy source? | Energy that doesn't run out, like sun, wind and water.
+How do solar panels work? | They turn sunlight directly into electricity.
+How do wind turbines work? | Wind spins big blades that turn a generator and make power.
+What is an electric car? | A car powered by a battery and motor instead of petrol or diesel.
+What is a hybrid car? | A car with both a petrol engine and an electric motor.
+What is telemedicine? | Seeing a doctor by video call.
+What is a smart city? | A city that uses sensors and data to manage things like traffic and energy.
+
+@sub Tech history
+Who invented the World Wide Web? | Tim Berners-Lee, in 1989.
+What was the first email about? | Nobody remembers. Ray Tomlinson sent the first network email in 1971 and chose the @ sign.
+What was the first website? | A page by Tim Berners-Lee at CERN in 1991 that explained what the web was.
+Who founded Microsoft? | Bill Gates and Paul Allen, in 1975.
+Who founded Apple? | Steve Jobs, Steve Wozniak and Ronald Wayne, in 1976.
+Who founded Amazon? | Jeff Bezos, in 1994, as an online bookshop.
+Who founded Google? | Larry Page and Sergey Brin, in 1998.
+What was the first iPhone year? | 2007.
+What was ENIAC? | One of the first big electronic computers, built in the 1940s. It filled a whole room.
+Who was Ada Lovelace? | A 1800s mathematician often called the first computer programmer.
+Who was Alan Turing? | A British mathematician who helped break Nazi codes and laid the groundwork for modern computers.
+What was a floppy disk? | An old storage disc that held less than 2 MB, so not even one modern photo.
+What is Morse code? | A system of dots and dashes used to send messages by telegraph.
+What was the telegraph? | A device that sent messages as electrical pulses along wires, before the telephone.
+When was the first text message sent? | In 1992. It said "Merry Christmas".
+What was the first video on YouTube? | "Me at the zoo", in 2005, an 18-second clip at a zoo.
+What was the first photo ever taken? | A blurry view from a window in France, around 1826, which took hours of exposure.
+What was the Gutenberg press? | An early printing machine that made books cheaper and spread knowledge.
+What did the first mobile phone weigh? | About 1 kg (2.2 lbs) in 1983. It was nicknamed "the brick".
+How many people use the internet? | More than 5 billion, over half the world.

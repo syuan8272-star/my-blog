@@ -1,145 +1,135 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { allCards, TOPICS } from '../data/index';
-
-// Flatten every card type into prompt + hidden insight for tap-to-reveal.
-const cards = allCards.map((c) => {
-  const k = c.content;
-  const prompt = k.question ?? k.front ?? k.pollQuestion ?? k.scenarioText ?? k.quoteText ?? k.factText ?? c.title;
-  const answer = k.options && k.correctAnswer !== undefined ? k.options[k.correctAnswer] : '';
-  const reveal = [answer, k.back, k.explanation, k.choices?.[0]?.outcome, k.reflectionPrompt, k.relatedFacts?.join(' · '), k.source].filter(Boolean).join(' — ');
-  return { id: c.id, topic: c.topic, title: c.title, prompt, reveal };
-});
-const shelves = Object.entries(TOPICS).map(([id, t]) => ({ id, name: t.name, n: cards.filter((c) => c.topic === id).length })).filter((s) => s.n);
+import { TOPICS } from '../data/cards';
 ---
 <Layout title="ShengYuan | Free Micro-Learning — Beat doomscrolling with knowledge">
-  <header class="top">
-    <a href="/" class="logo">Sheng<b>Yuan</b> <span class="v">v2</span></a>
-    <nav class="pills" id="tabs">
-      <button data-tab="home" class="on">Home</button>
-      <button data-tab="saved">Saved</button>
-      <a href="/intro">About</a>
-    </nav>
-    <a href="/feed" class="signin">Classic feed</a>
+  <!-- first visit: intro -> topic picker -> feed -->
+  <script is:inline>
+    try {
+      if (!localStorage.sy_intro) location.replace('/intro');
+      else if (!JSON.parse(localStorage.sy_topics || '[]').length) location.replace('/topics');
+    } catch (e) {}
+  </script>
+
+  <header class="bar">
+    <a href="/" class="logo">Sheng<b>Yuan</b></a>
+    <span id="count"></span>
+    <a href="/topics" class="chg">Topics</a>
   </header>
 
-  <div class="shell">
-    <aside id="shelves">
-      <input id="q" type="search" placeholder="Search cards and topics" aria-label="Search cards and topics" />
-      <p class="lab">SHELVES</p>
-      <button data-shelf="" class="on">For You</button>
-      {shelves.map((s) => <button data-shelf={s.id}>{s.name}<span>{s.n}</span></button>)}
-    </aside>
-
-    <main id="feed">
-      {cards.map((c) => (
-        <article class="card" data-topic={c.topic} data-id={c.id} data-text={`${c.title} ${c.prompt} ${TOPICS[c.topic].name}`.toLowerCase()}>
-          <div class="body">
-            <p class="kicker">{TOPICS[c.topic].name}</p>
-            <h2>{c.title}</h2>
-            <p class="prompt">{c.prompt}</p>
-            <p class="reveal" hidden>{c.reveal}</p>
-            {c.reveal && <button class="tap">Tap to reveal insight</button>}
-          </div>
-          <div class="actions">
-            <button data-a="share" aria-label="Share">↗</button>
-            <button data-a="dislike" aria-label="Dislike">👎</button>
-            <button data-a="like" aria-label="Like">👍</button>
-            <button data-a="save" aria-label="Save">🔖</button>
-          </div>
-        </article>
-      ))}
-      <p id="empty" hidden>Nothing here yet.</p>
-    </main>
-  </div>
+  <main id="feed" tabindex="0" aria-label="Flashcards. Swipe up for the next card."></main>
+  <p id="msg">Loading cards…</p>
 </Layout>
 
-<script>
-  const $ = (s: string) => [...document.querySelectorAll<HTMLElement>(s)];
-  const store = (k: string) => new Set<string>(JSON.parse(localStorage.getItem(k) || '[]'));
-  const saved = store('saved'), liked = store('liked'), disliked = store('disliked');
-  let shelf = '', tab = 'home';
+<script define:vars={{ TOPICS }}>
+  const get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+  const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
 
-  function render() {
-    const q = (document.getElementById('q') as HTMLInputElement).value.toLowerCase();
-    let shown = 0;
-    $('.card').forEach((c) => {
-      const id = c.dataset.id!;
-      const ok = (!shelf || c.dataset.topic === shelf) && c.dataset.text!.includes(q) && (tab === 'home' ? !disliked.has(id) : saved.has(id));
-      c.hidden = !ok; shown += +ok;
-      c.querySelector('[data-a=save]')!.classList.toggle('on', saved.has(id));
-      c.querySelector('[data-a=like]')!.classList.toggle('on', liked.has(id));
-    });
-    const empty = document.getElementById('empty')!;
-    empty.hidden = shown > 0;
-    empty.textContent = tab === 'saved' && !saved.size ? 'Nothing saved yet — tap 🔖 on any card.' : 'Nothing here yet.';
+  const selected = get('sy_topics', []);
+  const seen = new Set(get('sy_seen', []));
+  const saved = new Set(get('sy_saved', []));
+  const liked = new Set(get('sy_liked', []));
+  const lean = get('sy_lean', {}); // topic -> net likes (+) / dislikes (-)
+  const feed = document.getElementById('feed');
+  let pools = {}, last = '', byId = {};
+
+  // Personalised pick: chosen topics weigh 10x more than the rest, likes/dislikes tilt it further,
+  // and the same topic is discouraged twice in a row. Unchosen topics still appear a little for discovery.
+  function weight(t) {
+    const w = (selected.includes(t) ? 3 : 0.3) * Math.exp(0.35 * Math.max(-4, Math.min(4, lean[t] || 0)));
+    return t === last ? w * 0.3 : w;
   }
-  const persist = () => { for (const [k, s] of [['saved', saved], ['liked', liked], ['disliked', disliked]] as const) localStorage.setItem(k, JSON.stringify([...s])); };
+  function next() {
+    let ts = Object.keys(pools).filter((t) => pools[t].length);
+    if (!ts.length) { seen.clear(); put('sy_seen', []); buildPools(); ts = Object.keys(pools).filter((t) => pools[t].length); }
+    let r = Math.random() * ts.reduce((s, t) => s + weight(t), 0);
+    let pick = ts[ts.length - 1];
+    for (const t of ts) { r -= weight(t); if (r <= 0) { pick = t; break; } }
+    last = pick;
+    return pools[pick].pop();
+  }
+  function buildPools() {
+    pools = {};
+    for (const c of Object.values(byId)) if (!seen.has(c.id)) (pools[c.topic] ||= []).push(c);
+    for (const a of Object.values(pools)) for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  }
 
-  document.getElementById('shelves')!.addEventListener('click', (e) => {
-    const b = (e.target as HTMLElement).closest<HTMLElement>('button'); if (!b) return;
-    shelf = b.dataset.shelf!; $('#shelves button').forEach((x) => x.classList.toggle('on', x === b)); render();
-  });
-  document.getElementById('q')!.addEventListener('input', render);
-  document.getElementById('tabs')!.addEventListener('click', (e) => {
-    const b = (e.target as HTMLElement).closest<HTMLElement>('button'); if (!b) return;
-    tab = b.dataset.tab!; $('#tabs button').forEach((x) => x.classList.toggle('on', x === b)); render();
-  });
-  document.getElementById('feed')!.addEventListener('click', (e) => {
-    const t = e.target as HTMLElement, card = t.closest<HTMLElement>('.card'); if (!card) return;
-    if (t.classList.contains('tap')) { card.querySelector<HTMLElement>('.reveal')!.hidden = false; t.remove(); }
-    const a = t.closest<HTMLElement>('[data-a]')?.dataset.a, id = card.dataset.id!;
-    if (a === 'save') saved.has(id) ? saved.delete(id) : saved.add(id);
-    if (a === 'like') liked.has(id) ? liked.delete(id) : liked.add(id);
-    if (a === 'dislike') disliked.add(id);
-    if (a === 'share') {
-      const title = card.querySelector('h2')!.textContent!, btn = t.closest('button')!;
-      if (navigator.share) navigator.share({ title, url: location.href }).catch(() => {});
-      else navigator.clipboard?.writeText(location.href).then(() => { btn.textContent = '✓'; setTimeout(() => (btn.textContent = '↗'), 1200); });
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+  function addCard() {
+    const c = next(); if (!c) return;
+    const t = TOPICS[c.topic];
+    const card = el('article', 'card'); card.dataset.id = c.id; card.dataset.topic = c.topic; card.style.setProperty('--accent', t.color);
+    const body = el('div', 'body');
+    body.append(el('p', 'kicker', `${t.icon} ${t.name}${c.sub ? ' · ' + c.sub : ''}`), el('h2', '', c.front));
+    const ans = el('p', 'answer', c.back); ans.hidden = true;
+    const show = el('button', 'show', 'Show answer');
+    show.onclick = () => { ans.hidden = false; show.remove(); };
+    body.append(ans, show);
+    const acts = el('div', 'acts');
+    for (const [a, icon, label] of [['like', '👍', 'Like'], ['dislike', '👎', 'Show less like this'], ['save', '🔖', 'Save'], ['share', '↗', 'Share']]) {
+      const b = el('button', '', icon); b.dataset.a = a; b.setAttribute('aria-label', label);
+      if ((a === 'like' && liked.has(c.id)) || (a === 'save' && saved.has(c.id))) b.classList.add('on');
+      acts.append(b);
     }
-    persist(); render();
+    card.append(body, acts, el('p', 'hint', '↑ Swipe up for next'));
+    feed.append(card);
+    io.observe(card);
+  }
+  const fill = () => { while (feed.children.length - cur < 6) { const n = feed.children.length; addCard(); if (feed.children.length === n) break; } };
+
+  let cur = 0;
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    cur = [...feed.children].indexOf(e.target);
+    seen.add(e.target.dataset.id); put('sy_seen', [...seen]);
+    document.getElementById('count').textContent = `${seen.size} learned`;
+    fill();
+  }), { root: feed, threshold: 0.6 });
+
+  feed.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-a]'); if (!b) return;
+    const card = b.closest('.card'), id = card.dataset.id, topic = card.dataset.topic, a = b.dataset.a;
+    if (a === 'like') { liked.has(id) ? liked.delete(id) : (liked.add(id), lean[topic] = (lean[topic] || 0) + 1); b.classList.toggle('on'); }
+    if (a === 'save') { saved.has(id) ? saved.delete(id) : saved.add(id); b.classList.toggle('on'); }
+    if (a === 'dislike') { lean[topic] = (lean[topic] || 0) - 1; b.classList.add('on'); card.nextElementSibling?.scrollIntoView({ behavior: 'smooth' }); }
+    if (a === 'share') {
+      const title = card.querySelector('h2').textContent;
+      if (navigator.share) navigator.share({ title, url: location.origin }).catch(() => {});
+      else navigator.clipboard?.writeText(location.origin).then(() => { b.textContent = '✓'; setTimeout(() => (b.textContent = '↗'), 1200); });
+    }
+    put('sy_liked', [...liked]); put('sy_saved', [...saved]); put('sy_lean', lean);
   });
-  render();
+
+  fetch('/cards.json').then((r) => r.json()).then((rows) => {
+    for (const [id, topic, sub, front, back] of rows) byId[id] = { id, topic, sub, front, back };
+    document.getElementById('msg').remove();
+    buildPools(); fill(); feed.focus();
+  }).catch(() => { document.getElementById('msg').textContent = 'Could not load cards. Please refresh.'; });
 </script>
 
 <style is:global>
-  body { margin: 0; background: #f9fafb; color: #111827; font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #0A0A0B; color: #fff; font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
 </style>
 <style>
-  .top { position: sticky; top: 0; z-index: 10; display: flex; align-items: center; justify-content: space-between; padding: 12px 32px; background: #fff; border-bottom: 1px solid #e5e7eb; }
-  .logo { font-weight: 800; font-size: 20px; color: #111827; text-decoration: none; letter-spacing: -.02em; }
-  .logo b { background: linear-gradient(90deg, #0ea5a4, #2563eb); -webkit-background-clip: text; color: transparent; }
-  .v { font-size: 10px; font-weight: 700; padding: 2px 6px; margin-left: 6px; border-radius: 6px; background: #eef2ff; color: #4b5563; vertical-align: middle; }
-  .pills { display: flex; gap: 4px; padding: 4px; border: 1px solid #e5e7eb; border-radius: 16px; background: #f3f4f6; }
-  .pills button, .pills a { padding: 8px 20px; border: 0; border-radius: 12px; background: none; font: 600 14px inherit; color: #6b7280; cursor: pointer; text-decoration: none; }
-  .pills .on { background: #fff; color: #111827; box-shadow: 0 1px 3px #0001; }
-  .signin { padding: 8px 16px; border: 1px solid #e5e7eb; border-radius: 12px; font-size: 14px; font-weight: 600; color: #374151; text-decoration: none; }
-  .shell { display: flex; min-height: calc(100vh - 62px); }
-  aside { width: 264px; flex: none; padding: 16px; background: #fff; border-right: 1px solid #e5e7eb; position: sticky; top: 62px; height: calc(100vh - 62px); overflow-y: auto; box-sizing: border-box; }
-  aside input { width: 100%; box-sizing: border-box; padding: 12px 14px; border: 1px solid #e5e7eb; border-radius: 14px; font-size: 14px; margin-bottom: 20px; }
-  .lab { font-size: 11px; letter-spacing: .15em; color: #9ca3af; font-weight: 600; margin: 0 0 8px 4px; }
-  aside button { display: flex; justify-content: space-between; width: 100%; padding: 12px 14px; margin-bottom: 4px; border: 0; border-radius: 12px; background: none; font: 600 14px inherit; color: #4b5563; cursor: pointer; text-align: left; }
-  aside button span { font-size: 12px; color: #9ca3af; }
-  aside button.on { background: #0f172a; color: #fff; }
-  main { flex: 1; display: flex; flex-direction: column; align-items: center; gap: 28px; padding: 40px 20px 100px; }
-  .card { width: 100%; max-width: 760px; border-radius: 32px; background: #fff; box-shadow: 0 20px 50px -20px #0002; overflow: hidden; }
-  .card[hidden], #empty[hidden] { display: none; }
-  .body { padding: 28px 32px; background: linear-gradient(160deg, #03140f, #020617 60%); color: #e5e7eb; min-height: 260px; }
-  .kicker { margin: 0 0 6px; font: 700 11px ui-monospace, monospace; letter-spacing: .2em; text-transform: uppercase; color: #34d399; }
-  h2 { margin: 0 0 16px; font-size: 22px; color: #fff; }
-  .prompt { margin: 0 0 20px; line-height: 1.55; color: #9ca3af; }
-  .reveal { margin: 0; padding: 16px; border: 1px solid #064e3b; border-radius: 14px; background: #022c22; color: #a7f3d0; line-height: 1.55; }
-  .tap { width: 100%; padding: 14px; border: 1px solid #065f46; border-radius: 14px; background: #06281f; color: #34d399; font: 700 12px ui-monospace, monospace; letter-spacing: .15em; text-transform: uppercase; cursor: pointer; }
-  .actions { display: flex; justify-content: space-around; margin: 10px 14px; padding: 6px; border: 1px solid #e5e7eb; border-radius: 999px; background: #f8fafc; }
-  .actions button { padding: 8px 18px; border: 0; background: none; border-radius: 999px; font-size: 16px; cursor: pointer; opacity: .5; }
-  .actions button.on { opacity: 1; background: #e0f2fe; }
-  #empty { color: #9ca3af; }
-  /* mobile: keep topic nav as a horizontal strip instead of hiding it */
-  @media (max-width: 767px) {
-    .shell { flex-direction: column; }
-    aside { width: auto; height: auto; position: static; display: flex; gap: 6px; align-items: center; overflow-x: auto; border-right: 0; border-bottom: 1px solid #e5e7eb; }
-    aside input { width: 160px; flex: none; margin: 0; } .lab { display: none; }
-    aside button { width: auto; flex: none; gap: 8px; margin: 0; white-space: nowrap; }
-    .top { padding: 10px 16px; } .signin { padding: 6px 10px; font-size: 12px; } main { padding-top: 20px; }
-  }
+  .bar { position: fixed; inset: 0 0 auto 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; padding: 14px 20px; padding-top: max(14px, env(safe-area-inset-top)); background: linear-gradient(#0A0A0B, #0A0A0B00); pointer-events: none; }
+  .bar > * { pointer-events: auto; }
+  .logo { font-weight: 800; font-size: 18px; color: #fff; text-decoration: none; letter-spacing: -.02em; }
+  .logo b { background: linear-gradient(90deg, #0ea5a4, #60a5fa); -webkit-background-clip: text; color: transparent; }
+  #count { font-size: 12px; color: #ffffff80; }
+  .chg { font-size: 13px; font-weight: 600; color: #fff; text-decoration: none; padding: 6px 12px; border: 1px solid #ffffff30; border-radius: 99px; }
+  #feed { height: 100dvh; overflow-y: scroll; scroll-snap-type: y mandatory; overscroll-behavior-y: contain; outline: none; scrollbar-width: none; }
+  #feed::-webkit-scrollbar { display: none; }
+  /* one card per screen; stop at every card so a hard flick can't skip past the next one */
+  .card { position: relative; box-sizing: border-box; height: 100dvh; scroll-snap-align: start; scroll-snap-stop: always; display: flex; align-items: center; justify-content: center; padding: 72px 20px 64px;
+    background: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--accent) 28%, #0A0A0B) 0%, #0A0A0B 70%); }
+  .body { width: 100%; max-width: 560px; padding-right: 44px; box-sizing: border-box; }
+  .kicker { margin: 0 0 14px; font: 700 12px ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
+  h2 { margin: 0 0 24px; font-size: clamp(24px, 6vw, 34px); line-height: 1.25; font-weight: 650; letter-spacing: -.01em; }
+  .answer { margin: 0; padding: 18px; border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); border-radius: 16px; background: color-mix(in srgb, var(--accent) 14%, transparent); font-size: clamp(17px, 4.4vw, 21px); line-height: 1.5; }
+  .show { width: 100%; padding: 15px; border: 0; border-radius: 14px; background: var(--accent); color: #0A0A0B; font: 700 15px inherit; cursor: pointer; }
+  .acts { position: absolute; right: 12px; bottom: 120px; display: flex; flex-direction: column; gap: 10px; }
+  .acts button { width: 44px; height: 44px; border: 1px solid #ffffff25; border-radius: 50%; background: #ffffff10; color: #fff; font-size: 18px; cursor: pointer; opacity: .65; }
+  .acts button.on { opacity: 1; background: var(--accent); }
+  .hint { position: absolute; bottom: max(18px, env(safe-area-inset-bottom)); left: 0; right: 0; margin: 0; text-align: center; font-size: 12px; color: #ffffff55; }
+  #msg { position: fixed; inset: 50% 0 auto; text-align: center; color: #ffffff80; }
 </style>
