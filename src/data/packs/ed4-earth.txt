@@ -1,0 +1,100 @@
+@topic science
+@plain
+@sub Black holes and the cosmos
+Mini-lesson: What a black hole is | A region where gravity is so strong that nothing, not even light, can escape beyond a boundary called the event horizon. Most form when massive stars run out of fuel and collapse.
+Numbers to know: The Sun as a black hole | If the Sun were squeezed into a black hole, its radius would be about 3 km. Earth would keep orbiting normally, since the gravity at a distance stays the same.
+Mini-lesson: Event horizon | The point of no return. It isn't a surface; it's where escape velocity equals the speed of light. Crossing it, you wouldn't feel anything special locally, but you couldn't get out.
+Mini-lesson: Spaghettification | Near a stellar-mass black hole, gravity is much stronger on your feet than your head, stretching you out. In very large black holes, tidal forces at the horizon are gentler.
+Mini-lesson: How we see black holes | Not directly. We spot them from the radiation of hot gas falling in, stars orbiting something invisible, and gravitational waves from mergers. In 2019 the Event Horizon Telescope imaged M87's black hole shadow.
+Mini-lesson: Supermassive black holes | Most big galaxies have one in the centre. Ours, Sagittarius A*, has the mass of about 4 million Suns. Astronomers tracked stars orbiting it to weigh it, work that earned the 2020 Nobel Prize.
+Mini-lesson: Time near a black hole | Gravity slows time. A clock near a black hole ticks slower than one far away. It's real: GPS satellites experience smaller versions of the effect.
+Mini-lesson: Hawking radiation | Stephen Hawking showed black holes slowly emit radiation and could eventually evaporate. For stellar-mass ones the timescale is vastly longer than the universe's age.
+Mini-lesson: Neutron stars | The collapsed cores of massive stars, squeezing more mass than the Sun into a ball about 20 km wide. A teaspoon would weigh billions of tonnes. Some spin hundreds of times per second as pulsars.
+Mini-lesson: Life cycle of a star | Stars fuse hydrogen for millions to billions of years. Sun-like stars become red giants, then white dwarfs. Massive stars explode as supernovae, leaving neutron stars or black holes.
+Mini-lesson: Where the elements come from | The Big Bang made hydrogen and helium; stars forged elements up to iron; supernovae and neutron-star mergers produced heavier ones like gold. Much of your body was made in stars.
+Mini-lesson: Galaxies | Huge collections of stars, gas and dark matter. The Milky Way holds 100 to 400 billion stars; the observable universe contains perhaps two trillion galaxies.
+Mini-lesson: The expanding universe | Galaxies move away from us, with farther ones receding faster, as Edwin Hubble found. Space itself expands. The expansion is accelerating, attributed to dark energy.
+Mini-lesson: Dark matter | Galaxies rotate faster than their visible matter allows, suggesting additional unseen mass: about 27% of the universe's content. We know it through gravity, not light.
+Mini-lesson: The Moon's origin | The leading theory holds that a Mars-sized body, Theia, struck the early Earth about 4.5 billion years ago, throwing debris that formed the Moon.
+Mini-lesson: Why planets are round | Gravity pulls mass toward the centre, so large bodies settle into spheres. Small asteroids lack the gravity to round themselves.
+Mini-lesson: Exoplanets | Over 5,000 planets are confirmed orbiting other stars. Methods include watching for dips in starlight when a planet transits and measuring a star's wobble. Some lie in habitable zones.
+Quick check: Why can't light escape a black hole? | Beyond the event horizon, the escape velocity exceeds the speed of light.
+@sub Weather patterns
+Mini-lesson: What drives weather | The Sun heats Earth unevenly, creating differences in temperature and pressure. Air moves from high to low pressure, creating wind, and water cycles between oceans, air and land.
+Mini-lesson: Why warm air rises | Warm air is less dense than cool air, so it floats upward, cooling as it rises. Rising moist air condenses into clouds, which is why low pressure often means rain.
+Mini-lesson: High vs. low pressure | High pressure: sinking air, clear skies, calm. Low pressure: rising air, clouds, rain and wind. Weather maps show them as H and L.
+Mini-lesson: Fronts | A cold front pushes cold air under warm air, causing sudden storms and a temperature drop. A warm front brings gradual rain and warmer air. The boundaries produce much of our weather.
+Mini-lesson: How clouds form | Rising air cools until its water vapour condenses on tiny particles. Low, flat stratus brings drizzle; towering cumulonimbus brings thunderstorms.
+Mini-lesson: Cloud types | Cirrus (high, wispy) hint at changing weather; cumulus (puffy) mean fair weather unless they grow tall; stratus (grey sheets) bring overcast skies; cumulonimbus bring storms and hail.
+Mini-lesson: How thunderstorms work | Warm moist air rises rapidly, forming a tall cloud. Ice and water droplets collide, separating electric charge. Lightning discharges between cloud and ground, heating air so quickly it explodes outward as thunder.
+Rule of thumb: Counting to the lightning | Count seconds between flash and thunder and divide by 3 for kilometres (or by 5 for miles). If under 30 seconds, take shelter indoors.
+Mini-lesson: Hurricanes | Tropical cyclones form over warm ocean water (above about 26.5 °C), where moist air rises and spins due to Earth's rotation. They weaken over land and cool water. Different names: hurricane, typhoon, cyclone.
+Mini-lesson: Tornadoes | Rotating columns of air from severe thunderstorms. The US "Tornado Alley" is ideal: warm moist air from the Gulf meets cold dry air from the north. Take shelter in a basement or interior room.
+Mini-lesson: Jet streams | Fast ribbons of air high in the atmosphere that steer weather systems. Meanders in the jet stream can bring cold snaps or heatwaves.
+Mini-lesson: El Niño and La Niña | Cyclical changes in Pacific Ocean temperatures every few years that shift weather worldwide. El Niño often brings drought to Australia and heavier rain to the Americas' west coast.
+Mini-lesson: Why forecasts can be wrong | The atmosphere is chaotic: tiny differences in starting data grow over time. Forecasts are good for a few days, and accuracy declines after about a week to ten days.
+Mini-lesson: Reading a 30% chance of rain | It means that in 30 of 100 similar situations, rain falls at the location. It's not 30% of the area or time. Carry an umbrella if getting wet would matter.
+Mini-lesson: Climate vs. weather | Weather is day-to-day conditions; climate is the long-term average. One cold day doesn't disprove warming, just as one hot day doesn't prove it.
+Mini-lesson: Why the sky is blue | Air molecules scatter short blue wavelengths of sunlight more than red ones (Rayleigh scattering). At sunset, light travels through more air, scattering blue away and leaving red.
+Mini-lesson: Rainbows | Sunlight enters raindrops, reflects inside and exits, bending different colours by different angles. You always see one with the Sun behind you, at about 42° from the point opposite the Sun.
+Try this: Read the sky | Next time you're outside, note the cloud type and wind direction. Check the forecast later and see how well the clouds predicted it.
+@sub Ocean currents and seas
+Mini-lesson: What drives ocean currents | Winds push surface water, Earth's rotation bends flows (the Coriolis effect), and differences in temperature and salinity cause deep water to sink and move. Together they form a global system.
+Mini-lesson: The Gulf Stream | A warm current flowing from the Gulf of Mexico across the North Atlantic. It makes Western Europe milder than other places at the same latitude, such as Labrador in Canada.
+Mini-lesson: The global conveyor belt | Thermohaline circulation: cold, salty water sinks near the poles and flows along the deep ocean, resurfacing elsewhere over centuries. It redistributes heat and nutrients around the planet.
+Mini-lesson: Upwelling | Winds push surface water away from coasts, and cold, nutrient-rich water rises. These regions, like off Peru, support some of the world's richest fisheries.
+Mini-lesson: Gyres and the Great Pacific Garbage Patch | Large circular currents trap floating debris. The Pacific patch is mostly tiny plastic fragments spread over a huge area, not an island you can walk on.
+Mini-lesson: Tides | Moon's gravity (and the Sun's) pulls oceans, creating two high tides daily in most places. Spring tides are strongest at full and new moons; neap tides are weakest at the quarter moons.
+Mini-lesson: Waves | Wind transfers energy to the water. Water moves in circles; energy travels forward. Tsunamis are different: caused by earthquakes or landslides, with very long wavelengths and speeds up to 800 km/h.
+Mini-lesson: Why the ocean is salty | Rivers carry dissolved minerals from rock into the sea. Water evaporates, leaving salts behind. Seawater averages about 3.5% salt.
+Mini-lesson: Ocean zones | Sunlit zone (to 200 m) has most life; twilight zone (200 to 1,000 m) has little light; the midnight zone is dark and cold. Less than 25% of the seafloor has been mapped in high detail.
+Mini-lesson: Oceans and climate | The ocean absorbs about 90% of excess heat and around a quarter of CO₂ emissions, slowing atmospheric warming but causing acidification and warming seas.
+Mini-lesson: Ocean acidification | As seawater absorbs CO₂, it forms carbonic acid, lowering pH. This makes it harder for shellfish and corals to build shells and skeletons.
+Mini-lesson: Coral reefs | They cover under 1% of the seafloor but support about 25% of marine species. Warm water causes corals to expel symbiotic algae (bleaching). Prolonged heat can kill them.
+Mini-lesson: Sea level rise | Seas are rising from melting land ice and from thermal expansion as water warms. Rates have accelerated to roughly 4 mm a year recently, threatening coastal communities.
+Mini-lesson: Hydrothermal vents | Cracks on the seafloor spew hot, mineral-rich water, supporting life based on chemical energy (chemosynthesis) without sunlight. They hint at how life might exist elsewhere.
+Mini-lesson: Overfishing | Many fish stocks are harvested faster than they can reproduce. Quotas, protected areas and sustainable certification help stocks recover.
+Quick check: What makes Western Europe milder than its latitude suggests? | The warm Gulf Stream and North Atlantic Drift carrying heat from the tropics.
+@sub Ecosystems
+Mini-lesson: What an ecosystem is | A community of living things interacting with each other and their physical environment: soil, water, climate. Energy flows through it, and nutrients cycle.
+Mini-lesson: Food webs | Producers (plants) make energy from sunlight, consumers eat them, decomposers recycle dead matter. Real ecosystems are webs, not simple chains.
+Mini-lesson: The 10% rule | Roughly 10% of energy passes from one trophic level to the next, the rest lost as heat. That's why top predators are few and why eating lower on the food chain uses less land.
+Mini-lesson: Keystone species | Species with an outsized influence. Sea otters eat urchins that otherwise destroy kelp forests. Removing them collapses the system.
+Case study: Wolves in Yellowstone | After wolves were reintroduced in 1995, elk grazing patterns changed, willows and aspen recovered, beavers returned and rivers stabilised. A "trophic cascade."
+Mini-lesson: Biodiversity | The variety of life in an area. Greater diversity usually means more resilience to disease, disasters and change, and supports services like pollination and clean water.
+Mini-lesson: Pollinators | Bees, butterflies, bats and birds pollinate about 75% of leading food crops. Habitat loss, pesticides and disease threaten them.
+Mini-lesson: Decomposers | Fungi and bacteria break down dead matter, returning nutrients to the soil. Without them, the world would be buried in waste and nutrients would be locked up.
+Mini-lesson: Mycorrhizal networks | Fungal threads connect tree roots, trading nutrients for sugars. Some scientists suggest trees share resources through them, though how much is still debated.
+Mini-lesson: Ecological succession | Ecosystems change over time. After a volcanic eruption, lichens and mosses colonise bare rock, then grasses and shrubs, then forests, forming a stable community.
+Mini-lesson: Invasive species | Non-native species with no natural predators can outcompete locals. Cane toads in Australia and zebra mussels in the Great Lakes have caused major harm.
+Mini-lesson: Habitat fragmentation | Roads and farms split habitats into small patches, isolating populations and limiting genetic diversity. Wildlife corridors and overpasses help animals move.
+Mini-lesson: Rainforests | Cover about 6% of land but hold over half of land species. They influence rainfall, store carbon and are being lost to farming and logging.
+Mini-lesson: Wetlands | They filter pollutants, absorb floods and store carbon. They're among the most productive ecosystems and have been drained at huge rates.
+Mini-lesson: Carbon sinks | Forests, oceans and soils absorb carbon. Protecting and restoring them helps climate goals; peatlands store large amounts of carbon in waterlogged soils.
+Mini-lesson: Rewilding | Restoring natural processes by reintroducing species and reducing human control. Projects, such as beavers in Britain, show how ecosystems can recover.
+Mini-lesson: The sixth mass extinction | Current extinction rates are estimated at tens to hundreds of times higher than background rates, mostly due to habitat loss, overexploitation, pollution, invasive species and climate change.
+Mini-lesson: Ecosystem services | Benefits nature gives us for free: clean air and water, pollination, flood control, soil fertility. One estimate valued them at trillions of dollars a year.
+Try this: Map a local food web | Pick a garden or park. Name five organisms: a plant, an herbivore, a predator, a decomposer and an unseen one. Draw arrows for who eats whom.
+Fill the gap: Organisms that make their own food from sunlight are called ___. | Producers (autotrophs).
+@sub Earth's systems
+Mini-lesson: Plate tectonics | Earth's crust is broken into plates drifting a few centimetres a year. Earthquakes, volcanoes and mountains form where they collide, separate or slide.
+Mini-lesson: The Ring of Fire | A horseshoe-shaped belt around the Pacific where about 90% of earthquakes and many volcanoes occur, because several plate boundaries meet there.
+Mini-lesson: Earthquake magnitude | The Richter-type scale is logarithmic: each whole number is about 32 times more energy. A magnitude 7 releases around 1,000 times the energy of a magnitude 5.
+Mini-lesson: Volcanoes | Magma rises through the crust and erupts. Runny magma forms gentle lava flows (Hawaii); thick, gas-rich magma causes explosive eruptions (Mount St Helens).
+Mini-lesson: The rock cycle | Igneous rocks form from cooled magma; sedimentary from compacted sediments; metamorphic from heat and pressure. Any can become any other over millions of years.
+Mini-lesson: Layers of Earth | Crust, mantle, liquid outer core, solid inner core. The moving liquid iron of the outer core generates the magnetic field that shields us from solar particles.
+Mini-lesson: Earth's magnetic field | It deflects charged particles from the Sun, creating auroras near the poles. Over hundreds of thousands of years, the field has flipped polarity many times.
+Mini-lesson: The atmosphere's layers | Troposphere (weather), stratosphere (ozone layer), mesosphere, thermosphere (aurora, ISS) and exosphere. About 75% of air by mass lies in the lowest 11 km.
+Mini-lesson: The ozone layer | Absorbs most harmful ultraviolet radiation. CFCs thinned it, but the Montreal Protocol (1987) phased them out and it's recovering, a rare environmental success.
+Mini-lesson: The greenhouse effect | Gases like CO₂ and methane absorb heat radiating from Earth, warming the planet. It's natural and essential; the issue is added gas from burning fossil fuels.
+Mini-lesson: The carbon cycle | Carbon moves between air, plants, animals, soil, oceans and rocks. Burning fossil fuels releases carbon stored over millions of years in decades.
+Mini-lesson: Ice ages | Cycles of glaciation, driven by changes in Earth's orbit (Milankovitch cycles) and amplified by greenhouse gases and ice feedback. The last ice age peaked about 20,000 years ago.
+Mini-lesson: Geological time | Earth is 4.54 billion years old. If that were a 24-hour day, humans would appear in the last few seconds before midnight.
+Mini-lesson: Fossils | Preserved remains or traces of past life, usually in sedimentary rock. They show how life changed over time and help date rock layers.
+Mini-lesson: Water cycle | Evaporation, condensation, precipitation and runoff move water around the planet. About 97% of Earth's water is salty; most freshwater is in ice and groundwater.
+Mini-lesson: Soil | A living mix of minerals, organic matter, water and organisms. It takes hundreds of years to form an inch, and is vital to food production. Erosion and degradation threaten it.
+Mini-lesson: Aurora | Charged solar particles hit atmospheric gases near the poles, causing glowing curtains. Oxygen gives green and red; nitrogen gives blue and purple.
+Mini-lesson: Solar cycles | The Sun's activity rises and falls every 11 years. Solar storms can disrupt satellites and power grids, as the Carrington Event of 1859 did to telegraphs.
+Mini-lesson: Seasons | Caused by Earth's 23.5° tilt, not distance from the Sun. In January the Northern Hemisphere is tilted away, even though Earth is closest to the Sun then.
+Mini-lesson: Why the Moon matters | Its gravity drives tides and stabilises Earth's tilt, helping keep climate steadier over geological time.
+Spot the error: "Earth is closest to the Sun in summer." | In the Northern Hemisphere, Earth is nearest the Sun in early January. Seasons come from axial tilt.

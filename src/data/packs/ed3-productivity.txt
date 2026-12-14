@@ -1,0 +1,90 @@
+@topic work
+@plain
+@sub Habit stacking and design
+Mini-lesson: Habit stacking | Link a new habit to one you already do, using the formula "After I [current habit], I will [new habit]." "After I pour my morning coffee, I'll write down my top task." The existing habit becomes the cue.
+Example: Good habit stacks | After I brush my teeth, I'll floss one tooth. After I sit at my desk, I'll take three deep breaths. After I close my laptop, I'll write tomorrow's top three tasks. After I get into bed, I'll read one page.
+Step by step: Designing a habit stack | 1) List current daily routines. 2) Pick a stable one as the anchor. 3) Choose a tiny new habit. 4) Write the "After I... I will..." sentence. 5) Practise for two weeks and adjust.
+Mini-lesson: The habit loop | Charles Duhigg's cue, routine, reward. A phone buzz (cue) leads to checking (routine) and a small hit of novelty (reward). To change a habit, keep the cue and reward but swap the routine.
+Mini-lesson: The four laws of behaviour change | James Clear: make it obvious, attractive, easy and satisfying. To break a habit, invert them: make it invisible, unattractive, difficult and unsatisfying.
+Mini-lesson: Two-minute rule for starting | Scale a habit down to two minutes: "read before bed" becomes "read one page." Mastering the start makes it easier to expand later.
+Mini-lesson: Environment design | Put the guitar on a stand in the living room; put the sweets in a high cupboard. Behaviour follows what's visible and easy, so change the environment instead of relying on willpower.
+Mini-lesson: Implementation intentions | "If it's 7 am, then I will go for a walk" roughly doubles follow-through in studies, since deciding in advance removes in-the-moment debates.
+Mini-lesson: Temptation bundling | Pair a habit you need with one you want: only listen to a favourite podcast during workouts. The pleasure helps the effort feel worthwhile.
+Mini-lesson: Habit tracking | Marking an X for each completed day gives a visual streak and a small reward. It also reveals patterns when you miss days.
+Mini-lesson: Never miss twice | One missed day barely matters; two starts a new pattern. Have a minimum version for bad days, such as a five-minute walk instead of a full workout.
+Mini-lesson: Identity-based habits | "I'm someone who looks after my body" is more motivating than "I want to lose 5 kg." Every action is evidence for the person you're becoming.
+Mini-lesson: How long habits take | Research found a median of about 66 days for a behaviour to become automatic, with a range from 18 to 254. Simpler habits form faster; skipping a day didn't wreck progress.
+Mini-lesson: Replace, don't just remove | If you try to stop a habit, plan what you'll do instead. Cravings need somewhere to go: chew gum instead of snacking, walk instead of scrolling.
+Mini-lesson: Keystone habits | Exercise, sleep and planning ripple into other areas. Starting with a keystone habit makes other improvements easier.
+Mini-lesson: Social habits | You adopt the habits of those around you. Joining a group where your target behaviour is normal, like a running club, makes it easier.
+Mini-lesson: Accountability | Telling a friend your plan, or reporting results weekly, raises follow-through. Commitments with consequences work better than vague intentions.
+Mini-lesson: Reward timing | Rewards work best immediately. If a habit's payoff is far away, like health, add a small immediate reward: a tick, a song, a moment of satisfaction.
+Mini-lesson: Reducing friction | Make good habits one step easier: gym bag by the door, healthy snacks at eye level, notes app on your home screen. Make bad habits harder: log out, delete the app.
+Myth vs. Fact: "Habits need massive willpower." | Myth. People with good habits mostly rely on cues and routines, not constant resolve. They design their lives so that the right action is the default.
+Spot the error: "I'll change five habits at once on 1 January." | Overload leads to dropping all of them. Stack one small habit at a time and add the next when the first is automatic.
+Fill the gap: Linking a new habit to an existing routine ("After I ___, I will ___") is called habit ___. | Stacking. The existing routine acts as the cue for the new habit.
+@sub Overcoming procrastination
+Mini-lesson: Why we procrastinate | Not laziness, but avoiding negative feelings: boredom, anxiety, confusion or fear of failure. Our brains favour short-term relief over long-term benefit. Fixing the feeling fixes the delay.
+Step by step: Beating procrastination | 1) Name the feeling. 2) Define the very next physical action. 3) Make it small enough to do in five minutes. 4) Remove distractions. 5) Start the timer. 6) Reward yourself.
+Mini-lesson: The five-minute start | Commit to just five minutes. Starting is the hardest part, and once you're moving, most people continue. If you stop after five, you've still made progress.
+Mini-lesson: Break the task down | "Write essay" is overwhelming; "open the document and write three bullet points" is doable. The brain resists vague, big tasks.
+Mini-lesson: Next physical action | Instead of "plan holiday," write "search flights to Lisbon for 10 May." A clear first action removes ambiguity that fuels avoidance.
+Mini-lesson: Self-forgiveness | Studies of students found those who forgave themselves for procrastinating on the first exam procrastinated less on the next. Guilt feeds avoidance; self-compassion supports change.
+Mini-lesson: Temporal discounting | We undervalue future rewards compared with present ones. Make the future vivid: picture your future self enjoying the finished task, or imagine the stress of leaving it.
+Mini-lesson: Precommitment | Remove the choice in advance: book a class, block websites during work, meet a colleague at a set time. Odysseus tying himself to the mast is the classic example.
+Mini-lesson: Body doubling | Working alongside another person, in person or online, helps many people start and stay on task, especially those with ADHD. Their presence provides gentle accountability.
+Mini-lesson: Deadlines and false deadlines | Real deadlines motivate. When none exist, create them with a friend, a meeting or a public commitment, and make the deadline specific.
+Mini-lesson: Perfectionism and procrastination | Fear of not doing it well leads to not starting. Aim for a "bad first draft": it's easier to fix something than to create from nothing.
+Mini-lesson: Eating the frog | Do the task you're dreading first. Once it's done, the day gets easier and the dread stops draining your attention.
+Mini-lesson: Task difficulty and energy | Match tasks to your energy: hard, creative work in your best hours, admin when you're tired. A task done at the wrong time feels harder than it is.
+Mini-lesson: The Ivy Lee method | At the end of each day, write six tasks for tomorrow in order of importance. Next day, work on number one until done, then number two, and so on. It's simple and removes decisions.
+Mini-lesson: Reward after, not before | Save the treat until the work is done. Alternatively, pair the task with a treat, like good coffee while you do taxes.
+Mini-lesson: Change your environment | A different location, such as a library or café, can cue work mode and cut distractions that exist at home.
+Myth vs. Fact: "Procrastinators work better under pressure." | Mostly myth. Procrastinators often say so, but studies find delayed work tends to be lower quality and increases stress. It feels energising but costs more.
+Myth vs. Fact: "Procrastination is a time management problem." | Mostly myth. Calendar tools help, but emotion regulation is the core. If you avoid a task because it makes you anxious, a schedule alone won't fix it.
+Spot the error: "I'll wait until I feel like it." | Motivation follows action more than the reverse. Begin with a tiny step and the feeling often arrives.
+Fill the gap: Deciding in advance on a restriction that stops future distraction is called ___. | Precommitment.
+@sub Deep-work blocks and focus
+Mini-lesson: Deep work vs. shallow work | Deep work is focused, cognitively demanding and produces new value (writing, coding, analysis). Shallow work is logistics (email, scheduling). Most people have little of the first and plenty of the second.
+Step by step: Setting up a deep-work block | 1) Choose one clear outcome. 2) Block 60 to 120 minutes in your calendar. 3) Silence notifications and put your phone away. 4) Close tabs unrelated to the task. 5) Take a real break afterwards.
+Mini-lesson: Time of day | Schedule deep work during your sharpest hours, often mid-morning. Do shallow tasks in the dips. Protect these blocks like an important meeting.
+Mini-lesson: Length of focus blocks | Many people can sustain deep work for 60 to 90 minutes at a time, with limits of about four hours a day. Build up gradually; forcing eight hours doesn't work.
+Mini-lesson: Attention residue | After switching tasks, part of your mind lingers on the previous one, lowering performance. A quick check of email mid-task costs far more than the seconds it takes.
+Mini-lesson: Notifications off | Every interruption costs on average more than 20 minutes to return to full focus, according to research by Gloria Mark. Turn off non-urgent notifications and check at set times.
+Mini-lesson: Phone out of sight | A study found that having a phone on your desk, even silent and face down, reduced available cognitive capacity. Put it in another room during focus blocks.
+Mini-lesson: Single-tasking | Multitasking is rapid switching, with a cost to speed and accuracy. Doing one thing at a time often finishes sooner and better.
+Mini-lesson: Define done | Before starting, write what "finished" looks like for this session: "Draft the intro and outline section 2." A clear target focuses attention.
+Mini-lesson: Rituals for starting | A repeated routine, like making tea, clearing the desk, then starting a timer, tells your brain it's time for focus. Consistency makes starting easier.
+Mini-lesson: Distraction list | Keep a notepad for stray thoughts ("email Sam," "buy milk"). Writing them down frees your mind to continue without feeling you'll forget.
+Mini-lesson: Focus music and noise | Instrumental music, nature sounds or white noise can mask distractions. Lyrics tend to compete with reading and writing, so test what works for you.
+Mini-lesson: Breaks that restore | Short walks, stretching, looking out of a window or getting a drink restore attention better than scrolling social media, which uses the same mental resources.
+Mini-lesson: Attention restoration | Time in nature, even looking at greenery, helps replenish attention. A walk in a park can improve concentration afterwards.
+Mini-lesson: Ultradian rhythms | Alertness tends to move in roughly 90-minute cycles through the day. Working with them, with a rest after each cycle, can feel more natural than pushing through.
+Mini-lesson: The Pomodoro technique | Work 25 minutes, break 5 minutes, repeat four times, then take a longer break. The timer makes starting easier and breaks prevent fatigue. Adjust the length to your task.
+Mini-lesson: Time-boxing | Assign a fixed time to a task and stop when it ends. It limits perfectionism and counters Parkinson's law, where work expands to fill the time available.
+Mini-lesson: Batch shallow work | Handle email, messages and admin in two or three set windows. You'll be more responsive when you check, and more focused in between.
+Mini-lesson: Digital minimalism | Keep only the tools that serve your goals. Remove social apps from your phone or log out of them, and use a separate browser profile for work.
+Mini-lesson: Shutting down the workday | A clear end ritual, such as reviewing tasks, planning tomorrow and saying "shutdown complete," lets your mind disengage and rest, which improves sleep and next-day focus.
+Mini-lesson: Boredom tolerance | Constant stimulation weakens focus. Practise doing nothing for a few minutes: queue without your phone, take walks without audio. It trains your attention.
+Myth vs. Fact: "Being available all the time shows commitment." | Myth. Constant availability fragments attention and lowers quality. Clear response windows, communicated in advance, protect both focus and trust.
+Myth vs. Fact: "Background TV helps me concentrate." | Mostly myth. Studies show background video and speech reduce reading comprehension and task performance.
+Spot the error: "I worked eight hours, so I got eight hours of work done." | Time at a desk isn't focused output. Track hours of real deep work; most people manage two to four.
+Fill the gap: The mental lag that stays on a previous task after switching is called attention ___. | Residue.
+@sub Planning systems and routines
+Mini-lesson: Capture everything | Keep one trusted place for tasks and ideas, such as an app or notebook. Your brain is for having ideas, not holding them, and open loops drain attention.
+Mini-lesson: The weekly review | Set aside 30 minutes weekly to clear your inboxes, review the calendar, update the task list and choose priorities. It keeps the system trustworthy.
+Mini-lesson: MITs | Pick one to three Most Important Tasks each day. If you finish only these, the day is a success. Everything else is a bonus.
+Mini-lesson: Calendar as a plan | A to-do list ignores time; a calendar shows reality. Put tasks into time slots, and you'll discover when your plan is unrealistic.
+Mini-lesson: Buffer time | Add 20 to 50% extra to estimates, since tasks nearly always take longer than expected. Keep gaps between meetings for notes and recovery.
+Mini-lesson: Say no to protect your plan | Each commitment uses time you don't have for something else. Before saying yes, ask what you'd give up.
+Mini-lesson: Energy management | Productivity depends on energy as well as time. Sleep, food, movement and breaks sustain it, so schedule rest like work.
+Mini-lesson: Theme days | Group similar work on certain days: Monday planning, Tuesday writing, Friday admin. It reduces switching and gives a clear rhythm.
+Mini-lesson: OKRs and goals | Objectives and Key Results link an inspiring goal to measurable outcomes. "Improve onboarding" becomes "cut time to first value from 10 days to 5." Review weekly.
+Mini-lesson: Reviewing wins | Writing down what went well each week builds confidence and reveals progress that otherwise goes unnoticed.
+Mini-lesson: Getting unstuck | When stuck, change something: take a short walk, explain the problem aloud, switch to an easier subtask or ask for help. Staring harder rarely helps.
+Mini-lesson: Learning from failure | After a miss, ask what happened, why, and what you'd do differently. Without blame, review teaches more than any success.
+Mini-lesson: Minimum viable effort | When energy is low, aim for the smallest step that keeps momentum. A 10-minute session maintains the habit better than nothing.
+Mini-lesson: Rest and creativity | Ideas often come after stepping away: in showers, on walks, during sleep. Build in downtime, since the unconscious mind keeps working.
+Myth vs. Fact: "Productivity apps will fix my disorganisation." | Mostly myth. Tools help only if habits come first. Choose one simple system and use it consistently.
+Spot the error: "I'll plan my whole year in perfect detail." | Detailed long plans break on contact with reality. Set direction for the year, plan the quarter and detail only the week.
+Fill the gap: A short list of the one to three tasks that matter most today is your ___. | MITs (Most Important Tasks).

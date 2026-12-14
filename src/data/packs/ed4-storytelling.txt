@@ -1,0 +1,77 @@
+@topic work
+@plain
+@sub Hooking an audience
+Mini-lesson: The first 10 seconds | Audiences decide quickly whether to pay attention. Open with a hook, not "Hi, my name is... and today I'll talk about..." Start with the most interesting idea.
+Example: Hook types | A surprising fact ("Your phone is 100,000 times more powerful than the Apollo computer"), a question ("What would you do if...?"), a story ("Last winter, I got stuck..."), a bold claim or a vivid image.
+Before and after: A weak opening | Before: "Today I'd like to talk about our quarterly results." After: "Last quarter, we lost our biggest customer, and still grew 12%. Here's how." The second makes people lean in.
+Mini-lesson: Open a curiosity gap | George Loewenstein found curiosity comes from a gap between what we know and what we want to know. Pose a puzzle or tease an answer and your audience will want to close it.
+Mini-lesson: Start in the middle | Skip the preamble and drop the audience into the action, then explain context. Films do this with a cold open. "The alarm went off at 3 am" beats "Let me give some background."
+Mini-lesson: Use a specific detail | "A man was late" is dull; "Tom sprinted past three taxis with his shoe untied" is vivid. Concrete details create pictures in the mind.
+Mini-lesson: Start with the audience | Say why it matters to them: "In the next five minutes, you'll learn a way to cut your meetings in half." People listen when they see personal value.
+Mini-lesson: Surprise | Our brains pay attention to the unexpected. Break a pattern: challenge a common belief, then reveal the truth. Chip and Dan Heath call it "unexpectedness" in Made to Stick.
+Mini-lesson: Question hooks | A good question makes people think and commit mentally to an answer. "How many of you have sat in a meeting that should have been an email?" Ask ones they can answer easily.
+Mini-lesson: The "what if" hook | "What if you could learn any language in three months?" It invites imagination. Follow with a promise: "Here's what the research says."
+Mini-lesson: Statistics as hooks | A single striking number can open a talk: "Every 40 seconds, someone in the world dies by suicide." Choose numbers carefully and with respect, and explain what they mean.
+Mini-lesson: Silence as a hook | Walking on stage and pausing for three seconds draws attention. Calm confidence signals that what follows is worth hearing.
+Mini-lesson: The elevator hook | Compress your idea into one sentence that creates interest: "We help busy people learn something useful in the time it takes to boil a kettle."
+Common mistake: Apologising at the start | "Sorry, I'm not very good at this" lowers expectations and distracts. Start with confidence and content.
+Common mistake: Over-explaining the agenda | A long road map bores people. Give one sentence: "Three ideas: X, Y and Z", and begin.
+Try this: Rewrite your next opening | Write three possible hooks: a story, a question and a surprising fact. Say them aloud and choose the one that makes you most curious.
+@sub Narrative structure
+Mini-lesson: Setup, conflict, resolution | Most stories follow three parts: introduce a person and situation, introduce a problem or desire, show what happens and what changed. Without conflict, there's no story.
+Mini-lesson: Freytag's pyramid | Exposition, rising action, climax, falling action, resolution. Stories build tension toward a turning point, then release it.
+Mini-lesson: The hero's journey | Joseph Campbell described a pattern across myths: a hero leaves home, faces trials, gains something and returns changed. Many films, from Star Wars to The Lion King, follow it.
+Mini-lesson: Before, after, bridge | Describe the problem now (before), the better world (after) and how to get there (bridge). It's a simple structure for pitches and emails.
+Mini-lesson: Problem, solution, benefit | State the pain, your answer and the payoff. Short and effective for explanations and sales messages.
+Mini-lesson: STAR for personal stories | Situation, Task, Action, Result. It's standard in interviews and ensures your anecdote has a clear arc and ends with an outcome.
+Mini-lesson: Pixar's story spine | "Once upon a time... Every day... Until one day... Because of that... Because of that... Until finally..." Fill it in to shape any story, from a company history to a bedtime tale.
+Mini-lesson: The rule of three | Ideas in threes feel complete and memorable: "veni, vidi, vici." Structure your talk around three main points, and your audience can remember them.
+Mini-lesson: Stakes | Why does it matter if the character succeeds or fails? Without stakes, there's no tension. Make the cost of failure and the value of success clear.
+Mini-lesson: Character | Audiences connect with people, not abstractions. Give your story a person with a goal, a flaw and a struggle. "A nurse named Maria" works better than "healthcare workers."
+Mini-lesson: Show, don't tell | Instead of "she was nervous," write "she twisted the ring on her finger and checked the clock again." Action and detail let the audience feel it.
+Mini-lesson: Pace and tension | Vary the rhythm: slow down for important moments and speed through routine. Hold back the key detail to build anticipation.
+Mini-lesson: The turning point | Every good story has a moment where something changes: a decision, a discovery or a failure. Build your story to it and slow down there.
+Mini-lesson: Ending with a point | A story in a talk should carry a lesson tied to your message. Say it plainly after the story: "That's why we need to test early."
+Mini-lesson: Callbacks | Return at the end to a detail from the beginning, such as a phrase or image. It gives a satisfying loop and signals the story has come full circle.
+Mini-lesson: Data plus story | Numbers inform, stories persuade. Pair a statistic with a human example: the figure shows scale and the story shows meaning.
+Case study: Charity: one child vs. many | Research by Paul Slovic found people donate more to one identified child than to statistics about millions, called the identifiable victim effect. Stories create emotion that numbers don't.
+Common mistake: Too many characters and details | If the audience must keep track of ten names, they lose the thread. Keep only what's needed for the point.
+Try this: Tell it in the story spine | Pick a recent experience and fill in the Pixar spine in six sentences. See how your telling tightens.
+@sub Simplifying complex ideas
+Mini-lesson: The curse of knowledge | Once you know something, it's hard to remember what it was like not to know. Experts skip steps and use jargon. Imagine explaining to an intelligent friend from a different field.
+Mini-lesson: Analogies | Explain the unfamiliar with the familiar: "DNA is like a recipe book", "the immune system is like an army." State where the analogy breaks down so it doesn't mislead.
+Example: A good analogy | Explaining a firewall: "It's a security guard at the door of your network, checking each visitor against a list." Instantly understood, even by non-technical audiences.
+Mini-lesson: One idea at a time | Each slide, paragraph or sentence should carry one main idea. If you have three, split them.
+Mini-lesson: Use plain words | Say "use" not "utilise," "help" not "facilitate." Replace jargon with everyday words, or define it simply the first time.
+Mini-lesson: The ELI5 test | "Explain like I'm five" doesn't mean talking down; it means being able to explain the core idea in simple terms. If you can't, you may not understand it fully.
+Mini-lesson: Feynman technique | Pick a concept, explain it simply as if teaching someone, find where you stumble, then go back and learn that part. Teaching reveals gaps.
+Mini-lesson: Start with the big picture | Give the overall idea before the details: "This system moves money between banks. Here's how." People need a mental frame to place new information.
+Mini-lesson: Concrete examples | An abstract principle sticks when attached to an example. "Opportunity cost: if you spend Saturday at work, you lose the chance to go hiking."
+Mini-lesson: Visuals | A simple diagram can replace a paragraph. Draw a process as boxes and arrows; use one visual per idea. Avoid clutter.
+Mini-lesson: Layering | Offer a one-sentence version, then a one-paragraph version, then detail for those who want it. Different audiences take different depths.
+Mini-lesson: Chunking | Group information into 3 to 5 chunks. People remember "three steps" more easily than a list of twelve items.
+Mini-lesson: Repetition with variation | Say the key point at the start, in the middle and at the end, in different words. It aids memory without sounding repetitive.
+Mini-lesson: Check understanding | Ask "Does that make sense? What would you want me to clarify?" and watch faces. If people look confused, simplify and give another example.
+Mini-lesson: Metaphors in science | "The Big Bang" and "black hole" are metaphors that stuck. But "survival of the fittest" misleads people into thinking evolution is about strength. Choose metaphors carefully.
+Common mistake: Dumbing down | Simple isn't simplistic. Keep ideas accurate, and trim what's non-essential rather than saying false things.
+Try this: One-sentence summary | Write your idea in one sentence, with no jargon. Then give it to someone outside your field and ask them to repeat it back.
+@sub Presenting and delivery
+Mini-lesson: Structure a talk | Opening hook, a clear main message, three supporting points with examples, and a closing call to action. Tell them what you'll say, say it, then say what you said.
+Mini-lesson: One message | If your audience remembers only one thing, what should it be? Write it in one sentence and build the talk around it.
+Mini-lesson: Slides as support | Slides should help, not duplicate your talk. Use one idea per slide, large images, few words. Don't read from them.
+Rule of thumb: The 10-20-30 rule | Guy Kawasaki's rule for pitches: no more than 10 slides, 20 minutes, and a font size of at least 30 points.
+Mini-lesson: Voice | Vary pace, volume and pitch. Slow down for key points and pause before and after them. Monotone is a sleeping pill.
+Mini-lesson: Pauses | A short pause lets ideas sink in and gives you time to breathe. Silence feels longer to the speaker than the audience.
+Mini-lesson: Body language | Stand open, move with purpose, make eye contact with individuals for a sentence or two, and use gestures naturally. Avoid pacing or hiding behind notes.
+Mini-lesson: Handling nerves | Nerves are normal and mostly invisible. Reframe "I'm anxious" as "I'm excited," breathe slowly, practise aloud and prepare your first 30 seconds thoroughly.
+Mini-lesson: Rehearse out loud | Reading silently isn't the same as speaking. Practise standing up, ideally with an audience or a recording. Time yourself and cut where you run long.
+Mini-lesson: Using notes | Use brief keywords or cue cards, not a script. Reading verbatim makes you sound flat and breaks eye contact.
+Mini-lesson: Q&A | Listen to the full question, repeat or rephrase it for the room, answer briefly and check you've answered. If you don't know, say so and offer to follow up.
+Mini-lesson: Online presenting | Look at the camera, keep video on, use larger text, and check in often, as feedback is limited. Engage with polls or questions every few minutes.
+Mini-lesson: Tailor to the audience | Ask: who are they, what do they know, what do they care about and what do I want them to do? A talk to engineers differs from one to executives.
+Mini-lesson: Ending strongly | Don't trail off with "so... yeah." Close with a memorable line, a call to action or a callback to your opening. Say "thank you" and stop.
+Mini-lesson: Call to action | Tell people what to do next: "Try this for one week", "Sign up today." A clear, small step beats a vague hope.
+Common mistake: Too much text on slides | The audience reads instead of listening. Use a short headline and an image, and say the rest yourself.
+Common mistake: Running over time | It disrespects the audience and the next speaker. Rehearse with a timer and prepare what to cut.
+Try this: The 60-second version | Present your whole talk in 60 seconds. What survives is your core message.
+Fill the gap: A story structure that moves from "once upon a time" through "until one day" is called the story ___. | Spine.

@@ -1,0 +1,83 @@
+@topic health
+@plain
+@sub Circadian rhythm
+Mini-lesson: Your master clock | A tiny region of the brain, the suprachiasmatic nucleus, keeps a roughly 24-hour rhythm that controls sleepiness, body temperature, hormones and alertness. Light is its main reset signal.
+Mini-lesson: Chronotypes | Some people are naturally early (larks), some late (owls), most in between. It's partly genetic and shifts with age: teens tend to run later, older adults earlier. Fighting your type is harder than adjusting around it.
+Mini-lesson: Social jet lag | Sleeping late on weekends and early on weekdays shifts your clock like flying across time zones each week. Keeping wake times within an hour or so of each other helps you feel better.
+Mini-lesson: Why jet lag hits | Your internal clock stays on home time while the sun says otherwise. Adjusting takes about a day per time zone crossed. Eastward travel is usually harder, since it requires going to bed earlier than your body wants.
+Step by step: Beating jet lag | 1) Shift sleep a little before you leave. 2) On arrival, get daylight at local morning times. 3) Eat on local meal times. 4) Avoid long naps. 5) Use caffeine early, not late.
+Mini-lesson: The two-process model | Sleep is driven by two forces: sleep pressure (adenosine builds the longer you're awake) and the circadian signal (which promotes alertness at certain times). Good sleep happens when both line up.
+Mini-lesson: The afternoon dip | Many people feel sleepy around 2 to 4 pm. It's partly circadian, not just lunch. A short walk, daylight or a 10-20 minute nap helps.
+Mini-lesson: The second wind | Late in the evening, the circadian alerting signal peaks, so you can feel suddenly awake despite tiredness. Going to bed before it, or at the first drowsy signs, makes falling asleep easier.
+Mini-lesson: Body temperature rhythm | Core temperature falls in the evening and reaches its lowest around 4 to 5 am; it rises again before waking. A cool room supports this natural drop.
+Mini-lesson: Melatonin | A hormone released in darkness that signals night to your body. It tells your body when it's night; it isn't a strong sedative. Low-dose supplements may help with jet lag but evidence for general insomnia is limited.
+Mini-lesson: Regularity matters | Studies show consistent bed and wake times are linked to better health outcomes, sometimes more than total sleep duration. Pick a wake time and keep it steady.
+Mini-lesson: Shift work | Working against your body clock raises risks for fatigue, mood problems and heart disease. Helpful: dark glasses on the way home, blackout curtains, and keeping a consistent routine on days off if possible.
+Mini-lesson: Teen sleep | Puberty delays the circadian clock by an hour or two, so teens genuinely get sleepy later. Later school start times have been linked to better attendance and mood.
+Mini-lesson: Daylight saving time | Shifting clocks by an hour disrupts sleep for days, and studies note small increases in accidents and heart attacks after the spring change. Gradual shifts in bedtime help.
+Mini-lesson: Seasons and sleep | Shorter winter days can lower mood and make waking harder. Bright light in the morning, outdoor time and consistent routines help; light therapy lamps are used for seasonal depression.
+Myth vs. Fact: "Night owls are just lazy." | Myth. Chronotype has genetic roots. The real problem is the mismatch between an owl's body clock and early schedules.
+Myth vs. Fact: "You can train yourself to need less sleep." | Mostly myth. Only a tiny fraction of people have genes for short sleep. Most just adapt to feeling impaired without noticing it.
+Spot the error: "I'll go to bed at 8 pm to fix my late body clock tonight." | The clock moves gradually. Shift bedtime and wake time earlier by 15 to 30 minutes every few days, with bright morning light.
+Fill the gap: The brain's master clock is set mainly by ___. | Light.
+@sub Light and morning habits
+Rule of thumb: Get morning daylight | Aim for 10 to 30 minutes of outdoor light within an hour or two of waking. Even on a cloudy day it's many times brighter than indoor lighting, and it anchors your clock to the day.
+Why does it work? Light and the body clock | Special cells in the eye detect blue-ish light and signal the master clock directly. Morning light advances the clock (earlier sleepiness), while evening light delays it.
+Mini-lesson: Outdoor vs. indoor light | A bright office is around 300 to 500 lux; a cloudy day outdoors is 10,000 or more, and direct sun 50,000 to 100,000. Your brain reads the difference.
+Mini-lesson: Evening light | Dim, warm lighting after sunset helps melatonin rise. Bright overhead lights and screens late at night signal day and delay sleepiness.
+Mini-lesson: Screens before bed | Blue light plays a role, but engaging content (messages, news, videos) keeps your mind active too. An hour of screen-free wind-down helps; if you must use a screen, dim it and keep it distant.
+Mini-lesson: Night mode and blue-light glasses | They reduce blue light slightly, but evidence of improved sleep is modest. Reducing brightness and stopping stimulating use matters more.
+Mini-lesson: Light at night | Even small amounts of light can disturb sleep. Use blackout curtains or a mask and cover standby lights. If you get up at night, use a dim red or amber light.
+Mini-lesson: Sunrise alarm clocks | Lamps that brighten gradually before your alarm can make waking easier by mimicking dawn. They help some people, particularly in dark winters.
+Step by step: A morning light routine | 1) Get up at the same time. 2) Go outside for 10 to 30 minutes, or sit by a bright window. 3) Eat breakfast. 4) Move a little. This sets up alertness and better sleep that night.
+Mini-lesson: Waking up gently | Hitting snooze fragments sleep and can increase grogginess. Place the alarm across the room, or set it for the time you really need and get up.
+Mini-lesson: Sleep inertia | The groggy feeling after waking, lasting 15 to 60 minutes. It's worse after deep sleep or short nights. Light, water and movement help you shake it.
+Mini-lesson: The first hour | A calm routine, such as water, stretching and daylight before checking your phone, tends to make the day feel less reactive.
+Myth vs. Fact: "Blue light alone is what ruins sleep." | Partly myth. Blue light has a stronger effect on melatonin, but the content, brightness and timing all play a role. Reducing all of them works best.
+Fill the gap: Daylight is far brighter than indoor lights, measured in units called ___. | Lux.
+@sub Caffeine and energy
+Mini-lesson: How caffeine works | It blocks adenosine receptors, the signal of rising sleep pressure. It doesn't give energy; it masks tiredness. When it wears off, the adenosine is still there, which can feel like a crash.
+Mini-lesson: Caffeine half-life | About 5 to 6 hours in healthy adults, but varies from 2 to 10 hours with genes, medication and pregnancy. A 3 pm coffee leaves roughly half its caffeine in your system at 9 pm.
+Rule of thumb: The caffeine curfew | Stop caffeine about 8 to 10 hours before bed, so noon to 2 pm for most people. Even if you can fall asleep, caffeine can reduce deep sleep.
+Mini-lesson: Caffeine amounts | An espresso has about 60 to 80 mg, a filter coffee 90 to 150 mg, tea 30 to 50 mg, cola about 30 to 40 mg. Up to around 400 mg daily is generally considered safe for most healthy adults.
+Mini-lesson: Wait 90 minutes? | Some suggest delaying coffee after waking to avoid a crash. Evidence is limited, but if you feel jittery or crashed, try having it with breakfast and a bit later.
+Mini-lesson: The coffee nap | Drink a coffee then nap 15 to 20 minutes. Caffeine takes about 20 minutes to act, so you wake as it kicks in. Small studies suggest it boosts alertness more than either alone.
+Mini-lesson: Caffeine tolerance | Regular use makes the brain add adenosine receptors, so you need more for the same effect and get withdrawal headaches if you stop. Taper gradually if cutting back.
+Mini-lesson: Energy drinks | They often hold large doses of caffeine and sugar. High intakes can cause racing heart, anxiety and poor sleep, especially in young people.
+Mini-lesson: Sugar crashes | Refined carbohydrates spike blood glucose, followed by a dip that can feel like tiredness. Pairing carbs with protein, fibre and fat steadies energy.
+Mini-lesson: Iron and fatigue | Persistent tiredness may signal low iron, thyroid issues, depression or sleep apnoea. If rest doesn't help, talk to a doctor rather than relying on stimulants.
+Mini-lesson: Hydration and energy | Even mild dehydration can reduce concentration and mood. Keep water nearby, and drink regularly through the day.
+Mini-lesson: Movement for energy | A 10-minute walk can boost energy for around two hours, according to some studies, beating a sugary snack. Movement increases blood flow and alertness.
+Mini-lesson: The energy hierarchy | Foundations first: sleep, light, food and movement. Caffeine is a tool on top of them, not a replacement.
+Mini-lesson: Energy through the day | Most people feel peak alertness in mid-morning, a dip after lunch and another peak in early evening. Schedule demanding work for peaks.
+Mini-lesson: Alcohol and energy | Alcohol shortens REM sleep and fragments the night even in small amounts, causing tiredness the next day. Even a drink or two within 3 hours of bed can reduce sleep quality.
+Mini-lesson: Nicotine | A stimulant that disrupts sleep, with withdrawal waking people at night. Smokers sleep more lightly. Quitting improves sleep after a few weeks.
+Mini-lesson: Late dinners | Large meals close to bedtime can cause reflux and discomfort. Try finishing a heavy meal 2 to 3 hours before bed. A small snack is fine if you're hungry.
+Myth vs. Fact: "Caffeine doesn't affect me because I can fall asleep after coffee." | Partly myth. Studies show caffeine even 6 hours before bed can reduce sleep time and deep sleep, even if you don't notice.
+Myth vs. Fact: "Coffee dehydrates you." | Mostly myth. Caffeine is mildly diuretic, but in regular drinkers the fluid in coffee still hydrates.
+Spot the error: "I'm exhausted, so I'll have a fourth coffee at 5 pm." | It will help short-term but cut tonight's sleep, creating tomorrow's tiredness. Try a walk, light or an early night instead.
+Fill the gap: Caffeine blocks the brain chemical ___, which builds up to make you sleepy. | Adenosine.
+@sub Sleep habits and environment
+Step by step: A wind-down routine | 1) Set a "screens off" time. 2) Dim lights. 3) Do something calm: reading, stretching, a warm shower. 4) Write tomorrow's to-do list to clear your mind. 5) Go to bed when sleepy.
+Mini-lesson: Bedroom temperature | Most people sleep best around 16 to 19 °C (60 to 67 °F). A cooler room helps your core temperature drop. Warm feet and cool air make a good combination.
+Mini-lesson: Warm showers help | A warm bath or shower 1 to 2 hours before bed draws blood to the skin, helping your core temperature fall afterwards. Studies link it to falling asleep faster.
+Mini-lesson: Noise | Sudden noises disturb sleep even when you don't wake fully. Earplugs, white noise or a fan can mask them. Consistent background noise is easier for the brain to ignore.
+Mini-lesson: Mattress and pillow | Comfort is personal. If you wake with aches, consider support and age: mattresses often last around 7 to 10 years. A pillow should keep your neck aligned with your spine.
+Mini-lesson: Bed for sleep only | Using bed for work or scrolling teaches your brain that bed means alertness. Keep it for sleep, so getting under the covers becomes a cue to sleep.
+Mini-lesson: Stimulus control | If you can't sleep after 20 minutes, get up, do something calm in dim light, and return when sleepy. It retrains the bed-sleep link and is part of CBT-I.
+Mini-lesson: Worry time | Set 10 minutes earlier in the evening to write worries and next steps. This "worry dump" reduces night-time rumination for many people.
+Mini-lesson: Relaxation techniques | Slow breathing (inhale 4, exhale 6), progressive muscle relaxation and body scans lower arousal. Practise during the day so they're easier at night.
+Mini-lesson: 4-7-8 breathing | Inhale for 4, hold for 7, exhale for 8. The long exhale activates the calming parasympathetic system, and the focus on counting distracts from worries.
+Mini-lesson: Exercise and sleep | Regular exercise improves sleep depth and speed. Vigorous exercise very close to bedtime can be stimulating for some, so try finishing 1 to 2 hours earlier.
+Mini-lesson: Napping wisely | Naps of 10 to 20 minutes before mid-afternoon boost alertness. Longer or later naps can steal sleep pressure from the night.
+Mini-lesson: Sleep tracking | Wearables estimate sleep reasonably well in total time but are less accurate for stages. Obsessing over scores can cause "orthosomnia," anxiety about sleep. Use trends and how you feel.
+Mini-lesson: Pets in the bedroom | Some people sleep fine with pets; others are disturbed by movement or noise. If your sleep is poor, test a few weeks without.
+Mini-lesson: Sharing a bed | Partners' snoring, movement and temperature preferences interrupt sleep. Solutions include separate blankets, larger beds, earplugs or sleeping apart sometimes. Sleep quality matters for relationships.
+Mini-lesson: Sleep and mood | Poor sleep amplifies negative emotions and reactivity in the brain's emotional centres. Good sleep is one of the cheapest supports for mental health.
+Mini-lesson: Sleep and learning | Sleep before learning prepares the brain; sleep after consolidates memory. Students who sleep well after studying outperform those who stay up cramming.
+Mini-lesson: Sleep and immunity | People sleeping under six hours are several times more likely to catch a cold when exposed than those sleeping seven or more. Vaccine response also improves with good sleep.
+Mini-lesson: When to see a doctor | If you snore loudly with gasping, can't fall asleep for weeks, feel very sleepy daily despite enough hours, or have restless legs, speak to a doctor. Sleep disorders are treatable.
+Myth vs. Fact: "Sleeping pills are the best long-term fix." | Myth. They can help short-term but lose effect and carry side effects. CBT for insomnia has better long-term results.
+Myth vs. Fact: "Eight hours is the right amount for everyone." | Myth. Most adults need 7 to 9 hours but individual needs vary. If you wake refreshed and function well, you're likely getting enough.
+Spot the error: "I'll sleep when I'm dead." | Chronic sleep loss is linked to heart disease, diabetes, accidents and mood disorders, so you may reach "when I'm dead" sooner and feel worse in between.
+Fill the gap: Therapy that helps insomnia without drugs is called ___. | CBT-I, cognitive behavioural therapy for insomnia.

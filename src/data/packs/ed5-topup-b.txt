@@ -1,0 +1,58 @@
+@topic money
+@plain
+@sub More everyday economics
+Mini-lesson: Why gas prices vary by station | Local competition, rent, delivery costs and customer mix all matter. Stations near highways charge more because drivers have fewer alternatives and less time to compare.
+Mini-lesson: Why college textbooks are expensive | Students are a captive market: the professor chooses the book, not the buyer. When the chooser isn't the payer, prices drift upwards.
+Mini-lesson: Why movie popcorn costs so much | The cinema earns little from tickets, since studios take a big share. Concessions carry high margins, and viewers can't bring their own, so there's limited competition.
+Mini-lesson: Why diamonds are expensive and water is cheap | The diamond-water paradox: price reflects scarcity and marginal value, not total usefulness. Water is abundant, so one more glass is worth little, unless you're in a desert.
+Mini-lesson: Why wages rise in a labour shortage | When employers compete for few workers, they raise pay or benefits. In a surplus, workers have less bargaining power.
+Mini-lesson: Why interest rates affect your mortgage | Lenders borrow at central-bank-linked rates and add a margin. When base rates rise, new fixed deals and variable mortgages become costlier.
+Mini-lesson: Why a stronger currency isn't always better | It makes imports and foreign holidays cheaper, but makes exports pricier for foreigners, hurting exporters and tourism.
+Mini-lesson: Supply chains | A product may pass through dozens of countries before reaching you. A disruption, like a port closure, can raise prices or cause shortages far away.
+Case study: The 2021 chip shortage | Pandemic shifts in demand and factory closures left carmakers short of semiconductors. New car production stalled, and used car prices soared as buyers had fewer options.
+Mini-lesson: Just-in-time vs. just-in-case | Just-in-time cuts storage costs by delivering exactly when needed, but is fragile in shocks. Many firms now hold more buffer stock.
+Mini-lesson: Why minimum wage debates are heated | Raising it boosts pay for many, but could reduce hours or jobs in some settings. Studies find small job effects at moderate levels, though results vary by region and size of the rise.
+Mini-lesson: Gig economy trade-offs | Flexible work suits some people but often lacks sick pay, pensions and stable income. Weigh the freedom against the lost security.
+Mini-lesson: Automation and wages | Technology can replace some tasks and raise demand for others. Workers with adaptable skills tend to fare better, while routine tasks are most at risk.
+Mini-lesson: The paradox of thrift | If everyone saves more during a downturn, spending falls and the economy shrinks further. What's wise for one household can hurt the whole when everyone does it.
+Mini-lesson: Multiplier effect | Money spent circulates: your payment becomes someone's income, which they spend again. A £100 spend might support more than £100 of total activity.
+Mini-lesson: Public goods | Things everyone can use and nobody can be excluded from, like street lighting or national defence. Markets underprovide them, so governments fund them through taxes.
+Mini-lesson: Information asymmetry | When one side knows more than the other, such as a used car seller. Warranties, inspections and reviews exist to reduce the gap.
+Mini-lesson: Why brands offer warranties | A warranty signals quality: a firm confident in its product bears the repair risk. A product with no warranty may be a warning.
+Mini-lesson: Opportunity cost of money | Money spent on one thing can't be spent or invested elsewhere. £1,000 not invested at 5% would be roughly £1,630 in ten years. Consider that when making a big purchase.
+Mini-lesson: Rational vs. real people | Classical economics assumes rational choices; behavioural economics shows we have biases, such as loss aversion and present bias. Good policy and personal planning account for both.
+Mini-lesson: Present bias | We overvalue rewards now relative to later ones, which is why saving and exercising are hard. Automating good choices removes the daily temptation.
+Mini-lesson: Loss aversion in pricing | People dislike losing £10 more than they enjoy gaining £10. Retailers frame discounts as "saving" and surcharges as "fees," so framing changes behaviour.
+Mini-lesson: Tax incidence | Who legally pays a tax isn't always who bears it. A tax on sellers can be passed to buyers through higher prices; the split depends on elasticity.
+Mini-lesson: Sin taxes | Taxes on tobacco, alcohol and sugary drinks aim to reduce consumption and fund health costs. Studies show higher prices reduce smoking, especially among young people.
+Mini-lesson: Carbon pricing | A price on greenhouse gas emissions makes polluters pay for climate damage. Economists often favour it as an efficient way to cut emissions.
+Quick check: What is the opportunity cost of an hour spent scrolling? | The best alternative use of that hour, such as sleep, exercise or learning.
+Quick check: Why do prices rise when supply drops and demand stays constant? | Fewer goods chase the same number of buyers, so sellers can charge more.
+Fill the gap: A product people buy less of when prices rise is said to be price-___. | Elastic (price-sensitive).
+Spot the error: "A tax cut always pays for itself." | Sometimes growth offsets part of the loss, but usually not all of it. Check actual evidence for the specific case.
+Spot the error: "Prices only go up because of corporate greed." | Prices respond to costs, demand, competition and expectations. Greed doesn't change, but conditions do.
+@topic mind
+@sub More emotional intelligence
+Mini-lesson: Emotional contagion at home | Moods spread among family and housemates. Pausing to breathe before you walk in the door keeps work stress from setting the tone.
+Mini-lesson: Reappraising nerves | Telling yourself "I'm excited" rather than "I'm calm" before a speech improved performance in studies by Alison Wood Brooks. Anxiety and excitement share arousal, so reframing is easier than calming down.
+Mini-lesson: Emotion vs. mood | Emotions are short and have a cause (annoyance at a delay). Moods are longer and vaguer (feeling low all day). Mood shifts often start with sleep, hunger and activity.
+Mini-lesson: Anger as a signal | Anger often points to a crossed boundary or unmet need. Ask what's behind it: fear, hurt or unfairness. Responding to the root works better than to the heat.
+Mini-lesson: Guilt vs. shame | Guilt says "I did something bad," which motivates repair. Shame says "I am bad," which leads to hiding. Focusing on actions, not identity, keeps you able to improve.
+Mini-lesson: Jealousy and envy | Jealousy involves fear of losing something; envy involves wanting what others have. Both point to values or unmet wants. Use them as information, not instructions.
+Mini-lesson: Imposter feelings | Many accomplished people feel they'll be "found out." Keeping a record of achievements and feedback, and talking about it, shrinks it.
+Mini-lesson: Perfectionism and self-worth | When worth depends on flawless results, any mistake feels like a threat. Aim for excellence with self-compassion, and treat errors as data.
+Mini-lesson: Boundaries with emotions | You can care about someone's feelings without absorbing them. "I can see you're upset, and I'm here" supports them without fixing or fleeing.
+Mini-lesson: Critical inner voice | Notice the tone of your self-talk. Ask: would I speak to a friend this way? Replace "I'm hopeless" with "I'm struggling with this part."
+Mini-lesson: Gratitude and emotional health | Writing three specific things you appreciate each day for two weeks lifted mood in several studies. Specifics about people work best.
+Mini-lesson: Emotional boundaries at work | Stay professional without going numb. Acknowledge feelings privately, express them constructively and recover after hard days.
+Mini-lesson: Reading micro-expressions | Brief facial flashes can show feelings, but research on lie detection from them is weak. Treat them as prompts to ask, not proof.
+Mini-lesson: Cultural display rules | Cultures differ in how openly feelings are shown. Silence or restraint may signal respect, not coldness. Ask before assuming.
+Mini-lesson: Compassion vs. pity | Pity looks down on someone; compassion stands beside them. "That sounds hard, how can I help?" respects their dignity.
+Mini-lesson: Responding to someone who's crying | Stay present, avoid rushing to fix, and offer tissues and quiet company. "I'm here" is often better than advice.
+Mini-lesson: Giving bad news | State it clearly and early, show empathy, give facts and next steps, and allow reactions. Avoid burying the news in padding.
+Mini-lesson: Receiving criticism calmly | Breathe, listen, thank the person and ask for examples. Decide later what to act on. Immediate defence rarely helps.
+Mini-lesson: Emotional intelligence and leadership | Leaders with high EQ create safer, more engaged teams. They listen, regulate their moods and respond to people's needs.
+Mini-lesson: Teaching kids about feelings | Name emotions, validate them and teach coping tools. "You look frustrated. Want to take deep breaths together?" builds their skills over time.
+Quick check: What is the difference between guilt and shame? | Guilt concerns a behaviour; shame concerns the self as a whole.
+Try this: Emotion vocabulary week | Each day, replace "fine" or "stressed" with a more specific word. By Friday, you'll have a richer vocabulary for your inner life.
+Fill the gap: Naming emotions precisely is called emotional ___. | Granularity.

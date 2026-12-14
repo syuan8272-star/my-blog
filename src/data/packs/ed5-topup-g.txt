@@ -1,0 +1,32 @@
+@topic thinking
+@plain
+@sub More critical thinking and media literacy
+Mini-lesson: Primary source check | When an article says "a study found," find the study. Does it say what the article claims? Many headlines overstate cautious findings.
+Mini-lesson: Misleading headlines | Headlines can use "could," "may" or "linked to" to suggest much more than the evidence shows. Read the body to see how strong the claim really is.
+Mini-lesson: Clickbait signals | "You won't believe...", "Doctors hate this", all-caps and vague teasers aim to provoke clicks, not inform. Reliable outlets rarely use them.
+Mini-lesson: Bots and coordinated campaigns | Accounts that post at odd hours, repeat identical phrases or have no personal history may be bots. Don't treat a flood of identical posts as public opinion.
+Mini-lesson: Astroturfing | Fake grassroots campaigns funded by organisations pretending to be ordinary citizens. Check who's behind a group and who funds it.
+Mini-lesson: Propaganda techniques | Common tools include name-calling, glittering generalities, fear appeals, bandwagon, testimonials and the "plain folks" pose. Recognising them reduces their power.
+Mini-lesson: Framing in news | The same event can be framed as "tax relief" or "tax cut for the rich." Notice loaded words, which side's voices are quoted and what's missing.
+Mini-lesson: Selective quoting | Quotes taken out of context can reverse the meaning. Check the full statement, especially for controversial claims.
+Mini-lesson: False balance | Presenting two sides as equally credible when evidence overwhelmingly favours one, as in climate science. Balanced reporting should reflect the weight of evidence.
+Mini-lesson: Correlation in headlines | "Coffee linked to longer life" is observational, not proof that coffee causes longer life. Look for words like "linked", "associated" and consider confounders.
+Mini-lesson: Small studies and animal studies | Results in mice or in a dozen people are early and often don't hold in larger human trials. Treat them as hints, not conclusions.
+Mini-lesson: Systematic reviews and meta-analyses | These combine many studies, giving more reliable evidence than any single one. Cochrane reviews are respected examples in medicine.
+Mini-lesson: Retractions | Journals retract papers with serious errors or fraud. Websites like Retraction Watch track them. A retracted study shouldn't be cited as evidence.
+Mini-lesson: Predatory journals | Some publishers accept papers for a fee without genuine peer review. Check whether the journal is indexed in recognised databases and has a transparent review process.
+Mini-lesson: Checking a charity or organisation | Look for registration numbers, audited accounts and independent evaluations. Emotional appeals without detail on how funds are used warrant caution.
+Mini-lesson: Evaluating online reviews | Look for detailed reviews that mention specifics, a mix of ratings and verified purchases. Sudden bursts of generic five-star reviews are suspicious.
+Mini-lesson: Evaluating health websites | Prefer organisations like national health services, major hospitals and universities. Beware sites that sell the products they recommend.
+Mini-lesson: Reading statistics in news | Ask: how big was the sample? Who funded it? Is the number relative or absolute? Is it compared with something meaningful?
+Mini-lesson: Check the date | Old stories resurface during new events. A flood photo from 2015 may be shared as current. Search for the date of first publication.
+Mini-lesson: The "illusory truth" effect | Repeated statements feel more true, even when false. Be cautious with claims you've heard often but never verified.
+Mini-lesson: Source vs. platform | A social post isn't a source; the original publisher is. Trace the claim back to who first reported it and how they know.
+Mini-lesson: Disinformation vs. misinformation | Misinformation is false info shared without intent to deceive; disinformation is spread deliberately. Both harm, but the response differs: correction versus exposure.
+Mini-lesson: The Dunning-Kruger caution in debates | People with limited knowledge may feel very confident. Weigh expertise, and notice your own limits on subjects outside your field.
+Mini-lesson: Argument mapping | Write the conclusion, then each reason beneath it, and any hidden assumptions. Seeing the structure reveals weak links quickly.
+Quick check: What is a retracted paper? | One withdrawn by the journal due to serious errors or misconduct; it shouldn't be treated as valid evidence.
+Quick check: What's the difference between disinformation and misinformation? | Disinformation is spread deliberately to deceive; misinformation is false but shared without that intent.
+Fill the gap: Giving equal weight to two sides when evidence strongly favours one is called false ___. | Balance.
+Spot the error: "I've seen this claim in 20 posts, so it must be true." | Repetition isn't evidence. The posts may all trace back to one unverified source.
+Try this: Trace a viral post | Pick a viral claim and find where it first appeared. Count how many steps removed your copy is. Often it's several, with distortions at each.

@@ -1,4 +1,4 @@
-@topic philosophy
+@topic thinking
 @sub Big ideas
 What is philosophy? | The love of wisdom. It asks big questions about life, truth, right and wrong, and tries to answer them by reasoning.
 What does "philosophy" mean in Greek? | "Love of wisdom".

@@ -1,0 +1,85 @@
+@topic work
+@plain
+@sub Concise emails
+Key idea: Lead with the point | Busy readers decide in seconds whether to keep reading. Put the request or conclusion in the first sentence, then give the background: "Can you approve the budget by Friday? Details below."
+Step by step: Structuring an email | 1) Subject: say the topic and action. 2) Opening line: the main point or ask. 3) Two or three lines of context. 4) The specific next step with a date. 5) A short sign-off.
+Before and after: A vague subject line | Vague: "Quick question". Better: "Decision needed by Thu: venue for the 12 May offsite". The second tells the reader what, why and when before they open it.
+Before and after: A rambling opening | Before: "Hope you're well. I was just thinking about our last chat and wondering whether..." After: "Could we move Tuesday's review to Wednesday? Here's why:" Get to the point, then be warm.
+Rule of thumb: One email, one ask | Emails with five requests get one answer. If you need several things, number them or send separate emails so each gets a clear reply.
+Rule of thumb: Make it skimmable | Short paragraphs, bold the key date or action, and use bullets for lists. Most people skim, so design for it.
+Mini-lesson: The BLUF method | Bottom line up front, from military writing. State the conclusion or request first, then support. "BLUF: We should delay launch by two weeks. Reasons: ..."
+Mini-lesson: Choose the right channel | Quick, informal questions suit chat; complex or sensitive topics suit a call or meeting; things needing a record or detail suit email. A tough conversation over chat usually goes badly.
+Mini-lesson: Replying all | Use "reply all" only when everyone needs the answer. Unneeded replies waste dozens of people's time. Use "bcc" carefully and never to hide reading by others on sensitive matters.
+Mini-lesson: Be specific about deadlines | "Soon" and "ASAP" mean different things to different people. Write "by 3 pm on Thursday, 14 March," and mention the time zone for remote teams.
+Mini-lesson: Make it easy to say yes | Include everything the reader needs: links, attachments, options. "Does Tuesday 2 pm or Wednesday 10 am work?" gets a faster reply than "When are you free?"
+Mini-lesson: Avoid hidden requests | If you want a decision, say so. "FYI" tells the reader nothing is needed. People shouldn't need to guess what you want.
+Mini-lesson: Writing for an international reader | Avoid idioms, sarcasm and slang ("touch base," "ballpark"), which translate badly. Short sentences and plain words are clearer for everyone.
+Mini-lesson: Tone in text | Without voice and face, short messages can seem cold. A greeting, "please" and "thanks" cost nothing. Reread for how it will land, especially after a bad day.
+Mini-lesson: Following up politely | If you haven't heard back, wait a few days and write: "Just checking in on my note below, could you let me know by Friday?" Restating the ask and a date works better than "any update?"
+Mini-lesson: Declining by email | Be clear and kind: "Thanks for thinking of me. I can't take this on right now because of X. I'd suggest Y." A clear no with a reason or alternative preserves the relationship.
+Mini-lesson: Cold emails that get replies | Keep it short, say why them, make one small ask and show you've done your homework. "I read your piece on X; could I ask one question about it?" beats a long self-introduction.
+Mini-lesson: Proofreading | Read aloud or wait five minutes before sending. Check names, numbers and attachments. A wrong name or missing file undermines an otherwise good message.
+Myth vs. Fact: "A longer email looks more professional." | Myth. Readers value clarity and brevity. If it can be said in three sentences, say it in three.
+Spot the error: "Please see below" with a 40-line email chain and no summary. | The reader must dig for the point. Summarise the situation and your request at the top.
+Fill the gap: Starting an email with the conclusion first is known as ___. | BLUF, or bottom line up front.
+@sub Giving and receiving feedback
+Step by step: The SBI model | 1) Situation: when and where. 2) Behaviour: what you observed, factually. 3) Impact: its effect. "In Monday's meeting (S), you interrupted Priya twice (B), and she stopped sharing ideas (I)."
+Before and after: Vague vs. specific feedback | Vague: "Your presentation was bad." Better: "The data section was clear, but the first three slides had too much text, so I lost the thread. Try one idea per slide." Specific feedback can be acted upon.
+Rule of thumb: Feedback on actions, not character | "You missed the deadline" can be fixed; "you're unreliable" is an attack that triggers defensiveness. Describe what happened and its effect.
+Rule of thumb: Give feedback soon and in private | Prompt feedback is fresh and actionable; praise can be public but criticism is better private. Delaying for months makes it feel like an ambush.
+Mini-lesson: The feedback sandwich (and its limits) | Praise, criticism, praise can blur the message, and people learn to distrust praise. Many experts prefer straightforward, kind feedback: say what's working, what to change, and why.
+Mini-lesson: Radical candour | Kim Scott's idea: care personally and challenge directly. Without caring, directness feels harsh; without challenge, caring becomes empty niceness.
+Mini-lesson: Ask before you give | "Would you like some feedback on that?" gives the person control and primes them to listen. Unsolicited critique is often resisted.
+Mini-lesson: Positive feedback done well | Be specific: "The way you summarised the client's concerns in the first minute made them relax" is more useful and believable than "great job."
+Mini-lesson: Forward-looking feedback | Frame suggestions as options for next time: "Next time, try sending the agenda the day before" focuses on improvement rather than blame.
+Mini-lesson: Receiving feedback well | Listen without interrupting, thank them, ask for examples, and take time to reflect before responding. You don't have to agree with everything, but consider what's valid.
+Mini-lesson: Feedback triggers | Truth triggers (it feels wrong), relationship triggers (I don't like the messenger) and identity triggers (it threatens how I see myself), according to Stone and Heen. Spotting which one you feel helps you respond calmly.
+Step by step: Handling harsh feedback | 1) Pause and breathe. 2) Say "Thank you, let me think about that." 3) Separate the delivery from the content. 4) Ask for one concrete example. 5) Decide what you'll change.
+Mini-lesson: Asking for feedback | Specific questions get specific answers. "What's one thing I could do differently in meetings?" beats "Any feedback?" People find it easier to name one thing.
+Mini-lesson: Feedback to your manager | Frame it around shared goals and offer a suggestion: "I think we'd hit deadlines more often if priorities were confirmed Monday. Could we try that?" Choose a good time and speak from your own experience.
+Mini-lesson: Difficult conversations | Start with the purpose and a shared goal, state facts without labelling, invite their view, and focus on solutions. Preparing your opening sentence reduces anxiety.
+Mini-lesson: Using "I" statements | "I felt lost in the meeting when the agenda changed" invites listening, whereas "You always change things" invites an argument.
+Mini-lesson: Performance conversations | Keep feedback regular so formal reviews contain no surprises. Document specifics, agree next steps and check understanding.
+Myth vs. Fact: "Brutal honesty is the best honesty." | Myth. Honesty and kindness are compatible. Feedback that's delivered so harshly that it can't be heard doesn't help anyone improve.
+Spot the error: "No news is good news." | Silence from a manager or teammate often leaves people guessing. Regular small doses of feedback prevent anxiety and surprises.
+Fill the gap: In the SBI model the letters stand for Situation, Behaviour and ___. | Impact.
+@sub 30-second updates and spoken clarity
+Step by step: The 30-second update | 1) Headline: the status in a sentence. 2) Why it matters. 3) What's next. 4) Any ask or blocker. "The launch is on track for 5 June. Testing finished with two minor bugs. Next: fix them by Friday. I need design sign-off today."
+Mini-lesson: Present, Past, Future | A simple update structure: what's done, what's happening, what's next. Add "blockers" to flag help needed. It works for stand-ups and written status notes.
+Mini-lesson: The elevator pitch | Say who it helps, what problem you solve and how in 30 seconds: "We help small clinics cut missed appointments by 30% with automatic reminders." Practise until it sounds natural.
+Mini-lesson: Rule of three | People remember groups of three. "Faster, cheaper, safer." Structure your point as three items, and the audience can follow and recall it.
+Mini-lesson: Start with why it matters to them | Frame updates in terms of the listener's goals: "This cuts your review time by half" lands better than "we upgraded the system."
+Mini-lesson: Cut the backstory | People rarely need the full history. Give the conclusion and offer details if asked: "Happy to walk through how we got here if useful."
+Mini-lesson: Use numbers and examples | "Sales are up" is vague; "sales rose 12% in March" is credible. An example makes an abstract point concrete.
+Mini-lesson: Pause on purpose | A short pause before key points gives weight and helps the audience absorb them. Nervous speakers fill silence with "um"; confident ones let it be.
+Mini-lesson: Signposting | Tell people where you're going: "I'll cover three points: cost, time and risk." It helps the audience follow and helps you stay on track.
+Mini-lesson: Answering a question you don't know | Say "I don't know, but I'll find out and reply by Thursday." It builds trust more than bluffing.
+Mini-lesson: The pyramid principle | Barbara Minto's method: state the answer first, then group supporting arguments beneath it, then details. It lets readers stop at any level and still get the point.
+Mini-lesson: Explain like to a smart outsider | Avoid jargon and acronyms for people outside your field. "Latency" becomes "delay"; "churn" becomes "customers leaving." Clear language isn't dumbing down.
+Mini-lesson: Meeting openers | Start by stating the purpose, outcome needed and time: "We have 20 minutes to decide between A and B." It focuses everyone and reduces tangents.
+Mini-lesson: Closing a meeting | End with a recap: decisions made, who does what by when. Send it in writing the same day so nothing is forgotten.
+Mini-lesson: Remote communication | Cameras on for sensitive discussions, summaries in writing, and explicit check-ins ("does this make sense?") replace cues lost online.
+Mini-lesson: Active listening | Make eye contact, avoid interrupting, paraphrase ("so the main worry is the deadline?") and ask open questions. People feel respected and give you better information.
+Mini-lesson: Asking better questions | Open questions ("How did that go?") invite explanation; closed ones ("Was it good?") get a yes or no. "What else?" often unlocks the real issue.
+Mini-lesson: Reading the room | Notice body language, tone and energy. If people look confused, slow down and check in. Adjust your style to the audience.
+Myth vs. Fact: "Good speakers are born, not made." | Myth. Skills like structure, pacing and clarity are learnable with practice and feedback. Even experienced speakers rehearse.
+Spot the error: "I'll just wing the update." | Unprepared updates ramble. Spend two minutes writing the headline and three points first, so you can deliver it clearly.
+Fill the gap: A three-step update that covers what's done, what's happening and what's next is called past, present and ___. | Future.
+@sub Writing clearly
+Mini-lesson: Short sentences | Aim for around 15 to 20 words on average. Long sentences aren't wrong, but the more you pack in, the harder the reader works. Break up long ones.
+Mini-lesson: Active vs. passive voice | "The team fixed the bug" is clearer than "The bug was fixed by the team" and shorter. Passive hides who did what, which is sometimes useful but often evasive.
+Mini-lesson: Cut filler words | "In order to," "very," "really," "I think that" and "basically" often add nothing. "To" replaces "in order to." Read your draft and delete words until meaning would suffer.
+Mini-lesson: Prefer plain words | "Use" instead of "utilise," "start" instead of "commence," "help" instead of "facilitate." Plain words aren't simplistic; they're respectful of the reader's time.
+Mini-lesson: One idea per paragraph | Start each paragraph with its main point. A reader skimming only first sentences should get the gist.
+Mini-lesson: Concrete beats abstract | "We improved efficiency" is vague; "we cut approval from five days to one" is clear and memorable. Use specifics.
+Mini-lesson: Write for one reader | Picture one person reading and write to them. Writing for "everyone" produces generic prose.
+Step by step: Editing your own writing | 1) Leave it for a while. 2) Read it aloud. 3) Cut what doesn't serve the main point. 4) Shorten long sentences. 5) Check facts, names and tone.
+Mini-lesson: Use headings and bullets | For documents, informative headings let readers navigate. Bullets suit parallel items; paragraphs suit reasoning. Don't bullet everything.
+Mini-lesson: Parallel structure | List items in the same grammatical form: "reduce costs, improve quality, save time," not "reduce costs, quality improvements, and saving time." It reads smoothly.
+Mini-lesson: The curse of jargon | Insiders use jargon as shorthand; outsiders get lost and feel excluded. Define terms the first time or choose plain words.
+Mini-lesson: Say what you mean | Hedging phrases ("sort of," "perhaps," "I just wanted to") weaken messages. Hedge when truly uncertain, and be direct when you're not.
+Mini-lesson: Writing a summary | Start with the conclusion and key numbers, then the most important supporting reason, then the next step. Someone should be able to act on the summary alone.
+Mini-lesson: Writing good documentation | Say what it is, who it's for, how to do the most common task and where to get help. Include an example, since people copy examples first.
+Mini-lesson: Writing apologies | A good apology names the mistake, takes responsibility, explains the fix and avoids excuses. "I missed the deadline. That was my error. I've reorganised my schedule, and you'll have it by Friday."
+Fill the gap: "The report was written by Sam" is ___ voice; "Sam wrote the report" is ___ voice. | Passive; active.
+Spot the error: "Please find attached herewith the aforementioned document." | Stiff and wordy. "I've attached the document" says the same in five words.

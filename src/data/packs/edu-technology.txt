@@ -1,0 +1,36 @@
+@topic tech
+@plain
+@sub How computers work
+Mini-lesson: Bits and bytes | A bit is a single 0 or 1. Eight bits make a byte, which can represent 256 values: enough for one letter. Everything on a computer, text, images, video and sound, is ultimately patterns of bits.
+Step by step: Counting in binary | Each position doubles in value from right to left: 1, 2, 4, 8, 16... So 1011 = 8 + 0 + 2 + 1 = 11. Computers use binary because a transistor easily holds two states, on or off.
+Analogy: CPU, RAM and storage | The CPU is a chef, RAM is the countertop, and storage is the pantry. The chef works only on what's on the counter. More counter space (RAM) lets you work on more things at once; a bigger pantry just holds more.
+Key idea: What is an algorithm? | A precise, step-by-step procedure for solving a problem, like a recipe. Searching a sorted list by repeatedly halving it (binary search) finds one item in a million in about 20 steps.
+Mini-lesson: What happens when you open a web page | 1) Your browser asks a DNS server to turn the name into an IP address. 2) It connects to that server. 3) It requests the page. 4) The server sends back HTML, CSS and JavaScript. 5) Your browser assembles and displays them.
+Analogy: The internet is a postal system | Data is split into small packets, each labelled with a destination address. Routers pass them along like sorting offices, possibly by different routes, and the receiving computer reassembles them in order.
+Fill the gap: The "cloud" simply means ___. | Someone else's computers, in data centres, that you access over the internet. Your photos "in the cloud" are stored on servers, not a literal cloud.
+Key idea: Operating system | The software that manages hardware and lets programs share it: memory, files, screen, network. Windows, macOS, Linux, Android and iOS are all operating systems.
+Mini-lesson: Why computers use transistors | A transistor is a tiny electric switch. Billions of them, wired into logic gates (AND, OR, NOT), perform all computation. Modern chips pack tens of billions into a thumbnail-sized area.
+@sub Programming
+Mini-lesson: Variables and functions | A variable is a labelled box that stores a value. A function is a reusable recipe: give it inputs and it returns an output. Breaking big problems into small functions makes code easier to read, test and reuse.
+Step by step: Debugging | 1) Reproduce the bug reliably. 2) Narrow down where it happens (print values, use a debugger). 3) Form a hypothesis. 4) Change one thing and test. 5) Write a test so it can't come back.
+Mini-lesson: Loops and conditions | Conditions (if/else) let a program choose; loops let it repeat. With sequence, conditions and loops, you can express any algorithm.
+Key idea: Compiled vs. interpreted | A compiled language (C, Rust) is translated to machine code in advance and typically runs fast. An interpreted language (Python, JavaScript) is executed line by line at run time, which is more flexible but often slower.
+Analogy: Version control (Git) | Git is like an unlimited undo and a parallel-universe system. Every saved snapshot (commit) is recorded, you can try ideas on a separate branch without risking the main one, and merge them if they work.
+Myth vs. Fact: "Programmers need to be great at maths." | Mostly myth. Most programming needs logical thinking and persistence more than advanced maths. Specific fields like graphics, machine learning or cryptography do use more.
+Mini-lesson: Big-O in plain words | Big-O describes how an algorithm's work grows as the input grows. Looking through a list one by one is O(n): ten times the data, ten times the work. Sorting by comparison costs about O(n log n). An O(n²) approach can become unusably slow on big data.
+Key idea: Don't repeat yourself (DRY) | If the same logic is copied in many places, a bug fix has to be made everywhere. Put it in one place and reuse it, but don't over-abstract before you see a real pattern.
+@sub Staying safe online
+Step by step: Building a strong password | Use a long passphrase (four or more random words) rather than a short complex one, make it unique per site, and store it in a password manager. Length beats cleverness.
+Why does it work? Two-factor authentication (2FA) | Even if a thief gets your password, they also need a second proof, such as a code from an app or a security key. App or hardware-key codes are safer than SMS, which can be intercepted by SIM-swapping.
+Mini-lesson: Phishing | Fraudulent messages that pose as trusted senders to trick you into revealing passwords or paying. Warning signs: urgency, unexpected links, a mismatched sender address. Don't click; go to the site directly.
+Myth vs. Fact: "Incognito mode makes me anonymous online." | Myth. It only stops your browser saving history locally. Websites, your employer, school and internet provider can still see your activity.
+Analogy: HTTPS | The padlock means the connection is encrypted, like sending a letter in a sealed envelope instead of a postcard. It doesn't mean the site itself is trustworthy: scam sites can use HTTPS too.
+Key idea: Updates matter | Most attacks use known flaws that updates already fix. Turning on automatic updates is one of the highest-value security habits.
+Mini-lesson: How encryption works (simply) | Encryption scrambles data using a key so only someone with the right key can read it. In public-key encryption you publish a public key anyone can use to lock a message, but only your private key can unlock it.
+@sub AI and data
+Mini-lesson: What is machine learning? | Instead of writing explicit rules, you show a program many examples and it finds patterns itself. A spam filter learns from thousands of labelled emails what spam looks like.
+Analogy: Large language models | An LLM is trained on huge amounts of text to predict plausible next words. That makes it fluent and useful, but it doesn't "look up" truth, so it can state wrong things confidently. Check important facts.
+Key idea: Garbage in, garbage out | AI is only as good as its training data. If the data is biased or incomplete, the results will be too. For example, a hiring model trained on past unfair decisions can repeat them.
+Mini-lesson: Data and privacy | Free services often make money from data about you. Check app permissions, limit what you share, and remember that combining small details (age, postcode, habits) can identify you.
+Key idea: Open source | Software whose source code is public and can be inspected, changed and shared under a licence. Linux, Firefox and Python are open source. Many eyes can find bugs, though maintainers need support.
+Mini-lesson: Compression | Making files smaller by removing redundancy. Lossless (ZIP, PNG) restores every bit exactly; lossy (JPEG, MP3) discards details people are unlikely to notice for much smaller files.

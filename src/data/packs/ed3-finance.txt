@@ -1,0 +1,79 @@
+@topic money
+@plain
+@sub Compound interest
+Example: The power of starting early | Ana invests £200 a month from age 25 to 35, then stops. Ben starts at 35 and invests £200 a month to 65. At 7% a year, Ana's smaller total contribution can end up larger than Ben's, because her money compounds for 40 years.
+Mini-lesson: Simple vs. compound interest | Simple interest pays only on the original amount. Compound interest pays on the original plus earlier interest. £1,000 at 5% simple gives £50 a year; compounding gives £50, then £52.50, then £55.13, growing faster each year.
+Step by step: The compound interest formula | Future value = Principal × (1 + rate)^years. £1,000 at 6% for 10 years = 1,000 × 1.06^10 ≈ £1,791. Change the years and watch how growth accelerates.
+Rule of thumb: Rule of 72 for doubling | 72 ÷ interest rate ≈ years to double. At 4% it takes 18 years; at 8%, 9 years; at 12%, 6 years. It works in reverse for inflation: 3% inflation halves buying power in about 24 years.
+Mini-lesson: Compounding frequency | Interest compounded monthly grows slightly more than annually at the same stated rate. The difference is small at typical rates; the rate and the time matter far more.
+Mini-lesson: Compounding works against debt | A credit card balance at 20% APR roughly doubles in under 4 years if left unpaid. The same maths that builds wealth builds debt, so the direction matters.
+Mini-lesson: The cost of waiting | Delaying investing by 10 years can roughly halve your final amount, because you lose the most powerful final growth years. Starting small today beats starting big later.
+Mini-lesson: Regular contributions | Adding money monthly makes compounding far stronger. £100 a month at 7% for 30 years grows to around £120,000 though you only paid in £36,000.
+Mini-lesson: Real vs. nominal returns | A 5% return with 3% inflation is a real return of about 2%. Always judge returns after inflation, and after fees and tax.
+Mini-lesson: Why interest rates matter for savers | A savings rate below inflation shrinks your buying power even as the balance rises. Shop around for accounts that beat inflation if you can.
+Myth vs. Fact: "Compound interest only matters for rich people." | Myth. It matters most to ordinary savers over long periods. Regular modest saving over decades is the typical route to wealth.
+Spot the error: "I'll invest later when I earn more." | Each year delayed costs the most valuable compounding time. Start with a small amount and raise it with income.
+Fill the gap: Interest earned on previous interest is called ___ interest. | Compound.
+@sub Index funds and investing basics
+Mini-lesson: What an index fund is | A fund that holds all the companies in a market index, such as the S&P 500, and simply tracks it. You own a tiny slice of hundreds or thousands of businesses at once, at very low cost.
+Mini-lesson: Active vs. passive investing | Active managers try to beat the market by picking stocks; passive funds just match it. Over 15 years, around 85 to 90% of active US stock funds underperformed their benchmark after fees, per S&P's SPIVA reports.
+Mini-lesson: Expense ratio | The yearly fee, as a percentage of what you hold. An index fund may charge 0.05 to 0.20%; some active funds charge 1% or more. The gap compounds heavily over decades.
+Mini-lesson: ETF vs. mutual fund | Both pool investors' money. ETFs trade on exchanges throughout the day like shares; mutual funds trade once a day at a set price. Many index funds exist in both forms.
+Mini-lesson: Risk and time horizon | Stocks can fall 30 to 50% in a bad year or two, but have recovered over long periods. Money you'll need within five years doesn't belong in stocks; money for decades away generally can ride out falls.
+Mini-lesson: Asset allocation | The mix of stocks, bonds and cash drives most of your results and risk. A common rule: hold bonds roughly equal to your age as a percentage, though this is just a starting guide.
+Mini-lesson: Diversification explained | Owning many different assets means one failing company doesn't sink you. A global fund spreads across industries and countries, so you're not betting on a single winner.
+Mini-lesson: Rebalancing | Over time, strong assets grow larger in your portfolio than planned. Rebalancing once a year, selling a bit of winners and buying laggards, restores your chosen risk level.
+Mini-lesson: Dollar-cost averaging | Investing a fixed amount on a schedule buys more units when prices are low and fewer when high. It reduces the regret of bad timing and builds a habit.
+Mini-lesson: Time in the market, not timing the market | Missing the market's 10 best days over 20 years can cut your return by half or more, and those days often come right after the worst ones. Staying invested wins.
+Mini-lesson: Volatility is the price of returns | Prices bounce around; that's how stocks earn more than cash over time. Panic selling in a downturn turns a temporary drop into a permanent loss.
+Mini-lesson: Bonds | A loan to a government or company paying fixed interest. Prices fall when interest rates rise. They dampen portfolio swings but have lower long-term returns than stocks.
+Mini-lesson: Dividends | Payments some companies make to shareholders. Reinvesting dividends buys more shares and boosts compounding; historically they've made up a large share of total stock returns.
+Mini-lesson: What the stock market is | A marketplace where people buy and sell shares of companies. A share is a slice of ownership, and prices reflect expectations of future profits.
+Mini-lesson: Market crashes | Markets have dropped sharply many times: 1929, 1987, 2000, 2008, 2020. Each time they eventually recovered, though the waits varied from months to years.
+Mini-lesson: Single-stock risk | Putting everything in one company, even your employer, can go wrong: Enron staff lost jobs and pensions together. Diversify so no single failure is catastrophic.
+Mini-lesson: Crypto and speculation | Assets with no cash flows can swing wildly and depend on others paying more later. If you speculate, use a small amount you could afford to lose entirely.
+Step by step: Starting to invest | 1) Build a basic emergency fund. 2) Clear high-interest debt. 3) Use tax-advantaged accounts and employer matches. 4) Choose a low-cost broad index fund. 5) Automate monthly contributions. 6) Leave it alone.
+Myth vs. Fact: "You need to pick winning stocks to build wealth." | Myth. Most people do better owning the whole market cheaply, since few stock pickers beat it consistently.
+Myth vs. Fact: "Investing is only for the wealthy." | Myth. Fractional shares and low-cost platforms allow starting with very small sums.
+Spot the error: "The market dropped 20%, so I'll sell everything and buy back later." | You need to be right twice: when to leave and when to return. Most people sell low and return late, locking in losses.
+Fill the gap: A fund that mirrors a market rather than trying to beat it is called ___. | An index (or passive) fund.
+@sub Budgeting ratios
+Rule of thumb: The 50/30/20 split | Half of after-tax income on needs, 30% on wants, 20% on saving and debt repayment. In high-cost areas, needs may be above 50%, so adjust but keep the savings habit.
+Rule of thumb: Housing at 30% | Many guides suggest keeping rent or mortgage under about 30% of gross income. Higher than that leaves little for saving, but the right level depends on your circumstances.
+Rule of thumb: Savings rate | Saving 15% of income for retirement from your 20s or 30s is a common target. Starting later means saving more. Each extra percentage point matters.
+Rule of thumb: Emergency fund size | Three to six months of essential costs; more if your income is variable. Keep it somewhere easy to reach, separate from daily spending.
+Rule of thumb: Debt-to-income | Total monthly debt payments should stay under about 36% of gross income, and mortgage lenders often cap it near that. Lower is safer.
+Rule of thumb: The 1% rule for big purchases | If you're about to spend more than 1% of annual take-home pay on an impulse buy, pause and sleep on it.
+Step by step: Zero-based budgeting | 1) Total your monthly income. 2) Assign every pound to a category until income minus spending equals zero. 3) Include savings as a category. 4) Review at month end. Every pound has a job.
+Step by step: Envelope or category method | Set a monthly amount for each flexible category (food, fun, transport) and track it. When a category is used up, spending stops or you move money knowingly.
+Mini-lesson: Fixed vs. variable expenses | Fixed costs (rent, insurance) are predictable; variable ones (food, fun) are where you have the most flexibility. Cutting a fixed cost helps month after month.
+Mini-lesson: Automating your budget | Set up transfers on payday to savings, investments and bills, so your spending money is what's left. Automation beats willpower.
+Mini-lesson: Tracking spending | Review three months of statements to see where money goes. Most people find a few surprises, often subscriptions and food delivery.
+Mini-lesson: The "pay yourself first" account | A separate account for savings that you don't see in daily balances. Out of sight makes it easier not to touch.
+Mini-lesson: Irregular income | If your pay varies, base your budget on your lowest typical month. Put the extras into savings and a buffer that pays you a steady "salary."
+Mini-lesson: Reviewing your budget | Re-check yearly or when your life changes: new job, move, baby. A budget that fits last year's life will feel like a cage.
+Mini-lesson: Couples and money | Agree shared goals, split bills fairly (equally or proportional to income) and hold regular money conversations. Hidden spending is a common source of conflict.
+Myth vs. Fact: "A budget is for people who don't have enough money." | Myth. High earners overspend too. A budget directs money to what you value, no matter how much you earn.
+Spot the error: "I'll start budgeting once I get a raise." | The habit of managing money matters more than the amount. Raises tend to be absorbed by lifestyle creep unless you've planned them.
+Fill the gap: In the 50/30/20 rule, the 20 is for ___ and debt repayment. | Savings.
+@sub Hidden fees
+Mini-lesson: Why fees matter | A 1% annual fee on a £100,000 portfolio is £1,000 a year, whether returns are good or bad. Over 30 years at 7% growth, a 1% fee could reduce your final amount by about a quarter.
+Example: The fee gap over 30 years | £10,000 invested at 7% for 30 years grows to about £76,000. With a 1.5% annual fee (5.5% net), it reaches about £50,000. Same market, £26,000 lost to costs.
+Mini-lesson: Types of investment fees | Expense ratios, platform fees, trading commissions, advisory fees, entry or exit loads and fund switching charges. Ask for the "total cost of ownership" in a single figure.
+Mini-lesson: Front-load and back-load fees | Some funds charge a percentage when you buy or sell. A 5% sales charge means only £95 of each £100 gets invested. No-load funds avoid it.
+Mini-lesson: Bank account fees | Overdraft charges, monthly maintenance fees, foreign transaction fees and ATM fees add up. Choose accounts with no monthly fee and use free-of-charge machines.
+Mini-lesson: Credit card fees | Annual fees, late fees, cash-advance charges and foreign transaction fees (often 3%). Check if rewards outweigh the costs, and pay on time and in full.
+Mini-lesson: Foreign exchange markups | Airports and some card companies add a hidden margin to the exchange rate. Compare with the mid-market rate and use cards or transfer services with low or no markup.
+Mini-lesson: Dynamic currency conversion | When a foreign card terminal offers to charge you in your home currency, it usually applies a poor rate. Choose to pay in the local currency.
+Mini-lesson: Bank transfer and remittance fees | Costs and rates vary widely. Comparison tools show total cost including rate markup. A "free" transfer with a poor rate isn't free.
+Mini-lesson: Subscription traps | Free trials roll into paid plans, and annual renewals may rise. Set calendar reminders and use virtual cards that block recurring charges when needed.
+Mini-lesson: Insurance add-ons | Extended warranties and optional extras are high-margin products for sellers. Check what your existing cover or credit card already provides.
+Mini-lesson: Financial adviser fees | Advisers may charge a percentage of assets, hourly rates, flat fees or commissions. Ask if they're a fiduciary who must act in your best interests, and how they're paid.
+Mini-lesson: Loan fees | Origination fees, early repayment penalties and arrangement fees can add to a loan's cost. Compare the APR (annual percentage rate), which includes many fees.
+Mini-lesson: Mortgage costs | Valuation, legal, broker and arrangement fees add up. Compare total cost over the deal period, not only the headline rate.
+Mini-lesson: Pension fees | Annual charges inside workplace pensions vary. A difference of 0.5% a year can mean tens of thousands over a career. Check your plan's fees and fund choices.
+Mini-lesson: Rewards aren't free | Credit card cashback and points are funded partly by merchant fees and by interest paid by revolving balances. They only benefit you if you pay in full.
+Step by step: Auditing your fees | 1) List every account, card and investment. 2) Find each fee in the statements or documents. 3) Total the annual cost. 4) Switch or negotiate for the largest ones.
+Myth vs. Fact: "Expensive funds perform better." | Myth. Studies of fund performance find higher fees tend to be linked to lower net returns, since fees are a certain cost while outperformance is not.
+Spot the error: "It's only 1%, it hardly matters." | Fees are charged on the whole pot every year and compound against you. Over decades, 1% can swallow a large share of gains.
+Fill the gap: The annual cost of holding a fund, as a percentage of assets, is the ___ ratio. | Expense.

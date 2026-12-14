@@ -1,0 +1,36 @@
+@topic health
+@plain
+@sub Sleep
+Mini-lesson: Why sleep matters | During sleep the brain clears waste, consolidates memories and regulates hormones for appetite and mood. Most adults need 7 to 9 hours; chronic shortfalls are linked to worse attention, mood, immunity and heart health.
+Step by step: Better sleep hygiene | 1) Keep consistent sleep and wake times. 2) Dim lights and screens an hour before bed. 3) Keep the room cool, dark and quiet. 4) Avoid caffeine in the afternoon. 5) Get morning daylight to anchor your body clock.
+Myth vs. Fact: "You can fully catch up on lost sleep at the weekend." | Mostly myth. Extra sleep helps some, but research suggests irregular sleep and repeated short nights still carry costs. Consistency is better than binge-recovery.
+Why does it work? Caffeine | Caffeine blocks adenosine receptors; adenosine is the chemical that builds up during the day and makes you sleepy. Its half-life is roughly 5 to 6 hours, so a 4 pm coffee still has a quarter of its effect at bedtime.
+Key idea: Alcohol and sleep | Alcohol may help you drop off, but it fragments sleep and suppresses REM, so you wake less rested.
+Fill the gap: Light that most affects the body clock is ___. | Blue-ish light, especially in the morning and evening. Bright morning light helps you wake earlier; bright screens late at night delay sleepiness.
+@sub Food and nutrition
+Mini-lesson: The three macronutrients | Carbohydrates are the body's main quick fuel; proteins build and repair tissue; fats store energy, protect organs and help absorb vitamins A, D, E and K. All are needed; balance matters more than eliminating one.
+Rule of thumb: The plate method | Fill half your plate with vegetables and fruit, a quarter with whole grains, a quarter with protein, and add some healthy fat. It's a simple visual guide without counting calories.
+Myth vs. Fact: "Fat makes you fat." | Myth. Weight change comes from long-term energy balance. Fat is calorie-dense, but healthy unsaturated fats (olive oil, nuts, fish) are important. Excess calories from any source can be stored.
+Key idea: Fibre | Found in vegetables, fruit, legumes and whole grains. It feeds helpful gut bacteria, slows sugar absorption and helps you feel full. Most adults get less than the recommended 25 to 30 g a day.
+Mini-lesson: Reading a food label | Check serving size first, since numbers refer to it. Then look at added sugars, sodium and fibre. Ingredients are listed by weight, so the first few make up most of the product.
+Why does it work? Protein and fullness | Protein is more satiating than carbohydrate or fat and takes more energy to digest. It also supports muscle repair, which matters especially with exercise and ageing.
+Myth vs. Fact: "Detox diets and cleanses remove toxins." | Myth. Your liver and kidneys already filter your blood continuously. There's no good evidence juice cleanses do anything extra.
+Key idea: Hydration | Water supports temperature control, circulation and digestion. Thirst and pale-yellow urine are practical guides, and needs rise with heat and exercise. You don't need a fixed "8 glasses" rule.
+Mini-lesson: Ultra-processed food | Industrially made products with many additives, such as sugary cereals and packaged snacks, are engineered to be easy to overeat. Observational studies link high intake with worse health. Cooking from basic ingredients is a simple way to cut it.
+@sub Exercise
+Rule of thumb: How much activity? | WHO guidelines suggest at least 150 to 300 minutes of moderate activity (brisk walking) per week for adults, plus muscle-strengthening on two days. Some activity is better than none.
+Mini-lesson: Why exercise helps the brain | Aerobic exercise boosts blood flow and triggers release of growth factors such as BDNF, which support brain cells. It's linked to better mood, memory and lower risk of dementia.
+Step by step: Progressive overload | To get stronger, gradually increase the demand: more weight, more reps or more sets. 1) Pick a manageable load. 2) Do it consistently. 3) Add a small increase when it feels easy. The body adapts to what it's asked to do.
+Myth vs. Fact: "Muscle turns into fat when you stop training." | Myth. They are different tissues. Muscle shrinks (atrophy) from disuse, and fat can accumulate if calorie intake stays the same.
+Key idea: Rest is part of training | Muscles repair and strengthen during recovery, not during the workout itself. Poor sleep and no rest days raise injury risk and stall progress.
+Myth vs. Fact: "You can burn fat from just one body area by exercising it." | Myth. Spot reduction doesn't work. The body draws fat from stores according to genetics and overall energy balance, not the muscle you worked.
+Why does it work? Warming up | Gentle movement raises muscle temperature and blood flow and prepares joints, which improves performance and reduces the chance of strains.
+@sub Mind and body
+Step by step: Box breathing | Inhale for 4 counts, hold for 4, exhale for 4, hold for 4, and repeat for a few minutes. Slow breathing with a long exhale activates the parasympathetic "rest and digest" system and calms the stress response.
+Key idea: Mental health is health | Anxiety and depression are common and treatable conditions, not weakness. Talking therapy, medication, exercise and social support all help. If low mood lasts more than a couple of weeks, talking to a doctor is a sensible step.
+Mini-lesson: How stress affects the body | Stress hormones like cortisol raise heart rate and blood sugar for "fight or flight." Short-term it's useful; chronic activation can disturb sleep, digestion, immunity and mood.
+Rule of thumb: The 20-20-20 rule | To ease eye strain from screens, every 20 minutes look at something 20 feet (about 6 metres) away for 20 seconds. It relaxes the focusing muscles.
+Myth vs. Fact: "Cracking your knuckles gives you arthritis." | Myth. The sound is gas bubbles in the joint fluid. Studies haven't found a link to arthritis.
+Key idea: Sunscreen and skin | UV light damages skin DNA and causes most skin cancers. Use broad-spectrum SPF 30 or higher, reapply every two hours outdoors, and seek shade at midday.
+Mini-lesson: Handwashing | Soap molecules break apart the fatty outer layer of many germs and lift them off skin. Scrub for 20 seconds, including thumbs, between fingers and under nails. It cuts the spread of colds, flu and stomach bugs.
+Myth vs. Fact: "Feed a cold, starve a fever." | Myth. Eating enough and staying hydrated helps recovery in either case. Rest and fluids matter more than any rule about food.

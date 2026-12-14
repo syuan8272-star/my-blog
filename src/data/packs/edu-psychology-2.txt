@@ -1,0 +1,111 @@
+@topic mind
+@plain
+@sub Thinking biases
+Mini-lesson: Loss aversion | Losses hurt roughly twice as much as equivalent gains feel good. It makes people hold losing investments too long and reject fair gambles. Framing a choice as a gain or as avoiding a loss can flip decisions.
+Mini-lesson: The framing effect | "90% survival" sounds better than "10% mortality" though they are identical. Always restate a claim the other way round to see whether your reaction changes.
+Mini-lesson: The planning fallacy | We underestimate how long tasks take, even when we know similar ones ran late. Fix: use the "outside view", asking how long similar projects actually took, and add a buffer.
+Mini-lesson: Overconfidence | Most people rate themselves above average at driving, and experts are often overconfident about forecasts. Calibrate by writing your predictions with a confidence level and checking how often you're right.
+Mini-lesson: The bandwagon effect | The more people adopt an idea, the more others join. It drives fads and bubbles. Ask: would I still want this if nobody else did?
+Mini-lesson: The Barnum effect | People accept vague statements ("you sometimes doubt yourself") as personal. Horoscopes and quick personality quizzes exploit it. A real insight should be specific enough to be wrong.
+Mini-lesson: Illusory correlation | We see links that aren't there, such as thinking the full moon causes odd behaviour, because we remember hits and forget misses. Tracking the actual numbers corrects the impression.
+Mini-lesson: Gambler's fallacy | After five reds on a roulette wheel, black is not "due". Independent events have no memory. The coin has a 50% chance each flip regardless of the past.
+Mini-lesson: Regression to the mean | Extreme results tend to be followed by more average ones. A student with an unusually high score will likely score lower next time even without any change. Don't credit a coach's scolding for a bounce-back that would've happened anyway.
+Mini-lesson: The endowment effect | We value things we own more than identical things we don't. People demand more to sell a mug than they'd pay to buy it. It makes decluttering hard.
+Mini-lesson: Choice overload | Too many options can paralyse us. In a famous jam study, a display of 24 flavours drew attention but sold less than a display of 6. Narrowing to a short list helps decisions.
+Mini-lesson: Optimism bias | Most people believe they're less likely than others to suffer bad events. It keeps us motivated but also makes us skip insurance and safety checks.
+Mini-lesson: Spotlight effect | We think others notice our flaws far more than they do. They're busy worrying about themselves. Remembering this makes embarrassment easier.
+Mini-lesson: Self-serving bias | We credit our successes to skill and our failures to bad luck. Reviewing a failure by asking "what could I have done differently?" supports real improvement.
+Mini-lesson: Belief perseverance | Beliefs persist even after the evidence for them is discredited. This is why corrections often don't fully erase a false story. Giving a replacement explanation works better than just saying "that's false."
+Mini-lesson: The Texas sharpshooter fallacy | Shooting at a barn then drawing the target around the bullet holes. In data, it means finding a pattern after the fact and pretending it was predicted. Decide the hypothesis before looking.
+Mini-lesson: Framing and default options | People tend to accept whatever is pre-selected. Companies with automatic retirement enrolment see much higher saving rates than those requiring sign-up.
+Key idea: System 1 and System 2 | Daniel Kahneman described two modes of thought: fast, automatic, intuitive System 1, and slow, effortful, logical System 2. System 1 is usually fine but prone to bias; slow down for high-stakes decisions.
+Step by step: A pre-mortem | 1) Imagine your project has failed a year from now. 2) Write down all the reasons it failed. 3) Fix the most likely causes now. This beats optimism bias by making it safe to voice doubts.
+Spot the error: "It's been 20 years, so the stock market is due for a crash." | Gambler's fallacy. Markets don't owe a crash on a schedule. Risk should be judged by current conditions, not by how long since the last event.
+Myth vs. Fact: "Smart people aren't affected by biases." | Myth. Studies find intelligent people are just as biased, and are even better at constructing arguments to defend what they already think.
+Fill the gap: The mental shortcuts the brain uses to make quick decisions are called ___. | Heuristics. They save effort and are often accurate, but can cause systematic errors (biases).
+@sub Learning and memory
+Mini-lesson: Types of memory | Sensory memory lasts a second or two; short-term or working memory holds a few items for about 20 seconds; long-term memory can last a lifetime. Rehearsal and meaning move information along.
+Mini-lesson: Explicit vs. implicit memory | Explicit memory is facts and events you can state. Implicit memory shows through skills and habits, like riding a bike, which you can't easily explain in words.
+Mini-lesson: Chunking | Grouping information into meaningful units. 1-4-9-2-1-7-7-6 is hard, but 1492 and 1776 are two famous dates. Phone numbers split into groups for the same reason.
+Mini-lesson: The serial position effect | We remember the first items (primacy) and last items (recency) in a list best, and forget the middle. When studying, spend extra time on the middle and begin with the hardest material.
+Mini-lesson: Elaborative encoding | Linking new information to what you already know and explaining it in your own words makes it stick. Ask "why?" and "how is this like something I know?" while you study.
+Step by step: The Feynman technique | 1) Pick a concept. 2) Explain it simply, as if teaching a child. 3) Notice where you stumble; that's what you don't understand. 4) Go back to the source and fix it. 5) Simplify again.
+Mini-lesson: Context-dependent memory | We recall better in the same setting where we learned. In a famous experiment, divers remembered words better underwater if they learned them underwater. Practise in conditions like the exam.
+Mini-lesson: The spacing effect | Spreading study over days beats cramming the same hours in one go. Reviews after 1 day, 3 days, a week and a month can lock knowledge in for the long term.
+Mini-lesson: Flashbulb memories | Vivid memories of shocking events feel perfect, but studies show they change over time and people grow confident in details that are wrong. Confidence is not a reliable sign of accuracy.
+Mini-lesson: The misinformation effect | Eyewitness memory can be altered by how a question is asked. In Elizabeth Loftus's study, saying cars "smashed" rather than "hit" led people to remember higher speeds and broken glass that wasn't there.
+Mini-lesson: Mnemonics | Memory tricks like acronyms, rhymes and vivid imagery. "ROY G BIV" gives the order of the rainbow colours. Bizarre, personal and visual images are remembered best.
+Mini-lesson: Procedural memory | The "how" of skills, like typing or driving, stored differently from facts. After enough practice, they become automatic and run with little conscious effort.
+Mini-lesson: Transfer of learning | Skills carry over best when the new situation resembles the one you learned in, and when you learned the underlying principle rather than just examples. Practising varied problems helps.
+Mini-lesson: Metacognition | Thinking about your own thinking. Good learners check understanding, spot confusion and change strategies. Ask yourself, "Could I explain this without notes?"
+Mini-lesson: The illusion of knowing | Recognising something feels the same as knowing it. Reading your notes makes them familiar, so you feel prepared, but can't recall them unaided. Test yourself to find the truth.
+Myth vs. Fact: "Multitasking makes you more productive." | Myth. The brain switches between tasks rather than doing them together. Each switch costs time and accuracy, and heavy media multitaskers do worse on attention tests.
+Mini-lesson: Overlearning vs. forgetting | Practising after you first get something right strengthens memory, but returns diminish. It's usually better to move on and review later than to repeat the same item many times in one session.
+Spot the error: "I wrote it all in my notes, so I've learned it." | Note-taking only records; learning means retrieving and using. Close the notes and try to rebuild the ideas from memory.
+Fill the gap: Seeing a concept repeatedly over increasing intervals is called ___ repetition. | Spaced. Flashcard apps schedule reviews just as you're about to forget.
+Mini-lesson: Learning by teaching | Explaining to others forces you to organise ideas and reveals gaps. Studies show students who prepare to teach learn more than those who prepare only to be tested.
+@sub Motivation and habits
+Mini-lesson: Procrastination isn't laziness | Procrastination is usually about avoiding unpleasant feelings (boredom, anxiety, self-doubt), not poor time management. Naming the feeling, shrinking the task and starting for five minutes can break the cycle.
+Mini-lesson: The Zeigarnik effect | Unfinished tasks nag at us more than completed ones. Writing down a plan for the unfinished task can quiet the nagging, and starting a task creates a pull to finish.
+Mini-lesson: Flow | A state of deep absorption when a task is challenging but achievable. Time seems to vanish. Flow needs clear goals, immediate feedback and a match between skill and challenge.
+Mini-lesson: Temptation bundling | Pairing something you must do with something you enjoy: only listen to your favourite podcast at the gym. It makes the good habit more attractive.
+Mini-lesson: Habit stacking | Attach a new habit to an existing one: "After I brush my teeth, I'll floss one tooth." The old habit acts as a reliable cue for the new one.
+Mini-lesson: Delayed gratification | In the marshmallow test, kids who waited later did better in some measures, but later research found family background and trust in the researcher mattered a lot. Self-control can be helped by changing the environment, not just willpower.
+Mini-lesson: Environment design | Willpower is limited, so shape surroundings: put fruit on the counter, phone out of the bedroom. Making good choices easy and bad ones hard beats relying on discipline.
+Mini-lesson: Goal setting | Specific, challenging goals tend to produce better performance than "do your best." Break large goals into milestones and review progress.
+Mini-lesson: Extrinsic rewards can backfire | Children paid to draw, who already enjoyed it, drew less when the payments stopped. Reward quality of effort and keep activities meaningful.
+Mini-lesson: The Hawthorne effect | People change their behaviour when they know they're being observed. It's one reason workplace studies can mislead, and why accountability partners help.
+Mini-lesson: Fresh-start effect | Dates that feel like new chapters, like Mondays, birthdays or new years, give a boost of motivation. Use them to launch new habits, but don't wait for them to start.
+Myth vs. Fact: "Motivation comes first, then action." | Myth. Often action creates motivation. Starting even a small step generates momentum and a sense of progress.
+Step by step: Making a habit stick | 1) Start tiny (two minutes). 2) Attach it to a cue. 3) Celebrate right after. 4) Track it visibly. 5) Never miss twice in a row. A missed day is a blip; two start a new habit.
+Key idea: Identity-based habits | Rather than "I want to run," try "I'm a runner." Each action becomes a vote for the person you want to be, making habits easier to keep.
+Key idea: Self-efficacy | Belief in your ability to succeed at a task. Albert Bandura found it predicts effort and persistence. It grows through small wins, watching similar people succeed and encouragement.
+Spot the error: "I'll start when I feel motivated." | Waiting for motivation puts feelings in charge. Commit to a tiny start at a set time; the feelings usually follow.
+Fill the gap: Doing something because it's inherently satisfying is ___ motivation. | Intrinsic. It's linked with creativity, persistence and wellbeing.
+@sub Emotions and wellbeing
+Mini-lesson: The function of emotions | Emotions are signals, not enemies. Fear prepares you to avoid danger, anger flags a violated boundary, sadness signals loss, and guilt nudges you to repair relationships. Ask what each is telling you.
+Mini-lesson: Emotional granularity | People who can distinguish "frustrated," "disappointed" and "overwhelmed" instead of just "bad" manage emotions better and cope with stress more effectively.
+Mini-lesson: Rumination | Replaying a problem again and again without moving toward a solution. It's linked with depression and anxiety. Try problem-solving ("what's one step?") or distraction and mindfulness to break the loop.
+Mini-lesson: Mindfulness | Paying attention to the present moment without judgement. Short daily practice, such as focusing on the breath, is linked in studies to lower stress and better attention, though effects are moderate.
+Mini-lesson: Anxiety is a normal alarm | The body's fight-or-flight response is meant to help. It becomes a problem when the alarm fires without real danger. Exposure to the feared thing in manageable steps, with support, is an effective treatment.
+Mini-lesson: Depression is more than sadness | It includes lasting low mood, loss of interest, sleep and appetite changes, and fatigue for at least two weeks. It's a medical condition and treatable with therapy, medication, or both.
+Mini-lesson: Burnout | Exhaustion, cynicism and reduced effectiveness from chronic work stress. It doesn't come from weakness; it comes from overload, lack of control and lack of recovery. Rest, boundaries and changing the job's demands are needed.
+Mini-lesson: Emotional contagion | Moods spread. We unconsciously mimic others' expressions and pick up their feelings. Choose company and media that support the mood you want.
+Mini-lesson: Self-compassion | Treating yourself as you would a good friend after a mistake. Researcher Kristin Neff found it increases motivation to improve and reduces fear of failure, contrary to the worry that it makes you lazy.
+Mini-lesson: Savouring | Deliberately noticing and enjoying positive moments, such as a warm drink or a friend's laugh, lengthens and amplifies good feelings. It's a skill that can be practised.
+Mini-lesson: Resilience | Resilience isn't toughness but a set of learned habits: social support, realistic optimism, flexible thinking and taking care of the body. It can grow through experience and practice.
+Step by step: The 5-4-3-2-1 grounding technique | When overwhelmed, name 5 things you see, 4 you can touch, 3 you hear, 2 you smell and 1 you taste. It pulls attention into the present and calms the alarm response.
+Myth vs. Fact: "Money can't buy happiness." | Partly myth. Research finds income raises wellbeing, especially when it lifts people out of financial stress, though gains slow at higher levels. How you spend matters: time-saving purchases and giving boost happiness.
+Key idea: Social comparison | We judge ourselves by looking at others, and social media shows highlight reels. Frequent upward comparison is linked to lower self-esteem. Curate your feeds and compare to your past self.
+Spot the error: "Just think positive and the problem goes away." | Forced positivity can backfire by making people ignore real problems or feel guilty for negative emotions. Accepting feelings and then acting is healthier.
+Fill the gap: Feeling worse about a mistake than the mistake deserves usually involves harsh self-___. | Criticism. Replacing it with self-compassion tends to improve recovery and future performance.
+@sub Social psychology
+Mini-lesson: Obedience (Milgram) | In Stanley Milgram's 1960s experiment, about 65% of participants gave what they believed were severe shocks because an authority told them to. It showed how situations can override conscience; people were more likely to refuse when others did.
+Mini-lesson: The Stanford prison study | The famous 1971 study suggested ordinary people become cruel when given power. Later analysis revealed the guards were coached and the study was flawed, so it's now treated as a cautionary tale about interpreting dramatic experiments.
+Mini-lesson: In-group bias | We favour people in our own group, even groups formed by trivial things like a coin toss. Awareness helps: seek common goals that bring groups together.
+Mini-lesson: Stereotypes | Mental shortcuts about groups. They're often inaccurate and can cause unfair treatment even when we don't intend it. Getting to know individuals and cooperative contact reduce them.
+Mini-lesson: Groupthink | Cohesive groups sometimes suppress doubts to keep harmony, leading to bad decisions such as the Bay of Pigs invasion. Assign a devil's advocate and collect opinions privately first.
+Mini-lesson: Social loafing | People put in less effort when working in a group. Clear individual roles and visible contributions reduce it.
+Mini-lesson: The foot-in-the-door technique | Agreeing to a small request makes people more likely to accept a larger one later. Watch for it in sales: a free trial or tiny favour can start a chain of commitments.
+Mini-lesson: Reciprocity | We feel obliged to return favours, which is why free samples work. It underpins cooperation, but can be exploited, so be aware when a "gift" comes with strings.
+Mini-lesson: The mere exposure effect | We tend to like things more the more we see them. It explains why familiar songs and faces feel pleasant, and why advertisers repeat messages.
+Mini-lesson: Attachment styles | Early relationships shape how we connect: secure, anxious or avoidant. These patterns are not fixed; supportive relationships and therapy can build more secure attachment.
+Mini-lesson: Active listening | Give full attention, reflect back what you heard ("so you felt ignored?") and ask open questions. It makes people feel understood and often defuses conflict.
+Mini-lesson: The contact hypothesis | Contact between groups reduces prejudice when it involves equal status, shared goals, cooperation and support from authorities. A mixed sports team does more than a lecture.
+Step by step: Disagreeing productively | 1) Listen and restate their view. 2) Find the common ground. 3) Use "I" statements ("I see it differently") instead of "you" accusations. 4) Focus on the issue, not the person.
+Mini-lesson: Pluralistic ignorance | Everyone in a group privately has doubts but assumes others don't, so nobody speaks. A student not asking a question in class is often thinking the same as ten others.
+Myth vs. Fact: "Venting on social media is good for your mood." | Mostly myth. Studies suggest it can fuel more anger and conflict. Talking privately with someone supportive tends to help more.
+Fill the gap: Attributing someone's behaviour to their character instead of their situation is the ___ attribution error. | Fundamental.
+@sub Development and personality
+Mini-lesson: Piaget's stages | Jean Piaget proposed four stages of child thinking: sensorimotor (infancy), preoperational (toddlers, imagination), concrete operational (logic with real objects) and formal operational (abstract reasoning). The ages are approximate and development is more continuous than stages suggest.
+Mini-lesson: The Big Five personality traits | Openness, conscientiousness, extraversion, agreeableness and neuroticism (OCEAN). They're the most scientifically supported model, with each trait on a spectrum rather than a type.
+Myth vs. Fact: "Myers-Briggs types are scientifically proven." | Mostly myth. MBTI divides people into 16 types, but scores often change on retesting and predict job performance poorly. Researchers favour the Big Five.
+Mini-lesson: Nature and nurture | Genes and environment interact; neither works alone. Twin studies suggest traits like height are highly heritable, while others, like language spoken, are cultural. Both shape personality.
+Mini-lesson: The adolescent brain | The emotional reward system matures early, while the prefrontal cortex (planning, impulse control) keeps developing into the mid-20s. It helps explain teenage risk-taking and why support matters.
+Mini-lesson: Brain plasticity | The brain rewires in response to experience throughout life. Learning a skill strengthens relevant connections; London taxi drivers have a larger hippocampus after memorising the city's streets.
+Mini-lesson: Attachment in infants | Mary Ainsworth observed that infants whose caregivers respond reliably are more secure and explore more confidently. A reliable "safe base" supports independence.
+Mini-lesson: Growth through failure | Experiencing manageable setbacks builds coping skills. Constantly shielding children from difficulty can undermine resilience; supporting them through it builds it.
+Mini-lesson: Erikson's psychosocial stages | Erik Erikson described life as a series of challenges: trust in infancy, identity in adolescence, intimacy in young adulthood, and so on through to reflecting on life in old age.
+Mini-lesson: Intelligence is many things | Psychologists distinguish fluid intelligence (new problems) from crystallised (accumulated knowledge). Fluid skills peak earlier, but crystallised knowledge keeps growing into older age.
+Mini-lesson: Emotional intelligence | The ability to recognise your own and others' emotions and use them to guide behaviour. It's linked with better relationships and leadership, and it can be trained.
+Spot the error: "He's just born shy, nothing can change it." | Temperament is partly inherited but experiences matter: gentle exposure and skill-building help shy people become more socially confident.

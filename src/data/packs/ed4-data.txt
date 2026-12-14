@@ -1,0 +1,74 @@
+@topic thinking
+@plain
+@sub Reading graphs
+Step by step: Reading any chart in 30 seconds | 1) Read the title: what is it claiming? 2) Check both axes: what is measured, in what units? 3) Look at the scale: where does it start? 4) Find the trend or comparison. 5) Check the source and time period.
+Mini-lesson: The axes tell the story | The y-axis (vertical) and x-axis (horizontal) define what you're seeing. Always check labels and units: percent or absolute numbers, per person or total, monthly or annual.
+Common mistake: Truncated y-axis | A bar chart that starts at 95 instead of 0 makes a 2-point difference look huge. For bar charts, the baseline should be zero, since bar length stands for the quantity.
+Example: Same data, two stories | Sales rose from 98 to 102 units. On a chart running 0 to 120, it's a tiny bump. On one running 97 to 103, it looks like a surge. Always check the scale before reacting.
+Mini-lesson: Line, bar and scatter | Line charts show change over time; bar charts compare categories; scatter plots show relationships between two variables. Choosing the wrong type can obscure patterns.
+Mini-lesson: Pie charts and their limits | They show parts of a whole, but we judge angles poorly. With more than 4 or 5 slices, or similar sizes, a bar chart is clearer.
+Mini-lesson: Dual axes | A chart with two y-axes can make unrelated lines look correlated by choosing scales to match. Check each axis, and be suspicious when two lines "fit" suspiciously well.
+Mini-lesson: Log scales | Logarithmic axes space values by multiples (1, 10, 100) instead of equal amounts. They show growth rates and huge ranges well, but can mislead readers who assume linear scales.
+Mini-lesson: Cumulative vs. per-period | A cumulative chart always rises, even when new events are slowing. Check whether it's totals or new cases per day.
+Mini-lesson: Time window | A short or cherry-picked period can fake a trend. A stock chart over three weeks may show a surge, while ten years show a decline. Ask what the full timeline looks like.
+Mini-lesson: Absolute vs. relative | "Risk doubled" sounds alarming; if it went from 1 in 10,000 to 2 in 10,000, the absolute increase is tiny. Ask for both numbers.
+Mini-lesson: Per capita | Comparing totals between countries of different size misleads. A large country will have more of almost everything. Use per-person or per-100,000 rates.
+Mini-lesson: Visual tricks | 3D effects, odd shading, area or icon sizes can exaggerate differences. If the circle's area is doubled by making both width and height double, it appears four times as big.
+Mini-lesson: Error bars | Lines showing uncertainty around an estimate. If error bars of two groups overlap a lot, the difference might not be meaningful.
+Mini-lesson: Annotations | Good charts label key events and explain what's shown. Be wary of charts with no source or context.
+Quick check: Why should bar charts usually start at zero? | Because bar length represents the quantity; cutting off the base distorts the visual comparison.
+@sub Misleading statistics
+Mini-lesson: Mean, median and mode | Mean is the average; median is the middle value; mode is the most common. Income data is skewed by a few very high earners, so median is often more representative than mean.
+Example: When the mean misleads | Ten people earn £30,000; one earns £1,000,000. The mean is about £120,000, but nearly everyone earns £30,000. The median shows the typical person.
+Mini-lesson: Sample size and bias | A small or unrepresentative sample can mislead. A poll of 20 people at a gym won't tell you what a country thinks about exercise. Ask who was sampled and how.
+Mini-lesson: Selection bias | When the sample differs systematically from the population. Online reviews attract the very happy and very unhappy, so they don't reflect typical customers.
+Mini-lesson: Survivorship bias | Analysing only what survived. In WWII, engineers wanted to reinforce planes where returning bombers had bullet holes; Abraham Wald realised they should armour where holes were absent, since those planes didn't return.
+Mini-lesson: Cherry-picking | Presenting only data that supports a claim. If a company says "sales up 20% in Q2," check whether it ignored a bigger fall in Q1.
+Mini-lesson: Simpson's paradox | A trend that appears in separate groups can reverse when groups are combined. A hospital may have better survival in each patient group but worse overall if it treats more serious cases.
+Mini-lesson: Base-rate fallacy | If a test for a rare disease is 99% accurate and 1 in 1,000 people have it, most positive results are false alarms. Always consider how common something is.
+Mini-lesson: Percentages of percentages | A rise from 2% to 3% is a one percentage point increase, but a 50% relative increase. Headlines choose the more dramatic. Ask for both.
+Mini-lesson: "Up to" and "as many as" | "Up to 50% off" might apply to one item. "Up to 90% of users" could mean 3 users out of 100. Look for typical numbers rather than maximums.
+Mini-lesson: Averages of averages | Averaging group averages ignores group sizes. If a town of 100 has an average of 10 and one of 1,000 has an average of 20, the combined average is far closer to 20.
+Mini-lesson: Texas sharpshooter fallacy | Drawing the target after shooting. Mining data for patterns then claiming you predicted them. Real patterns should be tested on fresh data.
+Mini-lesson: Multiple comparisons | Test 20 unrelated things and, by chance, one will look "significant" at the 5% level. Researchers must adjust for this. A xkcd comic showed jelly beans "linked" to acne this way.
+Mini-lesson: Self-reported data | People misremember and give socially acceptable answers. Surveys on diet, income and habits are often biased. Look for objective measures where possible.
+Mini-lesson: Leading survey questions | "Do you agree that wasteful spending should be cut?" biases answers. Good questions are neutral, simple and offer balanced options.
+Common mistake: Trusting precision | "37.4% of people" suggests accuracy that a small survey can't have. Ask about margin of error and sample size.
+Spot the error: "Crime is down 10% since the new mayor took office." | It ignores the longer trend, other causes and how crime is recorded. Compare with similar cities and previous years.
+@sub Correlation and causation
+Mini-lesson: Correlation vs. causation | Two things moving together doesn't prove one causes the other. Ice cream sales and drowning both rise in summer because of warm weather, a third factor.
+Mini-lesson: Confounders | A hidden factor that affects both variables. Coffee drinkers may seem less healthy, but they may also smoke more. Researchers adjust for confounders; careful readers ask about them.
+Mini-lesson: Reverse causation | Maybe B causes A. People who go to hospitals have worse health, but hospitals don't cause illness. Check which way the arrow points.
+Mini-lesson: Coincidence | With enough variables, spurious correlations arise. Tyler Vigen's website shows divorce rate in Maine matching margarine consumption. No mechanism, just chance.
+Mini-lesson: Randomised controlled trials | The gold standard for showing causation: people are randomly assigned to treatment or control, so other factors even out. Differences afterwards can be attributed to the treatment.
+Mini-lesson: Observational studies | They watch what happens without assigning treatment. They're useful for spotting patterns but can't rule out confounders. Smoking and cancer were first shown this way, then confirmed by many lines of evidence.
+Mini-lesson: Bradford Hill criteria | Factors suggesting causation: strength of association, consistency across studies, a plausible mechanism, temporal order (cause before effect) and a dose-response relationship.
+Mini-lesson: Dose-response | If more of the cause leads to more of the effect, causation is more plausible. Heavier smokers have higher lung cancer rates than light smokers.
+Mini-lesson: Natural experiments | Sometimes events create random-like groups, such as lottery draws or policy changes at borders. Researchers use them when running a trial isn't possible.
+Mini-lesson: Control groups | Without one, you can't tell whether improvement came from the treatment or from time, placebo or other changes. Beware "before and after" claims with no comparison.
+Mini-lesson: Regression to the mean | Extreme values tend to be followed by more typical ones. A treatment given when symptoms are at their worst will look effective even if it does nothing.
+Mini-lesson: Statistical significance vs. importance | A result can be statistically significant but tiny in practice, especially with huge samples. Ask how big the effect is, not just whether it's likely real.
+Mini-lesson: P-hacking | Trying many analyses until one gives p < 0.05. It produces false findings. Pre-registering analysis plans guards against it.
+Mini-lesson: Replication | Findings that repeat in independent studies are more trustworthy. A surprising result from a single small study deserves caution.
+Quick check: What is a confounder? | A third factor that influences both variables and creates a misleading link between them.
+Try this: Find the confounder | "People who own more books are healthier." What might explain it besides books? Education, income, free time. Practise listing alternative explanations for any claim.
+Spot the error: "Countries that eat more chocolate win more Nobel prizes, so chocolate makes you smarter." | The correlation is real but probably driven by wealth, which affects both chocolate consumption and research funding.
+@sub Everyday data literacy
+Mini-lesson: Ask "compared to what?" | A number means little without a comparison. "100 complaints" is high for a small shop and low for a giant firm. Seek the baseline.
+Mini-lesson: Margin of error | Polls report ±3 points. If one candidate leads 48 to 46 with a ±3 margin, the race is too close to call. Even more, each figure has its own error.
+Mini-lesson: Understanding probability | A 30% chance of rain means that in similar conditions, it rains about 3 days out of 10, not that 30% of the area gets rain. Weather forecasters are well-calibrated when they say so.
+Mini-lesson: Risk in context | "Eating bacon raises cancer risk by 18%" refers to relative risk. The absolute lifetime risk of bowel cancer rises from around 6 to about 7 in 100. Ask what the baseline is.
+Mini-lesson: Natural frequencies | Saying "10 out of 1,000" is easier to grasp than "1%" or "0.01 probability." Doctors who use frequencies explain test results more clearly.
+Mini-lesson: Outliers | Extreme values can distort averages. Check whether they're errors or real, and show data with and without them.
+Mini-lesson: Distribution shape | Data isn't always a bell curve. Incomes and city sizes are skewed with long tails; the average can mislead. A histogram shows the real picture.
+Mini-lesson: Standard deviation | A measure of spread. A small value means data is clustered near the average; a large one means it's spread out. Two classes can have the same average but very different consistency.
+Mini-lesson: Data from apps and trackers | Fitness trackers and apps give estimates with errors. Use them for trends, not exact numbers.
+Mini-lesson: Missing data | What's not measured can matter. If poorer people don't respond to a survey, results skew. Ask: who or what is missing?
+Mini-lesson: Official statistics | National statistics offices publish data using documented methods. They're generally more reliable than anonymous charts on social media; look for the source and the definitions.
+Mini-lesson: Definitions matter | "Unemployment" can exclude people who've given up looking. "Poverty" can be absolute or relative. Know what's being counted before comparing numbers.
+Mini-lesson: Spreadsheets in practice | Sorting, filtering and pivot tables answer many questions quickly. Always keep a raw copy, and check totals with simple sanity tests.
+Mini-lesson: Good chart design | Clear title that states the finding, labelled axes, minimal clutter, a consistent colour for a consistent meaning, and the source noted. Remove anything that doesn't help understanding.
+Mini-lesson: Colour and accessibility | About 1 in 12 men has some colour vision deficiency. Avoid relying on red versus green alone; use patterns, labels or colour-blind-safe palettes.
+Try this: Fact-check a headline number | Pick a statistic from the news. Find the original source, check the sample, time period and definition, and see whether the headline matches.
+Fill the gap: The middle value when numbers are sorted is the ___. | Median.
+Spot the error: "The average family has 2.4 children, so most families have 2 or 3." | The average can be a number no family has. Many families have 0, 1, 2 or 3.

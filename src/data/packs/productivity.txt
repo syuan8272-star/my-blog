@@ -1,4 +1,4 @@
-@topic productivity
+@topic work
 @sub Focus
 What is deep work? | Focused, distraction-free work on something hard. It is where your best output comes from.
 What is the Pomodoro technique? | Work for 25 minutes, take a 5-minute break, repeat. After four rounds take a longer break.

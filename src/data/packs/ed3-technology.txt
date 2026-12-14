@@ -1,0 +1,111 @@
+@topic tech
+@plain
+@sub Encryption
+Mini-lesson: Plain-English encryption | Encryption scrambles information with a secret value (a key) so only someone with the right key can unscramble it. Without the key, the data looks like random noise.
+Analogy: The padlock | Imagine a padlock you can snap shut without a key, but only you can open. In public-key encryption, you give out open padlocks (public keys). Anyone can lock a message with one, but only your private key opens it.
+Mini-lesson: Symmetric encryption | The same key locks and unlocks. It's fast and used for bulk data, but the key must be shared securely. AES is the standard, used to protect everything from Wi-Fi to hard disks.
+Mini-lesson: Asymmetric encryption | A key pair: a public key to encrypt or verify and a private key to decrypt or sign. It solves the key-sharing problem. RSA and elliptic-curve cryptography are common.
+Step by step: How HTTPS starts | 1) Your browser connects and asks the site to prove who it is. 2) The site sends a certificate. 3) The browser checks it with a trusted authority. 4) They agree on a shared secret key. 5) All further traffic is encrypted with it.
+Mini-lesson: Digital certificates | A certificate links a website's public key to its identity, vouched for by a certificate authority. The padlock in the browser means the connection is encrypted and the domain is verified, not that the site is honest.
+Mini-lesson: End-to-end encryption | Messages are encrypted on your device and only decrypted on the recipient's. The app's company can't read them. Signal and WhatsApp use it, though metadata (who talked to whom) may still be visible.
+Mini-lesson: Hashing | A one-way function turning any data into a fixed-length fingerprint. Change one character and the hash changes completely. Sites store password hashes, and hashes verify file integrity.
+Mini-lesson: Digital signatures | The sender uses their private key to sign a message or file. Anyone can verify with the public key that it came from them and hasn't been altered.
+Mini-lesson: Salting passwords | A random value added to each password before hashing so identical passwords produce different hashes. It defeats precomputed lookup tables.
+Mini-lesson: How strong is encryption? | A 256-bit key has about 10^77 possibilities. Brute-forcing it is impossible with current technology. Attacks usually target people, software bugs or weak passwords, not the maths.
+Mini-lesson: Quantum computers and encryption | A large enough quantum computer could break RSA and similar schemes. Researchers are developing post-quantum algorithms, and some systems already use them.
+Mini-lesson: Encryption at rest vs. in transit | In transit: protecting data while it moves (HTTPS). At rest: protecting stored data (disk encryption). You need both for full coverage.
+Mini-lesson: History: the Caesar cipher | Julius Caesar shifted each letter by three places: A became D. It's easily broken by frequency analysis, since common letters like E still stand out. Modern ciphers hide such patterns.
+Mini-lesson: Enigma | Germany's WWII cipher machine produced billions of settings. Polish and British codebreakers, including Alan Turing, broke it by exploiting operator habits and building machines to test possibilities, shortening the war.
+Mini-lesson: The encryption debate | Governments want access to criminals' messages; privacy advocates say any backdoor weakens security for everyone. Experts widely warn that a weakness made for good guys can be found by bad ones.
+Myth vs. Fact: "Encrypted means unhackable." | Myth. Encryption protects data in transit or storage, but attackers can steal keys, trick users or exploit the device itself.
+Spot the error: "The padlock icon means this website is safe." | It means the connection is encrypted. Phishing sites can have padlocks too. Check the domain itself.
+Fill the gap: In public-key encryption, you share the ___ key and protect the ___ key. | Public; private.
+@sub GPS and location
+Mini-lesson: How GPS works | 31 or so satellites orbit about 20,200 km up, each broadcasting its position and the exact time. Your phone measures how long each signal took to arrive, and from distances to at least four satellites, calculates where you are.
+Step by step: Trilateration | 1) One satellite distance puts you somewhere on a sphere. 2) Two intersect in a circle. 3) Three narrow it to two points. 4) A fourth satellite fixes your position and corrects your clock error.
+Mini-lesson: Atomic clocks | Each satellite carries atomic clocks accurate to billionths of a second. Because radio signals travel at light speed, a one-microsecond error would mean about 300 metres of position error.
+Mini-lesson: Relativity and GPS | Satellite clocks tick faster than ground clocks due to weaker gravity, but slower due to their speed. Net result: about 38 microseconds a day faster. Without correction, GPS would drift by around 10 km per day.
+Mini-lesson: GPS is receive-only | Your phone only listens to satellites; it doesn't send anything to them. Location sharing comes from apps and networks, not the GPS signal itself.
+Mini-lesson: Why GPS struggles indoors | Signals are weak, and walls and roofs block or reflect them. Phones then use Wi-Fi, cell towers and Bluetooth to estimate position, which is less precise.
+Mini-lesson: Assisted GPS | Phones download satellite orbit data over the internet so they get a fix in seconds instead of minutes. Without it, a cold start can take several minutes.
+Mini-lesson: Urban canyons | In cities, tall buildings reflect signals (multipath), causing position errors of tens of metres. Dual-frequency GPS chips in newer phones reduce this.
+Mini-lesson: GNSS: not just GPS | GPS is the US system. Others include GLONASS (Russia), Galileo (EU), BeiDou (China). Modern phones use several at once for better accuracy.
+Mini-lesson: How accurate is GPS? | Typical smartphone accuracy is about 5 metres outdoors. Specialist receivers using corrections can reach centimetres, which farming and surveying use.
+Mini-lesson: How maps know about traffic | Map apps aggregate anonymous speed data from many phones on the same road. Slow movement across many devices signals congestion.
+Mini-lesson: Dead reckoning | When signals drop, such as in tunnels, cars estimate position from speed, direction and previous location. Errors accumulate over time.
+Mini-lesson: Geofencing | A virtual boundary around a place that triggers an action when your device enters or leaves, like reminders when arriving home or alerts when a delivery nears.
+Mini-lesson: Who controls GPS? | The US Space Force operates it and offers the civilian signal free. Many industries, from banking to power grids, rely on GPS timing, so jamming and spoofing are significant security concerns.
+Mini-lesson: GPS jamming and spoofing | Jamming blocks signals; spoofing sends fake ones to mislead receivers. Both affect ships and aircraft in conflict zones. Backup navigation systems are essential.
+Mini-lesson: Location privacy | Apps with location access can record where you go. Choose "while using" permissions, check which apps have location access, and turn off precise location when it isn't needed.
+Myth vs. Fact: "GPS tracks me through my phone using satellites." | Myth. Satellites don't know where you are. Your device calculates its own position; tracking happens when apps report it to servers.
+Spot the error: "GPS needs an internet connection to work." | The satellite positioning itself doesn't. Maps and traffic data need data, but offline maps with GPS can still navigate.
+Fill the gap: A device needs signals from at least ___ satellites to get a 3D position fix and correct its clock. | Four.
+@sub Batteries and power
+Mini-lesson: How a battery works | Two electrodes in a chemical medium. At the negative one, a reaction frees electrons, which flow through your device to the positive electrode. Meanwhile, ions move inside the battery to balance charge.
+Mini-lesson: Lithium-ion batteries | Lithium ions move between a graphite anode and a metal-oxide cathode. Charging pushes ions to the anode; discharging lets them flow back, releasing energy. They're light and energy-dense, which suits phones and EVs.
+Mini-lesson: Why batteries degrade | Each charge cycle slightly damages electrode structures and builds layers that trap lithium. Heat, fast charging and sitting at 100% or 0% for long periods speed up aging.
+Rule of thumb: Keep charge between 20 and 80% | Staying away from extremes reduces stress on lithium-ion cells and can significantly extend their lifespan. Many phones and laptops now offer an 80% limit setting.
+Mini-lesson: Heat is the enemy | High temperatures speed up chemical degradation. Don't leave devices in hot cars or charge them under pillows. Cold temporarily reduces capacity but isn't permanently harmful.
+Mini-lesson: Fast charging | Pushes more current to charge quickly, producing more heat. Phones manage this by slowing near 80%. Occasional fast charging is fine; for overnight charging, slower is gentler.
+Mini-lesson: Battery capacity units | Milliamp-hours (mAh) measure charge; watt-hours (Wh) measure energy, which is more comparable across voltages. An airline limit is typically 100 Wh for carry-on power banks.
+Mini-lesson: Battery safety | Damaged or poorly made lithium-ion cells can overheat in thermal runaway, causing fires. Use certified chargers, avoid swelling batteries, and don't throw them in the bin; recycle them.
+Mini-lesson: Why phones don't use AA batteries | Rechargeable lithium-polymer cells can be shaped to fit slim devices and pack more energy per volume. AA cells are standard sizes with less energy per volume.
+Mini-lesson: Solid-state batteries | They replace the liquid electrolyte with a solid one, promising higher energy density and improved safety. Manufacturing challenges mean they're still emerging in cars.
+Mini-lesson: Electric car batteries | Packs combine thousands of cells with cooling and management software. Most are designed to last well over 150,000 km, with gradual capacity loss, and can be recycled or reused for grid storage.
+Mini-lesson: Regenerative braking | EV motors act as generators when slowing, turning motion back into electricity. It can recover roughly a fifth to a third of energy, depending on driving.
+Mini-lesson: Battery recycling | Batteries contain valuable metals such as lithium, cobalt and nickel. Recycling recovers them and reduces mining, but collection and processing systems are still scaling up.
+Mini-lesson: Grid storage | Large batteries store solar and wind power for when it's needed, smoothing the gap between supply and demand. Costs have fallen dramatically in a decade.
+Mini-lesson: Alkaline vs. rechargeable | Alkaline AAs are cheap and hold charge for years on a shelf; rechargeable NiMH cells cost more at first but can be reused hundreds of times, good for high-drain devices.
+Mini-lesson: Wireless charging | A charging pad creates a changing magnetic field that induces current in a coil in your phone. It's convenient but less efficient than a cable, with more heat.
+Mini-lesson: Power banks | Contain lithium cells and a circuit to step voltage. Capacity labels are often given at the cell voltage, so real usable capacity is typically about 60 to 70% of the advertised number.
+Myth vs. Fact: "Letting your phone die completely is good for the battery." | Myth. Deep discharges stress lithium-ion cells. That "memory effect" advice applied to old nickel batteries.
+Myth vs. Fact: "Leaving a phone on the charger overnight ruins it." | Mostly myth. Modern phones stop charging at 100%. Sitting at 100% for hours adds mild stress, so optimised charging features help.
+Spot the error: "More mAh always means longer battery life." | Efficiency, screen and software matter, as does voltage. Compare watt-hours and real-world tests.
+Fill the gap: A battery's capacity measured in energy terms is given in ___ hours. | Watt.
+@sub APIs and the web
+Analogy: API as a restaurant waiter | You (the app) tell the waiter (API) what you want from the menu. The waiter takes your order to the kitchen (server) and brings back the dish. You never go into the kitchen.
+Mini-lesson: What an API is | An Application Programming Interface is a defined way for one piece of software to ask another for data or actions. Weather apps get forecasts from a weather service's API instead of measuring the weather themselves.
+Step by step: What happens when an app calls an API | 1) The app sends an HTTP request to a URL. 2) The server checks who is asking (authentication). 3) It processes the request. 4) It sends back a response, often in JSON. 5) The app displays the result.
+Mini-lesson: HTTP methods | GET retrieves data, POST creates, PUT or PATCH updates, DELETE removes. Websites use them every time you load a page or submit a form.
+Mini-lesson: Status codes | 200 OK; 301 moved; 404 not found; 403 forbidden; 500 server error. The famous "404" simply means the server can't find what you asked for.
+Mini-lesson: JSON | A lightweight text format of key-value pairs: {"name": "Ana", "age": 31}. It's easy for humans to read and for programs to parse, and is the common language of web APIs.
+Mini-lesson: REST | A common API style where URLs represent things (resources): /users/42 refers to user 42. It uses standard HTTP methods, making APIs predictable.
+Mini-lesson: API keys | A secret string that identifies the app calling an API, like a membership card. Keep them out of public code, because anyone with the key can run up your usage or access your data.
+Mini-lesson: Rate limiting | Servers limit how many requests you can make per minute to prevent overload and abuse. Exceed it, and you get an error (often 429 Too Many Requests).
+Mini-lesson: OAuth: "Sign in with Google" | You approve an app to access specific data without handing it your password. The service issues the app a limited token. You can revoke access later in your account settings.
+Mini-lesson: Webhooks | Instead of an app repeatedly asking "anything new?", a webhook lets the server call you when something happens, like a payment succeeding. It's like getting a notification instead of checking the mailbox.
+Mini-lesson: Why APIs matter | They let companies build on each other: maps inside food apps, payments in online shops, login through other accounts. Modern software is largely assembled from many APIs.
+Mini-lesson: Public vs. private APIs | Public APIs are documented for outside developers; private ones serve a company's own apps. Either can be attacked if poorly secured, so authentication and limits matter.
+Mini-lesson: Latency | The delay between sending a request and receiving a response. Distance, server load and processing time all add to it. Content delivery networks reduce distance by caching copies near users.
+Mini-lesson: Caching | Storing a copy of frequently requested data so it can be served quickly without recomputing. It makes sites faster but can show outdated data if not refreshed correctly.
+Mini-lesson: DNS | The internet's phone book, turning names like example.com into numeric IP addresses. A slow or compromised DNS can slow or redirect your browsing.
+Mini-lesson: What is a URL | The address of a resource: protocol (https), domain (example.com), path (/page) and optional query (?id=5). Each part tells the browser where and how to fetch.
+Mini-lesson: Cookies and sessions | HTTP forgets you between requests. A cookie stores a session identifier so the server knows you're still logged in. Protect it, since stealing it can let someone act as you.
+Mini-lesson: CDN | A content delivery network keeps copies of site files on servers around the world. Visitors are served from a nearby one, so pages load faster and the origin server gets less traffic.
+Myth vs. Fact: "An API is a type of website." | Myth. It's an interface for software, not people. Some APIs return data over the same web protocols, but they have no pages meant for humans.
+Spot the error: "I'll paste my API key into my public GitHub repo, it's just a test." | Bots scan public repos within minutes for keys. Use environment variables and rotate any key that has leaked.
+Fill the gap: HTTP status code 404 means the resource was ___. | Not found.
+@sub How everyday devices work
+Mini-lesson: How a refrigerator works | A compressor squeezes refrigerant gas, heating it. It releases heat at the back coils, becomes liquid, then expands through a valve and evaporates inside, absorbing heat from your food. It moves heat out; it doesn't create cold.
+Mini-lesson: How a microwave oven heats | A magnetron emits 2.45 GHz waves, causing water molecules to rotate rapidly. Friction between molecules produces heat, so water-rich food heats best.
+Mini-lesson: How an induction hob works | A coil creates a rapidly changing magnetic field that induces currents in the pan, heating it directly. The hob stays cooler and is more efficient, but needs magnetic cookware.
+Mini-lesson: How LEDs work | Electrons recombining across a semiconductor junction release energy as light. LEDs convert far more electricity into light than incandescent bulbs, which lose about 90% as heat.
+Mini-lesson: How noise-cancelling works | Microphones sample ambient noise, and the speaker plays an inverted wave that cancels it. It works best on steady low sounds like engines and less on sudden noises.
+Mini-lesson: How a camera sensor captures images | Millions of light-sensitive cells measure brightness through red, green and blue filters. The processor combines them into colour. Phones use software to merge multiple frames for better results.
+Mini-lesson: How speech recognition works | Audio is converted into a spectrum of frequencies, and a neural network maps patterns to likely words, using context to resolve ambiguity. It's why accuracy dips with accents or noise.
+Mini-lesson: How a thermostat learns | Smart thermostats record when you adjust the temperature, and use sensors to predict when you're home. Over days they build a schedule that saves energy.
+Mini-lesson: How a smart lock works | An electronic motor moves the bolt when it receives a verified command from a code, app or key. Choose one with encrypted communication and strong authentication.
+Mini-lesson: How e-ink screens work | Tiny capsules contain charged black and white particles. An electric field moves them to form the image. It uses power only when the image changes, hence long battery life.
+Mini-lesson: How a printer works (inkjet) | Tiny nozzles spray microscopic droplets of ink onto paper in precise patterns. Heating or piezo elements push the drops. Clogged nozzles come from dried ink.
+Mini-lesson: How contactless payments work | A chip and antenna in your card or phone sends an encrypted, one-time code to the terminal over short-range radio (NFC). The code is useless if intercepted.
+Mini-lesson: How a TV remote works | Pressing a button makes an infrared LED flash a pattern of pulses that the TV decodes as a command. Your phone camera can see the infrared flashes.
+Mini-lesson: How elevators stay safe | Cables are multiple and each can hold the full load; a governor detects overspeed and triggers brakes that clamp on rails. Elevator accidents are extremely rare.
+Mini-lesson: How Wi-Fi routers share bandwidth | Many devices take turns sending data in tiny slots, and modern standards use multiple antennas and channels at once. More devices means each gets a smaller share.
+Mini-lesson: How a search engine ranks pages | It crawls pages, indexes their content, and ranks results using hundreds of signals: relevance, link quality, freshness and user experience. Results are computed from its index, not the live web.
+Mini-lesson: How video calls work | Your camera feed is compressed, split into packets and sent via servers, often directly between participants. Quality adapts to your connection by reducing resolution or frame rate.
+Mini-lesson: How spam filters work | They score messages on features such as sender reputation, wording and links, and learn from users marking spam. It's a classic machine learning problem.
+Mini-lesson: Why devices get slow | More background apps, a full storage drive, older hardware that can't handle newer software and degraded batteries limiting performance. Updates and clean-up help; a fresh install can too.
+Mini-lesson: Why restarting fixes things | A restart clears memory, resets stuck processes and reloads software from a clean state. It's a quick fix because many faults come from accumulated temporary errors.
+Myth vs. Fact: "Closing apps on your phone saves battery." | Mostly myth. Modern phones freeze background apps efficiently, and relaunching uses more power than leaving them. Only close misbehaving ones.
+Spot the error: "More megapixels always means a better camera." | Sensor size, lens quality and processing matter more. A 12 MP camera with a big sensor often beats a cheap 50 MP one.
+Fill the gap: Short-range wireless technology used in contactless payments is called ___. | NFC (near-field communication).

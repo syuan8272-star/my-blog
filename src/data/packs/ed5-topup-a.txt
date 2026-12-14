@@ -1,0 +1,38 @@
+@topic thinking
+@plain
+@sub More mental models
+Mini-lesson: Hanlon's razor | Don't assume malice when carelessness or confusion explains it. A rude reply is more often rushed than hostile. Assuming good intent keeps conflicts small.
+Mini-lesson: Occam's razor in practice | Between two explanations that fit the facts, test the simpler one first. If your internet is down, check the cable before suspecting sabotage.
+Mini-lesson: Law of the instrument | "If all you have is a hammer, everything looks like a nail." Familiar tools get applied to every problem. Deliberately ask what other tool might fit better.
+Mini-lesson: Survivorship bias as a model | We study winners and miss the failures that vanished. Before copying a successful founder's habits, ask how many people did the same and failed.
+Mini-lesson: Confirmation bias as a model | We look for evidence that supports what we already think. Counter it by asking, "What would convince me I'm wrong?" and then actually looking.
+Mini-lesson: Hindsight bias as a model | After an event, it feels like it was predictable. To learn fairly, judge decisions by what was known at the time, not by how things turned out.
+Mini-lesson: Sunk cost as a model | Past, unrecoverable spending shouldn't drive future choices. The only question: from here, is continuing the best use of my next hour or pound?
+Mini-lesson: Anchoring as a model | The first number or idea you hear skews what follows. Generate your own estimate before looking at others' to avoid being anchored.
+Mini-lesson: Availability heuristic | We judge likelihood by how easily examples come to mind. Dramatic events like plane crashes feel common; boring risks like heart disease feel rare. Use data, not memory.
+Mini-lesson: Inertia and activation energy | Starting is the costliest part of any change. Lower the activation energy: lay out gym clothes, open the document, make the first step tiny.
+Mini-lesson: Feedback loops in daily life | Reinforcing loops amplify (more followers bring more reach), while balancing loops stabilise (thirst makes you drink). Ask which loop you're in.
+Mini-lesson: Equilibrium | Systems settle at a balance between opposing forces. When a fixed bus fare rises, riders drop until the system settles at a new level. Look for what keeps things where they are.
+Mini-lesson: Tipping points | Small changes can push a system past a threshold into a new state, like a glass sliding off a table's edge. Social trends and ecosystems both have them.
+Mini-lesson: Redundancy | Backup systems cost something, but save you when a part fails. Airplanes have multiple engines and hospitals have backup generators. Where would a single failure hurt you most?
+Mini-lesson: Antifragility | Nassim Taleb's term for things that gain from shocks, like muscles that grow stronger under stress. Build habits and systems that improve under pressure rather than merely resist it.
+Mini-lesson: Barbell strategy | Combine very safe choices with a few small, high-upside bets, and avoid the muddy middle. Keep your savings secure and put a small share into risky experiments.
+Mini-lesson: Black swans | Rare, high-impact events that nobody predicted, like the 2008 crash. You can't forecast them, so prepare with buffers and avoid risks that could ruin you.
+Mini-lesson: Signal vs. noise | In any data, some variation is meaningful and some is random. Weekly ups and downs in sales may be noise; a steady three-month trend is more likely signal.
+Mini-lesson: Law of large numbers | Averages become stable as samples grow. A casino loses some hands but wins over millions. Small samples swing wildly, so don't over-read them.
+Mini-lesson: Regression to the mean as a model | Extreme performance tends to be followed by more average results. A record sales month will probably be followed by a lower one without any change in effort.
+Mini-lesson: Margin of safety in life | Plan for things to go slightly wrong: leave early, save extra and keep spare time. It turns emergencies into inconveniences.
+Mini-lesson: Occam vs. complexity | Simple models are easier to test and use but can miss reality. Aim for the simplest model that does the job, then add detail only when it's needed.
+Mini-lesson: Thought experiments | Reasoning through an imagined scenario to test ideas, as Einstein did by imagining riding a beam of light. They help when real experiments are impossible.
+Mini-lesson: Red teaming | Assign a person or team to attack your plan and find its weaknesses. It exposes blind spots that friendly reviewers miss.
+Mini-lesson: Checklists | Atul Gawande showed that simple checklists cut surgical complications dramatically by catching routine slips. Use them wherever mistakes are costly and steps repeat.
+Mini-lesson: Decision journals | Record decisions, reasoning and expectations, then review outcomes later. It reveals your patterns and corrects hindsight bias.
+Mini-lesson: Satisficing | Pick the first option that meets your criteria, rather than hunting for the perfect one. It saves time and often leaves you happier with the result.
+Mini-lesson: Principle of least effort | People take the easiest path. If you want a behaviour, make it the easy one; if you want to prevent one, add friction.
+Mini-lesson: Zero-sum vs. positive-sum | In zero-sum games, one side's gain is another's loss. In positive-sum ones, such as trade or collaboration, both gain. Many situations that look zero-sum aren't.
+Mini-lesson: Pareto improvements | A change that helps at least one person and harms none. Look for these first, since they meet little resistance.
+Mini-lesson: Opportunity cost of attention | Attention is limited. Every notification, show or worry takes it from something else. Ask where your attention is going, not only your money.
+Quick check: What's the main use of a pre-mortem? | To surface risks early by imagining the project has failed and explaining why.
+Quick check: What does Pareto's 80/20 suggest you do? | Find the vital few causes that drive most results and focus there.
+Fill the gap: Asking "and then what?" repeatedly is ___-order thinking. | Second (or higher)-order.
+Spot the error: "We've spent so much already, we can't stop now." | Sunk cost fallacy. Decide based on future costs and benefits only.

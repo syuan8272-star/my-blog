@@ -1,0 +1,76 @@
+@topic money
+@plain
+@sub Saving and budgeting
+Mini-lesson: Pay yourself first | Move savings out of your account the day you're paid, before spending. What's left is your spending money. Automating it removes willpower from the equation.
+Rule of thumb: The 50/30/20 budget | Roughly 50% of take-home pay to needs (rent, food, bills), 30% to wants, 20% to saving and debt repayment. It's a starting point; adjust to your income and costs.
+Step by step: Building a budget | 1) Track spending for a month. 2) Group it into needs, wants and savings. 3) Set limits for each. 4) Review monthly. A budget is a plan for your money, not a punishment.
+Mini-lesson: Emergency fund | Savings equal to three to six months of essential expenses, kept in an easily accessible account. It prevents a car repair or job loss from pushing you into high-interest debt.
+Mini-lesson: The latte factor and big wins | Small daily purchases add up, but the biggest savings come from big costs: housing, transport and food. Optimise those first.
+Mini-lesson: Opportunity cost | The cost of something is what you give up to get it. Spending £50 on a gadget means not spending it on anything else, or growing it through saving.
+Mini-lesson: Needs vs. wants | Needs are essentials such as housing and food; wants are nice extras. The line blurs: a phone may be a need, but the newest model is a want. Ask before buying: will I still value this in a month?
+Rule of thumb: The 24-hour rule | For non-essential purchases, wait a day before buying. Impulse often fades, and you'll avoid many regrets.
+Mini-lesson: Sinking funds | Save a little each month for known irregular costs like holidays, car insurance or gifts. It turns surprise bills into planned spending.
+Mini-lesson: Lifestyle creep | As income rises, spending tends to rise with it, leaving savings flat. Raise your savings rate whenever your income increases, so you enjoy some of the raise while building wealth.
+Myth vs. Fact: "Budgeting means never having fun." | Myth. A good budget includes spending on what you value. Cutting what you don't care about lets you spend freely on what you do.
+Spot the error: "I'll save whatever's left at month end." | There is rarely anything left. Savings should be set aside first and spending adapted to the rest.
+Fill the gap: Income minus expenses equals your ___. | Savings (or deficit). Increase the gap by raising income, cutting expenses, or both.
+@sub Investing and growth
+Mini-lesson: Compound interest | Interest earns interest. £1,000 growing at 7% a year becomes about £7,600 after 30 years without adding a penny. Starting early matters more than starting big.
+Rule of thumb: The Rule of 72 | Divide 72 by the annual return to estimate years to double your money. At 6%, it's about 12 years; at 9%, 8 years. It also works for debt growing against you.
+Mini-lesson: Inflation | Prices rise over time, so money loses purchasing power. At 3% inflation, prices double in about 24 years. Cash under the mattress loses value; savings and investments aim to outpace inflation.
+Mini-lesson: Stocks vs. bonds | A stock is a small ownership share in a company: higher potential return and more risk. A bond is a loan to a government or company paying fixed interest: usually lower returns and lower risk.
+Mini-lesson: Diversification | Spreading money across many investments so one failure doesn't wreck you. As the saying goes: don't put all your eggs in one basket.
+Mini-lesson: Index funds | A fund that holds a whole market's stocks, such as the S&P 500, at very low cost. Most professional fund managers fail to beat the index over long periods after fees, so many investors use index funds.
+Mini-lesson: Fees matter | A 1% annual fee seems small, but over 30 years it can eat roughly a quarter of your final pot. Compare costs before choosing funds.
+Mini-lesson: Risk and return | Higher expected returns come with greater risk of loss. Match investments to your timeline: money needed within a few years shouldn't be in volatile assets.
+Mini-lesson: Dollar-cost averaging | Investing a fixed sum regularly, regardless of price, means buying more when prices are low and less when high. It reduces the stress of trying to time the market.
+Mini-lesson: Market timing | Even professionals fail to predict short-term moves. Missing just a handful of the best days in the market over decades reduces returns dramatically, so staying invested usually beats jumping in and out.
+Mini-lesson: Employer pension matching | If your employer matches pension contributions, that's an instant return, effectively free money. Contribute at least enough to get the full match.
+Mini-lesson: Tax-advantaged accounts | Accounts such as ISAs in the UK or 401(k)s and IRAs in the US shelter investment growth from some or all tax. Using them can add a lot to long-term returns.
+Mini-lesson: Bubbles | Prices rise far above underlying value because people buy expecting prices to keep rising, as with tulips in 1630s Holland or dot-com stocks around 2000. When confidence breaks, they crash.
+Myth vs. Fact: "Investing is gambling." | Myth. Gambling has negative expected returns by design. Investing in productive assets such as businesses has historically had positive long-run returns, though with volatility and no guarantee.
+Myth vs. Fact: "You need lots of money to start investing." | Myth. Many platforms let you start with small amounts, and regular small contributions grow with time.
+Spot the error: "This investment guarantees 20% a year with no risk." | Guaranteed high returns with no risk don't exist. That's a classic sign of fraud, like Ponzi schemes.
+Fill the gap: Spreading your investments across assets is called ___. | Diversification.
+@sub Debt and credit
+Mini-lesson: How credit cards charge interest | If you don't pay the full balance, interest accrues on what you owe, often at 20% or more a year. Paying in full each month avoids interest entirely.
+Mini-lesson: Minimum payments trap | Paying only the minimum can take decades to clear a balance and cost many times the original purchase. Pay as much above the minimum as you can.
+Mini-lesson: Credit scores | A number that estimates how reliably you repay. Paying on time, keeping balances low relative to limits and having a long history all improve it. It affects loan rates and even renting.
+Step by step: Paying off debt: avalanche method | 1) Pay minimums on all debts. 2) Put extra money toward the highest-interest debt. 3) When it's cleared, roll that payment to the next highest. It saves the most interest.
+Mini-lesson: Snowball method | Pay off the smallest balance first, then roll payments upward. It costs a bit more in interest than the avalanche, but quick wins boost motivation, which helps many people stick to it.
+Mini-lesson: Good debt vs. bad debt | Debt that builds lasting value at reasonable interest, like education or a modest mortgage, can make sense. High-interest debt for things that lose value, like store cards, usually doesn't.
+Mini-lesson: APR | The annual percentage rate shows the yearly cost of borrowing including fees. Compare APRs between loans, not just monthly payments, which can hide a long, costly term.
+Mini-lesson: Mortgages | A long loan used to buy property. The monthly payment covers interest plus principal; early on, most goes to interest. Fixed-rate mortgages keep payments steady, variable ones can change with interest rates.
+Mini-lesson: Payday loans | Short loans with extremely high effective interest rates, often hundreds of percent a year. They can trap borrowers in cycles of debt. Cheaper alternatives include credit unions and payment plans.
+Mini-lesson: Buy now, pay later | It splits purchases into instalments, often interest-free if paid on time. Easy to overspend, though; several plans together can strain a budget, and missed payments bring fees.
+Key idea: Net worth | Assets (what you own) minus liabilities (what you owe). It's a better measure of financial health than income, since a high earner can still have negative net worth.
+Spot the error: "I got approved for a big loan, so I can afford it." | A lender's approval reflects its risk, not your wellbeing. Judge by whether the repayments fit comfortably in your budget.
+@sub How the economy works
+Mini-lesson: Supply and demand | When demand rises faster than supply, prices go up; when supply exceeds demand, they fall. It explains why concert tickets get expensive and why fresh fruit is cheaper in season.
+Mini-lesson: What is inflation caused by | Too much money chasing too few goods (demand), rising production costs (supply shocks), and expectations. Central banks fight it by raising interest rates to cool spending.
+Mini-lesson: Interest rates | Set by central banks to steer the economy. Higher rates make borrowing costlier and slow spending, lowering inflation; lower rates encourage borrowing and growth.
+Mini-lesson: GDP | Gross domestic product is the total value of goods and services a country produces. A rough measure of economic size, but it doesn't measure wellbeing, inequality or unpaid work.
+Mini-lesson: Recession | Typically a significant fall in economic activity lasting months, usually seen as two quarters of falling GDP. Unemployment rises and spending falls. Recessions end, though some are deeper than others.
+Mini-lesson: Comparative advantage | Trade benefits both sides even if one is better at everything, as each focuses on what it's relatively best at. A lawyer who types faster than her assistant still gains by hiring them.
+Mini-lesson: Taxes | Governments collect them to fund services such as roads, schools and healthcare. Progressive taxes take a higher percentage from higher incomes. Marginal rates apply only to the slice of income above each threshold.
+Mini-lesson: How banks work | Banks take deposits and lend most of it out, earning interest from the difference. They keep reserves for withdrawals. Deposit insurance protects savers if a bank fails.
+Mini-lesson: Money as a shared belief | Modern currencies are fiat: valuable because governments back them and people accept them. Value rests on trust and stable institutions.
+Mini-lesson: Exchange rates | The price of one currency in another. They move with interest rates, trade, and confidence. A weaker home currency makes imports pricier and exports cheaper.
+Mini-lesson: Monopolies and competition | When a single seller dominates, it can raise prices and reduce quality. Competition rules aim to keep markets open so consumers benefit.
+Mini-lesson: Externalities | Costs or benefits that fall on others, like pollution from a factory. Taxes, regulation or markets for carbon try to make polluters pay for the harm.
+Mini-lesson: Sunk costs in business | Money already spent that can't be recovered shouldn't drive future decisions. A company continuing a failing project because of past spending is making the same mistake as a person finishing a bad meal.
+Myth vs. Fact: "The government can just print money to solve everything." | Myth. Creating lots of money without more goods and services to match can cause inflation, as in Zimbabwe and Weimar Germany.
+Key idea: Scarcity | Resources are limited while wants are not, so choices involve trade-offs. Economics is the study of how we make those choices.
+@sub Everyday money smarts
+Mini-lesson: Reading a payslip | It shows gross pay (before deductions), tax, social insurance or pension, and net pay (take-home). Check your tax code and deductions annually in case of errors.
+Mini-lesson: Insurance | You pay a small premium to protect against a large loss, spreading risk across many people. Insure against what you couldn't afford to lose, like health, home or liability, not small items.
+Mini-lesson: Unit pricing | Compare the price per 100 g or per litre, not the sticker price. Bigger packs aren't always cheaper per unit.
+Mini-lesson: Subscriptions | Small monthly fees add up and are easy to forget. Review them every few months and cancel those you don't use. A yearly "subscription audit" often saves hundreds.
+Mini-lesson: Negotiating | Research the market value, ask politely, state your reasons and be ready to walk away. People often get discounts on bills, rent or salary simply by asking.
+Mini-lesson: Scams to watch for | Fake investment schemes, romance scams, "safe account" calls from your bank, and advance-fee fraud. Banks never ask you to move money to a "safe account". Hang up and call the number on your card.
+Mini-lesson: Salary vs. total compensation | Pay is only part of the package: pensions, holiday, health cover, bonuses and flexibility all have value. Compare offers using the whole picture.
+Mini-lesson: Time value of money | £100 today is worth more than £100 in a year because it can earn interest and inflation erodes later money. It's why saving early matters and why debt costs.
+Mini-lesson: Renting vs. buying | Buying builds equity but has hidden costs: maintenance, taxes, fees and less flexibility. Renting offers flexibility. Neither is always better; it depends on prices, rates and how long you'll stay.
+Key idea: Financial independence | Having enough savings or passive income to cover your living costs without needing to work. A common rule of thumb is saving about 25 times your annual spending.
+Rule of thumb: The 4% rule | Studies of historical returns suggest withdrawing about 4% of a portfolio in the first year of retirement, then adjusting for inflation, has typically lasted 30 years. It's a guide, not a guarantee.
+Fill the gap: A written plan of how much you'll earn, spend and save is a ___. | Budget.

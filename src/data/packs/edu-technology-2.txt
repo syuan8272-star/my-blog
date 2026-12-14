@@ -1,0 +1,103 @@
+@topic tech
+@plain
+@sub How computers work
+Mini-lesson: Logic gates | AND outputs 1 only if both inputs are 1; OR if either is; NOT flips the input. Wiring these together builds adders, memory and eventually a whole processor, all from simple on/off decisions.
+Mini-lesson: How a CPU runs a program | It repeats a cycle billions of times a second: fetch an instruction from memory, decode it, execute it. A 3 GHz processor completes about 3 billion cycles per second.
+Mini-lesson: Multiple cores | Each core is a separate processing unit. Several cores let a computer do different tasks in parallel, but a single program only speeds up if it's written to split its work.
+Mini-lesson: What the GPU does | Graphics cards have thousands of small cores that do simple maths on many pixels at once. That parallelism also suits machine learning, which is why GPUs power AI training.
+Mini-lesson: SSD vs. hard drive | A hard drive stores data on spinning magnetic platters read by a moving head; an SSD uses flash memory chips with no moving parts. SSDs are far faster and more shock-resistant.
+Mini-lesson: Why RAM is wiped when you power off | RAM stores bits as tiny electrical charges that leak away quickly and need refreshing, so it's "volatile." Storage keeps data without power, which is why you save files to disk.
+Mini-lesson: What is a file system | The system that organises where data sits on a disk: names, folders and locations. Deleting a file usually just removes the index entry, which is why deleted data can sometimes be recovered until overwritten.
+Mini-lesson: Text as numbers | Each character gets a number. ASCII covers English letters; Unicode covers over 140,000 characters across languages and emoji. UTF-8 is the common way of storing them.
+Mini-lesson: How images are stored | A digital image is a grid of pixels, each with red, green and blue values from 0 to 255. A 12-megapixel photo has 12 million pixels, and compression shrinks the file.
+Mini-lesson: How screens work | Each pixel is made of red, green and blue subpixels. LCDs use a backlight filtered through liquid crystals; OLEDs make their own light per pixel, giving true black by switching pixels off.
+Mini-lesson: Wi-Fi | Your router turns data into radio waves, usually at 2.4 or 5 GHz. 2.4 GHz travels farther through walls; 5 GHz is faster but shorter range. Interference from neighbours slows it.
+Mini-lesson: Bluetooth | A short-range radio standard for connecting nearby devices using little power. Devices "pair" by exchanging keys so only trusted ones connect.
+Mini-lesson: How GPS works | Satellites broadcast their position and the exact time. Your phone measures the delay from at least four satellites and calculates where it must be. Relativity corrections are needed for accuracy.
+Mini-lesson: Cellular networks | Phones talk to nearby towers (cells); as you move, the network hands your connection to the next tower. 5G uses higher frequencies for more speed but with a shorter range, so needs more small cells.
+Mini-lesson: How a touchscreen works | Capacitive screens detect the slight change in electric field when a conductive finger touches the glass. That's why they don't respond to regular gloves.
+Mini-lesson: Moore's law | In 1965 Gordon Moore noted that the number of transistors on a chip doubled about every two years. It held for decades but is slowing as transistors approach atomic scale.
+Mini-lesson: What is firmware | Software stored on a hardware device that tells it how to operate, like the code in your router, camera or TV. Updating it can fix bugs and security issues.
+Step by step: What happens when you turn on a computer | 1) Power flows and firmware (BIOS/UEFI) starts. 2) It checks the hardware. 3) It loads the operating system from storage into RAM. 4) The OS starts services and shows the login screen.
+Mini-lesson: Virtual memory | When RAM fills up, the OS temporarily moves less-used data to disk. It prevents crashes but is much slower, which is why a computer drags when short on RAM.
+Mini-lesson: What are drivers | Small programs that let the OS talk to a particular piece of hardware, like a printer or graphics card. A missing or outdated driver can cause a device to misbehave.
+Mini-lesson: Quantum computers | They use qubits that can be in a mix of 0 and 1, and exploit interference to solve some problems, such as factoring large numbers, far faster than ordinary computers. They won't replace laptops, but could break some current encryption.
+Fill the gap: A kilobyte is about a thousand bytes, a megabyte a million, and a gigabyte a ___. | Billion. A gigabyte holds roughly 250 songs or a few hundred photos.
+@sub Programming
+Mini-lesson: Data types | Programs treat values differently: integers (42), floats (3.14), strings ("hello"), booleans (true/false). Adding "2" + "3" as text gives "23", not 5, which is a classic beginner bug.
+Mini-lesson: Arrays and lists | Ordered collections of items accessed by position. Most languages count from zero, so the first item is at index 0.
+Mini-lesson: Hash tables (dictionaries) | They store key-value pairs and look up a key almost instantly by turning it into a number. It's like a phone book where you jump straight to the name instead of reading every page.
+Mini-lesson: Recursion | A function that calls itself on a smaller problem until reaching a base case. Factorial: n! = n × (n-1)!, stopping at 1. Without a base case, it runs forever.
+Mini-lesson: Object-oriented programming | Organises code into objects that bundle data with the functions that act on it. A Car object holds speed and has an accelerate() function. It helps model real-world things and reuse code.
+Mini-lesson: Functional programming | Builds programs from pure functions that return the same output for the same input and have no side effects. It makes code easier to test and reason about, and suits parallel work.
+Mini-lesson: What is an API | An Application Programming Interface is a defined way for programs to talk to each other. Like a restaurant menu: you order what's listed and the kitchen handles the details.
+Mini-lesson: Frontend vs. backend | The frontend is what users see and interact with in the browser (HTML, CSS, JavaScript). The backend is the server side that stores data and handles logic and security.
+Mini-lesson: HTML, CSS and JavaScript | HTML is the structure of a page, CSS controls its style, and JavaScript adds behaviour. Like a house: frame, paint and electricity.
+Mini-lesson: SQL and databases | A relational database stores data in tables of rows and columns. SQL queries ask questions like "SELECT name FROM users WHERE age > 18". Indexes make lookups fast.
+Mini-lesson: What is a bug | Famously, a moth was found in a relay of Harvard's Mark II computer in 1947, but the term "bug" for faults is older. Most bugs come from wrong assumptions, edge cases and typos.
+Mini-lesson: Unit tests | Small automated checks that confirm a function does what it should. They catch regressions when you change code later and document expected behaviour.
+Mini-lesson: Stack and queue | A stack is last-in, first-out, like a pile of plates (undo history). A queue is first-in, first-out, like a line at a shop (print jobs).
+Mini-lesson: Sorting | Sorting arranges items in order. Simple methods like bubble sort take O(n²) steps; efficient ones like merge sort and quicksort take about O(n log n). For a million items, that's the difference between hours and seconds.
+Mini-lesson: Version control branches | Branches let several people work on features independently, then merge them. A pull request lets teammates review changes before they join the main code.
+Mini-lesson: Technical debt | Quick-and-dirty code that saves time now but makes future changes harder, like borrowing at interest. A bit is fine if you pay it back before it piles up.
+Mini-lesson: Abstraction | Hiding complexity behind a simple interface. You can drive a car without knowing how the engine works, and call a function without knowing how it's written.
+Mini-lesson: Race conditions | Bugs that occur when two processes touch the same data at the same time and the result depends on timing. Locks and careful design prevent them. They are notoriously hard to reproduce.
+Mini-lesson: Git commits | A commit is a snapshot of your project with a message explaining why. Clear, small commits make it easy to find when a bug appeared and to undo mistakes.
+Key idea: Comments explain why | Good code shows what it does; comments should say why: the reasoning, a workaround, or a limit. Comments that repeat the code just add noise.
+Key idea: Naming matters | Clear names (invoiceTotal, not x) make code readable. Code is read many more times than it's written, so clarity is a gift to your future self.
+Spot the error: "My program works, so it must be correct." | Working on your test inputs isn't correctness. Test the edge cases: empty input, zero, huge values, bad data.
+Myth vs. Fact: "You must learn many languages to be a programmer." | Myth. Concepts transfer. Learn one language well, and others come easier, because variables, loops and functions work much the same.
+@sub Staying safe online
+Mini-lesson: Social engineering | Attacks that trick people rather than break technology: fake IT calls, urgent bosses, "prize" messages. Pausing to verify through a separate channel defeats most of them.
+Mini-lesson: Ransomware | Malware that encrypts your files and demands payment. Defence: regular offline backups, updates, and care with attachments. Having a backup makes the ransom irrelevant.
+Mini-lesson: The 3-2-1 backup rule | Keep 3 copies of your data, on 2 different types of storage, with 1 copy offsite. It protects against theft, fire and drive failure.
+Mini-lesson: Passkeys | A newer login method using cryptographic keys stored on your device, unlocked by fingerprint or face. They can't be phished because there's no password to type into a fake site.
+Mini-lesson: VPNs | A VPN encrypts traffic between you and the VPN server and hides your IP address from sites. It protects on public Wi-Fi, but the VPN provider can see your traffic, so trust matters. It doesn't make you anonymous.
+Mini-lesson: Public Wi-Fi risks | Open networks let attackers on the same network try to snoop or set up fake hotspots. HTTPS protects most traffic, but avoid sensitive logins and use a VPN or your mobile data.
+Mini-lesson: Cookies and tracking | Websites store small files to remember you, including for logins. Third-party cookies let advertisers follow you across sites. Browser privacy settings and blockers limit this.
+Mini-lesson: Data breaches | When a company's database is stolen, your email and password may leak. Use unique passwords per site so one breach doesn't open others, and check your email at haveibeenpwned.com.
+Mini-lesson: How hashing protects passwords | Responsible sites store a hash, a one-way scrambled fingerprint of your password, not the password itself. Even they can't read it, but weak passwords can still be guessed by trying many candidates.
+Mini-lesson: Deepfakes | AI-generated fake video or audio of real people. Verify surprising clips with trusted sources, look for odd blinking or edges, and agree a code word with family to prevent voice-clone scams.
+Mini-lesson: Spotting a scam | Common signs: pressure to act now, payment by gift cards or crypto, requests for secrecy, too-good-to-be-true offers. Real organisations don't demand these.
+Mini-lesson: Privacy settings | Review app permissions: does a torch app need your contacts? Disable location for apps that don't need it, and check social media audience settings.
+Step by step: What to do after a hacked account | 1) Change the password from a clean device. 2) Enable 2FA. 3) Log out other sessions. 4) Check recovery email and forwarding rules. 5) Change passwords elsewhere if reused.
+Myth vs. Fact: "Macs and phones can't get viruses." | Myth. They're targeted less than Windows, but malware exists on every platform. Keep updated and install apps only from trusted stores.
+Key idea: Least privilege | Give people and programs only the access they need. It limits damage if an account is compromised, a principle used from company systems to phone app permissions.
+Key idea: Defence in depth | Layer protections (strong passwords, 2FA, updates, backups) so a failure in one doesn't lead to disaster. No single measure is enough.
+@sub AI and data
+Mini-lesson: Neural networks | Layers of simple connected units that each adjust their weights during training. By repeatedly comparing outputs with the right answers and adjusting, they learn to recognise patterns like faces or speech.
+Mini-lesson: Training vs. inference | Training is the long, costly process of learning from data; inference is using the trained model to make predictions. Training a large model takes huge computing power; running it is much cheaper.
+Mini-lesson: Overfitting | When a model memorises its training data, including noise, and fails on new data. It's like studying only past exam answers. Testing on held-out data reveals it.
+Mini-lesson: Supervised vs. unsupervised learning | Supervised learning uses labelled examples (photos tagged "cat" or "dog"). Unsupervised learning finds structure in unlabelled data, like grouping customers by behaviour.
+Mini-lesson: Reinforcement learning | An agent learns by trial and error, receiving rewards for good outcomes. It's how AI learned to beat champions at Go, and trains robots and game-playing agents.
+Mini-lesson: Bias in AI | If training data underrepresents a group, the model may perform worse for them. Facial-recognition systems have shown higher error rates for darker-skinned women. Diverse data and audits reduce the risk.
+Mini-lesson: Hallucinations | Language models sometimes generate plausible but false statements, including fake citations. They're predicting likely text, not checking facts, so verify claims that matter.
+Mini-lesson: Prompting well | Be specific about the goal, context, format and audience. Give examples of what you want. Clear instructions usually beat clever tricks.
+Mini-lesson: What is big data | Datasets so large and varied that they need special tools. Patterns in them power recommendations, fraud detection and medical research, but raise privacy questions.
+Mini-lesson: Recommendation algorithms | Platforms predict what you'll like from your behaviour and people like you, to maximise engagement. This can create "filter bubbles" where you mostly see content you already agree with.
+Mini-lesson: Correlation in big data | Given enough data, you'll find spurious patterns, such as divorce rates matching margarine consumption. Without a mechanism or replication, a pattern may be a coincidence.
+Mini-lesson: Automation and jobs | Technology tends to automate tasks rather than whole jobs, changing what work looks like. Past waves created new roles while displacing others; adapting skills and policy support matter.
+Mini-lesson: Blockchain | A shared ledger where records are chained together with cryptographic hashes, so changing old entries is detectable. Bitcoin uses it for payments, but many uses beyond that are unproven.
+Mini-lesson: Open data | Data freely available to use, such as government statistics and maps. It lets citizens and researchers check claims and build services.
+Key idea: Data literacy | Ask where the data came from, how it was collected, what's missing and whether the chart is fair. A confident graph is not the same as a correct conclusion.
+Key idea: Explainability | Some models, like deep networks, are hard to interpret. In high-stakes uses like medicine or loans, people need to know why a decision was made.
+Spot the error: "The AI said it, so it must be right." | AI can be wrong, biased or outdated. Treat it as a capable assistant: check sources for important claims.
+@sub How everyday tech works
+Mini-lesson: How a smartphone knows its orientation | Tiny sensors (accelerometer and gyroscope) measure movement and rotation, so the screen turns and games respond to tilt. They are MEMS: microscopic mechanical structures on a chip.
+Mini-lesson: Fingerprint and face unlock | A sensor maps unique patterns of ridges or facial geometry into a mathematical template. Your phone compares new scans with the stored template, which stays on the device.
+Mini-lesson: How QR codes work | A grid of squares encodes data, with three corner squares so cameras can find orientation, and built-in error correction so a damaged code still scans. Be wary scanning unknown codes since they can link to bad sites.
+Mini-lesson: Search engines | They crawl the web, index pages by content, then rank results for a query using signals like relevance, links from other sites and freshness. Results are computed from the index, not live from the entire internet.
+Mini-lesson: Streaming video | Videos are compressed and sent in small chunks. Your player picks quality based on your connection speed, which is why it sometimes goes blurry before sharpening.
+Mini-lesson: Electric cars | They use batteries and electric motors, with far fewer moving parts than petrol engines. Regenerative braking turns motion back into stored electricity, and lifetime emissions are generally lower even accounting for manufacturing.
+Mini-lesson: Solar panels | Photovoltaic cells in silicon release electrons when sunlight hits them, producing direct current. An inverter converts it to alternating current for your home.
+Mini-lesson: Lithium-ion batteries | Lithium ions shuttle between two electrodes through a liquid, storing energy when charged and releasing it when used. Heat, deep discharge and age degrade them; keeping charge between roughly 20 and 80% helps lifespan.
+Mini-lesson: 3D printing | Builds objects layer by layer from a digital model, usually melting plastic filament. It enables quick prototypes and custom parts, and is used for prosthetics and even buildings.
+Mini-lesson: How noise-cancelling headphones work | Microphones pick up outside sound and the headphones produce an inverted sound wave that cancels it. It works best against steady sounds such as engine hum.
+Mini-lesson: How a microwave oven's door stays safe | The door has a metal mesh whose holes are much smaller than microwaves' wavelength, so microwaves can't escape, while visible light can pass through so you can see your food.
+Mini-lesson: Smart speakers | They listen locally for a wake word, then send the following audio to servers to be understood. Check privacy settings and delete recordings if you want.
+Mini-lesson: Autonomous vehicles | They combine cameras, radar and lidar with software that detects objects and predicts motion. Difficulties include rare situations and bad weather, so most systems still need human oversight.
+Mini-lesson: How barcodes work | Bars of different widths encode a number. A scanner reads the pattern of reflected light and looks the number up in a database to find the product and price.
+Mini-lesson: Cloud computing | Renting computing power and storage from providers on demand. Companies can scale up for busy periods instead of buying servers, and pay for what they use.
+Mini-lesson: Internet of Things | Everyday devices with sensors and connectivity, such as thermostats and watches. Convenient, but each is another point to secure, so change default passwords and update them.
+Mini-lesson: Digital vs. analog | Analog signals vary continuously (vinyl grooves); digital signals use discrete numbers. Digital copies can be exact and are easy to store and correct for errors.
+Fill the gap: Data speeds are measured in bits per second, while file sizes are in ___. | Bytes. A 100 Mbps connection moves about 12.5 megabytes per second, since 1 byte = 8 bits.

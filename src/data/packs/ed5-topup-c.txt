@@ -1,0 +1,37 @@
+@topic thinking
+@plain
+@sub More data literacy
+Mini-lesson: Bar chart vs. histogram | Bar charts compare separate categories with gaps between bars; histograms show how numeric data is distributed, with touching bars. Mixing them up leads to misreading.
+Mini-lesson: Stacked charts | Stacked bars show totals clearly but make it hard to compare the middle segments, since they don't share a baseline. Use grouped bars for comparing parts.
+Mini-lesson: Heatmaps | Colour shows magnitude across a grid, great for patterns like busy hours in a week. Check the colour legend, since the scale can exaggerate small differences.
+Mini-lesson: Maps and population | Choropleth maps shade areas by value, but big, sparsely populated regions dominate visually. A map of election results can look very different from one adjusted for population.
+Mini-lesson: Truncated time series | Starting a line chart just before a peak or dip changes the story. Look for a long enough time window and mark events such as recessions.
+Mini-lesson: Smoothing and moving averages | They reduce noise but lag behind and can hide spikes. Check whether the chart shows raw data, a 7-day average or something else.
+Mini-lesson: Indexed charts | Setting a starting value to 100 lets you compare growth rates for things of different sizes. Be aware that the starting point you choose affects the picture.
+Mini-lesson: Dot plots and small multiples | Small, repeated charts with the same axes make comparison easier than one crowded chart. Edward Tufte championed them for clarity.
+Mini-lesson: Data-ink ratio | Tufte's idea: ink should show data, not decoration. Remove gridlines, 3D effects and backgrounds that add clutter without information.
+Mini-lesson: Percent change asymmetry | A 50% fall followed by a 50% rise doesn't return you to the start: £100 → £50 → £75. You need a 100% gain to recover a 50% loss.
+Mini-lesson: Percent vs. percentage points | Interest rising from 4% to 5% is one percentage point or a 25% increase. Be precise, as media often blur them.
+Mini-lesson: Rates vs. counts | "20 crimes" in a village and "200" in a city tell little until adjusted by population. Use rates per 1,000 or 100,000.
+Mini-lesson: Mean vs. median house price | A few luxury homes can lift the mean far above what a typical buyer pays. The median is often a better guide.
+Mini-lesson: Quartiles and box plots | A box plot shows the middle 50% of values in a box, with a line at the median and whiskers for the range. It reveals spread and outliers compactly.
+Mini-lesson: Skewed data | If most values bunch low with a long tail high (like income), the mean exceeds the median. Report both for a fair picture.
+Mini-lesson: Sample vs. population | A sample is a subset; the population is everyone. Good samples are random and large enough. Convenience samples, like online polls, mislead.
+Mini-lesson: Confidence intervals | A range likely to contain the true value. A poll showing 52% with a ±3 interval means the real figure could be anywhere from 49% to 55%.
+Mini-lesson: Self-selection | When people choose whether to take part, results skew toward those with strong views. Voluntary reviews and phone-in polls suffer from this.
+Mini-lesson: Publication bias | Studies with exciting results are more likely to be published than null ones. The published literature may therefore overstate effects.
+Mini-lesson: Effect size | How large an effect is, not just whether it exists. A drug that lowers blood pressure by 1 point is statistically detectable in a huge trial but clinically trivial.
+Mini-lesson: Number needed to treat | How many people must take a treatment for one to benefit. If 50 must take a pill to prevent one heart attack, 49 get no benefit from it. It puts relative risk claims in perspective.
+Mini-lesson: False positives and negatives | A false positive flags something that isn't there; a false negative misses something that is. Tests trade off between them depending on the stakes.
+Mini-lesson: Why rare-event tests mislead | If a rare condition affects 1 in 1,000 people, even a 99%-accurate test yields many more false positives than true ones. Always ask about prevalence.
+Mini-lesson: Misleading comparisons | Comparing apples with oranges, such as this year's first half with last year's full year, or different definitions, gives bogus conclusions. Check the comparison is like for like.
+Mini-lesson: Data dredging | Searching a dataset for any pattern. With enough comparisons, chance produces "findings." Treat them as hypotheses to test on new data.
+Mini-lesson: Spurious correlations | Cheese consumption and deaths by bedsheet tangling correlate on one website, by coincidence. Without a plausible mechanism, correlations may mean nothing.
+Mini-lesson: Data cleaning | Real datasets have typos, duplicates and missing values. Analysts often spend most of their time cleaning. Garbage in, garbage out.
+Mini-lesson: Data provenance | Where did the numbers come from, who collected them and how? A chart without a source is an assertion, not evidence.
+Quick check: A fund falls 50%, then rises 50%. Is it back to where it started? | No. £100 falls to £50, then rises to £75. It needs a 100% gain to recover.
+Quick check: What does a ±3 margin of error mean on a poll? | The true value likely lies within three points of the reported figure, assuming a good sample.
+Fill the gap: A chart's "baseline" for bars should usually be ___. | Zero.
+Spot the error: "Our app's rating is 4.8 stars from 5 reviews." | Five reviews is too few to be reliable. Check the sample size and who wrote them.
+Try this: Redraw a misleading chart | Take a chart with a truncated axis and imagine it starting at zero. How much smaller does the difference look? That's the exaggeration.
+Try this: Ask three questions of any statistic | Compared to what? How was it measured? Who is missing? These three often expose the weak spots.

@@ -1,4 +1,4 @@
-@topic finance
+@topic money
 @sub Money basics
 What is money? | Something everyone accepts in exchange for goods and services, so we don't have to swap things directly.
 What is barter? | Trading goods for goods without money, like a chicken for a bag of rice.

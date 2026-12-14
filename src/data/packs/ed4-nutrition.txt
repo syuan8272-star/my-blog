@@ -1,0 +1,86 @@
+@topic health
+@plain
+@sub Blood sugar and energy
+Mini-lesson: How your body handles sugar | When you eat carbohydrates, they break down into glucose. Blood sugar rises, and the pancreas releases insulin, which moves glucose into cells for energy or storage. Fast spikes can cause rapid drops.
+Step by step: The spike-and-crash cycle | 1) Refined carbs digest quickly. 2) Blood glucose surges. 3) Insulin floods out. 4) Glucose drops, sometimes below baseline. 5) You feel tired, hungry and foggy, often craving more sugar.
+Mini-lesson: Glycaemic index | A scale ranking how quickly foods raise blood sugar. White bread and sugary drinks rank high; oats, beans, most fruit and vegetables rank lower. Slower release means steadier energy.
+Mini-lesson: Glycaemic load | Combines the GI with portion size. Watermelon has a high GI but low load since a serving has little carbohydrate. It's a more realistic guide than GI alone.
+Mini-lesson: The food order effect | Studies suggest eating vegetables and protein before carbohydrates in a meal reduces the post-meal glucose spike. It's a free trick that doesn't require cutting anything.
+Mini-lesson: Fibre slows things down | Soluble fibre forms a gel in the gut, slowing sugar absorption and smoothing blood glucose. Oats, beans, lentils, apples and chia are good sources.
+Mini-lesson: Pair carbs with protein or fat | An apple with peanut butter raises blood sugar more gently than an apple alone, since protein and fat slow digestion.
+Compare: Breakfast A vs. breakfast B | A: sugary cereal and juice, quick spike, hungry by 10:30. B: eggs, wholegrain toast and fruit, slower release with protein and fibre, steadier energy to lunch.
+Mini-lesson: The afternoon slump | Caused by several things: circadian dip, a heavy refined-carb lunch, dehydration and poor sleep. A balanced lunch, water, and a short walk beat a sugary snack.
+Mini-lesson: Sugar and mood | Rapid swings in glucose can add to irritability and poor concentration. Steady meals support steadier moods, though the effect varies by person.
+Mini-lesson: Hidden sugars | Sauces, flavoured yoghurts, granola and "healthy" drinks often contain surprising sugar. Check labels for added sugars and names such as glucose syrup, dextrose and maltose.
+Mini-lesson: Do artificial sweeteners help? | They avoid calories and don't spike glucose directly, but evidence on long-term benefit is mixed. Using them to move away from sweet drinks can help; they don't fix a diet overall.
+Mini-lesson: Fruit vs. fruit juice | Whole fruit includes fibre and water, which slow sugar absorption and fill you up. Juice removes most fibre, so sugar arrives faster and with less satiety.
+Mini-lesson: Continuous glucose monitors | Wearable sensors show glucose in real time. They're essential for diabetes management; for healthy people the benefits are less clear, and responses vary between individuals.
+Mini-lesson: Insulin resistance | When cells respond poorly to insulin, the body makes more to compensate. Over time, it can lead to type 2 diabetes. Exercise, weight management and good sleep improve sensitivity.
+Quick check: Why does fibre help steady blood sugar? | It slows digestion and absorption of carbohydrates, so glucose enters the blood more gradually.
+@sub Hydration
+Mini-lesson: Why water matters for the brain | Your brain is about 75% water. Even 1 to 2% dehydration can impair concentration, short-term memory and mood in studies, and increase perceived effort.
+Numbers to know: Fluid needs | Adequate intake is roughly 2.7 L a day for women and 3.7 L for men, including food, according to the US National Academies; around 20% comes from food. Needs rise with heat, exercise and illness.
+Rule of thumb: Check your urine | Pale straw yellow suggests good hydration; dark amber suggests you need more. Some vitamins and foods change the colour, so use it as a rough guide.
+Mini-lesson: Thirst lags | By the time you feel thirsty, you may already be mildly dehydrated. Older adults have weaker thirst signals, so should drink regularly even if not thirsty.
+Mini-lesson: Do other drinks count? | Tea, coffee and milk contribute to fluid intake. Caffeine's mild diuretic effect doesn't cancel the water in these drinks for regular consumers.
+Mini-lesson: Overhydration | Drinking vast quantities in a short time can dilute blood sodium (hyponatraemia), which is dangerous. Athletes in long events should replace salts and not just water.
+Mini-lesson: Electrolytes | Sodium, potassium and magnesium help nerves and muscles work and balance fluids. For most people, a normal diet is enough; heavy sweating over long sessions may require extra.
+Mini-lesson: Water and weight management | A glass of water before meals can modestly reduce intake for some, and thirst is sometimes mistaken for hunger. Replacing sugary drinks with water cuts calories.
+Mini-lesson: Hydration and exercise | Losing 2% of body weight in sweat can reduce performance. Drink before and during long or hot workouts, and weigh yourself before and after to estimate losses.
+Mini-lesson: Foods that hydrate | Cucumber, watermelon, oranges, strawberries, soups and yoghurt are high in water. Fruit and vegetables can contribute a meaningful share of daily fluids.
+Mini-lesson: Water at your desk | A visible bottle prompts sips. Link drinking to existing cues: a glass after each meeting, or one with each coffee.
+Mini-lesson: Alcohol and dehydration | Alcohol suppresses a hormone that helps the body retain water, so you urinate more. Alternate drinks with water to ease next-day headaches.
+Mini-lesson: Hydration in hot weather | Heat increases sweat losses. Drink often, wear light clothes and rest in shade. Dizziness, confusion and no sweating can signal heat stroke, an emergency.
+Myth vs. Fact: "Eight glasses a day for everyone" | Myth. The number came from an old, loosely worded recommendation. Needs vary with size, climate and activity. Drink to thirst and urine colour.
+Fill the gap: Minerals like sodium and potassium that carry electrical charge in body fluids are called ___. | Electrolytes.
+@sub Protein and focus
+Mini-lesson: What protein does | It builds and repairs tissue, makes enzymes and hormones, and supports immune function. It's made of amino acids, nine of which are "essential" and must come from food.
+Numbers to know: How much protein? | Minimum recommended is about 0.8 g per kg of body weight daily. Active people and older adults often benefit from around 1.2 to 1.6 g per kg. A 70 kg adult would need around 56 g at the minimum.
+Mini-lesson: Protein and satiety | Protein is the most filling macronutrient, helping you stay full longer and reducing snacking. A protein-rich breakfast can curb cravings later in the day.
+Mini-lesson: Amino acids and the brain | Tryptophan is a building block for serotonin, tyrosine for dopamine. A balanced diet usually supplies them; no single food will "boost" a neurotransmitter dramatically.
+Mini-lesson: Complete vs. incomplete proteins | Animal proteins and soya contain all essential amino acids. Many plant proteins are low in one, but combining sources over the day, such as beans and rice, covers the needs.
+Mini-lesson: Plant protein sources | Lentils, beans, chickpeas, tofu, tempeh, nuts and seeds. Plant-based diets can meet protein needs with planning, and offer fibre and other nutrients.
+Mini-lesson: Spreading protein through the day | Distributing it across meals, roughly 20 to 30 g each, supports muscle maintenance better than a single large dose at dinner.
+Mini-lesson: Protein snacks that work | Greek yoghurt, boiled eggs, hummus with carrots, a handful of nuts, cottage cheese or edamame. They support afternoon focus better than sugary snacks.
+Mini-lesson: Do protein shakes help? | They're convenient but not magic. Food first covers most needs; shakes help when meals are lacking in protein, or after training.
+Mini-lesson: Too much protein? | For healthy people, high protein is generally safe; people with kidney disease should follow medical advice. Balance with fibre, vegetables and healthy fats.
+Compare: Afternoon snack A vs. B | A: sweets and a fizzy drink: quick lift, then a slump. B: Greek yoghurt with berries and nuts: protein, fibre and slow-release energy for steadier focus.
+Mini-lesson: Breakfast and thinking | Research on breakfast and cognition is mixed. Some people think better after eating; others do fine fasting. What matters is that you avoid hunger-driven distraction and sugar crashes.
+Mini-lesson: Skipping meals | Long gaps can cause low blood sugar, irritability and poor concentration in some people, followed by overeating. Regular meals or planned snacks help if you're prone to energy dips.
+Mini-lesson: Caffeine and protein | Caffeine gives alertness but doesn't provide fuel. Pairing coffee with food avoids jitters and an energy crash.
+Quick check: Why is protein useful in an afternoon snack? | It digests slowly and keeps you full, so energy stays steadier than with refined carbohydrates alone.
+@sub Brain-supporting foods
+Mini-lesson: Omega-3 fats | DHA and EPA in oily fish are part of brain cell membranes and reduce inflammation. Aim for two portions of fish weekly; vegetarians can use algae-based supplements.
+Mini-lesson: The Mediterranean diet | Rich in vegetables, fruit, olive oil, whole grains, legumes, fish and nuts. It's linked in studies to better heart health and slower cognitive decline.
+Mini-lesson: Berries and flavonoids | Blueberries and other berries contain flavonoids, compounds associated in some studies with better memory in older adults. Evidence is promising but not definitive.
+Mini-lesson: Leafy greens | Spinach, kale and rocket provide folate, vitamin K and lutein. Observational studies link higher intake with slower cognitive decline.
+Mini-lesson: Nuts and seeds | Walnuts provide plant omega-3 (ALA), almonds vitamin E. A handful a day is linked with better heart health, and is an easy snack.
+Mini-lesson: Eggs and choline | Choline supports memory-related brain chemistry. Eggs, liver, soya and fish contain it, and many people don't get enough.
+Mini-lesson: B vitamins | B6, B12 and folate help produce neurotransmitters. B12 is found only in animal foods, so vegans need supplements or fortified foods.
+Mini-lesson: Iron and focus | Iron deficiency can cause fatigue, poor concentration and low mood. Red meat, beans and greens provide it; vitamin C helps absorption. Test before supplementing.
+Mini-lesson: Iodine, zinc and magnesium | Needed for thyroid function, immune function and nerve health. Dairy, seafood, nuts and whole grains cover most needs.
+Mini-lesson: Dark chocolate | Contains flavanols and a little caffeine. Small amounts of high-cocoa chocolate may modestly aid alertness, but sugar and calories add up.
+Mini-lesson: Gut-brain axis | The gut and brain communicate through nerves, hormones and gut microbes. Fibre and fermented foods like yoghurt and kimchi support a diverse microbiome, and are linked with better mood in some studies.
+Mini-lesson: Ultra-processed food and mood | Diets high in ultra-processed food are associated with higher risk of depression in observational studies. The causes are unclear, but replacing some with whole foods is a safe step.
+Mini-lesson: Supplements | Most people get what they need from food. Vitamin D (in low-sun regions), B12 for vegans and folic acid in pregnancy are the main exceptions. "Brain-boosting" pills generally lack strong evidence.
+Mini-lesson: Alcohol and brain health | Heavy drinking shrinks brain tissue and impairs memory. Lower intake is safer, and there's no clear brain benefit from drinking.
+Myth vs. Fact: "Sugar makes you smarter before exams" | Myth. A small amount of glucose may help short tasks briefly, but sugar loads cause crashes. A balanced meal with slow carbs is more reliable.
+Try this: Build a focus lunch | Half a plate vegetables, a quarter whole grains, a quarter protein, a little healthy fat. Notice your energy at 3 pm after a week.
+@sub Eating habits for steady energy
+Rule of thumb: Don't go more than 4 to 5 hours without eating | Regular meals avoid big dips for most people. If you're not hungry, a small snack may be enough; listen to your body.
+Mini-lesson: Meal timing and the body clock | Eating most food earlier in the day appears to help weight and blood sugar control in some studies. Late-night heavy meals can disturb sleep.
+Mini-lesson: Mindful eating | Eating slowly without distractions helps you recognise fullness (which takes about 20 minutes). It improves enjoyment and often reduces overeating.
+Mini-lesson: Portion sizes | Plates and packaging have grown. Using smaller plates, and serving from the kitchen rather than the table, reduces second helpings.
+Mini-lesson: Meal prep | Cooking in batches once or twice a week makes healthy eating the easy default. Prepare proteins, grains and chopped vegetables so meals take minutes to assemble.
+Mini-lesson: Healthy desk snacks | Nuts, fruit, wholegrain crackers, cheese, carrot sticks, hummus. Keep them visible and sweets out of sight.
+Mini-lesson: Reading food labels | Look at serving size, added sugars (aim for low), fibre (higher is good), sodium and the ingredients list, where items are in descending order by weight.
+Mini-lesson: Cooking methods | Steaming, roasting, grilling and sautéing with a little oil preserve nutrients and add flavour without excessive fat. Deep-frying adds calories and often harmful compounds.
+Mini-lesson: Eating out wisely | Look for grilled over fried, ask for sauces on the side, share starters and check portion size. One meal won't make or break your health.
+Mini-lesson: Emotional eating | Eating to cope with stress or boredom is common. Pause: am I physically hungry? If not, try a walk, call a friend or breathe, then decide.
+Mini-lesson: 80/20 eating | Eating nourishing foods around 80% of the time and allowing flexibility for the rest is easier to sustain than strict rules.
+Mini-lesson: Caffeine timing | Coffee 1 to 2 hours after waking suits some, and stopping by early afternoon protects sleep. Try tracking your energy to find your pattern.
+Mini-lesson: Alcohol and energy | Alcohol disrupts sleep, leaving you tired next day even if you slept long. Alcohol-free evenings help energy and focus.
+Mini-lesson: Sleep and appetite | Short sleep increases hunger hormone ghrelin and decreases leptin, raising cravings for sugary food. Good sleep makes healthy eating easier.
+Mini-lesson: Exercise and appetite | A short walk after meals can lower blood sugar peaks. Regular exercise improves insulin sensitivity.
+Fill the gap: A balanced plate generally includes vegetables, protein, whole grains and healthy ___. | Fats.
+Spot the error: "I'm not hungry, so I'll skip lunch and have coffee." | Skipping can cause an afternoon crash and overeating later. A small, balanced meal helps sustain focus.

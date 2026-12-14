@@ -1,4 +1,4 @@
-@topic psychology
+@topic mind
 @sub How we think
 What is a bias in thinking? | A mental shortcut that can lead us to wrong conclusions without us noticing.
 What is confirmation bias? | Noticing and remembering only the things that agree with what we already believe.

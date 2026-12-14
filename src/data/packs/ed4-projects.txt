@@ -1,0 +1,88 @@
+@topic work
+@plain
+@sub Estimating realistically
+Mini-lesson: The planning fallacy | Kahneman and Tversky found that people underestimate how long tasks take, even when they know similar tasks ran late. We picture the smooth path and ignore delays.
+Case study: The Sydney Opera House | Estimated at 4 years and AU$7 million, it opened after 14 years at about AU$102 million. A classic example of the planning fallacy, driven by unknowns and changing designs.
+Step by step: Reference-class forecasting | 1) Find similar past projects. 2) Look at how long they actually took. 3) Use that as your starting estimate. 4) Adjust modestly for differences. It beats gut feel.
+Rule of thumb: Hofstadter's law | "It always takes longer than you expect, even when you take into account Hofstadter's law." Add a buffer, and then a bit more for the unknown.
+Rule of thumb: Pi rule | Some managers multiply initial estimates by about 3 (roughly pi) for software or novel work. Whatever the factor, calibrate against your own history.
+Mini-lesson: Break it down | Estimate small tasks (hours, not weeks). Errors in small pieces tend to average out, and hidden steps surface. If a task is over two days, split it.
+Mini-lesson: Three-point estimates | Give best case, most likely and worst case, then compute (best + 4 × likely + worst) ÷ 6. It forces you to think about risk and gives a more realistic figure than a single number.
+Example: A three-point estimate | Writing a report: best 4 hours, likely 6, worst 14. Estimate = (4 + 24 + 14) ÷ 6 = 7 hours. A single guess of "6" would probably run late.
+Mini-lesson: Ranges, not single dates | "Between 10 and 14 March" is more honest than "12 March." Ranges communicate uncertainty, and managers can plan with them.
+Mini-lesson: Cone of uncertainty | Early in a project, estimates can be off by a factor of 4 either way; they narrow as work progresses and unknowns resolve. Commit to precise dates later, after learning more.
+Mini-lesson: Estimating is not committing | An estimate is a prediction; a deadline is a promise. Confusing them leads to pressure to shorten the estimate rather than adjust scope.
+Mini-lesson: Buffers | Put contingency time at the end of a project or key phases rather than padding each task, since people consume padding (Parkinson's law). Protect the buffer for real surprises.
+Mini-lesson: Track actuals | Record how long tasks really take. After a few weeks you'll know your typical overrun, and can multiply estimates by it.
+Mini-lesson: Dependencies | Tasks that wait for others, like approvals, deliveries or reviews, cause most delays. Map them early and start the long-lead ones first.
+Mini-lesson: Critical path | The longest chain of dependent tasks determines the earliest finish. Delays on it delay the project; other tasks have slack. Watch the critical path closely.
+Common mistake: Estimating only the work | Include meetings, reviews, rework, waiting time, holidays and illness. Realistic calendars usually give 60 to 70% of a person's nominal hours to project work.
+Quick check: Why do ranges help estimates? | They show uncertainty honestly and let others plan for the downside.
+@sub Prioritising high-impact work
+Mini-lesson: Impact vs. effort matrix | Plot tasks by impact and effort. Do high-impact, low-effort tasks first ("quick wins"), plan high-impact, high-effort ones, delegate or drop low-impact work.
+Mini-lesson: Eisenhower matrix | Urgent and important: do now. Important not urgent: schedule. Urgent not important: delegate or minimise. Neither: eliminate. Most growth comes from the "important, not urgent" box.
+Mini-lesson: MoSCoW method | Label requirements Must have, Should have, Could have, Won't have (this time). It clarifies what's essential when time is tight.
+Mini-lesson: RICE scoring | Rank ideas by Reach × Impact × Confidence ÷ Effort. It forces a comparison across factors and reduces gut-feel debates.
+Example: RICE in action | Feature A: reach 1,000, impact 2, confidence 80%, effort 4 months → 400. Feature B: reach 300, impact 3, confidence 90%, effort 1 month → 810. B goes first.
+Mini-lesson: The one-thing question | "What's the one thing I could do such that everything else becomes easier or unnecessary?" It focuses attention on the keystone task.
+Mini-lesson: Cost of delay | Some tasks lose value quickly if delayed, such as launching before a deadline or a seasonal event. Prioritise by value lost per week of delay.
+Mini-lesson: Weighted shortest job first | Divide cost of delay by duration. Do the tasks with the highest ratio first, so you get value earliest.
+Mini-lesson: Say no to protect priorities | Every yes consumes capacity. Keep a visible list of priorities, and assess each new request against it.
+Mini-lesson: Limit work in progress | Too many parallel tasks means everything is slow. Kanban boards cap items "in progress", so work flows to completion.
+Mini-lesson: Finish before starting | Unfinished work delivers no value. Finishing a project then starting the next beats keeping ten half-done.
+Mini-lesson: The ICE score | Impact, Confidence, Ease, each rated 1 to 10. A quick way to rank ideas when data is thin.
+Mini-lesson: Opportunity cost of projects | Every project excludes others. When someone proposes a new initiative, ask what will be dropped to make space.
+Mini-lesson: Strategic vs. reactive work | Reactive work (emails, issues) can swallow the day. Block time for strategic work first, and handle reactive tasks in the gaps.
+Try this: Prioritise your week | List everything you must do. Mark the three tasks with the highest impact. Schedule them first, in your best hours. Everything else fits around them.
+Common mistake: Prioritising by loudness | The loudest or most recent request isn't necessarily the most important. Check against goals and impact.
+Spot the error: "Everything is priority one." | If everything is top priority, nothing is. Force a rank order, even if it's uncomfortable.
+@sub Short check-ins and communication
+Mini-lesson: The daily stand-up | A 10 to 15 minute meeting where each person says what they did, what they'll do and any blockers. The aim is coordination, not status reporting to a boss. Stand up to keep it short.
+Step by step: A crisp check-in | 1) Progress: what moved since last time. 2) Plan: what's next. 3) Problems: blockers and help needed. Takes one to two minutes per person.
+Mini-lesson: Written async updates | Teams across time zones can post updates in a shared channel. Use a consistent template, headline first, so readers can skim in 30 seconds.
+Mini-lesson: Traffic-light status | Green: on track. Amber: at risk, with a plan. Red: off track, needs help. Be honest, since "watermelon" reports (green outside, red inside) hide problems.
+Mini-lesson: Surface blockers early | A blocker raised on day 1 costs minutes; on day 10, it costs the deadline. Normalise saying "I'm stuck."
+Mini-lesson: One-on-ones | Regular private conversations between managers and team members. Use them for support, feedback and career growth, not just status. Let the report set the agenda.
+Mini-lesson: Meetings with a purpose | Every meeting needs an outcome: decide, inform, brainstorm or align. If you can't state it in a sentence, cancel or replace it with a message.
+Mini-lesson: Agenda and timing | Send an agenda in advance, set a time limit and end early if finished. Meetings fill the time allotted, so shorter slots help (25 or 50 minutes).
+Mini-lesson: Capture decisions | Write the decision, who owns the next step and by when. A simple "decision log" prevents "I thought we agreed..." arguments later.
+Mini-lesson: RACI | A chart that assigns each task a Responsible (does it), Accountable (owns it), Consulted and Informed person. Clear roles stop things falling between chairs.
+Mini-lesson: Retrospectives | After a project or sprint, ask: what went well, what didn't and what will we change? Keep it blameless. Small, regular improvements beat big annual reviews.
+Mini-lesson: Stakeholder updates | Tailor to the audience. Executives want status, risks and decisions needed; teams want details. Lead with the headline and ask.
+Mini-lesson: Escalation | Escalate when a problem exceeds your authority or threatens a deadline. Bring facts, options and a recommendation, not just worry.
+Mini-lesson: Remote teams | Over-communicate: write things down, share progress openly, and set norms for response time. Video calls for sensitive topics, async for routine updates.
+Mini-lesson: Reducing meetings | Replace status meetings with written updates, make attendance optional for non-essential people and hold "no meeting" blocks for deep work.
+Quick check: What are the three parts of a crisp check-in? | Progress, plan and problems.
+@sub Planning and delivery
+Mini-lesson: Define done | Agree what "finished" means before starting: acceptance criteria, deliverables, quality. Without it, projects drift and arguments erupt at the end.
+Mini-lesson: Scope creep | New requests quietly pile onto the project. Combat it with a written scope, a change process and the question: "What do we drop to fit this?"
+Mini-lesson: Iron triangle | Scope, time and cost are linked: change one and the others shift. If a client wants more, it usually takes longer or costs more. Quality suffers when you squeeze all three.
+Mini-lesson: MVP | A minimum viable product has just enough features to test an idea with real users. It reduces waste by learning before investing heavily.
+Mini-lesson: Agile in plain words | Work in short cycles (sprints), deliver something usable each time, gather feedback and adjust. It suits uncertain work where requirements change.
+Mini-lesson: Waterfall | Plan everything upfront and proceed in stages: requirements, design, build, test. It works when requirements are stable and well-understood, like construction.
+Mini-lesson: Kanban boards | Columns such as To Do, Doing and Done show work visually. Moving cards left to right makes bottlenecks visible. Limit "Doing" to avoid overload.
+Mini-lesson: Gantt charts | Bars on a timeline showing task durations and dependencies. Useful for scheduling, but they look more certain than they are; update them as things change.
+Mini-lesson: Milestones | Significant checkpoints, like "prototype ready." They give a sense of progress and chances to review. Make them concrete and verifiable.
+Mini-lesson: Risk register | A list of what could go wrong, its likelihood, impact and your response. Review regularly. Naming risks reduces surprise.
+Mini-lesson: Pilot before roll-out | Test with a small group first. Mistakes are cheaper at small scale, and feedback improves the final version.
+Mini-lesson: Handover and documentation | Write down how things work and decisions made, so others can pick up the work. Future you is a different person.
+Mini-lesson: Celebrate progress | Acknowledge milestones and effort. Teresa Amabile's research on "the progress principle" found that small wins are among the strongest motivators at work.
+Mini-lesson: Post-mortem | After problems, run a blameless review: timeline, root causes, what helped, and actions. Share lessons widely.
+Common mistake: Starting without a clear goal | Teams working hard in different directions waste effort. Write a one-sentence goal and check each task against it.
+Try this: One-page project plan | Write: goal, deadline, deliverables, key tasks with owners, risks and first milestone. If it doesn't fit on a page, the plan isn't clear yet.
+@sub Personal time management
+Mini-lesson: Time blocking | Assign tasks to calendar slots, including breaks. It makes trade-offs visible and protects time for important work.
+Mini-lesson: Parkinson's law | Work expands to fill the time available. Setting tight, realistic deadlines focuses effort.
+Mini-lesson: Theme days | Group similar work: Monday planning, Tuesday meetings, Wednesday deep work. It reduces context switching.
+Mini-lesson: Batching | Handle emails, calls and admin in set windows. You'll save the time lost to constant switching.
+Mini-lesson: Eat the frog | Do the most dreaded or important task first, while your energy is high. The rest of the day feels lighter.
+Mini-lesson: Time audit | Track your time for a week in 30-minute blocks. Most people find hours lost to low-value activities, and can reclaim them.
+Mini-lesson: Energy over time | Match task difficulty to energy: complex tasks in your peak, routine in your dips. Managing energy matters as much as managing hours.
+Mini-lesson: Buffer between meetings | Back-to-back meetings leave no time to process or prepare. Add 5 to 10 minutes between them.
+Mini-lesson: Weekly planning | Spend 20 minutes on Friday or Monday choosing three weekly goals and scheduling them. Review what slipped and why.
+Mini-lesson: The two-minute rule | If a task takes less than two minutes, do it now. It's quicker than noting and revisiting it.
+Mini-lesson: Done list | Alongside a to-do list, keep a list of what you finished. It counters the feeling of never catching up and helps in reviews.
+Mini-lesson: Saying "not now" | Not every good idea needs action today. Park it in a "someday" list and review monthly. It prevents distraction while preserving ideas.
+Rule of thumb: Plan for 60% of your day | Leave a large share of the day unscheduled to absorb interruptions and surprises. Overplanned days always collapse.
+Fill the gap: Dividing a task into smaller pieces for better estimates is called work ___. | Breakdown (a work breakdown structure).
+Spot the error: "I'll finish it by Friday," with no breakdown or check. | Without steps and an interim check, delays only show up on Friday. Set a midweek checkpoint.

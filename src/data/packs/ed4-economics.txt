@@ -1,0 +1,87 @@
+@topic money
+@plain
+@sub Supply and demand
+Mini-lesson: Supply and demand in one sentence | Price is where the quantity buyers want equals the quantity sellers offer. If demand rises or supply falls, prices go up; if demand falls or supply rises, prices go down.
+Scenario: Umbrellas in the rain | When it starts raining, more people want umbrellas at once. Demand jumps, sellers raise prices, and street vendors appear. Prices reflect urgency and availability.
+Scenario: Why strawberries are cheap in June | Local harvests flood the market, so supply is high and prices fall. In winter, the supply is imported and limited, so the same fruit costs more.
+Case study: Concert ticket surge pricing | When demand far exceeds the fixed number of seats, prices climb. Supporters say it clears the market and cuts scalping; critics say it excludes fans. It shows how scarcity and willingness to pay interact.
+Mini-lesson: Shifts vs. movements | A price change moves you along the demand curve. A change in something else, like income or tastes, shifts the whole curve. Mixing them up is a classic exam mistake.
+Mini-lesson: Elasticity | How strongly quantity responds to price. Luxuries are elastic: demand drops sharply if prices rise. Necessities like insulin are inelastic: people buy even at higher prices.
+Compare: Elastic vs. inelastic goods | Elastic: restaurant meals, holidays, brand-name snacks. Inelastic: petrol (short term), medicine, salt. Sellers of inelastic goods can raise prices with little loss of sales.
+Mini-lesson: Substitutes and complements | Substitutes can replace each other (tea and coffee); if one's price rises, demand for the other rises. Complements go together (printers and ink); if printers get cheaper, ink demand rises.
+Scenario: Why coffee machines are cheap but pods aren't | Makers sell machines cheaply, then profit from pods. Complement strategy: a low price on one good drives demand for the profitable complement.
+Mini-lesson: Price ceilings | A legal maximum price, like rent control. If it's set below the market price, demand exceeds supply, causing shortages, queues or black markets. Supporters argue it protects tenants.
+Mini-lesson: Price floors | A legal minimum, like a minimum wage. If set above the market level, it can cause surplus, such as unemployment, though research on modest minimum wages finds small effects in many cases.
+Case study: Gas lines in 1973 | During the oil embargo, US price controls kept petrol prices down while demand stayed high. Long queues formed. Controls prevented prices from signalling scarcity.
+Mini-lesson: Why prices rise before holidays | Demand for flights, hotels and flowers spikes at predictable times while supply stays fixed in the short run. Booking earlier or shifting dates avoids it.
+Mini-lesson: The invisible hand | Adam Smith observed that individuals pursuing their own interests, through prices, can unintentionally serve others by directing resources to what people want. It doesn't mean markets always work well.
+Mini-lesson: Market failures | Markets sometimes misfire: pollution costs not paid by the polluter, monopolies, or information gaps. Governments often step in with taxes, rules or public provision.
+Quick check: If demand for a product rises and supply stays the same, what happens to price? | It rises. More buyers compete for the same quantity.
+@sub Inflation and money
+Mini-lesson: What inflation is | A general rise in prices over time, so each unit of money buys less. At 3% inflation, something costing £100 now will cost about £103 next year.
+Numbers to know: The cost of 2% inflation | Prices roughly double about every 36 years at 2% a year (rule of 72). At 7% they double in about 10 years. It explains why savings need to earn a return above inflation.
+Mini-lesson: Demand-pull inflation | Too much spending chases too few goods, pulling prices up. It often happens when an economy is booming or after large stimulus.
+Mini-lesson: Cost-push inflation | Rising input costs, like energy or wages, push up prices. An oil price shock raises transport and manufacturing costs across the economy.
+Mini-lesson: The CPI basket | Statisticians track a typical basket of goods and services, and compare its cost over time. Inflation is the percentage change. Your own inflation may differ if you spend more on rent or fuel than the average.
+Case study: Weimar hyperinflation, 1923 | Germany printed money to pay war debts. Prices doubled every few days; workers were paid twice a day and rushed to spend. Savings were wiped out. It shaped Germany's later caution about inflation.
+Case study: Zimbabwe, 2008 | Money printing led to hyperinflation with estimates of billions of percent a year. The government issued a 100-trillion-dollar note. The currency was eventually abandoned.
+Mini-lesson: Shrinkflation | Companies keep the price but shrink the pack. A 500 g bar becomes 450 g. Check the unit price (per 100 g) to see through it.
+Mini-lesson: Deflation | A fall in the general price level. It sounds good but can be harmful: people delay spending expecting lower prices, firms cut wages and debts become heavier in real terms.
+Mini-lesson: Interest rates and inflation | Central banks raise rates to cool spending and lower inflation; they cut rates to encourage borrowing and growth. Changes take months to filter through to prices.
+Mini-lesson: Real vs. nominal | Nominal values are in current money; real values adjust for inflation. A 4% pay rise with 5% inflation is a real pay cut of about 1%.
+Scenario: Your grandparents' prices | A loaf of bread cost 10p in the 1970s UK and about £1.20 now. Wages also rose. Compare prices relative to income to judge whether things are really more expensive.
+Mini-lesson: Who gains and loses from inflation | Borrowers with fixed-rate debt gain because they repay in cheaper money; savers holding cash and people on fixed incomes lose purchasing power.
+Mini-lesson: Money supply | The amount of money in an economy. If it grows much faster than output, prices tend to rise. But the link is looser in the short term than once believed.
+Common mistake: Thinking inflation means prices fall back | When inflation slows, prices still rise, only more slowly. Prices rarely return to earlier levels.
+@sub Incentives and behaviour
+Mini-lesson: Incentives matter | People respond to rewards and penalties. Economists say "incentives matter" to remind us that rules and prices change behaviour in predictable ways.
+Case study: The daycare late fee | In an Israeli study, a daycare fined parents for late pick-up. Lateness doubled, since parents saw it as paying for a service, not a moral wrong. Adding a price changed the norm.
+Case study: The Hanoi rat bounty | Colonial officials paid for rat tails. Residents started breeding rats and cut tails off, releasing the rats. An incentive aimed at the visible proof, not the real goal.
+Mini-lesson: Moral hazard | People take more risks when someone else bears the cost. Insured drivers might drive less carefully; banks that expect bailouts may take larger gambles.
+Mini-lesson: Adverse selection | When one side knows more, the wrong people join. If health insurance is attractive mainly to the sick, premiums rise and healthy people leave. Used cars are another example: sellers know more about defects.
+Mini-lesson: Principal-agent problem | When one person (agent) acts for another (principal) but has different goals, like a manager and shareholders. Contracts, bonuses and monitoring try to align them.
+Mini-lesson: The free-rider problem | People can benefit from something without paying, such as public fireworks or clean air. If everyone waits for others, it won't be provided. Taxes or rules solve this.
+Mini-lesson: Tragedy of the commons | A shared resource is overused because each person gains from using it while the cost is shared. Fishing grounds and the atmosphere are examples. Solutions include rules, quotas and community management.
+Mini-lesson: Externalities | Costs or benefits that spill onto others: factory pollution, or a neighbour's lovely garden. Taxes on harm and subsidies for benefit can make prices reflect the true cost.
+Mini-lesson: Nudges vs. mandates | A nudge changes the way choices are presented, like making healthy food visible, without banning others. Mandates require action. Nudges are cheap but may be weaker.
+Scenario: Why supermarkets put sweets at the till | Waiting shoppers, tired children and impulse make it a prime selling spot. Stores respond to the incentive of profit and human behaviour.
+Mini-lesson: Sunk costs in business | Money already spent that can't be recovered shouldn't affect forward-looking decisions. Rational firms ask what future costs and benefits are, not what's been spent.
+Mini-lesson: Why free things aren't free | "Free" services are often paid for by advertising or data. If you aren't paying, you may be the product. Ask how the company earns money.
+Quick check: In the Hanoi rat bounty story, why did the plan fail? | People responded to the incentive (paying for tails) by breeding rats, not by reducing the rat problem.
+@sub Opportunity cost and choice
+Mini-lesson: Opportunity cost | The value of the best thing you give up when you choose something. If you spend an evening on TV rather than studying for a better job, the cost is the benefit of studying.
+Scenario: Is the "free" lunch free? | A free work lunch takes 90 minutes. If you could have used that time to do something valuable or relax, its opportunity cost isn't zero. There's no such thing as a free lunch.
+Example: The cost of university | The cost isn't just tuition. It includes the salary you'd have earned if you'd worked instead. Compare it with likely benefits such as higher lifetime earnings.
+Mini-lesson: Trade-offs | Every choice involves giving up something, whether money, time or energy. Naming the trade-off clearly helps you decide with open eyes.
+Mini-lesson: Marginal thinking | Decisions often hinge on the extra (marginal) cost and benefit of one more unit. Is one more hour of work worth the sacrifice? One more slice of pizza? Total averages mislead.
+Example: Should the shop open an extra hour? | Marginal benefit is the extra sales from that hour; marginal cost is wages and electricity. If benefit exceeds cost, open. Past profits are irrelevant.
+Mini-lesson: Diminishing marginal utility | The first slice of pizza is great, the fifth is less so. Each additional unit gives less satisfaction. It explains why we pay less for more of the same thing.
+Mini-lesson: Comparative advantage | Even if you're better at everything, you gain by focusing on what you're relatively best at. A top chef may still hire someone to chop onions because her time is better used creating dishes.
+Mini-lesson: Trade creates value | When people exchange voluntarily, both expect to be better off. I value your coffee more than my £3; you value my £3 more than your coffee. Specialisation and trade increase total wealth.
+Mini-lesson: Scarcity | Resources are limited while wants are not, so choices must be made. Economics studies how societies and individuals handle that.
+Mini-lesson: Time as a scarce resource | Everyone has 24 hours a day. Paying to save time, like hiring cleaners, can be rational if your time is worth more than the cost.
+Mini-lesson: Sunk cost vs. opportunity cost | Sunk costs are in the past and unrecoverable; opportunity costs are about the future alternatives. Ignore the first, always include the second.
+Mini-lesson: Production possibility frontier | A chart of the maximum combinations of two goods a society can make. Producing more of one means less of the other, showing trade-offs and efficiency.
+Try this: Calculate the opportunity cost of your commute | If your commute takes 1 hour each way, that's 10 hours a week. What else could you do with that time? Compare with the housing savings of living farther away.
+Common mistake: Counting only money costs | Time, stress and options foregone are real costs. A cheaper flight with a 10-hour layover may cost more overall.
+@sub Everyday prices and markets
+Mini-lesson: Why brand-name products cost more | Brands signal quality and reduce risk, and companies spend on advertising. Some of the extra price is real quality; some is perception. Compare ingredients or specs.
+Mini-lesson: Price discrimination | Charging different customers different prices for similar products: student discounts, senior fares and airline classes. It works when sellers can separate groups with different willingness to pay.
+Mini-lesson: Why airline prices change | Airlines adjust prices continuously according to demand, time to departure and competition. Last-minute seats tend to be pricier for business travellers who must go.
+Mini-lesson: Loss leaders | Shops sell some items below cost, like milk, to bring people in, hoping you'll buy other things. Don't assume a bargain on one item means the whole basket is cheap.
+Mini-lesson: Psychological pricing | £9.99 feels cheaper than £10 because we focus on the left-most digit. Bundles, "three for two" and decoy options also guide choice.
+Mini-lesson: Bundling | Selling items together, such as cable packages or meal deals, can lower the price while increasing the total spent. Check you'd actually want everything in the bundle.
+Mini-lesson: Subscription economics | Companies like predictable revenue; customers get convenience. But unused subscriptions are wasted money, and companies bank on forgetfulness. Review them regularly.
+Mini-lesson: Why rent is high in cities | Land is limited and many people want to live near jobs. Housing supply is slow to expand because of planning rules and building time, so prices stay high.
+Mini-lesson: Why wages differ | Pay reflects skills, scarcity, demand, risk, bargaining power and the value of output. Surgeons earn more partly because of long training and few people able to do the job.
+Mini-lesson: Why some jobs pay for risk | "Compensating differentials": dangerous or unpleasant jobs often pay extra to attract workers. Oil rig workers earn more than comparable onshore jobs.
+Mini-lesson: Economies of scale | Costs per unit fall as production grows, because fixed costs spread over more units. It's why big supermarkets can undercut small shops, and why some industries are dominated by giants.
+Mini-lesson: Monopoly power | A single seller can raise prices and cut quality because customers have no alternatives. Competition law aims to prevent it and keep prices fair.
+Mini-lesson: Why gas stations cluster | Competing stations near each other let customers compare prices, and being near others attracts the same traffic. The same logic puts fast-food outlets together.
+Mini-lesson: Exchange rates and your holiday | If your currency weakens, foreign goods cost more. A stronger currency makes overseas holidays cheaper but hurts exporters.
+Mini-lesson: Black markets | When goods are banned or capped below demand, trade moves underground, often at higher prices and with more risk. Examples include scalping and illegal drugs.
+Mini-lesson: Tariffs | Taxes on imports raise prices for consumers and protect domestic producers. Economists generally warn that tariffs reduce overall welfare, though they help specific industries.
+Mini-lesson: Recession and your life | During recessions, spending falls, firms cut hiring and unemployment rises. Having savings and flexible skills helps. They usually end within a couple of years, though recoveries vary.
+Mini-lesson: GDP is not wellbeing | GDP counts market production but not unpaid care work, leisure, inequality or environmental damage. A rise in GDP doesn't automatically mean better lives.
+Fill the gap: The extra cost of producing one more unit is called ___ cost. | Marginal.
+Spot the error: "Prices are high because shops are greedy." | Greed is constant; prices change when costs, demand and competition change. Look for what shifted, such as input costs or supply.

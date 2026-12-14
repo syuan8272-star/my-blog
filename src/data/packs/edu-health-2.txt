@@ -1,0 +1,80 @@
+@topic health
+@plain
+@sub Sleep
+Mini-lesson: Sleep stages | A night cycles through light sleep, deep slow-wave sleep and REM, about every 90 minutes. Deep sleep restores the body; REM, when most dreaming occurs, supports memory and emotional processing.
+Mini-lesson: Circadian rhythm | An internal 24-hour clock in the brain, set by light. Shift work and jet lag misalign it, causing tiredness and poor performance. Regular schedules and daylight keep it steady.
+Mini-lesson: Naps | A 10 to 20 minute nap boosts alertness without grogginess. Longer naps can lead into deep sleep, causing sleep inertia on waking. Nap before mid-afternoon to protect night sleep.
+Mini-lesson: Sleep debt | Short sleep accumulates. Even one week of 6-hour nights impairs attention as much as a night without sleep, and people don't notice how impaired they are.
+Mini-lesson: Insomnia | Trouble sleeping at least three nights a week for over three months. The best-supported treatment is CBT for insomnia (CBT-I), which often beats sleeping pills long term.
+Mini-lesson: Sleep apnoea | Breathing repeatedly stops during sleep, causing loud snoring, gasping and daytime fatigue. It raises the risk of heart disease; a doctor can test for it and treat it.
+Step by step: If you can't fall asleep | 1) Don't watch the clock. 2) After about 20 minutes, get up and do something calm in dim light. 3) Return when sleepy. This trains your brain to link bed with sleep, not frustration.
+Myth vs. Fact: "Older people need less sleep." | Mostly myth. Needs stay about 7 to 8 hours, but older adults often sleep more lightly and wake more. Poor sleep isn't just ageing; it deserves attention.
+Myth vs. Fact: "Counting sheep helps you sleep." | Not really. Imagery tasks, like picturing a calm scene, work better than counting, which is too boring to distract from worries.
+Key idea: Temperature and sleep | A drop in core body temperature helps start sleep. A cool bedroom (around 16 to 19 °C) and a warm bath an hour before bed, which helps heat leave the skin, both make sleep easier.
+Key idea: Bed is for sleep | Using bed to work or scroll weakens the link between bed and sleep. Keep it for sleep and intimacy, and wind down elsewhere.
+Spot the error: "A nightcap helps me sleep better." | Alcohol makes you drowsy but fragments sleep and reduces REM, leaving you less rested and prone to waking early.
+@sub Food and nutrition
+Mini-lesson: Vitamins vs. minerals | Vitamins are organic compounds like vitamin C that your body needs in small amounts; minerals like iron and calcium are elements. Most people get what they need from a varied diet.
+Mini-lesson: Vitamin D | Made in skin by sunlight and found in oily fish and fortified foods. It helps absorb calcium for bones. In northern climates winter sunlight is weak, so many people benefit from supplements; ask a doctor.
+Mini-lesson: Iron | Needed to carry oxygen in blood. Deficiency causes tiredness and pale skin. Meat, beans and leafy greens provide it; vitamin C helps you absorb plant iron.
+Mini-lesson: Calcium | Builds bones and helps muscles and nerves work. Dairy, fortified plant milks, tofu and leafy greens provide it. Bone density is built mostly by early adulthood, so intake and exercise early matter.
+Mini-lesson: Omega-3 fats | Found in oily fish, flax and walnuts. They support heart and brain health and reduce inflammation. Aim for fish twice a week or plant sources if vegetarian.
+Mini-lesson: Sugar | Free sugars (added, plus those in juice and honey) should ideally be under about 10% of daily calories. Sugary drinks are an easy target since liquid calories don't make you feel full.
+Mini-lesson: The glycaemic index | It ranks how fast a food raises blood sugar. Whole grains and legumes raise it slowly, giving steady energy; white bread and sweets spike it. Eating carbs with protein or fibre flattens the spike.
+Mini-lesson: Salt and blood pressure | Too much sodium makes the body hold water and raises blood pressure, a major risk for stroke and heart disease. Most salt comes from processed food, not the salt shaker.
+Mini-lesson: Saturated vs. unsaturated fat | Saturated fat (butter, fatty meat) raises LDL cholesterol; unsaturated fat (olive oil, nuts, avocado) is generally healthier. Swapping one for the other lowers heart disease risk.
+Mini-lesson: Calories | A calorie is a unit of energy in food. Weight loss needs eating less than you use; but food quality affects hunger, so 200 calories of nuts and 200 of sweets affect your body differently.
+Mini-lesson: Whole grains | They keep the bran and germ, which contain fibre, vitamins and minerals. They slow digestion and are linked to lower risks of heart disease and diabetes.
+Mini-lesson: Probiotics and prebiotics | Probiotics are live bacteria (yoghurt, kefir); prebiotics are fibres (onions, garlic, oats) that feed good bacteria. Evidence for supplements is mixed, but fibre-rich diets reliably help.
+Mini-lesson: Intermittent fasting | Eating only within set time windows. It can help some people reduce calories, but studies show it's not clearly better than regular calorie reduction. The best diet is one you can sustain.
+Mini-lesson: Food allergies vs. intolerance | An allergy involves the immune system and can be life-threatening (peanuts, shellfish). An intolerance, like lactose, causes digestive discomfort without immune involvement.
+Mini-lesson: Food safety | Cook meat thoroughly, chill leftovers within two hours, keep raw and cooked foods separate and wash hands. Reheat to steaming hot. The "danger zone" for bacterial growth is between about 5 and 60 °C.
+Step by step: Building a balanced breakfast | 1) Add protein (eggs, yoghurt, beans). 2) Add fibre (oats, fruit). 3) Add some healthy fat (nuts). This combination keeps you fuller longer than sugary cereal.
+Myth vs. Fact: "Eggs are bad for your heart." | Mostly myth. For most people, dietary cholesterol has less effect on blood cholesterol than saturated fat does. Eggs are nutritious in moderation.
+Myth vs. Fact: "Carbs make you fat." | Myth. Excess calories do. Whole-food carbohydrates provide fibre and nutrients; refined carbs and sugars are best limited.
+Myth vs. Fact: "Natural sugar is healthier than refined." | Mostly myth. Honey and syrups affect the body like sugar. Whole fruit is different because fibre and water slow absorption and make it filling.
+Key idea: Eating mindfully | Eating slowly without screens helps you notice fullness. The stomach takes about 20 minutes to signal fullness, so rushing leads to overeating.
+Spot the error: "This product is fat-free, so it's healthy." | Fat-free foods often add sugar for flavour. Check the label for sugars and overall nutrition.
+@sub Exercise
+Mini-lesson: Aerobic vs. anaerobic | Aerobic exercise (jogging, cycling) uses oxygen for sustained effort; anaerobic (sprinting, heavy lifting) uses short bursts without relying on oxygen. A good plan has both.
+Mini-lesson: Heart rate zones | Rough max heart rate = 220 minus your age. Moderate exercise is around 50 to 70% of it; vigorous 70 to 85%. A simple test: moderate means you can talk but not sing.
+Mini-lesson: Strength training | Lifting loads builds muscle and bone density, boosts metabolism and protects against injury and falls. It's valuable for all ages, especially as muscle declines from age 30.
+Mini-lesson: HIIT | High-intensity interval training alternates hard bursts with rest. Studies show it improves fitness in less time, but it's demanding, so build up gradually.
+Mini-lesson: Stretching | Static stretching after exercise can improve flexibility. Before activity, dynamic movements like leg swings prepare muscles better than holding stretches.
+Mini-lesson: DOMS | Delayed onset muscle soreness arrives 1 to 2 days after unfamiliar exercise, caused by tiny muscle fibre tears being repaired. It's normal and fades; light movement helps.
+Mini-lesson: Posture and sitting | Sitting for long periods is linked to higher risk of heart disease and diabetes, even for those who exercise. Stand and move for a couple of minutes every 30 to 60 minutes.
+Mini-lesson: The benefits of walking | Walking regularly cuts risk of heart disease, improves mood and supports weight control. Studies show benefits rise up to about 7,000 to 8,000 steps a day; the 10,000 target is a convenient round number.
+Mini-lesson: Core strength | The core is the muscles around the trunk that stabilise the spine. Planks and carries train it, which helps back health and balance.
+Mini-lesson: Balance and falls | Balance declines with age but can be trained with simple exercises such as standing on one leg. Strength and balance training substantially reduces falls in older adults.
+Step by step: Starting to exercise | 1) Pick an activity you enjoy. 2) Begin with 10 to 15 minutes. 3) Schedule it. 4) Increase by about 10% a week. 5) Rest when sore. Consistency matters more than intensity.
+Mini-lesson: Sports injuries | The RICE advice (rest, ice, compression, elevation) is now often replaced by "POLICE" or gradual movement. For significant pain, swelling or an inability to bear weight, see a professional.
+Myth vs. Fact: "No pain, no gain." | Myth. Mild muscle fatigue is normal, but sharp or lasting pain signals injury. Pushing through it can make things worse.
+Myth vs. Fact: "Lifting weights makes women bulky." | Myth. Building large muscles needs high testosterone levels, training and diet. Strength training mostly makes women stronger and more toned.
+Fill the gap: Training gains happen during ___, not during the workout. | Recovery, when the body repairs and adapts.
+@sub Mind and body
+Mini-lesson: Blood pressure | Two numbers: systolic (pressure when the heart beats) over diastolic (between beats). Around 120/80 is healthy; consistently 140/90 or above is high. It often has no symptoms, so regular checks matter.
+Mini-lesson: Cholesterol | LDL is "bad" cholesterol that can clog arteries; HDL is "good" and carries cholesterol away. Diet, exercise and sometimes medicines (statins) manage it.
+Mini-lesson: Type 2 diabetes | The body doesn't respond properly to insulin, so blood sugar stays high. It's strongly linked to weight, inactivity and genetics. Lifestyle changes can prevent or even reverse early cases.
+Mini-lesson: Heart attack warning signs | Chest pressure, pain spreading to the arm or jaw, breathlessness, sweating and nausea. Women may have subtler symptoms. Call emergency services immediately; don't drive yourself.
+Mini-lesson: FAST for strokes | Face drooping, Arm weakness, Speech difficulty, Time to call emergency services. Fast treatment can save brain function: every minute counts.
+Mini-lesson: Cancer screening | Tests like mammograms, cervical smears and bowel tests find cancer early, when it's easiest to treat. Ask your doctor which screenings are recommended for your age.
+Mini-lesson: Smoking | Smoking is the leading preventable cause of death worldwide. Benefits of quitting start within hours, and after 10 to 15 years risk of heart disease drops close to that of a non-smoker. Support and medication double the chances of success.
+Mini-lesson: Alcohol | Even moderate drinking carries some risk, and risk rises with amount. Many health bodies advise keeping weekly intake low and having alcohol-free days.
+Mini-lesson: Vaccination schedules | Vaccines are timed to protect when children are most vulnerable. Herd immunity protects those who can't be vaccinated when enough people are immune.
+Mini-lesson: Antibiotic resistance | Bacteria evolve to survive antibiotics when drugs are overused or not finished as directed. Resistant infections are growing, so use antibiotics only when prescribed.
+Mini-lesson: First aid for bleeding | Press firmly on the wound with a clean cloth, keep pressing, raise the limb if possible and call for help for serious bleeding. Don't remove soaked cloth; add more on top.
+Mini-lesson: CPR | If someone isn't breathing, call emergency services and push hard and fast in the centre of the chest, about 100 to 120 times a minute, to keep blood flowing until help or a defibrillator arrives.
+Mini-lesson: Choking | If someone can't cough or speak: give up to 5 back blows between the shoulder blades, then up to 5 abdominal thrusts (Heimlich). Call emergency services if it doesn't clear.
+Mini-lesson: Burns first aid | Cool a burn under running cool water for 20 minutes, remove jewellery nearby and cover with cling film. Don't use ice, butter or toothpaste.
+Mini-lesson: Posture and back pain | Most back pain eases within weeks, and staying gently active helps recovery more than bed rest. See a doctor if there's numbness, weakness or loss of bladder control.
+Mini-lesson: Hearing protection | Noise over about 85 dB can damage hearing over time, and the damage is permanent. Use earplugs at concerts and keep headphone volume below 60% in long sessions.
+Mini-lesson: Dental health | Brush twice a day with fluoride toothpaste and clean between teeth daily. Sugary food and drinks feed bacteria that produce acid, causing cavities.
+Mini-lesson: Mental health first aid | If someone is struggling, listen without judgement, ask directly about their wellbeing and encourage professional help. If there's immediate risk of harm, contact emergency services or a crisis line.
+Mini-lesson: Loneliness and health | Chronic loneliness is associated with health risks comparable to smoking in some studies. Regular contact, volunteering and joining groups help.
+Mini-lesson: Screen time and kids | Guidelines emphasise content quality, sleep and activity over a fixed number of hours. Keep devices out of bedrooms and make time for play and face-to-face interaction.
+Myth vs. Fact: "You lose most body heat through your head." | Myth. Heat loss is proportional to exposed area; the head is only about 7 to 10% of it. Cover any exposed skin in the cold.
+Myth vs. Fact: "Sugar makes children hyperactive." | Myth. Controlled studies find no effect; parents who think their child had sugar rate them more hyperactive, showing expectation at work.
+Myth vs. Fact: "Cold weather causes colds." | Myth. Viruses cause colds. They spread more in winter because people spend more time together indoors, and cold air may weaken nasal defences.
+Myth vs. Fact: "You need to drink eight glasses of water a day." | Myth. Needs vary with size, climate and activity, and food and other drinks count. Drinking when thirsty is fine for most healthy people.
+Spot the error: "I feel fine, so I don't need a check-up." | Many conditions such as high blood pressure, diabetes and early cancers have no symptoms at first. Screening is meant to catch problems before they show.
+Fill the gap: A balanced approach to health combines nutrition, movement, sleep, ___ and connection. | Stress management (and avoiding harmful substances).

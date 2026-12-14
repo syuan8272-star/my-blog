@@ -1,0 +1,79 @@
+@topic thinking
+@plain
+@sub Pareto and leverage
+Mini-lesson: The 80/20 rule | Vilfredo Pareto noticed that about 80% of Italy's land was owned by 20% of the people. The pattern recurs: roughly 80% of results often come from 20% of causes. It's a rule of thumb about imbalance, not an exact law.
+Scenario: Applying 80/20 to your inbox | You get 100 emails a day, but 5 senders account for most that matter. Filter those senders to the top and batch the rest. You've cut effort without cutting results.
+Try this: Find your 20% | List your tasks this week. Mark the ones that produced most of the value. Then ask what you could drop, delegate or do less perfectly among the rest.
+Common mistake: Treating 80/20 as exact | The ratio isn't always 80/20; it could be 90/10 or 70/30. The insight is that effects are usually unevenly distributed, so look for the vital few.
+Case study: A bakery's menu | A bakery finds that three of its 30 items give most of its profit. It simplifies the menu, cuts waste and improves those three. Less choice, higher profit, easier work.
+Mini-lesson: Leverage | Leverage means getting outsized results from your input: tools, other people, code, money or media. A lever lets a small push move a heavy rock. Ask: what multiplies my effort?
+Compare: Effort vs. impact | Effort measures how hard you work; impact measures what changes. Busy people can spend huge effort on low-impact tasks. Prioritise by impact per unit of effort.
+Mini-lesson: Diminishing returns | Each extra unit of effort gives less benefit than the last. The first hour of study helps most; the fifth hour adds little. Stop when the next unit costs more than it returns.
+Rule of thumb: The 90% done trap | The last 10% of polish often takes as long as the first 90%. For many tasks, "good enough" at 90% is the best use of time; reserve perfection for what truly matters.
+Mini-lesson: Bottlenecks (theory of constraints) | A system moves only as fast as its slowest step. Improving anything else is wasted effort. Find the bottleneck, fix it, then find the next one.
+Scenario: The slow approval step | A team writes reports in 2 days but waits 5 days for sign-off. Making writing faster changes nothing. Streamline the approval, and the whole process speeds up.
+Mini-lesson: The Matthew effect | "To those who have, more will be given." Early advantages compound: well-known authors get more readers, top students get more help. It shows why early momentum matters.
+Mini-lesson: Power laws | Many things follow a pattern where a few items are huge and most are tiny: city sizes, website traffic, book sales. In such a world, averages mislead, and a few winners dominate.
+Quick check: Which is more useful to cut: 20% of low-value tasks or 20% of high-value tasks? | Low-value ones, obviously. The point of the 80/20 lens is to cut effort where it returns the least.
+@sub Inversion
+Mini-lesson: Inversion | Charles Munger often quoted Jacobi: "Invert, always invert." Instead of asking how to succeed, ask how you'd fail, then avoid those things. Avoiding stupidity is easier than seeking brilliance.
+Try this: Invert your goal | Goal: a happy marriage. Inverted: how would I ruin it? Ignore, criticise, hide things, and never apologise. Now do the opposite. Inversion turns vague ideals into a concrete to-avoid list.
+Scenario: Inverting a product launch | Instead of "how do we make this launch great?", ask "what would make it fail?" Late delivery, confusing pricing, no support. Then fix each. A pre-mortem is inversion in practice.
+Case study: Charles Munger's idea of what to avoid | Munger said, "All I want to know is where I'm going to die, so I'll never go there." He used inversion in investing by first listing the mistakes to avoid, such as leverage and fraud.
+Mini-lesson: Pre-mortem | Before a project starts, imagine it has failed spectacularly. Write down why. It frees people to voice worries, and the list becomes your risk plan.
+Compare: Forward thinking vs. backward thinking | Forward: start from where you are and move to the goal. Backward (also inversion): start from the end result and work out what must be true just before it, step by step.
+Mini-lesson: Via negativa | Improvement by removal. Often the fastest way to get healthier is to stop smoking or cut sugar, rather than adding supplements. Ask what you can subtract.
+Rule of thumb: Don't be stupid before being brilliant | Avoiding big errors usually beats chasing clever gains. In investing, avoiding large losses matters more than finding the best stock.
+Scenario: Writing a good email by inversion | What makes an email bad? Long, unclear, no ask. Do the opposite: short, clear, one ask. The inverted checklist is easier than abstract advice.
+Common mistake: Only thinking about success | Teams that picture only the best case miss risks. Add: "What would have to be true for this to fail?"
+Quick check: A pre-mortem asks you to imagine what? | That the project has already failed, and to explain why. It brings up risks that optimism hides.
+@sub Second-order thinking
+Mini-lesson: Second-order consequences | First-order thinking asks "what happens next?" Second-order asks "and then what?" Banning a cheap fuel may cut pollution now, but may also push people to use something worse. Think through the chain.
+Case study: Cobra effect | In colonial Delhi, the government paid a bounty for dead cobras. People began breeding cobras for cash. When the scheme ended, breeders released them, and there were more cobras than before. The incentive backfired.
+Case study: Prohibition | The US banned alcohol in 1920 to reduce drinking and crime. A black market arose, organised crime grew, and many people kept drinking. The law was repealed in 1933.
+Case study: Rabbits in Australia | Rabbits were introduced in 1859 for hunting. With no natural predators, they spread across the continent, devastating farmland and native wildlife. A small decision, a huge consequence.
+Mini-lesson: Unintended consequences | Actions in complex systems have effects nobody planned. Robert Merton listed causes: ignorance, error, short-term focus and shifting incentives. Consider who else is affected.
+Try this: Ask "and then what?" three times | Decision: give your team free snacks. Then what? They stay at the office. Then what? Fewer lunch breaks outside. Then what? Less rest and perhaps burnout. Three levels often reveal surprises.
+Mini-lesson: Goodhart's law | "When a measure becomes a target, it ceases to be a good measure." If a call centre is judged on call length, agents rush callers off the phone. Choose targets carefully, and watch for gaming.
+Scenario: Pricing a discount | A shop gives a big discount to attract customers. First-order: sales rise. Second-order: customers learn to wait for sales, and regular price buyers vanish. Think about habits you create.
+Mini-lesson: Feedback loops | In reinforcing loops, change feeds on itself (viral growth, panic selling); in balancing loops, change is resisted (a thermostat). Spotting which loop operates tells you how a system will behave.
+Compare: Short-term vs. long-term effects | Many choices feel good now and bad later (junk food, cramming) or hard now and good later (exercise, saving). Always look at both horizons.
+Rule of thumb: Who benefits and who pays? | Follow incentives and consequences through the system. A policy that helps one group may impose hidden costs on another.
+Common mistake: Fixing symptoms | A quick fix, like more coffee for tiredness, can make the underlying problem (lack of sleep) worse. Ask what the root cause is.
+@sub First principles
+Mini-lesson: First-principles thinking | Break a problem into its basic truths, and then build up from there rather than copying what others do. It's the opposite of reasoning by analogy ("this is how it's always done").
+Case study: Musk and battery costs | Elon Musk reportedly asked what a battery's raw materials cost on the market, and found they were far cheaper than finished packs. That insight suggested batteries could get much cheaper by changing how they're made.
+Case study: The Wright brothers | Instead of copying birds, they tested wing shapes in a wind tunnel and measured lift, finding earlier published data was wrong. Starting from measured facts gave them a working design.
+Step by step: First-principles method | 1) State the problem. 2) List your assumptions. 3) Challenge each: is it a fact or a habit? 4) Identify the basic truths. 5) Build a new solution from those.
+Try this: First principles for your lunch budget | Instead of "lunch costs £10," ask: what's the cost of ingredients, time and delivery? Perhaps cooking in bulk gives meals at £2. The assumption was the barrier.
+Compare: Analogy vs. first principles | Reasoning by analogy copies what works elsewhere: fast and mostly fine. First principles starts from fundamentals: slower but can find a new way. Use analogy for routine, first principles for stuck problems.
+Mini-lesson: The Five Whys | Ask "why?" repeatedly to reach root causes. The machine stopped. Why? A fuse blew. Why? Overloaded bearing. Why? No lubricant. Why? The pump wasn't working. Why? The shaft was worn. Fix the root, not the symptom.
+Mini-lesson: Assumption audit | List what you take for granted ("we must have a physical store") and mark which you've verified. Test the shakiest, since one false assumption can undermine the whole plan.
+Mini-lesson: Occam's razor | When explanations fit equally well, prefer the one with fewer assumptions. It helps you decide what to check first.
+Mini-lesson: Hanlon's razor | "Never attribute to malice that which can be adequately explained by stupidity (or mistakes)." Before assuming a colleague meant harm, consider forgetfulness, confusion or overload.
+Mini-lesson: The map is not the territory | Models, maps and metrics simplify reality. They're useful but leave things out. When reality contradicts the model, trust reality and update the model.
+Scenario: Rethinking a commute | "I must drive to work." First principles: I need to arrive by 9 am, with my laptop, and ideally exercise. Train plus cycling might meet all three, saving money.
+Common mistake: Rebuilding everything from scratch | First principles takes effort. Use it where the stakes are high or conventional approaches have failed. For everyday decisions, borrowing proven methods is smart.
+@sub Thinking tools
+Mini-lesson: Circle of competence | Know the areas you truly understand and stick to them, being humble outside. Warren Buffett says the size of the circle matters less than knowing its edges.
+Mini-lesson: Opportunity cost | The true cost of a choice is the next-best alternative you give up. Spending Saturday on a chore costs the hike you could've done. Always ask, "compared to what?"
+Mini-lesson: Margin of safety | Build in a buffer for errors and surprises: bridges are designed for far more than expected loads. In life, leave extra time, money and capacity.
+Mini-lesson: Regret minimisation | Imagine yourself at 80 and ask which choice you'd regret not making. It reduces fear in decisions about careers, relationships and risk.
+Mini-lesson: Expected value | Multiply each outcome by its probability and sum. A 20% chance of £500 is worth £100. It helps compare uncertain choices, though risk tolerance matters too.
+Mini-lesson: Reversible vs. irreversible decisions | Make reversible decisions quickly and irreversible ones carefully. Jeff Bezos calls them two-way and one-way doors. Most are two-way.
+Mini-lesson: Probabilistic thinking | Think in likelihoods rather than yes/no. "70% likely" makes you ready for the 30%. It improves planning and helps you avoid being blindsided.
+Mini-lesson: Bayesian updating | Start with a prior belief, then adjust it as evidence arrives, weighing how strong the evidence is. Big claims need strong evidence; weak evidence moves you only a little.
+Mini-lesson: The Lindy effect | The longer something nonperishable has survived, the longer it's likely to survive. Books read for 100 years will probably still be read in 100 years. Useful for judging ideas and technologies.
+Mini-lesson: Chesterton's fence | Before removing a fence, find out why it was built. If you don't see its purpose, don't tear it down yet. Applies to old rules, processes and traditions.
+Mini-lesson: Local vs. global optimum | Improving one part of a system can hurt the whole. A department cutting costs by delaying payments might harm supplier relationships. Check overall effects.
+Mini-lesson: Inertia | Systems, organisations and people tend to keep doing what they've been doing. Change needs a force: a clear reason, a trigger or an easier path.
+Mini-lesson: Critical mass | The point where a change becomes self-sustaining, such as the number of users after which a network grows on its own. Before it, effort feels futile; after it, momentum carries things.
+Mini-lesson: Network effects | A product gets more valuable as more people use it: a phone with only one user is useless. It explains why messaging apps and marketplaces tend to be dominated by a few players.
+Mini-lesson: Compounding | Small, consistent gains build on previous ones, in money, skills and relationships. The early stage feels slow; the later stage feels explosive.
+Mini-lesson: Entropy in systems | Without maintenance, things drift toward disorder: homes get messy, code gets tangled, teams lose focus. Regular upkeep prevents decay.
+Mini-lesson: The Dunning-Kruger caution | When you're new to something, you don't know what you don't know. Seek expert feedback, and treat early confidence with some suspicion.
+Mini-lesson: Mental model latticework | Charlie Munger urged building a toolkit of models from many fields, such as physics, biology and psychology, so you see problems from several angles instead of one.
+Quick check: What is Chesterton's fence? | A rule of thumb: don't remove something until you understand why it was put there.
+Fill the gap: The cost of the best alternative you give up is called the ___ cost. | Opportunity.
+Common mistake: Using one model for everything | If all you have is a hammer, everything looks like a nail. Switch lenses: ask what an economist, a biologist and a user would say.
+Try this: Make your own 'rules of thumb' list | Write three problems you face regularly and the model that fits each: Pareto for priorities, inversion for risks, second-order for policy. Keep it somewhere visible.

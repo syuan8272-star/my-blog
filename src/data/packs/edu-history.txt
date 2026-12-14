@@ -1,0 +1,58 @@
+@topic history
+@plain
+@sub Ideas that changed the world
+Mini-lesson: The Agricultural Revolution | Around 10,000 years ago in places like the Fertile Crescent, people began farming. It allowed settled villages, surplus food and specialised jobs, but also brought disease, hierarchy and harder labour for many.
+Mini-lesson: The invention of writing | Writing arose in Mesopotamia around 3400 BCE, probably first to record trade and taxes on clay tablets. It let knowledge outlast memory and made large states possible.
+Mini-lesson: The printing press | Around 1440 Johannes Gutenberg's movable-type press made books cheap. Literacy rose, ideas spread quickly, and it fed the Reformation and Scientific Revolution.
+Mini-lesson: The Scientific Revolution | From the 1500s to 1600s, thinkers like Copernicus, Galileo and Newton replaced authority with observation, experiment and mathematics, changing how people understood nature.
+Mini-lesson: The Enlightenment | An 18th-century movement that championed reason, individual rights and questioning authority. It influenced the American and French revolutions and modern ideas of democracy and human rights.
+Mini-lesson: The Industrial Revolution | Starting in Britain in the late 1700s, steam power and factories replaced hand production. Living standards eventually rose, but early industrial workers faced long hours, crowded cities and child labour.
+Mini-lesson: The Magna Carta | Signed in 1215, it forced King John to accept that the king was subject to law. It's a milestone toward constitutional government, though it first protected mainly the barons.
+Mini-lesson: Democracy in Athens | In 5th-century BCE Athens, citizens voted directly on laws. But citizenship excluded women, slaves and foreigners, so only a minority took part. It shows both the ideal and the limits of early democracy.
+Mini-lesson: The Roman Republic's legacy | Rome had elected officials, a senate and written laws. It inspired later systems of checks and balances, including those in the US Constitution.
+Mini-lesson: The Silk Road | A network of trade routes linking China, Central Asia and the Mediterranean. It carried silk, spices, religions, technologies like paper and, in the 1300s, the Black Death.
+Mini-lesson: The Black Death | A plague that killed perhaps a third to half of Europe's people in the 1340s. Labour shortages raised wages, weakened feudalism and changed society.
+Mini-lesson: The Islamic Golden Age | From roughly the 8th to 13th centuries, scholars in Baghdad, Cordoba and Cairo advanced mathematics, medicine and astronomy, and preserved Greek texts. The word "algebra" comes from al-Khwarizmi's work.
+Mini-lesson: The Renaissance | A cultural rebirth beginning in 14th-century Italy that revived classical learning and prized humanism, art and inquiry. Leonardo, Michelangelo and Machiavelli come from this era.
+Mini-lesson: The Columbian Exchange | After 1492, crops, animals and diseases crossed the Atlantic. Potatoes and maize fed Old World populations, while diseases like smallpox devastated the Americas' people.
+Mini-lesson: The abolition of slavery | The Atlantic slave trade forcibly transported about 12 million Africans. Abolitionist movements, enslaved people's resistance and economic change led Britain to ban slavery in its empire in 1833 and the US in 1865.
+Mini-lesson: The Haitian Revolution | Enslaved people in Saint-Domingue rebelled in 1791 and founded Haiti in 1804, the first state to emerge from a successful slave revolt. It shook the slaveholding world.
+Mini-lesson: Women's suffrage | Campaigns for the vote spread across the 19th and 20th centuries. New Zealand granted it in 1893, Britain partly in 1918 and fully in 1928, and the US in 1920.
+Mini-lesson: The Green Revolution | In the mid-20th century, high-yield crops, fertiliser and irrigation, led by Norman Borlaug, boosted harvests and averted famines, saving an estimated billion lives, though with environmental costs.
+Mini-lesson: The eradication of smallpox | A vaccination campaign led by the WHO ended smallpox, which had killed hundreds of millions. The last natural case was in 1977, and it was declared eradicated in 1980.
+Mini-lesson: The Universal Declaration of Human Rights | Adopted by the UN in 1948 after World War II, it set out basic rights for all people. Though not legally binding, it shaped many national constitutions and treaties.
+@sub Causes and consequences
+Mini-lesson: Why the Roman Empire fell | There's no single cause: economic troubles, political instability, overstretched armies, plague and pressure from migrating peoples all contributed. The western empire ended in 476 CE; the eastern half continued as Byzantium until 1453.
+Mini-lesson: Causes of World War I | Often summarised as militarism, alliances, imperialism and nationalism. The assassination of Archduke Franz Ferdinand in 1914 triggered a chain of alliances that turned a regional crisis into a world war.
+Mini-lesson: The Treaty of Versailles | The 1919 treaty ending WWI punished Germany with reparations and territory loss. Many historians argue its resentments and economic strain helped create conditions for Nazi rise, though it wasn't the only cause.
+Mini-lesson: The Great Depression | After the 1929 stock market crash, bank failures, falling demand and unemployment spread worldwide. It led governments to take a bigger economic role, such as the New Deal in the US, and fed political extremism in some countries.
+Mini-lesson: Rise of fascism | Economic crisis, fear of communism, national humiliation and charismatic leaders helped Mussolini and Hitler gain support in the 1920s and 1930s. Weak democratic institutions let them dismantle freedoms step by step.
+Mini-lesson: The Holocaust | Nazi Germany systematically murdered six million Jews and millions of others between 1941 and 1945. It reminds us how prejudice, propaganda and obedience can lead to atrocity, and why remembering matters.
+Mini-lesson: Decolonisation | After WWII, empires faced independence movements and many colonies became states, including India in 1947 and much of Africa around 1960. Legacies of colonial borders and economies still shape these regions.
+Mini-lesson: The Cold War | A rivalry between the US and the Soviet Union from the late 1940s to 1991. It never became direct war between them but shaped proxy wars, the nuclear arms race and the space race.
+Mini-lesson: The Cuban Missile Crisis | In 1962 the US discovered Soviet missiles in Cuba. A tense 13-day standoff nearly caused nuclear war and ended with a deal: missiles withdrawn in exchange for a US pledge not to invade and removal of missiles from Turkey.
+Mini-lesson: The Civil Rights Movement | In the 1950s and 60s, African Americans and allies challenged segregation using boycotts, marches and legal action. It led to the Civil Rights Act (1964) and Voting Rights Act (1965).
+Mini-lesson: The fall of the Berlin Wall | Border controls opened in November 1989 after protests across Eastern Europe. Germany reunified in 1990 and the Soviet Union dissolved in 1991.
+Mini-lesson: The French Revolution | Begun in 1789 amid debt, food shortages and inequality, it overthrew the monarchy and proclaimed liberty, equality and fraternity. It also saw the Terror and the rise of Napoleon.
+Mini-lesson: The American Revolution | Colonists rebelled against British taxation without representation, declaring independence in 1776. The new republic's Constitution influenced other countries' governments.
+Mini-lesson: The Russian Revolutions | In 1917, WWI losses and hunger toppled the Tsar, and later that year the Bolsheviks under Lenin seized power. It created the Soviet Union and inspired communist movements worldwide.
+Mini-lesson: Partition of India | When British rule ended in 1947, India was divided into India and Pakistan. Millions were displaced and as many as a million died in violence, leaving lasting tensions.
+Mini-lesson: Apartheid and its end | South Africa's system of racial segregation lasted from 1948 until the early 1990s. Internal resistance, sanctions and negotiations led to democratic elections in 1994 and Nelson Mandela's presidency.
+Mini-lesson: The Rwandan genocide | In 1994, about 800,000 Tutsi and moderate Hutu were killed in around 100 days. It shows how hate propaganda and international inaction can enable mass killing.
+Mini-lesson: The 2008 financial crisis | Risky mortgage lending and complex financial products collapsed the US housing market, spreading through global banks. Governments bailed out banks, and a deep recession followed.
+Mini-lesson: The Industrial Revolution and the environment | Burning coal powered growth but also began the rise in atmospheric CO₂ that drives climate change today. Choices made then still affect us.
+@sub Thinking like a historian
+Key idea: Primary vs. secondary sources | Primary sources come from the time, such as letters, diaries and photographs. Secondary sources, like textbooks, interpret them. Good history compares both.
+Key idea: Bias in sources | Every source has a viewpoint. Ask who made it, why, for whom and what they left out. A king's chronicle and a peasant's diary tell different stories about the same war.
+Key idea: Correlation, causation and context | Events seldom have one cause. Historians weigh long-term conditions, short-term triggers and chance, and avoid judging past people only by present standards.
+Mini-lesson: Presentism | Judging the past by today's values. It's useful to say that slavery was wrong, but understanding why people at the time defended it helps us see how injustice persists.
+Mini-lesson: History is written by the victors? | Often, but not always: later historians use sources from the losers, archaeology and oral tradition to show other sides. Whose voices survive in the record matters.
+Mini-lesson: Oral history | Spoken accounts passed down or recorded from people who lived through events. They capture experiences missing from documents but need to be checked against other evidence for accuracy.
+Mini-lesson: Archaeology | The study of material remains: tools, buildings, bones. Methods like carbon dating and DNA analysis reveal how people lived, including those who left no writing.
+Mini-lesson: Counterfactuals | Asking "what if?" helps clarify what mattered. But historians use it to test causal claims, not to claim that alternatives were certain.
+Mini-lesson: Myth-busting: Vikings and horned helmets | No evidence shows Viking warriors wore horned helmets; the image comes from 19th-century opera costumes. Real helmets were plain caps of iron.
+Mini-lesson: Myth-busting: Medieval people thought the Earth was flat | Educated medieval Europeans knew the Earth was round; the flat-Earth story was popularised in the 1800s. Columbus's critics argued about size, not shape.
+Mini-lesson: Myth-busting: Napoleon was short | He was about 5'6" or 5'7" (around 1.69 m), average for his time. The myth came from confusion between French and English inches and British cartoons.
+Mini-lesson: Learning from the past | History doesn't repeat exactly, but patterns recur: economic crises, propaganda, scapegoating. Studying them helps recognise warning signs and avoid assumptions that "it can't happen here."
+Spot the error: "History is just dates and names to memorise." | Dates are scaffolding; the real work is explaining why events happened and how they connect to us. Ask "why?" and "so what?" for each.
+Fill the gap: The period before written records is called ___. | Prehistory. Knowledge of it comes from archaeology rather than texts.

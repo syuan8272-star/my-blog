@@ -1,0 +1,26 @@
+@topic work
+@plain
+@sub More project and time management
+Mini-lesson: Time vs. effort estimates | A task may need 2 hours of effort but 2 days of elapsed time if you wait for others. Estimate both, and share the elapsed time with stakeholders.
+Mini-lesson: Task switching cost | Jumping between tasks can eat 20% or more of productive time. Batch similar work and protect long blocks for important projects.
+Mini-lesson: Batching communication | Check messages at set times, such as 11 am and 3 pm. Tell colleagues how to reach you for urgent matters.
+Mini-lesson: The Pomodoro for projects | Work in 25-minute sprints with short breaks. Counting completed Pomodoros gives a more honest measure of progress than hours at the desk.
+Mini-lesson: Backwards planning | Start from the deadline and work backwards: what must be done the week before, the day before? It exposes hidden steps and shows whether the timeline is realistic.
+Mini-lesson: Pre-work and lead times | Anything with a lead time, such as ordering parts, booking a venue or waiting for approvals, should begin first. Lead items often set the schedule.
+Mini-lesson: Parallel vs. sequential tasks | Tasks that don't depend on each other can run at the same time and save calendar time. Check your plan for needless sequencing.
+Mini-lesson: Brooks' law | "Adding manpower to a late software project makes it later." New people need onboarding and add communication overhead. Reduce scope or move the deadline instead.
+Mini-lesson: Nine women can't make a baby in a month | Some tasks can't be split up. If work is sequential or indivisible, more people won't speed it up.
+Mini-lesson: The 90% done syndrome | Teams report "90% done" for a long time because the last bits (testing, edge cases, polish) are underestimated. Measure completed tasks, not feelings.
+Mini-lesson: Definition of ready | Before starting a task, check that you have the information, access and decisions you need. Starting too early leads to rework and delays.
+Mini-lesson: Timeboxing exploration | When a task is uncertain, set a fixed time for investigation, such as two hours, and then reassess. It prevents rabbit holes.
+Mini-lesson: Rule of three for communication | If a topic has bounced back and forth three times in writing, switch to a call. It's quicker and avoids misunderstanding.
+Mini-lesson: Daily plan in three lines | Each morning write: today's must-do, today's should-do and what I'll ignore. Having the "ignore" line is the real discipline.
+Mini-lesson: Interruption management | Block focus time, use a status message and agree "office hours" for questions. Gloria Mark found it takes over 20 minutes to regain focus after an interruption.
+Mini-lesson: Meeting-free days | Some teams reserve a day without meetings for deep work. Productivity and satisfaction often rise because people get unbroken time.
+Mini-lesson: Delegating effectively | Explain the outcome, context, deadline and decision rights, check in at set points, and accept different methods. Delegating tasks you do well but others can learn frees time for higher-value work.
+Mini-lesson: Asking for deadlines | When given a task, ask "When do you need this by?" and "What's the priority compared with my other work?" It prevents mismatched expectations.
+Mini-lesson: Visual project tracking | A board or chart that everyone sees reveals bottlenecks, workload and progress at a glance, without extra status meetings.
+Mini-lesson: Learning from past projects | Keep a short log of estimates versus actuals, issues and lessons. Reviewing it before starting the next project makes your forecasting steadily better.
+Quick check: What does backwards planning start from? | The deadline or end goal, working back to what must happen when.
+Fill the gap: The chain of dependent tasks that sets the minimum project duration is the ___ path. | Critical.
+Spot the error: "We're behind, so let's add five people." | Brooks' law: new people often slow things down at first. Consider cutting scope or moving the date.

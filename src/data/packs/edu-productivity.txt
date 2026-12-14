@@ -1,0 +1,74 @@
+@topic work
+@plain
+@sub Focus and attention
+Mini-lesson: Deep work | Cal Newport's term for distraction-free concentration on demanding tasks. It produces high-quality output quickly. Schedule blocks of 60 to 90 minutes, phone away, one task only.
+Mini-lesson: Attention residue | When you switch tasks, part of your attention stays on the previous one. Checking email mid-project leaves residue that lowers performance. Batch messages into set times.
+Step by step: The Pomodoro technique | 1) Choose one task. 2) Work 25 minutes with no distractions. 3) Take a 5-minute break. 4) After four rounds, take a longer 15 to 30 minute break. The timer makes starting easy and breaks prevent fatigue.
+Mini-lesson: Single-tasking | Doing one thing at a time is faster and has fewer errors than juggling. Close extra tabs, silence notifications and finish before switching.
+Mini-lesson: Notifications | Each ping can cost minutes of refocus. Turn off non-essential alerts, and check apps on your schedule rather than theirs.
+Mini-lesson: Peak energy hours | Most people have a few high-energy hours daily, often late morning. Put demanding work there and save routine tasks like email for lower-energy periods.
+Mini-lesson: The 90-minute cycle | Attention naturally fades after about 90 minutes. Short breaks involving movement, daylight or a snack restore focus better than scrolling.
+Mini-lesson: Boredom helps | Idle moments let the mind wander and make creative connections. Constant phone use in every gap removes that space. Try waiting without your phone sometimes.
+Mini-lesson: Environment cues | Work in the same place for work, with a tidy desk and tools ready. Your brain learns the cue and settles into focus faster.
+Mini-lesson: Music while working | Instrumental music or ambient sound can help routine tasks; lyrics tend to interfere with reading and writing. Test which suits you.
+Myth vs. Fact: "Working longer hours means getting more done." | Myth. Output drops with fatigue. Studies of long work weeks show diminishing returns and more mistakes after about 50 hours.
+Spot the error: "I'll just check my phone for a second." | One glance often becomes ten minutes and a lost train of thought. Put the phone in another room during focused work.
+@sub Planning and priorities
+Mini-lesson: The Eisenhower matrix | Sort tasks by urgent and important. Important and urgent: do now. Important not urgent: schedule (this is where growth lives). Urgent not important: delegate. Neither: drop.
+Mini-lesson: The Pareto principle | Often about 80% of results come from 20% of efforts. Identify which activities produce most of your results and give them priority.
+Step by step: Planning your day | 1) Choose the 1 to 3 most important tasks. 2) Estimate time and add buffer. 3) Schedule them in your best hours. 4) Fit small tasks around them. Do the important ones first.
+Mini-lesson: Eat the frog | Do your hardest or most dreaded task first. Once it's done, the rest of the day feels easy, and you avoid the energy drain of avoiding it.
+Mini-lesson: Time blocking | Assign tasks to specific calendar slots instead of using a loose to-do list. It forces you to face how much fits in a day and protects time for deep work.
+Mini-lesson: The two-minute rule | If a task takes under two minutes, do it now. It's quicker than tracking it. For habits, scale a new habit down to two minutes to start.
+Mini-lesson: Parkinson's law | Work expands to fill the time available. Setting shorter deadlines for yourself sharpens focus.
+Mini-lesson: Saying no | Every yes is a no to something else. Say no politely and clearly: "I can't take that on right now." Protecting priorities means declining good-but-lesser opportunities.
+Mini-lesson: Weekly review | Spend 20 to 30 minutes each week looking at what you did, what's coming and what matters most. It prevents drift and catches loose ends.
+Mini-lesson: Getting Things Done (GTD) | David Allen's system: capture everything in a trusted place, clarify what each item needs, organise it, review regularly, and then engage. Getting tasks out of your head reduces stress.
+Mini-lesson: Done is better than perfect | Perfectionism delays finishing. Ship a good-enough version, gather feedback and improve. Most work benefits more from iteration than from endless polishing.
+Mini-lesson: Break big tasks down | "Write report" is vague; "list five headings" is a clear first step. Small, concrete actions are easier to start and track.
+Mini-lesson: Estimating time | Multiply your gut estimate by 1.5 or 2, since we underestimate. Track how long things actually take to calibrate yourself.
+Mini-lesson: Decision fatigue | Making many decisions drains mental energy and leads to poorer choices later in the day. Reduce small decisions with routines, such as a standard breakfast, and make big decisions early.
+Myth vs. Fact: "Being busy means being productive." | Myth. Busyness is activity; productivity is progress on what matters. Review whether your work leads to the outcomes you want.
+Spot the error: "My to-do list has 60 items, so I'll do them in order." | Not all tasks are equal. Prioritise by impact and deadlines; some items probably shouldn't be on the list at all.
+@sub Study and learning skills
+Step by step: SQ3R reading method | 1) Survey headings. 2) Question: turn headings into questions. 3) Read to answer them. 4) Recite from memory. 5) Review. It turns passive reading into active learning.
+Mini-lesson: Active recall | Closing the book and recalling from memory beats re-reading. Use flashcards, practice questions or write a summary from memory.
+Mini-lesson: Cornell notes | Divide a page into notes, cues and a summary. Write notes in the main area, questions in the cue column, and summarise at the bottom. It builds in review.
+Mini-lesson: Mind maps | Visual diagrams with a central idea and branches. They're useful for seeing connections and planning, though for memorising facts retrieval practice works better.
+Mini-lesson: Study in short, regular sessions | Five 45-minute sessions across the week beat one 4-hour session before a test. Spacing helps memory and avoids burnout.
+Mini-lesson: Practice tests | Old exam papers show the format and highlight your weak spots. Testing yourself is among the most effective study techniques.
+Mini-lesson: Learn the basics first | Build understanding of core principles before details. A strong framework makes new facts easier to attach and remember.
+Mini-lesson: Deliberate practice | Anders Ericsson found experts improve through focused practice on specific weaknesses with feedback, slightly beyond their comfort zone, not just repetition of what's easy.
+Mini-lesson: The 80/20 of learning a skill | Josh Kaufman suggests that about 20 hours of focused practice can get you from zero to competent in many skills. Break the skill down, learn enough to self-correct and practise the most important parts.
+Mini-lesson: Speed reading myths | Studies find that reading much faster costs comprehension. Better strategies: preview the text, set a purpose and adjust speed to difficulty.
+Mini-lesson: Note-taking by hand vs. laptop | Research suggests handwriting forces you to summarise rather than transcribe, which can improve understanding, though findings are mixed. Whatever you use, process notes in your own words.
+Mini-lesson: Take breaks to learn | Short rests let the brain consolidate. Studies show that after practising a skill, brief rests lead to rapid gains, so don't skip them.
+Fill the gap: Mixing different topics in a study session is called ___. | Interleaving.
+@sub Habits and routines
+Mini-lesson: Morning routines | A consistent start lowers decision fatigue and sets the tone. It need not be elaborate: a glass of water, daylight and a first task can be enough.
+Mini-lesson: Habit tracking | Marking each day you complete a habit gives visual proof of progress and motivates you to keep the streak. Keep the tracker simple and visible.
+Mini-lesson: The "never miss twice" rule | Missing one day is fine; missing two begins a new habit of not doing it. Return the next day, even with a tiny version.
+Mini-lesson: Make it obvious, easy and satisfying | Good habits: put cues in plain sight, reduce steps, and reward yourself immediately. Bad habits: hide cues, add friction and make it unrewarding.
+Mini-lesson: Friction | Adding small obstacles reduces unwanted behaviour: log out of social apps, keep sweets out of sight. Removing obstacles helps good ones: lay out gym clothes the night before.
+Mini-lesson: Keystone habits | Some habits trigger positive changes elsewhere. Regular exercise often leads people to eat better and sleep better.
+Mini-lesson: Evening shutdown | End the day by reviewing what's done, writing tomorrow's top tasks and closing your work. It helps your mind disengage and improves sleep.
+Mini-lesson: Journaling | Writing for five minutes about your thoughts or goals clarifies thinking, reduces stress and tracks progress over time. It doesn't have to be polished.
+Mini-lesson: Rest is productive | Breaks, holidays and sleep restore capacity. Studies of top performers like musicians show they practise intensely in short sessions and rest well.
+Mini-lesson: Digital minimalism | Using technology intentionally instead of by default: remove apps that don't serve you, set specific times for social media, and replace scrolling with chosen activities.
+Mini-lesson: Batching | Group similar small tasks, such as replying to messages or paying bills, into one session. It reduces switching and saves time.
+Step by step: Overcoming procrastination | 1) Name why you're avoiding it. 2) Shrink the task to a five-minute start. 3) Remove distractions. 4) Begin and commit to just five minutes. 5) Reward yourself afterwards.
+Myth vs. Fact: "Successful people just have more willpower." | Myth. Research finds people with strong self-control mostly avoid temptation by design, using habits and environment, rather than constantly resisting.
+Spot the error: "I'll overhaul my whole life on Monday." | Big overhauls often collapse. Pick one small change, make it automatic, and then add another.
+@sub Communication and teamwork
+Mini-lesson: Writing clear emails | Start with the main point or request, keep it short, use clear subject lines and state any deadline. Make it easy for the reader to act.
+Mini-lesson: Running better meetings | Set an agenda and purpose, invite only needed people, keep it short, and end with clear actions and owners. If it could have been an email, make it one.
+Mini-lesson: Asking for help well | Explain what you've tried, what you expected, and what you need. People help faster when your question is specific and shows effort.
+Mini-lesson: Giving feedback | Be specific, timely and focused on behaviour and impact, not personality. "In the meeting you interrupted twice" is more useful than "you're rude."
+Mini-lesson: Receiving feedback | Listen first, thank the person, ask clarifying questions and consider it before reacting. Even poorly delivered feedback may hold something useful.
+Mini-lesson: Delegation | Hand off tasks with a clear outcome, context, deadline and authority, then step back. Delegating well multiplies your impact.
+Mini-lesson: Psychological safety | Google's research on teams found the best predictor of effectiveness was whether members felt safe to speak up and admit mistakes. Leaders build it by listening and responding calmly to errors.
+Mini-lesson: Async communication | Working without needing immediate replies lets people focus. Write messages with full context so recipients can act without a follow-up question.
+Mini-lesson: Public speaking nerves | Nerves are normal and often invisible to the audience. Prepare, practise out loud, slow your pace, and reframe anxiety as excitement.
+Mini-lesson: Storytelling | People remember stories far better than lists of facts. Structure: a person, a problem, a struggle, a resolution. Use it to make your ideas stick.
+Key idea: Clarity beats cleverness | Plain words and short sentences get your point across. If readers have to re-read, you've made them do your work.
+Fill the gap: A short written plan listing what, who and by when after a meeting is called ___ items. | Action items. They turn talk into progress.

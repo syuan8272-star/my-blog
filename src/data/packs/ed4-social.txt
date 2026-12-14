@@ -1,0 +1,81 @@
+@topic mind
+@plain
+@sub First impressions
+Mini-lesson: How fast first impressions form | Studies by Willis and Todorov found people judge a face's trustworthiness in about a tenth of a second, and extra time mostly increases confidence, not accuracy. First impressions form fast and are hard to shake.
+Mini-lesson: The primacy effect | Information received first weighs more heavily than later information. In an experiment, a person described as "intelligent, industrious, impulsive, critical, stubborn, envious" was liked more than the same traits in reverse order.
+Mini-lesson: Thin slicing | Judgements based on very brief exposure can be surprisingly accurate for some traits like extraversion, but poor for others like honesty. They're a guess, not a verdict.
+Mini-lesson: The halo effect | One positive trait, like attractiveness, shapes how we judge everything else. Good-looking people are often rated as smarter and kinder, without evidence.
+Mini-lesson: The horn effect | The opposite of the halo effect: one negative trait, like a messy appearance, colours our view of the whole person. Remembering this helps you pause before judging.
+Mini-lesson: Confirmation bias after first impressions | Once we form a view, we notice evidence that confirms it and discount the rest. A "rude" first meeting makes later neutral acts seem unfriendly.
+Mini-lesson: Warmth and competence | Research by Susan Fiske finds we judge people mostly on two dimensions: warmth (are they friendly, trustworthy?) and competence (are they capable?). Warmth is usually assessed first.
+Step by step: Making a good first impression | 1) Smile and make eye contact. 2) Use their name. 3) Show curiosity with questions. 4) Listen more than you talk. 5) Be on time and present.
+Mini-lesson: The power of a smile | A genuine smile (involving the eyes) signals warmth and increases trust. Forced smiles are detected quickly.
+Mini-lesson: Handshakes and openness | A firm, brief handshake and open posture are associated with positive impressions in studies; cultures vary, so adapt to local norms.
+Mini-lesson: Dress and context | Clothing signals norms and effort. "Enclothed cognition" research suggests clothes may affect the wearer too, but the findings are mixed. Dress to fit the setting.
+Mini-lesson: Changing a first impression | It's possible but slow: consistent, repeated behaviour over time counters initial views. Negative impressions need more evidence to reverse than positive ones.
+Mini-lesson: The spotlight effect | We believe others notice our flaws far more than they do. They're mostly thinking about themselves. Remember it when nervous.
+Mini-lesson: Mere exposure | The more we encounter someone, the more we tend to like them. Regular, low-key contact builds familiarity and friendship.
+Try this: Challenge your own snap judgement | Next time you form an instant opinion of someone, ask: what evidence do I have? What might I be missing? Then talk with them and compare.
+Common mistake: Trying too hard | Overly polished or boastful behaviour can seem insincere. Authenticity and interest in others come across better.
+@sub Groups, conformity and groupthink
+Mini-lesson: Asch's conformity experiments | In the 1950s, participants judged line lengths after hearing confederates give wrong answers. About a third of responses conformed to the group's obvious error, and about 75% conformed at least once.
+Mini-lesson: Why we conform | Normative influence: we want to be accepted. Informational influence: we assume others know more. Both are strong when situations are ambiguous.
+Mini-lesson: One ally breaks the spell | In Asch's studies, having just one other person disagree cut conformity dramatically. Speaking up gives others permission to do so.
+Mini-lesson: Groupthink | Irving Janis described how cohesive groups suppress dissent to keep harmony, leading to poor decisions. The Bay of Pigs invasion and the Challenger launch decision are classic examples.
+Mini-lesson: Signs of groupthink | Illusion of invulnerability, self-censorship, pressure on dissenters, stereotyping outsiders, and "mindguards" shielding the leader from bad news.
+Step by step: Preventing groupthink | 1) Leader speaks last. 2) Collect ideas privately first. 3) Assign a devil's advocate. 4) Invite outside views. 5) Hold a "second-chance" meeting before finalising.
+Mini-lesson: Social loafing | People exert less effort in groups where contributions aren't individually visible. A rope-pulling study found people pulled less hard as group size increased. Clear roles and individual accountability reduce it.
+Mini-lesson: The bystander effect | The more people witness an emergency, the less likely each one helps. Responsibility diffuses and people look to others. Pointing at someone and asking directly overcomes it.
+Mini-lesson: Deindividuation | In crowds or anonymous settings, people feel less personally accountable and may act in ways they otherwise wouldn't. It helps explain online pile-ons and riots.
+Mini-lesson: Group polarisation | Groups tend to move toward a more extreme version of their initial opinions after discussion. Like-minded online communities amplify it.
+Mini-lesson: Pluralistic ignorance | Everyone privately doubts but assumes others agree, so no one speaks. A silent classroom may contain many confused students.
+Mini-lesson: Social proof | We follow what others do, especially in uncertainty. Hotel towel reuse rose when cards said most guests reused towels. Use it to encourage good behaviour.
+Mini-lesson: Obedience to authority | In Milgram's study, about 65% of participants went to the maximum shock level under instruction. Obedience dropped when the authority was absent or when others refused.
+Mini-lesson: The Stanford prison study's flaws | The famous 1971 experiment is now widely criticised: guards were coached, and participants may have been acting. It's a warning about both situational pressure and weak science.
+Mini-lesson: Minority influence | A consistent, confident minority can shift a group's view over time, such as reformers and scientists with novel ideas.
+Mini-lesson: In-groups and out-groups | We favour our own group even when it's arbitrary, as in "minimal group" studies where people were split by a coin toss. Shared goals across groups reduce bias, as in Sherif's Robbers Cave experiment.
+Quick check: What one change dramatically reduced conformity in Asch's experiment? | Having one other person give the correct answer (a single ally).
+Spot the error: "Nobody objected, so everyone agrees." | Silence isn't consent; it may reflect fear, pluralistic ignorance or pressure. Ask directly for objections.
+@sub What builds trust
+Mini-lesson: The trust equation | David Maister's formula: trust = (credibility + reliability + intimacy) ÷ self-orientation. People trust you when you're competent, dependable, personally open and focused on them rather than yourself.
+Mini-lesson: Reliability | Doing what you say, consistently, builds trust more than grand gestures. Small promises kept, like replying when you said you would, add up.
+Mini-lesson: Competence and character | Trust has two parts: can you do it, and will you do the right thing? Competence without integrity, or integrity without competence, each falls short.
+Mini-lesson: Vulnerability | Sharing a little of yourself, like admitting a mistake, invites reciprocal openness and signals honesty. Don't overshare too soon; trust deepens in steps.
+Mini-lesson: Admitting mistakes | People who own up quickly and fix things are often trusted more afterwards. Covering up often does more damage than the original error.
+Mini-lesson: Gottman's trust and betrayal | In relationships, trust is built through small moments of choosing your partner's interests over your own. Tiny betrayals, like ignoring a request, erode it.
+Mini-lesson: Bids for connection | A small attempt to connect: "Look at that bird!" Responding, or "turning toward," builds trust. Couples who turned toward bids 86% of the time stayed together in Gottman's study; those who divorced did so 33%.
+Mini-lesson: Reciprocity | Helping first builds goodwill, and people tend to return favours. Giving without keeping score often leads to strong networks.
+Mini-lesson: Transparency | Explaining your reasoning, sharing bad news early and being open about limits builds trust. Hidden agendas destroy it when found.
+Mini-lesson: Consistency between words and actions | Trust collapses when people say one thing and do another. Align behaviour with stated values, especially when it's costly.
+Mini-lesson: Time and trust | Trust grows through repeated interactions, so it takes time. Rushing intimacy or demands for trust usually backfire.
+Mini-lesson: Rebuilding broken trust | Acknowledge the harm, apologise sincerely, make amends and show changed behaviour over time. The injured person decides the pace.
+Mini-lesson: Trust in teams | Psychological safety, clear roles and shared goals support trust. Leaders who admit mistakes and ask for input set the tone.
+Mini-lesson: Swift trust | In temporary teams, trust forms quickly based on roles and assumed competence. It's fragile, and needs early reliable actions to sustain.
+Mini-lesson: Active listening builds trust | Giving full attention and reflecting back what you heard signals respect. People trust those who make them feel understood.
+Mini-lesson: Keeping confidences | Respect privacy: what someone tells you in confidence stays with you unless safety is at risk. Gossip signals you'd gossip about them too.
+Mini-lesson: Generalised trust | Societies where people trust strangers tend to have better economic outcomes and lower crime. Trust is a social asset.
+Mini-lesson: Trust and verification | "Trust but verify" works in business; checking isn't distrust but accountability. Transparent systems build more trust.
+Common mistake: Trying to be liked instead of trusted | Always agreeing may win short-term liking but long-term, people trust those who are honest, even when it's uncomfortable.
+Try this: Trust audit | List three people you trust and ask why: what do they do repeatedly? Then check whether you do the same for others.
+@sub Everyday social psychology
+Mini-lesson: Reciprocity in action | Free samples create a felt obligation to buy. Notice gifts with strings, and accept kindly without feeling compelled.
+Mini-lesson: Commitment and consistency | Once we commit, especially publicly, we want to stay consistent. Foot-in-the-door tactics start with a small request. Recognise it, and revisit commitments if circumstances change.
+Mini-lesson: Scarcity | Limited availability makes things seem more valuable. "Only 3 left" speeds decisions. Ask whether you'd want it if it weren't scarce.
+Mini-lesson: Liking | We say yes to people we like, especially those who are similar, compliment us or cooperate with us. Be aware when charm is steering a decision.
+Mini-lesson: The Pygmalion effect | Expectations influence performance: students whose teachers expected them to improve did, in Rosenthal's studies. Raising expectations, with support, can raise results.
+Mini-lesson: Stereotype threat | Awareness of a negative stereotype can impair performance in that area. Reminding people of their strengths and belonging reduces the effect.
+Mini-lesson: Self-fulfilling prophecy | Beliefs shape behaviour in ways that make them true. Expecting a bad meeting can make you tense, causing a bad meeting.
+Mini-lesson: Cognitive dissonance | Holding conflicting beliefs, or acting against values, is uncomfortable, so we rationalise. "One more won't hurt" resolves the tension without changing behaviour. Notice excuses.
+Mini-lesson: Attribution | We explain behaviour by character or situation. Others' mistakes feel like character flaws; ours feel situational. Consider circumstances for others too.
+Mini-lesson: The just-world belief | The assumption that people get what they deserve. It can lead to blaming victims. Remind yourself that bad luck exists.
+Mini-lesson: Attachment styles | Secure, anxious or avoidant patterns affect how we handle closeness. They're partly formed in childhood, but can shift with supportive relationships.
+Mini-lesson: Dunbar's number | Robin Dunbar proposed we can maintain about 150 meaningful relationships, with about 5 close and 15 good friends. Time limits how many people we can truly know.
+Mini-lesson: Weak ties | Mark Granovetter found jobs often come through acquaintances, not close friends, because they connect you to new networks. Keep in touch with distant contacts.
+Mini-lesson: Loneliness and health | Chronic loneliness is linked with higher risk of heart disease and early death. Regular contact, shared activities and volunteering help.
+Mini-lesson: Reciprocal self-disclosure | Taking turns sharing increasingly personal information builds closeness. Arthur Aron's "36 questions" use this method to build rapport.
+Mini-lesson: Mimicry | We unconsciously mirror people we like, and mirroring subtly increases liking. Forced mimicry looks fake; natural attunement works.
+Mini-lesson: Conflict and groups | Shared goals that need cooperation, like a joint project, reduce hostility more than mere contact. Sherif's Robbers Cave study showed rival boys' camps uniting against a common problem.
+Mini-lesson: Online disinhibition | Anonymity and distance make people more blunt or hostile online. Imagine the person in front of you before you post.
+Mini-lesson: Tribalism | We form strong group identities rapidly and defend them. Recognising the tendency helps us stay open to those outside our group.
+Fill the gap: The tendency to favour your own group over others is called ___ bias. | In-group.
+Spot the error: "People never change." | Research shows personality and habits can shift, especially with new environments, practice and support.

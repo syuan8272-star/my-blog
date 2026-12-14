@@ -1,0 +1,92 @@
+@topic tech
+@plain
+@sub Phishing red flags
+Mini-lesson: What phishing is | Messages that pretend to be from a bank, delivery firm, boss or service to trick you into giving passwords, card details or clicking a harmful link. It's the most common way accounts get compromised.
+Red flags: The five warning signs | Urgency ("act within 24 hours"), threats ("your account will be closed"), an unexpected request, a sender address that doesn't quite match, and a link or attachment you didn't expect.
+Step by step: What to do with a suspicious message | 1) Don't click or reply. 2) Check the sender's real address. 3) Go to the company's site by typing it yourself or using the app. 4) Report it as phishing. 5) Delete it.
+Spot the error: "The email has the bank's logo, so it's real." | Logos are trivially copied. Judge by the sender address, the link destination and whether the request makes sense, not by how it looks.
+Mini-lesson: Look-alike domains | Scammers register addresses like paypa1.com (with a number one) or amazon-support.co. Check the part just before the first single slash: in "https://login.bank.example.com/..." the real site is example.com.
+Mini-lesson: Hover before you click | Hovering over a link (or long-pressing on a phone) shows its real destination. If it doesn't match what the text says, don't click.
+Mini-lesson: Spear phishing | Targeted phishing that uses details about you, like your boss's name or a recent purchase. Because it feels personal, it works better. Verify unusual requests by another channel.
+Mini-lesson: Business email compromise | Fraudsters pose as an executive or supplier asking for an urgent payment or changed bank details. Always confirm payment changes by calling a known number.
+Mini-lesson: Smishing | Phishing by text message: fake parcel delivery fees, bank alerts, toll notices. Don't tap links in unexpected texts; open the official app or site.
+Mini-lesson: Vishing | Phone scams where callers pose as banks, police or tech support. Real banks never ask you to move money to a "safe account" or share a full PIN or one-time code. Hang up and call the number on your card.
+Mini-lesson: QR code scams | Fake QR codes stuck on parking meters or posters send you to fraudulent payment pages. Check the link your phone shows before opening, and be wary of codes on stickers.
+Mini-lesson: Fake login pages | A page that looks like your email or bank login but captures what you type. Using a password manager helps: it won't autofill on a look-alike domain, which is a useful warning.
+Mini-lesson: Attachments to avoid | Unexpected invoices, "voicemail" files and zipped documents asking you to "enable macros" or "enable content" are classic malware routes. Don't open them unless you've verified the sender.
+Mini-lesson: Fake tech support pop-ups | Browser pop-ups claiming your computer is infected, with a phone number to call, are scams. Close the browser; real companies don't display warnings like this.
+Mini-lesson: Romance and investment scams | Scammers build trust over weeks, then ask for money for emergencies or "guaranteed" crypto returns. Never send money to someone you haven't met, and be suspicious of anyone pushing you toward a particular platform.
+Mini-lesson: Package delivery scams | A message says a parcel is held until you pay a small fee. The goal is your card details. If you're expecting a parcel, check directly with the courier's official app.
+Mini-lesson: Social media account takeovers | A friend's hacked account messages you with a link or asks for a verification code. Contact them another way before responding, and never share codes sent to your phone.
+Myth vs. Fact: "I'd never fall for phishing." | Myth. Studies of trained staff show anyone can be fooled when busy, tired or rushed. Build habits, not confidence: pause, verify, then act.
+Myth vs. Fact: "Phishing emails always have bad spelling." | Myth. Many are well written, and AI makes them better. Judge by the request and the sender, not just the grammar.
+Rule of thumb: Slow down when rushed | Scammers create urgency so you won't think. Any message pressing you to act immediately deserves an extra minute of checking.
+Fill the gap: Phishing by text message is called ___. | Smishing.
+@sub Password hygiene
+Key idea: Length beats complexity | A long passphrase like "purple-tractor-lemon-bridge" is harder to crack and easier to remember than "P@ssw0rd1!". Aim for 14 or more characters, ideally 4 or more random words.
+Rule of thumb: One site, one password | When a site is breached, attackers try the leaked password on your other accounts (credential stuffing). Unique passwords keep one breach from becoming many.
+Mini-lesson: Password managers | A password manager creates and stores strong unique passwords behind one master password. You only remember one, and it autofills only on the right site. It's the single biggest upgrade for most people.
+Step by step: Setting up a password manager | 1) Choose a reputable one. 2) Create a long, unique master passphrase. 3) Turn on 2FA for it. 4) Save the recovery key somewhere safe. 5) Update your most important accounts first: email, banking, work.
+Mini-lesson: Your email is the master key | Password resets go to your email, so whoever controls it can control your other accounts. Give your email the strongest password and 2FA you can.
+Mini-lesson: Why common tricks fail | Swapping letters for symbols ("p@ssw0rd") is predictable, and cracking tools try these first. Adding "1!" at the end doesn't help much either. Random and long beats clever.
+Mini-lesson: Brute force and dictionary attacks | Attackers try millions of guesses per second against stolen databases, starting with common passwords and words. A random four-word phrase would take far longer than any common pattern.
+Mini-lesson: Password breaches | When a company is hacked, hashed passwords may leak and weak ones are quickly cracked. Check if your address appears at haveibeenpwned.com and change reused passwords.
+Mini-lesson: Should you change passwords regularly? | Experts, including NIST, advise against forced regular changes, which lead to predictable patterns. Change them when there's a breach or suspicion, and otherwise use strong unique ones.
+Mini-lesson: Security questions | "Mother's maiden name" is often findable online. Treat answers as extra passwords: make up random answers and store them in your password manager.
+Mini-lesson: Sharing passwords | Avoid sending passwords by chat or email. Use a password manager's sharing feature or a service built for it. Revoke access when the person no longer needs it.
+Mini-lesson: Wi-Fi and device passwords | Change the default router password and use WPA2 or WPA3 with a strong passphrase. Default credentials for routers and cameras are publicly listed and used by attackers.
+Mini-lesson: Writing passwords down | A written password at home in a safe place is often safer than reusing one online, since remote attackers can't reach paper. Don't leave it by the computer.
+Myth vs. Fact: "A password with symbols is always strong." | Myth. "Tr0ub4dor&3" is weaker than four random words. Randomness and length matter most.
+Spot the error: "I use the same strong password everywhere." | Strong but reused is still a single point of failure. One leak exposes every account.
+Fill the gap: Using a leaked password from one site to try on others is called credential ___. | Stuffing.
+@sub Two-factor authentication
+Mini-lesson: What 2FA is | Two-factor authentication requires something you know (password) plus something you have (phone or key) or are (fingerprint). A stolen password alone isn't enough to get in.
+Mini-lesson: Types of 2FA, ranked | Strongest to weakest generally: hardware security keys and passkeys, authenticator apps, push approvals, SMS codes. Any 2FA beats none, but avoid SMS for important accounts if you can.
+Mini-lesson: Why SMS is weaker | Criminals can trick a mobile carrier into moving your number to their SIM (SIM swapping) or intercept messages. App-based codes live on your device and aren't tied to your number.
+Step by step: Turning on 2FA | 1) Open the account's security settings. 2) Choose an authenticator app or security key. 3) Scan the QR code. 4) Save the backup codes in your password manager. 5) Test with a login.
+Mini-lesson: Backup codes | One-time recovery codes let you in if you lose your phone. Store them somewhere safe and separate, such as a password manager or a printout in a drawer. Without them, you can be locked out.
+Mini-lesson: Passkeys | A newer sign-in method that replaces passwords with a cryptographic key on your device, unlocked by your fingerprint or face. They can't be phished or reused, and are increasingly supported.
+Mini-lesson: Hardware security keys | Small USB or NFC devices such as YubiKeys that you tap to log in. They verify the real site's address, so they block phishing. Google reported no successful phishing of staff after moving to them.
+Mini-lesson: MFA fatigue attacks | Attackers spam you with approval prompts hoping you'll tap "approve" to make them stop. If you get a prompt you didn't trigger, deny it and change your password.
+Mini-lesson: Never share a code | A real company never asks you to read out a verification code. If someone calls or messages asking for one, it's a scam: they're logging into your account at that moment.
+Mini-lesson: Prioritising where to enable 2FA | Start with email, banking, password manager, social media and cloud storage. Then everything else that holds sensitive data.
+Myth vs. Fact: "2FA makes accounts unhackable." | Myth. It blocks most attacks, but sophisticated phishing can capture codes in real time. Security keys and passkeys offer the best protection against this.
+Spot the error: "I lost my phone, but it's fine because I have 2FA." | Without backups you may be locked out. Keep recovery codes and consider a second authenticator device.
+Fill the gap: Something you know, something you have and something you ___ are the three factor types. | Are (biometrics such as a fingerprint).
+@sub Everyday privacy
+Mini-lesson: How you're tracked online | Cookies, device fingerprints, tracking pixels and logins let advertisers connect your activity across sites. Browser protections, tracker blockers and cookie settings reduce it.
+Mini-lesson: Private browsing | Incognito mode only prevents your browser from saving history on your device. Websites, employers and your internet provider can still see your activity.
+Mini-lesson: Browser privacy settings | Block third-party cookies, turn on tracking protection, and consider an ad or tracker blocker. Review site permissions for location, camera and microphone.
+Mini-lesson: App permissions | Does a torch app need your contacts or location? Review permissions in settings and revoke those that aren't needed. Choose "while using the app" rather than "always" for location.
+Mini-lesson: Location data | Your phone's location history reveals home, work and habits. It's sold in aggregate by data brokers. Turn off location history and limit apps to approximate location where possible.
+Mini-lesson: Social media oversharing | Photos with visible street names, boarding passes and "away on holiday" posts can help burglars and scammers. Check audience settings and think before posting.
+Mini-lesson: Metadata | Photos can include GPS coordinates and timestamps. Many platforms remove it, but sending original files may share it. Turn off location tagging in your camera if you share often.
+Mini-lesson: Data brokers | Companies that collect and sell personal data, including addresses and purchase histories. In some regions you can request removal, and services exist to automate it.
+Mini-lesson: Smart devices and privacy | Smart speakers, doorbells and TVs may collect audio, video or viewing data. Review settings, mute microphones when not needed, and change default passwords.
+Mini-lesson: Public Wi-Fi safety | Use HTTPS sites, avoid sensitive logins, turn off auto-join and consider a VPN. Using your mobile hotspot is often safer than open Wi-Fi.
+Mini-lesson: What a VPN does and doesn't | It encrypts your traffic to the VPN server and hides your IP address from sites. It doesn't make you anonymous or stop you from being tracked by logins. Choose an audited provider with a clear no-logs policy.
+Mini-lesson: Encrypted messaging | Apps with end-to-end encryption, such as Signal and WhatsApp, mean only sender and recipient can read messages, not even the company. Backups and metadata may still be exposed.
+Mini-lesson: Email aliases | Using a unique alias per service hides your real address and shows which company leaked or sold it. Many password managers and email providers offer aliases.
+Mini-lesson: Disposable details | For one-off sign-ups, use a throwaway email or a virtual card number to limit exposure.
+Mini-lesson: Device encryption and screen lock | Turn on full-disk encryption (default on modern phones) and use a PIN of at least 6 digits. If the device is lost, your data stays unreadable.
+Mini-lesson: Software updates | Updates fix security flaws attackers actively exploit. Enable automatic updates for your operating system, browser and apps.
+Mini-lesson: Backups | Keep copies using the 3-2-1 rule (3 copies, 2 media, 1 offsite). They protect against ransomware, theft and failure. Test restoring occasionally.
+Mini-lesson: Freezing your credit | In many countries you can place a free freeze on your credit file so no one can open accounts in your name. It's strong protection against identity theft.
+Mini-lesson: Spotting a hacked device | Warning signs include unexplained battery drain, unfamiliar apps, pop-ups, and accounts logged in elsewhere. Update, remove unknown apps and change passwords from a clean device.
+Step by step: A 15-minute privacy checkup | 1) Update your phone and browser. 2) Review app permissions. 3) Check social media privacy settings. 4) Turn on 2FA for email. 5) Search yourself online to see what's public.
+Myth vs. Fact: "I have nothing to hide, so privacy doesn't matter." | Myth. Privacy is about control, not secrecy. You close the bathroom door without hiding anything illegal. Data can be misused for fraud, discrimination and manipulation.
+Spot the error: "I'll click 'accept all' on cookies, it's easier." | Accepting all permits extensive tracking. Choosing "reject" or "necessary only" is usually one extra click and reduces profiling.
+Fill the gap: The "s" in https stands for ___. | Secure. The connection to the site is encrypted, but it doesn't prove the site is honest.
+@sub Fraud and recovery
+Step by step: If you clicked a phishing link | 1) Disconnect from the network if you entered anything or downloaded a file. 2) Change the affected passwords from a clean device. 3) Enable 2FA. 4) Scan with security software. 5) Tell your bank or workplace if relevant.
+Step by step: If you've sent money to a scammer | 1) Contact your bank immediately and ask for a recall. 2) Report to the police or fraud agency. 3) Change passwords. 4) Watch for follow-up scams, including "recovery" fraudsters who target victims.
+Mini-lesson: Recovery scams | After losing money, victims are contacted by people offering to recover it for a fee. These are usually the same criminals or others. Real authorities don't charge to recover funds.
+Mini-lesson: Identity theft signs | Unfamiliar charges, credit applications you didn't make, missing mail and calls from debt collectors. Check bank statements and credit reports regularly.
+Mini-lesson: Credit card safety | Use cards over debit for online purchases where possible, since they usually offer stronger fraud protection. Virtual or single-use numbers add safety.
+Mini-lesson: Safe online shopping | Stick with known sellers, check reviews from independent sites, use secure payment methods and beware of prices that are far below normal.
+Mini-lesson: Marketplace scams | Fake buyers send overpayment cheques or fake payment confirmations; fake sellers ask for payment before sending. Use platform protections and meet in public places for local sales.
+Mini-lesson: Protecting older relatives | Scammers often target the elderly with fake grandchild calls and tech support. Set up a family code word, talk openly about common scams, and show how to hang up and verify.
+Mini-lesson: Children's online safety | Use parental controls and age-appropriate settings, keep communication open and teach them not to share personal details or meet online strangers. Calm conversations work better than bans.
+Mini-lesson: Reporting scams | Report to your bank, local fraud agency and the platform. Reports help authorities spot patterns and take down scam operations.
+Rule of thumb: Verify through a second channel | If a message or call asks for money or credentials, confirm through a separate, trusted route: call back using a number you looked up yourself.
+Fill the gap: Small, single-use or virtual card numbers help limit damage from a ___ breach. | Data (card details leaked or stolen).

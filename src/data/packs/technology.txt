@@ -1,4 +1,4 @@
-@topic technology
+@topic tech
 @sub How things work
 What is the internet? | A giant network of connected computers around the world that share information.
 What is the difference between the internet and the web? | The internet is the network itself. The web is the pages and sites you view on it.

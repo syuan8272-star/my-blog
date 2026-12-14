@@ -1,0 +1,94 @@
+@topic mind
+@plain
+@sub Sunk cost and commitment
+Mini-lesson: The sunk-cost trap in everyday life | You've paid for a gym membership, a degree or a stream of episodes, so you feel you must continue. But money and time already spent are gone either way. The only useful question is whether the future cost is worth the future benefit.
+Real case: The Concorde fallacy | Britain and France kept funding the supersonic Concorde long after it was clear it would never be profitable, partly because so much had been spent. Economists call this the Concorde fallacy.
+Step by step: Escaping the sunk-cost trap | 1) Write down what you've spent and set it aside. 2) Ask: if I were starting today with nothing invested, would I begin this? 3) Compare future costs with future benefits. 4) Decide on that basis.
+Spot the error: "I've already spent £200 on this course, so I can't quit now." | The £200 is gone whether you finish or not. If the remaining hours would be better spent elsewhere, quitting is the rational choice, though you may feel a loss.
+Mini-lesson: Escalation of commitment | People double down on failing projects, relationships or investments to justify earlier choices. Leaders can fall into it when they've publicly backed a plan. Set stop-loss rules in advance.
+Rule of thumb: Set a kill criterion | Before starting a project, write what result by what date would make you stop. It's far easier to quit by a rule you made when calm than in the middle of emotional investment.
+Mini-lesson: Finishing the meal | Many people finish food they don't want because they paid for it. Eating more doesn't recover the money and adds calories. Wrap it up, or let it go.
+Mini-lesson: Staying in a bad job or relationship | "I've invested so many years" is a sunk-cost argument. Time spent is a reason to learn from the experience, not to keep losing more of your future.
+Myth vs. Fact: "Quitting means you're a failure." | Myth. Ending something that no longer serves you frees resources for better options. Persistence is valuable when the future looks promising, not simply because the past was costly.
+Mini-lesson: The difference between sunk and recoverable | A deposit you can get back is not sunk; a cost that can be recouped by selling an item is not sunk. Focus on what you can still change.
+Key idea: Loss aversion feeds sunk cost | Quitting makes a loss feel real, and losses sting about twice as much as equivalent gains please. Naming this feeling helps you take the decision with a clearer head.
+Fill the gap: Costs that cannot be recovered whatever you do are called ___ costs. | Sunk.
+@sub Confirmation and belief
+Mini-lesson: Confirmation bias in action | You think a colleague is unreliable, so you notice every late reply and forget the many on-time ones. Evidence that fits your belief seems vivid; evidence against it fades.
+Step by step: Testing your own belief | 1) State the belief. 2) Ask what evidence would prove it wrong. 3) Actively look for that evidence. 4) Read the strongest opposing source. 5) Update your confidence.
+Mini-lesson: Biased search | We type searches that include our conclusion ("is coffee bad for you?") and get articles that agree. Search neutral phrases or both sides: "health effects of coffee" and "benefits and risks."
+Mini-lesson: Echo chambers | Social feeds learn what you engage with and show you more of it. Following sources that disagree with you, and people you respect from other viewpoints, widens your view.
+Mini-lesson: The backfire effect (limits) | The idea that corrections make people believe falsehoods more turns out to be rare. Most people do update when given clear, non-hostile corrections, though change can be slow.
+Mini-lesson: Motivated reasoning | We scrutinise evidence we dislike harder than evidence we like. Notice when you're hunting for flaws in only one direction, and apply the same standard to both.
+Mini-lesson: Biased interpretation | Two people watching the same event can see it differently depending on their loyalties. In a classic study, fans of rival teams saw different fouls in the same football match.
+Rule of thumb: The "consider the opposite" habit | Before a decision, force yourself to write one strong reason you might be wrong. Studies show this simple step reduces overconfidence and biased judgement.
+Rule of thumb: Rate your confidence | Write a belief with a percentage: "I'm 70% sure this plan works." It makes room for doubt and lets you notice when evidence should move the number.
+Mini-lesson: Change your mind well | Scientists respected for updating are not weak; they follow the evidence. "I used to think X, but the data shows Y" is a sign of strength, not failure.
+Spot the error: "I've done my research," after reading only supportive articles. | Research should include the best case against your view. If every source agrees with you, the search was one-sided.
+Mini-lesson: Disconfirming evidence | Philosopher Karl Popper noted that confirming instances are easy to find, while a single contradicting case is decisive. Look for the black swan.
+Key idea: Wason's 2-4-6 task | People shown the sequence 2-4-6 and asked to find the rule tend to test only examples that fit their guess ("add two") rather than ones that could disprove it. The real rule was "any increasing numbers". Testing what could prove you wrong finds the truth faster.
+Fill the gap: Seeking only information that supports what you already believe is called ___ bias. | Confirmation.
+@sub Choice overload and framing
+Mini-lesson: Choice overload | More options can lead to paralysis, regret and less satisfaction. In a well-known jam study, a 24-flavour display attracted more browsers but fewer buyers than a 6-flavour one, though later studies show the effect depends on context.
+Mini-lesson: Satisficing vs. maximising | Maximisers search for the very best option; satisficers pick the first one that meets their criteria. Research links maximising with more regret and lower satisfaction, even when outcomes are objectively good.
+Step by step: Choosing without overload | 1) Decide your must-haves first. 2) Cut options that fail them. 3) Shortlist three. 4) Pick one and set a deadline. Perfect is rarely worth the extra hours.
+Mini-lesson: The paradox of choice | Barry Schwartz argued that abundant choice raises expectations and self-blame: if the result disappoints, you feel it was your fault. Fewer, clearer choices can feel freeing.
+Mini-lesson: The decoy effect | Adding a clearly worse third option makes one of the other two look better. A "large popcorn" priced just under the "medium" pushes buyers to pick large. Ask what the choice would look like without the decoy.
+Mini-lesson: Framing: gain vs. loss | "This surgery has a 90% survival rate" feels safer than "10% die", though they are identical. Rewrite claims both ways before deciding.
+Mini-lesson: Price anchoring | A first price sets your sense of value. "Was £200, now £99" feels like a deal because of the anchor. Decide what it's worth to you before you see the price.
+Mini-lesson: The compromise effect | People often choose the middle option, as it seems safe. Sellers know this and design price tiers so the one they want to sell is in the middle.
+Mini-lesson: Default effect | We tend to stick with the pre-selected option. Opting-out organ donation countries have far higher donor rates. When you see a default, ask whether it's best for you.
+Mini-lesson: Scarcity and urgency | "Only 2 left!" or "Offer ends in 10 minutes" trigger fear of loss and speed up decisions. Real scarcity exists, but countdown timers are often fake. Wait a day when you can.
+Mini-lesson: Mental accounting | We treat money differently depending on its source: casino winnings get spent more freely than salary. But money is fungible; £10 is £10 whatever its label.
+Mini-lesson: The planning of decisions | Decide when you're calm, not when hungry, tired or upset. Judges famously gave harsher sentences before lunch, and shoppers buy more when hungry.
+Rule of thumb: The 10-10-10 rule | Ask how you'll feel about a decision in 10 minutes, 10 months and 10 years. It shifts you from short-term emotion to long-term perspective.
+Rule of thumb: Reversible vs. irreversible | Make reversible decisions fast and irreversible ones slowly. Jeff Bezos calls them two-way and one-way doors. Most choices are two-way, so don't overthink them.
+Myth vs. Fact: "More choice is always better." | Myth. Some choice is great, but beyond a point it increases stress. The best number depends on how much you know about the options.
+Spot the error: "I'll keep comparing until I find the perfect one." | The search has a cost in time and stress. Decide how good is good enough, and stop when something meets it.
+Fill the gap: The tendency to prefer the pre-selected option is the ___ effect. | Default.
+@sub Overconfidence and prediction
+Mini-lesson: The planning fallacy in teams | The Sydney Opera House was estimated to take 4 years and cost $7 million; it took 14 years and cost $102 million. Projects usually overrun because we imagine the best case.
+Step by step: Reference class forecasting | 1) Find similar past projects. 2) Look at how long and costly they actually were. 3) Start from that average. 4) Adjust slightly for differences. It beats gut feel.
+Mini-lesson: Overconfidence in numbers | When asked to give ranges that are "90% sure", people's ranges contain the true answer only about half the time. Make your ranges wider than feels comfortable.
+Mini-lesson: The illusion of control | We act as though we can influence chance events: people throw dice harder for high numbers. Be alert when you think skill matters in a mostly random situation.
+Mini-lesson: The curse of knowledge | Once you know something, it's hard to imagine not knowing it. Experts write confusing instructions because the steps feel obvious. Test explanations on a newcomer.
+Mini-lesson: Hindsight bias in review | After a failure, "it was obvious" is rarely true. Judge decisions by the information available at the time, and separate decision quality from outcome luck.
+Mini-lesson: Outcome bias | Judging a decision by its result alone. A sound bet that loses isn't a bad decision, and a reckless one that wins isn't good. Poker players call it "resulting."
+Mini-lesson: Base rate neglect | Ignoring how common something is. If 1 in 100 emails is a scam and a filter flags 90% of scams but also 5% of good mail, most flagged emails will still be genuine. Always ask "how common is this to begin with?"
+Mini-lesson: Survivorship in advice | We hear from successful founders who took big risks, not the many who failed doing the same. Ask what the failures did differently, and be sceptical of "just follow your passion."
+Mini-lesson: The narrative fallacy | We prefer neat stories to messy randomness, and invent causes after the fact. Be wary of tidy explanations for complex events.
+Mini-lesson: Expert predictions | Philip Tetlock's study found experts' political forecasts were barely better than chance. Better forecasters were curious, updated often and thought in probabilities. Look for track records.
+Rule of thumb: Keep a decision journal | Write your decision, reasons and expected outcome before it happens, then review later. It cuts hindsight bias and shows where your judgement is strong or weak.
+Spot the error: "The best investors always trust their gut." | Those whose guts were right are the ones you hear about. Gut feel works in areas with fast, clear feedback, but is unreliable in noisy domains such as markets.
+Fill the gap: Judging a decision only by how it turned out is ___ bias. | Outcome.
+@sub Social and group biases
+Mini-lesson: Groupthink in meetings | Teams settle on the first idea, and dissenters stay quiet. Ask everyone to write ideas privately first, then share. The quietest person may have the best one.
+Mini-lesson: The HiPPO problem | "Highest Paid Person's Opinion" tends to win. Leaders can speak last and ask for disagreement to be heard.
+Mini-lesson: Bystander reasoning | We look to others to judge whether something is a problem. If nobody reacts, we assume it's fine. Being the first to act breaks the spell.
+Mini-lesson: Authority bias | We overweight what authority figures say, even beyond their expertise. Ask what evidence supports the claim, not just who made it.
+Mini-lesson: In-group favouritism | We trust and favour people like us, which affects hiring and promotion. Structured interviews and blind CV review reduce its effect.
+Mini-lesson: The halo and horn effects | One standout trait, good or bad, colours our view of everything else. A well-dressed candidate seems more competent; a typo makes the whole résumé look bad.
+Mini-lesson: Fundamental attribution error at work | When a colleague misses a deadline we assume carelessness; when we miss it, we cite workload. Ask "what might be going on for them?" before judging.
+Mini-lesson: The false consensus effect | We assume more people share our views and habits than actually do. Ask rather than assume, particularly when designing products or policies.
+Mini-lesson: The Dunning-Kruger effect in practice | Beginners often overestimate skill and don't know what they don't know. Asking for feedback and comparing against objective standards helps.
+Mini-lesson: Social proof manipulation | Reviews, "bestseller" tags and "10,000 people bought this" nudge us. Fake reviews are common, so favour detailed, balanced reviews and independent testing.
+Step by step: Running a better group decision | 1) State the problem. 2) Collect private ideas first. 3) Discuss pros and cons. 4) Assign someone to argue the opposite. 5) Decide, record the reasoning, review later.
+Myth vs. Fact: "Brainstorming in a group produces the most ideas." | Mostly myth. Research finds people working alone first and then combining ideas generate more and better ideas than traditional group brainstorming, because of social loafing and conformity.
+Spot the error: "Nobody objected, so everyone agrees." | Silence isn't agreement. People may fear speaking up. Ask directly: "What might we be missing?"
+Fill the gap: Cohesive groups suppressing dissent to keep harmony is called ___. | Groupthink.
+@sub Better decision tools
+Key idea: Decide on the process, not only the outcome | Good decisions come from good inputs, honest weighing of options and sensible risk. Even a good process sometimes produces bad outcomes; keep refining the process.
+Step by step: A simple weighted decision matrix | 1) List options. 2) List criteria (cost, time, quality). 3) Weight each criterion from 1 to 5. 4) Score each option on each criterion. 5) Multiply and total. It makes trade-offs visible and often reveals what you truly care about.
+Mini-lesson: Pros and cons, with weights | A plain list treats a trivial pro and a vital con equally. Mark how important each point is, and the longer list may not win.
+Mini-lesson: Opportunity cost thinking | Every choice rules out others. Ask "what else could I do with this time and money?" to make the hidden cost visible.
+Mini-lesson: Second-order thinking | Ask "and then what?" Building a bigger road may ease traffic now, then attract more cars. Considering knock-on effects avoids nasty surprises.
+Mini-lesson: Inversion | Charlie Munger's habit: instead of asking how to succeed, ask how you'd fail, and avoid that. To build a good team, list what would wreck it and prevent each.
+Mini-lesson: Expected value | Multiply each outcome by its probability and add up. A 10% chance of winning £1,000 is worth £100. It helps compare gambles, though it ignores your own risk tolerance.
+Mini-lesson: Regret minimisation | Jeff Bezos imagined himself at 80 and asked which choice he'd regret less. People tend to regret what they didn't try more than what they did in the long run.
+Mini-lesson: Satisfice small, optimise big | Pick quickly for low-impact choices like what to eat, and invest effort in decisions with big, lasting effects like job, home and health.
+Mini-lesson: Sleep on it (with limits) | Time can cool emotion and allow your brain to process. But for simple decisions, delay often just breeds worry. Match deliberation to stakes.
+Mini-lesson: Get an outside view | Ask someone who isn't emotionally invested, or imagine advising a friend in your position. We tend to give better advice to others than ourselves (Solomon's paradox).
+Mini-lesson: Write it down | Putting options and reasons on paper frees working memory and exposes muddled thinking. If you can't explain a choice clearly, you may not have thought it through.
+Rule of thumb: The 70% rule | Colin Powell suggested acting when you have 40 to 70% of the information you wish you had. Waiting for 100% usually means being too late.
+Spot the error: "I need more data before I can decide," for the fifth time. | Analysis paralysis. If extra information won't change the decision, it's procrastination in disguise. Set a deadline and choose.
+Fill the gap: Asking "and then what?" about consequences is called ___-order thinking. | Second.

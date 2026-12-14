@@ -1,0 +1,81 @@
+@topic thinking
+@plain
+@sub Fact-checking viral claims
+Step by step: A 60-second check | 1) Pause before sharing. 2) Ask who made the claim and why. 3) Search for the claim plus "fact check." 4) Look for the original source. 5) Check the date and context. 6) Share only when confident.
+Mini-lesson: SIFT method | Mike Caulfield's four moves for evaluating online info: Stop, Investigate the source, Find better coverage, Trace claims to the original context. It takes minutes and catches most fakes.
+Mini-lesson: Lateral reading | Professional fact-checkers don't stay on a suspicious site; they open new tabs to see what others say about it. Leave the page to judge the page.
+Mini-lesson: Emotional manipulation | Content designed to make you angry or afraid spreads fastest. If a post triggers a strong emotional reaction and urges you to share, that's a cue to slow down.
+Mini-lesson: Reverse image search | Upload a photo to Google Lens or TinEye to find its origin. Old images are often recycled with false captions, such as a flood photo from years earlier.
+Mini-lesson: Checking a quote | Search the exact words with the person's name. Many viral quotes are misattributed, including "Be the change" for Gandhi and "Let them eat cake" for Marie Antoinette.
+Case study: The War of the Worlds broadcast | In 1938, Orson Welles' radio drama was reported as causing mass panic. Later research suggests the panic was greatly exaggerated by newspapers threatened by radio. Even famous "facts" about misinformation can be false.
+Case study: Pizzagate | A false online conspiracy theory in 2016 claimed a pizzeria hid a child trafficking ring. A man fired a rifle inside it. It shows how online rumours can lead to real danger.
+Mini-lesson: Out-of-context media | Real images and videos often travel with wrong captions. Ask: when and where was it taken? Who filmed it? Is there a longer clip?
+Mini-lesson: Deepfakes and AI images | Synthetic media can look real. Check for odd hands, text, lighting or backgrounds, and verify via trusted news sources. Be especially careful with shocking clips of public figures.
+Mini-lesson: Screenshots can be faked | Anyone can edit a screenshot of a tweet or headline. Find the original post or article via search.
+Mini-lesson: Satire mistaken for news | Sites like The Onion publish fake stories for humour that are often shared as real. Check the "About" page.
+Mini-lesson: Health claims | Be wary of "miracle cures," anecdotes and claims that "doctors don't want you to know." Look for clinical trials, systematic reviews and guidance from health bodies.
+Mini-lesson: Old news recirculated | Past events resurface as if new. Check the publication date and search for current coverage.
+Mini-lesson: Check the URL | Look-alike domains like "bbc-news.co" or "abcnews.com.co" imitate real outlets. Compare with the real site's address.
+Quick check: What does lateral reading mean? | Leaving a site to check what other sources say about it, instead of judging it only by what it says about itself.
+Try this: Fact-check one claim today | Pick a claim you saw online. Trace it to the original source and rate it: true, partly true or false. Notice how often context changes the meaning.
+@sub Evaluating sources
+Mini-lesson: Who, what, why | Who made this? What evidence do they give? Why was it made: to inform, sell, persuade or entertain? Intent shapes content.
+Mini-lesson: Primary, secondary, tertiary sources | Primary: original data, documents or eyewitness accounts. Secondary: analysis of primary sources. Tertiary: summaries such as encyclopedias. Go as close to the original as practical.
+Mini-lesson: Expertise | Is the author qualified in this topic, with a track record? A physicist may not be an expert on nutrition. Look for relevant credentials and peer recognition.
+Mini-lesson: Peer review | Experts check scientific papers before publication. It's not flawless, but it's a quality filter. Preprints haven't been reviewed yet and should be treated as preliminary.
+Mini-lesson: Conflicts of interest | Who funds the study or benefits from the claim? A supplement company's own study deserves extra scrutiny. Disclosure doesn't invalidate research but is a flag.
+Mini-lesson: Corrections policy | Reliable outlets publish corrections when wrong. A source that never admits errors may not be trustworthy.
+Mini-lesson: News vs. opinion | News reports facts; opinion pieces argue a position. Opinions can be valuable but are not neutral. Check the label.
+Mini-lesson: Native advertising | Paid content designed to look like journalism. Look for "sponsored," "partner content" or "advertorial" labels.
+Mini-lesson: Multiple independent sources | If one outlet reports a big claim and no one else does, be cautious. Independent confirmation from reliable sources makes it more credible.
+Mini-lesson: Citations and links | Good articles link to evidence. Check that the links support what's claimed, and that they don't just lead to other opinion pieces in a loop.
+Mini-lesson: Wikipedia as a starting point | It's often accurate on popular topics and cites sources. Use it to find references, but verify important claims in the originals.
+Mini-lesson: Social media accounts | Check the account's history, followers and posting patterns. New accounts, stock photos and rapid-fire posting can indicate bots or trolls.
+Mini-lesson: Think tanks and advocacy sites | They may publish useful research but are often aligned with a viewpoint. Check who funds them and compare with independent sources.
+Mini-lesson: "Studies show..." | Which study? How many participants? Who ran it? A headline reading "Scientists say chocolate prevents ageing" might be based on one small study in mice.
+Mini-lesson: Anonymous sources | Journalists sometimes protect sources, but claims should be corroborated. Be cautious when only unnamed sources are given.
+Common mistake: Judging by design | A slick website doesn't prove credibility; a plain one doesn't prove the opposite. Evaluate the evidence.
+Spot the error: "I found it on page one of Google, so it's reliable." | Search ranking reflects relevance and optimisation, not accuracy. Check the source behind the result.
+@sub Logical fallacies
+Mini-lesson: Ad hominem | Attacking the person instead of the argument: "You can't trust her opinion on economics, she's young." Judge the claim on evidence.
+Mini-lesson: Straw man | Distorting an argument into a weaker version, then attacking it. "She wants to cut military spending? So she wants us defenceless." Restate the real position first.
+Mini-lesson: False dilemma | Presenting two options as the only ones. "Either we ban cars or we ruin the planet." Look for in-between options.
+Mini-lesson: Slippery slope | Claiming a small step inevitably leads to a disaster without evidence. "If we allow short breaks, soon no one will work."
+Mini-lesson: Appeal to authority | "A celebrity endorses it, so it works." Authority matters only if relevant expertise and evidence support the claim.
+Mini-lesson: Appeal to popularity | "Millions of people believe it, so it must be true." Popular beliefs have been wrong, such as a flat Earth.
+Mini-lesson: Appeal to nature | "It's natural, so it's good" (or "chemical, so bad"). Arsenic is natural; vaccines are synthetic.
+Mini-lesson: Post hoc ergo propter hoc | "After this, therefore because of this." The rooster crows, then the sun rises; the rooster didn't cause it. Look for mechanisms and controls.
+Mini-lesson: Circular reasoning | Assuming what you're trying to prove: "This book is true because it says so." The conclusion is hidden in the premise.
+Mini-lesson: Hasty generalisation | Drawing a broad conclusion from too few examples: "I met two rude tourists, so that country's people are rude."
+Mini-lesson: Red herring | Introducing an irrelevant topic to distract. "Why worry about plastic when there are bigger problems?" Return to the original question.
+Mini-lesson: Whataboutism | Responding to criticism by pointing to someone else's wrongdoing. It may highlight hypocrisy but doesn't answer the original issue.
+Mini-lesson: No true Scotsman | Redefining a group to exclude counterexamples: "No true fan would leave early." Changing the definition protects the claim from evidence.
+Mini-lesson: Burden of proof | The one making the claim must support it. "Prove me wrong" shifts it unfairly. Lack of disproof isn't proof.
+Mini-lesson: Texas sharpshooter | Drawing the target after the shot: finding patterns in data then claiming they were predicted. Test against new data.
+Mini-lesson: Ambiguity and equivocation | Using a word in two senses: "Evolution is just a theory" confuses "theory" as a guess and as a tested explanation.
+Mini-lesson: Cherry-picking | Selecting only supporting evidence. Look at the whole body of research, such as systematic reviews.
+Mini-lesson: Anecdotal evidence | Personal stories feel convincing but can't show typical outcomes. They're a starting point for questions, not proof.
+Mini-lesson: Moving the goalposts | Changing criteria when evidence meets the original standard. "OK, that study shows it, but I'd need a bigger one."
+Quick check: Which fallacy: "Everyone's buying it, so it must be good"? | Appeal to popularity (bandwagon).
+Try this: Spot fallacies in an ad | Look at three adverts and name any fallacies, such as appeal to authority (doctors recommend) or false dilemma (buy now or miss out).
+@sub Thinking clearly about claims
+Mini-lesson: Extraordinary claims need extraordinary evidence | The more a claim conflicts with established knowledge, the stronger the evidence needed. Carl Sagan popularised the phrase. A miracle diet needs more than testimonials.
+Mini-lesson: Falsifiability | Can the claim be tested and possibly shown wrong? "A mysterious force makes it work, but it vanishes under observation" can't be tested, so isn't scientific.
+Mini-lesson: Occam's razor | Prefer the explanation with the fewest assumptions. When strange lights are seen, a plane is likelier than aliens.
+Mini-lesson: Steelmanning | Restating an opposing view in its strongest form before responding. It helps you find real disagreement, and may change your mind.
+Mini-lesson: Distinguish claims | Separate facts (verifiable), interpretations (reasoned) and opinions (value judgements). Many arguments mix them.
+Mini-lesson: Ask "What would change my mind?" | If nothing could, your belief isn't based on evidence. Name the evidence that would persuade you, and watch for it.
+Mini-lesson: Confidence levels | Hold beliefs in proportion to evidence: certain, likely, possible, unlikely. "I'm 70% sure" leaves room to update.
+Mini-lesson: Correlation isn't causation | Two things moving together may share a cause, be coincidence or the reverse direction. Look for experiments or strong, replicated evidence.
+Mini-lesson: Anecdote vs. data | A friend's remedy worked once. Large, well-designed studies show what works on average and how often.
+Mini-lesson: Motivated reasoning | We scrutinise evidence we dislike more than evidence we like. Apply the same standard to both.
+Mini-lesson: Intellectual humility | Admitting what you don't know and being open to correction. Studies link it to better learning and fewer errors in judgement.
+Mini-lesson: Conspiracy thinking | Features: assumes hidden coordination, treats lack of evidence as proof of a cover-up, and cannot be disproved. Real conspiracies exist but are usually small and eventually exposed.
+Mini-lesson: Echo chambers and filter bubbles | Feeds show you content you already agree with. Deliberately follow credible sources with different views and read the best arguments against your own position.
+Mini-lesson: Emotional reasoning | "I feel it's true, so it is." Feelings are real, but they are not evidence about the world.
+Mini-lesson: Check the headline vs. the article | Headlines often overstate. Read beyond: does the body support the title? Look for caveats in the later paragraphs.
+Mini-lesson: Prebunking | Learning how manipulation works before encountering it builds resistance. Games like "Bad News" teach tactics such as fake experts and emotional language.
+Mini-lesson: Cognitive reflection | Quick intuitive answers are often wrong. "A bat and ball cost £1.10; the bat costs £1 more than the ball. How much is the ball?" The intuitive 10p is wrong; it's 5p.
+Mini-lesson: Healthy scepticism | Scepticism means asking for evidence, not rejecting everything. Cynicism rejects without looking. Be open, and let evidence lead.
+Fill the gap: Restating an opposing argument in its strongest form is called ___. | Steelmanning.
+Spot the error: "Scientists changed their minds, so we can't trust science." | Updating with new evidence is science working as intended. A claim that never changes whatever the evidence is dogma.
