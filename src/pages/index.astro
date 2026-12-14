@@ -109,8 +109,7 @@ const shelves = Object.entries(TOPICS)
     let pick = ts[ts.length - 1];
     for (const t of ts) { r -= weight(t); if (r <= 0) { pick = t; break; } }
     last = pick;
-    const p = pools[pick], i = Math.random() < 0.4 ? p.findIndex((c) => c.x?.t) : -1; // lessons get a boost over plain cards
-    return i < 0 ? p.pop() : p.splice(i, 1)[0];
+    return pools[pick].pop();
   }
 
   function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
