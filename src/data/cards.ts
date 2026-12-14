@@ -4,6 +4,8 @@
 //   @fwd Q => A         -> template: each "a | b" line also makes a card (b is {1}, a is {0})
 //   @rev Q => A         -> second template, for the opposite direction
 //   @plain              -> clear templates; lines are literal "front | back"
+//   @quiz               -> "prompt | correct | wrong | wrong | why" (hand-written options; \n = line break)
+//   @judge              -> "prompt | claim | right or off | why" (claim is a plausible idea that may be true or false)
 export const TOPICS = {
   science: { name: 'Science & Earth', icon: '🔬', color: '#10B981', blurb: 'Physics, chemistry, biology, space, weather, oceans' },
   tech: { name: 'Tech & AI', icon: '💻', color: '#3B82F6', blurb: 'How tech works, AI literacy, staying safe online' },
@@ -16,7 +18,8 @@ export const TOPICS = {
 } as const;
 export type Topic = keyof typeof TOPICS;
 
-export type Card = { id: string; topic: Topic; sub: string; front: string; back: string };
+export type Extra = { opts?: string[]; claim?: string; ok?: boolean };
+export type Card = { id: string; topic: Topic; sub: string; front: string; back: string; x?: Extra };
 
 const files = import.meta.glob('./packs/*.txt', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 
@@ -30,7 +33,7 @@ function parse(): Card[] {
   const seen = new Set<string>();
   const ids = new Set<string>();
   for (const [file, text] of Object.entries(files)) {
-    let topic = '' as Topic, sub = '', fwd = '', rev = '';
+    let topic = '' as Topic, sub = '', fwd = '', rev = '', mode = '';
     text.split('\n').forEach((raw, n) => {
       const line = raw.trim();
       if (!line || line.startsWith('#')) return;
@@ -41,7 +44,27 @@ function parse(): Card[] {
         else if (cmd === '@sub') sub = rest;
         else if (cmd === '@fwd') fwd = rest;
         else if (cmd === '@rev') rev = rest;
-        else if (cmd === '@plain') fwd = rev = '';
+        else if (cmd === '@plain') fwd = rev = mode = '';
+        else if (cmd === '@quiz' || cmd === '@judge') { fwd = rev = ''; mode = cmd; }
+        return;
+      }
+      if (mode) {
+        const f = line.split(' | ').map((s) => s.trim().replaceAll('\\n', '\n'));
+        if (!TOPICS[topic]) throw new Error(`${file}:${n + 1} unknown topic "${topic}"`);
+        let x: Extra, back: string;
+        if (mode === '@quiz') {
+          if (f.length < 5 || f.some((v) => !v)) throw new Error(`${file}:${n + 1} @quiz needs "prompt | correct | wrong | wrong | why"`);
+          back = f[f.length - 1]; x = { opts: f.slice(1, -1) };
+        } else {
+          if (f.length !== 4 || !['right', 'off'].includes(f[2])) throw new Error(`${file}:${n + 1} @judge needs "prompt | claim | right or off | why"`);
+          back = f[3]; x = { claim: f[1], ok: f[2] === 'right' };
+        }
+        if (seen.has(f[0])) return;
+        seen.add(f[0]);
+        let id = hash(f[0]);
+        while (ids.has(id)) id += 'x';
+        ids.add(id);
+        out.push({ id, topic, sub, front: f[0], back, x });
         return;
       }
       const [a, b] = line.split(' | ').map((s) => s?.trim());

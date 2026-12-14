@@ -1,0 +1,112 @@
+# Hand-written, short-to-read cards. @quiz = options all plausible; @judge = claim that could be right or off.
+@topic tech
+@sub Spot the phish
+@quiz
+📧 From: security@paypa1-support.com\nSubject: Account locked!\n\n"Hi customer, we saw a login from Russia. Verify within 2 hours or your account is closed.\n[ Verify now ]"\n\nWhat gives it away first? | The sender domain says paypa1 (a number 1), not paypal | The email has a button instead of plain text | It mentions a country | The subject has an exclamation mark | Real companies never use a number in a name, but they often use buttons and mention locations. The fake domain is the tell, plus the panic deadline.
+📧 From: Priya (CEO) <priya.ceo@gmail.com>\nTo: Sam in Finance\n\n"Sam, I'm in a meeting. Buy 5 gift cards for a client, £200 each, and send me the codes. Don't call, I can't talk."\n\nBest move? | Call Priya on her known number before doing anything | Reply asking which shop the cards are from | Buy them, it is the CEO after all | Forward it to a colleague and wait | Fraudsters pose as bosses and ban phone calls on purpose. A quick call on a number you already have ends the scam in 30 seconds.
+💬 SMS: "Royal Mail: your parcel is held. Pay £1.99 redelivery fee: rml-parcel-track.co/pay"\n\nYou were not expecting a parcel. What do you do? | Delete it, and check the real Royal Mail app if you are unsure | Pay the £1.99, it is only small | Click to see where the link goes | Reply STOP to unsubscribe | The small fee is bait: the real goal is your card number. Replying or clicking confirms your number is live.
+🧑 Caller: "I'm from your bank. Someone is draining your account. Read me the code we just texted so I can stop it."\n\nWhat is that code really? | The key that lets the caller log in as you | A harmless confirmation | A way for the bank to verify itself | A reference number for the case | One-time codes are for you alone. A real bank never asks you to read one out, because reading it out hands over your account.
+@judge
+Someone calls claiming to be from your bank and says "hang up and call us back to be safe". | A scammer can keep the line open, so even after you hang up you may still hear a fake dial tone | right | This is the old "line stays open" trick on landlines. Wait 10 seconds or use a different phone before calling back.
+A site with the padlock icon is guaranteed to be safe. | The padlock only means your connection is encrypted, not that the site is honest | off | Scammers get free padlock certificates too. It protects the road, not the destination.
+Using the same password with one tiny change per site (Pass1, Pass2) is nearly as safe as unique passwords. | Attackers who steal one password try small variations on your other accounts | off | Credential stuffing tools do these variations automatically. Use a password manager instead.
+@plain
+@sub Shocking tech
+Your phone is more powerful than what? | The computers that landed Apollo 11 on the Moon. Your phone is roughly 100,000 times faster and has millions of times more memory.
+How long does it take to crack a short password? | An 8 character lowercase password can fall in minutes on modern hardware, while 4 random words can take centuries. Length beats cleverness.
+
+@topic mind
+@sub Thinking traps
+@quiz
+🗣️ Maya: "Everyone says this restaurant is great, 5000 reviews!"\nJo: "Did you check what they actually serve?"\nMaya: "No, but 5000 people can't be wrong."\n\nWhich bias is Maya showing? | Social proof: trusting the crowd instead of checking | Sunk cost: sticking with a bad choice | Anchoring: leaning on the first number | Halo effect: one good trait hides the rest | Crowds are a useful clue, but not proof. Here Maya never checked whether the food suits her.
+🗣️ Dan: "I've spent £400 fixing this old car. I can't sell it now, that would waste it!"\n\nWhat should Dan weigh? | Only future costs and value, since the £400 is gone either way | The £400 already spent, to be fair to himself | What his friends would say | Whether the car looks nice | Past money is a sunk cost. The only useful question is whether the next £1 spent is worth it.
+A shirt is marked "£100, now £60!" so you feel you saved £40. Which bias is this? | Anchoring: the first number you see sets your idea of value | Confirmation bias | Survivorship bias | The Dunning-Kruger effect | The £100 is only there to make £60 look small. The shirt may never have sold at £100.
+@judge
+Most people think they are above average drivers. | In surveys around 80 percent say they are, which cannot all be true | right | This is the better-than-average effect. It is a quiet hint that our self-image runs ahead of the evidence.
+You can tell when someone is lying by whether they look away. | Studies find eye contact is a poor lie detector, and many liars hold your gaze deliberately | off | People do about as well as a coin toss at spotting lies. Look for story changes and missing detail instead.
+@plain
+@sub Shocking mind
+Why do you remember an unfinished task better than a finished one? | This is the Zeigarnik effect: an open loop nags the brain until it is closed. Writing a plan to finish it can quiet the nagging.
+Why do we find it hard to imagine our future selves? | Brain scans show we think about our future self a bit like a stranger, which is why saving for retirement feels like giving to someone else.
+
+@topic money
+@sub Money in action
+@quiz
+💬 Lena: "I got a £1,000 bonus!"\nTom: "Put it on the credit card with 22% interest, or in savings at 4%?"\n\nIf Lena owes £1,000 on that card, what is the smartest move? | Pay off the card: that is a guaranteed 22% return | Save it at 4% first | Split it, half and half | Invest in something risky | Paying debt that costs 22% beats almost any investment. It is a sure gain while savings pay only 4%.
+📊 £100 grows at 7 percent a year.\n\nAfter 10 years: ~£197\nAfter 20 years: ~£387\nAfter 30 years: ~£761\n\nWhat does this show? | Growth speeds up because interest earns interest | Growth is a straight line | Time matters less than the amount | Early years are wasted | The second decade adds far more than the first. That snowball is compound interest.
+You see "Only 3 left at this price!" What is the tactic called? | Scarcity: the fear of missing out makes you buy faster | Anchoring | Loss leader | Bundling | Real or not, scarcity pushes quick decisions. Ask whether you would want it if there were plenty.
+@judge
+A cheap daily coffee habit of £4 could grow to over £100,000 if invested for 30 years. | At 7 percent returns, £4 a day for 30 years comes to around £145,000 | right | The numbers depend on returns, but small steady amounts really do add up. This is the latte factor.
+Inflation means prices fall slightly each year. | Inflation is a rise in prices, so money buys less over time | off | At 3 percent a year, £100 buys what about £74 buys after 10 years.
+@plain
+@sub Shocking money
+What is the Rule of 72? | Divide 72 by your annual return to see how many years it takes to double your money. At 6 percent that is 12 years. At 12 percent it is just 6.
+Why do lottery winners often end up in debt? | Studies find many big winners spend faster than their new income can support, since habits rise to match the cash.
+
+@topic health
+@sub Sleep and body
+@quiz
+🛌 Aisha sleeps 5 hours a night and says she is used to it.\n\nWhat do sleep studies suggest? | She likely performs worse but feels fine, because tired brains misjudge themselves | She has trained her body to need less | She has a rare gene so is fine | Short sleep sharpens focus | Most people need 7 to 9 hours. Chronic short sleepers rate themselves as normal while test results drop.
+☕ Ben drinks coffee at 4 pm and sleeps at 11 pm.\n\nWhat is likely? | Caffeine is still half active in his body, so his sleep is lighter | Coffee wears off in an hour | It helps him fall asleep | It only affects people who drink a lot | Caffeine has a half life of about 5 to 6 hours. A 4 pm cup is still around at bedtime.
+Your room at night should be: | Cool, dark and quiet | Warm and a little bright | Cozy at 25 degrees | Lit by your phone | Body temperature has to drop to sleep. Around 18 degrees is a common sweet spot.
+@judge
+You can fully catch up on lost sleep at the weekend. | Sleeping in helps a bit but studies find it does not fully reverse lost focus and metabolism | off | Regular sleep times beat a weekday debt and weekend payback.
+Looking at bright light in the morning helps you sleep better at night. | Morning light sets your body clock, which helps melatonin rise at the right time in the evening | right | Ten minutes outside soon after waking is a cheap fix for many people.
+@plain
+@sub Shocking health
+What happens if you go 11 days without sleep? | Randy Gardner stayed awake for 11 days in 1964. He had hallucinations, memory loss and slurred speech, then slept about 15 hours and recovered.
+How much of your body is bacteria? | Roughly as many bacterial cells as human cells live in and on you. Most are harmless or helpful, and you carry around 1 to 2 kg of them.
+
+@topic science
+@sub Weird science
+@quiz
+🧊 Ice floats on water. If ice sank like most solids, what would happen to lakes? | They would freeze from the bottom up and many would solidify | Nothing would change | They would never freeze | They would boil faster | Floating ice insulates the water below, so fish survive the winter. Almost every other substance is denser as a solid.
+🚀 An astronaut lets go of a spanner in space. What does it do? | Drifts in a straight line forever until something pushes it | Falls toward Earth in a second | Stops after a few metres | Floats up | With no air or ground, there is nothing to slow it. This is Newton's first law.
+Why is the sky blue? | Air scatters short blue light waves more than red | The sky reflects the sea | Air is blue | Ozone is blue | Blue is scattered in all directions, so you see it from everywhere. At sunset the light travels farther and the blue is scattered away, leaving red.
+@judge
+Lightning never strikes the same place twice. | The Empire State Building is hit about 20 to 25 times a year | off | Tall, pointed, conductive things are hit again and again.
+Every atom in your body was once inside a star. | Elements heavier than hydrogen and helium were made in stars and supernovae | right | The calcium in your bones and the iron in your blood were forged in stars billions of years ago.
+@plain
+@sub Shocking science
+How heavy is a teaspoon of neutron star? | About a billion tonnes on Earth, which is more than every person alive combined.
+Is glass a slow flowing liquid? | No. Old windows are thicker at the bottom because of how the glass was made, not because it flowed. Glass is a solid that stays put.
+
+@topic work
+@sub Work and talk
+@quiz
+💬 Boss: "Can you get this to me soon?"\nYou: "Sure!"\nThree days later the boss is upset.\n\nWhat went wrong? | "Soon" meant different things, so no deadline was agreed | You were too slow | The boss was unreasonable | Email is a bad channel | Vague words hide different expectations. Ask "By when exactly, Thursday noon?"
+💬 Customer: "Your product is junk!"\n\nWhich reply is most likely to calm things? | "That sounds frustrating. What happened?" | "Calm down, please." | "Our product is not junk." | "Read the manual." | Naming the feeling and asking a question lowers anger. Arguing or telling someone to calm down raises it.
+You ask for a £50k salary, and they offer £45k. What does anchoring say? | Whoever names the first number tends to pull the final result toward it | Always wait for them to speak first | The first number never matters | Always ask for half | In negotiation, a bold first number usually shifts the whole range. Make sure it is still believable.
+@judge
+Multitasking makes you more productive. | Switching between tasks costs time and focus, and studies show you get less done and make more mistakes | off | Single tasking in short blocks is usually faster.
+A 5 minute break every 25 minutes can improve focus. | This is the Pomodoro technique, and many people find short breaks help keep attention up | right | It works partly because the finish line is always close.
+@plain
+@sub Shocking work
+Why is a meeting for 8 people so expensive? | At an average wage, an hour with 8 people can cost several hundred pounds, and research suggests many attendees would rather have had a short message.
+Why does the first idea in a brainstorm tend to win? | Groups anchor on what is said first. Writing ideas silently before sharing gets more variety.
+
+@topic history
+@sub Surprising history
+@quiz
+🏛️ Who is closer in time to Cleopatra: the builders of the Great Pyramid, or the Moon landing? | The Moon landing: about 2,000 years from her, versus about 2,500 for the pyramid | The pyramid builders, by a long way | They are about equal | The Moon landing is 5,000 years away | Roughly 2,500 years separate the pyramid and her, but only about 2,000 years separate her from us, so she is nearer to us.
+🏛️ Why did the Roman Empire fall in 476? | No single cause: wars, money trouble, plague and politics wore it away over generations | One barbarian attack | A volcano | Because of one emperor | Historians see slow decline and many pressures. "The fall" was more a long slide, and the eastern half lasted 1,000 more years.
+@judge
+Napoleon was unusually short. | He was around 5 foot 6 or 5 foot 7, average for the time, and the myth came from different units and British cartoons | off | French inches were longer than British ones, so numbers got confused.
+Oxford University is older than the Aztec Empire. | Teaching at Oxford began around 1096, while the Aztec city of Tenochtitlan was founded in 1325 | right | A surprising overlap in how we picture the past.
+@plain
+@sub Shocking history
+What was the shortest war in history? | The Anglo-Zanzibar War of 1896 lasted about 38 to 45 minutes before the sultan surrendered.
+Were Vikings really wearing horned helmets? | No. There is no evidence for it. The idea comes from 19th century costumes for operas.
+
+@topic thinking
+@sub Thinking tools
+@quiz
+🗣️ Sam: "Every time I wash my car it rains. So washing causes rain!"\n\nWhat is the mistake? | Mixing up correlation with causation | Overthinking | Using an average | Ignoring a rule | Two things happening together do not mean one causes the other. Sam also notices the rainy ones and forgets the dry ones.
+🗣️ "Either you support this plan or you do not care about the team."\n\nWhat is wrong here? | A false choice: there are more than two options | It uses numbers | It is too long | It is rude | A false dilemma hides middle options. Someone could dislike the plan and still care about the team.
+🧠 A plane returns from a battle full of bullet holes in the wings and tail. Where should you add armour? | Where there are no holes, because planes hit there never came back | On the wings and tail | Anywhere, it is random | On the pilot seat only | This is survivorship bias, from Abraham Wald in World War 2. The missing data is the clue.
+@judge
+If an idea has been believed for thousands of years, it must be true. | Age is not evidence, since humans believed in a flat Earth and four humours | off | Popularity over time can feel like proof but only evidence counts.
+Explaining something simply is a good sign you understand it. | If you cannot explain it in plain words, you probably have gaps in your understanding | right | This is the idea behind the Feynman technique.
+@plain
+@sub Shocking thinking
+How many people in a room make a shared birthday more likely than not? | Only 23. With 23 people there is about a 50 percent chance two share a birthday, and with 70 it passes 99 percent.

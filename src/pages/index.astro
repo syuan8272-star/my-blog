@@ -195,6 +195,18 @@ const shelves = Object.entries(TOPICS)
   }
   // Each type returns false (and adds nothing) when the card can't support it, so interact() can fall through.
   const T = {
+    mc(c, body) { // hand-written options: the first is correct
+      if (!c.x?.opts) return false;
+      body.append(el('p', 'clue', c.front), el('p', 'hint', 'Pick one'));
+      pickOne(body, c, c.x.opts[0], c.x.opts.slice(1), c.back);
+      return true;
+    },
+    judge(c, body) { // hand-written claim that may be right or off
+      if (!c.x?.claim) return false;
+      body.append(el('p', 'hint', c.front), el('p', 'clue', c.x.claim));
+      quiz(body, ['Sounds right', 'Sounds off'], c.x.ok ? 0 : 1, c.back);
+      return true;
+    },
     myth(c, body) {
       if (kind(c) !== 'Myth vs. Fact') return false;
       const right = /^Myth\./.test(c.back) ? 0 : /^Fact\./.test(c.back) ? 2 : 1;
@@ -244,15 +256,11 @@ const shelves = Object.entries(TOPICS)
     },
   };
   const STOP = new Set('because between through without another something someone anything everything however whether before after during against around should would could might their there these those which while where about being having doing using often usually really simply always never other another every'.split(' '));
+  // Auto-made distractors (other cards' answers, look-alike words) never made sense, so cards without
+  // hand-written options only use myth/slider/order, whose options are real, and otherwise reveal.
   function interact(c, body) {
-    const k = kind(c), t = parseInt(c.id, 36) % 4, short = c.back.length <= 90;
-    let plan;
-    if (k === 'Myth vs. Fact') plan = ['myth', 'tf'];
-    else if (k === 'Before and after') plan = ['slider', 'tf', 'cloze'];
-    else if (k === 'Step by step') plan = ['order', 'cloze', 'tf'];
-    else if (['Fill the gap', 'Spot the error', 'Quick check', 'Scenario'].includes(k)) plan = ['pick', 'tf', 'cloze'];
-    else if (k === 'qa') plan = short ? (t % 2 ? ['tf', 'pick', 'cloze'] : ['pick', 'tf', 'cloze']) : (t % 2 ? ['tf', 'cloze'] : ['cloze', 'tf']);
-    else plan = [['cloze', 'tf', 'rev'], ['tf', 'rev', 'cloze'], ['rev', 'cloze', 'tf'], ['cloze', 'rev', 'tf']][t];
+    const k = kind(c);
+    const plan = c.x ? ['mc', 'judge'] : k === 'Myth vs. Fact' ? ['myth'] : k === 'Before and after' ? ['slider'] : k === 'Step by step' ? ['order'] : [];
     for (const f of plan) if ({ ...T, slider, order }[f](c, body)) return;
     reveal(c, body);
   }
@@ -358,7 +366,7 @@ const shelves = Object.entries(TOPICS)
   document.addEventListener('sy-auth', () => { if (!$('#profile').hidden) renderProfile(); });
 
   fetch('/cards.json').then((r) => r.json()).then((rows) => {
-    for (const [id, topic, sub, front, back] of rows) byId[id] = { id, topic, sub, front, back };
+    for (const [id, topic, sub, front, back, x] of rows) byId[id] = { id, topic, sub, front, back, x };
     reload();
   }).catch(() => { feed.append(el('p', 'sy-empty', 'Could not load cards. Please refresh.')); });
 </script>
@@ -420,7 +428,7 @@ const shelves = Object.entries(TOPICS)
   h2 { margin: 20px 0 20px; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; font-weight: 800; letter-spacing: -.04em; }
   .answer { margin: 0; font-size: 19px; line-height: 1.6; color: #374151; }
   .hint { margin: 4px 0 0; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #9ca3af; }
-  .clue { margin: 0; padding: 14px 16px; border-radius: 14px; background: #f3f6fb; font-size: 17px; line-height: 1.5; color: #374151; }
+  .clue { white-space: pre-wrap; margin: 0; padding: 14px 16px; border-radius: 14px; background: #f3f6fb; font-size: 17px; line-height: 1.5; color: #374151; }
   .opts, .ba, .clue, input[type=range] { align-self: stretch; }
   .opts { display: grid; gap: 10px; margin: 8px 0; }
   .opt { padding: 14px 16px; border: 1.5px solid var(--line); border-radius: 14px; background: #fff; text-align: left; font-family: inherit; font-size: 16px; font-weight: 600; line-height: 1.4; color: var(--ink); }
