@@ -115,17 +115,156 @@ const shelves = Object.entries(TOPICS)
   function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
   const iconBtn = (a, label) => { const b = el('button'); b.dataset.a = a; b.setAttribute('aria-label', label); b.innerHTML = ICONS[a === 'like' ? 'up' : a === 'dislike' ? 'down' : a === 'save' ? 'bookmark' : 'share']; return b; };
 
+  // ---- interaction types: chosen per card from its front prefix + a stable hash, so the data stays plain front|back ----
+  const PRE = /^([A-Z][A-Za-z.\- ]{2,22}): /;
+  const kind = (c) => (c.front.match(PRE) || [, 'qa'])[1];
+  const title = (c) => c.front.replace(PRE, '');
+  const short = (c) => c.back.split(/(?<=\.)\s/)[0].replace(/\.$/, '');
+  const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  // wrong options: same kind of card, same sub-topic first, then same topic
+  function others(c, n, f) {
+    const k = kind(c), mine = f(c);
+    const all = Object.values(byId).filter((d) => d.id !== c.id && d.topic === c.topic && kind(d) === k && f(d) !== mine);
+    const out = [...new Set([...shuffle(all.filter((d) => d.sub === c.sub)), ...shuffle(all.filter((d) => d.sub !== c.sub))].map(f))];
+    return out.slice(0, n);
+  }
+  function quiz(body, opts, right, result, after) {
+    const box = el('div', 'opts'), out = el('p', 'answer'); out.hidden = true;
+    opts.forEach((o, i) => {
+      const b = el('button', 'opt', o);
+      b.onclick = () => {
+        [...box.children].forEach((x, j) => { x.disabled = true; if (j === right) x.classList.add('ok'); });
+        if (i !== right) b.classList.add('no');
+        out.replaceChildren(el('b', '', i === right ? '✓ Correct' : '✗ Not quite'), document.createTextNode(result ? ' — ' + result : ''));
+        out.hidden = false; out.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        after?.(i === right);
+      };
+      box.append(b);
+    });
+    body.append(box, out);
+  }
+  function pickOne(body, c, right, wrongs, result, after) {
+    const opts = shuffle([right, ...wrongs]);
+    quiz(body, opts, opts.indexOf(right), result, after);
+  }
+  function reveal(c, body) {
+    const ans = el('p', 'answer', c.back); ans.hidden = true;
+    const show = el('button', 'sy-reveal', 'Tap to reveal insight');
+    show.onclick = () => { ans.hidden = false; show.remove(); };
+    body.append(el('h2', '', c.front), ans, show);
+  }
+  function slider(c, body) {
+    // "Vague: X Better: Y rule" -> drag from X to Y
+    const m = c.back.match(/^\w+: (.+?) Better: (.+)$/s);
+    if (!m) return false;
+    let after = m[2], rule = '';
+    const q = after.startsWith('"') ? after.indexOf('"', 1) + 1 : after.search(/\.\s/) + 1;
+    if (q > 0 && q < after.length) { rule = after.slice(q).trim(); after = after.slice(0, q); }
+    const stack = el('div', 'ba'), a = el('div', 'ba-box', m[1]), z = el('div', 'ba-box good', after);
+    a.prepend(el('b', '', 'Before')); z.prepend(el('b', '', 'After')); z.style.opacity = 0;
+    stack.append(a, z);
+    const r = el('input'); r.type = 'range'; r.min = 0; r.max = 100; r.value = 0; r.setAttribute('aria-label', 'Drag to transform');
+    const out = el('p', 'answer', rule); out.hidden = true;
+    r.oninput = () => { const v = r.value / 100; z.style.opacity = v; a.style.opacity = 1 - v; out.hidden = !(rule && v > 0.9); };
+    body.append(el('h2', '', c.front), stack, el('p', 'hint', 'Drag to transform'), r, out);
+    return true;
+  }
+  function order(c, body) {
+    // "1) a 2) b 3) c. Takeaway" -> tap the steps in order
+    if (!c.back.startsWith('1)')) return false;
+    const parts = c.back.split(/(?:^|\s)\d+\)\s*/).filter(Boolean);
+    if (parts.length < 3 || parts.length > 7) return false;
+    const end = parts[parts.length - 1].search(/\.\s/); // shortcut: a step containing ". " splits early, fix if a pack needs it
+    let tail = '';
+    if (end > 0) { tail = parts[parts.length - 1].slice(end + 1).trim(); parts[parts.length - 1] = parts[parts.length - 1].slice(0, end + 1); }
+    let mix = shuffle(parts.map((s, i) => [s, i]));
+    if (mix.every(([, i], j) => i === j)) mix = shuffle(mix);
+    let n = 0;
+    const box = el('div', 'opts'), out = el('p', 'answer', tail || 'Nice, that is the right order.'); out.hidden = true;
+    for (const [s, i] of mix) {
+      const b = el('button', 'opt', s);
+      b.onclick = () => {
+        if (i !== n) { b.classList.add('no'); setTimeout(() => b.classList.remove('no'), 500); return; }
+        b.disabled = true; b.classList.add('ok'); b.prepend(el('b', 'num', ++n + '. '));
+        if (n === parts.length) out.hidden = false;
+      };
+      box.append(b);
+    }
+    body.append(el('h2', '', c.front), el('p', 'hint', 'Tap the steps in the right order'), box, out);
+    return true;
+  }
+  // Each type returns false (and adds nothing) when the card can't support it, so interact() can fall through.
+  const T = {
+    myth(c, body) {
+      if (kind(c) !== 'Myth vs. Fact') return false;
+      const right = /^Myth\./.test(c.back) ? 0 : /^Fact\./.test(c.back) ? 2 : 1;
+      body.append(el('h2', '', c.front), el('p', 'hint', 'Myth, fact, or a bit of both?'));
+      quiz(body, ['Myth', 'A bit of both', 'Fact'], right, c.back);
+      return true;
+    },
+    pick(c, body) {
+      const k = kind(c), w = others(c, k === 'Scenario' ? 1 : 2, k === 'Fill the gap' ? short : (d) => d.back);
+      if (w.length < (k === 'Scenario' ? 1 : 2)) return false;
+      const hint = { 'Fill the gap': 'Pick the word that fits', 'Spot the error': 'What is the hidden trap?', Scenario: 'What happens next?' }[k] || 'Pick the best answer';
+      body.append(el('h2', '', c.front), el('p', 'hint', hint));
+      pickOne(body, c, k === 'Fill the gap' ? short(c) : c.back, w, k === 'Fill the gap' ? c.back : '');
+      return true;
+    },
+    tf(c, body) {
+      const w = others(c, 1, (d) => d.back);
+      if (!w.length) return false;
+      const ok = Math.random() < 0.5;
+      body.append(el('h2', '', c.front), el('p', 'hint', 'Does this answer fit?'), el('p', 'clue', ok ? c.back : w[0]));
+      quiz(body, ['Sounds right', 'Sounds off'], ok ? 0 : 1, ok ? 'that is the real answer.' : 'actual answer: ' + c.back);
+      return true;
+    },
+    rev(c, body) { // clue -> name the idea
+      const w = others(c, 2, title);
+      if (kind(c) === 'qa' || w.length < 2) return false;
+      body.append(el('p', 'hint', 'Which idea is this?'), el('p', 'clue', c.back));
+      pickOne(body, c, title(c), w, title(c));
+      return true;
+    },
+    cloze(c, body) { // blank out the key term, offer look-alike words from sibling cards
+      const words = (s) => s.match(/[A-Za-z][A-Za-z'-]{5,}/g) || [];
+      const bad = new Set(words(c.front).map((x) => x.toLowerCase()));
+      const key = words(c.back).filter((x) => !bad.has(x.toLowerCase()) && !STOP.has(x.toLowerCase()) && c.back.split(x).length === 2).sort((x, y) => y.length - x.length)[0];
+      if (!key) return false;
+      const up = /[A-Z]/.test(key[0]), tail = key.slice(-2).toLowerCase();
+      const have = new Set(words(c.back).map((x) => x.toLowerCase()));
+      const sib = Object.values(byId).filter((d) => d.id !== c.id && d.topic === c.topic);
+      const pool = [...new Set([...shuffle(sib.filter((d) => d.sub === c.sub)), ...shuffle(sib.filter((d) => d.sub !== c.sub))].flatMap((d) => words(d.back)))]
+        .filter((x) => /[A-Z]/.test(x[0]) === up && !have.has(x.toLowerCase()) && !STOP.has(x.toLowerCase()) && Math.abs(x.length - key.length) <= 3);
+      const w = [...pool.filter((x) => x.slice(-2).toLowerCase() === tail), ...pool].filter((x, i, a) => a.indexOf(x) === i).slice(0, 2);
+      if (w.length < 2) return false;
+      const clue = el('p', 'clue', c.back.replace(key, '_____'));
+      body.append(el('h2', '', c.front), el('p', 'hint', 'Fill in the blank'), clue);
+      pickOne(body, c, key, w, '', () => { clue.textContent = c.back; });
+      return true;
+    },
+  };
+  const STOP = new Set('because between through without another something someone anything everything however whether before after during against around should would could might their there these those which while where about being having doing using often usually really simply always never other another every'.split(' '));
+  function interact(c, body) {
+    const k = kind(c), t = parseInt(c.id, 36) % 4, short = c.back.length <= 90;
+    let plan;
+    if (k === 'Myth vs. Fact') plan = ['myth', 'tf'];
+    else if (k === 'Before and after') plan = ['slider', 'tf', 'cloze'];
+    else if (k === 'Step by step') plan = ['order', 'cloze', 'tf'];
+    else if (['Fill the gap', 'Spot the error', 'Quick check', 'Scenario'].includes(k)) plan = ['pick', 'tf', 'cloze'];
+    else if (k === 'qa') plan = short ? (t % 2 ? ['tf', 'pick', 'cloze'] : ['pick', 'tf', 'cloze']) : (t % 2 ? ['tf', 'cloze'] : ['cloze', 'tf']);
+    else plan = [['cloze', 'tf', 'rev'], ['tf', 'rev', 'cloze'], ['rev', 'cloze', 'tf'], ['cloze', 'rev', 'tf']][t];
+    for (const f of plan) if ({ ...T, slider, order }[f](c, body)) return;
+    reveal(c, body);
+  }
+
   function addCard() {
     const c = next(); if (!c) return;
     const t = TOPICS[c.topic];
     const slide = el('article', 'slide'); slide.dataset.id = c.id; slide.dataset.topic = c.topic;
     const card = el('div', 'sy-card');
     const body = el('div', 'cbody');
-    body.append(el('span', 'sy-pill', c.sub || t.name), el('h2', '', c.front));
-    const ans = el('p', 'answer', c.back); ans.hidden = true;
-    const show = el('button', 'sy-reveal', 'Tap to reveal insight');
-    show.onclick = () => { ans.hidden = false; show.remove(); };
-    body.append(ans, show);
+    body.append(el('span', 'sy-pill', c.sub || t.name));
+    interact(c, body);
     const acts = el('div', 'acts');
     for (const [a, l] of [['share', 'Share'], ['dislike', 'Show less like this'], ['like', 'Like'], ['save', 'Save']]) {
       const b = iconBtn(a, l);
@@ -280,6 +419,23 @@ const shelves = Object.entries(TOPICS)
   .sy-pill { display: inline-block; padding: 6px 14px; border-radius: 99px; background: #0f172a; color: #fff; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
   h2 { margin: 20px 0 20px; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; font-weight: 800; letter-spacing: -.04em; }
   .answer { margin: 0; font-size: 19px; line-height: 1.6; color: #374151; }
+  .hint { margin: 4px 0 0; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #9ca3af; }
+  .clue { margin: 0; padding: 14px 16px; border-radius: 14px; background: #f3f6fb; font-size: 17px; line-height: 1.5; color: #374151; }
+  .opts, .ba, .clue, input[type=range] { align-self: stretch; }
+  .opts { display: grid; gap: 10px; margin: 8px 0; }
+  .opt { padding: 14px 16px; border: 1.5px solid var(--line); border-radius: 14px; background: #fff; text-align: left; font-family: inherit; font-size: 16px; font-weight: 600; line-height: 1.4; color: var(--ink); }
+  .opt { min-height: 44px; touch-action: manipulation; }
+  input[type=range] { min-height: 44px; }
+  .opt:not(:disabled):hover { border-color: #0f172a; }
+  .opt.ok { border-color: #10b981; background: #ecfdf5; opacity: 1; }
+  .opt.no { border-color: #f43f5e; background: #fff1f2; }
+  .opt:disabled:not(.ok):not(.no) { opacity: .5; }
+  .num { color: #10b981; }
+  .ba { display: grid; }
+  .ba-box { grid-area: 1 / 1; padding: 14px 16px; border-radius: 14px; background: #fff1f2; font-size: 17px; line-height: 1.5; color: #374151; }
+  .ba-box.good { background: #ecfdf5; }
+  .ba-box b { display: block; margin-bottom: 4px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #6b7280; }
+  input[type=range] { width: 100%; accent-color: #0f172a; }
   .sy-reveal { margin: auto; padding: 8px 20px; border: 1px solid var(--line); border-radius: 99px; background: #fff; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #9ca3af; }
   .acts { flex: none; display: flex; justify-content: space-around; margin: 8px 12px 12px; padding: 4px; background: #f3f6fb; border: 1px solid var(--line); border-radius: 20px; }
   .acts button { width: 64px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 14px; background: none; color: #4b5563; font-size: 20px; }
@@ -315,7 +471,23 @@ const shelves = Object.entries(TOPICS)
     .search input { width: 0; } .search:focus-within input { width: auto; }
     .slide { padding: 0; }
     .sy-card { max-width: none; border-radius: 0; box-shadow: none; }
-    .cbody { padding: 20px; }
+    .cbody { padding: 16px 20px; }
+    .cbody h2 { font-size: 24px; margin: 10px 0 8px; }
+    .answer, .clue, .ba-box { font-size: 15.5px; line-height: 1.5; }
+    .clue, .ba-box { padding: 12px 14px; }
+    .opts { gap: 8px; margin: 6px 0; }
+    .opt { padding: 12px 14px; font-size: 15px; }
+    .acts { margin: 4px 10px 8px; }
+    @media (max-height: 700px) {
+      .cbody { padding: 12px 16px; }
+      .cbody h2 { font-size: 20px; margin: 8px 0 6px; }
+      .sy-pill { padding: 4px 10px; font-size: 10px; }
+      .hint { font-size: 10px; }
+      .answer, .clue, .ba-box { font-size: 14px; line-height: 1.45; }
+      .clue, .ba-box { padding: 10px 12px; }
+      .opt { padding: 10px 12px; font-size: 14px; }
+      .acts button { height: 38px; }
+    }
     #saved, #profile { padding: 20px; }
     .acts button { width: 20%; }
     .tabbar { position: fixed; inset: auto 0 0 0; z-index: 10; height: 64px; display: flex; padding-bottom: env(safe-area-inset-bottom); box-sizing: content-box; background: #fff; border-top: 1px solid var(--line); }
