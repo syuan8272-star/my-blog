@@ -18,8 +18,10 @@ export const TOPICS = {
 } as const;
 export type Topic = keyof typeof TOPICS;
 
-export type Extra = { opts?: string[]; claim?: string; ok?: boolean };
+export type Extra = { opts?: string[]; claim?: string; ok?: boolean; t?: string; more?: string; before?: string; after?: string; best?: number; go?: { c: string; r: string }[]; lines?: string[]; ex?: string };
 export type Card = { id: string; topic: Topic; sub: string; front: string; back: string; x?: Extra };
+
+import { lessons } from './lessons';
 
 const files = import.meta.glob('./packs/*.txt', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 
@@ -89,4 +91,4 @@ function parse(): Card[] {
   return out;
 }
 
-export const allCards = parse();
+export const allCards = [...parse(), ...lessons.map((l) => ({ ...l, id: hash(l.front) }))];

@@ -109,7 +109,8 @@ const shelves = Object.entries(TOPICS)
     let pick = ts[ts.length - 1];
     for (const t of ts) { r -= weight(t); if (r <= 0) { pick = t; break; } }
     last = pick;
-    return pools[pick].pop();
+    const p = pools[pick], i = Math.random() < 0.4 ? p.findIndex((c) => c.x?.t) : -1; // lessons get a boost over plain cards
+    return i < 0 ? p.pop() : p.splice(i, 1)[0];
   }
 
   function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
@@ -193,6 +194,60 @@ const shelves = Object.entries(TOPICS)
     body.append(el('h2', '', c.front), el('p', 'hint', 'Tap the steps in the right order'), box, out);
     return true;
   }
+  // ---- hand-written lessons (src/data/lessons.ts), one renderer per x.t ----
+  const F = {
+    reveal(c, body) { // 1. tap to reveal a surprise
+      const a = el('div', 'answer'); a.hidden = true;
+      a.append(el('b', '', c.back), el('p', '', c.x.more));
+      const b = el('button', 'sy-reveal', 'Tap to reveal');
+      b.onclick = () => { a.hidden = false; b.remove(); };
+      body.append(el('h2', '', c.front), a, b);
+    },
+    truth(c, body) { // 2. truth vs myth, then the full explanation
+      body.append(el('h2', '', c.front), el('p', 'hint', 'Truth or myth?'));
+      quiz(body, ['Truth', 'Myth'], c.x.ok ? 0 : 1, c.back);
+    },
+    shift(c, body) { // 3. before -> after, drag to transform, one-line rule
+      const stack = el('div', 'ba'), a = el('div', 'ba-box', c.x.before), z = el('div', 'ba-box good', c.x.after);
+      a.prepend(el('b', '', 'Before')); z.prepend(el('b', '', 'After')); z.style.opacity = 0;
+      stack.append(a, z);
+      const r = el('input'); r.type = 'range'; r.min = 0; r.max = 100; r.value = 0; r.setAttribute('aria-label', 'Drag to transform');
+      const out = el('p', 'answer', c.back); out.hidden = true;
+      r.oninput = () => { const v = r.value / 100; z.style.opacity = v; a.style.opacity = 1 - v; out.hidden = v < 0.9; };
+      body.append(el('h2', '', c.front), stack, el('p', 'hint', 'Drag to transform'), r, out);
+    },
+    branch(c, body) { // 4. scenario: your choice decides what you learn
+      const box = el('div', 'opts'), out = el('div', 'answer'); out.hidden = true;
+      c.x.go.forEach((g, i) => {
+        const b = el('button', 'opt', g.c);
+        b.onclick = () => {
+          [...box.children].forEach((x, j) => { x.disabled = true; if (j === c.x.best) x.classList.add('ok'); });
+          if (i !== c.x.best) b.classList.add('no');
+          out.replaceChildren(el('b', '', i === c.x.best ? '✓ Good call. ' : '✗ Here is what happens. '), document.createTextNode(g.r), el('p', 'take', 'Takeaway: ' + c.back));
+          if (i !== c.x.best) out.append(el('p', 'take', 'Best move: ' + c.x.go[c.x.best].c));
+          out.hidden = false; out.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        };
+        box.append(b);
+      });
+      body.append(el('h2', '', c.front), el('p', 'hint', 'What do you do?'), box, out);
+    },
+    chat(c, body) { // 5. dialogue: tap through the lines, then name what went wrong
+      const log = el('div', 'chat'), more = el('button', 'sy-reveal', 'Tap for next line');
+      const rest = [...c.x.lines], quizBox = el('div');
+      const step = () => {
+        const [who, ...t] = rest.shift().split(': ');
+        const m = el('p', 'msg ' + (log.children.length % 2 ? 'r' : 'l')); m.append(el('b', '', who), document.createTextNode(t.join(': ')));
+        log.append(m);
+        if (!rest.length) { more.remove(); quizBox.append(el('p', 'hint', 'What went wrong in this conversation?')); pickOne(quizBox, c, c.x.opts[0], c.x.opts.slice(1), c.back); }
+      };
+      more.onclick = step; step();
+      body.append(el('h2', '', c.front), log, more, quizBox);
+    },
+    spot(c, body) { // 6. here is an example: identify it
+      body.append(el('h2', '', c.front), el('p', 'clue', c.x.ex), el('p', 'hint', 'Pick one'));
+      pickOne(body, c, c.x.opts[0], c.x.opts.slice(1), c.back);
+    },
+  };
   // Each type returns false (and adds nothing) when the card can't support it, so interact() can fall through.
   const T = {
     mc(c, body) { // hand-written options: the first is correct
@@ -259,6 +314,7 @@ const shelves = Object.entries(TOPICS)
   // Auto-made distractors (other cards' answers, look-alike words) never made sense, so cards without
   // hand-written options only use myth/slider/order, whose options are real, and otherwise reveal.
   function interact(c, body) {
+    if (F[c.x?.t]) return F[c.x.t](c, body);
     const k = kind(c);
     const plan = c.x ? ['mc', 'judge'] : k === 'Myth vs. Fact' ? ['myth'] : k === 'Before and after' ? ['slider'] : k === 'Step by step' ? ['order'] : [];
     for (const f of plan) if ({ ...T, slider, order }[f](c, body)) return;
@@ -439,6 +495,11 @@ const shelves = Object.entries(TOPICS)
   .opt.no { border-color: #f43f5e; background: #fff1f2; }
   .opt:disabled:not(.ok):not(.no) { opacity: .5; }
   .num { color: #10b981; }
+  .take { margin: 8px 0 0; font-size: 15px; color: #6b7280; }
+  .chat { display: grid; gap: 8px; align-self: stretch; }
+  .msg { margin: 0; max-width: 85%; padding: 10px 14px; border-radius: 16px; font-size: 16px; line-height: 1.45; background: #f3f4f6; color: #374151; }
+  .msg.r { justify-self: end; background: #e0e7ff; }
+  .msg b { display: block; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #6b7280; }
   .ba { display: grid; }
   .ba-box { grid-area: 1 / 1; padding: 14px 16px; border-radius: 14px; background: #fff1f2; font-size: 17px; line-height: 1.5; color: #374151; }
   .ba-box.good { background: #ecfdf5; }
