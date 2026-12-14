@@ -1,0 +1,3514 @@
+@topic creativity
+@sub Famous people
+@fwd What is {0} best known as? => {1}.
+@rev
+Albert Einstein | Writer
+Confucius | Writer
+Karl Marx | Writer
+Leonardo da Vinci | Writer
+Plato | Writer
+Abraham Lincoln | Writer
+Mahatma Gandhi | Writer
+Julius Caesar | Writer
+Leo Tolstoy | Writer
+George W. Bush | Painter
+Charles Darwin | Writer
+Johann Wolfgang von Goethe | Writer
+The Buddha | Writer
+Joe Biden | Writer
+Socrates | Writer
+George Washington | Writer
+Dante Alighieri | Writer
+Victor Hugo | Writer
+Vincent van Gogh | Painter
+Pablo Picasso | Writer
+Michelangelo | Writer
+Voltaire | Writer
+Fyodor Dostoyevsky | Writer
+René Descartes | Writer
+Immanuel Kant | Writer
+Friedrich Nietzsche | Writer
+Martin Luther King Jr. | Writer
+Mustafa Kemal Atatürk | Writer
+Mark Twain | Writer
+John F. Kennedy | Writer
+Miguel de Cervantes | Writer
+Charles Dickens | Writer
+Virgil | Writer
+Hans Christian Andersen | Writer
+Alexander Pushkin | Writer
+Franz Kafka | Writer
+Anton Chekhov | Writer
+Pope Francis | Writer
+Jean-Jacques Rousseau | Writer
+Mao Zedong | Writer
+Niccolò Machiavelli | Writer
+Augustine of Hippo | Writer
+Adam Smith | Writer
+Bill Clinton | Writer
+Edgar Allan Poe | Writer
+Thomas Jefferson | Writer
+Oscar Wilde | Writer
+Otto von Bismarck | Writer
+Lord Byron | Writer
+Laozi | Writer
+Benjamin Franklin | Writer
+Sophocles | Writer
+Nicolaus Copernicus | Writer
+Marco Polo | Writer
+George Orwell | Writer
+John Locke | Writer
+Pythagoras | Writer
+Thomas Aquinas | Writer
+James Joyce | Writer
+John Paul II | Poet
+Gottfried Wilhelm Leibniz | Writer
+Richard Wagner | Writer
+Rembrandt | Painter
+J. R. R. Tolkien | Writer
+Henry Ford | Writer
+Jane Austen | Writer
+Ovid | Poet
+Stephen Hawking | Writer
+Jean-Paul Sartre | Writer
+Euclid | Writer
+Cicero | Writer
+Matsuo Bashō | Poet
+Jimmy Carter | Writer
+Friedrich Engels | Writer
+Frida Kahlo | Painter
+Le Corbusier | Writer
+Agatha Christie | Writer
+Li Bai | Writer
+Blaise Pascal | Writer
+Paul the Apostle | Writer
+Georg Wilhelm Friedrich Hegel | Writer
+Raphael | Painter
+Jawaharlal Nehru | Writer
+Theodore Roosevelt | Writer
+Jorge Luis Borges | Writer
+Avicenna | Writer
+Marcel Proust | Writer
+Kamala Harris | Writer
+Alfred Nobel | Photographer
+Dwight D. Eisenhower | Writer
+Leonhard Euler | Writer
+Noam Chomsky | Writer
+Woodrow Wilson | Writer
+Simone de Beauvoir | Writer
+Jules Verne | Writer
+Francisco Goya | Painter
+Johannes Kepler | Writer
+Francis Bacon | Writer
+John Adams | Writer
+Leon Trotsky | Writer
+Bertrand Russell | Writer
+Muammar Gaddafi | Writer
+Arthur Conan Doyle | Writer
+Friedrich Schiller | Writer
+J. K. Rowling | Writer
+Geoffrey Chaucer | Writer
+Henri Matisse | Painter
+Maxim Gorky | Writer
+Michael Faraday | Writer
+Giuseppe Verdi | Writer
+Frank Lloyd Wright | Writer
+Charles Baudelaire | Writer
+Honoré de Balzac | Writer
+Marcus Aurelius | Writer
+Katsushika Hokusai | Painter
+James Madison | Writer
+Kalidasa | Writer
+Arthur Schopenhauer | Writer
+Virginia Woolf | Writer
+Charles III | Writer
+Peter Paul Rubens | Painter
+Ludwig Wittgenstein | Architect
+Narendra Modi | Writer
+Indira Gandhi | Writer
+Alexandre Dumas | Writer
+Naguib Mahfouz | Writer
+Hernán Cortés | Writer
+Aung San Suu Kyi | Writer
+Søren Kierkegaard | Poet
+Saddam Hussein | Writer
+Antoine de Saint-Exupéry | Writer
+Horace | Writer
+Henrik Ibsen | Writer
+Helen Keller | Writer
+H. G. Wells | Writer
+Ibn Khaldun | Writer
+Omar Khayyám | Writer
+Heinrich Heine | Writer
+Diego Velázquez | Painter
+Ibn Battuta | Writer
+Pablo Neruda | Writer
+Aesop | Writer
+Émile Zola | Writer
+John Quincy Adams | Writer
+Thomas Mann | Writer
+Sun Tzu | Writer
+Petrarch | Writer
+James Clerk Maxwell | Photographer
+Hafez | Writer
+Hermann Hesse | Writer
+Herbert Hoover | Writer
+Abu Nuwas | Writer
+Isaac Asimov | Writer
+William Blake | Writer
+Plutarch | Writer
+Murasaki Shikibu | Writer
+Mahathir Mohamad | Writer
+Kwame Nkrumah | Writer
+Ali Khamenei | Writer
+Jonathan Swift | Writer
+Anatole France | Writer
+Octave Mirbeau | Writer
+Ulysses S. Grant | Writer
+Thomas Hobbes | Writer
+Seneca | Writer
+Aleksandr Solzhenitsyn | Writer
+T. S. Eliot | Writer
+Rumi | Writer
+Gustave Flaubert | Writer
+James Monroe | Writer
+Malala Yousafzai | Writer
+David Hume | Writer
+Richard Feynman | Writer
+Euripides | Writer
+Claude Monet | Painter
+Nikolai Gogol | Writer
+Kahlil Gibran | Writer
+Wilhelm Röntgen | Photographer
+Guy de Maupassant | Writer
+Lewis Carroll | Writer
+Ralph Waldo Emerson | Writer
+Robert Louis Stevenson | Writer
+Erasmus | Writer
+Selma Lagerlöf | Writer
+John Milton | Poet
+Linus Torvalds | Writer
+William Butler Yeats | Writer
+Aeschylus | Writer
+Carl Jung | Painter
+Ban Ki-moon | Writer
+Florence Nightingale | Writer
+Ivan Turgenev | Writer
+Sappho | Writer
+John Stuart Mill | Writer
+Walt Whitman | Writer
+Alī ibn Abī Ṭālib | Poet
+Giovanni Boccaccio | Writer
+Umberto Eco | Writer
+Giordano Bruno | Writer
+John Steinbeck | Writer
+Epicurus | Writer
+Eleanor Roosevelt | Writer
+Denis Diderot | Writer
+Martin Heidegger | Poet
+William Faulkner | Writer
+Aristophanes | Writer
+James Abram Garfield | Writer
+William Howard Taft | Writer
+Henry David Thoreau | Writer
+Al-Ghazali | Poet
+Emily Dickinson | Writer
+Martin Van Buren | Writer
+Heraclitus | Writer
+Carl Sagan | Writer
+Sima Qian | Writer
+Tacitus | Writer
+Chanakya | Writer
+Grover Cleveland | Writer
+Daniel Defoe | Writer
+Jean de La Fontaine | Writer
+Jack London | Writer
+John Keats | Writer
+Arthur Rimbaud | Writer
+Henry Kissinger | Writer
+André Gide | Writer
+Bhumibol Adulyadej | Writer
+Mikhail Bakunin | Writer
+Boris Pasternak | Writer
+Federico García Lorca | Writer
+Percy Bysshe Shelley | Writer
+Pearl S. Buck | Writer
+Aldous Huxley | Writer
+Paul Cézanne | Painter
+Zoroaster | Writer
+Alexander von Humboldt | Writer
+Michel de Montaigne | Writer
+Romain Rolland | Writer
+William Wordsworth | Writer
+L. L. Zamenhof | Poet
+Henryk Sienkiewicz | Writer
+George Eliot | Writer
+Mimar Sinan | Architect
+Michelle Obama | Writer
+George Sand | Writer
+Du Fu | Writer
+Ptolemy | Writer
+Henri Bergson | Writer
+Walter Scott | Writer
+Taras Shevchenko | Writer
+Orhan Pamuk | Writer
+Francis of Assisi | Writer
+Ada Lovelace | Writer
+Nero | Poet
+Julian Assange | Writer
+Günter Grass | Writer
+Benjamin Harrison | Writer
+Mary Shelley | Writer
+Thomas Paine | Writer
+Stendhal | Writer
+Al Gore | Writer
+José Saramago | Writer
+John Calvin | Writer
+Rainer Maria Rilke | Writer
+Hector Berlioz | Writer
+Luigi Pirandello | Writer
+Knut Hamsun | Writer
+Doris Lessing | Writer
+Toni Morrison | Writer
+Charlotte Brontë | Writer
+Samuel Johnson | Writer
+Paul Gauguin | Painter
+Jean-Auguste-Dominique Ingres | Painter
+Giuseppe Garibaldi | Writer
+Auguste Comte | Writer
+Paulo Coelho | Writer
+François Rabelais | Writer
+Ruhollah Khomeini | Poet
+Herman Melville | Writer
+Thucydides | Writer
+Thomas More | Writer
+Joseph Conrad | Writer
+C. S. Lewis | Writer
+Zhu Xi | Writer
+John McCain | Writer
+Averroes | Writer
+Maurice Maeterlinck | Writer
+Mary Wollstonecraft | Writer
+Anna Akhmatova | Writer
+Robert Schumann | Writer
+Emily Brontë | Writer
+Henri Poincaré | Writer
+Haruki Murakami | Writer
+Auguste Rodin | Painter
+Antoni Gaudí | Architect
+Titus Livius | Writer
+Ellen Johnson Sirleaf | Writer
+Ferdowsi | Writer
+Abu Bakr | Poet
+Wilhelm II | Painter
+Shimon Peres | Writer
+Antoine Lavoisier | Writer
+Nadine Gordimer | Writer
+Mikhail Lermontov | Writer
+Robert Frost | Writer
+Alice Munro | Writer
+Napoleon III | Writer
+Lu Xun | Writer
+Hannah Arendt | Writer
+Herta Müller | Writer
+Pierre-Simon Laplace | Writer
+Elfriede Jelinek | Writer
+Arthur C. Clarke | Writer
+Emma Goldman | Writer
+Antonio Gramsci | Writer
+Xenophon | Writer
+John Paul I | Writer
+Franz Liszt | Writer
+Hesiod | Writer
+Ivan Bunin | Writer
+Stefan Zweig | Writer
+Pliny the Elder | Writer
+Ayn Rand | Writer
+Joseph Brodsky | Writer
+Theodor Mommsen | Writer
+Yasunari Kawabata | Writer
+Bjørnstjerne Bjørnson | Writer
+Gabriela Mistral | Writer
+William James | Writer
+Dag Hammarskjöld | Writer
+Lucretius | Writer
+Erich Maria Remarque | Writer
+Nagarjuna | Writer
+Lope de Vega | Writer
+Robert Koch | Photographer
+Sully Prudhomme | Writer
+Frédéric Mistral | Writer
+F. Scott Fitzgerald | Writer
+Felix Mendelssohn | Writer
+Robert Burns | Writer
+Edmund Burke | Writer
+Eugène Delacroix | Painter
+Tycho Brahe | Writer
+Wisława Szymborska | Writer
+Giosuè Carducci | Writer
+Gerhart Hauptmann | Writer
+Kurt Vonnegut | Writer
+Czesław Miłosz | Writer
+Samuel Taylor Coleridge | Writer
+Alexander Pope | Writer
+Svetlana Alexievich | Writer
+Hassan Rouhani | Writer
+Mehmed II | Poet
+Nostradamus | Writer
+Octavio Paz | Writer
+Melania Trump | Writer
+Edvard Munch | Painter
+Peter Kropotkin | Writer
+Grazia Deledda | Writer
+Ray Bradbury | Writer
+Ivo Andrić | Writer
+John Galsworthy | Writer
+Saul Bellow | Writer
+Herbert Spencer | Writer
+Catullus | Poet
+Jean Racine | Writer
+Mikhail Bulgakov | Writer
+Justinian I | Writer
+Heinrich Böll | Writer
+Astrid Lindgren | Writer
+Harriet Beecher Stowe | Writer
+Sinclair Lewis | Writer
+Thomas Hardy | Writer
+Thomas Carlyle | Writer
+Edgar Degas | Poet
+Paul Verlaine | Writer
+Mikhail Sholokhov | Writer
+William Golding | Writer
+Saadi | Writer
+G. K. Chesterton | Writer
+Kazuo Ishiguro | Writer
+Édouard Manet | Painter
+Sigrid Undset | Writer
+François Mauriac | Writer
+Alfred Tennyson | Writer
+H. P. Lovecraft | Writer
+John Ruskin | Writer
+Epictetus | Writer
+Jackson Pollock | Painter
+Liu Xiaobo | Writer
+J. M. Coetzee | Writer
+Nathaniel Hawthorne | Writer
+J. D. Salinger | Writer
+Solon | Writer
+Alexis de Tocqueville | Writer
+El Greco | Painter
+Johannes Vermeer | Painter
+Caravaggio | Painter
+Hypatia | Writer
+Milan Kundera | Writer
+Leo XIII | Writer
+Strabo | Writer
+Rachel Carson | Writer
+Pierre de Coubertin | Writer
+Jean Le Rond d'Alembert | Writer
+Sandro Botticelli | Painter
+Novalis | Writer
+Condoleezza Rice | Writer
+William Somerset Maugham | Writer
+George R. R. Martin | Writer
+Pierre-Auguste Renoir | Painter
+Isaac Bashevis Singer | Writer
+Hildegard of Bingen | Writer
+Amerigo Vespucci | Writer
+Sheikh Hasina | Writer
+Charles Babbage | Writer
+Arthur Miller | Writer
+Anaxagoras | Writer
+Johann Gottlieb Fichte | Writer
+Giacomo Leopardi | Writer
+Shirin Ebadi | Writer
+Mohammad Khatami | Writer
+Andrew Carnegie | Writer
+Gregory I | Writer
+Fridtjof Nansen | Writer
+George Berkeley | Writer
+Demosthenes | Writer
+Parmenides | Writer
+JD Vance | Writer
+Hadrian | Poet
+Anaximander | Writer
+Elias Canetti | Writer
+Moshe ben Maimon | Writer
+Mary, Queen of Scots | Writer
+John Dewey | Writer
+Sylvia Plath | Writer
+Louisa May Alcott | Writer
+Eratosthenes | Poet
+Sergei Yesenin | Poet
+Stephen Harper | Writer
+Al-Biruni | Writer
+Helmut Schmidt | Writer
+Mo Yan | Writer
+Mikhail Lomonosov | Writer
+Clara Zetkin | Writer
+Jean-Baptiste de Lamarck | Writer
+David Lloyd George | Writer
+Madeleine Albright | Writer
+Margrethe II of Denmark | Painter
+Claudius | Writer
+Dan Brown | Writer
+Ludwig Feuerbach | Writer
+V. S. Naipaul | Writer
+James Watson | Writer
+Karel Čapek | Writer
+Ezra Pound | Writer
+Teresa of Ávila | Writer
+Margaret Atwood | Writer
+Thomas Henry Huxley | Writer
+Alphonse de Lamartine | Writer
+Muhammad Iqbal | Writer
+Titian | Painter
+Pierre Corneille | Writer
+Alessandro Manzoni | Writer
+Carl von Clausewitz | Writer
+Harriet Tubman | Writer
+Gabriele D'Annunzio | Writer
+Guillaume Apollinaire | Writer
+Washington Irving | Writer
+Mencius | Writer
+Isadora Duncana | Writer
+Bertha von Suttner | Writer
+Pierre-Joseph Proudhon | Writer
+Nelly Sachs | Writer
+Erick Fromm | Writer
+Roald Dahl | Writer
+Gotthold Ephraim Lessing | Writer
+D. H. Lawrence | Writer
+John Chrysostom | Writer
+Jeremy Bentham | Writer
+Kenzaburō Ōe | Writer
+Guru Nanak | Writer
+Empedocles | Writer
+Władysław Reymont | Writer
+Nancy Pelosi | Writer
+Charles Perrault | Writer
+Babur | Writer
+Aisha | Poet
+Donatello | Painter
+Gustav Klimt | Painter
+Thomas Robert Malthus | Writer
+Henry Dunant | Writer
+Bram Stoker | Writer
+Eugene O'Neill | Writer
+Jerome | Writer
+Plautus | Writer
+Ian Fleming | Writer
+Alfred Russel Wallace | Writer
+Pedro Calderón de la Barca | Writer
+Alexandre Dumas fils | Writer
+Amartya Sen | Writer
+Alexander Hamilton | Writer
+Cato the Elder | Writer
+Alphonse Daudet | Writer
+Robert Baden-Powell, 1st Baron Baden-Powell | Writer
+Armand-Jean du Plessis, duc de Richelieu | Writer
+Jan Hus | Writer
+Ignatius of Loyola | Writer
+Ernst Haeckel | Writer
+Baháʼu'lláh | Writer
+Giacomo Casanova | Writer
+Menander | Writer
+Chinua Achebe | Writer
+Marquis de Sade | Writer
+Fernando Pessoa | Writer
+Lucian of Samosata | Writer
+George Soros | Writer
+Paul Heyse | Writer
+Tomas Tranströmer | Writer
+Edward Gibbon | Writer
+Jacqueline Kennedy Onassis | Writer
+Truman Capote | Writer
+Joan Miró | Painter
+Konstantin Tsiolkovsky | Writer
+Theodor Herzl | Writer
+Imre Kertész | Writer
+Terry Pratchett | Writer
+Joseph-Louis Lagrange | Writer
+Alexander Blok | Writer
+Juan Ramón Jiménez | Writer
+Plotinus | Writer
+Pindar | Writer
+Marc Chagall | Poet
+Peter Abelard | Writer
+Jean-Marie Gustave Le Clézio | Writer
+Miguel Ángel Asturias | Writer
+Wassily Kandinsky | Writer
+Pliny the Younger | Writer
+Tennessee Williams | Writer
+Olga Tokarczuk | Writer
+Louise Glück | Writer
+Husayn ibn Ali | Poet
+Fatima | Poet
+Robert Hooke | Architect
+Christopher Marlowe | Writer
+Rudolf Christoph Eucken | Writer
+David Livingstone | Writer
+Halldór Laxness | Writer
+Alfred the Great | Writer
+Johann Gottfried Herder | Writer
+Apuleius | Writer
+Jacques Derrida | Writer
+Humphry Davy | Writer
+Alfred de Musset | Writer
+John Donne | Writer
+Aurobindo Ghosh | Writer
+Empress Dowager Cixi | Painter
+Beatrix of the Netherlands | Sculptor
+Pieter Zeeman | Photographer
+J. M. Barrie | Writer
+Robert A. Heinlein | Writer
+Henry James | Writer
+Margaret Mitchell | Writer
+Roger Ebert | Writer
+Roger Martin du Gard | Writer
+Dale Carnegie | Writer
+Jane Addams | Writer
+W. H. Auden | Writer
+Ambrose Bierce | Writer
+Patrick Modiano | Writer
+Chingiz Aĭtmatov | Writer
+Han Kang | Writer
+Gustave Eiffel | Architect
+Robert F. Kennedy | Writer
+Zhuang Zhou | Writer
+Jack Kerouac | Writer
+William Ewart Gladstone | Writer
+Huldrych Zwingli | Writer
+Juvenal | Writer
+Claude Lévi-Strauss | Writer
+Xenophanes | Writer
+Tertullian | Writer
+Alfred North Whitehead | Writer
+Giuseppe Mazzini | Writer
+Marina Tsvetaeva | Writer
+John Amos Comenius | Writer
+Ambrose | Writer
+Walter Benjamin | Writer
+Wilhelm von Humboldt | Writer
+José Martí | Writer
+Simone Weil | Writer
+William Thomson, 1st Baron Kelvin | Writer
+Stan Lee | Writer
+François de La Rochefoucauld | Writer
+Giotto | Painter
+Zaha Hadid | Painter
+François Villon | Writer
+Tiger Woods | Writer
+Karl Jaspers | Writer
+Samuel Finley Breese Morse | Writer
+William of Ockham | Writer
+Isabelle de Charrière | Writer
+David Ricardo | Writer
+Theophrastus | Writer
+Terence | Writer
+William Makepeace Thackeray | Writer
+Abu Bakr al-Razi | Writer
+John Dryden | Writer
+Chimamanda Ngozi Adichie | Writer
+Zeno of Elea | Writer
+Camilo José Cela | Writer
+Oscar Niemeyer | Writer
+Robert Browning | Writer
+Ādi Shankara | Writer
+Osho | Writer
+Sanae Takaichi | Writer
+Harun al-Rashid | Poet
+Yanka Kupala | Writer
+Pierre-Augustin de Beaumarchais | Writer
+Friedrich Hölderlin | Writer
+James VI and I | Writer
+Francis Crick | Writer
+Prosper Mérimée | Writer
+Philip K. Dick | Writer
+Luke the Evangelist | Writer
+Shmuel Yosef Agnon | Writer
+Ryūnosuke Akutagawa | Writer
+Henry Miller | Writer
+René Magritte | Painter
+Henri de Toulouse-Lautrec | Painter
+Alvar Aalto | Architect
+Jaroslav Hašek | Writer
+François-Auguste-René de Chateaubriand | Writer
+Klemens von Metternich | Writer
+Tomáš Garrigue Masaryk | Writer
+Salvatore Quasimodo | Writer
+Paul Samuelson | Writer
+Charles-Maurice de Talleyrand-Périgord | Writer
+O. Henry | Writer
+Innocent III | Writer
+Derek Walcott | Writer
+Shota Rustaveli | Writer
+Steven Weinberg | Writer
+Frederick Douglass | Writer
+Rigoberta Menchú | Writer
+Carl Spitteler | Writer
+Lesya Ukrainka | Writer
+Donald Knuth | Writer
+Allen Ginsberg | Writer
+Daniel Ortega | Writer
+Pär Lagerkvist | Writer
+Leo I | Writer
+Konrad Lorenz | Writer
+Edward VI of England | Writer
+Jaroslav Seifert | Writer
+Paul Valéry | Writer
+Carlo Goldoni | Writer
+Giorgos Seferis | Writer
+Camillo Benso di Cavour | Writer
+Verner von Heidenstam | Writer
+Anna Politkovskaya | Writer
+Louis-Ferdinand Céline | Writer
+Laura Bush | Writer
+David Attenborough | Writer
+Sheikh Mujibur Rahman | Writer
+P. T. Barnum | Writer
+Joan Fuster | Writer
+Annie Ernaux | Writer
+Jacques-Louis David | Painter
+Julian | Writer
+Anselm of Canterbury | Writer
+Vitruvius | Writer
+Roger Bacon | Writer
+Torquato Tasso | Writer
+Josephus | Writer
+Hugo Grotius | Writer
+Susan B. Anthony | Writer
+Ronald Ross | Poet
+Eugenio Montale | Poet
+Camille Pissarro | Painter
+Hieronymus Bosch | Painter
+Gabriel Lippmann | Photographer
+Santiago Ramón y Cajal | Photographer
+I. M. Pei | Architect
+Friedrich Wilhelm Joseph Schelling | Writer
+Basil of Caesarea | Writer
+Dennis M. Ritchie | Writer
+Boethius | Writer
+Joseph Priestley | Writer
+Marguerite Yourcenar | Writer
+T. E. Lawrence | Writer
+James Fenimore Cooper | Writer
+Frederick II, Holy Roman Emperor | Writer
+Saint-John Perse | Writer
+Sofia Kovalevskaya | Writer
+Boutros Boutros-Ghali | Writer
+Frank Herbert | Writer
+Max Stirner | Writer
+Wilhelm Wundt | Writer
+Benedict of Nursia | Writer
+Ludovico Ariosto | Writer
+Germaine de Staël | Writer
+John Updike | Writer
+Edward Said | Writer
+Zeno of Citium | Writer
+Patrick White | Writer
+Polybius | Writer
+Gregory VII | Writer
+E. T. A. Hoffmann | Writer
+Primo Levi | Writer
+Léopold Sédar Senghor | Writer
+Philip Roth | Writer
+Anaïs Nin | Writer
+Radovan Karadžić | Poet
+Nicolas Poussin | Painter
+Pieter Bruegel the Elder | Painter
+Mary Cassatt | Painter
+Caspar David Friedrich | Painter
+Ernst Mach | Photographer
+Eva Braun | Photographer
+Henri Barbusse | Writer
+José Rizal | Writer
+Anaximenes of Miletus | Writer
+Karl Adolph Gjellerup | Writer
+Claude Simon | Writer
+Nizami Ganjavi | Writer
+Mu'awiya I | Writer
+Théophile Gautier | Writer
+Julius Nyerere | Writer
+Bernard of Clairvaux | Writer
+Enid Blyton | Writer
+Judith Butler | Writer
+Elizabeth Barrett Browning | Writer
+Georges-Louis Leclerc, Comte de Buffon | Writer
+Edith Wharton | Writer
+Selim I | Poet
+Ilya Repin | Painter
+Walter Gropius | Architect
+Wilhelm Ostwald | Writer
+Yoweri Museveni | Writer
+Martial | Writer
+Arthur Balfour | Writer
+Sally Ride | Writer
+Ibn Arabi | Writer
+Pius II | Writer
+Johannes V. Jensen | Writer
+Angela Davis | Writer
+Alberto Moravia | Writer
+Marshall McLuhan | Writer
+Ashraf Ghani | Writer
+Abu Abdullah Muhammad al-Idrisi al-Qurtubi al-Hasani as-Sabti | Writer
+Julio Cortázar | Writer
+B.F. Skinner | Writer
+Francis Xavier | Writer
+Urban VIII | Writer
+Ivan Krylov | Writer
+Henrik Pontoppidan | Writer
+Abdulrazak Gurnah | Writer
+Stéphane Mallarmé | Writer
+Charles Lindbergh | Writer
+Ahmet Davutoğlu | Writer
+André Breton | Writer
+Joseph Addison | Writer
+José Echegaray | Writer
+Giorgio Vasari | Writer
+Beatrix Potter | Writer
+Piet Mondrian | Writer
+Italo Calvino | Writer
+Klaus Iohannis | Writer
+Gustave Courbet | Painter
+John Frederick William Herschel | Writer
+Pierre Trudeau | Writer
+Robert Musil | Writer
+Nikolay Nekrasov | Writer
+Syngman Rhee | Writer
+Georges Simenon | Writer
+Raymond Chandler | Writer
+Thérèse of Lisieux | Writer
+Nikos Kazantzakis | Writer
+Gilles Deleuze | Writer
+Emmanuel Swedenborg | Writer
+Langston Hughes | Writer
+Ivan Goncharov | Writer
+Ngũgĩ wa Thiong'o | Writer
+Fethullah Gülen | Writer
+Yuval Noah Harari | Writer
+Gregory of Nazianzus | Poet
+Amedeo Modigliani | Painter
+Ludwig Mies van der Rohe | Architect
+U Thant | Writer
+Heinrich von Kleist | Writer
+Petronius | Writer
+Giulio Andreotti | Writer
+Alexander III | Writer
+Jefferson Davis | Writer
+Carlo Collodi | Writer
+Abigail Adams | Writer
+Paul Krugman | Writer
+Erik Axel Karlfeldt | Writer
+Boniface VIII | Writer
+Antisthenes | Writer
+A. Kollontaĭ | Writer
+Ismail Kadare | Writer
+Alexey Leonov | Writer
+Mario Puzo | Writer
+Bede | Writer
+Khaled Hosseini | Writer
+Hürrem Sultan | Writer
+Kabir | Writer
+M. C. Escher | Painter
+J. M. W. Turner | Painter
+Jan van Eyck | Painter
+Justus von Liebig | Writer
+Joseph Stiglitz | Writer
+Fyodor Tyutchev | Writer
+Klaus Ebner | Writer
+Charles the Bald | Writer
+Athanasius of Alexandria | Writer
+Christina of Sweden | Writer
+Rudolf Steiner | Writer
+Gregory II | Writer
+Odysseas Elytis | Writer
+Gregory IX | Writer
+Carl Sandburg | Writer
+Georges Cuvier | Writer
+John Wycliffe | Writer
+Emmeline Pankhurst | Writer
+Patanjali | Writer
+Leo III | Writer
+Vicente Aleixandre | Writer
+Lorenzo de' Medici | Writer
+Fuzuli | Writer
+E. M. Forster | Writer
+Nikolay Karamzin | Writer
+Benedetto Croce | Writer
+Jami | Writer
+Paramahansa Yogananda | Writer
+Ivan Franko | Writer
+PewDiePie | Writer
+Charlie Kirk | Writer
+Bayezid I | Poet
+Jacopo Tintoretto | Painter
+Georges Braque | Painter
+George Gershwin | Painter
+Christopher Wren | Architect
+Louis Aragon | Writer
+Adolphe Thiers | Writer
+Michael D. Higgins | Writer
+Tove Jansson | Writer
+Gelasius I | Writer
+Alexander Herzen | Writer
+Frans Eemil Sillanpää | Writer
+Alberto Fujimori | Writer
+Edgar Rice Burroughs | Writer
+Nadezhda Krupskaya | Writer
+Bernard Montgomery | Writer
+José Ortega y Gasset | Writer
+Puyi | Writer
+Arnold Schoenberg | Writer
+Ivanka Trump | Writer
+Dante Gabriel Rossetti | Writer
+Nicolas Boileau-Despréaux | Writer
+Aaron Swartz | Writer
+Anthony van Dyck | Painter
+Diego Rivera | Painter
+Kazimir Malevich | Painter
+Jean Baudrillard | Photographer
+France Prešeren | Writer
+Arthur Schnitzler | Writer
+Gregory III | Writer
+Origen | Writer
+Isidore of Seville | Writer
+Damasus I | Writer
+Harry Martinson | Writer
+Võ Nguyên Giáp | Writer
+George Santayana | Writer
+Gertrude Stein | Writer
+Lucan | Writer
+Catherine of Siena | Writer
+Jordan Peterson | Writer
+Muḥammad ibn Ismā‘īl al-Bukhārī | Poet
+Michel Temer | Poet
+Katherine Johnson | Writer
+Georg Christoph Lichtenberg | Writer
+Heinrich Mann | Writer
+Julius I | Writer
+John Bunyan | Writer
+Charles IV | Writer
+Ernest Renan | Writer
+Emil Cioran | Writer
+Rajendra Prasad | Writer
+Francisco Quevedo | Writer
+Honorius I | Writer
+Sylvester II | Writer
+John XII | Writer
+Gregory IV | Writer
+Oliver Goldsmith | Writer
+Roland Barthes | Writer
+Steve Biko | Writer
+Ismail I | Writer
+Emily Greene Balch | Writer
+Viktor Frankl | Writer
+Nicholas of Cusa | Writer
+Akbar Hashemi Rafsanjani | Writer
+Nikol Pashinyan | Writer
+Pedro I of Brazil | Poet
+Al-Shafi'i | Poet
+Louis Daguerre | Painter
+Frank Gehry | Architect
+Jacob Grimm | Writer
+Baron d'Holbach | Writer
+Henry Fielding | Writer
+Benoit Mandelbrot | Writer
+Peter Drucker | Writer
+Mirza Ghalib | Writer
+A. A. Milne | Writer
+John VIII | Writer
+Premchand | Writer
+Amélie Nothomb | Writer
+Anacreon | Writer
+Leonard Bernstein | Writer
+Carl Maria von Weber | Writer
+John of the Cross | Writer
+Vissarion Belinsky | Writer
+James Baldwin | Writer
+Annie Besant | Writer
+William Hogarth | Painter
+Christoph Willibald von Gluck | Photographer
+Christopher Hitchens | Writer
+Liberius | Writer
+Snorri Sturluson | Writer
+Paul I | Writer
+Báb | Writer
+Hormisdas | Writer
+Benedict II | Writer
+Thaksin Shinawatra | Writer
+Martin V | Writer
+Christine de Pizan | Writer
+Carlos Fuentes | Writer
+Bartolomé Esteban Murillo | Writer
+Ted Kaczynski | Writer
+Anne Carson | Writer
+Humayun | Poet
+Masaccio | Painter
+Francisco de Zurbarán | Painter
+Berthe Morisot | Painter
+Jean Jaurès | Writer
+Cesare Pavese | Writer
+John of Damascus | Writer
+Gregory VIII | Writer
+Tom Clancy | Writer
+John I | Writer
+Quintilian | Writer
+Henry Morton Stanley | Writer
+Emilio G. Segrè | Writer
+Dian Fossey | Writer
+Robert Owen | Writer
+Eusebius of Caesarea | Writer
+Hussein I of Jordan | Writer
+Pelagius II | Writer
+Jorge Amado | Writer
+Francis Fukuyama | Writer
+Leo IV | Writer
+Ibn Taymiyyah | Writer
+Valmiki | Writer
+Paolo Veronese | Painter
+Georges Seurat | Painter
+Gian Lorenzo Bernini | Painter
+Alfred Sisley | Painter
+Gregory V | Writer
+Bonaventure | Writer
+Ludwig von Mises | Writer
+Martin Buber | Writer
+John III | Writer
+Boniface II | Writer
+Paschal I | Writer
+Celestine I | Writer
+Felix IV | Writer
+Olympe de Gouges | Writer
+Amir Khusrau | Writer
+Boniface V | Writer
+Formosus | Writer
+John XXII | Writer
+John II | Writer
+Abdelkader El Djezairi | Writer
+Paul Éluard | Writer
+Elias Lönnrot | Writer
+Panini | Writer
+Laurence Sterne | Writer
+Hippolyte Taine | Writer
+Dr. Seuss | Writer
+Alfred de Vigny | Writer
+Robert Kiyosaki | Writer
+Jean de La Bruyère | Writer
+Dietrich Bonhoeffer | Poet
+Gustave Doré | Painter
+Jack Kilby | Photographer
+Andrea Palladio | Architect
+Nikki Haley | Writer
+Subhas Chandra Bose | Writer
+Rudolf Virchow | Writer
+Theodor Fontane | Writer
+Xuanzang | Writer
+Alfonso X of Castile and Leon | Writer
+Pierre de Ronsard | Writer
+John Mahama | Writer
+Claude Henri de Rouvroy, comte de Saint-Simon | Writer
+Leo II | Writer
+Leo VI | Writer
+Julia Kristeva | Writer
+Pelagius I | Writer
+Anthony the Great | Writer
+Martin I | Writer
+Benedict III | Writer
+Rubén Darío | Writer
+Ramsay MacDonald | Writer
+Aphra Behn | Writer
+Dominique de Villepin | Writer
+Cnut the Great | Writer
+Frederick Banting | Writer
+Benedict I | Writer
+Oriana Fallaci | Writer
+Giovanni Pico della Mirandola | Writer
+William Morris | Writer
+Alija Izetbegović | Writer
+Jostein Gaarder | Writer
+Iris Murdoch | Writer
+Helena Blavatsky | Writer
+John Duns Scotus | Writer
+Thomas à Kempis | Writer
+Marinus I | Writer
+Leo VIII | Writer
+Elif Şafak | Writer
+Ramana Maharshi | Writer
+Theodore Dreiser | Writer
+Edmund Spenser | Writer
+Artemisia Gentileschi | Painter
+Leo IX | Writer
+Thomas Pynchon | Writer
+Edith Stein | Writer
+Hassan II | Writer
+Nestor Makhno | Writer
+Karl Barth | Writer
+Adeodatus II | Writer
+W. E. B. Du Bois | Writer
+Boniface I | Writer
+Gregory X | Writer
+John IV | Writer
+John VII | Writer
+Robert Graves | Writer
+Nicholas I | Writer
+Callixtus II | Writer
+Alexander II | Writer
+Ammianus Marcellinus | Writer
+Ugo Foscolo | Writer
+Eugene III | Writer
+John Wesley | Writer
+John Logie Baird | Writer
+Jean Anouilh | Writer
+Harold Urey | Writer
+Charles Fourier | Writer
+Benedict IX | Writer
+Leo VII | Writer
+John James Audubon | Writer
+Anthony Burgess | Writer
+Nikolai Bukharin | Writer
+Claude Adrien Helvétius | Writer
+Tommaso Campanella | Writer
+Nikolay Chernyshevsky | Writer
+Theocritus | Writer
+André Maurois | Writer
+John IX | Writer
+John X | Writer
+Aleksandr Kuprin | Writer
+Jon Fosse | Writer
+Yakub Kolas | Writer
+Wu Zetian | Poet
+Khalid ibn al-Walid | Poet
+Fra Angelico | Painter
+Donato Bramante | Painter
+Jean-Baptiste Camille Corot | Painter
+Yves Saint Laurent | Painter
+Eric Hobsbawm | Writer
+Celestine III | Writer
+Agatho | Writer
+Agapetus I | Writer
+Frantz Fanon | Writer
+Gustavo Adolfo Bécquer | Writer
+Mahmoud Darwish | Writer
+Clement VI | Writer
+Felix III | Writer
+Imhotep | Writer
+Anastasius I | Writer
+A. C. Bhaktivedanta Swami Prabhupada | Writer
+Vandana Shiva | Writer
+John Cage | Writer
+Natsume Sōseki | Writer
+Zachary | Writer
+Alva Myrdal | Writer
+Benedict IV | Writer
+Sor Juana Inés | Writer
+John Kenneth Galbraith | Writer
+Clement of Alexandria | Writer
+Philo of Alexandria | Writer
+Zviad Gamsakhurdia | Writer
+Paul Claudel | Writer
+Gustavo Petro | Writer
+Alfred Kastler | Poet
+Marcus Junius Brutus | Poet
+Vangelis | Painter
+Harry Mulisch | Writer
+Léon Blum | Writer
+Chrétien de Troyes | Writer
+Jean Paul | Writer
+Friedrich Schlegel | Writer
+Daphne du Maurier | Writer
+Ramon Llull | Writer
+Marcus Terentius Varro | Writer
+Saint Patrick | Writer
+Aristide Briand | Writer
+Abdülaziz | Writer
+Georgi Plekhanov | Writer
+Charles G. Dawes | Writer
+Nawal El Saadawi | Writer
+Philip Pullman | Writer
+Hunter S. Thompson | Writer
+Richard Bach | Writer
+Matthew Arnold | Writer
+Baltasar Gracián | Writer
+Frances Hodgson Burnett | Writer
+Tulsidas | Writer
+Martin Niemöller | Poet
+Osman II | Poet
+Murad IV | Poet
+Franz Marc | Painter
+Ernst Ludwig Kirchner | Painter
+Gerardus Mercator | Writer
+Heinrich Schliemann | Writer
+Clement II | Writer
+Erich Ludendorff | Writer
+Mani | Writer
+Yevgeny Zamyatin | Writer
+John C. Calhoun | Writer
+Boniface IV | Writer
+Clement III | Writer
+Alan García | Writer
+Francis de Sales | Writer
+Benedict VI | Writer
+Ahmed I | Writer
+François Arago | Writer
+John XI | Writer
+Lucius III | Writer
+Anne Rice | Writer
+Osip Mandelstam | Writer
+Francis Galton | Writer
+Rosalynn Carter | Writer
+Isocrates | Writer
+Paschal II | Writer
+Gavrila Derzhavin | Writer
+Jules Michelet | Writer
+Nasir al-Din al-Tusi | Writer
+Jules Renard | Writer
+Ahmed Shahe Durrani | Poet
+Tibullus | Poet
+Maria Sibylla Merian | Painter
+Egon Schiele | Painter
+Giovanni Bellini | Painter
+Frédéric Bastiat | Writer
+Propertius | Writer
+Heinz Guderian | Writer
+Leopold von Ranke | Writer
+Eduardo Galeano | Writer
+Hugo von Hofmannsthal | Writer
+Arthur Koestler | Writer
+Nicholas II | Writer
+William Saroyan | Writer
+Innocent II | Writer
+Betty Ford | Writer
+Laurent Gbagbo | Writer
+Max Frisch | Writer
+Pierre Bayle | Writer
+Charles Richet | Writer
+Mehmed V | Writer
+John XIII | Writer
+Upton Sinclair | Writer
+William Godwin | Writer
+Walter Raleigh | Writer
+Benito Pérez Galdós | Writer
+Gérard de Nerval | Writer
+Honoré Gabriel Riqueti, comte de Mirabeau | Writer
+John XV | Writer
+Sam Harris | Writer
+Edward Bulwer-Lytton | Writer
+Dorothy Parker | Writer
+Cormac McCarthy | Writer
+Thomas Babington Macaulay, 1st Baron Macaulay | Writer
+Mohammed bin Rashid Al Maktoum | Poet
+Hans Holbein the Younger | Painter
+Phidias | Painter
+Ivan Aivazovsky | Painter
+Domenico Ghirlandaio | Painter
+Quintus Curtius Rufus | Writer
+Friedrich Max Müller | Writer
+Henry IV | Writer
+August Bebel | Writer
+Erich Kästner | Writer
+Godfrey of Bouillon | Writer
+Helmuth von Moltke the Elder | Writer
+Mary Harris Jones | Writer
+Constantine | Writer
+Marinus II | Writer
+Urbain Le Verrier | Writer
+Chulalongkorn | Writer
+Richard Francis Burton | Writer
+Rouget de Lisle | Writer
+Lucius II | Writer
+Hilarius | Writer
+Nicholas Roerich | Writer
+Nellie Bly | Writer
+Sei Shōnagon | Writer
+Elizabeth Blackwell | Writer
+Anastasius IV | Writer
+Benedict VII | Writer
+Amin Maalouf | Writer
+Alejo Carpanter | Writer
+Dashiell Hammett | Writer
+Ernesto Sabato | Writer
+Philip W. Anderson | Writer
+Marsilio Ficino | Writer
+Kenneth Arrow | Writer
+John XIX | Writer
+Henry A. Wallace | Writer
+Joseph de Maistre | Writer
+François Fénelon | Writer
+Samuel Butler | Writer
+Alexander Stubb | Writer
+László Krasznahorkai | Writer
+Emperor Wu of Han | Poet
+Guru Gobind Singh | Poet
+Ahmed III | Poet
+Max Ernst | Poet
+Konstantinos P. Cavafy | Poet
+Henri Rousseau | Painter
+John Constable | Painter
+Robert Fulton | Painter
+Thomas Gainsborough | Painter
+Giovanni Antonio Canal | Painter
+Jean-Philippe Rameau | Writer
+Ernst Jünger | Writer
+Marie von Ebner-Eschenbach | Writer
+Evelyn Waugh | Writer
+Liliʻuokalani | Writer
+Jean-Antoine-Nicolas de Caritat de Condorcet | Writer
+Georges Bataille | Writer
+Celestine II | Writer
+Al-Mas'udi | Writer
+Betty Friedan | Writer
+John XVIII | Writer
+Ayaan Hirsi Ali | Writer
+Pierre Teilhard de Chardin | Writer
+Ion Iliescu | Writer
+Bülent Ecevit | Writer
+Rudaki | Writer
+Elizabeth Warren | Writer
+Ali-Shir Nava'i | Poet
+Andrei Rublev | Painter
+Andrea Mantegna | Painter
+Mark Rothko | Painter
+Théodore Géricault | Painter
+Henry Moore | Sculptor
+Santiago Calatrava | Sculptor
+Leopold III of Belgium | Photographer
+Karl May | Writer
+Karl Kautsky | Writer
+Mircea Eliade | Writer
+Konstantinos VII | Writer
+Eduard Bernstein | Writer
+Wilhelm Reich | Writer
+Agapetus II | Writer
+Mohammad Mosaddegh | Writer
+Johanna Spyri | Writer
+Joshua Reynolds | Writer
+James McNeill Whistler | Writer
+Cao Cao | Writer
+Alan Moore | Writer
+Bartolomé de las Casas | Writer
+Honorius II | Writer
+Peter Singer | Writer
+Rudy Giuliani | Writer
+Enheduanna | Writer
+H. Rider Haggard | Writer
+Anna Komnene | Writer
+Gelasius II | Writer
+Agostinho Neto | Writer
+Mary McAleese | Writer
+Julia Child | Writer
+Georg Lukács | Writer
+Fred Hoyle | Writer
+Nestorius | Writer
+Eudoxus of Cnidus | Writer
+Procopius | Writer
+Margaret of Valois | Writer
+Victor III | Writer
+Suzanne Collins | Writer
+Antonio Machado | Writer
+Ken Kesey | Writer
+Chuck Palahniuk | Writer
+Sarojini Naidu | Writer
+Leonid Andreyev | Writer
+Mumtaz Mahal | Poet
+Aminah | Poet
+Alphonse Mucha | Painter
+Jean-Antoine Watteau | Painter
+Renzo Piano | Architect
+Ansel Adams | Writer
+John Henry Newman | Writer
+Benjamin Constant | Writer
+Juscelino Kubitschek | Writer
+Vasily Zhukovsky | Writer
+Emile Verhaeren | Writer
+Attar of Nishapur | Writer
+Nicolas Louis de Lacaille | Writer
+Bridget of Sweden | Writer
+Taslima Nasrin | Writer
+Wilkie Collins | Writer
+Mikhail Saltykov-Shchedrin | Writer
+Élisabeth Louise Vigée Le Brun | Writer
+Jean Dubuffet | Writer
+Cyrano de Bergerac | Writer
+Charles Nicolle | Writer
+Naomi Klein | Writer
+Daniel Dennett | Writer
+Svetlana Savitskaya | Writer
+Adelbert von Chamisso | Writer
+Thornton Wilder | Writer
+Edmondo de Amicis | Writer
+Étienne de La Boétie | Writer
+William Tecumseh Sherman | Writer
+Gregory of Nyssa | Writer
+Muhammad ibn Jarir al-Tabari | Writer
+George Canning | Writer
+Elizabeth Gaskell | Writer
+Katherine Mansfield | Writer
+Will Durant | Writer
+Kip S. Thorne | Writer
+Lucy Maud Montgomery | Writer
+Ivan Vazov | Writer
+Afonso I of Portugal | Writer
+Radoje Domanović | Writer
+Piero della Francesca | Painter
+Jean-François Millet | Painter
+Alexandra Feodorovna (Alix of Hesse) | Painter
+Konrad Zuse | Painter
+Utagawa Hiroshige | Painter
+Jusepe de Ribera | Painter
+Filippo Brunelleschi | Sculptor
+Willard Boyle | Photographer
+Alpha Condé | Writer
+Otto von Habsburg | Writer
+Marcus Vipsanius Agrippa | Writer
+Zygmunt Bauman | Writer
+Archilochus of Paros | Writer
+Vuk Karadžić | Writer
+Porphyry | Writer
+Jordanes | Writer
+Sherwood Anderson | Writer
+Anastas Mikoyan | Writer
+Mikhail Bakhtin | Writer
+Sholem Aleichem | Writer
+Stieg Larsson | Writer
+Geoffrey of Monmouth | Writer
+John Knox | Writer
+Margaret of Valois-Angoulême | Writer
+Abdullah Öcalan | Writer
+Nikolai Ostrovsky | Writer
+Horace Walpole | Writer
+Nicolas Chamfort | Writer
+Conan O'Brien | Writer
+Gallienus | Poet
+James V of Scotland | Poet
+Frans Hals | Painter
+Norman Foster | Architect
+Harvey Milk | Writer
+Lou Andreas-Salomem | Writer
+Friedrich Schleiermacher | Writer
+Manfred Eigen | Writer
+Ferdinand Lassalle | Writer
+Bjarne Stroustrup | Writer
+Simon Wiesenthal | Writer
+Alan Greenspan | Writer
+Jared Diamond | Writer
+Joseph Heller | Writer
+Paulo Freire | Writer
+Lev Kamenev | Writer
+Bahadur Shah Zafar | Writer
+Zakir Husain | Writer
+Lothair I | Writer
+Enver Pasha | Writer
+Louise Michel | Writer
+Filippo Tommaso Marinetti | Writer
+Michael Servetus | Writer
+William Gibson | Writer
+Cyprian | Writer
+André Chénier | Writer
+Reza Pahlavi | Writer
+Machado de Assis | Writer
+Ilya Ehrenburg | Writer
+Lenín Moreno | Writer
+Waleed Al-Husseini | Writer
+Thomas Moore | Poet
+Zhang Heng | Poet
+Giorgione | Painter
+Karl Friedrich Schinkel | Painter
+Otto Dix | Painter
+Giovanni Battista Tiepolo | Painter
+William Crookes | Photographer
+Philip Johnson | Architect
+Tipu Sultan | Writer
+Friedrich Hebbel | Writer
+Louis Antoine de Saint-Just | Writer
+George Gamow | Writer
+Joseph Roth | Writer
+Roman Jakobson | Writer
+Jan Neruda | Writer
+Giorgio de Chirico | Writer
+Wilhelm Busch | Writer
+Louis Agassiz | Writer
+Patrick Süskind | Writer
+Edmond Rostand | Writer
+Eleftherios Venizelos | Writer
+P. G. Wodehouse | Writer
+William Penn | Writer
+Christina Rossetti | Writer
+John Fowles | Writer
+James George Frazer | Writer
+Multatuli | Writer
+Friedrich Gottlieb Klopstock | Writer
+Christiaan Barnard | Writer
+Benvenuto Cellini | Writer
+Appian | Writer
+Callimachus | Writer
+Juliusz Słowacki | Writer
+Pausanias | Writer
+Osamu Dazai | Writer
+Rabia of Basri | Writer
+Abolhassan Banisadr | Writer
+Andrzej Sapkowski | Writer
+Vladimir Solovyov | Writer
+Ilia Chavchavadze | Writer
+John Green | Writer
+Giuseppe Arcimboldo | Painter
+Andrea del Verrocchio | Painter
+George E. Smith | Photographer
+George Eastman | Photographer
+Kenzō Tange | Architect
+Olena Zelenska | Architect
+Christa Wolf | Writer
+Arrian | Writer
+Nadar | Writer
+Muhammad ibn Abd al-Wahhab | Writer
+Alexander Litvinenko | Writer
+Phaedrus | Writer
+Hergé | Writer
+Leopold von Sacher-Masoch | Writer
+Felipe González | Writer
+François Guizot | Writer
+Carlos Castañeda | Writer
+Gottfried Keller | Writer
+Pocahontas | Writer
+Manuel Azaña | Writer
+Alexander Ostrovsky | Writer
+Sayyid Qutb | Writer
+Alcaeus of Mytilene | Writer
+Saxo Grammaticus | Writer
+Farah Pahlavi | Writer
+William Carlos Williams | Writer
+Otto II | Writer
+Otto III | Writer
+Richard Owen | Writer
+Amos Oz | Writer
+Alcuin | Writer
+Hecataeus of Miletus | Writer
+Robert Southey | Writer
+Ronald Coase | Writer
+Percival Lowell | Writer
+Nicholas Sparks | Writer
+César Vallejo | Writer
+Gianni Rodari | Writer
+George Herbert | Writer
+Emmanuel Joseph Sieyès | Writer
+Joseph Campbell | Writer
+Camille Flammarion | Writer
+Vladimir Korolenko | Writer
+Ram Mohan Roy | Writer
+Simonides of Ceos | Writer
+Jean Giraudoux | Writer
+Bernard Le Bovier de Fontenelle | Writer
+Thích Nhất Hạnh | Writer
+al-Ma'arri | Writer
+Henry George | Writer
+Henry Adams | Writer
+
+@topic creativity
+@sub Famous people
+@fwd Which country is {0} associated with? => {1}.
+@rev
+Confucius | Lu
+Leonardo da Vinci | Republic of Florence
+Plato | Classical Athens
+Abraham Lincoln | United States
+Mahatma Gandhi | India
+Julius Caesar | Ancient Rome
+Leo Tolstoy | Russian Empire
+George W. Bush | United States
+Charles Darwin | United Kingdom of Great Britain and Ireland
+Johann Wolfgang von Goethe | Duchy of Saxe-Weimar-Eisenach
+Joe Biden | United States
+Socrates | Classical Athens
+Dante Alighieri | Republic of Florence
+Victor Hugo | France
+Vincent van Gogh | Kingdom of the Netherlands
+Pablo Picasso | Spain
+Michelangelo | Republic of Florence
+Voltaire | Kingdom of France
+Fyodor Dostoyevsky | Russian Empire
+René Descartes | France
+Immanuel Kant | Kingdom of Prussia
+Friedrich Nietzsche | Kingdom of Prussia
+Martin Luther King Jr. | United States
+Mark Twain | United States
+John F. Kennedy | United States
+Miguel de Cervantes | Crown of Castile
+Charles Dickens | United Kingdom of Great Britain and Ireland
+Virgil | Ancient Rome
+Hans Christian Andersen | Kingdom of Denmark
+Alexander Pushkin | Russian Empire
+Anton Chekhov | Russian Empire
+Pope Francis | Argentina
+Jean-Jacques Rousseau | Republic of Geneva
+Niccolò Machiavelli | Republic of Florence
+Augustine of Hippo | Ancient Rome
+Adam Smith | Kingdom of Great Britain
+Bill Clinton | United States
+Edgar Allan Poe | United States
+Thomas Jefferson | United States
+Laozi | Zhou dynasty
+Sophocles | Classical Athens
+Nicolaus Copernicus | Kingdom of Poland
+Marco Polo | Republic of Venice
+John Locke | Kingdom of England
+Pythagoras | Samos
+John Paul II | Poland
+Gottfried Wilhelm Leibniz | Electorate of Saxony
+Richard Wagner | Kingdom of Saxony
+Rembrandt | Dutch Republic
+J. R. R. Tolkien | United Kingdom
+Henry Ford | United States
+Jane Austen | United Kingdom of Great Britain and Ireland
+Ovid | Ancient Rome
+Stephen Hawking | United Kingdom
+Jean-Paul Sartre | France
+Euclid | Classical Athens
+Cicero | Ancient Rome
+Matsuo Bashō | Japan
+Jimmy Carter | United States
+Frida Kahlo | Mexico
+Li Bai | Tang dynasty
+Blaise Pascal | Kingdom of France
+Paul the Apostle | Ancient Rome
+Georg Wilhelm Friedrich Hegel | Kingdom of Württemberg
+Raphael | Holy Roman Empire
+Theodore Roosevelt | United States
+Jorge Luis Borges | Argentina
+Marcel Proust | France
+Kamala Harris | United States
+Alfred Nobel | Sweden
+Dwight D. Eisenhower | United States
+Noam Chomsky | United States
+Woodrow Wilson | United States
+Simone de Beauvoir | France
+Jules Verne | France
+Francisco Goya | Spain
+Francis Bacon | Kingdom of England
+J. K. Rowling | United Kingdom
+Geoffrey Chaucer | Kingdom of England
+Henri Matisse | France
+Giuseppe Verdi | Kingdom of Italy
+Frank Lloyd Wright | United States
+Charles Baudelaire | France
+Honoré de Balzac | France
+Marcus Aurelius | Ancient Rome
+Katsushika Hokusai | Japan
+James Madison | United States
+Arthur Schopenhauer | Kingdom of Prussia
+Virginia Woolf | United Kingdom
+Charles III | United Kingdom
+Peter Paul Rubens | Spanish Netherlands
+Alexandre Dumas | France
+Aung San Suu Kyi | Myanmar
+Søren Kierkegaard | Kingdom of Denmark
+Antoine de Saint-Exupéry | France
+Horace | Ancient Rome
+Henrik Ibsen | Norway
+Helen Keller | United States
+Omar Khayyám | Seljuk Empire
+Heinrich Heine | Kingdom of Prussia
+Diego Velázquez | Spain
+Pablo Neruda | Chile
+Émile Zola | France
+Petrarch | Republic of Florence
+James Clerk Maxwell | United Kingdom of Great Britain and Ireland
+Herbert Hoover | United States
+Abu Nuwas | Abbasid Caliphate
+Plutarch | Ancient Rome
+Murasaki Shikibu | Japan
+Jonathan Swift | Kingdom of Ireland
+Anatole France | France
+Octave Mirbeau | France
+Ulysses S. Grant | United States
+Thomas Hobbes | Kingdom of England
+Seneca | Ancient Rome
+Gustave Flaubert | France
+James Monroe | United States
+Malala Yousafzai | Pakistan
+David Hume | Kingdom of Great Britain
+Richard Feynman | United States
+Euripides | Classical Athens
+Claude Monet | France
+Nikolai Gogol | Russian Empire
+Guy de Maupassant | France
+Lewis Carroll | United Kingdom of Great Britain and Ireland
+Ralph Waldo Emerson | United States
+Erasmus | Seventeen Provinces
+Selma Lagerlöf | Sweden
+John Milton | Kingdom of England
+William Butler Yeats | Irish Free State
+Aeschylus | Classical Athens
+Carl Jung | Switzerland
+Ban Ki-moon | South Korea
+Florence Nightingale | United Kingdom of Great Britain and Ireland
+Ivan Turgenev | Russian Empire
+Sappho | Mytilene
+John Stuart Mill | United Kingdom of Great Britain and Ireland
+Walt Whitman | United States
+Alī ibn Abī Ṭālib | Rashidun Caliphate
+Giovanni Boccaccio | Republic of Florence
+Giordano Bruno | Kingdom of Naples
+John Steinbeck | United States
+Epicurus | Classical Athens
+Eleanor Roosevelt | United States
+Denis Diderot | Kingdom of France
+William Faulkner | United States
+Aristophanes | Classical Athens
+James Abram Garfield | United States
+William Howard Taft | United States
+Henry David Thoreau | United States
+Al-Ghazali | Seljuk Empire
+Emily Dickinson | United States
+Martin Van Buren | United States
+Heraclitus | Ephesus
+Carl Sagan | United States
+Sima Qian | Western Han
+Tacitus | Ancient Rome
+Grover Cleveland | United States
+Jean de La Fontaine | Kingdom of France
+Jack London | United States
+John Keats | United Kingdom of Great Britain and Ireland
+Arthur Rimbaud | France
+André Gide | France
+Bhumibol Adulyadej | Thailand
+Federico García Lorca | Spain
+Pearl S. Buck | United States
+Aldous Huxley | United Kingdom
+Paul Cézanne | France
+Alexander von Humboldt | Kingdom of Prussia
+Michel de Montaigne | Kingdom of France
+Romain Rolland | France
+Henryk Sienkiewicz | Poland
+George Eliot | United Kingdom of Great Britain and Ireland
+Mimar Sinan | Ottoman Empire
+Michelle Obama | United States
+George Sand | France
+Du Fu | Tang dynasty
+Ptolemy | Ancient Rome
+Henri Bergson | France
+Taras Shevchenko | Russian Empire
+Orhan Pamuk | Turkey
+Ada Lovelace | United Kingdom of Great Britain and Ireland
+Nero | Ancient Rome
+Julian Assange | Australia
+Benjamin Harrison | United States
+Stendhal | France
+Al Gore | United States
+José Saramago | Portugal
+Hector Berlioz | France
+Luigi Pirandello | Kingdom of Italy
+Knut Hamsun | Norway
+Toni Morrison | United States
+Charlotte Brontë | United Kingdom of Great Britain and Ireland
+Samuel Johnson | Kingdom of Great Britain
+Paul Gauguin | France
+Jean-Auguste-Dominique Ingres | France
+Auguste Comte | France
+Paulo Coelho | Brazil
+François Rabelais | Kingdom of France
+Ruhollah Khomeini | Iran
+Herman Melville | United States
+Thucydides | Classical Athens
+Thomas More | Kingdom of England
+C. S. Lewis | United Kingdom
+Zhu Xi | Song dynasty
+John McCain | United States
+Maurice Maeterlinck | Belgium
+Mary Wollstonecraft | Kingdom of Great Britain
+Robert Schumann | Kingdom of Saxony
+Emily Brontë | United Kingdom of Great Britain and Ireland
+Henri Poincaré | France
+Haruki Murakami | Japan
+Auguste Rodin | France
+Antoni Gaudí | Spain
+Titus Livius | Ancient Rome
+Ellen Johnson Sirleaf | Liberia
+Abu Bakr | Rashidun Caliphate
+Antoine Lavoisier | France
+Nadine Gordimer | South Africa
+Mikhail Lermontov | Russian Empire
+Robert Frost | United States
+Alice Munro | Canada
+Napoleon III | France
+Pierre-Simon Laplace | France
+Elfriede Jelinek | Austria
+Arthur C. Clarke | United Kingdom
+Antonio Gramsci | Kingdom of Italy
+Xenophon | Classical Athens
+Hesiod | Cyme
+Pliny the Elder | Ancient Rome
+Yasunari Kawabata | Japan
+Bjørnstjerne Bjørnson | Norway
+Gabriela Mistral | Chile
+William James | United States
+Dag Hammarskjöld | Sweden
+Lucretius | Ancient Rome
+Lope de Vega | Spain
+Sully Prudhomme | France
+Frédéric Mistral | France
+F. Scott Fitzgerald | United States
+Robert Burns | Kingdom of Great Britain
+Edmund Burke | Kingdom of Ireland
+Eugène Delacroix | France
+Tycho Brahe | Kingdom of Denmark
+Wisława Szymborska | Poland
+Giosuè Carducci | Kingdom of Italy
+Kurt Vonnegut | United States
+Hassan Rouhani | Iran
+Nostradamus | Kingdom of France
+Edvard Munch | Norway
+Grazia Deledda | Kingdom of Italy
+Ray Bradbury | United States
+Saul Bellow | United States
+Herbert Spencer | United Kingdom of Great Britain and Ireland
+Catullus | Ancient Rome
+Jean Racine | Kingdom of France
+Justinian I | Byzantine Empire
+Heinrich Böll | Germany
+Astrid Lindgren | Sweden
+Harriet Beecher Stowe | United States
+Sinclair Lewis | United States
+Thomas Hardy | United Kingdom
+Edgar Degas | France
+Paul Verlaine | France
+William Golding | United Kingdom
+G. K. Chesterton | United Kingdom
+Édouard Manet | France
+Sigrid Undset | Norway
+François Mauriac | France
+Alfred Tennyson | United Kingdom of Great Britain and Ireland
+H. P. Lovecraft | United States
+Epictetus | Ancient Rome
+Jackson Pollock | United States
+Liu Xiaobo | People's Republic of China
+Nathaniel Hawthorne | United States
+J. D. Salinger | United States
+Solon | Classical Athens
+Alexis de Tocqueville | France
+Johannes Vermeer | Dutch Republic
+Caravaggio | Duchy of Milan
+Hypatia | Byzantine Empire
+Strabo | Roman Empire
+Rachel Carson | United States
+Pierre de Coubertin | France
+Jean Le Rond d'Alembert | Kingdom of France
+Sandro Botticelli | Italy
+Novalis | Electorate of Saxony
+Condoleezza Rice | United States
+George R. R. Martin | United States
+Pierre-Auguste Renoir | France
+Hildegard of Bingen | Holy Roman Empire
+Sheikh Hasina | Bangladesh
+Charles Babbage | United Kingdom of Great Britain and Ireland
+Arthur Miller | United States
+Johann Gottlieb Fichte | Germany
+Giacomo Leopardi | Papal States
+Shirin Ebadi | Iran
+Mohammad Khatami | Iran
+Fridtjof Nansen | Norway
+George Berkeley | Kingdom of Ireland
+Demosthenes | Classical Athens
+JD Vance | United States
+Hadrian | Ancient Rome
+Anaximander | Miletus
+Mary, Queen of Scots | Kingdom of Scotland
+John Dewey | United States
+Sylvia Plath | United States
+Louisa May Alcott | United States
+Stephen Harper | Canada
+Al-Biruni | Abbasid Caliphate
+Helmut Schmidt | Germany
+Mo Yan | People's Republic of China
+Mikhail Lomonosov | Russian Empire
+Jean-Baptiste de Lamarck | France
+Margrethe II of Denmark | Kingdom of Denmark
+Claudius | Ancient Rome
+Dan Brown | United States
+Ludwig Feuerbach | Kingdom of Bavaria
+James Watson | United States
+Ezra Pound | United States
+Margaret Atwood | Canada
+Thomas Henry Huxley | United Kingdom of Great Britain and Ireland
+Alphonse de Lamartine | France
+Muhammad Iqbal | British Raj
+Titian | Republic of Venice
+Pierre Corneille | Kingdom of France
+Carl von Clausewitz | Kingdom of Prussia
+Harriet Tubman | United States
+Gabriele D'Annunzio | Kingdom of Italy
+Guillaume Apollinaire | France
+Washington Irving | United States
+Mencius | Zhu
+Gotthold Ephraim Lessing | Electorate of Saxony
+D. H. Lawrence | United Kingdom
+John Chrysostom | Byzantine Empire
+Empedocles | Akragas
+Nancy Pelosi | United States
+Charles Perrault | Kingdom of France
+Donatello | Republic of Florence
+Eugene O'Neill | United States
+Jerome | Ancient Rome
+Plautus | Ancient Rome
+Ian Fleming | United Kingdom
+Alfred Russel Wallace | United Kingdom of Great Britain and Ireland
+Pedro Calderón de la Barca | Spain
+Alexandre Dumas fils | France
+Amartya Sen | India
+Alexander Hamilton | United States
+Cato the Elder | Ancient Rome
+Alphonse Daudet | France
+Armand-Jean du Plessis, duc de Richelieu | Kingdom of France
+Baháʼu'lláh | Qajar Iran
+Giacomo Casanova | Republic of Venice
+Menander | Classical Athens
+Marquis de Sade | Kingdom of France
+Paul Heyse | Kingdom of Prussia
+Tomas Tranströmer | Sweden
+Edward Gibbon | Kingdom of Great Britain
+Jacqueline Kennedy Onassis | United States
+Truman Capote | United States
+Joan Miró | Spain
+Theodor Herzl | Hungary
+Terry Pratchett | United Kingdom
+Juan Ramón Jiménez | Spain
+Plotinus | Ancient Rome
+Pindar | Boeotian confederation
+Peter Abelard | Kingdom of France
+Miguel Ángel Asturias | Guatemala
+Pliny the Younger | Ancient Rome
+Tennessee Williams | United States
+Olga Tokarczuk | Poland
+Louise Glück | United States
+Robert Hooke | Kingdom of England
+Christopher Marlowe | Kingdom of England
+Halldór Laxness | Iceland
+Alfred the Great | Kingdom of Wessex
+Johann Gottfried Herder | Kingdom of Prussia
+Apuleius | Ancient Rome
+Jacques Derrida | France
+Alfred de Musset | France
+John Donne | Kingdom of England
+Aurobindo Ghosh | India
+Empress Dowager Cixi | Qing dynasty
+Beatrix of the Netherlands | Kingdom of the Netherlands
+Pieter Zeeman | Kingdom of the Netherlands
+Robert A. Heinlein | United States
+Margaret Mitchell | United States
+Roger Ebert | United States
+Roger Martin du Gard | France
+Dale Carnegie | United States
+Jane Addams | United States
+Ambrose Bierce | United States
+Patrick Modiano | France
+Han Kang | South Korea
+Gustave Eiffel | France
+Robert F. Kennedy | United States
+Zhuang Zhou | Song
+Jack Kerouac | United States
+Huldrych Zwingli | Old Swiss Confederacy
+Juvenal | Ancient Rome
+Tertullian | Ancient Rome
+Alfred North Whitehead | United Kingdom
+John Amos Comenius | Habsburg monarchy
+Ambrose | Ancient Rome
+Wilhelm von Humboldt | Kingdom of Prussia
+Simone Weil | France
+William Thomson, 1st Baron Kelvin | United Kingdom of Great Britain and Ireland
+Stan Lee | United States
+François de La Rochefoucauld | France
+Giotto | Republic of Florence
+François Villon | Kingdom of France
+Tiger Woods | United States
+Samuel Finley Breese Morse | United States
+William of Ockham | Kingdom of England
+Theophrastus | Classical Athens
+Terence | Ancient Rome
+William Makepeace Thackeray | United Kingdom of Great Britain and Ireland
+John Dryden | Kingdom of England
+Chimamanda Ngozi Adichie | Nigeria
+Camilo José Cela | Spain
+Oscar Niemeyer | Brazil
+Sanae Takaichi | Japan
+Pierre-Augustin de Beaumarchais | France
+Friedrich Hölderlin | Kingdom of Württemberg
+Francis Crick | United Kingdom
+Prosper Mérimée | France
+Philip K. Dick | United States
+Ryūnosuke Akutagawa | Japan
+Henry Miller | United States
+René Magritte | Belgium
+Henri de Toulouse-Lautrec | France
+François-Auguste-René de Chateaubriand | France
+Paul Samuelson | United States
+Charles-Maurice de Talleyrand-Périgord | France
+O. Henry | United States
+Derek Walcott | Saint Lucia
+Shota Rustaveli | Kingdom of Georgia
+Steven Weinberg | United States
+Frederick Douglass | United States
+Rigoberta Menchú | Guatemala
+Carl Spitteler | Switzerland
+Lesya Ukrainka | Russian Empire
+Donald Knuth | United States
+Allen Ginsberg | United States
+Daniel Ortega | Nicaragua
+Pär Lagerkvist | Sweden
+Leo I | Ancient Rome
+Konrad Lorenz | Austria
+Edward VI of England | Kingdom of England
+Jaroslav Seifert | Czechoslovakia
+Paul Valéry | France
+Giorgos Seferis | Greece
+Verner von Heidenstam | Sweden
+Louis-Ferdinand Céline | France
+Laura Bush | United States
+David Attenborough | United Kingdom
+Sheikh Mujibur Rahman | Bangladesh
+P. T. Barnum | United States
+Joan Fuster | Spain
+Annie Ernaux | France
+Jacques-Louis David | France
+Julian | Ancient Rome
+Anselm of Canterbury | Kingdom of France
+Vitruvius | Ancient Rome
+Roger Bacon | Kingdom of England
+Torquato Tasso | Kingdom of Italy
+Josephus | Ancient Rome
+Hugo Grotius | Dutch Republic
+Susan B. Anthony | United States
+Ronald Ross | United Kingdom
+Hieronymus Bosch | Northern Low Countries
+Santiago Ramón y Cajal | Spain
+Basil of Caesarea | Ancient Rome
+Dennis M. Ritchie | United States
+Boethius | Ostrogothic Kingdom
+James Fenimore Cooper | United States
+Saint-John Perse | France
+Boutros Boutros-Ghali | Egypt
+Frank Herbert | United States
+Wilhelm Wundt | Germany
+Benedict of Nursia | http://www.wikidata.org/.well-known/genid/84d128f6dcb886fa722d3dc5f7853faa
+John Updike | United States
+Zeno of Citium | Kition
+Patrick White | Australia
+Polybius | Achaean League
+Philip Roth | United States
+Radovan Karadžić | Bosnia and Herzegovina
+Pieter Bruegel the Elder | Duchy of Brabant
+Mary Cassatt | United States
+Ernst Mach | Kingdom of Bohemia
+Henri Barbusse | France
+Karl Adolph Gjellerup | Kingdom of Denmark
+Claude Simon | France
+Mu'awiya I | Umayyad Caliphate
+Théophile Gautier | France
+Julius Nyerere | Tanzania
+Bernard of Clairvaux | Kingdom of France
+Enid Blyton | United Kingdom
+Judith Butler | United States
+Elizabeth Barrett Browning | United Kingdom of Great Britain and Ireland
+Georges-Louis Leclerc, Comte de Buffon | France
+Edith Wharton | United States
+Yoweri Museveni | Uganda
+Martial | Ancient Rome
+Sally Ride | United States
+Ibn Arabi | Almohad Caliphate
+Pius II | Holy Roman Empire
+Johannes V. Jensen | Kingdom of Denmark
+Angela Davis | United States
+Marshall McLuhan | Canada
+B.F. Skinner | United States
+Ivan Krylov | Russian Empire
+Henrik Pontoppidan | Kingdom of Denmark
+Stéphane Mallarmé | France
+Charles Lindbergh | United States
+Ahmet Davutoğlu | Turkey
+André Breton | France
+Joseph Addison | England
+José Echegaray | Spain
+Beatrix Potter | United Kingdom
+Piet Mondrian | Kingdom of the Netherlands
+Klaus Iohannis | Romania
+Gustave Courbet | France
+John Frederick William Herschel | United Kingdom of Great Britain and Ireland
+Pierre Trudeau | Canada
+Robert Musil | Austria
+Nikolay Nekrasov | Russian Empire
+Georges Simenon | Belgium
+Raymond Chandler | United States
+Thérèse of Lisieux | France
+Nikos Kazantzakis | Greece
+Gilles Deleuze | France
+Emmanuel Swedenborg | Sweden
+Langston Hughes | United States
+Ivan Goncharov | Russian Empire
+Ngũgĩ wa Thiong'o | Kenya
+Yuval Noah Harari | Israel
+Gregory of Nazianzus | Ancient Rome
+Amedeo Modigliani | Kingdom of Italy
+U Thant | Myanmar
+Petronius | Ancient Rome
+Paul Krugman | United States
+Erik Axel Karlfeldt | Sweden
+Boniface VIII | Papal States
+Antisthenes | Classical Athens
+Mario Puzo | United States
+Bede | Kingdom of Northumbria
+Khaled Hosseini | United States
+Hürrem Sultan | Ottoman Empire
+M. C. Escher | Kingdom of the Netherlands
+Jan van Eyck | Southern Netherlands
+Joseph Stiglitz | United States
+Fyodor Tyutchev | Russian Empire
+Klaus Ebner | Austria
+Charles the Bald | West Francia
+Christina of Sweden | Sweden
+Gregory II | Byzantine Empire
+Odysseas Elytis | Greece
+Carl Sandburg | United States
+Georges Cuvier | France
+John Wycliffe | Kingdom of England
+Leo III | Papal States
+Vicente Aleixandre | Spain
+Lorenzo de' Medici | Republic of Florence
+Nikolay Karamzin | Russian Empire
+Jami | Timurid Empire
+Ivan Franko | Austrian Empire
+PewDiePie | Sweden
+Charlie Kirk | United States
+Jacopo Tintoretto | Republic of Venice
+Georges Braque | France
+George Gershwin | United States
+Louis Aragon | France
+Adolphe Thiers | France
+Michael D. Higgins | Ireland
+Edgar Rice Burroughs | United States
+Bernard Montgomery | United Kingdom
+José Ortega y Gasset | Spain
+Ivanka Trump | United States
+Nicolas Boileau-Despréaux | France
+Aaron Swartz | United States
+Anthony van Dyck | Spanish Netherlands
+Diego Rivera | Mexico
+Jean Baudrillard | France
+Gregory III | Byzantine Empire
+Origen | Ancient Rome
+Isidore of Seville | Kingdom of Toledo
+Damasus I | Ancient Rome
+Harry Martinson | Sweden
+Võ Nguyên Giáp | Vietnam
+George Santayana | Spain
+Gertrude Stein | United States
+Lucan | Ancient Rome
+Jordan Peterson | Canada
+Muḥammad ibn Ismā‘īl al-Bukhārī | Abbasid Caliphate
+Michel Temer | Brazil
+Katherine Johnson | United States
+Julius I | Ancient Rome
+John Bunyan | Kingdom of England
+Charles IV | Holy Roman Empire
+Ernest Renan | France
+Francisco Quevedo | Spain
+Honorius I | Byzantine Empire
+Oliver Goldsmith | Kingdom of Ireland
+Roland Barthes | France
+Steve Biko | South Africa
+Ismail I | Safavid Iran
+Emily Greene Balch | United States
+Viktor Frankl | Austria
+Nicholas of Cusa | Holy Roman Empire
+Akbar Hashemi Rafsanjani | Iran
+Nikol Pashinyan | Armenia
+Louis Daguerre | France
+Henry Fielding | Kingdom of Great Britain
+A. A. Milne | United Kingdom
+John VIII | Papal States
+Premchand | British Raj
+Amélie Nothomb | Belgium
+Leonard Bernstein | United States
+Carl Maria von Weber | Prince-Bishopric of Lübeck
+John of the Cross | Crown of Castile
+Vissarion Belinsky | Russian Empire
+William Hogarth | Kingdom of Great Britain
+Snorri Sturluson | Icelandic Commonwealth
+Paul I | Papal States
+Báb | Qajar Iran
+Benedict II | Byzantine Empire
+Martin V | Papal States
+Christine de Pizan | France
+Carlos Fuentes | Mexico
+Bartolomé Esteban Murillo | Spain
+Ted Kaczynski | United States
+Francisco de Zurbarán | Spain
+Berthe Morisot | France
+Jean Jaurès | France
+John of Damascus | Umayyad Caliphate
+Tom Clancy | United States
+Quintilian | Ancient Rome
+Henry Morton Stanley | United Kingdom of Great Britain and Ireland
+Dian Fossey | United States
+Eusebius of Caesarea | Ancient Rome
+Jorge Amado | Brazil
+Francis Fukuyama | United States
+Ibn Taymiyyah | Abbasid Caliphate of Cairo
+Paolo Veronese | Republic of Venice
+Georges Seurat | France
+Gian Lorenzo Bernini | Italy
+Celestine I | Ancient Rome
+Olympe de Gouges | France
+Amir Khusrau | India
+Formosus | Papal States
+John XXII | France
+Paul Éluard | France
+Panini | Gandhara
+Hippolyte Taine | France
+Dr. Seuss | United States
+Alfred de Vigny | France
+Robert Kiyosaki | United States
+Jean de La Bruyère | France
+Dietrich Bonhoeffer | Germany
+Gustave Doré | France
+Jack Kilby | United States
+Andrea Palladio | Republic of Venice
+Nikki Haley | United States
+Subhas Chandra Bose | British Raj
+Rudolf Virchow | Kingdom of Prussia
+Theodor Fontane | Kingdom of Prussia
+Alfonso X of Castile and Leon | Crown of Castile
+Pierre de Ronsard | France
+John Mahama | Ghana
+Claude Henri de Rouvroy, comte de Saint-Simon | France
+Leo II | Byzantine Empire
+Anthony the Great | Ancient Rome
+Martin I | Byzantine Empire
+Benedict III | Papal States
+Rubén Darío | Nicaragua
+Aphra Behn | Kingdom of England
+Dominique de Villepin | France
+Frederick Banting | Canada
+Giovanni Pico della Mirandola | Duchy of Mirandola
+Jostein Gaarder | Norway
+John Duns Scotus | Kingdom of Scotland
+Thomas à Kempis | Burgundian Netherlands
+Elif Şafak | Turkey
+Theodore Dreiser | United States
+Edmund Spenser | Kingdom of England
+Artemisia Gentileschi | Papal States
+Leo IX | Holy Roman Empire
+Thomas Pynchon | United States
+Edith Stein | Germany
+Hassan II | Morocco
+Karl Barth | Switzerland
+Adeodatus II | Byzantine Empire
+Gregory X | Papal States
+John IV | Byzantine Empire
+John VII | Byzantine Empire
+Robert Graves | United Kingdom
+Nicholas I | Papal States
+Ammianus Marcellinus | Ancient Rome
+Ugo Foscolo | Republic of Venice
+John Wesley | Kingdom of Great Britain
+Jean Anouilh | France
+Harold Urey | United States
+Charles Fourier | France
+Benedict IX | Papal States
+Anthony Burgess | United Kingdom
+Claude Adrien Helvétius | France
+Tommaso Campanella | Kingdom of Naples
+Nikolay Chernyshevsky | Russian Empire
+Theocritus | Syracuse
+André Maurois | France
+John X | Papal States
+Jon Fosse | Norway
+Fra Angelico | Italy
+Jean-Baptiste Camille Corot | France
+Yves Saint Laurent | France
+Eric Hobsbawm | United Kingdom
+Agatho | Byzantine Empire
+Gustavo Adolfo Bécquer | Spain
+Mahmoud Darwish | Palestine
+Clement VI | France
+Imhotep | Ancient Egypt
+Vandana Shiva | India
+John Cage | United States
+Natsume Sōseki | Japan
+Zachary | Byzantine Empire
+Alva Myrdal | Sweden
+Clement of Alexandria | Ancient Rome
+Philo of Alexandria | Ancient Rome
+Paul Claudel | France
+Alfred Kastler | France
+Marcus Junius Brutus | Ancient Rome
+Vangelis | Greece
+Harry Mulisch | Kingdom of the Netherlands
+Léon Blum | France
+Chrétien de Troyes | France
+Daphne du Maurier | United Kingdom
+Ramon Llull | Kingdom of Majorca
+Marcus Terentius Varro | Ancient Rome
+Aristide Briand | France
+Abdülaziz | Ottoman Empire
+Georgi Plekhanov | Russian Empire
+Charles G. Dawes | United States
+Philip Pullman | United Kingdom
+Hunter S. Thompson | United States
+Richard Bach | United States
+Matthew Arnold | United Kingdom of Great Britain and Ireland
+Osman II | Ottoman Empire
+Murad IV | Ottoman Empire
+Franz Marc | Kingdom of Bavaria
+Ernst Ludwig Kirchner | German Reich
+Gerardus Mercator | Habsburg Netherlands
+John C. Calhoun | United States
+Boniface IV | Byzantine Empire
+Alan García | Peru
+Ahmed I | Ottoman Empire
+François Arago | France
+Anne Rice | United States
+Francis Galton | United Kingdom of Great Britain and Ireland
+Rosalynn Carter | United States
+Isocrates | Classical Athens
+Paschal II | March of Tuscany
+Gavrila Derzhavin | Russian Empire
+Jules Michelet | France
+Jules Renard | France
+Ahmed Shahe Durrani | Durrani Empire
+Tibullus | Ancient Rome
+Egon Schiele | Cisleithania
+Giovanni Bellini | Republic of Venice
+Frédéric Bastiat | France
+Propertius | Ancient Rome
+Heinz Guderian | Germany
+Leopold von Ranke | Kingdom of Prussia
+Nicholas II | Kingdom of Arles
+William Saroyan | United States
+Betty Ford | United States
+Laurent Gbagbo | Ivory Coast
+Max Frisch | Switzerland
+Pierre Bayle | France
+Charles Richet | France
+Mehmed V | Ottoman Empire
+Upton Sinclair | United States
+Walter Raleigh | Kingdom of England
+Benito Pérez Galdós | Spain
+Gérard de Nerval | France
+Honoré Gabriel Riqueti, comte de Mirabeau | Kingdom of France
+Sam Harris | United States
+Edward Bulwer-Lytton | United Kingdom of Great Britain and Ireland
+Dorothy Parker | United States
+Cormac McCarthy | United States
+Phidias | Classical Athens
+Ivan Aivazovsky | Russian Empire
+Domenico Ghirlandaio | Republic of Florence
+Quintus Curtius Rufus | Ancient Rome
+Henry IV | Holy Roman Empire
+August Bebel | Kingdom of Prussia
+Helmuth von Moltke the Elder | Kingdom of Prussia
+Urbain Le Verrier | France
+Richard Francis Burton | United Kingdom
+Rouget de Lisle | France
+Lucius II | Papal States
+Nicholas Roerich | Russian Empire
+Nellie Bly | United States
+Sei Shōnagon | Japan
+Benedict VII | Papal States
+Dashiell Hammett | United States
+Ernesto Sabato | Argentina
+Philip W. Anderson | United States
+Marsilio Ficino | Republic of Florence
+Kenneth Arrow | United States
+John XIX | Papal States
+Henry A. Wallace | United States
+Joseph de Maistre | Kingdom of Sardinia
+François Fénelon | France
+Samuel Butler | United Kingdom of Great Britain and Ireland
+Alexander Stubb | Finland
+László Krasznahorkai | Hungary
+Emperor Wu of Han | Western Han
+Ahmed III | Ottoman Empire
+Henri Rousseau | France
+Robert Fulton | United States
+Thomas Gainsborough | United Kingdom
+Giovanni Antonio Canal | Republic of Venice
+Jean-Philippe Rameau | Kingdom of France
+Ernst Jünger | Germany
+Evelyn Waugh | United Kingdom
+Liliʻuokalani | Kingdom of Hawaiʻi
+Jean-Antoine-Nicolas de Caritat de Condorcet | France
+Georges Bataille | France
+Al-Mas'udi | Abbasid Caliphate
+Betty Friedan | United States
+John XVIII | Papal States
+Pierre Teilhard de Chardin | France
+Ion Iliescu | Romania
+Bülent Ecevit | Turkey
+Rudaki | Samanid Empire
+Elizabeth Warren | United States
+Ali-Shir Nava'i | Timurid Empire
+Andrei Rublev | Grand Principality of Moscow
+Andrea Mantegna | Republic of Venice
+Mark Rothko | United States
+Théodore Géricault | France
+Santiago Calatrava | Spain
+Leopold III of Belgium | Belgium
+Karl May | Kingdom of Saxony
+Konstantinos VII | Byzantine Empire
+Mohammad Mosaddegh | Pahlavi Iran
+Johanna Spyri | Switzerland
+Joshua Reynolds | Kingdom of Great Britain
+James McNeill Whistler | United States
+Alan Moore | United Kingdom
+Bartolomé de las Casas | Spain
+Peter Singer | Australia
+Rudy Giuliani | United States
+Enheduanna | Akkadian Empire
+H. Rider Haggard | United Kingdom of Great Britain and Ireland
+Anna Komnene | Byzantine Empire
+Agostinho Neto | Angola
+Mary McAleese | Ireland
+Julia Child | United States
+Georg Lukács | Hungary
+Fred Hoyle | United Kingdom
+Nestorius | Byzantine Empire
+Eudoxus of Cnidus | Doric hexapolis
+Procopius | Byzantine Empire
+Margaret of Valois | France
+Suzanne Collins | United States
+Antonio Machado | Spain
+Ken Kesey | United States
+Chuck Palahniuk | United States
+Leonid Andreyev | Russian Empire
+Jean-Antoine Watteau | Kingdom of France
+Ansel Adams | United States
+John Henry Newman | United Kingdom of Great Britain and Ireland
+Juscelino Kubitschek | Brazil
+Vasily Zhukovsky | Russian Empire
+Emile Verhaeren | Belgium
+Nicolas Louis de Lacaille | Kingdom of France
+Bridget of Sweden | Sweden
+Wilkie Collins | United Kingdom of Great Britain and Ireland
+Mikhail Saltykov-Shchedrin | Russian Empire
+Élisabeth Louise Vigée Le Brun | France
+Jean Dubuffet | France
+Cyrano de Bergerac | France
+Charles Nicolle | France
+Naomi Klein | Canada
+Daniel Dennett | United States
+Thornton Wilder | United States
+Edmondo de Amicis | Kingdom of Italy
+Étienne de La Boétie | France
+William Tecumseh Sherman | United States
+Muhammad ibn Jarir al-Tabari | Abbasid Caliphate
+Elizabeth Gaskell | United Kingdom of Great Britain and Ireland
+Katherine Mansfield | New Zealand
+Will Durant | United States
+Kip S. Thorne | United States
+Lucy Maud Montgomery | Canada
+Ivan Vazov | Bulgaria
+Radoje Domanović | Kingdom of Serbia
+Jean-François Millet | France
+Konrad Zuse | Germany
+Utagawa Hiroshige | Japan
+Jusepe de Ribera | Crown of Aragon
+Filippo Brunelleschi | Italy
+Alpha Condé | Guinea
+Marcus Vipsanius Agrippa | Ancient Rome
+Vuk Karadžić | Ottoman Empire
+Porphyry | Ancient Rome
+Jordanes | Byzantine Empire
+Sherwood Anderson | United States
+Stieg Larsson | Sweden
+John Knox | Kingdom of Scotland
+Abdullah Öcalan | Turkey
+Horace Walpole | Kingdom of Great Britain
+Nicolas Chamfort | France
+Conan O'Brien | United States
+Gallienus | Ancient Rome
+James V of Scotland | Kingdom of Scotland
+Frans Hals | Dutch Republic
+Norman Foster | United Kingdom
+Harvey Milk | United States
+Lou Andreas-Salomem | German Reich
+Friedrich Schleiermacher | Kingdom of Prussia
+Manfred Eigen | Germany
+Ferdinand Lassalle | Kingdom of Prussia
+Alan Greenspan | United States
+Jared Diamond | United States
+Joseph Heller | United States
+Paulo Freire | Brazil
+Bahadur Shah Zafar | Mughal Empire
+Zakir Husain | India
+Lothair I | Carolingian Empire
+Enver Pasha | Ottoman Empire
+Louise Michel | France
+Filippo Tommaso Marinetti | Kingdom of Italy
+Cyprian | Ancient Rome
+André Chénier | France
+Reza Pahlavi | Pahlavi Iran
+Machado de Assis | Brazil
+Lenín Moreno | Ecuador
+Waleed Al-Husseini | Palestine
+Zhang Heng | Eastern Han
+Giorgione | Republic of Venice
+Karl Friedrich Schinkel | Kingdom of Prussia
+Otto Dix | Germany
+Giovanni Battista Tiepolo | Republic of Venice
+William Crookes | United Kingdom of Great Britain and Ireland
+Philip Johnson | United States
+Tipu Sultan | Kingdom of Mysore
+Friedrich Hebbel | Duchy of Holstein
+Louis Antoine de Saint-Just | France
+Jan Neruda | Austrian Empire
+Giorgio de Chirico | Italy
+Patrick Süskind | Germany
+Edmond Rostand | France
+William Penn | Kingdom of England
+Christina Rossetti | United Kingdom of Great Britain and Ireland
+John Fowles | United Kingdom
+James George Frazer | United Kingdom
+Friedrich Gottlieb Klopstock | Germany
+Appian | Ancient Rome
+Juliusz Słowacki | Poland
+Osamu Dazai | Japan
+Andrzej Sapkowski | Poland
+Vladimir Solovyov | Russian Empire
+Ilia Chavchavadze | Georgia
+John Green | United States
+Giuseppe Arcimboldo | Duchy of Milan
+Andrea del Verrocchio | Republic of Florence
+George E. Smith | United States
+George Eastman | United States
+Olena Zelenska | Ukraine
+Arrian | Ancient Rome
+Nadar | France
+Phaedrus | Ancient Rome
+Hergé | Belgium
+Leopold von Sacher-Masoch | Austrian Empire
+François Guizot | France
+Carlos Castañeda | United States
+Gottfried Keller | Switzerland
+Manuel Azaña | Spain
+Alexander Ostrovsky | Russian Empire
+Saxo Grammaticus | Kingdom of Denmark
+William Carlos Williams | United States
+Otto II | Holy Roman Empire
+Otto III | Holy Roman Empire
+Richard Owen | United Kingdom of Great Britain and Ireland
+Amos Oz | Israel
+Alcuin | Kingdom of Northumbria
+Hecataeus of Miletus | Miletus
+Percival Lowell | United States
+Nicholas Sparks | United States
+César Vallejo | Peru
+Emmanuel Joseph Sieyès | France
+Joseph Campbell | United States
+Camille Flammarion | France
+Vladimir Korolenko | Russian Empire
+Ram Mohan Roy | Company rule in India
+Jean Giraudoux | France
+Bernard Le Bovier de Fontenelle | Kingdom of France
+
+@topic creativity
+@sub Famous people
+@fwd In what year was {0} born? => {1}.
+@rev
+Albert Einstein | 1879
+Karl Marx | 1818
+Leonardo da Vinci | 1452
+Abraham Lincoln | 1809
+Mahatma Gandhi | 1869
+Leo Tolstoy | 1828
+George W. Bush | 1946
+Charles Darwin | 1809
+Johann Wolfgang von Goethe | 1749
+Joe Biden | 1942
+George Washington | 1732
+Dante Alighieri | 1265
+Victor Hugo | 1802
+Vincent van Gogh | 1853
+Pablo Picasso | 1881
+Michelangelo | 1475
+Voltaire | 1694
+Fyodor Dostoyevsky | 1821
+René Descartes | 1596
+Immanuel Kant | 1724
+Friedrich Nietzsche | 1844
+Martin Luther King Jr. | 1929
+Mustafa Kemal Atatürk | 1881
+Mark Twain | 1835
+John F. Kennedy | 1917
+Miguel de Cervantes | 1547
+Charles Dickens | 1812
+Hans Christian Andersen | 1805
+Alexander Pushkin | 1799
+Franz Kafka | 1883
+Anton Chekhov | 1860
+Pope Francis | 1936
+Jean-Jacques Rousseau | 1712
+Mao Zedong | 1893
+Niccolò Machiavelli | 1469
+Augustine of Hippo | 354
+Adam Smith | 1723
+Bill Clinton | 1946
+Edgar Allan Poe | 1809
+Thomas Jefferson | 1743
+Oscar Wilde | 1854
+Otto von Bismarck | 1815
+Lord Byron | 1788
+Benjamin Franklin | 1706
+Nicolaus Copernicus | 1473
+Marco Polo | 1254
+George Orwell | 1903
+John Locke | 1632
+Thomas Aquinas | 1225
+James Joyce | 1882
+John Paul II | 1920
+Gottfried Wilhelm Leibniz | 1646
+Richard Wagner | 1813
+Rembrandt | 1606
+J. R. R. Tolkien | 1892
+Henry Ford | 1863
+Jane Austen | 1775
+Stephen Hawking | 1942
+Jean-Paul Sartre | 1905
+Matsuo Bashō | 1644
+Jimmy Carter | 1924
+Friedrich Engels | 1820
+Frida Kahlo | 1907
+Le Corbusier | 1887
+Agatha Christie | 1890
+Li Bai | 701
+Blaise Pascal | 1623
+Paul the Apostle | 5
+Georg Wilhelm Friedrich Hegel | 1770
+Raphael | 1483
+Jawaharlal Nehru | 1889
+Theodore Roosevelt | 1858
+Jorge Luis Borges | 1899
+Avicenna | 980
+Marcel Proust | 1871
+Kamala Harris | 1964
+Alfred Nobel | 1833
+Dwight D. Eisenhower | 1890
+Leonhard Euler | 1707
+Noam Chomsky | 1928
+Woodrow Wilson | 1856
+Simone de Beauvoir | 1908
+Jules Verne | 1828
+Francisco Goya | 1746
+Johannes Kepler | 1572
+Francis Bacon | 1561
+John Adams | 1735
+Leon Trotsky | 1879
+Bertrand Russell | 1872
+Muammar Gaddafi | 1942
+Arthur Conan Doyle | 1859
+Friedrich Schiller | 1759
+J. K. Rowling | 1965
+Geoffrey Chaucer | 1343
+Henri Matisse | 1869
+Maxim Gorky | 1868
+Michael Faraday | 1791
+Giuseppe Verdi | 1813
+Frank Lloyd Wright | 1867
+Charles Baudelaire | 1821
+Honoré de Balzac | 1799
+Marcus Aurelius | 121
+Katsushika Hokusai | 1760
+James Madison | 1751
+Arthur Schopenhauer | 1788
+Virginia Woolf | 1882
+Charles III | 1948
+Peter Paul Rubens | 1577
+Ludwig Wittgenstein | 1889
+Narendra Modi | 1950
+Indira Gandhi | 1917
+Alexandre Dumas | 1802
+Naguib Mahfouz | 1911
+Hernán Cortés | 1485
+Aung San Suu Kyi | 1945
+Søren Kierkegaard | 1813
+Saddam Hussein | 1937
+Antoine de Saint-Exupéry | 1900
+Henrik Ibsen | 1828
+Helen Keller | 1880
+H. G. Wells | 1866
+Ibn Khaldun | 1332
+Omar Khayyám | 1048
+Heinrich Heine | 1797
+Diego Velázquez | 1599
+Ibn Battuta | 1304
+Pablo Neruda | 1904
+Émile Zola | 1840
+John Quincy Adams | 1767
+Thomas Mann | 1875
+Petrarch | 1304
+James Clerk Maxwell | 1831
+Hafez | 1325
+Hermann Hesse | 1877
+Herbert Hoover | 1874
+Isaac Asimov | 1920
+William Blake | 1757
+Plutarch | 40
+Murasaki Shikibu | 970
+Mahathir Mohamad | 1925
+Kwame Nkrumah | 1909
+Ali Khamenei | 1939
+Jonathan Swift | 1667
+Anatole France | 1844
+Octave Mirbeau | 1848
+Ulysses S. Grant | 1822
+Thomas Hobbes | 1588
+Aleksandr Solzhenitsyn | 1918
+T. S. Eliot | 1888
+Rumi | 1207
+Gustave Flaubert | 1821
+James Monroe | 1758
+Malala Yousafzai | 1997
+David Hume | 1711
+Richard Feynman | 1918
+Claude Monet | 1840
+Nikolai Gogol | 1809
+Kahlil Gibran | 1883
+Wilhelm Röntgen | 1845
+Guy de Maupassant | 1850
+Lewis Carroll | 1832
+Ralph Waldo Emerson | 1803
+Robert Louis Stevenson | 1850
+Erasmus | 1466
+Selma Lagerlöf | 1858
+John Milton | 1608
+Linus Torvalds | 1969
+William Butler Yeats | 1865
+Carl Jung | 1875
+Ban Ki-moon | 1944
+Florence Nightingale | 1820
+Ivan Turgenev | 1818
+John Stuart Mill | 1806
+Walt Whitman | 1819
+Alī ibn Abī Ṭālib | 599
+Giovanni Boccaccio | 1313
+Umberto Eco | 1932
+Giordano Bruno | 1548
+John Steinbeck | 1902
+Eleanor Roosevelt | 1884
+Denis Diderot | 1713
+Martin Heidegger | 1889
+William Faulkner | 1897
+James Abram Garfield | 1831
+William Howard Taft | 1857
+Henry David Thoreau | 1817
+Emily Dickinson | 1830
+Martin Van Buren | 1782
+Carl Sagan | 1934
+Tacitus | 55
+Grover Cleveland | 1837
+Daniel Defoe | 1660
+Jean de La Fontaine | 1621
+Jack London | 1876
+John Keats | 1795
+Arthur Rimbaud | 1854
+Henry Kissinger | 1923
+André Gide | 1869
+Bhumibol Adulyadej | 1927
+Mikhail Bakunin | 1814
+Boris Pasternak | 1890
+Federico García Lorca | 1898
+Percy Bysshe Shelley | 1792
+Pearl S. Buck | 1892
+Aldous Huxley | 1894
+Paul Cézanne | 1839
+Alexander von Humboldt | 1769
+Michel de Montaigne | 1533
+Romain Rolland | 1866
+William Wordsworth | 1770
+L. L. Zamenhof | 1859
+Henryk Sienkiewicz | 1846
+George Eliot | 1819
+Mimar Sinan | 1490
+Michelle Obama | 1964
+George Sand | 1804
+Du Fu | 712
+Ptolemy | 100
+Henri Bergson | 1859
+Walter Scott | 1771
+Taras Shevchenko | 1814
+Orhan Pamuk | 1952
+Francis of Assisi | 1182
+Ada Lovelace | 1815
+Nero | 37
+Julian Assange | 1971
+Günter Grass | 1927
+Benjamin Harrison | 1833
+Mary Shelley | 1797
+Thomas Paine | 1737
+Stendhal | 1783
+Al Gore | 1948
+José Saramago | 1922
+John Calvin | 1509
+Rainer Maria Rilke | 1875
+Hector Berlioz | 1803
+Luigi Pirandello | 1867
+Knut Hamsun | 1859
+Doris Lessing | 1919
+Toni Morrison | 1931
+Charlotte Brontë | 1816
+Samuel Johnson | 1709
+Paul Gauguin | 1848
+Jean-Auguste-Dominique Ingres | 1780
+Giuseppe Garibaldi | 1807
+Auguste Comte | 1798
+Paulo Coelho | 1947
+François Rabelais | 1494
+Herman Melville | 1819
+Thomas More | 1478
+Joseph Conrad | 1857
+C. S. Lewis | 1898
+Zhu Xi | 1130
+John McCain | 1936
+Averroes | 1126
+Maurice Maeterlinck | 1862
+Mary Wollstonecraft | 1759
+Anna Akhmatova | 1889
+Robert Schumann | 1810
+Emily Brontë | 1818
+Henri Poincaré | 1854
+Haruki Murakami | 1949
+Auguste Rodin | 1840
+Antoni Gaudí | 1852
+Ellen Johnson Sirleaf | 1938
+Ferdowsi | 940
+Abu Bakr | 573
+Wilhelm II | 1859
+Shimon Peres | 1923
+Antoine Lavoisier | 1743
+Nadine Gordimer | 1923
+Mikhail Lermontov | 1814
+Robert Frost | 1874
+Alice Munro | 1931
+Napoleon III | 1808
+Lu Xun | 1881
+Hannah Arendt | 1906
+Herta Müller | 1953
+Pierre-Simon Laplace | 1749
+Elfriede Jelinek | 1946
+Arthur C. Clarke | 1917
+Emma Goldman | 1869
+Antonio Gramsci | 1891
+John Paul I | 1912
+Franz Liszt | 1811
+Ivan Bunin | 1870
+Stefan Zweig | 1881
+Pliny the Elder | 20
+Ayn Rand | 1905
+Joseph Brodsky | 1940
+Theodor Mommsen | 1817
+Yasunari Kawabata | 1899
+Bjørnstjerne Bjørnson | 1832
+Gabriela Mistral | 1889
+William James | 1842
+Dag Hammarskjöld | 1905
+Erich Maria Remarque | 1898
+Nagarjuna | 150
+Lope de Vega | 1562
+Robert Koch | 1843
+Sully Prudhomme | 1839
+Frédéric Mistral | 1830
+F. Scott Fitzgerald | 1896
+Felix Mendelssohn | 1809
+Robert Burns | 1759
+Edmund Burke | 1729
+Eugène Delacroix | 1798
+Tycho Brahe | 1546
+Wisława Szymborska | 1923
+Giosuè Carducci | 1835
+Gerhart Hauptmann | 1862
+Kurt Vonnegut | 1922
+Czesław Miłosz | 1911
+Samuel Taylor Coleridge | 1772
+Alexander Pope | 1688
+Svetlana Alexievich | 1948
+Hassan Rouhani | 1948
+Mehmed II | 1432
+Nostradamus | 1503
+Octavio Paz | 1914
+Melania Trump | 1970
+Edvard Munch | 1863
+Peter Kropotkin | 1842
+Grazia Deledda | 1871
+Ray Bradbury | 1920
+Ivo Andrić | 1892
+John Galsworthy | 1867
+Saul Bellow | 1915
+Herbert Spencer | 1820
+Jean Racine | 1639
+Mikhail Bulgakov | 1891
+Justinian I | 482
+Heinrich Böll | 1917
+Astrid Lindgren | 1907
+Harriet Beecher Stowe | 1811
+Sinclair Lewis | 1885
+Thomas Hardy | 1840
+Thomas Carlyle | 1795
+Edgar Degas | 1834
+Paul Verlaine | 1844
+Mikhail Sholokhov | 1905
+William Golding | 1911
+Saadi | 1210
+G. K. Chesterton | 1874
+Kazuo Ishiguro | 1954
+Édouard Manet | 1832
+Sigrid Undset | 1882
+François Mauriac | 1885
+Alfred Tennyson | 1809
+H. P. Lovecraft | 1890
+John Ruskin | 1819
+Epictetus | 50
+Jackson Pollock | 1912
+Liu Xiaobo | 1955
+J. M. Coetzee | 1940
+Nathaniel Hawthorne | 1804
+J. D. Salinger | 1919
+Alexis de Tocqueville | 1805
+El Greco | 1541
+Johannes Vermeer | 1632
+Caravaggio | 1571
+Hypatia | 360
+Milan Kundera | 1929
+Leo XIII | 1810
+Rachel Carson | 1907
+Pierre de Coubertin | 1863
+Jean Le Rond d'Alembert | 1717
+Sandro Botticelli | 1445
+Novalis | 1772
+Condoleezza Rice | 1954
+William Somerset Maugham | 1874
+George R. R. Martin | 1948
+Pierre-Auguste Renoir | 1841
+Isaac Bashevis Singer | 1904
+Hildegard of Bingen | 1098
+Amerigo Vespucci | 1454
+Sheikh Hasina | 1947
+Charles Babbage | 1791
+Arthur Miller | 1915
+Johann Gottlieb Fichte | 1762
+Giacomo Leopardi | 1798
+Shirin Ebadi | 1947
+Mohammad Khatami | 1943
+Andrew Carnegie | 1835
+Gregory I | 540
+Fridtjof Nansen | 1861
+George Berkeley | 1685
+JD Vance | 1984
+Hadrian | 76
+Elias Canetti | 1905
+Mary, Queen of Scots | 1542
+John Dewey | 1859
+Sylvia Plath | 1932
+Louisa May Alcott | 1832
+Sergei Yesenin | 1895
+Stephen Harper | 1959
+Al-Biruni | 973
+Helmut Schmidt | 1918
+Mo Yan | 1955
+Mikhail Lomonosov | 1711
+Clara Zetkin | 1857
+Jean-Baptiste de Lamarck | 1744
+David Lloyd George | 1863
+Madeleine Albright | 1937
+Margrethe II of Denmark | 1940
+Dan Brown | 1964
+Ludwig Feuerbach | 1804
+V. S. Naipaul | 1932
+James Watson | 1928
+Karel Čapek | 1890
+Ezra Pound | 1885
+Teresa of Ávila | 1515
+Margaret Atwood | 1939
+Thomas Henry Huxley | 1825
+Alphonse de Lamartine | 1790
+Muhammad Iqbal | 1877
+Titian | 1490
+Pierre Corneille | 1606
+Alessandro Manzoni | 1785
+Carl von Clausewitz | 1780
+Gabriele D'Annunzio | 1863
+Guillaume Apollinaire | 1880
+Washington Irving | 1783
+Isadora Duncana | 1877
+Bertha von Suttner | 1843
+Pierre-Joseph Proudhon | 1809
+Nelly Sachs | 1891
+Erick Fromm | 1900
+Roald Dahl | 1916
+Gotthold Ephraim Lessing | 1729
+D. H. Lawrence | 1885
+John Chrysostom | 349
+Jeremy Bentham | 1748
+Kenzaburō Ōe | 1935
+Guru Nanak | 1469
+Władysław Reymont | 1867
+Nancy Pelosi | 1940
+Charles Perrault | 1628
+Babur | 1483
+Aisha | 614
+Donatello | 1386
+Gustav Klimt | 1862
+Thomas Robert Malthus | 1766
+Henry Dunant | 1828
+Bram Stoker | 1847
+Eugene O'Neill | 1888
+Jerome | 345
+Ian Fleming | 1908
+Alfred Russel Wallace | 1823
+Pedro Calderón de la Barca | 1600
+Alexandre Dumas fils | 1824
+Amartya Sen | 1933
+Alexander Hamilton | 1757
+Alphonse Daudet | 1840
+Robert Baden-Powell, 1st Baron Baden-Powell | 1857
+Armand-Jean du Plessis, duc de Richelieu | 1585
+Jan Hus | 1370
+Ignatius of Loyola | 1491
+Ernst Haeckel | 1834
+Baháʼu'lláh | 1817
+Giacomo Casanova | 1725
+Chinua Achebe | 1930
+Marquis de Sade | 1740
+Fernando Pessoa | 1888
+Lucian of Samosata | 120
+George Soros | 1930
+Paul Heyse | 1830
+Tomas Tranströmer | 1931
+Edward Gibbon | 1737
+Jacqueline Kennedy Onassis | 1929
+Truman Capote | 1924
+Joan Miró | 1893
+Konstantin Tsiolkovsky | 1857
+Theodor Herzl | 1860
+Imre Kertész | 1929
+Terry Pratchett | 1948
+Joseph-Louis Lagrange | 1736
+Alexander Blok | 1880
+Juan Ramón Jiménez | 1881
+Plotinus | 205
+Marc Chagall | 1887
+Peter Abelard | 1079
+Jean-Marie Gustave Le Clézio | 1940
+Miguel Ángel Asturias | 1899
+Wassily Kandinsky | 1866
+Pliny the Younger | 61
+Tennessee Williams | 1911
+Olga Tokarczuk | 1962
+Louise Glück | 1943
+Husayn ibn Ali | 626
+Fatima | 615
+Robert Hooke | 1635
+Christopher Marlowe | 1564
+Rudolf Christoph Eucken | 1846
+David Livingstone | 1813
+Halldór Laxness | 1902
+Alfred the Great | 849
+Johann Gottfried Herder | 1744
+Jacques Derrida | 1930
+Humphry Davy | 1778
+Alfred de Musset | 1810
+John Donne | 1572
+Aurobindo Ghosh | 1872
+Empress Dowager Cixi | 1835
+Beatrix of the Netherlands | 1938
+Pieter Zeeman | 1865
+J. M. Barrie | 1860
+Robert A. Heinlein | 1907
+Henry James | 1843
+Margaret Mitchell | 1900
+Roger Ebert | 1942
+Roger Martin du Gard | 1881
+Dale Carnegie | 1888
+Jane Addams | 1860
+W. H. Auden | 1907
+Ambrose Bierce | 1842
+Patrick Modiano | 1945
+Chingiz Aĭtmatov | 1928
+Han Kang | 1970
+Gustave Eiffel | 1832
+Robert F. Kennedy | 1925
+Jack Kerouac | 1922
+William Ewart Gladstone | 1809
+Huldrych Zwingli | 1484
+Juvenal | 55
+Claude Lévi-Strauss | 1908
+Tertullian | 160
+Alfred North Whitehead | 1861
+Marina Tsvetaeva | 1892
+John Amos Comenius | 1592
+Ambrose | 339
+Walter Benjamin | 1892
+Wilhelm von Humboldt | 1767
+José Martí | 1853
+Simone Weil | 1909
+Stan Lee | 1922
+François de La Rochefoucauld | 1613
+Giotto | 1267
+Zaha Hadid | 1950
+François Villon | 1431
+Tiger Woods | 1975
+Karl Jaspers | 1883
+Samuel Finley Breese Morse | 1791
+William of Ockham | 1287
+Isabelle de Charrière | 1740
+David Ricardo | 1772
+William Makepeace Thackeray | 1811
+Abu Bakr al-Razi | 866
+John Dryden | 1631
+Chimamanda Ngozi Adichie | 1977
+Camilo José Cela | 1916
+Oscar Niemeyer | 1907
+Robert Browning | 1812
+Ādi Shankara | 788
+Osho | 1931
+Sanae Takaichi | 1961
+Harun al-Rashid | 766
+Yanka Kupala | 1882
+Pierre-Augustin de Beaumarchais | 1732
+Friedrich Hölderlin | 1770
+James VI and I | 1566
+Francis Crick | 1916
+Prosper Mérimée | 1803
+Philip K. Dick | 1928
+Shmuel Yosef Agnon | 1887
+Ryūnosuke Akutagawa | 1892
+Henry Miller | 1891
+René Magritte | 1898
+Henri de Toulouse-Lautrec | 1864
+Alvar Aalto | 1898
+Jaroslav Hašek | 1883
+François-Auguste-René de Chateaubriand | 1768
+Klemens von Metternich | 1773
+Tomáš Garrigue Masaryk | 1850
+Salvatore Quasimodo | 1901
+Paul Samuelson | 1915
+Charles-Maurice de Talleyrand-Périgord | 1754
+O. Henry | 1862
+Innocent III | 1160
+Derek Walcott | 1930
+Shota Rustaveli | 1172
+Steven Weinberg | 1933
+Frederick Douglass | 1818
+Rigoberta Menchú | 1959
+Carl Spitteler | 1845
+Lesya Ukrainka | 1871
+Donald Knuth | 1938
+Allen Ginsberg | 1926
+Daniel Ortega | 1945
+Pär Lagerkvist | 1891
+Konrad Lorenz | 1903
+Edward VI of England | 1537
+Jaroslav Seifert | 1901
+Paul Valéry | 1871
+Carlo Goldoni | 1707
+Giorgos Seferis | 1900
+Camillo Benso di Cavour | 1810
+Verner von Heidenstam | 1859
+Anna Politkovskaya | 1958
+Louis-Ferdinand Céline | 1894
+Laura Bush | 1946
+David Attenborough | 1926
+Sheikh Mujibur Rahman | 1920
+P. T. Barnum | 1810
+Joan Fuster | 1922
+Annie Ernaux | 1940
+Jacques-Louis David | 1748
+Julian | 331
+Anselm of Canterbury | 1033
+Roger Bacon | 1220
+Torquato Tasso | 1544
+Josephus | 37
+Hugo Grotius | 1583
+Susan B. Anthony | 1820
+Ronald Ross | 1857
+Eugenio Montale | 1896
+Camille Pissarro | 1830
+Hieronymus Bosch | 1450
+Gabriel Lippmann | 1845
+Santiago Ramón y Cajal | 1852
+I. M. Pei | 1917
+Friedrich Wilhelm Joseph Schelling | 1775
+Basil of Caesarea | 329
+Dennis M. Ritchie | 1941
+Boethius | 480
+Joseph Priestley | 1733
+Marguerite Yourcenar | 1903
+T. E. Lawrence | 1888
+James Fenimore Cooper | 1789
+Frederick II, Holy Roman Emperor | 1195
+Saint-John Perse | 1887
+Sofia Kovalevskaya | 1850
+Boutros Boutros-Ghali | 1922
+Frank Herbert | 1920
+Max Stirner | 1806
+Wilhelm Wundt | 1832
+Benedict of Nursia | 480
+Ludovico Ariosto | 1474
+Germaine de Staël | 1766
+John Updike | 1932
+Edward Said | 1935
+Patrick White | 1912
+Gregory VII | 1020
+E. T. A. Hoffmann | 1776
+Primo Levi | 1919
+Léopold Sédar Senghor | 1906
+Philip Roth | 1933
+Anaïs Nin | 1903
+Radovan Karadžić | 1945
+Nicolas Poussin | 1594
+Pieter Bruegel the Elder | 1525
+Mary Cassatt | 1844
+Caspar David Friedrich | 1774
+Ernst Mach | 1838
+Eva Braun | 1912
+Henri Barbusse | 1873
+José Rizal | 1861
+Karl Adolph Gjellerup | 1857
+Claude Simon | 1913
+Nizami Ganjavi | 1141
+Mu'awiya I | 603
+Théophile Gautier | 1811
+Julius Nyerere | 1922
+Bernard of Clairvaux | 1091
+Enid Blyton | 1897
+Judith Butler | 1956
+Elizabeth Barrett Browning | 1806
+Georges-Louis Leclerc, Comte de Buffon | 1707
+Edith Wharton | 1862
+Selim I | 1470
+Ilya Repin | 1844
+Walter Gropius | 1883
+Wilhelm Ostwald | 1853
+Yoweri Museveni | 1944
+Martial | 40
+Arthur Balfour | 1848
+Sally Ride | 1951
+Ibn Arabi | 1165
+Pius II | 1405
+Johannes V. Jensen | 1873
+Angela Davis | 1944
+Alberto Moravia | 1907
+Marshall McLuhan | 1911
+Ashraf Ghani | 1949
+Abu Abdullah Muhammad al-Idrisi al-Qurtubi al-Hasani as-Sabti | 1110
+Julio Cortázar | 1914
+B.F. Skinner | 1904
+Francis Xavier | 1506
+Urban VIII | 1568
+Ivan Krylov | 1769
+Henrik Pontoppidan | 1857
+Abdulrazak Gurnah | 1948
+Stéphane Mallarmé | 1842
+Charles Lindbergh | 1902
+Ahmet Davutoğlu | 1959
+André Breton | 1896
+Joseph Addison | 1672
+José Echegaray | 1832
+Giorgio Vasari | 1511
+Beatrix Potter | 1866
+Piet Mondrian | 1872
+Italo Calvino | 1923
+Klaus Iohannis | 1959
+Gustave Courbet | 1819
+John Frederick William Herschel | 1792
+Pierre Trudeau | 1919
+Robert Musil | 1880
+Nikolay Nekrasov | 1821
+Syngman Rhee | 1875
+Georges Simenon | 1903
+Raymond Chandler | 1888
+Thérèse of Lisieux | 1873
+Nikos Kazantzakis | 1883
+Gilles Deleuze | 1925
+Emmanuel Swedenborg | 1688
+Langston Hughes | 1901
+Ivan Goncharov | 1812
+Ngũgĩ wa Thiong'o | 1938
+Fethullah Gülen | 1941
+Yuval Noah Harari | 1976
+Amedeo Modigliani | 1884
+Ludwig Mies van der Rohe | 1886
+U Thant | 1909
+Heinrich von Kleist | 1777
+Petronius | 27
+Giulio Andreotti | 1919
+Alexander III | 1100
+Jefferson Davis | 1808
+Carlo Collodi | 1826
+Abigail Adams | 1744
+Paul Krugman | 1953
+Erik Axel Karlfeldt | 1864
+Boniface VIII | 1235
+A. Kollontaĭ | 1872
+Ismail Kadare | 1936
+Alexey Leonov | 1934
+Mario Puzo | 1920
+Bede | 672
+Khaled Hosseini | 1965
+M. C. Escher | 1898
+J. M. W. Turner | 1775
+Jan van Eyck | 1390
+Justus von Liebig | 1803
+Joseph Stiglitz | 1943
+Fyodor Tyutchev | 1803
+Klaus Ebner | 1964
+Charles the Bald | 823
+Athanasius of Alexandria | 296
+Christina of Sweden | 1626
+Rudolf Steiner | 1861
+Gregory II | 669
+Odysseas Elytis | 1911
+Gregory IX | 1145
+Carl Sandburg | 1878
+Georges Cuvier | 1769
+John Wycliffe | 1320
+Emmeline Pankhurst | 1858
+Leo III | 750
+Vicente Aleixandre | 1898
+Lorenzo de' Medici | 1449
+E. M. Forster | 1879
+Nikolay Karamzin | 1766
+Benedetto Croce | 1866
+Jami | 1414
+Paramahansa Yogananda | 1893
+Ivan Franko | 1856
+PewDiePie | 1989
+Charlie Kirk | 1993
+Bayezid I | 1354
+Jacopo Tintoretto | 1519
+Georges Braque | 1882
+George Gershwin | 1898
+Christopher Wren | 1632
+Louis Aragon | 1897
+Adolphe Thiers | 1797
+Michael D. Higgins | 1941
+Tove Jansson | 1914
+Gelasius I | 410
+Alexander Herzen | 1812
+Frans Eemil Sillanpää | 1888
+Alberto Fujimori | 1938
+Edgar Rice Burroughs | 1875
+Nadezhda Krupskaya | 1869
+Bernard Montgomery | 1887
+José Ortega y Gasset | 1883
+Puyi | 1906
+Arnold Schoenberg | 1874
+Ivanka Trump | 1981
+Dante Gabriel Rossetti | 1828
+Nicolas Boileau-Despréaux | 1636
+Aaron Swartz | 1986
+Anthony van Dyck | 1599
+Diego Rivera | 1886
+Kazimir Malevich | 1879
+Jean Baudrillard | 1929
+France Prešeren | 1800
+Arthur Schnitzler | 1862
+Gregory III | 700
+Isidore of Seville | 560
+Damasus I | 305
+Harry Martinson | 1904
+Võ Nguyên Giáp | 1911
+George Santayana | 1863
+Gertrude Stein | 1874
+Lucan | 39
+Catherine of Siena | 1347
+Jordan Peterson | 1962
+Muḥammad ibn Ismā‘īl al-Bukhārī | 810
+Michel Temer | 1940
+Katherine Johnson | 1918
+Georg Christoph Lichtenberg | 1742
+Heinrich Mann | 1871
+John Bunyan | 1628
+Charles IV | 1316
+Ernest Renan | 1823
+Emil Cioran | 1911
+Rajendra Prasad | 1884
+Francisco Quevedo | 1584
+Honorius I | 585
+Sylvester II | 940
+John XII | 937
+Gregory IV | 795
+Oliver Goldsmith | 1728
+Roland Barthes | 1915
+Steve Biko | 1946
+Ismail I | 1487
+Emily Greene Balch | 1867
+Viktor Frankl | 1905
+Nicholas of Cusa | 1401
+Akbar Hashemi Rafsanjani | 1934
+Nikol Pashinyan | 1975
+Pedro I of Brazil | 1798
+Al-Shafi'i | 767
+Louis Daguerre | 1787
+Frank Gehry | 1929
+Jacob Grimm | 1785
+Baron d'Holbach | 1723
+Henry Fielding | 1707
+Benoit Mandelbrot | 1924
+Peter Drucker | 1909
+Mirza Ghalib | 1797
+A. A. Milne | 1882
+John VIII | 820
+Premchand | 1880
+Amélie Nothomb | 1966
+Leonard Bernstein | 1918
+Carl Maria von Weber | 1786
+John of the Cross | 1542
+Vissarion Belinsky | 1811
+James Baldwin | 1924
+Annie Besant | 1847
+William Hogarth | 1697
+Christoph Willibald von Gluck | 1714
+Christopher Hitchens | 1949
+Liberius | 310
+Snorri Sturluson | 1179
+Paul I | 700
+Báb | 1819
+Hormisdas | 450
+Benedict II | 635
+Thaksin Shinawatra | 1949
+Christine de Pizan | 1364
+Carlos Fuentes | 1928
+Bartolomé Esteban Murillo | 1617
+Ted Kaczynski | 1942
+Anne Carson | 1950
+Humayun | 1508
+Masaccio | 1401
+Francisco de Zurbarán | 1598
+Berthe Morisot | 1841
+Jean Jaurès | 1859
+Cesare Pavese | 1908
+Gregory VIII | 1100
+Tom Clancy | 1947
+John I | 470
+Quintilian | 35
+Henry Morton Stanley | 1841
+Emilio G. Segrè | 1905
+Dian Fossey | 1932
+Robert Owen | 1771
+Eusebius of Caesarea | 265
+Hussein I of Jordan | 1935
+Pelagius II | 520
+Jorge Amado | 1912
+Francis Fukuyama | 1952
+Leo IV | 790
+Ibn Taymiyyah | 1263
+Paolo Veronese | 1528
+Georges Seurat | 1859
+Gian Lorenzo Bernini | 1598
+Alfred Sisley | 1839
+Gregory V | 972
+Bonaventure | 1221
+Ludwig von Mises | 1881
+Martin Buber | 1878
+Paschal I | 775
+Celestine I | 400
+Olympe de Gouges | 1748
+Amir Khusrau | 1253
+Boniface V | 600
+Formosus | 816
+John XXII | 1244
+John II | 470
+Abdelkader El Djezairi | 1808
+Paul Éluard | 1895
+Elias Lönnrot | 1802
+Laurence Sterne | 1713
+Hippolyte Taine | 1828
+Dr. Seuss | 1904
+Alfred de Vigny | 1797
+Robert Kiyosaki | 1947
+Jean de La Bruyère | 1645
+Dietrich Bonhoeffer | 1906
+Gustave Doré | 1832
+Jack Kilby | 1923
+Andrea Palladio | 1508
+Nikki Haley | 1972
+Subhas Chandra Bose | 1897
+Rudolf Virchow | 1821
+Theodor Fontane | 1819
+Xuanzang | 602
+Alfonso X of Castile and Leon | 1221
+Pierre de Ronsard | 1524
+John Mahama | 1958
+Claude Henri de Rouvroy, comte de Saint-Simon | 1760
+Leo II | 611
+Leo VI | 880
+Julia Kristeva | 1941
+Pelagius I | 505
+Anthony the Great | 251
+Martin I | 598
+Benedict III | 810
+Rubén Darío | 1867
+Ramsay MacDonald | 1866
+Aphra Behn | 1640
+Dominique de Villepin | 1953
+Cnut the Great | 994
+Frederick Banting | 1891
+Benedict I | 525
+Oriana Fallaci | 1929
+Giovanni Pico della Mirandola | 1463
+William Morris | 1834
+Alija Izetbegović | 1925
+Jostein Gaarder | 1952
+Iris Murdoch | 1919
+Helena Blavatsky | 1831
+John Duns Scotus | 1266
+Thomas à Kempis | 1380
+Marinus I | 830
+Leo VIII | 915
+Elif Şafak | 1971
+Ramana Maharshi | 1879
+Theodore Dreiser | 1871
+Edmund Spenser | 1552
+Artemisia Gentileschi | 1593
+Leo IX | 1002
+Thomas Pynchon | 1937
+Edith Stein | 1891
+Hassan II | 1929
+Nestor Makhno | 1888
+Karl Barth | 1886
+W. E. B. Du Bois | 1868
+Boniface I | 370
+Gregory X | 1210
+John IV | 600
+John VII | 650
+Robert Graves | 1895
+Nicholas I | 820
+Callixtus II | 1065
+Alexander II | 1010
+Ammianus Marcellinus | 330
+Ugo Foscolo | 1778
+Eugene III | 1200
+John Wesley | 1703
+John Logie Baird | 1888
+Jean Anouilh | 1910
+Harold Urey | 1893
+Charles Fourier | 1772
+John James Audubon | 1785
+Anthony Burgess | 1917
+Nikolai Bukharin | 1888
+Claude Adrien Helvétius | 1715
+Tommaso Campanella | 1568
+Nikolay Chernyshevsky | 1828
+André Maurois | 1885
+John IX | 840
+John X | 860
+Aleksandr Kuprin | 1870
+Jon Fosse | 1959
+Yakub Kolas | 1882
+Wu Zetian | 624
+Khalid ibn al-Walid | 582
+Fra Angelico | 1390
+Donato Bramante | 1444
+Jean-Baptiste Camille Corot | 1796
+Yves Saint Laurent | 1936
+Eric Hobsbawm | 1917
+Celestine III | 1106
+Agatho | 574
+Agapetus I | 490

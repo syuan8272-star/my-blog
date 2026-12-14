@@ -1,0 +1,379 @@
+@topic food
+@sub Dishes
+@fwd Which country is the dish {0} from? => {1}.
+@rev
+hamburger | United States, Germany
+samosa | Middle East
+baklava | Ottoman Empire
+falafel | Israeli cuisine, Middle Eastern empires
+lasagna | Italy
+goulash | Kingdom of Hungary
+waffle | France
+pancake | United States
+ayran | Turkey, Iran
+risotto | Italy
+Olivier salad | Russia, Russian Empire
+crêpe | France
+Turkish delight | Ottoman Empire
+carbonara | United States, Italy
+burrito | Mexico
+lassi | India, Pakistan
+bibimbap | Korea
+Peking duck | People's Republic of China
+muesli | Switzerland
+bigos | Poland
+gimbap | Korea
+chili | Mexico
+fufu | Ghana
+fried rice | People's Republic of China
+tajine | Morocco
+manti | Xinjiang
+takoyaki | Japan
+tamale | Mesoamerica
+quesadilla | Mexico
+lángos | Hungary
+bouillabaisse | France
+enchilada | Mexico
+sujuk | Turkey
+rendang | Indonesia
+appam | India, Sri Lanka
+mille-feuille | France
+pea soup | Ancient Greece
+tteokbokki | Korea
+dondurma | Turkey
+gado-gado | Indonesia
+Pizza Margherita | Italy
+Hawaiian pizza | Canada
+arepa | Venezuela, Colombia
+laksa | Iran
+ossobuco | Italy
+tonkatsu | Japan
+spätzle | Swabia
+pemmican | North America
+Niçard salad | France
+cordon bleu | Switzerland
+koshari | Egypt
+jambalaya | Louisiana
+ful medames | Egypt
+khichri | Indian subcontinent
+pastırma | Turkey
+roast beef | England
+ugali | Kenya
+kalakukko | Finland
+Hákarl | Iceland
+basbousa | Egypt
+aşure | ancient Near East
+tarte flambée | France, Germany
+grass jelly | People's Republic of China
+corn dog | United States
+Syrniki | Ukraine, Eastern Europe
+Consommé | France
+s'more | United States
+amatriciana sauce | Italy
+red velvet cake | United States
+rojak | Indonesia
+chana masala | India
+sorrel soup | Eastern Europe
+mehallabiyya | Iran, Levant
+mandu | Goryeo
+japchae | Korea
+osechi | Japan
+Cendol | Indonesia, Java
+bobotie | South Africa
+Fabada asturiana | Spain
+club sandwich | United States
+lemang | Indonesia
+menemen | Turkey
+Pav bhaji | India
+cacio e pepe | Italy
+poke | United States
+sour rye soup | Poland, Bohemia
+California roll | United States
+gefilte fish | Central Europe
+Loco moco | United States
+rousong | Japan, People's Republic of China, China
+Fettuccine Alfredo | United States, Italy
+biangbiang noodles | People's Republic of China
+Saganaki | Greece
+sarma | Greece, Cyprus, Ottoman Empire
+cold borscht | Polish–Lithuanian Commonwealth
+amuse-bouche | France
+Mititei | Romania
+galantine | France
+Pissaladière | Italy, France
+Jin deui | Indonesia
+ragù | Italy, France
+pasta salad | Italy
+ribollita | Italy
+Kugel | Central Europe
+skordalia | Greece
+yakiniku | Japan
+pizza quattro formaggi | Italy
+Frankfurter Würstchen | Germany
+spaghetti alle vongole | Italy
+Ghapama | Armenia
+stroganina | Russia
+dhokla | India
+General Tso's chicken | People's Republic of China, Taiwan
+chakalaka | South Africa
+chawanmushi | Japan
+Rogan josh | Iran
+lontong | Indonesia
+Cachupa | Cape Verde
+vine leaf roll | Turkey, Levant
+nettle soup | Turkey
+farofa | Brazil
+ostkaka | Sweden
+mitraillette | Belgium
+kapsalon | Netherlands
+moules-frites | Belgium
+lamian | People's Republic of China
+dressed herring | Soviet Union
+tumpeng | Indonesia
+pizza quattro stagioni | Italy
+gulai | Indonesia
+soup joumou | Haiti
+dishwasher salmon | United States
+Bun cha | Vietnam
+cocido | Spain
+chelow kabab | Qajar Iran
+unadon | Japan
+Buddha's delight | People's Republic of China
+Ema datshi | Bhutan
+phat kaphrao | Thailand
+spaghetti with meatballs | United States
+çoban salad | Turkey
+hotteok | Korea
+coronation chicken | United Kingdom
+pişmaniye | Turkey
+Migas | Spain
+crostini | Italy
+Lohikeitto | Finland
+tavukgöğsü | Turkey
+red curry | Thailand
+lazanki | Poland
+hallaca | Venezuela
+Reuben sandwich | United States
+nasi uduk | Indonesia
+Agliata | Italy
+çılbır | Turkey
+asam pedas | Indonesia
+pecel | Indonesia
+soto ayam | Indonesia
+Avial | India
+gudeg | Indonesia
+crab cake | United States
+bakmi | Indonesia
+forshmak | Eastern Europe
+Zosui | Japan
+nasi kuning | Indonesia
+tostada | Mexico
+karnıyarık | Turkey
+nagasari | Indonesia
+Papeda | Indonesia
+Onde-onde | Indonesia
+kerak telor | Indonesia
+lokša | Slovakia
+pepernoot | Netherlands
+refried beans | Mexico
+Lampredotto | Italy
+gâteau Basque | Basque Country
+Borani | Iran
+frikandel | Low Countries
+Serundeng | Indonesia
+Curd rice | India
+huevos rancheros | Mexico
+Mett | Germany
+Ayam goreng | Indonesia
+mimosa salad | Soviet Union
+şekerpare | Ottoman Empire
+Tah Chin | Iran
+Ketoprak | Indonesia
+gỏi cuốn | Vietnam
+çörek | Turkey
+Napoleon cake | France
+bakpia | People's Republic of China, Indonesia
+Rumford's Soup | Bavaria
+kkakdugi | North Korea, South Korea
+bánh chưng | Vietnam
+hwajeon | Korea
+champon | Japan
+paprikash | Hungary
+Lomo saltado | Peru
+palm nut soup | Nigeria
+Chocolate pizza | United States
+Afghan salad | Afghanistan
+Chebakia | Ottoman Empire
+Garbure | France
+otak-otak | Indonesia
+Eba | Togo, Benin, Nigeria
+Kuli-kuli | Nigeria
+Onsen tamago | Japan
+Ndolé | Cameroon
+Bamba | Israel
+güllaç | Turkey
+blåbärssoppa | Sweden
+Matoke | Uganda
+fried bread | Bohemia, Moravia
+Pasta con le sarde | Italy
+Seafood pizza | Italy
+manis | Indonesia
+pan-bagnat | France
+bitter almond cookie | Turkey
+Nasi Campur | Indonesia
+bazeen | Libya
+Pempek | Indonesia
+Bika Ambon | Indonesia
+Serabi | Indonesia
+milanesa | Buenos Aires
+Afang | Nigeria
+orange chicken | United States
+suya | Nigeria
+Obwarzanek krakowski | Poland
+stracciatella | Italy
+fideuà | Spain
+Tarta de Santiago | Spain
+Salisbury steak | United States
+Zwetschkenknödel | Austria–Hungary
+Saumagen | Germany
+cacciatore | Italy
+Small sausage in large sausage | Taiwan
+coto makassar | Indonesia
+cheese on toast | United Kingdom
+Leberknödel | Austria, Germany
+Okinawa soba | Japan
+sujebi | Korea
+kilishi | Niger, Nigeria
+taquito | Mexico
+Murukku | India
+Zagorski štrukli | Croatia
+Piyaz | Turkey, Iran, Iraq
+Nasi padang | Indonesia
+Usban | Algeria, Libya
+Qingtuan | People's Republic of China
+bubur kacang hijau | Indonesia
+urap | Indonesia
+Pithali | Bangladesh
+Yangnyeom chicken | South Korea
+kolak | Indonesia
+hünkârbeğendi | Turkey
+pasta al pomodoro | Italy
+torikatsu | Japan
+Arnavut ciğeri | Turkey
+rijstevlaai | Belgium, Netherlands
+yaksik | Korea
+gachas | Spain
+salteña | Bolivia
+gu lou juk | People's Republic of China
+sayur asem | Indonesia
+Kashk e badamjan | Iran
+Seblak | Indonesia
+sholezard | Iran
+Mrouzia | Morocco
+bakwan | Indonesia
+French tacos | France
+Mattar paneer | India
+Monte Cristo sandwich | United States
+pölsa | Sweden
+Açorda | Portugal
+Roti buaya | Indonesia, Jakarta
+Roti john | Singapore
+sushi pizza | Canada
+tinutuan porridge | Indonesia
+zarda | India
+bir pletok | Indonesia
+wajik | Indonesia
+Soto Padang | Indonesia
+Papa a la Hancaina | Peru
+bánh bao | Vietnam
+brem | Indonesia
+calçotada | Spain
+gazelle ankles | Maghreb
+lemper | Indonesia
+ayam Taliwang | Indonesia
+Soparnik | Croatia
+Mesclun | France
+oncom | Indonesia
+lupis | Indonesia
+Sangsang | Indonesia
+amala | Nigeria
+Tempoyak | Indonesia
+Ekmek kadayıfı | Turkey
+bülbülyuvası | Turkey, Syria
+Belgian waffle | Belgium
+Dagwood sandwich | United States
+Getuk | Indonesia
+yayla çorbası | Turkey
+Kaeng pa | Thailand
+kotlet schabowy | Poland
+chraime | North Africa
+Shirin polo | Iran
+Placenta cake | Roman Empire
+tahu sumedang | Indonesia
+macun şekeri | Turkey
+chashushuli | Georgia
+Arem-Arem | Indonesia
+Nauryz kozhe | Kazakhstan, Kyrgyzstan
+Mulgikapsad | Estonia
+
+@topic food
+@sub Cheese
+@fwd Which country does {0} cheese come from? => {1}.
+@rev
+argan oil | Algeria, Morocco
+edible bird's nest | People's Republic of China
+Salpicon | Brazil
+karashi | Japan
+tarako | Japan
+
+@topic food
+@sub Drinks
+@fwd Which country does the drink {0} come from? => {1}.
+@rev
+bubble tea | Taiwan
+palm wine | Indonesia
+Arabic coffee | Arabian Peninsula
+sugarcane juice | People's Republic of China
+Tequila Sunrise | Arizona
+Cendol | Indonesia, Java
+Aperol | Italy
+flat white | Australia, New Zealand
+atole | Mexico
+Chinese tea | China
+Rivella | Switzerland
+gunpowder tea | People's Republic of China
+ginger tea | Indonesia, Singapore, Malaysia
+sahti | Finland
+corn tea | South Korea
+Teh Tarik | Malaysia
+chal | Kazakhstan, Turkmenistan
+Teh Talua | Indonesia
+Dasani | Canada, United States
+jamu | Indonesia
+Raph Coffee | Russia
+Bandrek | Indonesia
+bir pletok | Indonesia
+Actimel | Belgium
+Indian filter coffee | India
+Sekanjabin | Iran
+Brukina | Ghana
+red bean ice | People's Republic of China, Hong Kong
+Cajuína | Brazil
+hard seltzer | United States
+es teler | Indonesia
+Mattha | India
+Tubâ | Philippines
+Borhani | Bangladesh
+Duchess | Soviet Union
+Pepsi Twist | United States
+Mocochinchi | Bolivia
+bajigur | Indonesia
+yayık ayran | Turkey
+Teacher's Highland Cream | Scotland
+Dawet Ayu | Indonesia
+Misu | Korea
+Fioravanti | Ecuador
+Fassbrause | Germany
+Teh Botol | Indonesia
+Podpiwek | Poland
+Asaana | Ghana

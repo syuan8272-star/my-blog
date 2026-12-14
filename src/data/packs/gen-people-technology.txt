@@ -1,0 +1,639 @@
+@topic technology
+@sub Famous people
+@fwd What is {0} best known as? => {1}.
+@rev
+Bill Gates | Entrepreneur
+Christopher Columbus | Inventor
+Jimmy Wales | Entrepreneur
+Steve Jobs | Inventor
+Elon Musk | Engineer
+Sung Jae-gi | Entrepreneur
+Johannes Gutenberg | Inventor
+Mark Zuckerberg | Entrepreneur
+Jacques Cartier | Inventor
+Boris Yeltsin | Engineer
+Yasser Arafat | Engineer
+Mahmoud Ahmadinejad | Engineer
+Leonid Brezhnev | Engineer
+Alexander Fleming | Inventor
+Valentina Tereshkova | Engineer
+Coco Chanel | Entrepreneur
+Hu Jintao | Engineer
+Joko Widodo | Engineer
+Francis Drake | Engineer
+Viktor Yanukovych | Engineer
+Jeff Bezos | Entrepreneur
+Mohamed Morsi | Engineer
+Buzz Aldrin | Engineer
+Carl Benz | Inventor
+Park Geun-hye | Engineer
+John D. Rockefeller | Entrepreneur
+Larry Page | Engineer
+Sergey Brin | Inventor
+Shavkat Mirziyoyev | Engineer
+Jesse Owens | Entrepreneur
+Sebastián Piñera | Engineer
+Cecil John Rhodes | Engineer
+Rudolf Diesel | Inventor
+Jack Ma | Entrepreneur
+Rupert Murdoch | Entrepreneur
+Narges Mohammadi | Engineer
+Jonas Salk | Inventor
+Louis Braille | Inventor
+Süleyman Demirel | Engineer
+Mikhail Mishustin | Engineer
+Anders Behring Breivik | Entrepreneur
+Yevgeny Prigozhin | Entrepreneur
+Melinda Gates | Entrepreneur
+Roh Moo-hyun | Inventor
+Nicolas Appert | Inventor
+Wen Jiabao | Engineer
+Pavel Durov | Entrepreneur
+José Eduardo dos Santos | Engineer
+Miguel Díaz-Canel | Engineer
+Aristotle Onassis | Entrepreneur
+Turgut Özal | Engineer
+Yukio Hatoyama | Engineer
+Richard Branson | Entrepreneur
+Oskar Schindler | Engineer
+B. J. Habibie | Engineer
+Norman Borlaug | Engineer
+Kailash Satyarthi | Engineer
+Mukesh Ambani | Entrepreneur
+Tim Cook | Engineer
+Carlos Slim | Entrepreneur
+J. P. Morgan | Entrepreneur
+Giorgio Armani | Entrepreneur
+Frances Arnold | Inventor
+Juan Manuel Fangio | Entrepreneur
+Mikhail Ivanovich Kalinin | Engineer
+Willem Einthoven | Inventor
+Gottlieb Daimler | Inventor
+Juan Guaidó | Engineer
+Steve Ballmer | Entrepreneur
+Enzo Ferrari | Entrepreneur
+Sam Altman | Entrepreneur
+Andrew Tate | Entrepreneur
+George Stephenson | Inventor
+Jensen Huang | Entrepreneur
+Cai Lun | Inventor
+Douglas Engelbart | Inventor
+Katalin Karikó | Inventor
+Sunita Williams | Engineer
+Tadeusz Kościuszko | Engineer
+Binali Yıldırım | Engineer
+Ingvar Kamprad | Entrepreneur
+Ted Turner | Entrepreneur
+Macky Sall | Engineer
+Robert Kocharyan | Engineer
+Mikhail Khodorkovsky | Entrepreneur
+MrBeast | Entrepreneur
+Samuel Colt | Inventor
+Bernard Arnault | Engineer
+Olusegun Obasanjo | Engineer
+Mark Shuttleworth | Inventor
+Mozi | Engineer
+Andrej Babiš | Engineer
+Jackie Stewart | Entrepreneur
+Adolphe Sax | Inventor
+John James Rickard Macleod | Inventor
+Igor Sikorsky | Inventor
+Baruch Samuel Blumberg | Inventor
+Yury Luzhkov | Engineer
+Élisabeth Borne | Engineer
+Oleksandr Turchynov | Engineer
+Robert Peary | Engineer
+Rex Tillerson | Engineer
+Nicolaus Otto | Inventor
+Ferdinand Porsche | Inventor
+Kōnosuke Matsushita | Inventor
+Aleksey Nikolayevich Kosygin | Engineer
+Necmettin Erbakan | Engineer
+Satya Nadella | Engineer
+Heinrich Lübke | Engineer
+Vladimir Komarov | Engineer
+Rashid-al-Din Hamadani | Inventor
+Zhu Rongji | Engineer
+Otto Skorzeny | Engineer
+Jamsetji Tata | Entrepreneur
+Gabe Newell | Entrepreneur
+Gianni Versace | Entrepreneur
+Mykola Azarov | Engineer
+Sadi Carnot | Engineer
+J. Paul Getty | Entrepreneur
+Lakshmi Mittal | Entrepreneur
+Zhuge Liang | Inventor
+Niklaus Wirth | Inventor
+Peter Carl Fabergé | Inventor
+Mario Capecchi | Inventor
+Florentino Pérez | Engineer
+Eric Schmidt | Engineer
+Michael Dell | Entrepreneur
+Donald Trump Jr. | Entrepreneur
+George Westinghouse | Inventor
+Alberto Santos-Dumont | Inventor
+Soichiro Honda | Engineer
+Vint Cerf | Engineer
+Filipe Nyusi | Engineer
+Amancio Ortega | Entrepreneur
+Jack Dorsey | Entrepreneur
+Bernie Ecclestone | Entrepreneur
+Louis Blériot | Inventor
+Richard Trevithick | Inventor
+René Laennec | Inventor
+Ferdinand von Zeppelin | Inventor
+Li Peng | Engineer
+Bill Anders | Engineer
+Horatio Kitchener, 1st Earl Kitchener | Engineer
+Andrei Tupolev | Engineer
+Julie Payette | Engineer
+Rosen Plevneliev | Engineer
+Thomas Newcomen | Inventor
+John Pemberton | Inventor
+Hassan Sheikh Mohamud | Engineer
+Dhirubhai Ambani | Entrepreneur
+Jony Ive | Inventor
+Graham Hill | Engineer
+Mirek Topolánek | Engineer
+Vince McMahon | Entrepreneur
+Cornelius Vanderbilt | Entrepreneur
+Isaac Singer | Inventor
+Ferruccio Lamborghini | Engineer
+Levi Strauss | Inventor
+Robert Moog | Inventor
+Ruth Handler | Inventor
+Vannevar Bush | Inventor
+Andris Bērziņš | Engineer
+Larry Wall | Engineer
+Satoru Iwata | Engineer
+Nikolai Patrushev | Engineer
+Barbara Liskov | Engineer
+Sergei Diaghilev | Entrepreneur
+John Browning | Inventor
+Ambroise Paré | Inventor
+Bartolomeo Cristofori | Inventor
+Artur Rasizade | Engineer
+Judith Resnik | Engineer
+Marissa Mayer | Engineer
+Ramon Magsaysay | Engineer
+Viorica Dăncilă | Engineer
+Martín Vizcarra | Engineer
+Frank Abagnale, Jr. | Entrepreneur
+Keke Rosberg | Entrepreneur
+Brian Epstein | Entrepreneur
+Albert B. Sabin | Inventor
+John Boyd Dunlop | Inventor
+Robert Bosch | Inventor
+Raymond Tomlinson | Inventor
+Drew Weissman | Inventor
+Klaus Schwab | Engineer
+André Citroën | Engineer
+Juha Sipilä | Engineer
+Haider Al-Abadi | Engineer
+Emile Berliner | Inventor
+Karl Drais | Inventor
+William Boeing | Engineer
+Charles George Gordon | Engineer
+Eli Whitney | Inventor
+Joseph Marie Jacquard | Inventor
+Sequoyah | Inventor
+Madam C. J. Walker | Inventor
+Sergey Ilyushin | Engineer
+Mykola Pidhornyi | Engineer
+Sergey Sobyanin | Engineer
+Jawed Karim | Entrepreneur
+Charles Algernon Parsons | Inventor
+Artem Mikoyan | Inventor
+Frances Allen | Engineer
+Nikolai Ryzhkov | Engineer
+Mostafa Madbouly | Engineer
+John Jacob Astor I | Entrepreneur
+Miuccia Prada | Entrepreneur
+Fred Trump | Entrepreneur
+Richard Arkwright | Inventor
+Irving Fisher | Inventor
+Martin Cooper | Inventor
+Sid Meier | Engineer
+Seymour Cray | Engineer
+Masayoshi Son | Engineer
+Anutin Charnvirakul | Engineer
+Mohamed Muizzu | Engineer
+Lana Rhoades | Entrepreneur
+Bertha Benz | Inventor
+Leo Fender | Inventor
+Oleg Antonov | Inventor
+Clément Ader | Inventor
+Călin Popescu-Tăriceanu | Engineer
+Leopoldo Calvo-Sotelo | Engineer
+Valery Bykovsky | Engineer
+Bassel Khartabil | Engineer
+Li Ka-shing | Entrepreneur
+Craig Venter | Entrepreneur
+Thomas John Watson, Sr. | Entrepreneur
+
+@topic technology
+@sub Famous people
+@fwd Which country is {0} associated with? => {1}.
+@rev
+Bill Gates | United States
+Christopher Columbus | Republic of Genoa
+Steve Jobs | United States
+Sung Jae-gi | South Korea
+Johannes Gutenberg | Holy Roman Empire
+Mark Zuckerberg | United States
+Jacques Cartier | Kingdom of France
+Yasser Arafat | Palestine
+Mahmoud Ahmadinejad | Iran
+Leonid Brezhnev | Soviet Union
+Alexander Fleming | United Kingdom
+Coco Chanel | France
+Joko Widodo | Indonesia
+Francis Drake | Kingdom of England
+Jeff Bezos | United States
+Buzz Aldrin | United States
+Park Geun-hye | South Korea
+John D. Rockefeller | United States
+Larry Page | United States
+Sergey Brin | United States
+Shavkat Mirziyoyev | Uzbekistan
+Jesse Owens | United States
+Sebastián Piñera | Chile
+Cecil John Rhodes | United Kingdom of Great Britain and Ireland
+Rudolf Diesel | Kingdom of Bavaria
+Jack Ma | People's Republic of China
+Jonas Salk | United States
+Louis Braille | France
+Süleyman Demirel | Turkey
+Mikhail Mishustin | Russia
+Anders Behring Breivik | Norway
+Melinda Gates | United States
+Nicolas Appert | France
+Wen Jiabao | People's Republic of China
+José Eduardo dos Santos | Angola
+Miguel Díaz-Canel | Cuba
+Turgut Özal | Turkey
+Yukio Hatoyama | Japan
+Richard Branson | United Kingdom
+B. J. Habibie | Indonesia
+Norman Borlaug | United States
+Kailash Satyarthi | India
+Mukesh Ambani | India
+Tim Cook | United States
+J. P. Morgan | United States
+Giorgio Armani | Italy
+Frances Arnold | United States
+Juan Manuel Fangio | Argentina
+Mikhail Ivanovich Kalinin | Soviet Union
+Willem Einthoven | Kingdom of the Netherlands
+Gottlieb Daimler | Kingdom of Württemberg
+Juan Guaidó | Venezuela
+Steve Ballmer | United States
+Sam Altman | United States
+George Stephenson | United Kingdom of Great Britain and Ireland
+Cai Lun | Han dynasty
+Douglas Engelbart | United States
+Sunita Williams | United States
+Binali Yıldırım | Turkey
+Ingvar Kamprad | Sweden
+Ted Turner | United States
+Macky Sall | Senegal
+MrBeast | United States
+Samuel Colt | United States
+Bernard Arnault | France
+Olusegun Obasanjo | Nigeria
+Mozi | Zhou dynasty
+Jackie Stewart | United Kingdom
+John James Rickard Macleod | United Kingdom
+Baruch Samuel Blumberg | United States
+Yury Luzhkov | Russia
+Élisabeth Borne | France
+Oleksandr Turchynov | Ukraine
+Robert Peary | United States
+Rex Tillerson | United States
+Necmettin Erbakan | Turkey
+Heinrich Lübke | Germany
+Vladimir Komarov | Soviet Union
+Rashid-al-Din Hamadani | Ilkhanate
+Otto Skorzeny | Austria
+Jamsetji Tata | British Empire
+Gabe Newell | United States
+Gianni Versace | Italy
+Sadi Carnot | France
+J. Paul Getty | United States
+Lakshmi Mittal | India
+Zhuge Liang | Shu Han
+Niklaus Wirth | Switzerland
+Peter Carl Fabergé | Russian Empire
+Mario Capecchi | United States
+Florentino Pérez | Cerrillo
+Eric Schmidt | United States
+Michael Dell | United States
+Donald Trump Jr. | United States
+George Westinghouse | United States
+Vint Cerf | United States
+Filipe Nyusi | Mozambique
+Amancio Ortega | Spain
+Jack Dorsey | United States
+Bernie Ecclestone | United Kingdom
+Louis Blériot | France
+René Laennec | France
+Ferdinand von Zeppelin | Grand Duchy of Baden
+Bill Anders | United States
+Horatio Kitchener, 1st Earl Kitchener | United Kingdom of Great Britain and Ireland
+Julie Payette | Canada
+Rosen Plevneliev | Bulgaria
+Thomas Newcomen | United Kingdom
+John Pemberton | United States
+Hassan Sheikh Mohamud | Somalia
+Dhirubhai Ambani | India
+Graham Hill | United Kingdom
+Mirek Topolánek | Czech Republic
+Vince McMahon | United States
+Cornelius Vanderbilt | United States
+Isaac Singer | United States
+Levi Strauss | United States
+Robert Moog | United States
+Ruth Handler | United States
+Vannevar Bush | United States
+Larry Wall | United States
+Satoru Iwata | Japan
+Nikolai Patrushev | Russia
+Barbara Liskov | United States
+Sergei Diaghilev | Russian Empire
+John Browning | United States
+Ambroise Paré | Kingdom of France
+Artur Rasizade | Soviet Union
+Judith Resnik | United States
+Marissa Mayer | United States
+Ramon Magsaysay | Philippines
+Viorica Dăncilă | Romania
+Martín Vizcarra | Peru
+Keke Rosberg | Finland
+Brian Epstein | United Kingdom
+John Boyd Dunlop | United Kingdom of Great Britain and Ireland
+Robert Bosch | Kingdom of Württemberg
+Raymond Tomlinson | United States
+Drew Weissman | United States
+Klaus Schwab | Germany
+André Citroën | France
+Juha Sipilä | Finland
+Haider Al-Abadi | Iraq
+Karl Drais | Grand Duchy of Baden
+William Boeing | United States
+Charles George Gordon | United Kingdom of Great Britain and Ireland
+Eli Whitney | United States
+Joseph Marie Jacquard | France
+Sequoyah | United States
+Madam C. J. Walker | United States
+Sergey Sobyanin | Russia
+Frances Allen | United States
+Nikolai Ryzhkov | Russia
+Mostafa Madbouly | Egypt
+Miuccia Prada | Italy
+Fred Trump | United States
+Richard Arkwright | Kingdom of Great Britain
+Irving Fisher | United States
+Martin Cooper | United States
+Sid Meier | Canada
+Seymour Cray | United States
+Masayoshi Son | Japan
+Anutin Charnvirakul | Thailand
+Mohamed Muizzu | Maldives
+Lana Rhoades | United States
+Bertha Benz | German Reich
+Leo Fender | United States
+Clément Ader | France
+Călin Popescu-Tăriceanu | Romania
+Leopoldo Calvo-Sotelo | Spain
+Craig Venter | United States
+Thomas John Watson, Sr. | Canada
+
+@topic technology
+@sub Famous people
+@fwd In what year was {0} born? => {1}.
+@rev
+Bill Gates | 1955
+Christopher Columbus | 1451
+Jimmy Wales | 1966
+Steve Jobs | 1955
+Elon Musk | 1971
+Sung Jae-gi | 1967
+Johannes Gutenberg | 1400
+Mark Zuckerberg | 1984
+Jacques Cartier | 1492
+Boris Yeltsin | 1931
+Yasser Arafat | 1929
+Mahmoud Ahmadinejad | 1956
+Leonid Brezhnev | 1906
+Alexander Fleming | 1881
+Valentina Tereshkova | 1937
+Coco Chanel | 1883
+Hu Jintao | 1942
+Joko Widodo | 1961
+Francis Drake | 1540
+Viktor Yanukovych | 1950
+Jeff Bezos | 1964
+Mohamed Morsi | 1951
+Buzz Aldrin | 1930
+Carl Benz | 1844
+Park Geun-hye | 1952
+John D. Rockefeller | 1839
+Larry Page | 1973
+Sergey Brin | 1973
+Shavkat Mirziyoyev | 1957
+Jesse Owens | 1913
+Sebastián Piñera | 1949
+Cecil John Rhodes | 1853
+Rudolf Diesel | 1858
+Jack Ma | 1964
+Rupert Murdoch | 1931
+Narges Mohammadi | 1972
+Jonas Salk | 1914
+Louis Braille | 1809
+Süleyman Demirel | 1924
+Mikhail Mishustin | 1966
+Anders Behring Breivik | 1979
+Yevgeny Prigozhin | 1961
+Melinda Gates | 1964
+Roh Moo-hyun | 1946
+Nicolas Appert | 1749
+Wen Jiabao | 1942
+Pavel Durov | 1984
+José Eduardo dos Santos | 1942
+Miguel Díaz-Canel | 1960
+Aristotle Onassis | 1906
+Turgut Özal | 1927
+Yukio Hatoyama | 1947
+Richard Branson | 1950
+Oskar Schindler | 1908
+B. J. Habibie | 1936
+Norman Borlaug | 1914
+Kailash Satyarthi | 1954
+Mukesh Ambani | 1957
+Tim Cook | 1960
+Carlos Slim | 1940
+J. P. Morgan | 1837
+Giorgio Armani | 1934
+Frances Arnold | 1956
+Juan Manuel Fangio | 1911
+Mikhail Ivanovich Kalinin | 1875
+Willem Einthoven | 1860
+Gottlieb Daimler | 1834
+Juan Guaidó | 1983
+Steve Ballmer | 1956
+Enzo Ferrari | 1898
+Sam Altman | 1985
+Andrew Tate | 1986
+George Stephenson | 1781
+Jensen Huang | 1963
+Douglas Engelbart | 1925
+Katalin Karikó | 1955
+Sunita Williams | 1965
+Tadeusz Kościuszko | 1746
+Binali Yıldırım | 1955
+Ingvar Kamprad | 1926
+Ted Turner | 1938
+Macky Sall | 1961
+Robert Kocharyan | 1954
+Mikhail Khodorkovsky | 1963
+MrBeast | 1998
+Samuel Colt | 1814
+Bernard Arnault | 1949
+Olusegun Obasanjo | 1937
+Mark Shuttleworth | 1973
+Andrej Babiš | 1954
+Jackie Stewart | 1939
+Adolphe Sax | 1814
+John James Rickard Macleod | 1876
+Igor Sikorsky | 1889
+Baruch Samuel Blumberg | 1925
+Yury Luzhkov | 1936
+Élisabeth Borne | 1961
+Oleksandr Turchynov | 1964
+Robert Peary | 1856
+Rex Tillerson | 1952
+Nicolaus Otto | 1832
+Ferdinand Porsche | 1875
+Kōnosuke Matsushita | 1894
+Aleksey Nikolayevich Kosygin | 1904
+Necmettin Erbakan | 1926
+Satya Nadella | 1967
+Heinrich Lübke | 1894
+Vladimir Komarov | 1927
+Rashid-al-Din Hamadani | 1247
+Zhu Rongji | 1928
+Otto Skorzeny | 1908
+Jamsetji Tata | 1839
+Gabe Newell | 1962
+Gianni Versace | 1946
+Mykola Azarov | 1947
+Sadi Carnot | 1837
+J. Paul Getty | 1892
+Lakshmi Mittal | 1950
+Zhuge Liang | 181
+Niklaus Wirth | 1934
+Peter Carl Fabergé | 1846
+Mario Capecchi | 1937
+Florentino Pérez | 1947
+Eric Schmidt | 1955
+Michael Dell | 1965
+Donald Trump Jr. | 1977
+George Westinghouse | 1846
+Alberto Santos-Dumont | 1873
+Soichiro Honda | 1906
+Vint Cerf | 1943
+Filipe Nyusi | 1959
+Amancio Ortega | 1936
+Jack Dorsey | 1976
+Bernie Ecclestone | 1930
+Louis Blériot | 1872
+Richard Trevithick | 1771
+René Laennec | 1781
+Ferdinand von Zeppelin | 1838
+Li Peng | 1928
+Bill Anders | 1933
+Horatio Kitchener, 1st Earl Kitchener | 1850
+Andrei Tupolev | 1888
+Julie Payette | 1963
+Rosen Plevneliev | 1964
+Thomas Newcomen | 1664
+John Pemberton | 1831
+Hassan Sheikh Mohamud | 1955
+Dhirubhai Ambani | 1932
+Jony Ive | 1967
+Graham Hill | 1929
+Mirek Topolánek | 1956
+Vince McMahon | 1945
+Cornelius Vanderbilt | 1794
+Isaac Singer | 1811
+Ferruccio Lamborghini | 1916
+Levi Strauss | 1829
+Robert Moog | 1934
+Ruth Handler | 1916
+Vannevar Bush | 1890
+Andris Bērziņš | 1944
+Larry Wall | 1954
+Satoru Iwata | 1959
+Nikolai Patrushev | 1951
+Barbara Liskov | 1939
+Sergei Diaghilev | 1872
+John Browning | 1855
+Ambroise Paré | 1510
+Bartolomeo Cristofori | 1655
+Artur Rasizade | 1935
+Judith Resnik | 1949
+Marissa Mayer | 1975
+Ramon Magsaysay | 1907
+Viorica Dăncilă | 1963
+Martín Vizcarra | 1963
+Frank Abagnale, Jr. | 1948
+Keke Rosberg | 1948
+Brian Epstein | 1934
+Albert B. Sabin | 1906
+John Boyd Dunlop | 1840
+Robert Bosch | 1861
+Raymond Tomlinson | 1941
+Drew Weissman | 1959
+Klaus Schwab | 1938
+André Citroën | 1878
+Juha Sipilä | 1961
+Haider Al-Abadi | 1952
+Emile Berliner | 1851
+Karl Drais | 1785
+William Boeing | 1881
+Charles George Gordon | 1833
+Eli Whitney | 1765
+Joseph Marie Jacquard | 1752
+Sequoyah | 1770
+Madam C. J. Walker | 1867
+Sergey Ilyushin | 1894
+Mykola Pidhornyi | 1903
+Sergey Sobyanin | 1958
+Jawed Karim | 1979
+Charles Algernon Parsons | 1854
+Artem Mikoyan | 1905
+Frances Allen | 1932
+Nikolai Ryzhkov | 1929
+Mostafa Madbouly | 1966
+John Jacob Astor I | 1763
+Fred Trump | 1905
+Richard Arkwright | 1732
+Irving Fisher | 1867
+Martin Cooper | 1928
+Sid Meier | 1954
+Seymour Cray | 1925
+Masayoshi Son | 1957
+Anutin Charnvirakul | 1966
+Mohamed Muizzu | 1978
+Lana Rhoades | 1996
+Bertha Benz | 1849
+Leo Fender | 1909
+Oleg Antonov | 1906
+Clément Ader | 1841
+Călin Popescu-Tăriceanu | 1952
+Leopoldo Calvo-Sotelo | 1926
+Valery Bykovsky | 1934
+Bassel Khartabil | 1981
+Li Ka-shing | 1928
+Craig Venter | 1946
+Thomas John Watson, Sr. | 1874

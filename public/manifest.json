@@ -1,6 +1,6 @@
 {
-  "name": "ShengYuan — Microlearning Platform",
-  "short_name": "ShengYuan",
+  "name": "DoomLearner — Microlearning Platform",
+  "short_name": "DoomLearner",
   "description": "Learn something new every day with bite-sized interactive lessons",
   "start_url": "/",
   "display": "standalone",

@@ -1,0 +1,742 @@
+@topic science
+@sub Elements
+@fwd What is the chemical symbol for {0}? => {1}.
+@rev Which element has the symbol {1}? => {0}.
+Hydrogen | H
+Helium | He
+Lithium | Li
+Beryllium | Be
+Boron | B
+Carbon | C
+Nitrogen | N
+Oxygen | O
+Fluorine | F
+Neon | Ne
+Sodium | Na
+Magnesium | Mg
+Aluminium | Al
+Silicon | Si
+Phosphorus | P
+Sulfur | S
+Chlorine | Cl
+Argon | Ar
+Potassium | K
+Calcium | Ca
+Scandium | Sc
+Titanium | Ti
+Vanadium | V
+Chromium | Cr
+Manganese | Mn
+Iron | Fe
+Cobalt | Co
+Nickel | Ni
+Copper | Cu
+Zinc | Zn
+Gallium | Ga
+Germanium | Ge
+Arsenic | As
+Selenium | Se
+Bromine | Br
+Krypton | Kr
+Rubidium | Rb
+Strontium | Sr
+Yttrium | Y
+Zirconium | Zr
+Niobium | Nb
+Molybdenum | Mo
+Technetium | Tc
+Ruthenium | Ru
+Rhodium | Rh
+Palladium | Pd
+Silver | Ag
+Cadmium | Cd
+Indium | In
+Tin | Sn
+Antimony | Sb
+Tellurium | Te
+Iodine | I
+Xenon | Xe
+Cesium | Cs
+Barium | Ba
+Lanthanum | La
+Cerium | Ce
+Praseodymium | Pr
+Neodymium | Nd
+Promethium | Pm
+Samarium | Sm
+Europium | Eu
+Gadolinium | Gd
+Terbium | Tb
+Dysprosium | Dy
+Holmium | Ho
+Erbium | Er
+Thulium | Tm
+Ytterbium | Yb
+Lutetium | Lu
+Hafnium | Hf
+Tantalum | Ta
+Tungsten | W
+Rhenium | Re
+Osmium | Os
+Iridium | Ir
+Platinum | Pt
+Gold | Au
+Mercury | Hg
+Thallium | Tl
+Lead | Pb
+Bismuth | Bi
+Polonium | Po
+Astatine | At
+Radon | Rn
+Francium | Fr
+Radium | Ra
+Actinium | Ac
+Thorium | Th
+Protactinium | Pa
+Uranium | U
+Neptunium | Np
+Plutonium | Pu
+Americium | Am
+Curium | Cm
+Berkelium | Bk
+Californium | Cf
+Einsteinium | Es
+Fermium | Fm
+Mendelevium | Md
+Nobelium | No
+Lawrencium | Lr
+Rutherfordium | Rf
+Dubnium | Db
+Seaborgium | Sg
+Bohrium | Bh
+Hassium | Hs
+Meitnerium | Mt
+Darmstadtium | Ds
+Roentgenium | Rg
+Copernicium | Cn
+Nihonium | Nh
+Flerovium | Fl
+Moscovium | Mc
+Livermorium | Lv
+Tennessine | Ts
+Oganesson | Og
+Ununennium | Uue
+
+@topic science
+@sub Elements
+@fwd What is the atomic number of {0}? => {1}.
+@rev
+Hydrogen | 1
+Helium | 2
+Lithium | 3
+Beryllium | 4
+Boron | 5
+Carbon | 6
+Nitrogen | 7
+Oxygen | 8
+Fluorine | 9
+Neon | 10
+Sodium | 11
+Magnesium | 12
+Aluminium | 13
+Silicon | 14
+Phosphorus | 15
+Sulfur | 16
+Chlorine | 17
+Argon | 18
+Potassium | 19
+Calcium | 20
+Scandium | 21
+Titanium | 22
+Vanadium | 23
+Chromium | 24
+Manganese | 25
+Iron | 26
+Cobalt | 27
+Nickel | 28
+Copper | 29
+Zinc | 30
+Gallium | 31
+Germanium | 32
+Arsenic | 33
+Selenium | 34
+Bromine | 35
+Krypton | 36
+Rubidium | 37
+Strontium | 38
+Yttrium | 39
+Zirconium | 40
+Niobium | 41
+Molybdenum | 42
+Technetium | 43
+Ruthenium | 44
+Rhodium | 45
+Palladium | 46
+Silver | 47
+Cadmium | 48
+Indium | 49
+Tin | 50
+Antimony | 51
+Tellurium | 52
+Iodine | 53
+Xenon | 54
+Cesium | 55
+Barium | 56
+Lanthanum | 57
+Cerium | 58
+Praseodymium | 59
+Neodymium | 60
+Promethium | 61
+Samarium | 62
+Europium | 63
+Gadolinium | 64
+Terbium | 65
+Dysprosium | 66
+Holmium | 67
+Erbium | 68
+Thulium | 69
+Ytterbium | 70
+Lutetium | 71
+Hafnium | 72
+Tantalum | 73
+Tungsten | 74
+Rhenium | 75
+Osmium | 76
+Iridium | 77
+Platinum | 78
+Gold | 79
+Mercury | 80
+Thallium | 81
+Lead | 82
+Bismuth | 83
+Polonium | 84
+Astatine | 85
+Radon | 86
+Francium | 87
+Radium | 88
+Actinium | 89
+Thorium | 90
+Protactinium | 91
+Uranium | 92
+Neptunium | 93
+Plutonium | 94
+Americium | 95
+Curium | 96
+Berkelium | 97
+Californium | 98
+Einsteinium | 99
+Fermium | 100
+Mendelevium | 101
+Nobelium | 102
+Lawrencium | 103
+Rutherfordium | 104
+Dubnium | 105
+Seaborgium | 106
+Bohrium | 107
+Hassium | 108
+Meitnerium | 109
+Darmstadtium | 110
+Roentgenium | 111
+Copernicium | 112
+Nihonium | 113
+Flerovium | 114
+Moscovium | 115
+Livermorium | 116
+Tennessine | 117
+Oganesson | 118
+Ununennium | 119
+
+@topic science
+@sub Elements
+@fwd Which element has atomic number {1}? => {0}.
+@rev
+Hydrogen | 1
+Helium | 2
+Lithium | 3
+Beryllium | 4
+Boron | 5
+Carbon | 6
+Nitrogen | 7
+Oxygen | 8
+Fluorine | 9
+Neon | 10
+Sodium | 11
+Magnesium | 12
+Aluminium | 13
+Silicon | 14
+Phosphorus | 15
+Sulfur | 16
+Chlorine | 17
+Argon | 18
+Potassium | 19
+Calcium | 20
+Scandium | 21
+Titanium | 22
+Vanadium | 23
+Chromium | 24
+Manganese | 25
+Iron | 26
+Cobalt | 27
+Nickel | 28
+Copper | 29
+Zinc | 30
+Gallium | 31
+Germanium | 32
+Arsenic | 33
+Selenium | 34
+Bromine | 35
+Krypton | 36
+Rubidium | 37
+Strontium | 38
+Yttrium | 39
+Zirconium | 40
+Niobium | 41
+Molybdenum | 42
+Technetium | 43
+Ruthenium | 44
+Rhodium | 45
+Palladium | 46
+Silver | 47
+Cadmium | 48
+Indium | 49
+Tin | 50
+Antimony | 51
+Tellurium | 52
+Iodine | 53
+Xenon | 54
+Cesium | 55
+Barium | 56
+Lanthanum | 57
+Cerium | 58
+Praseodymium | 59
+Neodymium | 60
+Promethium | 61
+Samarium | 62
+Europium | 63
+Gadolinium | 64
+Terbium | 65
+Dysprosium | 66
+Holmium | 67
+Erbium | 68
+Thulium | 69
+Ytterbium | 70
+Lutetium | 71
+Hafnium | 72
+Tantalum | 73
+Tungsten | 74
+Rhenium | 75
+Osmium | 76
+Iridium | 77
+Platinum | 78
+Gold | 79
+Mercury | 80
+Thallium | 81
+Lead | 82
+Bismuth | 83
+Polonium | 84
+Astatine | 85
+Radon | 86
+Francium | 87
+Radium | 88
+Actinium | 89
+Thorium | 90
+Protactinium | 91
+Uranium | 92
+Neptunium | 93
+Plutonium | 94
+Americium | 95
+Curium | 96
+Berkelium | 97
+Californium | 98
+Einsteinium | 99
+Fermium | 100
+Mendelevium | 101
+Nobelium | 102
+Lawrencium | 103
+Rutherfordium | 104
+Dubnium | 105
+Seaborgium | 106
+Bohrium | 107
+Hassium | 108
+Meitnerium | 109
+Darmstadtium | 110
+Roentgenium | 111
+Copernicium | 112
+Nihonium | 113
+Flerovium | 114
+Moscovium | 115
+Livermorium | 116
+Tennessine | 117
+Oganesson | 118
+Ununennium | 119
+
+@topic science
+@sub Elements
+@fwd Is {0} a solid, liquid or gas at room temperature? => {1}.
+@rev
+Hydrogen | Gas
+Helium | Gas
+Lithium | Solid
+Beryllium | Solid
+Boron | Solid
+Carbon | Solid
+Nitrogen | Gas
+Oxygen | Gas
+Fluorine | Gas
+Neon | Gas
+Sodium | Solid
+Magnesium | Solid
+Aluminium | Solid
+Silicon | Solid
+Phosphorus | Solid
+Sulfur | Solid
+Chlorine | Gas
+Argon | Gas
+Potassium | Solid
+Calcium | Solid
+Scandium | Solid
+Titanium | Solid
+Vanadium | Solid
+Chromium | Solid
+Manganese | Solid
+Iron | Solid
+Cobalt | Solid
+Nickel | Solid
+Copper | Solid
+Zinc | Solid
+Gallium | Solid
+Germanium | Solid
+Arsenic | Solid
+Selenium | Solid
+Bromine | Liquid
+Krypton | Gas
+Rubidium | Solid
+Strontium | Solid
+Yttrium | Solid
+Zirconium | Solid
+Niobium | Solid
+Molybdenum | Solid
+Technetium | Solid
+Ruthenium | Solid
+Rhodium | Solid
+Palladium | Solid
+Silver | Solid
+Cadmium | Solid
+Indium | Solid
+Tin | Solid
+Antimony | Solid
+Tellurium | Solid
+Iodine | Solid
+Xenon | Gas
+Cesium | Solid
+Barium | Solid
+Lanthanum | Solid
+Cerium | Solid
+Praseodymium | Solid
+Neodymium | Solid
+Promethium | Solid
+Samarium | Solid
+Europium | Solid
+Gadolinium | Solid
+Terbium | Solid
+Dysprosium | Solid
+Holmium | Solid
+Erbium | Solid
+Thulium | Solid
+Ytterbium | Solid
+Lutetium | Solid
+Hafnium | Solid
+Tantalum | Solid
+Tungsten | Solid
+Rhenium | Solid
+Osmium | Solid
+Iridium | Solid
+Platinum | Solid
+Gold | Solid
+Mercury | Liquid
+Thallium | Solid
+Lead | Solid
+Bismuth | Solid
+Polonium | Solid
+Astatine | Solid
+Radon | Gas
+Francium | Solid
+Radium | Solid
+Actinium | Solid
+Thorium | Solid
+Protactinium | Solid
+Uranium | Solid
+Neptunium | Solid
+Plutonium | Solid
+Americium | Solid
+Curium | Solid
+Berkelium | Solid
+Californium | Solid
+Einsteinium | Solid
+Fermium | Solid
+Mendelevium | Solid
+Nobelium | Solid
+Lawrencium | Solid
+Rutherfordium | Solid
+Dubnium | Solid
+Seaborgium | Solid
+Bohrium | Solid
+Hassium | Solid
+Meitnerium | Solid
+Darmstadtium | Solid
+Roentgenium | Solid
+Copernicium | Liquid
+Nihonium | Solid
+Flerovium | Solid
+Moscovium | Solid
+Livermorium | Solid
+Tennessine | Solid
+Oganesson | Solid
+Ununennium | Solid
+
+@topic science
+@sub Elements
+@fwd Who is credited with discovering {0}? => {1}.
+@rev
+Hydrogen | Henry Cavendish
+Helium | Pierre Janssen
+Lithium | Johan August Arfwedson
+Beryllium | Louis Nicolas Vauquelin
+Boron | Joseph Louis Gay-Lussac
+Carbon | Ancient Egypt
+Nitrogen | Daniel Rutherford
+Oxygen | Carl Wilhelm Scheele
+Fluorine | André-Marie Ampère
+Neon | Morris Travers
+Sodium | Humphry Davy
+Magnesium | Joseph Black
+Silicon | Jöns Jacob Berzelius
+Phosphorus | Hennig Brand
+Sulfur | Ancient china
+Chlorine | Carl Wilhelm Scheele
+Argon | Lord Rayleigh
+Potassium | Humphry Davy
+Calcium | Humphry Davy
+Scandium | Lars Fredrik Nilson
+Titanium | William Gregor
+Vanadium | Andrés Manuel del Río
+Chromium | Louis Nicolas Vauquelin
+Manganese | Torbern Olof Bergman
+Iron | 5000 BC
+Cobalt | Georg Brandt
+Nickel | Axel Fredrik Cronstedt
+Copper | Middle East
+Zinc | India
+Gallium | Lecoq de Boisbaudran
+Germanium | Clemens Winkler
+Arsenic | Bronze Age
+Selenium | Jöns Jakob Berzelius
+Bromine | Antoine Jérôme Balard
+Krypton | William Ramsay
+Rubidium | Robert Bunsen
+Strontium | William Cruickshank (chemist)
+Yttrium | Johan Gadolin
+Zirconium | Martin Heinrich Klaproth
+Niobium | Charles Hatchett
+Molybdenum | Carl Wilhelm Scheele
+Technetium | Emilio Segrè
+Ruthenium | Karl Ernst Claus
+Rhodium | William Hyde Wollaston
+Palladium | William Hyde Wollaston
+Silver | unknown, before 5000 BC
+Cadmium | Karl Samuel Leberecht Hermann
+Indium | Ferdinand Reich
+Tin | unknown, before 3500 BC
+Antimony | unknown, before 3000 BC
+Tellurium | Franz-Joseph Müller von Reichenstein
+Iodine | Bernard Courtois
+Xenon | William Ramsay
+Cesium | Robert Bunsen
+Barium | Carl Wilhelm Scheele
+Lanthanum | Carl Gustaf Mosander
+Cerium | Martin Heinrich Klaproth
+Praseodymium | Carl Auer von Welsbach
+Neodymium | Carl Auer von Welsbach
+Promethium | Chien Shiung Wu
+Samarium | Lecoq de Boisbaudran
+Europium | Eugène-Anatole Demarçay
+Gadolinium | Jean Charles Galissard de Marignac
+Terbium | Carl Gustaf Mosander
+Dysprosium | Lecoq de Boisbaudran
+Holmium | Marc Delafontaine
+Erbium | Carl Gustaf Mosander
+Thulium | Per Teodor Cleve
+Ytterbium | Jean Charles Galissard de Marignac
+Lutetium | Georges Urbain
+Hafnium | Dirk Coster
+Tantalum | Anders Gustaf Ekeberg
+Tungsten | Carl Wilhelm Scheele
+Rhenium | Masataka Ogawa
+Osmium | Smithson Tennant
+Iridium | Smithson Tennant
+Platinum | Antonio de Ulloa
+Gold | Middle East
+Mercury | unknown, before 2000 BCE
+Thallium | William Crookes
+Lead | Middle East
+Bismuth | Claude François Geoffroy
+Polonium | Pierre Curie
+Astatine | Dale R. Corson
+Radon | Friedrich Ernst Dorn
+Francium | Marguerite Perey
+Radium | Pierre Curie
+Actinium | Friedrich Oskar Giesel
+Thorium | Jöns Jakob Berzelius
+Protactinium | William Crookes
+Uranium | Martin Heinrich Klaproth
+Neptunium | Edwin McMillan
+Plutonium | Glenn T. Seaborg
+Americium | Glenn T. Seaborg
+Curium | Glenn T. Seaborg
+Berkelium | Lawrence Berkeley National Laboratory
+Californium | Lawrence Berkeley National Laboratory
+Einsteinium | Lawrence Berkeley National Laboratory
+Fermium | Lawrence Berkeley National Laboratory
+Mendelevium | Lawrence Berkeley National Laboratory
+Nobelium | Joint Institute for Nuclear Research
+Lawrencium | Lawrence Berkeley National Laboratory
+Rutherfordium | Joint Institute for Nuclear Research
+Dubnium | Joint Institute for Nuclear Research
+Seaborgium | Lawrence Berkeley National Laboratory
+Bohrium | Gesellschaft für Schwerionenforschung
+Hassium | Gesellschaft für Schwerionenforschung
+Meitnerium | Gesellschaft für Schwerionenforschung
+Darmstadtium | Gesellschaft für Schwerionenforschung
+Roentgenium | Gesellschaft für Schwerionenforschung
+Copernicium | Gesellschaft für Schwerionenforschung
+Nihonium | RIKEN
+Flerovium | Joint Institute for Nuclear Research
+Moscovium | Joint Institute for Nuclear Research
+Livermorium | Joint Institute for Nuclear Research
+Tennessine | Joint Institute for Nuclear Research
+Oganesson | Joint Institute for Nuclear Research
+Ununennium | GSI Helmholtz Centre for Heavy Ion Research
+
+@topic science
+@sub Elements
+@fwd Which family of elements does {0} belong to? => {1}.
+@rev
+Hydrogen | diatomic nonmetal
+Helium | noble gas
+Lithium | alkali metal
+Beryllium | alkaline earth metal
+Boron | metalloid
+Carbon | polyatomic nonmetal
+Nitrogen | diatomic nonmetal
+Oxygen | diatomic nonmetal
+Fluorine | diatomic nonmetal
+Neon | noble gas
+Sodium | alkali metal
+Magnesium | alkaline earth metal
+Aluminium | post-transition metal
+Silicon | metalloid
+Phosphorus | polyatomic nonmetal
+Sulfur | polyatomic nonmetal
+Chlorine | diatomic nonmetal
+Argon | noble gas
+Potassium | alkali metal
+Calcium | alkaline earth metal
+Scandium | transition metal
+Titanium | transition metal
+Vanadium | transition metal
+Chromium | transition metal
+Manganese | transition metal
+Iron | transition metal
+Cobalt | transition metal
+Nickel | transition metal
+Copper | transition metal
+Zinc | transition metal
+Gallium | post-transition metal
+Germanium | metalloid
+Arsenic | metalloid
+Selenium | polyatomic nonmetal
+Bromine | diatomic nonmetal
+Krypton | noble gas
+Rubidium | alkali metal
+Strontium | alkaline earth metal
+Yttrium | transition metal
+Zirconium | transition metal
+Niobium | transition metal
+Molybdenum | transition metal
+Technetium | transition metal
+Ruthenium | transition metal
+Rhodium | transition metal
+Palladium | transition metal
+Silver | transition metal
+Cadmium | transition metal
+Indium | post-transition metal
+Tin | post-transition metal
+Antimony | metalloid
+Tellurium | metalloid
+Iodine | diatomic nonmetal
+Xenon | noble gas
+Cesium | alkali metal
+Barium | alkaline earth metal
+Lanthanum | lanthanide
+Cerium | lanthanide
+Praseodymium | lanthanide
+Neodymium | lanthanide
+Promethium | lanthanide
+Samarium | lanthanide
+Europium | lanthanide
+Gadolinium | lanthanide
+Terbium | lanthanide
+Dysprosium | lanthanide
+Holmium | lanthanide
+Erbium | lanthanide
+Thulium | lanthanide
+Ytterbium | lanthanide
+Lutetium | lanthanide
+Hafnium | transition metal
+Tantalum | transition metal
+Tungsten | transition metal
+Rhenium | transition metal
+Osmium | transition metal
+Iridium | transition metal
+Platinum | transition metal
+Gold | transition metal
+Mercury | transition metal
+Thallium | post-transition metal
+Lead | post-transition metal
+Bismuth | post-transition metal
+Polonium | post-transition metal
+Astatine | metalloid
+Radon | noble gas
+Francium | alkali metal
+Radium | alkaline earth metal
+Actinium | actinide
+Thorium | actinide
+Protactinium | actinide
+Uranium | actinide
+Neptunium | actinide
+Plutonium | actinide
+Americium | actinide
+Curium | actinide
+Berkelium | actinide
+Californium | actinide
+Einsteinium | actinide
+Fermium | actinide
+Mendelevium | actinide
+Nobelium | actinide
+Lawrencium | actinide
+Rutherfordium | transition metal
+Dubnium | transition metal
+Seaborgium | transition metal
+Bohrium | transition metal
+Hassium | transition metal
+Meitnerium | transition metal
+Darmstadtium | transition metal
+Roentgenium | transition metal
+Copernicium | transition metal
+Nihonium | transition metal
+Flerovium | post-transition metal
+Moscovium | post-transition metal
+Livermorium | post-transition metal
+Tennessine | metalloid
+Oganesson | unknown, predicted to be noble gas
+Ununennium | unknown, but predicted to be an alkali metal

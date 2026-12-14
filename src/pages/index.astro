@@ -9,7 +9,7 @@ const shelves = Object.entries(TOPICS)
   .map(([id, t]) => ({ id, name: t.name, n: counts[id] || 0 }))
   .sort((a, b) => b.n - a.n);
 ---
-<Layout title="ShengYuan | Free Micro-Learning — Beat doomscrolling with knowledge">
+<Layout title="DoomLearner | Free Micro-Learning — Beat doomscrolling with knowledge">
   <!-- first visit: cover (/intro) -> topic picker -> this feed -->
   <script is:inline>
     try {
@@ -19,7 +19,7 @@ const shelves = Object.entries(TOPICS)
   </script>
 
   <header class="sy-top">
-    <a href="/" class="sy-logo">Sheng<b>Yuan</b></a>
+    <a href="/" class="sy-logo">Doom<b>Learner</b></a>
     <nav class="tabs" id="tabs-top">
       <button data-view="home" class="on"><Fragment set:html={ICONS.home} />Home</button>
       <button data-view="saved"><Fragment set:html={ICONS.bookmark} />Saved</button>

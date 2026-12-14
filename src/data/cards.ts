@@ -16,6 +16,13 @@ export const TOPICS = {
   productivity: { name: 'Productivity', icon: '⚡', color: '#F97316', blurb: 'Focus, habits, getting things done' },
   creativity: { name: 'Creativity', icon: '🎨', color: '#D946EF', blurb: 'Art, writing, music, ideas' },
   geography: { name: 'World', icon: '🌍', color: '#14B8A6', blurb: 'Countries, capitals, landmarks' },
+  entertainment: { name: 'Screen & Page', icon: '🎬', color: '#E11D48', blurb: 'Movies, TV, books, anime, characters' },
+  music: { name: 'Music', icon: '🎵', color: '#7C3AED', blurb: 'Albums, bands, songs, artists' },
+  gaming: { name: 'Gaming', icon: '🎮', color: '#2563EB', blurb: 'Video games, consoles, game studios' },
+  nature: { name: 'Nature', icon: '🦁', color: '#16A34A', blurb: 'Animals, species, endangered life' },
+  sports: { name: 'Sports', icon: '⚽', color: '#EA580C', blurb: 'Games, athletes, records' },
+  food: { name: 'Food', icon: '🍜', color: '#CA8A04', blurb: 'Dishes, cheeses and drinks of the world' },
+  trivia: { name: 'Random Trivia', icon: '🎲', color: '#64748B', blurb: 'Anything goes' },
 } as const;
 export type Topic = keyof typeof TOPICS;
 
@@ -31,6 +38,7 @@ const hash = (s: string) => { let h = 5381; for (const c of s) h = (h * 33) ^ c.
 function parse(): Card[] {
   const out: Card[] = [];
   const seen = new Set<string>();
+  const ids = new Set<string>();
   for (const [file, text] of Object.entries(files)) {
     let topic = '' as Topic, sub = '', fwd = '', rev = '';
     text.split('\n').forEach((raw, n) => {
@@ -58,7 +66,10 @@ function parse(): Card[] {
         if (!front || !back) throw new Error(`${file}:${n + 1} card has no answer: ${line}`);
         if (seen.has(front)) continue; // drop duplicate questions
         seen.add(front);
-        out.push({ id: hash(front), topic, sub, front, back });
+        let id = hash(front);
+        while (ids.has(id)) id += 'x';
+        ids.add(id);
+        out.push({ id, topic, sub, front, back });
       }
     });
   }

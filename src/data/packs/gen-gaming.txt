@@ -1,0 +1,3572 @@
+@topic gaming
+@sub Video games
+@fwd Which studio developed the video game {0}? => {1}.
+@rev
+Minecraft | Microsoft, Mojang Studios
+Grand Theft Auto V | Rockstar New England, Rockstar London
+Super Mario Bros. | Nintendo Entertainment Analysis & Development
+Half-Life | Valve Corporation
+Team Fortress 2 | Valve Corporation
+League of Legends | Riot Games
+Clash of Clans | Supercell
+Half-Life 2 | Valve Corporation
+Portal | Valve Corporation
+Dota 2 | Valve Corporation
+The Sims | Maxis
+Call of Duty 4: Modern Warfare | Treyarch, Infinity Ward, Aspyr
+Pong | Atari, Inc.
+Cyberpunk 2077 | CD Projekt RED
+Undertale | 8-4, Toby Fox
+Grand Theft Auto | Rockstar Lincoln, Visual Sciences
+Second Life | Linden Lab
+BioShock | Irrational Games
+The Witcher 3: Wild Hunt | CD Projekt RED
+Age of Empires II: The Age of Kings | Hidden Path Entertainment
+The Sims 2 | Maxis
+Travian | Travian Games
+Call of Duty: Modern Warfare 2 | Infinity Ward, Aspyr
+The Sims 4 | Maxis, The Sims Studio
+Call of Duty: World at War | Treyarch, Arkane Studios, Exakt Entertainment
+Far Cry 3 | Red Storm Entertainment, Ubisoft Shanghai
+Space Invaders | Taito
+The Legend of Zelda: Breath of the Wild | Monolith Soft Inc., Nintendo Entertainment Planning & Development
+Super Mario 64 | Nintendo Entertainment Analysis & Development
+Warcraft III: Reign of Chaos | Blizzard Entertainment
+Valorant | Riot Games
+Resident Evil 4 | Capcom
+Spore | Maxis
+Terraria | 505 Games, Engine Software, Re-Logic
+Final Fantasy VII | Square
+Subway Surfers | Kiloo, SYBO Games
+Candy Crush Saga | King
+Agar.io | Matheus Valadares
+Super Mario Bros. 3 | Nintendo Entertainment Analysis & Development
+World of Tanks | Wargaming
+War Thunder | Gaijin Entertainment
+Stardew Valley | Eric Barone, ConcernedApe LLC
+Wii Sports | Nintendo Entertainment Analysis & Development
+The Elder Scrolls IV: Oblivion | 4J Studios, Superscape, Bethesda Game Studios
+God of War | Santa Monica Studio
+Call of Duty 2 | Infinity Ward, Aspyr
+RuneScape | Jagex
+S.T.A.L.K.E.R.: Shadow of Chernobyl | GSC Game World
+Call of Duty 3 | Treyarch, Exakt Entertainment
+Call of Duty: Black Ops II | Treyarch
+Final Fantasy X | Square
+Need for Speed: Carbon | EA Vancouver
+Apex Legends | Iron Galaxy Studios, Respawn Entertainment, Panic Button
+Quake | Nightdive Studios
+Age of Mythology | SkyBox Labs
+The Legend of Zelda: Ocarina of Time | Nintendo, Nintendo Entertainment Analysis & Development
+Mario Kart Wii | Nintendo Entertainment Analysis & Development
+Silent Hill 2 | Team Silent
+Battlefield 3 | DICE
+Final Fantasy VIII | Square
+Civilization | MicroProse
+Call of Duty: Advanced Warfare | High Moon Studios, Sledgehammer Games
+The Witcher | CD Projekt RED
+Diablo | Blizzard North
+Resident Evil 2 | Capcom, Tiger Electronics, Factor 5
+Super Mario Odyssey | Nintendo
+Mario Kart 8 | Nintendo Entertainment Analysis & Development
+Left 4 Dead 2 | Valve Corporation
+Myst | Cyan Worlds
+Bully | Rockstar Vancouver, Rockstar New England
+Spacewar! | Steve Russell
+Resident Evil 3: Nemesis | Capcom
+Super Mario Bros. 2 | Nintendo Entertainment Analysis & Development
+Hearthstone | Blizzard Entertainment
+Rome: Total War | Creative Assembly, Feral Interactive
+Final Fantasy | Square
+Outlast | Red Barrels
+Five Nights at Freddy's | Scott Cawthon
+Cuphead | Studio MDHR
+Final Fantasy XII | Square Enix
+Mass Effect 2 | Bioware
+Battlefield 4 | DICE
+Civilization VI | Firaxis Games
+Life Is Strange | Don’t Nod
+Silent Hill | Konami, Team Silent
+Assassin's Creed III | Ubisoft Romania, Ubisoft Annecy, Ubisoft Quebec
+Mario Kart 64 | Nintendo Entertainment Analysis & Development
+Super Mario Galaxy | Nintendo Entertainment Analysis & Development
+Battlefield 1 | DICE
+Halo 3 | Bungie
+Need for Speed: Underground 2 | EA Vancouver
+Limbo | Playdead
+Geometry Dash | RobTop Games
+Flappy Bird | DotGEARS
+The Legend of Zelda: Majora's Mask | Nintendo Entertainment Analysis & Development
+Mario Kart DS | Nintendo Entertainment Analysis & Development
+The Legend of Zelda: A Link to the Past | Nintendo Entertainment Analysis & Development
+Tekken 3 | Namco
+Warcraft: Orcs & Humans | Blizzard Entertainment
+Star Wars: Knights of the Old Republic | Bioware
+Far Cry 6 | Ubisoft Toronto
+God of War II | Santa Monica Studio
+Medieval II: Total War | Creative Assembly
+Chrono Trigger | Square
+FIFA 18 | EA Vancouver, EA Romania
+Hay Day | Supercell
+Batman: Arkham Asylum | Rocksteady Studios
+Mount & Blade | TaleWorlds
+Rocket League | Psyonix
+Papers, Please | Lucas Pope
+The Legend of Zelda: Twilight Princess | Nintendo Entertainment Analysis & Development
+Super Mario Bros.: The Lost Levels | Nintendo Entertainment Analysis & Development
+Final Fantasy XIII | Square Enix
+Half-Life 2: Episode One | Valve Corporation
+God of War III | Santa Monica Studio
+Wolfenstein 3D | Interplay Entertainment, Nerve Software, Raven Software
+Final Fantasy VI | Square
+Final Fantasy IV | Square
+Need for Speed: ProStreet | EA Vancouver
+No Man's Sky | Hello Games
+The Walking Dead: Season One | Telltale Games
+Call of Duty: WWII | Raven Software, Sledgehammer Games
+Super Smash Bros. Ultimate | Sora Ltd., Bandai Namco Studios
+Max Payne 3 | Rockstar Vancouver, Rockstar Studios
+Harry Potter and the Philosopher's Stone | KnowWonder
+Deltarune | 8-4, Toby Fox
+Mario Bros. | Nintendo
+Metal Gear Solid 3: Snake Eater | Konami
+Super Mario Land | Nintendo Entertainment Analysis & Development
+Super Mario Kart | Nintendo Entertainment Analysis & Development
+Zelda II: The Adventure of Link | Nintendo Entertainment Analysis & Development
+Death Stranding | Guerrilla Games
+Heavy Rain | Quantic Dream, Virtuos
+Fallout: New Vegas | Obsidian Entertainment
+Final Fantasy II | Square
+Crash Bandicoot | Naughty Dog
+Gran Turismo 4 | Polyphony Digital
+The Witcher 2: Assassins of Kings | CD Projekt RED
+EVE Online | Fenris Creations, Simon & Schuster
+Alice: Madness Returns | Spicy Horse
+Mortal Kombat 11 | NetherRealm Studios
+Fall Guys | Mediatonic
+Super Mario 3D World | EAD Tokyo Group No. 2
+Factorio | Wube software
+Doki Doki Literature Club! | Team Salvato
+BioShock Infinite | 2K, Aspyr, Irrational Games
+Mario Kart 7 | Nintendo Entertainment Analysis & Development, Retro Studios
+Kingdom Hearts II | Square Enix
+Baldur's Gate | Bioware
+Mass Effect 3 | Bioware
+Dragon Age: Inquisition | Bioware
+Command & Conquer: Red Alert 2 | Westwood Studios
+Bloodborne | Japan Studio, FromSoftware
+Kingdom Hearts | Square
+Mafia III | Aspyr
+FIFA 08 | EA Vancouver
+Half-Life: Blue Shift | Gearbox Software
+Deus Ex | Ion Storm
+Clannad | Visual Arts, Key
+Fate/stay night | Type‐Moon
+Minecraft Dungeons | Mojang Studios
+Super Smash Bros. Brawl | Sora Ltd.
+Metro: Last Light | 4A Games
+Star Wars Jedi: Fallen Order | Criterion Games, Respawn Entertainment, Panic Button
+Mortal Kombat X | NetherRealm Studios
+45 | Garena
+Empire Earth | Stainless Steel Studios
+Club Penguin | Disney Online Studios Canada
+Animal Crossing: New Horizons | Nintendo Entertainment Planning & Development
+The Legend of Zelda: Skyward Sword | Nintendo Entertainment Analysis & Development
+Super Mario Maker | Nintendo Entertainment Analysis & Development
+New Super Mario Bros. Wii | Nintendo Entertainment Analysis & Development
+Super Mario Sunshine | Nintendo Entertainment Analysis & Development
+Final Fantasy XV | Square Enix, XPEC Entertainment
+OGame | Gameforge
+Half-Life 2: Episode Two | Valve Corporation
+Half-Life: Alyx | Valve Corporation, Campo Santo
+FarmVille | Zynga
+Call of Duty: Black Ops III | Treyarch
+Dragon Age: Origins | Bioware
+Postal 2 | Running with Scissors
+Far Cry Primal | Ubisoft Toronto, Ubisoft Kyiv, Ubisoft Shanghai
+Ragnarok Online | Gravity Corporation
+Dishonored | Arkane Studios
+Rise of Nations | Big Huge Games
+Battlefield V | DICE
+Halo: Reach | Bungie
+Call of Duty: Infinite Warfare | Infinity Ward, High Moon Studios
+Civilization II | MicroProse
+FIFA 09 | EA Vancouver
+FIFA 16 | EA Vancouver
+Tomb Raider II | Core Design, MacSoft Games
+Half-Life: Opposing Force | Gearbox Software
+The Legend of Zelda: Tears of the Kingdom | Monolith Soft Inc., Nintendo Entertainment Planning & Development
+Need for Speed: Shift | Slightly Mad Studios
+Sonic Adventure | Sonic Team, Now Production
+God of War: Chains of Olympus | Ready at Dawn
+Prototype | Radical Entertainment
+Boom Beach | Supercell
+Steins;Gate | 5pb. Inc.
+Sekiro: Shadows Die Twice | FromSoftware, Yoshitaka Suzuki
+Asteroids | Atari, Inc.
+Five Nights at Freddy's 4 | Scott Cawthon
+osu! | Thomas Müller, Dan Balasescu
+0 A.D. | Stanislas Dolcini
+New Super Mario Bros. | Nintendo
+Contra | Konami
+Wii Fit | Nintendo Entertainment Analysis & Development
+Super Mario Galaxy 2 | Nintendo Entertainment Analysis & Development
+Nintendogs | Nintendo Entertainment Analysis & Development
+Super Mario 3D Land | Nintendo Entertainment Analysis & Development, EAD Tokyo, Bauhaus Entertainment
+Mario Kart: Double Dash | Nintendo Entertainment Analysis & Development
+Splatoon | Nintendo Entertainment Analysis & Development
+Galaga | Namco
+Warcraft II: Tides of Darkness | Blizzard Entertainment
+SimCity 4 | Maxis
+Duke Nukem 3D | 3D Realms, Gearbox Software, Nerve Software
+Grim Fandango | Lucasfilm Games
+Command & Conquer: Red Alert | Westwood Studios
+Beyond: Two Souls | Quantic Dream
+God of War: Ascension | Santa Monica Studio
+Tom Clancy's The Division | Red Storm Entertainment, Ubisoft Reflections, Ubisoft Annecy
+Final Fantasy III | Square
+FIFA 13 | EA Vancouver
+The Need for Speed | EA Vancouver
+FIFA 17 | EA Vancouver, EA Romania
+Shadow of the Colossus | Team Ico
+Spyro the Dragon | Insomniac Games
+Super Smash Bros. Melee | HAL Laboratory
+BioShock 2 | 2K Marin
+Batman: Arkham Knight | Rocksteady Studios
+Batman: Arkham Origins | Warner Bros. Games
+Assassin's Creed Rogue | Ubisoft Sofia
+Kerbal Space Program | Squad
+Five Nights at Freddy's 2 | Scott Cawthon
+Metal Gear Solid 2: Sons of Liberty | Konami
+Pro Evolution Soccer 2011 | Konami
+Luigi's Mansion | Nintendo Entertainment Analysis & Development, Grezzo
+Ikariam | Gameforge
+Star Wars: The Old Republic | Bioware
+Command & Conquer | Westwood Studios
+Silent Hill 4: The Room | Team Silent
+Battlefield Hardline | DICE, Visceral Games
+Final Fantasy X-2 | Square
+Final Fantasy XI | Square
+Hitman: Blood Money | Feral Interactive
+Crash Team Racing | Naughty Dog
+FIFA 14 | EA Vancouver
+FIFA 19 | EA Vancouver, EA Romania
+Ōkami | Clover Studio
+Super Smash Bros. | HAL Laboratory
+Minecraft: Story Mode | Telltale Games
+Tekken 7 | Bandai Namco Entertainment, Bandai Namco Studios
+American Truck Simulator | SCS Software
+Assassin's Creed Syndicate | Ubisoft Quebec
+Fallout 76 | Bethesda Game Studios
+Deus Ex: Human Revolution | Eidos Montreal
+Kingdom Come: Deliverance | Warhorse Studios
+Need for Speed Payback | EA Gothenburg
+Five Nights at Freddy's 3 | Scott Cawthon
+Devil May Cry 4 | Capcom
+Devil May Cry | Capcom
+Street Fighter II | Capcom
+Frogger | Konami
+Silent Hill 3 | Konami
+Metal Gear | Konami
+Paper Mario | Intelligent Systems
+Team Fortress Classic | Valve Corporation
+SimCity 2000 | Maxis, Full Fat
+Medal of Honor: Allied Assault | 2015, Inc.
+Call of Duty: Black Ops 4 | Treyarch, Beenox, Raven Software
+Baldur's Gate II: Shadows of Amn | Bioware
+MapleStory | Wizet
+Lineage II | NC
+Donkey Kong 64 | Rare Ltd.
+Alien: Isolation | Creative Assembly
+Final Fantasy V | Square
+FIFA 10 | EA Vancouver
+FIFA 07 | EA Vancouver
+Crash Bandicoot: Warped | Naughty Dog
+Need for Speed II | EA Vancouver
+Crysis 3 | Crytek UK
+Gran Turismo 5 | Polyphony Digital
+Arkanoid | Taito
+Warframe | Digital Extremes
+Super Smash Bros. for Nintendo 3DS and Wii U | Bandai Namco Entertainment, Sora Ltd., Masahiro Sakurai
+S.T.A.L.K.E.R.: Clear Sky | GSC Game World
+Need for Speed: Hot Pursuit | Criterion Games
+Need for Speed: Most Wanted | Criterion Games
+Habbo | Sulake Corporation
+Harry Potter and the Chamber of Secrets | Eurocom, EA Bright Light, KnowWonder
+Guitar Hero | Harmonix Music Systems
+Fruit Ninja | Halfbrick Studios
+The Elder Scrolls Online | ZeniMax Online Studios
+Need for Speed Rivals | EA Gothenburg
+Need for Speed Heat | EA Gothenburg
+Friday Night Funkin' | ninjamuffin99
+The Legend of Zelda: The Minish Cap | Capcom
+Resident Evil – Code: Veronica | Capcom
+Dead Rising | Capcom
+Phoenix Wright: Ace Attorney | Capcom
+Dinosaur Game | Google
+Donkey Kong Jr. | Nintendo
+Wii Sports Resort | Nintendo Entertainment Analysis & Development
+The Secret of Monkey Island | Lucasfilm Games
+Call of Duty: Warzone | Treyarch, Infinity Ward, Raven Software
+Guild Wars 2 | ArenaNet
+Fahrenheit | Quantic Dream
+Command & Conquer 3: Tiberium Wars | Danger Close Games
+Command & Conquer: Red Alert 3 | Danger Close Games
+Donkey Kong Country | Rare Ltd.
+Total War: Shogun 2 | Creative Assembly
+Battlefield 1942 | DICE
+Battlefield 2142 | DICE
+Super Mario RPG | Square
+Planescape: Torment | Black Isle Studios
+Crash Bandicoot 2: Cortex Strikes Back | Naughty Dog
+Rise of the Tomb Raider | Crystal Dynamics
+EA SPORTS FC 24 | EA Vancouver
+Tomb Raider III | Core Design
+Bubble Bobble | Taito
+Sonic the Hedgehog 3 | Sonic Team
+Tekken 6 | Bandai Namco Entertainment
+Shift 2 Unleashed | Slightly Mad Studios
+God of War: Ghost of Sparta | Ready at Dawn
+S.T.A.L.K.E.R.: Call of Pripyat | GSC Game World
+Super Mario Land 2: 6 Golden Coins | Nintendo Research & Development 1
+Super Metroid | Nintendo Research & Development 1
+Dark Souls II | FromSoftware
+Smite | Hi-Rez Studios
+The Evil Within | Tango Gameworks
+E.T. the Extra-Terrestrial | Atari, Inc.
+Yandere Simulator | YandereDev
+Crusader Kings III | Lab42
+Pro Evolution Soccer 2013 | Konami
+Pro Evolution Soccer 2009 | Konami
+Harry Potter and the Order of the Phoenix | Electronic Arts
+The Legend of Zelda: Phantom Hourglass | Nintendo Entertainment Analysis & Development
+Super Mario World 2: Yoshi's Island | Nintendo Entertainment Analysis & Development
+Kingdom Hearts III | Square Enix
+Neverwinter Nights | Bioware
+American McGee's Alice | Rogue Entertainment
+Metroid Prime | Retro Studios
+Tribal Wars | InnoGames
+Empire: Total War | Creative Assembly, Feral Interactive
+Napoleon: Total War | Creative Assembly, Feral Interactive
+Battlefield: Bad Company | DICE
+The Elder Scrolls: Arena | Bethesda Softworks
+Borderlands 2 | Aspyr, Gearbox Software, Iron Galaxy Studios
+Hitman: Absolution | Feral Interactive, Nixxes Software
+F.E.A.R. | Monolith Productions
+Middle-earth: Shadow of Mordor | Monolith Productions, Feral Interactive
+FIFA 12 | EA Vancouver
+FIFA 11 | EA Vancouver
+Neighbours from Hell | JoWooD Entertainment
+Tomb Raider: Legend | Crystal Dynamics, Nixxes Software
+FIFA 15 | EA Vancouver
+Borderlands | Feral Interactive, Gearbox Software
+System Shock | Looking Glass Studios
+Sonic the Hedgehog CD | Sonic Team
+Spyro 2: Ripto's Rage! | Insomniac Games
+Sonic Adventure 2 | Sonic Team
+Colossal Cave Adventure | William Crowther, Don Woods
+The Simpsons: Hit & Run | Radical Entertainment
+Amnesia: The Dark Descent | Frictional Games
+Cossacks: European Wars | GSC Game World
+Metroid | Nintendo Research & Development 1
+Dark Souls III | FromSoftware
+The Forest | Endnight Games
+Plague Inc. | Ndemic Creations
+Hytale | Hypixel Studios
+For Honor | Ubisoft Blue Byte
+Devil May Cry 3: Dante's Awakening | Capcom
+Killzone | Sony Interactive Entertainment, Guerrilla Games
+Pro Evolution Soccer 2010 | Konami
+Pro Evolution Soccer 6 | Konami
+Pro Evolution Soccer 2012 | Konami
+Animal Crossing: Wild World | Nintendo Entertainment Analysis & Development
+New Super Mario Bros. U | Nintendo Entertainment Analysis & Development
+1080° Snowboarding | Nintendo Entertainment Analysis & Development
+Mario Kart: Super Circuit | Intelligent Systems
+Crisis Core: Final Fantasy VII | Square Enix
+Harry Potter and the Goblet of Fire | Electronic Arts
+Galaxian | Namco
+Half-Life 2: Lost Coast | Valve Corporation
+SimCity | Maxis
+Star Wars: The Force Unleashed | Lucasfilm Games
+Lineage | NC
+Battlefield Vietnam | DICE
+Star Wars Battlefront II | DICE, Criterion Games, Motive Studio
+Gothic | Piranha Bytes
+Sea of Thieves | Rare Ltd.
+Shadow of the Tomb Raider | Crystal Dynamics, Eidos Montreal, Nixxes Software
+Tomb Raider: The Last Revelation | Core Design
+ARMA 3 | Bohemia Interactive
+Captain Toad: Treasure Tracker | 1-Up Studio, EAD Tokyo Group No. 2
+Gran Turismo 2 | Polyphony Digital
+Minecraft Earth | Mojang Studios
+Sonic & Knuckles | Sonic Team
+Sonic Heroes | Sonic Team
+Resistance: Fall of Man | Insomniac Games
+Sonic Forces | Sonic Team
+Spider-Man: Miles Morales | Insomniac Games
+Tekken 8 | Bandai Namco Entertainment, Bandai Namco Studios
+S.T.A.L.K.E.R. 2: Heart of Chornobyl | GSC Game World
+Excitebike | Nintendo Research & Development 1
+Ice Climber | Nintendo Research & Development 1
+Demon's Souls | FromSoftware
+Mount & Blade II: Bannerlord | TaleWorlds
+Subnautica | Unknown Worlds Entertainment
+Mario Party 10 | Nintendo Cube
+Super Mario Party | Nintendo Cube
+Payday 2 | Overkill Software
+OXO | Sandy Douglas
+Hotline Miami | Dennaton Games
+Sonic Mania | Christian Whitehead, PagodaWest Games, Headcannon
+Black Mesa | Crowbar Collective
+Untitled Goose Game | House House
+Stray | BlueTwelve Studio
+Resident Evil Zero | Capcom
+Super Mario All-Stars | Nintendo, Nintendo Entertainment Analysis & Development
+Wii Play | Nintendo Entertainment Analysis & Development
+Star Fox 64 | Nintendo Entertainment Analysis & Development
+Animal Crossing | Nintendo Entertainment Analysis & Development
+Nintendo Land | Nintendo Entertainment Analysis & Development
+New Super Mario Bros. 2 | Nintendo Entertainment Analysis & Development
+Forza Motorsport 3 | Turn 10 Studios
+Super Paper Mario | Intelligent Systems
+Ms. Pac-Man | Midway Games
+Dirge of Cerberus: Final Fantasy VII | Square Enix
+Tekken 2 | Namco
+Tekken 5 | Namco
+Tekken | Namco
+The Curse of Monkey Island | Lucasfilm Games
+Dune II | Westwood Studios
+Medieval: Total War | Creative Assembly
+World of Goo | 2D Boy
+Destiny | Bungie
+Chrono Cross | Square
+Another World | Éric Chahi, Delphine Software International
+Tomb Raider: Anniversary | Crystal Dynamics
+Tomb Raider: Underworld | Crystal Dynamics
+Need for Speed: High Stakes | EA Vancouver
+Tomb Raider: The Angel of Darkness | Core Design
+Sid Meier's Alpha Centauri | Firaxis Games
+ARMA 2 | Bohemia Interactive
+Brothers in Arms: Road to Hill 30 | Gearbox Software
+Mario Party 4 | Hudson Soft
+Stronghold: Crusader | Firefly Studios
+Mario Party | Hudson Soft
+Thief II | Looking Glass Studios
+Sonic Generations | Sonic Team
+Spyro: Year of the Dragon | Insomniac Games
+Prototype 2 | Radical Entertainment
+Super Princess Peach | Tose Co.
+Dr. Mario | Nintendo Research & Development 1
+Machinarium | Amanita Design
+Mount & Blade: Warband | TaleWorlds
+Harry Potter and the Prisoner of Azkaban | KnowWonder
+World of Warships | Lesta Games
+Need for Speed: No Limits | Firemonkeys Studios
+Lego City Undercover | TT Fusion
+Doodle Jump | Lima Sky
+Kantai Collection | Kadokawa Key-Process, C2Praparat
+Super Mario Maker 2 | Nintendo Entertainment Planning & Development
+Honkai: Star Rail | miHoYo
+The Wolf Among Us | LCG Entertainment, Inc.
+Street Fighter IV | Capcom, Dimps
+Resident Evil: The Umbrella Chronicles | Capcom
+Street Fighter | Capcom
+Killzone 3 | Sony Interactive Entertainment, Guerrilla Games
+Star Wars: Battlefront II | Pandemic Studios, Savage Entertainment
+Splatoon 2 | Nintendo, Nintendo Entertainment Planning & Development
+Pro Evolution Soccer 2014 | Konami
+The Legend of Zelda: Spirit Tracks | Nintendo Entertainment Analysis & Development
+Animal Crossing: New Leaf | Nintendo Entertainment Analysis & Development, Monolith Soft Inc.
+Mortal Kombat: Deception | Midway Games
+Paper Mario: The Thousand-Year Door | Intelligent Systems
+The World Ends with You | Square Enix, h.a.n.d., Jupiter
+Harry Potter and the Half-Blood Prince | Electronic Arts
+Final Fantasy VII Remake | Square Enix, Square Enix Business Division 1
+Dig Dug | Namco
+Counter-Strike Online | Valve Corporation
+Duke Nukem Forever | 3D Realms
+Psychonauts | Budcat Creations, Double Fine
+The Simpsons Game | Celbridge
+Medal of Honor | Danger Close Games
+Medal of Honor: Airborne | Danger Close Games
+Banjo-Kazooie | Rare Ltd.
+Donkey Kong Country 2: Diddy's Kong Quest | Rare Ltd.
+Shogun: Total War | Creative Assembly
+Battlefield 2: Modern Combat | DICE
+Fable II | Lionhead Studios
+Destiny 2 | Bungie
+Assassin's Creed: Altaïr's Chronicles | Gameloft
+Rayman 3: Hoodlum Havoc | Ubisoft Shanghai
+2010 FIFA World Cup South Africa | EA Vancouver
+EverQuest | Daybreak Game Company
+Gran Turismo 3: A-Spec | Polyphony Digital
+Gran Turismo Sport | Polyphony Digital
+Star Wars Jedi Knight: Jedi Academy | Raven Software
+Tekken Tag Tournament 2 | Bandai Namco Entertainment
+Ultima Online | Origin Systems
+Mario & Luigi: Superstar Saga | AlphaDream
+Mario & Luigi: Partners in Time | AlphaDream
+To the Moon | Freebird Games
+Silkroad Online | Joymax
+Crash Bandicoot 4: It's About Time | Toys for Bob
+Titan Quest | Iron Lore Entertainment
+MySims | Tose Co., Visceral Games, Babaroga
+The Lord of the Rings Online | WB Games Boston
+Injustice: Gods Among Us | NetherRealm Studios
+Silent Hill: Homecoming | Double Helix Games
+Just Cause 2 | Avalanche Studios Group
+Silent Hill: Downpour | Vatra Games
+Life Is Strange 2 | Don’t Nod
+Big Rigs: Over the Road Racing | Stellar Stone
+Microsoft Flight Simulator | Asobo Studio
+Heroes of Newerth | S2 Games
+Cut the Rope | ZeptoLab, Abstraction Games
+Paladins: Champions of the Realm | Hi-Rez Studios
+X-Plane | Laminar Research
+Titanfall 2 | Respawn Entertainment
+Star Wars Jedi: Survivor | Respawn Entertainment
+VVVVVV | Terry Cavanagh
+Outlast 2 | Red Barrels
+Dwarf Fortress | Tarn Adams
+World of Warplanes | Wargaming.Net, Persha Studia
+Palworld | Pocketpair
+Balatro | LocalThunk
+Mega Man 2 | Capcom
+Killzone 2 | Sony Interactive Entertainment, Guerrilla Games
+Street Fighter V | Capcom, Dimps
+Pro Evolution Soccer 2015 | Konami
+Pro Evolution Soccer 2016 | Konami
+Mortal Kombat 3 | Midway Games
+Mortal Kombat 4 | Midway Games
+Heroes of the Storm | Blizzard Entertainment
+Final Fantasy XIV | Square Enix
+Final Fantasy Type-0 | Square Enix
+Battle City | Namco
+Tekken 4 | Namco
+RollerCoaster Tycoon | Frontier Developments
+Indiana Jones and the Fate of Atlantis | Lucasfilm Games
+Monkey Island 2: LeChuck's Revenge | Lucasfilm Games
+Day of the Tentacle | Lucasfilm Games
+Dragon Age II | Bioware
+Jade Empire | Bioware
+Command & Conquer: Tiberian Sun | Westwood Studios
+Tropico | PopTop Software, Feral Interactive
+Tom Clancy's Splinter Cell: Blacklist | Ubisoft Toronto
+Star Wars Knights of the Old Republic II: The Sith Lords | Obsidian Entertainment, Aspyr
+Conker's Bad Fur Day | Rare Ltd.
+The Outer Worlds | Obsidian Entertainment
+Total War: Rome II | Creative Assembly
+Far Cry New Dawn | Ubisoft Kyiv, Ubisoft Shanghai
+Call of Duty: Finest Hour | Kuju Ltd., Spark Unlimited, Exakt Entertainment
+Fable III | Lionhead Studios
+Tom Clancy's Splinter Cell: Pandora Tomorrow | Ubisoft Shanghai
+FIFA 97 | EA Vancouver
+FIFA: Road to World Cup 98 | EA Vancouver
+Icewind Dale | Black Isle Studios
+FIFA 06 | EA Vancouver
+Dead Rising 2 | Capcom Vancouver
+Deus Ex: Mankind Divided | Feral Interactive, Eidos Montreal, Nixxes Software
+The Crew | Ubisoft Reflections, Asobo Studio, Ubisoft Ivory Tower
+Tomb Raider: Chronicles | Core Design
+Ico | Team Ico
+Driver 3 | Ubisoft Reflections
+Guitar Hero III: Legends of Rock | Neversoft
+Mario Party 3 | Hudson Soft
+Mario Party 8 | Hudson Soft
+Brothers in Arms: Hell's Highway | Gearbox Software
+Xenoblade Chronicles | Monolith Soft Inc.
+Thief: The Dark Project | Looking Glass Studios
+Minecraft Legends | Mojang Studios, Blackbird Interactive
+Quake 4 | Raven Software
+League of Legends: Wild Rift | Riot Games
+Kanon | Key
+Kirby's Adventure | HAL Laboratory
+Mario & Luigi: Bowser's Inside Story | AlphaDream
+Scarface: The World Is Yours | Radical Entertainment
+Sniper Elite V2 | Rebellion Developments
+Burnout Paradise | Criterion Games
+Bulletstorm | People Can Fly
+Dead Space 2 | Visceral Games
+Wolfenstein: Enemy Territory | Splash Damage
+Crash Twinsanity | Traveller's Tales
+Luigi's Mansion 3 | Next Level Games
+Kingdom Hearts: Chain of Memories | Jupiter
+INSIDE | Playdead
+Cave Story | Daisuke Amaya
+Computer Space | Nutting Associates
+A Plague Tale: Innocence | Asobo Studio
+Fallout Shelter | Bethesda Game Studios
+Zoo Tycoon 2 | Blue Fang Games
+Zuma | Oberon Media
+Thief | Eidos Montreal
+Payday: The Heist | Overkill Software
+Breakout | Atari, Inc.
+Star Citizen | Cloud Imperium Games
+Super Mario Bros. Wonder | Nintendo Entertainment Planning & Development
+Five Nights at Freddy's: Sister Location | Scott Cawthon
+The Stanley Parable | Davey Wreden
+Baldi's Basics in Education and Learning | Micah McGonigal
+Escape from Tarkov | Battlestate Games
+Wuthering Waves | Kuro Games
+Final Fight | Capcom
+Mario & Sonic at the Olympic Games | Sega Sports R&D
+Halo 5: Guardians | Halo Studios
+Pro Evolution Soccer 2008 | Konami
+Pro Evolution Soccer 2017 | Konami
+The Legend of Zelda: A Link Between Worlds | Nintendo Entertainment Analysis & Development
+Forza Motorsport 4 | Turn 10 Studios
+Kingdom Hearts: Birth by Sleep | Square Enix
+Final Fantasy XIII-2 | Square Enix
+Kingdom Hearts 3D: Dream Drop Distance | Square Enix
+Neopets | Nickelodeon, Viacom, World of Neopia, Inc.
+Homefront | Kaos Studios, Digital Extremes
+Alien Swarm | Valve Corporation
+Half-Life: Decay | Valve Corporation, Gearbox Software
+SimCity 3000 | Maxis
+RollerCoaster Tycoon 3 | Frontier Developments
+Planet Coaster | Frontier Developments
+Planet Zoo | Frontier Developments
+Maniac Mansion | Lucasfilm Games
+Mass Effect: Andromeda | Bioware
+LittleBigPlanet 2 | PlayStation Studios, Media Molecule
+Dishonored 2 | Arkane Studios
+Medal of Honor: Pacific Assault | Danger Close Games
+The Lord of the Rings: The Battle for Middle-earth II | Danger Close Games
+Medal of Honor: Frontline | Danger Close Games
+Donkey Kong Country 3: Dixie Kong's Double Trouble! | Rare Ltd.
+Total War: Three Kingdoms | Creative Assembly
+Battlefield 1943 | DICE
+Uncharted: The Lost Legacy | Naughty Dog
+Gothic 3 | Piranha Bytes
+Microsoft Train Simulator | Kuju Ltd.
+Dragon Quest | Chunsoft
+Xenogears | Square
+Sid Meier's Colonization | MicroProse
+Sonic Advance | Dimps, Sonic Team
+Far Cry 3: Blood Dragon | Ubisoft Shanghai
+Middle-earth: Shadow of War | Monolith Productions
+FIFA Soccer 95 | EA Vancouver
+Driver: San Francisco | Ubisoft Reflections
+Prince of Persia 2: The Shadow and the Flame | Broderbund
+Braid | Jonathan Blow
+Sonic Unleashed | Sonic Team
+Kirby's Dream Land | HAL Laboratory
+Pokkén Tournament | Bandai Namco Entertainment
+Prison Architect | Introversion Software
+Oddworld: Abe's Oddysee | Oddworld Inhabitants
+The Godfather | Visceral Games
+Dead Space 3 | Visceral Games
+NieR | Cavia
+The Sims Medieval | The Sims Studio
+Heroes of Might and Magic IV | New World Computing
+Danganronpa: Trigger Happy Havoc | Spike
+Assassin's Creed II: Discovery | Griptonite Games
+Sonic 3D Blast | Traveller's Tales
+Crash Bandicoot: The Wrath of Cortex | Traveller's Tales
+Luigi's Mansion: Dark Moon | Next Level Games
+FIFA Soccer 96 | Acclaim Studios London
+Re-Volt | Acclaim Studios London
+Lego Marvel Super Heroes | TT Games
+Need for Speed: Nitro | Firebrand Games
+Spec Ops: The Line | Darkside Game Studios
+Metroid Dread | Nintendo Entertainment Planning & Development
+1-2-Switch | Nintendo Entertainment Planning & Development
+Mario Kart World | Nintendo Entertainment Planning & Development
+RimWorld | Ludeon Studios
+Firewatch | Campo Santo
+Ark: Survival Evolved | Virtual Basement LLC, Studio Wildcard
+The Witness | Thekla
+Katawa Shoujo | Four Leaf Studios
+SCP - Containment Breach | Joonas Rikkonen
+Poppy Playtime | Mob Entertainment
+Phoenix Wright: Ace Attorney – Justice for All | Capcom
+Resident Evil: Revelations | Capcom, Tose Co.
+Resident Evil: The Darkside Chronicles | Capcom
+Resident Evil: Revelations 2 | Capcom
+Dungeon Siege | Wargaming Seattle
+Halo Wars 2 | Halo Studios, Creative Assembly
+eFootball | Konami, Konami Digital Entertainment
+Animal Crossing: City Folk | Nintendo Entertainment Analysis & Development
+Pikmin | Nintendo Entertainment Analysis & Development
+Forza Horizon 3 | Playground Games
+Forza Motorsport 7 | Turn 10 Studios
+Forza Horizon 5 | Playground Games
+Mortal Kombat vs. DC Universe | Midway Games
+Paper Mario: Color Splash | Intelligent Systems
+Kingdom Hearts 358/2 Days | Square Enix
+Daikatana | Kemco, Ion Storm
+Microsoft Flight Simulator X | Xbox Game Studios
+Shenmue | Sega AM2
+SimEarth | Maxis
+Full Throttle | Lucasfilm Games
+007: Quantum of Solace | Treyarch
+Command & Conquer: Renegade | Westwood Studios
+LocoRoco | Japan Studio
+The Last Guardian | Japan Studio, genDESIGN
+Medal of Honor: Vanguard | Budcat Creations
+Neverwinter Nights 2 | Obsidian Entertainment
+Medal of Honor: Rising Sun | Danger Close Games
+Diddy Kong Racing | Rare Ltd.
+Total War: Attila | Creative Assembly
+Battlefield Play4Free | DICE
+Street Fighter X Tekken | Dimps
+Tropico 4 | Haemimont Games
+Tropico 3 | Haemimont Games
+The Longest Journey | Funcom
+The Operative: No One Lives Forever | Monolith Productions
+System Shock 2 | Irrational Games, Looking Glass Studios
+Jak and Daxter: The Precursor Legacy | Naughty Dog
+Tropico 5 | Haemimont Games
+FIFA Football 2004 | EA Vancouver
+City Life | Monte Cristo
+Mario Party 2 | Hudson Soft
+Borderlands 3 | Gearbox Software
+Riven | Cyan Worlds
+Gran Turismo 6 | Polyphony Digital
+Xenoblade Chronicles X | Monolith Soft Inc.
+24: The Game | Guerrilla Cambridge
+Mario + Rabbids Kingdom Battle | Ubisoft Paris, Ubisoft Milan
+Sonic Riders | Sonic Team
+Mario & Sonic at the Olympic Winter Games | Sonic Team, Racjin
+Ratchet & Clank: Up Your Arsenal | Insomniac Games
+Ratchet & Clank Future: Tools of Destruction | Insomniac Games
+Star Wars Jedi Knight II: Jedi Outcast | Raven Software
+Balloon Fight | HAL Laboratory, Nintendo Research & Development 1
+Soldier of Fortune | Raven Software
+The Order: 1886 | Ready at Dawn
+SOMA | Frictional Games
+Tales of Symphonia | Namco Tales Studio
+Brain Age: Train Your Brain in Minutes a Day! | Nintendo Software Planning & Development
+Empire Earth II | Rockstar New England
+Arcanum: Of Steamworks and Magick Obscura | Troika Games
+Wrecking Crew | Nintendo Research & Development 1
+Gears of War 4 | Splash Damage, The Coalition
+Pharaoh | Impressions Games, BreakAway Games
+Darksiders | Vigil Games
+Suicide Squad: Kill The Justice League | Rocksteady Studios
+Injustice 2 | NetherRealm Studios, QLOC
+Lego Star Wars: The Video Game | Traveller's Tales
+Sonic & Sega All-Stars Racing | Sumo Digital
+Hyrule Warriors | Team Ninja, Omega Force
+Duke Nukem | Apogee Software
+Remember Me | Don’t Nod
+Vampyr | Don’t Nod
+SimCity Societies | Tilted Mill Entertainment
+Mario Party 9 | Nintendo Cube
+Tanki Online | AlternativaPlatform
+Angry Birds Epic | Chimera Entertainment
+Fez | Polytron Corporation
+Crossfire | Smilegate
+Game Dev Tycoon | Greenheart Games
+What Remains of Edith Finch | Giant Sparrow
+Ultimate Custom Night | Scott Cawthon
+Darkest Dungeon | Red Hook Studios
+Solitaire | Wes Cherry
+Black Desert | Pearl Abyss
+PUBG Mobile | Lightspeed and Quantum Studios Group
+Medal of Honor: Underground | Dreamworks Interactive
+Warzone 2100 | Warzone 2100 Project
+Slender: The Eight Pages | Parsec Productions
+Devil May Cry 2 | Capcom
+Phoenix Wright: Ace Attorney – Trials and Tribulations | Capcom
+Dino Crisis | Capcom
+Mega Man 3 | Capcom
+Resident Evil Outbreak | Capcom
+F1 2010 | Codemasters
+Killzone: Shadow Fall | Sony Interactive Entertainment, Guerrilla Games
+Age of Empires Online | Wargaming Seattle, Robot Entertainment
+Mario & Sonic at the Sochi 2014 Olympic Winter Games | Sega Sports R&D
+Pro Evolution Soccer 5 | Konami
+Pro Evolution Soccer | Konami
+eFootball PES 2020 | Konami
+Wii Music | Nintendo Entertainment Analysis & Development
+The Legend of Zelda: Four Swords Adventures | Nintendo Entertainment Analysis & Development
+Killing Floor | Tripwire Interactive
+Forza Motorsport 2 | Turn 10 Studios
+Mortal Kombat: Deadly Alliance | Midway Games
+Doom 64 | Midway Games
+Mortal Kombat: Armageddon | Midway Games
+Tom Clancy's H.A.W.X | Ubisoft Romania
+Octopath Traveler | Square Enix, Acquire
+Final Fantasy XVI | Square Enix
+Ace Combat 3 | Namco
+The Lost Vikings | Blizzard Entertainment
+Half-Life 2: Deathmatch | Valve Corporation
+Anthem | Bioware, Motive Studio
+Anno 2070 | Blue Byte Mainz, Ubisoft Blue Byte
+Donkey Kong Country Returns | Retro Studios
+Metroid Prime 3: Corruption | Retro Studios
+Donkey Kong Country: Tropical Freeze | Retro Studios
+Aion | NC
+Command & Conquer 4: Tiberian Twilight | Danger Close Games
+Medal of Honor: European Assault | Danger Close Games
+Secret of Mana | Square
+Utawarerumono | Leaf
+2006 FIFA World Cup | EA Vancouver
+Legacy of Kain: Soul Reaver | Crystal Dynamics
+Little Big Adventure | Adeline Software International
+Tony Hawk's Pro Skater 2 | Neversoft
+Mario Party 7 | Hudson Soft
+Mario Party 5 | Hudson Soft
+MotorStorm | Evolution Studios
+Xenoblade Chronicles 2 | Monolith Soft Inc.
+MediEvil | Guerrilla Cambridge
+Tom Clancy's Ghost Recon Advanced Warfighter | Ubisoft Paris
+Sonic Colors | Sonic Team
+Sonic Riders: Zero Gravity | Sonic Team
+Ratchet & Clank: Going Commando | Insomniac Games
+Back to the Future: The Game | Telltale Games
+Air | Key
+Sonic Frontiers | Sonic Team
+Hexen: Beyond Heretic | Raven Software
+Mother 3 | HAL Laboratory
+Ace Combat 7: Skies Unknown | Bandai Namco Entertainment, Bandai Namco Studios
+Double Dragon | Technōs Japan
+Sniper Elite 4 | Rebellion Developments
+Tomodachi Life | Nintendo Software Planning & Development
+Empire Earth III | Rockstar New England
+Heavenly Sword | Ninja Theory
+Avatar: The Last Airbender | Tose Co., Halfbrick Studios, THQ Studio Australia
+The Lord of the Rings: The Return of the King | Visceral Games
+Wario Land: Super Mario Land 3 | Nintendo Research & Development 1
+Crash Bash | Eurocom
+Brink | Splash Damage
+Harvest Moon | Pack-In-Video
+Ratchet & Clank: Size Matters | High Impact Games
+Lego Batman: The Videogame | Traveller's Tales
+Harvest Moon: Back to Nature | Victor Interactive Software
+Zoo Tycoon | Blue Fang Games
+Siren | Project Siren
+Pro Evolution Soccer 2018 | Konami Digital Entertainment
+Lode Runner | Douglas E. Smith
+The Outlast Trials | Red Barrels
+Ori and the Blind Forest | Moon Studios
+Ori and the Will of the Wisps | Moon Studios
+FNaF World | Scott Cawthon
+Freddy Fazbear's Pizzeria Simulator | Scott Cawthon
+Transformice | Atelier 801
+Unravel | Coldwood Interactive
+Zenless Zone Zero | miHoYo
+Getting Over It with Bennett Foddy | Bennett Foddy
+Marvel Rivals | NetEase Games
+Baba Is You | Hempuli Oy
+Mega Man 4 | Capcom
+Mario & Sonic at the London 2012 Olympic Games | Sega Sports R&D
+Donkey Kong 3 | Nintendo
+Pro Evolution Soccer 4 | Konami
+Super Contra | Konami
+Pro Evolution Soccer 3 | Konami
+Pro Evolution Soccer 2 | Konami
+Castlevania: Aria of Sorrow | Konami
+Donkey Kong Jungle Beat | Nintendo Entertainment Analysis & Development
+Star Fox | Nintendo Entertainment Analysis & Development, Argonaut Games
+Yoshi's Story | Nintendo Entertainment Analysis & Development
+Pikmin 3 | Nintendo Entertainment Analysis & Development
+Mario Kart Tour | Nintendo Entertainment Analysis & Development, DeNA
+Forza Motorsport 6 | Turn 10 Studios
+Ultimate Mortal Kombat 3 | Midway Games
+WarioWare: Smooth Moves | Intelligent Systems, Nintendo Software Planning & Development
+Fire Emblem: Three Houses | Intelligent Systems, Koei Tecmo Holdings
+Paper Mario: The Origami King | Intelligent Systems
+Harry Potter and the Deathly Hallows – Part 1 | Electronic Arts
+Q*bert | Atari
+Tekken Tag Tournament | Namco
+Air Combat | Namco
+Croc: Legend of the Gobbos | Argonaut Games
+Call of Duty 2: Big Red One | Treyarch
+Cabal Online | ESTsoft
+Postal | Running with Scissors
+Anno 1404 | Blue Byte Mainz, Ubisoft Blue Byte
+Pillars of Eternity | Obsidian Entertainment
+Metroid Prime 2: Echoes | Retro Studios
+Detective Pikachu | Creatures
+Deathloop | Arkane Studios
+The Lord of the Rings: The Battle for Middle-earth | Danger Close Games
+Battletoads | Rare Ltd.
+Populous: The Beginning | Bullfrog Productions
+Dungeon Keeper | Bullfrog Productions
+Spartan: Total Warrior | Creative Assembly
+Total Annihilation | Cavedog Entertainment
+Mario Power Tennis | Camelot Software Planning
+Dragon Quest VIII | Level-5
+Oni | Bungie
+Vagrant Story | Square
+Sonic Advance 2 | Dimps, Sonic Team
+Blood | Monolith Productions
+F.E.A.R. 2: Project Origin | Monolith Productions
+Surviving Mars | Haemimont Games
+Lara Croft and the Guardian of Light | Crystal Dynamics
+FIFA Football 2005 | EA Vancouver
+FIFA Football 2003 | EA Vancouver
+FIFA 99 | EA Vancouver
+2014 FIFA World Cup Brazil | EA Vancouver
+Driver: Parallel Lines | Ubisoft Reflections
+Castle Wolfenstein | Muse Software
+Driver | Ubisoft Reflections
+Cities XL | Monte Cristo
+Guitar Hero World Tour | Neversoft
+ARMA: Armed Assault | Bohemia Interactive
+Mario Party 6 | Hudson Soft
+The Song of Saya | Nitroplus
+Operation Flashpoint: Cold War Crisis | Bohemia Interactive
+Tsukihime | Type‐Moon
+Gwent: The Witcher Card Game | CD Projekt RED
+Flashback | Delphine Software International
+Sonic Battle | Sonic Team
+Sonic the Hedgehog Spinball | Sonic Team
+Ratchet & Clank Future: A Crack in Time | Insomniac Games
+Sonic and the Black Knight | Sonic Team
+Sonic Lost World | Sonic Team
+Tales of Monkey Island | Telltale Games
+The Walking Dead: Season Two | Telltale Games
+Project CARS | Slightly Mad Studios
+Ratchet & Clank: Rift Apart | Insomniac Games
+Kirby 64: The Crystal Shards | HAL Laboratory
+Defender | WMS Industries
+Torchlight | Runic Games
+Rogue | Epyx
+Sniper Elite III | Rebellion Developments
+Cossacks II: Napoleonic Wars | GSC Game World
+Vampire: The Masquerade – Bloodlines | Troika Games
+Carmageddon | Stainless Games
+Boulder Dash | Aackosoft, First Star Software
+Kid Icarus | Nintendo Research & Development 1
+Popeye | Nintendo Research & Development 1
+Metroid II: Return of Samus | Nintendo Research & Development 1
+WWE '12 | Yuke's
+Darksiders II | Vigil Games
+Just Cause | Avalanche Studios Group
+Harry Potter: Wizards Unite | Warner Bros. Games, Niantic Games Team
+Sonic R | Traveller's Tales
+Lego Harry Potter: Years 1–4 | Traveller's Tales
+Toy Story 2: Buzz Lightyear to the Rescue | Traveller's Tales
+R.U.S.E. | Eugen Systems
+Don't Starve | Klei Entertainment
+Yoshi's Woolly World | Good-Feel
+Steep | Ubisoft Annecy
+Temple Run 2 | Imangi Studios
+Kinect Adventures! | Good Science Studio
+Harvest Moon 64 | Marvelous Entertainment
+Adventure | Atari, Inc.
+Centipede | Atari, Inc.
+Missile Command | Atari, Inc.
+Dead Space | Motive Studio
+Donkey Kong Bananza | Nintendo Entertainment Planning & Development
+Honor of Kings | TiMi Studio Group
+Banished | Shining Rock Software
+Overcooked | Ghost Town Games
+Beat Saber | Beat Games
+Naraka: Bladepoint | 24 Entertainment
+Blue Archive | Nexon Games
+Hong Kong 97 | Happysoft
+1943: The Battle of Midway | Capcom
+Mega Man X | Capcom
+Street Fighter Alpha | Capcom
+Apollo Justice: Ace Attorney | Capcom
+Mega Man 5 | Capcom
+Mega Man 6 | Capcom
+Paper Mario: Sticker Star | Nintendo
+Castlevania: Dawn of Sorrow | Konami
+The Saboteur | Pandemic Studios
+Yie Ar Kung-Fu | Konami
+Snatcher | Konami
+Metal Gear Survive | Konami
+Fire Emblem: Shadow Dragon and the Blade of Light | Intelligent Systems, Nintendo Research & Development 1
+Mortal Kombat Mythologies: Sub-Zero | Midway Games
+Kingdom Hearts Coded | Square Enix
+Vietcong | Pterodon
+Overlord | Electronic Arts, Triumph Studios
+Ace Combat 6: Fires of Liberation | Namco
+R4: Ridge Racer Type 4 | Namco
+Soulcalibur IV | Namco
+Ace Combat Zero: The Belkan War | Namco
+Plants vs. Zombies: Garden Warfare | Electronic Arts
+Daytona USA | Sega AM2
+Eternal Sonata | tri-Crescendo
+Star Wars: The Force Unleashed II | Lucasfilm Games
+Escape from Monkey Island | Lucasfilm Games
+The Dig | Lucasfilm Games
+Sam & Max Hit the Road | Lucasfilm Games
+Dune 2000 | Westwood Studios, Intelligent Games
+Knights of Honor | Creative Assembly Sofia
+Earthworm Jim | Shiny Entertainment
+Enter the Matrix | Shiny Entertainment
+Valkyria Chronicles | Sega Wow
+Dofus | Ankama
+Hatsune Miku: Colorful Stage! | Crypton Future Media, Colorful Palette
+Avatar: The Last Airbender – The Burning Earth | THQ
+Star Wars: Empire at War | Petroglyph Games
+Prince of Persia 3D | Avalanche Software, Red Orb Entertainment
+Mortal Kombat Trilogy | Avalanche Software
+PlayStation All-Stars Battle Royale | Santa Monica Studio, SuperBot Entertainment
+Disney Infinity | Avalanche Software
+Alpha Protocol | Obsidian Entertainment
+Inazuma Eleven | Level-5
+Arx Fatalis | Arkane Studios
+Wolfenstein: Youngblood | Arkane Studios
+Viva Piñata | Rare Ltd.
+Populous | Bullfrog Productions
+Uncharted: Golden Abyss | Bend Studio
+10-Yard Fight | Irem
+Black & White | Lionhead Studios
+The Movies | Lionhead Studios, Robosoft Technologies
+I Am Alive | Ubisoft Shanghai, Darkworks
+Tom Clancy's Splinter Cell: Double Agent | Ubisoft Shanghai
+XCOM: Enemy Unknown | Feral Interactive, Firaxis Games
+Icewind Dale II | Black Isle Studios
+Jak X: Combat Racing | Naughty Dog
+Master of Orion | Simtex
+Civilization IV: Colonization | Firaxis Games
+Tony Hawk's Pro Skater | Neversoft
+Civilization VII | Firaxis Games
+Mario Party DS | Hudson Soft
+Deadpool | High Moon Studios
+Myst V: End of Ages | Cyan Worlds
+The Lord of the Rings: Gollum | Daedalic Entertainment
+Qix | Taito
+Brütal Legend | Double Fine
+The Legend of Zelda: Tri Force Heroes | Grezzo, Nintendo Entertainment Planning & Development
+School Days | Overflow
+Sonic the Hedgehog 4: Episode I | Sonic Team
+Sonic and the Secret Rings | Sonic Team
+Sonic Rush | Sonic Team
+Resistance 2 | Insomniac Games
+Phantasy Star Online | Sonic Team
+Ratchet: Deadlocked | Insomniac Games
+Ratchet & Clank Future: Quest for Booty | Insomniac Games
+Marble Madness | Atari Games
+Paperboy | Atari Games
+Wolverine | Insomniac Games
+Kirby's Dream Land 3 | HAL Laboratory
+Joust | HAL Laboratory, WMS Industries
+Kirby's Dream Land 2 | HAL Laboratory
+Worms World Party | Team17
+Worms Armageddon | Team17
+Iron Man | Sega Studios San Francisco
+Fatal Frame II: Crimson Butterfly | Tecmo, Koei Tecmo Holdings
+Fatal Frame | Tecmo
+Crash Tag Team Racing | Radical Entertainment
+Crash of the Titans | Radical Entertainment
+Call of Duty: World at War – Final Fronts | Rebellion Developments
+Metroid: Other M | Nintendo Software Planning & Development, Team Ninja, D-Rockets
+The Godfather II | Visceral Games
+Burnout 3: Takedown | Criterion Games
+Wario Land II | Nintendo Research & Development 1
+Wario Land 4 | Nintendo Research & Development 1
+Metroid Fusion | Nintendo Research & Development 1
+Blue Dragon | Mistwalker
+King's Bounty | New World Computing
+Resident Evil: Operation Raccoon City | Slant Six Games
+Lego Batman 2: DC Super Heroes | Traveller's Tales
+Mario Strikers Charged | Next Level Games
+Guitar Hero II | Harmonix Music Systems
+The Awesome Adventures of Captain Spirit | Don’t Nod
+Murdered: Soul Suspect | Airtight Games
+Wii Party | Nintendo Cube
+Mario Party: Island Tour | Nintendo Cube
+Project I.G.I. | Innerloop Studios
+The Oregon Trail | Minnesota Educational Computing Consortium
+Gears 5 | The Coalition
+Purble Place | Oberon Media
+Mortal Kombat: Shaolin Monks | Midway Studios – Los Angeles
+Jazz Jackrabbit 2 | Orange Games
+Mega Man 9 | Inti Creates
+The Evil Within 2 | Tango Gameworks
+Slime Rancher | Skybound Entertainment, Monomi Park
+Arms | Bandai Namco Studios, Nintendo Entertainment Planning & Development
+Bastion | Supergiant Games
+SimTower | Vivarium Inc.
+Monster Strike | Mixi
+Tropico 6 | Limbic Entertainment
+Soulcalibur III | Project Soul
+Soulcalibur II | Project Soul
+Dead Island 2 | Deep Silver Dambuster Studios
+Return of the Obra Dinn | Lucas Pope
+Soldat | Transhuman Design
+Slender: The Arrival | Blue Isle Studios
+Five Nights at Freddy's: Help Wanted | Scott Cawthon
+Monument Valley | ustwo Games
+Night in the Woods | Infinite Fall
+Brawlhalla | Blue Mammoth Games
+Scorn | Ebb Software
+Valheim | Iron Gate Studio
+Anno 1800 | Ubisoft Blue Byte
+The Neverhood | Ripple Effect Studios
+A Hat in Time | Gears for Breakfast
+The Settlers II | Ubisoft Blue Byte
+Azur Lane | Yongshi, Manjuu Games
+Helltaker | Łukasz Piskorz
+DuckTales | Capcom
+Ghosts 'n Goblins | Capcom
+Resident Evil: The Mercenaries 3D | Capcom
+Haunting Ground | Capcom
+Chip 'n Dale Rescue Rangers | Capcom
+Lost Planet: Extreme Condition | Capcom
+Mega Man 8 | Capcom
+Resident Evil Outbreak: File 2 | Capcom
+Street Fighter 6 | Capcom
+F1 2020 | Codemasters
+Wii Chess | Nintendo
+Vampire Killer | Konami
+Rush'n Attack | Konami
+Circus Charlie | Konami
+Pro Evolution Soccer 2019 | Konami
+Pikmin 2 | Nintendo Entertainment Analysis & Development
+F-Zero | Nintendo Entertainment Analysis & Development
+WWE 2K16 | Visual Concepts, Yuke's
+Advance Wars | Intelligent Systems
+WarioWare: Touched! | Intelligent Systems, Nintendo Software Planning & Development
+Dissidia Final Fantasy | Square Enix
+Final Fantasy XIV: A Realm Reborn | Square Enix
+Katamari Damacy | Namco
+Xevious | Namco
+Soul Edge | Namco
+Ace Combat 2 | Namco
+Blackthorne | Blizzard Entertainment
+Out Run | Sega AM2
+Elite Dangerous | Frontier Developments
+Indiana Jones and the Last Crusade: The Graphic Adventure | Lucasfilm Games
+The Sims FreePlay | EA Mobile
+The House of the Dead 2 | Sega Wow
+Desperados: Wanted Dead or Alive | Spellbound Entertainment
+Combat Arms | Nexon
+Postal III | Running with Scissors, Trashmasters
+Star Trek Online | Cryptic Studios
+Professor Layton and the Curious Village | Level-5
+Banjo-Kazooie: Nuts & Bolts | Rare Ltd.
+Banjo-Tooie | Rare Ltd.
+Grounded | Obsidian Entertainment
+Total War: Warhammer | Creative Assembly
+Dragon Quest IX | Level-5
+R-Type | Irem
+Dragon Quest III | Chunsoft
+Spider-Man: Shattered Dimensions | Beenox
+Borderlands: The Pre-Sequel | Aspyr, Gearbox Software, 2K Australia
+Sonic Advance 3 | Dimps, Sonic Team
+Lego Star Wars: The Complete Saga | Feral Interactive, Traveller's Tales
+Age of Conan | Funcom
+Dreamfall: The Longest Journey | Funcom
+SWAT 4 | Irrational Games
+Cloud | Jenova Chen
+Avengers | Crystal Dynamics, Eidos Montreal, Nixxes Software
+FIFA 2000 | EA Vancouver
+Dead Rising 3 | Capcom Vancouver
+XCOM 2 | Feral Interactive, Firaxis Games
+Driver 2 | Ubisoft Reflections
+Civilization Revolution | Firaxis Games
+Guitar Hero: Metallica | Neversoft
+Sid Meier's Railroads! | Firaxis Games
+Jurassic Park: Operation Genesis | Blue Tongue Entertainment
+Brothers in Arms: Earned in Blood | Gearbox Software
+Deus Ex: Invisible War | Ion Storm
+Stronghold 2 | Firefly Studios
+Shuffle! | Navel
+Puzzle Bobble | Taito
+Driveclub | Evolution Studios
+Just Dance 2018 | Ubisoft Paris
+Tom Clancy's Ghost Recon Breakpoint | Ubisoft Paris
+Killer7 | Grasshopper Manufacture
+No More Heroes | Grasshopper Manufacture
+Comix Zone | Sonic Team
+NiGHTS into Dreams | Sonic Team
+Singularity | Raven Software
+Kirby Super Star | HAL Laboratory
+Call of Duty: Modern Warfare Remastered | Raven Software
+Nimrod | Ferranti
+Nintendo World Cup | Technōs Japan
+Blur | Bizarre Creations
+Grandia | Game Arts
+Sly 3: Honor Among Thieves | Sanzaru Games
+Beneath a Steel Sky | Revolution Software
+WarioWare, Inc.: Mega Microgames! | Nintendo Research & Development 1
+Wario Land 3 | Nintendo Research & Development 1
+James Bond 007: Nightfire | Eurocom
+007 Legends | Eurocom
+Clock Tower | Human Entertainment
+Zero Wing | Toaplan
+Might and Magic Book One: The Secret of the Inner Sanctum | New World Computing
+Might and Magic VI: The Mandate of Heaven | New World Computing
+Sniper: Ghost Warrior | CI Games S.A.
+
+@topic gaming
+@sub Video game years
+@fwd In what year was the video game {0} released? => {1}.
+@rev
+Minecraft | 2011
+Roblox | 2006
+Grand Theft Auto IV | 2008, 2009
+Grand Theft Auto: Vice City | 2002
+Grand Theft Auto III | 2001
+Half-Life | 1998, 2001, 2013
+Team Fortress 2 | 2007
+League of Legends | 2009
+Clash of Clans | 2012, 2013
+Red Dead Redemption 2 | 2018, 2019
+Pong | 1972
+The Sims | 2000, 2003
+Portal | 2007, 2010, 2013
+Dota 2 | 2013
+Assassin's Creed | 2007, 2008
+Cyberpunk 2077 | 2020, 2022, 2025
+Grand Theft Auto | 1998
+The Sims 3 | 2009, 2010
+Age of Empires II: The Age of Kings | 1999, 2001, 2002
+Second Life | 2003
+BioShock | 2007, 2008
+The Witcher 3: Wild Hunt | 2015, 2021
+Travian | 2004
+The Sims 2 | 2004
+Call of Duty: Modern Warfare 2 | 2009, 2014
+Space Invaders | 1978, 1985, 1990
+Grand Theft Auto 2 | 1999
+Far Cry 3 | 2012
+Call of Duty: World at War | 2008
+The Sims 4 | 2014
+The Legend of Zelda: Breath of the Wild | 2017
+Super Mario 64 | 1996, 1997
+Warcraft III: Reign of Chaos | 2002
+Valorant | 2020
+Resident Evil 4 | 2005, 2007, 2014
+Spore | 2008
+Terraria | 2011
+Age of Empires | 1997, 1998
+Call of Duty: Modern Warfare 3 | 2011
+Subway Surfers | 2012
+Candy Crush Saga | 2012
+Agar.io | 2015
+Grand Theft Auto: Vice City Stories | 2006
+Mafia II | 2010
+Tamagotchi | 1996
+Far Cry | 2004
+Super Mario Bros. 3 | 1988, 1990, 1991
+War Thunder | 2012, 2013
+Assassin's Creed II | 2009, 2010, 2011
+S.T.A.L.K.E.R.: Shadow of Chernobyl | 2007
+The Elder Scrolls IV: Oblivion | 2006, 2007, 2009
+Wii Sports | 2006
+RuneScape | 2001
+Call of Duty 2 | 2005, 2006
+God of War | 2005
+Assassin's Creed IV: Black Flag | 2013
+Far Cry 4 | 2014
+Far Cry 5 | 2018
+Need for Speed: Carbon | 2006
+Final Fantasy X | 2001
+Age of Mythology | 2002
+Call of Duty 3 | 2006, 2007
+Call of Duty: Black Ops II | 2012, 2017
+Age of Empires III | 2005, 2006, 2009
+Diablo | 1996
+Final Fantasy VIII | 1999
+Silent Hill 2 | 2001, 2002
+Battlefield 3 | 2011
+Mario Kart Wii | 2008
+The Witcher | 2007
+Civilization | 1991, 1994
+Assassin's Creed: Brotherhood | 2010
+Call of Duty: Advanced Warfare | 2014
+The Battle for Wesnoth | 2005
+Crysis | 2007
+Spacewar! | 1962
+Bully | 2006, 2008, 2016
+Left 4 Dead 2 | 2009, 2010, 2013
+Myst | 1993, 1995
+Mario Kart 8 | 2014
+Super Mario Odyssey | 2017
+Ghost of Tsushima | 2020
+Need for Speed: Underground | 2003
+Far Cry 2 | 2008
+Assassin's Creed: Revelations | 2011
+Resident Evil 3: Nemesis | 1999, 2003
+Final Fantasy | 1987, 2009, 2010
+Rome: Total War | 2004
+Grand Theft Auto Advance | 2004
+Hearthstone | 2014, 2015
+Outlast | 2013, 2014, 2015
+Five Nights at Freddy's | 2014
+Grand Theft Auto: Chinatown Wars | 2009
+Minesweeper | 1989
+Mass Effect 2 | 2010
+Final Fantasy XII | 2006
+Battlefield 4 | 2013
+Europa Universalis IV | 2013
+Life Is Strange | 2015
+Super Mario Galaxy | 2007, 2015, 2018
+Assassin's Creed III | 2012
+Need for Speed: Underground 2 | 2004
+Halo 3 | 2007
+Silent Hill | 1999
+Doom 3 | 2004
+Geometry Dash | 2013, 2014
+Tom Clancy's Rainbow Six Siege | 2015
+Flappy Bird | 2013
+Battlefield 1 | 2016
+Star Wars: Knights of the Old Republic | 2003
+The Legend of Zelda: Majora's Mask | 2000, 2003, 2004
+Batman: Arkham Asylum | 2009, 2010
+Garry's Mod | 2006, 2010, 2013
+Mario Kart DS | 2005
+Warcraft: Orcs & Humans | 1994
+Mount & Blade | 2008
+Tekken 3 | 1996, 1997, 1998
+Watch Dogs | 2014
+Medieval II: Total War | 2006
+God of War II | 2007
+Assassin's Creed Unity | 2014
+Hay Day | 2012
+GeoGuessr | 2013
+Papers, Please | 2013, 2014, 2017
+Rocket League | 2015, 2016, 2017
+FIFA 18 | 2017
+Far Cry 6 | 2021
+Wolfenstein 3D | 1992, 1994, 1995
+Harry Potter and the Philosopher's Stone | 2001
+The Legend of Zelda: Twilight Princess | 2006, 2017
+Max Payne 3 | 2012, 2013
+Hattrick | 1997
+Final Fantasy IV | 1991
+God of War III | 2010
+The Walking Dead: Season One | 2012
+Final Fantasy VI | 1994
+Super Mario Bros.: The Lost Levels | 1986
+Need for Speed: ProStreet | 2007, 2008
+Crusader Kings II | 2012
+Dead by Daylight | 2016
+Call of Duty: WWII | 2017
+Super Smash Bros. Ultimate | 2018
+Crash Bandicoot | 1996
+Metal Gear Solid 3: Snake Eater | 2004
+Zelda II: The Adventure of Link | 1987, 1988
+Fallout: New Vegas | 2010
+Need for Speed: The Run | 2011
+Gran Turismo 4 | 2004, 2005
+EVE Online | 2003
+Super Mario Kart | 1992, 1993
+The Witcher 2: Assassins of Kings | 2011
+Final Fantasy II | 1988
+Mario Bros. | 1984, 1986
+Gears of War | 2006
+Super Mario Land | 1989
+Heavy Rain | 2010
+Alice: Madness Returns | 2011
+Super Mario 3D World | 2013
+Factorio | 2016, 2020, 2022
+Death Stranding | 2019, 2020
+Mortal Kombat 11 | 2019
+Doki Doki Literature Club! | 2017
+Fall Guys | 2020, 2022
+Assassin's Creed Valhalla | 2020
+Empire Earth | 2001
+Clannad | 2004
+Command & Conquer: Red Alert 2 | 2000
+Metal Gear Solid V: The Phantom Pain | 2015
+Kingdom Hearts | 2002
+Mass Effect 3 | 2012
+FIFA 08 | 2007
+Batman: Arkham City | 2011
+Fate/stay night | 2004
+Super Smash Bros. Brawl | 2008
+Half-Life: Blue Shift | 2001
+Club Penguin | 2005, 2013, 2014
+Need for Speed: Undercover | 2008
+Mario Kart 7 | 2011
+BioShock Infinite | 2013, 2014
+Max Payne 2: The Fall of Max Payne | 2003
+Metro: Last Light | 2013
+Kingdom Hearts II | 2005
+Deus Ex | 2000, 2002, 2012
+Baldur's Gate | 1998
+Dragon Age: Inquisition | 2014
+Mortal Kombat X | 2015
+Bloodborne | 2015
+Mafia III | 2016
+Minecraft Dungeons | 2020
+Celeste | 2018
+Star Wars Jedi: Fallen Order | 2019
+45 | 2017
+Animal Crossing: New Horizons | 2020, 2026
+0 A.D. | 2021
+New Super Mario Bros. Wii | 2009, 2017
+OGame | 2002
+Need for Speed: Shift | 2009
+Half-Life: Opposing Force | 1999, 2013
+FarmVille | 2009
+FIFA 09 | 2008
+Dragon Age: Origins | 2009
+Hearts of Iron | 2002
+Asteroids | 1979
+Halo: Reach | 2010
+osu! | 2007
+Tennis for Two | 1958
+The Legend of Zelda: Skyward Sword | 2011
+God of War: Chains of Olympus | 2008
+Civilization II | 1996
+Tomb Raider II | 1997
+Dishonored | 2012
+Rise of Nations | 2003, 2014
+Prototype | 2009
+Ragnarok Online | 2002
+Steins;Gate | 2009
+Company of Heroes | 2006
+Half-Life 2: Episode Two | 2007, 2010, 2013
+Final Fantasy XV | 2016
+Sokoban | 1982
+Super Mario Sunshine | 2002
+Postal 2 | 2003
+Boom Beach | 2014
+Super Mario Maker | 2015
+Call of Duty: Black Ops III | 2015, 2019
+Five Nights at Freddy's 4 | 2015
+FIFA 16 | 2015
+Call of Duty: Infinite Warfare | 2016
+Battlefield V | 2018
+Far Cry Primal | 2016
+The Legend of Zelda: Tears of the Kingdom | 2023
+Sekiro: Shadows Die Twice | 2019
+Half-Life: Alyx | 2020
+Final Fantasy III | 1990
+SimCity 4 | 2003
+Duke Nukem 3D | 1996
+FIFA 13 | 2012
+Warcraft II: Tides of Darkness | 1995, 1996
+Prince of Persia: Warrior Within | 2004
+Wii Fit | 2007, 2008
+New Super Mario Bros. | 2006
+BioShock 2 | 2010
+Super Mario Galaxy 2 | 2010, 2025
+Spyro the Dragon | 1998
+Galaga | 1981, 1985, 1988
+Super Mario 3D Land | 2011
+Shadow of the Colossus | 2005
+Metal Gear Solid 4: Guns of the Patriots | 2008
+Contra | 1987, 1988, 1990
+Nintendogs | 2005
+Super Smash Bros. Melee | 2001, 2002
+Kerbal Space Program | 2015
+Command & Conquer: Red Alert | 1996
+The Need for Speed | 1994, 1996
+God of War: Ascension | 2013
+Grim Fandango | 1998
+Mario Kart: Double Dash | 2003
+Batman: Arkham Origins | 2013
+Batman: Arkham Knight | 2015
+Tom Clancy's The Division | 2016
+Five Nights at Freddy's 2 | 2014, 2019
+Assassin's Creed Rogue | 2014
+Splatoon | 2015
+FIFA 17 | 2016
+Watch Dogs 2 | 2016
+NieR: Automata | 2017, 2018, 2022
+Hitman: Blood Money | 2006
+Quake III Arena | 1999
+Quake II | 1997, 1999
+Star Wars: The Old Republic | 2011, 2012
+Prince of Persia: The Two Thrones | 2005, 2007
+Bayonetta | 2009, 2010
+Luigi's Mansion | 2001, 2002
+Crash Team Racing | 1999
+Need for Speed: Hot Pursuit 2 | 2002
+Command & Conquer | 1995, 1999
+Ikariam | 2008
+Super Smash Bros. | 1999
+Metal Gear Solid 2: Sons of Liberty | 2001
+Metal Gear Rising: Revengeance | 2013
+Silent Hill 4: The Room | 2004
+Unreal Tournament | 1999
+Final Fantasy X-2 | 2003
+Deus Ex: Human Revolution | 2011
+Need for Speed: Porsche Unleashed | 2000
+Pro Evolution Soccer 2011 | 2010
+Final Fantasy XI | 2002
+FIFA 14 | 2013
+Battlefield Hardline | 2015
+American Truck Simulator | 2016
+Tekken 7 | 2015, 2016
+Kingdom Come: Deliverance | 2018, 2024, 2026
+Assassin's Creed Syndicate | 2015
+Minecraft: Story Mode | 2015
+Five Nights at Freddy's 3 | 2015
+Need for Speed Payback | 2017
+FIFA 19 | 2018
+Fallout 76 | 2018, 2026
+Call of Duty: Modern Warfare | 2019
+Hearts of Iron III | 2009
+Arkanoid | 1986, 2009
+Guitar Hero | 2005
+Medal of Honor: Allied Assault | 2002
+FIFA 07 | 2006
+Harry Potter and the Chamber of Secrets | 2002
+Tux Racer | 2000, 2002
+Habbo | 2000
+Devil May Cry 4 | 2008
+S.T.A.L.K.E.R.: Clear Sky | 2008
+Gran Turismo 5 | 2010
+Donkey Kong 64 | 1999
+Silent Hill 3 | 2003
+Need for Speed: Hot Pursuit | 2010
+Crash Bandicoot: Warped | 1998
+Devil May Cry | 2001
+Baldur's Gate II: Shadows of Amn | 2000, 2001
+Manhunt | 2003
+Fruit Ninja | 2010, 2012
+Hitman 2: Silent Assassin | 2002, 2003
+Victoria II | 2010
+Final Fantasy V | 1992
+Lineage II | 2003
+Need for Speed II | 1997
+Frogger | 1981
+Crysis 3 | 2013
+MapleStory | 2003
+FIFA 10 | 2009
+The Elder Scrolls Online | 2014
+Akinator | 2007
+Super Smash Bros. for Nintendo 3DS and Wii U | 2014
+Europa Universalis III | 2007
+Team Fortress Classic | 1999
+Happy Wheels | 2010, 2026
+Metal Gear | 1987, 1988, 1989
+Warframe | 2013
+Need for Speed Rivals | 2013
+Wolfenstein: The New Order | 2014
+Rust | 2018
+Hello Neighbor | 2017
+Doom Eternal | 2020
+Call of Duty: Black Ops 4 | 2018
+Need for Speed Heat | 2019
+Friday Night Funkin' | 2019
+Victoria 3 | 2022
+eRepublik | 2008
+Gears of War 2 | 2008
+Bad Piggies | 2012
+The Secret of Monkey Island | 1990
+Command & Conquer: Red Alert 3 | 2008
+Total War: Shogun 2 | 2011
+S.T.A.L.K.E.R.: Call of Pripyat | 2009
+Battlefield 1942 | 2002, 2004
+Sonic the Hedgehog 3 | 1994
+Resident Evil – Code: Veronica | 2000
+E.T. the Extra-Terrestrial | 1982
+Planescape: Torment | 1999
+Battlefield 2142 | 2006
+Tekken 6 | 2007
+Persona 3 | 2006, 2007, 2008
+The Legend of Zelda: The Minish Cap | 2004
+Wii Sports Resort | 2009
+Shift 2 Unleashed | 2011
+Guild Wars 2 | 2012
+Tomb Raider III | 1998
+Dead Rising | 2006, 2009
+Crash Bandicoot 2: Cortex Strikes Back | 1997
+God of War: Ghost of Sparta | 2010
+Syberia | 2002
+Super Mario Land 2: 6 Golden Coins | 1992
+Super Metroid | 1994, 2007
+Smite | 2014, 2015, 2016
+Command & Conquer 3: Tiberium Wars | 2007
+Fahrenheit | 2005
+Crysis 2 | 2011
+The Evil Within | 2014
+Dark Souls II | 2014, 2015
+Rise of the Tomb Raider | 2015, 2016
+slither.io | 2016
+Wolfenstein II: The New Colossus | 2017
+Crusader Kings III | 2020, 2022
+Call of Duty: Warzone | 2020
+Dinosaur Game | 2014
+Battlefield 2042 | 2021
+EA SPORTS FC 24 | 2023
+Cossacks: European Wars | 2000
+Amnesia: The Dark Descent | 2010
+Harry Potter and the Order of the Phoenix | 2007, 2008
+Hitman: Absolution | 2012, 2014
+FIFA 12 | 2011
+The Simpsons: Hit & Run | 2003
+Empire: Total War | 2009
+Silent Hill: Origins | 2007
+Tribal Wars | 2003, 2020
+Pro Evolution Soccer 2013 | 2012
+Super Mario World 2: Yoshi's Island | 1995, 1996, 2019
+F.E.A.R. | 2005
+Borderlands 2 | 2012, 2014
+Borderlands | 2009
+Tom Clancy's Splinter Cell | 2002, 2003
+Colossal Cave Adventure | 1976
+Neighbours from Hell | 2003, 2005
+Napoleon: Total War | 2010
+Pro Evolution Soccer 2009 | 2008, 2009
+FIFA 11 | 2010
+Sonic Adventure 2 | 2001, 2012
+American McGee's Alice | 2000, 2011
+Spyro 2: Ripto's Rage! | 1999
+Crazy Taxi | 1999, 2001, 2002
+System Shock | 1994
+Tom Clancy's Splinter Cell: Chaos Theory | 2005
+Neverwinter Nights | 2002, 2003
+Sonic the Hedgehog CD | 1993
+The Elder Scrolls: Arena | 1994
+Metroid Prime | 2002, 2003, 2009
+Battlefield: Bad Company | 2008
+The Legend of Zelda: Phantom Hourglass | 2007
+Tomb Raider: Legend | 2006
+Rayman Legends | 2013, 2014, 2015
+Metroid | 1986, 1987, 1988
+Kingdom Hearts III | 2019
+Plague Inc. | 2012
+FIFA 15 | 2014
+The Forest | 2018
+Middle-earth: Shadow of Mordor | 2014
+Dark Souls III | 2016
+For Honor | 2017
+Hytale | 2026
+Hitman 3 | 2021
+1080° Snowboarding | 1998, 2008
+Black Mesa | 2020
+Half-Life 2: Lost Coast | 2005
+OXO | 1952
+Pro Evolution Soccer 6 | 2006
+Halo Wars | 2009, 2017
+Gothic | 2001
+Battlefield Vietnam | 2004
+Europa Universalis | 2000, 2001
+Devil May Cry 3: Dante's Awakening | 2005
+Star Wars: The Force Unleashed | 2008
+Gears of War 3 | 2011
+Gran Turismo 2 | 1999, 2000
+Harry Potter and the Goblet of Fire | 2005, 2006
+Crisis Core: Final Fantasy VII | 2007
+Animal Crossing: Wild World | 2005, 2006
+Ice Climber | 1985, 1986
+Resistance: Fall of Man | 2006
+New Super Mario Bros. U | 2012, 2013
+SimCity | 2013
+Killzone | 2004, 2005
+Lineage | 1998
+Shadow the Hedgehog | 2005
+Mario Kart: Super Circuit | 2001
+Rayman 2: The Great Escape | 1999
+Demon's Souls | 2009
+Galaxian | 1979, 1984
+Rayman Origins | 2011, 2012
+Pro Evolution Soccer 2010 | 2009, 2010
+Pro Evolution Soccer 2012 | 2011
+Tomb Raider: The Last Revelation | 1999
+ARMA 3 | 2013
+Journey | 2012, 2015
+Hotline Miami | 2012
+Payday 2 | 2013
+S.T.A.L.K.E.R. 2: Heart of Chornobyl | 2024, 2025
+Dying Light | 2015
+Captain Toad: Treasure Tracker | 2014
+Mario Party 10 | 2015
+Mount & Blade II: Bannerlord | 2020, 2022
+Sea of Thieves | 2018
+Mobile Legends: Bang Bang | 2016
+Star Wars Battlefront II | 2017
+Sonic Mania | 2017
+Sonic Forces | 2017
+Life Is Strange: Before the Storm | 2017
+Untitled Goose Game | 2019
+Shadow of the Tomb Raider | 2018
+Super Mario Party | 2018
+Minecraft Earth | 2019
+Tekken 8 | 2024
+Spider-Man: Miles Morales | 2020, 2022
+Nintendo Land | 2012
+Another World | 1991, 1992, 1994
+Assassin's Creed III: Liberation | 2012, 2014
+Harry Potter and the Prisoner of Azkaban | 2004
+Stronghold: Crusader | 2002
+Sonic Generations | 2011
+Catherine | 2011
+Thief II | 2000
+Brothers in Arms: Road to Hill 30 | 2005, 2008
+ARMA 2 | 2009
+Machinarium | 2009
+Destiny | 2014
+Alex Kidd in Miracle World | 1986
+Forza Motorsport 3 | 2009
+Tekken 5 | 2005
+Super Mario All-Stars | 1993, 2010
+Dirge of Cerberus: Final Fantasy VII | 2006
+Wii Play | 2006, 2007
+Medieval: Total War | 2002
+Sid Meier's Alpha Centauri | 1999, 2000
+Tomb Raider: Underworld | 2008, 2009
+Super Princess Peach | 2005
+Chrono Cross | 1999
+The Curse of Monkey Island | 1997
+Spyro: Year of the Dragon | 2000
+Tekken | 1994, 1995
+Lego City Undercover | 2013, 2017
+Prototype 2 | 2012
+Super Paper Mario | 2007, 2016
+New Super Mario Bros. 2 | 2012
+Doodle Jump | 2009
+Tomb Raider: Anniversary | 2007, 2008, 2011
+Tekken 2 | 1995
+Dune II | 1992
+Ms. Pac-Man | 1982, 1993, 1996
+Dr. Mario | 1990, 1991
+Tomb Raider: The Angel of Darkness | 2003
+Mario Party 4 | 2002
+World of Goo | 2008
+Saints Row: The Third | 2011
+Need for Speed: High Stakes | 1999
+Mount & Blade: Warband | 2010
+Bayonetta 2 | 2014, 2018
+Animal Crossing | 2001, 2002, 2004
+World of Warships | 2015
+The Wolf Among Us | 2013
+Mario Party | 1998, 1999
+Kantai Collection | 2013
+Need for Speed: No Limits | 2015
+Watch Dogs: Legion | 2020
+Super Mario Maker 2 | 2019
+Age of Empires IV | 2021
+Omori | 2020, 2022
+Honkai: Star Rail | 2023
+Animal Crossing: New Leaf | 2012, 2013
+Star Wars Jedi Knight: Jedi Academy | 2003
+Star Wars: Battlefront II | 2005
+Dwarf Fortress | 2006, 2022
+Banjo-Kazooie | 1998, 2008
+Heroes of Newerth | 2010
+Big Rigs: Over the Road Racing | 2003, 2025
+Duke Nukem Forever | 2011
+Europa Universalis II | 2001
+Silent Hill: Downpour | 2012
+Medal of Honor | 2010
+Dig Dug | 1982, 1985
+Ultima Online | 1997
+Harry Potter and the Half-Blood Prince | 2009, 2010
+Gran Turismo 3: A-Spec | 2001
+Fable II | 2008
+The Legend of Zelda: Spirit Tracks | 2009
+Resident Evil: The Umbrella Chronicles | 2007
+Titan Quest | 2006
+Victoria: An Empire Under the Sun | 2003
+Cut the Rope | 2011, 2013
+The World Ends with You | 2007, 2008, 2012
+Rayman 3: Hoodlum Havoc | 2003, 2004
+Hearts of Iron II | 2005
+Street Fighter IV | 2008
+Street Fighter | 1987
+Medal of Honor: Airborne | 2007
+Rage | 2011
+Assassin's Creed: Altaïr's Chronicles | 2008
+Crusader Kings | 2004
+Donkey Kong Country 2: Diddy's Kong Quest | 1995
+Paper Mario: The Thousand-Year Door | 2004
+Battlefield 2: Modern Combat | 2005, 2006
+EverQuest | 1999
+Silent Hill: Homecoming | 2008
+Counter-Strike Online | 2008
+Just Cause 2 | 2010
+The Simpsons Game | 2007
+X-Plane | 1993
+Silkroad Online | 2004, 2005
+Syberia II | 2004
+Killzone 3 | 2011
+Shogun: Total War | 2000
+Mario & Luigi: Superstar Saga | 2003, 2014
+Mario & Luigi: Partners in Time | 2005
+Silent Hill: Shattered Memories | 2009, 2010
+2010 FIFA World Cup South Africa | 2007, 2010
+Unreal | 1998
+Injustice: Gods Among Us | 2013
+The Lord of the Rings Online | 2007
+Transport Tycoon | 1994
+Mortal Kombat: Deception | 2004, 2005
+Tekken Tag Tournament 2 | 2011
+World of Warplanes | 2013
+Pro Evolution Soccer 2014 | 2013
+Rayman | 1995
+Final Fantasy VII Remake | 2020, 2021
+Titanfall 2 | 2016
+Destiny 2 | 2017
+Life Is Strange 2 | 2018
+Gran Turismo Sport | 2017
+Outlast 2 | 2017
+Paladins: Champions of the Realm | 2016
+Splatoon 2 | 2017
+Dying Light 2 Stay Human | 2022
+Microsoft Flight Simulator | 2020, 2021
+Crash Bandicoot 4: It's About Time | 2020
+Palworld | 2024, 2026
+Star Wars Jedi: Survivor | 2023, 2024
+Balatro | 2024, 2026
+Zoo Tycoon 2 | 2004
+Sniper Elite V2 | 2012
+Bulletstorm | 2011
+Indiana Jones and the Fate of Atlantis | 1992
+Star Wars Knights of the Old Republic II: The Sith Lords | 2004
+Breakout | 1976
+Assassin's Creed: Bloodlines | 2009
+Mario Party 3 | 2000, 2001, 2023
+Command & Conquer: Tiberian Sun | 1999
+Mario Party 8 | 2007
+Conker's Bad Fur Day | 2001
+Monkey Island 2: LeChuck's Revenge | 1991
+Dead Space 2 | 2011
+Battle City | 1985
+Quake 4 | 2005
+Brothers in Arms: Hell's Highway | 2008
+Burnout Paradise | 2008
+Call of Duty: Finest Hour | 2004
+Guitar Hero III: Legends of Rock | 2007, 2008
+Tropico | 2001
+Total War: Rome II | 2013, 2014
+Fable III | 2010
+Kingdom Hearts: Chain of Memories | 2004
+Day of the Tentacle | 1993
+Final Fantasy XIV | 2010
+Cave Story | 2004, 2010
+Tom Clancy's Splinter Cell: Pandora Tomorrow | 2004
+Wolfenstein: Enemy Territory | 2003
+Dragon Age II | 2011
+Tom Clancy's Splinter Cell: Conviction | 2010
+FIFA: Road to World Cup 98 | 1997, 1998
+Mortal Kombat 3 | 1995
+Mortal Kombat 4 | 1997, 1998
+Thief: The Dark Project | 1998
+Tekken 4 | 2002
+FIFA 97 | 1996
+Icewind Dale | 2000
+Computer Space | 1971
+Scarface: The World Is Yours | 2006, 2007
+Mario & Luigi: Bowser's Inside Story | 2009
+Jade Empire | 2005, 2007, 2008
+Kirby's Adventure | 1993
+Final Fantasy Type-0 | 2011
+FIFA 06 | 2005
+Driver 3 | 2004
+Killzone 2 | 2009
+Payday: The Heist | 2011
+Crash Twinsanity | 2004
+Tomb Raider: Chronicles | 2000
+Dead Rising 2 | 2010
+Tom Clancy's Splinter Cell: Blacklist | 2013
+Xenoblade Chronicles | 2010, 2011, 2012
+Ico | 2001
+Kanon | 1999
+Thief | 2014
+RollerCoaster Tycoon | 1999
+The Stanley Parable | 2013
+The Crew | 2013
+Pro Evolution Soccer 2015 | 2014
+BeamNG.drive | 2013, 2015, 2026
+Heroes of the Storm | 2015
+Deus Ex: Mankind Divided | 2016
+Pro Evolution Soccer 2016 | 2015
+Escape from Tarkov | 2017, 2025
+Five Nights at Freddy's: Sister Location | 2016
+SimCity BuildIt | 2014
+Street Fighter V | 2016
+The Outer Worlds | 2019, 2020
+Far Cry New Dawn | 2019
+A Plague Tale: Innocence | 2019, 2021
+Baldi's Basics in Education and Learning | 2018
+Luigi's Mansion 3 | 2019
+League of Legends: Wild Rift | 2020
+Minecraft Legends | 2023
+Wuthering Waves | 2024, 2025, 2026
+Super Mario Bros. Wonder | 2023, 2026
+Forza Motorsport 4 | 2011
+The Sims Medieval | 2011
+Gothic 3 | 2006
+Spec Ops: The Line | 2012
+Kingdom Hearts: Birth by Sleep | 2010
+Tom Clancy's EndWar | 2008
+Half-Life: Decay | 2001
+Sonic 3D Blast | 1996
+Danganronpa: Trigger Happy Havoc | 2010
+Battlefield 1943 | 2009
+Sid Meier's Colonization | 1994
+Crash Bandicoot: The Wrath of Cortex | 2001, 2002, 2003
+Unreal Tournament 3 | 2007
+Homefront | 2011
+Braid | 2008
+RollerCoaster Tycoon 3 | 2004
+Final Fantasy XIII-2 | 2011, 2014
+Oddworld: Abe's Oddysee | 1997
+Re-Volt | 1999
+Microsoft Train Simulator | 2001
+Prince of Persia 2: The Shadow and the Flame | 1993, 1995
+Medal of Honor: Pacific Assault | 2004
+Driver: San Francisco | 2011, 2012
+LittleBigPlanet 2 | 2011
+The Lord of the Rings: The Battle for Middle-earth II | 2006
+Kane & Lynch: Dead Men | 2007
+The Godfather | 2006, 2007
+Mario & Sonic at the Olympic Games | 2007, 2008
+Assassin's Creed II: Discovery | 2009
+NieR | 2010
+Luigi's Mansion: Dark Moon | 2013
+The Witness | 2016
+Katawa Shoujo | 2012
+Sonic Unleashed | 2008
+Sonic Advance | 2001
+Neopets | 1999
+Freedom Fighters | 2003
+Kingdom Hearts 3D: Dream Drop Distance | 2012
+Kirby's Dream Land | 1992
+SimCity 3000 | 1999
+Pro Evolution Soccer 2008 | 2007, 2008
+Xenogears | 1998
+Donkey Kong Country 3: Dixie Kong's Double Trouble! | 1996
+FIFA Soccer 96 | 1995
+Heroes of Might and Magic IV | 2002
+Flower | 2009
+Alien Swarm | 2010
+World in Conflict | 2007
+Medal of Honor: Frontline | 2002
+Need for Speed: Nitro | 2009
+Dead Space 3 | 2013
+SCP - Containment Breach | 2012
+FIFA Soccer 95 | 1994
+Prison Architect | 2015, 2016
+The Legend of Zelda: A Link Between Worlds | 2013
+Far Cry 3: Blood Dragon | 2013
+Saints Row IV | 2013
+Halo 5: Guardians | 2015
+Metroid Dread | 2021
+Pokkén Tournament | 2015, 2016
+Planet Coaster | 2016, 2020
+Ark: Survival Evolved | 2017
+Dishonored 2 | 2016
+Mass Effect: Andromeda | 2017
+Pro Evolution Soccer 2017 | 2016
+Middle-earth: Shadow of War | 2017
+Wolfenstein: The Old Blood | 2015
+Angry Birds 2 | 2015
+RimWorld | 2018
+Firewatch | 2016, 2018
+Uncharted: The Lost Legacy | 2017
+1-2-Switch | 2017
+Total War: Three Kingdoms | 2019
+Planet Zoo | 2019
+Mafia: Definitive Edition | 2020
+Life Is Strange: True Colors | 2021
+Poppy Playtime | 2021
+Call of Duty: Modern Warfare III | 2023
+Mario Kart World | 2025
+Sonic & Sega All-Stars Racing | 2010, 2011
+InFamous 2 | 2011
+24: The Game | 2006
+Lego Star Wars: The Video Game | 2005
+Star Wars Jedi Knight II: Jedi Outcast | 2002
+Pharaoh | 1999, 2000
+Battlefield Play4Free | 2011
+Command & Conquer: Renegade | 2002
+Beyond Good & Evil | 2003, 2004, 2008
+Empire Earth II | 2005
+System Shock 2 | 1999, 2013, 2014
+Full Throttle | 1995
+Dungeon Siege | 2002
+Street Fighter X Tekken | 2012
+Soldier of Fortune | 2000
+Warhammer 40,000: Dawn of War | 2004
+Medal of Honor: Underground | 2000
+Solitaire | 1989
+Unreal Tournament 2004 | 2004
+SimEarth | 1990, 2009
+Warzone 2100 | 1999, 2025
+The Longest Journey | 1999
+RollerCoaster Tycoon 2 | 2002
+Microsoft Flight Simulator X | 2006
+Medal of Honor: Rising Sun | 2003, 2004
+Metal Gear Solid: Peace Walker | 2010
+007: Quantum of Solace | 2008, 2009
+City Life | 2006, 2008
+The Operative: No One Lives Forever | 2000
+Kingdom Hearts 358/2 Days | 2009
+Tales of Symphonia | 2003, 2004
+Crossfire | 2007
+Medal of Honor: Vanguard | 2007
+Resident Evil: Revelations | 2012
+Ratchet & Clank: Up Your Arsenal | 2004
+Diddy Kong Racing | 1997
+Slender: The Eight Pages | 2012
+Ratchet & Clank Future: Tools of Destruction | 2007
+Resident Evil: The Darkside Chronicles | 2009, 2010
+Tropico 4 | 2011
+Brain Age: Train Your Brain in Minutes a Day! | 2005
+Jak and Daxter: The Precursor Legacy | 2001
+SimCity Societies | 2007
+LocoRoco | 2006
+Darksiders | 2010
+Daikatana | 2000
+Remember Me | 2013
+Animal Crossing: City Folk | 2008
+Mario Party 9 | 2012
+Neverwinter Nights 2 | 2006
+Mario & Sonic at the Olympic Winter Games | 2009
+Mario Party 2 | 1999, 2000
+Duke Nukem | 1991
+Mortal Kombat vs. DC Universe | 2008
+Arcanum: Of Steamworks and Magick Obscura | 2001
+Phoenix Wright: Ace Attorney – Justice for All | 2002
+Shenmue | 1999
+FIFA Football 2004 | 2003
+Tropico 3 | 2009
+Fez | 2012
+Riven | 1997
+Sonic Riders | 2006
+Wrecking Crew | 1984, 1985, 1987
+The Last Guardian | 2016
+Tanki Online | 2009
+Gran Turismo 6 | 2013
+Quantum Break | 2016
+The Order: 1886 | 2015
+Game Dev Tycoon | 2012
+Angry Birds Epic | 2014
+Darkest Dungeon | 2016, 2018
+Black Desert | 2014
+SOMA | 2015
+Tropico 5 | 2014
+Resident Evil: Revelations 2 | 2015
+Hyrule Warriors | 2014
+Xenoblade Chronicles X | 2015
+Paper Mario: Color Splash | 2016
+Injustice 2 | 2017
+Gears of War 4 | 2016
+Forza Horizon 3 | 2016
+Halo Wars 2 | 2017
+Total War: Attila | 2015
+Bendy and the Ink Machine | 2017, 2018, 2025
+Mario + Rabbids Kingdom Battle | 2017
+Forza Motorsport 7 | 2017
+Vampyr | 2018
+Ultimate Custom Night | 2018
+What Remains of Edith Finch | 2017, 2021
+Borderlands 3 | 2019
+Granny | 2017
+PUBG Mobile | 2018
+eFootball | 2021
+Suicide Squad: Kill The Justice League | 2024
+Forza Horizon 5 | 2021, 2025
+Sonic Colors | 2010
+FreeCol | 2009
+Age of Empires Online | 2011
+ZombiU | 2012
+Zoo Tycoon | 2001
+Transformice | 2010
+Forza Motorsport 2 | 2007
+Double Dragon | 1987, 1988, 1990
+Dinosaur King | 2005
+Phoenix Wright: Ace Attorney – Trials and Tribulations | 2004
+Anno 2070 | 2011
+Killing Floor | 2009
+NationStates | 2002
+Lego Batman: The Videogame | 2008
+The Legend of Zelda: Four Swords Adventures | 2004, 2005, 2011
+Legacy of Kain: Soul Reaver | 1999
+MotorStorm | 2006
+Heavenly Sword | 2007
+Utawarerumono | 2002
+Mortal Kombat: Deadly Alliance | 2002, 2003
+Metroid Prime 3: Corruption | 2007, 2008
+Chess Titans | 2006
+Tom Clancy's H.A.W.X | 2009
+Bejeweled | 2001
+Midtown Madness | 1999
+The Lost Vikings | 1993
+Hexen: Beyond Heretic | 1995, 1997
+Empire Earth III | 2007
+Air | 2000
+Aion | 2008
+F1 2010 | 2010
+Pro Evolution Soccer 5 | 2005
+Doom 64 | 1997
+The Lord of the Rings: The Return of the King | 2003, 2004
+2006 FIFA World Cup | 2006
+MediEvil | 1998, 1999
+Saints Row 2 | 2008
+Siren | 2003, 2004
+Mega Man 3 | 1990, 1991, 1992
+Pro Evolution Soccer | 2001
+Ratchet & Clank: Size Matters | 2007
+Little Big Adventure | 1996
+Tony Hawk's Pro Skater 2 | 2000, 2001
+Harvest Moon: Back to Nature | 1999
+Streets of Rage | 1991
+Sonic Riders: Zero Gravity | 2008, 2009
+Resident Evil Outbreak | 2003
+Tom Clancy's Ghost Recon Advanced Warfighter | 2006
+Ace Combat 3 | 1999
+PlayStation Home | 2008
+Devil May Cry 2 | 2003
+Donkey Kong Country Returns | 2010
+Crash Bash | 2000
+Angry Birds Space | 2012
+Wario Land: Super Mario Land 3 | 1994
+Lode Runner | 1983, 1984, 1987
+Back to the Future: The Game | 2010, 2011, 2012
+Brink | 2011
+Mario Party 7 | 2005, 2006
+Mario Party 5 | 2003
+Dino Crisis | 1999
+Command & Conquer 4: Tiberian Twilight | 2010
+Secret of Mana | 1993, 1994, 2008
+Wii Music | 2008
+Medal of Honor: European Assault | 2005
+Mother 3 | 2006, 2015
+Mortal Kombat: Armageddon | 2006, 2007
+Half-Life 2: Deathmatch | 2004
+Streets of Rage 2 | 1992
+Avatar: The Last Airbender | 2006, 2007
+Gears of War: Judgment | 2013
+Ryse: Son of Rome | 2013, 2014
+Killzone: Shadow Fall | 2013, 2014
+Infamous: Second Son | 2014
+Ratchet & Clank: Going Commando | 2003
+Harvest Moon | 1996, 1997, 1998
+Donkey Kong Country: Tropical Freeze | 2014, 2018
+Mario & Sonic at the Sochi 2014 Olympic Winter Games | 2013
+Pou | 2012
+Yakuza 0 | 2015
+Valiant Hearts: The Great War | 2014
+Metal Gear Solid V: Ground Zeroes | 2014
+Tomodachi Life | 2013, 2014
+Ori and the Blind Forest | 2015
+Sniper Elite 4 | 2017, 2020, 2025
+Unravel | 2016
+Tom Clancy's Ghost Recon Wildlands | 2017
+Pro Evolution Soccer 2018 | 2017
+Anthem | 2019
+FNaF World | 2016
+Ori and the Will of the Wisps | 2020
+Ace Combat 7: Skies Unknown | 2019
+Xenoblade Chronicles 2 | 2017
+Baba Is You | 2019
+Getting Over It with Bennett Foddy | 2017, 2018
+Freddy Fazbear's Pizzeria Simulator | 2017
+eFootball PES 2020 | 2019
+Control | 2019, 2020, 2021
+Arknights | 2019, 2020
+Five Nights at Freddy's: Security Breach | 2021
+The Outlast Trials | 2023, 2024, 2026
+Final Fantasy XVI | 2023
+Sonic Frontiers | 2022
+Zenless Zone Zero | 2024
+Marvel Rivals | 2024
+Indiana Jones and the Great Circle | 2024, 2025, 2026
+Cossacks II: Napoleonic Wars | 2005
+Sonic R | 1997
+Midnight Club 3: DUB Edition | 2005
+Call of Duty 2: Big Red One | 2005, 2006
+Torchlight | 2009
+Rayman Raving Rabbids | 2006
+Castle Wolfenstein | 1981
+Postal | 1997
+InFamous | 2009
+Live for Speed | 2003
+Kirby 64: The Crystal Shards | 2000, 2001
+Tremulous | 2005
+Hong Kong 97 | 1995
+Blood | 1997
+The Song of Saya | 2003
+Spartan: Total Warrior | 2005
+Lego Harry Potter: Years 1–4 | 2010
+Cities XL | 2009
+Driver: Parallel Lines | 2006, 2007
+Adventure | 1980
+Prince of Persia: The Forgotten Sands | 2010
+Donkey Kong 3 | 1984, 1986, 1987
+Kinect Adventures! | 2010
+FIFA Football 2005 | 2004
+Pro Evolution Soccer 3 | 2003
+Pro Evolution Soccer 2 | 2002, 2003
+Populous: The Beginning | 1998
+R.U.S.E. | 2010
+The Lord of the Rings: The Battle for Middle-earth | 2004
+Snake | 1976
+Cabal Online | 2008
+Mario & Sonic at the London 2012 Olympic Games | 2011
+Kid Icarus | 1986, 1987, 1988
+Tekken Tag Tournament | 1999, 2000
+Project CARS | 2015
+FIFA Football 2003 | 2002
+Oni | 2001
+Yakuza | 2005
+Revelations: Persona | 1996
+Total Annihilation | 1997
+Operation Flashpoint: Cold War Crisis | 2001
+Vagrant Story | 2000
+Just Cause | 2006
+Q*bert | 1982, 1989
+Castlevania: Aria of Sorrow | 2003
+Croc: Legend of the Gobbos | 1997
+Driver | 1999
+Metroid Prime 2: Echoes | 2004, 2005, 2009
+Lara Croft and the Guardian of Light | 2010
+Anno 1404 | 2009
+Popeye | 1982, 1986, 1987
+Ratchet & Clank Future: A Crack in Time | 2009
+Mario Power Tennis | 2004, 2005, 2009
+F.E.A.R. 2: Project Origin | 2009
+Pro Evolution Soccer 4 | 2004
+StepMania | 2001
+Vampire: The Masquerade – Bloodlines | 2004
+Guitar Hero World Tour | 2008
+Urban Terror | 2000
+Darksiders II | 2012
+Phantasmagoria | 1995
+ARMA: Armed Assault | 2006, 2007
+Yoshi's Story | 1997, 1998
+Battletoads | 1991, 1993
+WWE '12 | 2011, 2012
+Missile Command | 1980
+Tsukihime | 2000
+Rogue | 1980
+Orbiter | 2000
+Sonic Battle | 2003
+Mario Party 6 | 2004, 2005
+Dungeon Keeper | 1997
+Mega Man 4 | 1991, 1992, 1993
+Super Contra | 1988, 1990, 1992
+Harry Potter and the Deathly Hallows – Part 1 | 2010, 2011
+Sonic the Hedgehog Spinball | 1993
+Dragon Quest VIII | 2004
+FIFA 99 | 1998
+Ultimate Mortal Kombat 3 | 1996
+Star Fox | 1993
+Tales of Monkey Island | 2009
+M.U.G.E.N | 1999
+Metroid II: Return of Samus | 1991, 1992
+Sonic and the Black Knight | 2009
+Air Combat | 1995
+Sonic Rivals 2 | 2007
+Pillars of Eternity | 2015, 2017
+Don't Starve | 2013
+Pikmin 3 | 2013
+The Walking Dead: Season Two | 2013
+Toy Story 2: Buzz Lightyear to the Rescue | 1999, 2000
+Harvest Moon 64 | 1999
+Sonic Advance 2 | 2002
+Temple Run 2 | 2013
+Pepsiman | 1999
+Sniper Elite III | 2014
+Sonic Lost World | 2013, 2015
+Yoshi's Woolly World | 2015, 2017
+Banished | 2014
+2014 FIFA World Cup Brazil | 2014
+Detective Pikachu | 2018
+Gwent: The Witcher Card Game | 2018
+Steep | 2016
+Forza Motorsport 6 | 2015
+Overcooked | 2016
+Surviving Mars | 2018
+Mario Kart Tour | 2019
+Honor of Kings | 2015
+Harry Potter: Wizards Unite | 2019
+Sky: Children of the Light | 2019, 2020
+Beat Saber | 2018
+Fire Emblem: Three Houses | 2019
+Blue Archive | 2021, 2023, 2025
+Paper Mario: The Origami King | 2020
+Dead Space | 2023
+Ratchet & Clank: Rift Apart | 2021, 2023
+Deathloop | 2021, 2022
+Naraka: Bladepoint | 2021, 2022
+Donkey Kong Bananza | 2025
+XCOM: Enemy Unknown | 2012
+Yie Ar Kung-Fu | 1985
+Lego Batman 2: DC Super Heroes | 2012
+Star Wars: Empire at War | 2006
+1943: The Battle of Midway | 1987, 1988
+The Neverhood | 1996
+Inazuma Eleven | 2008, 2011
+Arx Fatalis | 2002
+Knights of Honor | 2005
+Earthworm Jim | 1994, 1995
+Star Wars: The Force Unleashed II | 2010
+Enter the Matrix | 2003
+Alpha Protocol | 2010
+Paper Mario: Sticker Star | 2012, 2013
+Bastion | 2011, 2012
+War Rock | 2007
+Iron Man | 2008
+Dead Island: Riptide | 2013
+Cities in Motion | 2011, 2014
+Crash Tag Team Racing | 2005
+Crash of the Titans | 2007
+School Days | 2005
+SimTower | 1994, 1996
+Tom Clancy's Splinter Cell: Double Agent | 2006
+Black & White | 2001
+Magicka | 2011
+Sam & Max Hit the Road | 1993
+Mario Strikers Charged | 2007
+Prince of Persia 3D | 1999, 2000
+Viva Piñata | 2006
+The Saboteur | 2009
+James Cameron's Avatar: The Game | 2009
+Blue Dragon | 2006, 2007
+Midnight Club: Los Angeles | 2008
+The Dig | 1995
+The Settlers II | 1996, 1997, 2025
+Jazz Jackrabbit 2 | 1998, 1999
+F.E.A.R. 3 | 2011
+Metroid: Other M | 2010
+Civilization IV: Colonization | 2008
+Kingdom Hearts Coded | 2008
+Ace Combat 6: Fires of Liberation | 2007
+Dofus | 2004, 2005
+Resident Evil: Operation Raccoon City | 2012
+Soulcalibur II | 2002, 2003
+Burnout 3: Takedown | 2004
+The Oregon Trail | 1971
+Worms Armageddon | 1999, 2000
+Crash Nitro Kart | 2003, 2004
+Mario Party DS | 2007
+King's Bounty | 1991
+Icewind Dale II | 2002
+Resistance 2 | 2008
+Street Fighter Alpha | 1995
+Phantasy Star Online | 2000
+I Am Alive | 2012
+Project I.G.I. | 2000
+Fatal Frame | 2001, 2002, 2003
+Dune 2000 | 1998, 1999
+Valkyria Chronicles | 2008
+Vietcong | 2003
+Master of Orion | 1993
+Uncharted: Golden Abyss | 2011
+Guitar Hero II | 2006
+Mystery House | 1980
+Escape from Monkey Island | 2000
+Brütal Legend | 2009
+Marble Madness | 1984, 1989
+Jak X: Combat Racing | 2005
+Rockstar Games presents Table Tennis | 2006, 2007, 2009
+Soldat | 2002
+Overlord | 2007
+R4: Ridge Racer Type 4 | 1998, 1999
+Sonic the Hedgehog 4: Episode I | 2010
+Joust | 1982, 1987, 1988
+Sonic and the Secret Rings | 2007
+Wario Land II | 1998
+Deadpool | 2013
+Wario Land 4 | 2001
+Mega Man 5 | 1992, 1993
+Mega Man 6 | 1993, 1994
+Phantasy Star | 1987
+The Godfather II | 2009
+Wii Party | 2010
+Kirby's Dream Land 3 | 1997
+Populous | 1989, 1990, 1991
+Call of Duty: World at War – Final Fronts | 2008
+Sonic Rush | 2005
+Sonic Rivals | 2006
+Myst V: End of Ages | 2005
+Soulcalibur III | 2005
+Ratchet: Deadlocked | 2005, 2013
+Mega Man 9 | 2008
+Qix | 1981, 1990, 1991
+The Warriors | 2005
+Snatcher | 1988, 1992
+Soulcalibur IV | 2008
+Mortal Kombat Trilogy | 1996, 1997
+Mortal Kombat Mythologies: Sub-Zero | 1997, 1998
+Mortal Kombat: Shaolin Monks | 2005
+Daytona USA | 1995
+Paperboy | 1985, 1990, 1991
+The Movies | 2005
+Eternal Sonata | 2007
+Purble Place | 2007
+Avatar: The Last Airbender – The Burning Earth | 2007
+Metroid Fusion | 2002, 2003, 2006
+Tony Hawk's Pro Skater | 1999, 2000
+
+@topic gaming
+@sub Video game genres
+@fwd What genre is the video game {0}? => {1}.
+@rev
+Grand Theft Auto: San Andreas | action-adventure game, third-person shooter
+Roblox | massively multiplayer online role-playing game, massively multiplayer online game, sandbox game
+Grand Theft Auto IV | action-adventure game, video game with LGBT character
+Super Mario Bros. | 2D platform game
+Grand Theft Auto: Vice City | action-adventure game
+Grand Theft Auto III | action-adventure game
+Pac-Man | maze video game
+Half-Life | first-person shooter, science fiction video game
+Team Fortress 2 | first-person shooter
+League of Legends | multiplayer online battle arena
+Clash of Clans | strategy video game, massively multiplayer online game, tactical video game
+Red Dead Redemption 2 | action-adventure game
+Pong | sports video game
+The Sims | life simulation game, video game with LGBT character
+Portal | puzzle video game, first-person shooter, science fiction video game
+Call of Duty 4: Modern Warfare | first-person shooter
+Dota 2 | real-time strategy, action game, multiplayer online battle arena
+Assassin's Creed | action-adventure game, historical video game, video game with LGBT character
+Cyberpunk 2077 | action role-playing game, science fiction video game, cyberpunk video game
+The Sims 3 | life simulation game, social simulation game, video game with LGBT character
+Grand Theft Auto | action-adventure game
+Age of Empires II: The Age of Kings | real-time strategy, historical video game
+BioShock | first-person shooter, science fiction video game, video game with LGBT character
+The Witcher 3: Wild Hunt | action role-playing game, fantasy video game
+Travian | real-time strategy, strategy video game, massively multiplayer online real-time strategy game
+The Sims 2 | life simulation game, social simulation game, video game with LGBT character
+Call of Duty: Modern Warfare 2 | first-person shooter
+Space Invaders | shoot 'em up
+Call of Duty: World at War | first-person shooter
+Grand Theft Auto 2 | action-adventure game, cyberpunk video game
+Far Cry 3 | first-person shooter, action-adventure game
+The Sims 4 | life simulation game, video game with LGBT character
+The Legend of Zelda: Breath of the Wild | action-adventure game, role-playing video game, post-apocalyptic video game
+Super Mario 64 | collect-a-thon platformer, 3D platform game
+Warcraft III: Reign of Chaos | real-time strategy, fantasy video game
+Valorant | first-person shooter, tactical shooter, hero shooter
+Resident Evil 4 | survival horror, action-adventure game, third-person shooter
+Terraria | action-adventure game, role-playing video game, sandbox game
+Max Payne | third-person shooter, neo-noir video game
+Red Dead Redemption | action-adventure game
+Final Fantasy VII | role-playing video game, cyberpunk video game
+Age of Empires | real-time strategy, historical video game
+Call of Duty: Modern Warfare 3 | first-person shooter
+Subway Surfers | endless runner game
+Candy Crush Saga | puzzle video game
+Tamagotchi | virtual pet video game
+Mafia II | action-adventure game, third-person shooter
+Grand Theft Auto: Vice City Stories | action-adventure game, video game with LGBT character
+Super Mario Bros. 3 | 2D platform game
+Far Cry | first-person shooter, science fiction video game
+World of Tanks | action game, massively multiplayer online game, tank simulation game
+Stardew Valley | farm life sim
+RuneScape | massively multiplayer online role-playing game, fantasy video game
+Call of Duty 2 | first-person shooter
+Wii Sports | sports video game
+The Elder Scrolls IV: Oblivion | role-playing video game, action role-playing game
+God of War | action-adventure game
+Assassin's Creed IV: Black Flag | action-adventure game, stealth game
+Far Cry 4 | first-person shooter, action-adventure game
+Far Cry 5 | first-person shooter, action-adventure game
+Quake | first-person shooter, science fiction video game
+Need for Speed: Carbon | racing video game
+Final Fantasy X | role-playing video game
+Age of Mythology | real-time strategy
+Call of Duty 3 | first-person shooter
+Call of Duty: Black Ops II | first-person shooter, science fiction video game
+The Legend of Zelda: Ocarina of Time | action-adventure game
+Diablo | role-playing video game, action role-playing game, dark fantasy video game
+Final Fantasy VIII | role-playing video game, video game with LGBT character
+Age of Empires III | real-time strategy
+Silent Hill 2 | psychological horror fiction
+The Witcher | action role-playing game, fantasy video game
+Battlefield 3 | first-person shooter
+Mario Kart Wii | kart racing game
+Call of Duty: Advanced Warfare | first-person shooter, third-person shooter
+The Battle for Wesnoth | turn-based strategy video game
+Crysis | first-person shooter, science fiction video game
+Resident Evil 2 | survival horror, zombie video game
+Spacewar! | shoot 'em up, space flight simulation game, science fiction video game
+Myst | adventure video game, puzzle video game, graphic adventure game
+Mario Kart 8 | kart racing game
+Super Mario Odyssey | collect-a-thon platformer, 3D platform game
+Ghost of Tsushima | action-adventure game, stealth game
+Far Cry 2 | first-person shooter
+Need for Speed: Underground | racing video game
+Assassin's Creed: Revelations | action-adventure game, historical video game
+Resident Evil 3: Nemesis | survival horror
+Grand Theft Auto Advance | action-adventure game
+Super Mario Bros. 2 | video game with LGBT character, 2D platform game
+Final Fantasy | role-playing video game
+Hearthstone | turn-based strategy video game, collectible card video game
+Cuphead | platform game, run and gun
+Outlast | survival horror
+Five Nights at Freddy's | survival horror, point-and-click adventure
+Grand Theft Auto: Chinatown Wars | action-adventure game
+Minesweeper | puzzle video game, tilesweeper
+Final Fantasy XII | role-playing video game
+Battlefield 4 | first-person shooter
+Civilization VI | 4X, turn-based strategy video game
+Super Mario Galaxy | 3D platform game
+Halo 3 | first-person shooter, science fiction video game
+Assassin's Creed III | action-adventure game, stealth game, historical video game
+Silent Hill | survival horror, psychological horror fiction
+Need for Speed: Underground 2 | racing video game
+Limbo | platform game, side-scrolling video game, puzzle-platformer
+Mario Kart 64 | kart racing game
+Geometry Dash | platform game, rhythm game, arcade
+Tom Clancy's Rainbow Six Siege | first-person shooter, tactical shooter
+Flappy Bird | action game
+Battlefield 1 | first-person shooter, computer wargame
+Warcraft: Orcs & Humans | real-time strategy, fantasy video game
+Medieval II: Total War | turn-based strategy video game, real-time tactics
+Batman: Arkham Asylum | Metroidvania
+Star Wars: Knights of the Old Republic | role-playing video game, space opera video game
+The Legend of Zelda: Majora's Mask | action-adventure game
+The Legend of Zelda: A Link to the Past | action-adventure game, action role-playing game
+Garry's Mod | first-person shooter, physics game, sandbox game
+Mario Kart DS | kart racing game, crossover fiction
+Mount & Blade | action role-playing game
+God of War II | action-adventure game, hack and slash
+Watch Dogs | action-adventure game, science fiction video game, cyberpunk video game
+Tekken 3 | 3D fighting game
+Assassin's Creed Unity | action-adventure game, historical video game
+Hay Day | strategy video game
+GeoGuessr | casual game
+Papers, Please | adventure video game, simulation video game
+Rocket League | association football video game
+FIFA 18 | association football video game
+Far Cry 6 | first-person shooter, action-adventure game
+Hattrick | massively multiplayer online game, association football video game
+Wolfenstein 3D | first-person shooter
+Half-Life 2: Episode One | first-person shooter, science fiction video game, post-apocalyptic video game
+The Legend of Zelda: Twilight Princess | action-adventure game
+Max Payne 3 | third-person shooter, neo-noir video game
+Super Mario Bros.: The Lost Levels | 2D platform game
+Harry Potter and the Philosopher's Stone | action-adventure game
+Need for Speed: ProStreet | racing video game
+God of War III | action-adventure game, hack and slash
+Final Fantasy XIII | role-playing video game, science fiction video game
+Final Fantasy VI | role-playing video game, turn-based Japanese role-playing game, post-apocalyptic video game
+Final Fantasy IV | role-playing video game, turn-based Japanese role-playing game
+The Walking Dead: Season One | graphic adventure game, episodic video game, zombie apocalyptic video game
+Dead by Daylight | survival horror
+Call of Duty: WWII | first-person shooter
+Super Smash Bros. Ultimate | crossover fiction, platform fighter
+Deltarune | role-playing video game, video game with LGBT character
+Zelda II: The Adventure of Link | role-playing video game, action role-playing game
+Need for Speed: The Run | racing video game
+Metal Gear Solid 3: Snake Eater | action-adventure game
+Gears of War | third-person shooter, post-apocalyptic video game
+Crash Bandicoot | 3D platform game
+Super Mario Land | 2D platform game
+Heavy Rain | action-adventure game, interactive film
+Alice: Madness Returns | action-adventure game, psychological horror fiction
+Gran Turismo 4 | racing video game
+The Witcher 2: Assassins of Kings | action role-playing game, fantasy video game
+Final Fantasy II | role-playing video game
+Mario Bros. | platform game
+Super Mario Kart | kart racing game
+Super Mario 3D World | platform game
+Death Stranding | action game
+Doki Doki Literature Club! | visual novel, psychological horror video game
+Mortal Kombat 11 | fighting game
+Fall Guys | platform game, battle royale game
+Assassin's Creed Valhalla | action-adventure game, stealth game, action role-playing game
+Kingdom Hearts | role-playing video game, action role-playing game, crossover fiction
+Empire Earth | real-time strategy, strategy video game
+Clannad | visual novel, harem, romance adventure game
+Command & Conquer: Red Alert 2 | real-time strategy
+Metal Gear Solid V: The Phantom Pain | third-person shooter
+Baldur's Gate | role-playing video game
+Mario Kart 7 | kart racing game
+Club Penguin | massively multiplayer online game
+Half-Life: Blue Shift | first-person shooter, science fiction video game
+Need for Speed: Undercover | racing video game
+FIFA 08 | association football video game
+Super Smash Bros. Brawl | crossover fiction, platform fighter
+Metro: Last Light | first-person shooter, survival horror, post-apocalyptic video game
+Max Payne 2: The Fall of Max Payne | third-person shooter, neo-noir video game
+BioShock Infinite | first-person shooter
+Mortal Kombat X | fighting game, video game with LGBT character
+Mafia III | action-adventure game, third-person shooter
+Celeste | platform game
+45 | action game, battle royale game
+Minecraft Dungeons | adventure video game, dungeon crawl, action role-playing game
+Star Wars Jedi: Fallen Order | action-adventure game, Metroidvania, space opera video game
+Animal Crossing: New Horizons | life simulation game
+OGame | massively multiplayer online game, turn-based strategy video game
+0 A.D. | real-time strategy, historical video game
+New Super Mario Bros. Wii | platform game, side-scrolling video game
+Halo: Reach | first-person shooter
+Need for Speed: Shift | racing video game
+Super Mario Sunshine | collect-a-thon platformer, 3D platform game
+Asteroids | shooter game, science fiction video game
+Half-Life: Opposing Force | first-person shooter, science fiction video game
+FarmVille | role-playing video game, simulation video game
+FIFA 09 | association football video game
+osu! | music video game, rhythm game
+Dishonored | action-adventure game, stealth game
+Sonic Adventure | platform game
+Tomb Raider II | action-adventure game
+Rise of Nations | real-time strategy, grand strategy wargame
+Final Fantasy XV | action role-playing game
+Prototype | action-adventure game, biopunk, science fiction video game
+Ragnarok Online | massively multiplayer online role-playing game
+Steins;Gate | visual novel, science fiction video game, time travel video game
+Civilization II | 4X, turn-based strategy video game
+Tennis for Two | sports video game
+The Legend of Zelda: Skyward Sword | action-adventure game
+Company of Heroes | action game, strategy video game
+Half-Life 2: Episode Two | first-person shooter, science fiction video game, post-apocalyptic video game
+God of War: Chains of Olympus | action game, hack and slash
+Sokoban | puzzle video game, sokoban video game
+Boom Beach | strategy video game, massively multiplayer online game
+Five Nights at Freddy's 4 | survival horror, point-and-click adventure
+FIFA 16 | association football video game
+Super Mario Maker | platform game, side-scrolling video game
+Battlefield V | first-person shooter, battle royale game
+Far Cry Primal | action-adventure game, historical video game
+Call of Duty: Infinite Warfare | first-person shooter, science fiction video game
+Call of Duty: Black Ops III | first-person shooter, science fiction video game, cyberpunk video game
+Sekiro: Shadows Die Twice | action-adventure game, soulslike, dark fantasy video game
+The Legend of Zelda: Tears of the Kingdom | action-adventure game, post-apocalyptic video game
+Half-Life: Alyx | first-person shooter, post-apocalyptic video game
+Beyond: Two Souls | action-adventure game, interactive film, science fiction video game
+FIFA 13 | association football video game
+Warcraft II: Tides of Darkness | real-time strategy, fantasy video game
+Prince of Persia: Warrior Within | action-adventure game
+Final Fantasy III | role-playing video game
+SimCity 4 | city-building game
+Duke Nukem 3D | first-person shooter, science fiction video game, Christmas video game
+New Super Mario Bros. | platform game
+BioShock 2 | first-person shooter
+Command & Conquer: Red Alert | real-time strategy
+The Need for Speed | racing video game
+Wii Fit | fitness video game
+Shadow of the Colossus | action-adventure game
+Contra | shoot 'em up
+Super Mario Galaxy 2 | 3D platform game
+Spyro the Dragon | platform game
+Grim Fandango | graphic adventure game, neo-noir video game
+God of War: Ascension | hack and slash
+Galaga | shoot 'em up
+Super Mario 3D Land | platform game
+Super Smash Bros. Melee | crossover fiction, platform fighter
+Mario Kart: Double Dash | vehicular combat game, kart racing game
+Five Nights at Freddy's 2 | survival horror, point-and-click adventure
+Batman: Arkham Knight | action-adventure game, stealth game, halloween video game
+Assassin's Creed Rogue | action-adventure game, stealth game, historical video game
+Splatoon | third-person shooter, post-apocalyptic video game
+FIFA 17 | association football video game
+Watch Dogs 2 | action-adventure game, stealth game, cyberpunk video game
+Hitman: Blood Money | action-adventure game, stealth game, Christmas video game
+Quake II | first-person shooter, science fiction video game
+Star Wars: The Old Republic | massively multiplayer online role-playing game, video game with LGBT character, space opera video game
+Final Fantasy X-2 | role-playing video game
+Deus Ex: Human Revolution | action role-playing game, immersive sim, cyberpunk video game
+Prince of Persia: The Two Thrones | action-adventure game
+Final Fantasy XI | massively multiplayer online role-playing game, role-playing video game
+Quake III Arena | first-person shooter, arena shooter
+Ikariam | strategy video game, massively multiplayer online game
+Ōkami | action-adventure game
+Crash Team Racing | vehicular combat game, kart racing game, mascot racer
+Need for Speed: Hot Pursuit 2 | racing video game
+Command & Conquer | real-time strategy
+Super Smash Bros. | crossover fiction, platform fighter
+Pro Evolution Soccer 2011 | association football video game
+Need for Speed: Porsche Unleashed | racing video game
+Metal Gear Rising: Revengeance | action game, cyberpunk video game, character-action video game
+Unreal Tournament | first-person shooter, cyberpunk video game
+Silent Hill 4: The Room | survival horror, psychological horror fiction
+Luigi's Mansion | action-adventure game
+FIFA 14 | association football video game, simulation video game
+Battlefield Hardline | first-person shooter
+American Truck Simulator | truck simulation video game
+Kingdom Come: Deliverance | role-playing video game, action role-playing game, historical video game
+Five Nights at Freddy's 3 | survival horror, graphic adventure game
+Minecraft: Story Mode | adventure video game, episodic video game
+Tekken 7 | 3D fighting game
+Need for Speed Payback | racing video game
+FIFA 19 | association football video game
+Fallout 76 | action role-playing game, post-apocalyptic video game
+Call of Duty: Modern Warfare | first-person shooter
+Tux Racer | racing video game, winter sports video game
+Paper Mario | role-playing video game, platform game
+Arkanoid | Breakout clone
+Guitar Hero | music video game, rhythm game
+Habbo | massively multiplayer online social game
+Europa Universalis III | real-time strategy, grand strategy wargame, historical video game
+Devil May Cry 4 | action-adventure game, dark fantasy video game, character-action video game
+Medal of Honor: Allied Assault | first-person shooter
+FIFA 07 | association football video game
+Harry Potter and the Chamber of Secrets | action-adventure game
+Gran Turismo 5 | sim racing
+Street Fighter II | 2D fighting game
+Need for Speed II | racing video game
+Donkey Kong 64 | adventure video game, platform game, collect-a-thon platformer
+Baldur's Gate II: Shadows of Amn | role-playing video game
+Silent Hill 3 | psychological horror fiction
+Need for Speed: Hot Pursuit | racing video game
+Crash Bandicoot: Warped | science fiction video game, 3D platform game
+Devil May Cry | action-adventure game, dark fantasy video game, character-action video game
+Team Fortress Classic | first-person shooter
+SimCity 2000 | city-building game
+Lineage II | massively multiplayer online role-playing game
+Super Smash Bros. for Nintendo 3DS and Wii U | crossover fiction, platform fighter
+Manhunt | psychological horror fiction
+The Elder Scrolls Online | massively multiplayer online role-playing game, fantasy video game
+Akinator | trivia video game
+Frogger | action game
+Final Fantasy V | role-playing video game
+MapleStory | massively multiplayer online role-playing game, fantasy video game
+FIFA 10 | association football video game
+Fruit Ninja | arcade
+Hitman 2: Silent Assassin | action-adventure game
+Happy Wheels | platform game
+Metal Gear | action-adventure game, stealth game
+Warframe | third-person shooter, science fiction video game
+Wolfenstein: The New Order | first-person shooter, action-adventure game, alternate history video game
+Need for Speed Rivals | racing video game
+Rust | action-adventure game, shooter game, survival game
+Hello Neighbor | survival horror
+Call of Duty: Black Ops 4 | first-person shooter, science fiction video game, battle royale game
+Need for Speed Heat | racing video game
+Friday Night Funkin' | rhythm game
+Victoria 3 | grand strategy wargame
+The Secret of Monkey Island | adventure video game
+eRepublik | massively multiplayer online game
+Bad Piggies | puzzle video game
+Bubble Bobble | platform game
+Command & Conquer 3: Tiberium Wars | real-time strategy, science fiction video game
+Command & Conquer: Red Alert 3 | real-time strategy
+Total War: Shogun 2 | real-time strategy, turn-based strategy video game, real-time tactics
+Gears of War 2 | third-person shooter, post-apocalyptic video game
+Crysis 2 | first-person shooter, science fiction video game, post-apocalyptic video game
+Tomb Raider III | action-adventure game
+Wii Sports Resort | sports video game
+Battlefield 1942 | first-person shooter
+Dead Rising | survival horror, zombie video game
+Battlefield 2142 | first-person shooter, science fiction video game, post-apocalyptic video game
+The Legend of Zelda: The Minish Cap | role-playing video game
+Guild Wars 2 | massively multiplayer online role-playing game, LGBT-themed video game, video game with LGBT character
+Planescape: Torment | role-playing video game
+Sonic the Hedgehog 3 | 2D platform game
+Super Metroid | action-adventure game, shooter game, Metroidvania
+Tekken 6 | 3D fighting game
+Donkey Kong Country | 2D platform game
+Crash Bandicoot 2: Cortex Strikes Back | 3D platform game
+God of War: Ghost of Sparta | hack and slash
+Donkey Kong Jr. | platform game
+Phoenix Wright: Ace Attorney | adventure video game, visual novel
+Persona 3 | role-playing video game, video game with LGBT character
+Syberia | adventure video game
+Shift 2 Unleashed | racing video game
+Super Mario Land 2: 6 Golden Coins | 2D platform game
+E.T. the Extra-Terrestrial | action-adventure game
+Smite | action game, multiplayer online battle arena, shooter game
+Resident Evil – Code: Veronica | survival horror
+Super Mario RPG | action role-playing game, turn-based Japanese role-playing game
+The Evil Within | survival horror, third-person shooter
+Dark Souls II | action role-playing game, soulslike, dark fantasy video game
+Yandere Simulator | action game, stealth game
+Rise of the Tomb Raider | action-adventure game
+slither.io | action game, massively multiplayer online game, .io game
+Wolfenstein II: The New Colossus | first-person shooter, action-adventure game, alternate history video game
+Crusader Kings III | real-time strategy, role-playing video game, grand strategy wargame
+Call of Duty: Warzone | first-person shooter, battle royale game
+Dinosaur Game | action game, side-scrolling video game, endless runner game
+Battlefield 2042 | first-person shooter
+EA SPORTS FC 24 | sports video game, association football video game, simulation video game
+Harry Potter and the Order of the Phoenix | action-adventure game
+Tribal Wars | real-time strategy
+Hitman: Absolution | action-adventure game
+FIFA 12 | association football video game
+Amnesia: The Dark Descent | psychological horror fiction
+Cossacks: European Wars | real-time strategy
+The Legend of Zelda: Phantom Hourglass | action-adventure game, post-apocalyptic video game
+Tomb Raider: Legend | action-adventure game, platform game
+Battlefield: Bad Company | first-person shooter, tactical shooter
+Sonic Adventure 2 | platform game
+Crazy Taxi | racing video game
+Tom Clancy's Splinter Cell | action-adventure game, stealth game
+Colossal Cave Adventure | interactive fiction, text-based video game
+System Shock | action-adventure game, cyberpunk video game
+F.E.A.R. | first-person shooter, psychological horror fiction
+FIFA 11 | association football video game
+American McGee's Alice | third-person shooter, psychological horror fiction
+The Simpsons: Hit & Run | action-adventure game, mission-based driving
+Empire: Total War | real-time strategy, turn-based strategy video game, real-time tactics
+Silent Hill: Origins | psychological horror fiction
+The Elder Scrolls: Arena | action role-playing game
+Metroid Prime | first-person shooter
+Tom Clancy's Splinter Cell: Chaos Theory | action-adventure game, stealth game
+Neighbours from Hell | strategy video game
+Napoleon: Total War | real-time strategy, turn-based strategy video game, real-time tactics
+Neverwinter Nights | role-playing video game, fantasy video game
+Sonic the Hedgehog CD | platform game
+Rayman Legends | adventure video game, 2D platform game
+Pro Evolution Soccer 2013 | association football video game
+Spyro 2: Ripto's Rage! | platform game
+Pro Evolution Soccer 2009 | association football video game
+Super Mario World 2: Yoshi's Island | platform game
+Metroid | Metroidvania
+Kingdom Hearts III | action role-playing game, crossover fiction
+Plague Inc. | real-time strategy, strategy video game, simulation video game
+Dark Souls III | action role-playing game, soulslike, dark fantasy video game
+The Forest | survival horror
+For Honor | action game, hack and slash
+FIFA 15 | association football video game
+Middle-earth: Shadow of Mordor | action role-playing game
+Hitman 3 | action-adventure game, stealth game
+Black Mesa | first-person shooter, science fiction video game
+Half-Life 2: Lost Coast | first-person shooter, post-apocalyptic video game
+1080° Snowboarding | snowboarding video game
+Excitebike | racing video game
+Sonic & Knuckles | platform game
+Pro Evolution Soccer 6 | association football video game
+Halo Wars | real-time strategy
+Journey | action-adventure game, art game, walking simulator
+OXO | puzzle video game
+Tomb Raider: The Last Revelation | action-adventure game
+Gothic | role-playing video game, action role-playing game
+Killzone | first-person shooter, action game
+Ice Climber | platform game
+Sonic Heroes | platform game
+Battlefield Vietnam | first-person shooter
+Shadow the Hedgehog | third-person shooter, post-apocalyptic video game
+Crisis Core: Final Fantasy VII | role-playing video game, action role-playing game
+Demon's Souls | action role-playing game, dark fantasy video game
+Devil May Cry 3: Dante's Awakening | action-adventure game, dark fantasy video game, character-action video game
+Star Wars: The Force Unleashed | action-adventure game, hack and slash
+Harry Potter and the Goblet of Fire | action-adventure game
+Galaxian | shoot 'em up
+Lineage | massively multiplayer online role-playing game
+Animal Crossing: Wild World | social simulation game
+Pro Evolution Soccer 2012 | association football video game
+Rayman 2: The Great Escape | 3D platform game
+Rayman Origins | 2D platform game
+Pro Evolution Soccer 2010 | association football video game
+New Super Mario Bros. U | platform game
+Gran Turismo 2 | racing video game
+Gears of War 3 | third-person shooter, post-apocalyptic video game
+Mario Kart: Super Circuit | kart racing game
+Hotline Miami | action game
+Payday 2 | first-person shooter, stealth game
+Sea of Thieves | first-person shooter, action-adventure game
+Mount & Blade II: Bannerlord | strategy video game, action role-playing game
+Captain Toad: Treasure Tracker | puzzle video game, action game
+Mario Party 10 | party video game
+Subnautica | adventure video game, action-adventure game, survival game
+Sonic Mania | platform game
+Sonic Forces | action-adventure game, platform game
+Mobile Legends: Bang Bang | multiplayer online battle arena
+Super Mario Party | party video game
+Minecraft Earth | location-based game, sandbox game, augmented reality video game
+Untitled Goose Game | puzzle video game, stealth game
+Spider-Man: Miles Morales | action-adventure game, Christmas video game
+Tekken 8 | 3D fighting game
+Destiny | first-person shooter, action role-playing game, science fiction video game
+Another World | action-adventure game, science fiction video game, cinematic platformer
+Assassin's Creed III: Liberation | action-adventure game, stealth game, historical video game
+Nintendo Land | party video game
+World of Goo | puzzle video game, physics game
+Harry Potter and the Prisoner of Azkaban | action-adventure game
+Stronghold: Crusader | real-time strategy, simulation video game
+The Curse of Monkey Island | adventure video game, graphic adventure game, point-and-click adventure
+Chrono Cross | role-playing video game, video game with LGBT character
+Dirge of Cerberus: Final Fantasy VII | third-person shooter, role-playing video game
+Thief II | first-person shooter, stealth game
+Star Fox 64 | shoot 'em up
+Sid Meier's Alpha Centauri | 4X, turn-based strategy video game, hard science fiction video game
+Tekken | 3D fighting game
+Brothers in Arms: Road to Hill 30 | first-person shooter, tactical shooter
+Doodle Jump | platform game
+Saints Row: The Third | action-adventure game, LGBT-themed video game, video game with LGBT character
+Forza Motorsport 3 | sim racing
+Dr. Mario | puzzle video game, tile-matching video game, falling block puzzle game
+Mario Party 4 | party video game
+Wii Play | party video game
+Super Paper Mario | role-playing video game, platform game
+New Super Mario Bros. 2 | platform game
+Persona 4 | role-playing video game, LGBT-themed video game, video game with LGBT character
+Need for Speed: High Stakes | racing video game
+Tomb Raider: Underworld | action-adventure game
+Alex Kidd in Miracle World | platform game
+Tomb Raider: Anniversary | action-adventure game
+Tekken 2 | 3D fighting game
+Medieval: Total War | real-time strategy, turn-based strategy video game, real-time tactics
+Spyro: Year of the Dragon | platform game
+Dune II | real-time strategy, science fiction video game
+Super Princess Peach | platform game
+Tomb Raider: The Angel of Darkness | action-adventure game
+Sonic Generations | platform game
+Tekken 5 | 3D fighting game
+Resident Evil Zero | survival horror
+Super Mario All-Stars | platform game
+Lego City Undercover | action-adventure game
+Ms. Pac-Man | maze video game
+Mount & Blade: Warband | action role-playing game
+World of Warships | massively multiplayer online game
+Animal Crossing | life simulation game
+The Wolf Among Us | graphic adventure game
+Mario Party | party video game
+Mega Man | action game, platform game
+Need for Speed: No Limits | racing video game
+Age of Empires IV | real-time strategy
+Super Mario Maker 2 | platform game
+Watch Dogs: Legion | action-adventure game, cyberpunk video game
+Omori | psychological horror fiction, role-playing video game
+Heroes of Newerth | multiplayer online battle arena
+Dig Dug | action game
+Banjo-Kazooie | collect-a-thon platformer, Christmas video game, 3D platform game
+VVVVVV | puzzle-platformer
+Animal Crossing: New Leaf | life simulation game, Christmas video game
+Star Wars: Battlefront II | first-person shooter, third-person shooter
+Star Wars Jedi Knight: Jedi Academy | first-person shooter
+Big Rigs: Over the Road Racing | racing video game
+Silent Hill: Downpour | psychological horror fiction
+Transport Tycoon | business simulation game
+Tekken Tag Tournament 2 | science fiction video game, 3D fighting game
+Titan Quest | hack and slash, action role-playing game
+EverQuest | massively multiplayer online role-playing game
+The Simpsons Game | action-adventure game, platform game
+Donkey Kong Country 2: Diddy's Kong Quest | 2D platform game
+Paper Mario: The Thousand-Year Door | role-playing video game, video game with LGBT character
+Battlefield 2: Modern Combat | first-person shooter
+Just Cause 2 | third-person shooter
+Silent Hill: Shattered Memories | psychological horror fiction
+To the Moon | adventure video game, role-playing video game
+MySims | city-building game, life simulation game
+Mario & Luigi: Superstar Saga | role-playing video game
+Mario & Luigi: Partners in Time | role-playing video game, science fiction video game
+Counter-Strike Online | first-person shooter
+Medal of Honor | first-person shooter
+Harry Potter and the Half-Blood Prince | action-adventure game, third-person shooter
+Silkroad Online | massively multiplayer online role-playing game
+The Legend of Zelda: Spirit Tracks | action-adventure game
+Killzone 3 | first-person shooter, action game
+Shogun: Total War | real-time strategy, turn-based strategy video game, real-time tactics
+Cut the Rope | puzzle video game
+Psychonauts | adventure video game, platform game
+Mortal Kombat: Deception | fighting game
+Street Fighter IV | 2D fighting game
+2010 FIFA World Cup South Africa | association football video game
+Unreal | first-person shooter, science fiction video game
+Medal of Honor: Airborne | first-person shooter
+Silent Hill: Homecoming | psychological horror fiction
+The World Ends with You | role-playing video game
+Rayman 3: Hoodlum Havoc | 3D platform game
+Assassin's Creed: Altaïr's Chronicles | action-adventure game, historical video game
+Injustice: Gods Among Us | fighting game, crossover fiction
+The Lord of the Rings Online | massively multiplayer online role-playing game, role-playing video game
+Duke Nukem Forever | first-person shooter, science fiction video game
+Street Fighter | fighting game
+X-Plane | simulation video game, flight simulation video game
+Gran Turismo 3: A-Spec | racing video game
+Fable II | action role-playing game, fantasy video game, video game with LGBT character
+Saints Row | action-adventure game
+Ultima Online | massively multiplayer online role-playing game
+Resident Evil: The Umbrella Chronicles | shoot 'em up, rail shooter
+Syberia II | adventure video game
+World of Warplanes | massively multiplayer online role-playing game, massively multiplayer online game, flight simulation video game
+Pro Evolution Soccer 2014 | association football video game
+Rayman | 2D platform game
+Paladins: Champions of the Realm | hero shooter
+Titanfall 2 | first-person shooter, science fiction video game
+Splatoon 2 | action game, third-person shooter, post-apocalyptic video game
+Gran Turismo Sport | sim racing
+Outlast 2 | survival horror
+Dying Light 2 Stay Human | survival horror, action role-playing game, post-apocalyptic video game
+Crash Bandicoot 4: It's About Time | platform game
+Microsoft Flight Simulator | flight simulation video game
+Palworld | action-adventure game, survival game, monster-taming game
+Star Wars Jedi: Survivor | action-adventure game, space opera video game
+Balatro | roguelike deck-building game
+Zoo Tycoon 2 | business simulation game
+Breakout | action game, Breakout clone
+Indiana Jones and the Fate of Atlantis | point-and-click adventure
+Star Wars Knights of the Old Republic II: The Sith Lords | role-playing video game, space opera video game
+Assassin's Creed: Bloodlines | action-adventure game, historical video game
+Mario Party 3 | party video game
+Tomb Raider: Chronicles | action-adventure game
+Command & Conquer: Tiberian Sun | real-time strategy, science fiction video game, post-apocalyptic video game
+Kanon | visual novel, harem, eroge
+Sniper Elite V2 | tactical shooter
+Bulletstorm | first-person shooter, science fiction video game
+Quake 4 | first-person shooter, biopunk, science fiction video game
+Mario Party 8 | party video game
+Icewind Dale | role-playing video game
+Tekken 4 | 3D fighting game
+Scarface: The World Is Yours | third-person shooter
+Computer Space | combat flight simulator game, shoot 'em up
+Jade Empire | action role-playing game, LGBT-themed video game, video game with LGBT character
+Battle City | shoot 'em up, tank simulation game
+FIFA 06 | association football video game
+Driver 3 | shooter game, driving video game
+Kirby's Adventure | platform game
+FIFA 97 | association football video game
+Conker's Bad Fur Day | platform game
+Monkey Island 2: LeChuck's Revenge | adventure video game
+Final Fantasy Type-0 | action role-playing game
+Dead Space 2 | third-person shooter, psychological horror fiction, science fiction video game
+Kingdom Hearts: Chain of Memories | action role-playing game, crossover fiction, card battle video game
+Day of the Tentacle | graphic adventure game, science fiction video game
+Brothers in Arms: Hell's Highway | first-person shooter
+Total War: Rome II | turn-based strategy video game, real-time tactics
+Dead Rising 2 | survival horror, video game with LGBT character, post-apocalyptic video game
+Crash Twinsanity | platform game
+Final Fantasy XIV | massively multiplayer online role-playing game
+Wolfenstein: Enemy Territory | first-person shooter
+Tom Clancy's Splinter Cell: Conviction | action game, action-adventure game, stealth game
+Xenoblade Chronicles | action role-playing game, science fiction video game
+Ico | action-adventure game
+Tom Clancy's Splinter Cell: Blacklist | action-adventure game, stealth game
+FIFA: Road to World Cup 98 | association football video game
+Mortal Kombat 3 | fighting game
+Mortal Kombat 4 | fighting game
+Thief: The Dark Project | first-person shooter, action-adventure game, stealth game
+Call of Duty: Finest Hour | first-person shooter
+Zuma | puzzle video game, tile-matching video game, Puzz Loop clone
+Killzone 2 | first-person shooter, action game, science fiction video game
+Payday: The Heist | first-person shooter
+Fable III | action role-playing game, fantasy video game, video game with LGBT character
+Mega Man 2 | action game
+Burnout Paradise | racing video game
+Guitar Hero III: Legends of Rock | music video game
+Tropico | real-time strategy, construction and management simulation, business simulation game
+Tom Clancy's Splinter Cell: Pandora Tomorrow | action-adventure game
+Dragon Age II | action role-playing game, dark fantasy video game
+Mario & Luigi: Bowser's Inside Story | role-playing video game
+Thief | stealth game
+RollerCoaster Tycoon | construction and management simulation
+Pro Evolution Soccer 2015 | association football video game
+The Crew | racing video game
+Pro Evolution Soccer 2016 | association football video game
+Fallout Shelter | construction and management simulation, survival game, post-apocalyptic video game
+BeamNG.drive | vehicle simulation game, racing video game
+Street Fighter V | fighting game
+SimCity BuildIt | city-building game
+Five Nights at Freddy's: Sister Location | survival horror, point-and-click adventure
+A Plague Tale: Innocence | action-adventure game, stealth game
+Luigi's Mansion 3 | action-adventure game
+The Outer Worlds | role-playing video game, action role-playing game, science fiction video game
+Far Cry New Dawn | first-person shooter, post-apocalyptic video game
+League of Legends: Wild Rift | multiplayer online battle arena
+Minecraft Legends | strategy video game
+Wuthering Waves | action role-playing game, gacha game
+Super Mario Bros. Wonder | 2D platform game
+Maniac Mansion | adventure video game, point-and-click adventure
+Kingdom Hearts: Birth by Sleep | role-playing video game, action role-playing game, crossover fiction
+Forza Motorsport 4 | sim racing
+Gothic 3 | role-playing video game
+FIFA Soccer 96 | association football video game
+Heroes of Might and Magic IV | turn-based strategy video game
+World in Conflict | real-time strategy, real-time tactics
+Alien Swarm | shooter game, science fiction video game
+Kane & Lynch: Dead Men | third-person shooter
+Re-Volt | racing video game
+Homefront | first-person shooter
+The Godfather | action-adventure game, third-person shooter
+Mario & Sonic at the Olympic Games | sports video game, crossover fiction
+Final Fight | beat 'em up, video game with LGBT character
+Microsoft Train Simulator | train simulator
+Sonic Unleashed | platform game
+Half-Life: Decay | first-person shooter, science fiction video game
+Battlefield 1943 | first-person shooter
+The Witness | puzzle video game, Metroidbrainia
+Katawa Shoujo | visual novel, eroge
+SimCity 3000 | city-building game, construction and management simulation
+Kirby's Dream Land | platform game
+Tom Clancy's EndWar | real-time tactics, turn-based tactics, crossover fiction
+Pro Evolution Soccer 2008 | association football video game
+Flower | action-adventure game, art game
+Sonic 3D Blast | isometric platformer
+Donkey Kong Country 3: Dixie Kong's Double Trouble! | Christmas video game, 2D platform game
+Medal of Honor: Frontline | first-person shooter
+Sid Meier's Colonization | turn-based strategy video game
+Crash Bandicoot: The Wrath of Cortex | platform game
+Braid | action-adventure game, puzzle-platformer
+RollerCoaster Tycoon 3 | construction and management simulation
+Prince of Persia 2: The Shadow and the Flame | platform game
+Neopets | virtual pet video game, fantasy video game
+Freedom Fighters | third-person shooter
+Need for Speed: Nitro | racing video game
+Xenogears | role-playing video game, science fiction video game
+Medal of Honor: Pacific Assault | first-person shooter
+Driver: San Francisco | action-adventure game
+LittleBigPlanet 2 | puzzle video game, platform game
+Luigi's Mansion: Dark Moon | action-adventure game
+Kingdom Hearts 3D: Dream Drop Distance | action role-playing game, crossover fiction
+Final Fantasy XIII-2 | role-playing video game
+The Lord of the Rings: The Battle for Middle-earth II | real-time strategy
+Dragon Quest | role-playing video game
+Spec Ops: The Line | third-person shooter
+NieR | action role-playing game, video game with LGBT character, post-apocalyptic video game
+Dead Space 3 | third-person shooter, science fiction video game
+Unreal Tournament 3 | first-person shooter
+Oddworld: Abe's Oddysee | 2D platform game
+Assassin's Creed II: Discovery | action-adventure game, historical video game
+Sonic Advance | platform game
+FIFA Soccer 95 | association football video game
+SCP - Containment Breach | survival horror
+Lego Marvel Super Heroes | action-adventure game, crossover fiction
+Prison Architect | construction and management simulation
+The Legend of Zelda: A Link Between Worlds | action-adventure game
+Pokkén Tournament | fighting game
+Halo 5: Guardians | first-person shooter, science fiction video game
+Ark: Survival Evolved | action-adventure game, survival game
+Dishonored 2 | action-adventure game, stealth game
+Metroid Dread | action-adventure game, Metroidvania
+Wolfenstein: The Old Blood | first-person shooter
+Angry Birds 2 | puzzle video game
+RimWorld | hard science fiction, construction and management simulation, science fiction video game
+Firewatch | adventure video game, walking simulator, mystery video game
+Uncharted: The Lost Legacy | action-adventure game, third-person shooter
+Planet Coaster | construction and management simulation
+Pro Evolution Soccer 2017 | association football video game
+1-2-Switch | party video game
+Middle-earth: Shadow of War | action-adventure game, action role-playing game
+Planet Zoo | construction and management simulation
+Mafia: Definitive Edition | action-adventure game, third-person shooter
+Life Is Strange: True Colors | adventure video game, graphic adventure game, science fiction video game
+Call of Duty: Modern Warfare III | first-person shooter
+Mario Kart World | racing video game, kart racing game
+24: The Game | third-person shooter
+Sonic & Sega All-Stars Racing | racing video game, crossover fiction, mascot racer
+InFamous 2 | action-adventure game, science fiction video game
+Lego Star Wars: The Video Game | action-adventure game
+Star Wars Jedi Knight II: Jedi Outcast | first-person shooter, third-person shooter
+Neverwinter Nights 2 | role-playing video game
+Mortal Kombat vs. DC Universe | fighting game, crossover fiction
+Arcanum: Of Steamworks and Magick Obscura | role-playing video game
+Sonic Riders | racing video game
+Shenmue | action-adventure game, role-playing video game, Christmas video game
+Phoenix Wright: Ace Attorney – Justice for All | adventure video game, visual novel
+Empire Earth II | real-time strategy
+City Life | city-building game
+Resident Evil: Revelations | action game, survival horror, third-person shooter
+007: Quantum of Solace | first-person shooter, third-person shooter
+Street Fighter X Tekken | fighting game, crossover fiction, video game with LGBT character
+Battlefield Play4Free | first-person shooter
+Beyond Good & Evil | action-adventure game, stealth game, science fiction video game
+Medal of Honor: Vanguard | first-person shooter
+Resident Evil: The Darkside Chronicles | shoot 'em up
+SimCity Societies | city-building game
+Tropico 4 | business simulation game
+LocoRoco | puzzle video game, platform game
+Darksiders | action-adventure game, post-apocalyptic video game
+Command & Conquer: Renegade | first-person shooter, vehicular combat game
+Brain Age: Train Your Brain in Minutes a Day! | puzzle video game, sudoku video game
+Jak and Daxter: The Precursor Legacy | platform game
+Full Throttle | adventure video game
+Animal Crossing: City Folk | life simulation game
+Pikmin | real-time strategy
+Balloon Fight | action game, platform game
+Mario & Sonic at the Olympic Winter Games | sports video game, crossover fiction
+Mario Party 2 | party video game
+Tales of Symphonia | role-playing video game
+Crossfire | online game, first-person shooter
+Duke Nukem | platform game, science fiction video game
+Dungeon Siege | role-playing video game
+Slender: The Eight Pages | psychological horror video game
+Riven | graphic adventure game
+FIFA Football 2004 | association football video game
+Tropico 3 | business simulation game
+Solitaire | solitaire, card video game
+Unreal Tournament 2004 | first-person shooter
+The Longest Journey | adventure video game, point-and-click adventure, video game with LGBT character
+RollerCoaster Tycoon 2 | construction and management simulation
+The Operative: No One Lives Forever | first-person shooter
+Kingdom Hearts 358/2 Days | action role-playing game, Japanese role-playing video game
+Ratchet & Clank: Up Your Arsenal | third-person shooter, platform game
+Soldier of Fortune | first-person shooter, science fiction video game
+Daikatana | first-person shooter, cyberpunk video game
+Mario Party 9 | party video game
+Microsoft Flight Simulator X | flight simulation video game
+Medal of Honor: Rising Sun | first-person shooter
+Ratchet & Clank Future: Tools of Destruction | platform game
+Remember Me | action-adventure game, science fiction video game, cyberpunk video game
+SimEarth | life simulation game, biological simulation video game
+Warhammer 40,000: Dawn of War | real-time strategy, science fiction video game
+Medal of Honor: Underground | first-person shooter
+Wrecking Crew | puzzle video game, action game
+The Last Guardian | action-adventure game
+Tanki Online | third-person shooter, massively multiplayer online game, tank simulation game
+Gran Turismo 6 | racing video game
+LittleBigPlanet | puzzle video game, platform game
+Angry Birds Epic | role-playing video game
+Game Dev Tycoon | business simulation game
+Quantum Break | action-adventure game, third-person shooter, science fiction video game
+The Order: 1886 | action-adventure game, third-person shooter
+Resident Evil: Revelations 2 | action game, survival horror, third-person shooter
+Tropico 5 | construction and management simulation
+Gears of War 4 | third-person shooter, post-apocalyptic video game
+Black Desert | massively multiplayer online role-playing game
+SOMA | survival horror, science fiction video game, post-apocalyptic video game
+Hyrule Warriors | action game, hack and slash
+Xenoblade Chronicles X | action role-playing game
+Halo Wars 2 | real-time strategy
+Forza Horizon 3 | racing video game
+Vampyr | action role-playing game
+Injustice 2 | fighting game
+Mario + Rabbids Kingdom Battle | tactical role-playing game, turn-based tactics
+Forza Motorsport 7 | racing video game
+What Remains of Edith Finch | adventure video game, walking simulator
+Paper Mario: Color Splash | action-adventure game, role-playing video game
+Bendy and the Ink Machine | adventure video game, survival horror
+Ultimate Custom Night | survival horror
+PUBG Mobile | battle royale game
+Granny | survival horror, horror video game
+eFootball | association football video game
+Forza Horizon 5 | racing video game
+ZombiU | first-person shooter, zombie video game, post-apocalyptic video game
+Zoo Tycoon | business simulation game
+Sonic Colors | platform game
+FreeCol | turn-based strategy video game
+Legacy of Kain: Soul Reaver | action-adventure game
+Killing Floor | first-person shooter, survival horror, horde shooter
+Lego Batman: The Videogame | action-adventure game
+Age of Empires Online | massively multiplayer online real-time strategy game
+NationStates | government simulation game
+Transformice | platform game
+Command & Conquer 4: Tiberian Twilight | real-time tactics, post-apocalyptic video game
+Forza Motorsport 2 | sim racing
+Double Dragon | beat 'em up
+Dinosaur King | collectible card video game
+Phoenix Wright: Ace Attorney – Trials and Tribulations | adventure video game, visual novel
+Wii Music | music video game
+MotorStorm | racing video game
+Heavenly Sword | action-adventure game
+2006 FIFA World Cup | association football video game
+Doom 64 | first-person shooter
+Mortal Kombat: Deadly Alliance | fighting game
+Little Big Adventure | action-adventure game
+Streets of Rage | side-scrolling beat 'em up
+Sonic Riders: Zero Gravity | racing video game
+Bejeweled | puzzle video game
+Air | visual novel, eroge, romance adventure game
+Aion | massively multiplayer online role-playing game
+The Lord of the Rings: The Return of the King | action-adventure game, hack and slash
+Secret of Mana | action role-playing game, Christmas video game, post-apocalyptic video game
+Tom Clancy's H.A.W.X | combat flight simulator game
+Lode Runner | puzzle video game, platform game
+Mario Party 7 | party video game
+Mario Party 5 | party video game
+Angry Birds Space | puzzle video game, science fiction video game
+Dino Crisis | survival horror
+Medal of Honor: European Assault | first-person shooter
+Empire Earth III | real-time strategy
+Mortal Kombat: Armageddon | fighting game, science fiction video game
+Half-Life 2: Deathmatch | first-person shooter, post-apocalyptic video game
+F1 2010 | racing video game
+Donkey Kong Country Returns | 2D platform game
+Chess Titans | chess video game
+Metroid Prime 3: Corruption | first-person shooter
+Harvest Moon: Back to Nature | life simulation game
+Ace Combat 3 | action game, simulation video game
+Hexen: Beyond Heretic | first-person shooter
+MediEvil | action-adventure game
+Crash Bash | party video game
+Pro Evolution Soccer 5 | association football video game
+Back to the Future: The Game | role-playing video game, point-and-click adventure
+The Legend of Zelda: Four Swords Adventures | action-adventure game
+Saints Row 2 | action-adventure game, LGBT-themed video game, video game with LGBT character
+Siren | psychological horror fiction
+Mega Man 3 | action game, platform game
+Pro Evolution Soccer | association football video game
+Ratchet & Clank: Size Matters | platform game
+Tony Hawk's Pro Skater 2 | skateboarding video game
+Mother 3 | role-playing video game
+Midtown Madness | racing video game
+The Lost Vikings | platform game, puzzle-platformer
+Wario Land: Super Mario Land 3 | platform game
+Resident Evil Outbreak | action-adventure game
+Tom Clancy's Ghost Recon Advanced Warfighter | first-person shooter, third-person shooter
+Streets of Rage 2 | side-scrolling beat 'em up
+Gears of War: Judgment | third-person shooter, post-apocalyptic video game
+Avatar: The Last Airbender | action-adventure game
+Ryse: Son of Rome | hack and slash, historical video game
+Ratchet & Clank: Going Commando | third-person shooter, platform game
+Infamous: Second Son | action-adventure game
+Harvest Moon | simulation video game, farming simulation game
+Metal Gear Solid V: Ground Zeroes | action-adventure game, third-person shooter
+Mario & Sonic at the Sochi 2014 Olympic Winter Games | sports video game, crossover fiction
+Donkey Kong Country: Tropical Freeze | 2D platform game
+Pou | virtual pet video game, science fiction video game
+Unravel | puzzle video game, platform game, puzzle-platformer
+Valiant Hearts: The Great War | graphic adventure game
+Tomodachi Life | life simulation game, social simulation game
+Tom Clancy's Ghost Recon Wildlands | tactical shooter
+Ori and the Blind Forest | action-adventure game, platform game, Metroidvania
+Yakuza 0 | action role-playing game
+FNaF World | role-playing video game
+Ace Combat 7: Skies Unknown | action game, combat flight simulator game, flight simulation video game
+Xenoblade Chronicles 2 | action role-playing game, Japanese role-playing video game, video game with LGBT character
+Anthem | third-person shooter, action role-playing game, science fiction video game
+Ori and the Will of the Wisps | action-adventure game, platform game, Metroidvania
+Octopath Traveler | role-playing video game
+Pro Evolution Soccer 2018 | association football video game
+Getting Over It with Bennett Foddy | platform game
+Sniper Elite 4 | third-person shooter, stealth game, tactical shooter
+Freddy Fazbear's Pizzeria Simulator | survival horror, business simulation game
+Control | action-adventure game, third-person shooter, science fiction video game
+Baba Is You | puzzle video game, sokoban video game
+eFootball PES 2020 | association football video game
+Final Fantasy XVI | action role-playing game
+Five Nights at Freddy's: Security Breach | survival horror
+The Outlast Trials | survival horror
+Sonic Frontiers | action-adventure game, platform game
+Zenless Zone Zero | action role-playing game, gacha game, post-apocalyptic video game
+Marvel Rivals | third-person shooter, hero shooter
+Indiana Jones and the Great Circle | action-adventure game
+Torchlight | role-playing video game, action role-playing game
+Worms | artillery game, strategy video game
+Sonic R | racing video game
+Cossacks II: Napoleonic Wars | real-time strategy, real-time tactics
+Boulder Dash | puzzle video game, action game, platform game
+Harry Potter and the Deathly Hallows – Part 1 | third-person shooter
+Snake | action game
+Lego Harry Potter: Years 1–4 | action-adventure game
+Cities XL | city-building game, massively multiplayer online game
+Populous: The Beginning | god game
+WarioWare: Smooth Moves | party video game
+R.U.S.E. | real-time strategy
+Midnight Club 3: DUB Edition | racing video game
+Call of Duty 2: Big Red One | first-person shooter
+Mario & Sonic at the London 2012 Olympic Games | sports video game, crossover fiction
+Driver: Parallel Lines | racing video game, mission-based driving
+Carmageddon | racing video game, vehicular combat game
+Adventure | action-adventure game
+Donkey Kong 3 | shoot 'em up
+Kid Icarus | action game
+Tekken Tag Tournament | 3D fighting game
+Vampire: The Masquerade – Bloodlines | role-playing video game, video game with LGBT character, vampire video game
+StepMania | music video game, rhythm game
+Mario Power Tennis | tennis video game
+Urban Terror | first-person shooter
+Darksiders II | action-adventure game, post-apocalyptic video game
+Kinect Adventures! | adventure video game
+The Lord of the Rings: The Battle for Middle-earth | real-time strategy
+Guitar Hero World Tour | rhythm game
+F.E.A.R. 2: Project Origin | first-person shooter, psychological horror fiction
+Pro Evolution Soccer 4 | association football video game
+Mega Man 4 | action game
+Tremulous | first-person shooter
+Defender | shoot 'em up
+WWE '12 | professional wrestling video game
+Missile Command | shoot 'em up
+Cabal Online | massively multiplayer online role-playing game
+Mario Party 6 | party video game
+Dungeon Keeper | real-time strategy, god game
+Sonic the Hedgehog Spinball | action game, pinball video game
+Hong Kong 97 | multidirectional shooter
+Lara Croft and the Guardian of Light | action-adventure game, third-person shooter, platform game
+Blood | first-person shooter
+The Song of Saya | visual novel, eroge
+Anno 1404 | real-time strategy, city-building game, business simulation game
+Super Contra | shoot 'em up
+Dragon Quest VIII | role-playing video game, turn-based Japanese role-playing game
+Michael Jackson: The Experience | music video game, dance video game
+Ultimate Mortal Kombat 3 | fighting game, post-apocalyptic video game
+M.U.G.E.N | fighting game
+Star Fox | rail shooter
+Prince of Persia: The Forgotten Sands | action-adventure game
+Castlevania: Aria of Sorrow | Metroidvania
+Tales of Monkey Island | graphic adventure game, video game with LGBT character
+InFamous | action-adventure game, science fiction video game
+Live for Speed | racing video game, sim racing
+ARMA: Armed Assault | first-person shooter, third-person shooter, tactical shooter
+Donkey Kong Jungle Beat | platform game
+Kirby 64: The Crystal Shards | platform game
+Rayman Raving Rabbids | party video game
+FIFA Football 2005 | association football video game
+Pro Evolution Soccer 3 | association football video game
+Pro Evolution Soccer 2 | sports video game, association football video game
+Croc: Legend of the Gobbos | platform game
+Driver | driving video game
+Popeye | platform game
+Spartan: Total Warrior | action-adventure game, hack and slash, historical video game
+Revelations: Persona | role-playing video game
+Total Annihilation | real-time strategy, science fiction video game
+Battletoads | platform game
+Orbiter | simulation video game
+Ratchet & Clank Future: A Crack in Time | platform game
+Sonic Battle | adventure video game, fighting game
+Yoshi's Story | platform game
+Metroid II: Return of Samus | Metroidvania, science fiction video game
+Vagrant Story | action role-playing game
+Just Cause | third-person shooter
+Q*bert | puzzle video game, platform game, action puzzle video game
+Castle Wolfenstein | action-adventure game, stealth game
+Postal | shoot 'em up
+Centipede | fixed shooter
+Yakuza | action-adventure game
+Project CARS | racing video game
+FIFA Football 2003 | association football video game
+Metroid Prime 2: Echoes | action-adventure game
+Sonic Advance 2 | platform game
+FIFA 99 | association football video game
+Sonic Rivals 2 | action game
+Rogue | roguelike
+Air Combat | action game, combat flight simulator game, simulation video game
+Pillars of Eternity | role-playing video game
+Pikmin 3 | real-time strategy
+Harvest Moon 64 | construction and management simulation
+Toy Story 2: Buzz Lightyear to the Rescue | platform game
+The Walking Dead: Season Two | graphic adventure game, video game with LGBT character, zombie apocalyptic video game
+Temple Run 2 | endless runner game
+Pepsiman | action game, platform game
+Sniper Elite III | third-person shooter, stealth game, tactical shooter
+Yoshi's Woolly World | platform game
+Banished | strategy video game, city-building game
+Sonic Lost World | action-adventure game
+2014 FIFA World Cup Brazil | association football video game
+Forza Motorsport 6 | racing video game
+Gwent: The Witcher Card Game | fantasy video game, collectible card video game
+Steep | sports video game
+Honor of Kings | multiplayer online battle arena
+Surviving Mars | strategy video game, city-building game, simulation video game
+Detective Pikachu | adventure video game
+Overcooked | simulation video game
+Beat Saber | music video game, rhythm game
+Fire Emblem: Three Houses | tactical role-playing game, video game with LGBT character
+Mario Kart Tour | racing video game, gacha game
+Harry Potter: Wizards Unite | role-playing video game, location-based game
+Sky: Children of the Light | adventure video game, art game
+Paper Mario: The Origami King | action-adventure game, role-playing video game
+Naraka: Bladepoint | battle royale game
+Dead Space | survival horror, third-person shooter, video game with LGBT character
+Donkey Kong Bananza | 3D platform game
+Fire Emblem: Shadow Dragon and the Blade of Light | tactical role-playing game
+Alpha Protocol | role-playing video game, action role-playing game
+Knights of Honor | real-time strategy
+Star Wars: The Force Unleashed II | action-adventure game
+XCOM: Enemy Unknown | turn-based strategy video game, science fiction video game
+The Neverhood | adventure video game
+Star Wars: Empire at War | real-time strategy
+1943: The Battle of Midway | shoot 'em up
+Yie Ar Kung-Fu | fighting game
+Lego Batman 2: DC Super Heroes | action-adventure game, crossover fiction
+Worms World Party | artillery game, strategy video game
+Inazuma Eleven | role-playing video game, association football video game
+Arx Fatalis | role-playing video game
+Earthworm Jim | platform game
+Paper Mario: Sticker Star | role-playing video game, turn-based Japanese role-playing game
+Prince of Persia 3D | puzzle video game, action-adventure game, platform game
+Civilization IV: Colonization | 4X, turn-based strategy video game
+Kingdom Hearts Coded | puzzle video game, crossover fiction
+Dofus | fantasy video game
+Resident Evil: Operation Raccoon City | third-person shooter
+Icewind Dale II | role-playing video game
+Dune 2000 | real-time strategy, science fiction video game
+Bastion | action role-playing game
+King's Bounty | role-playing video game, turn-based strategy video game
+Mystery House | adventure video game
+Valkyria Chronicles | tactical role-playing game
+Vietcong | first-person shooter
+Master of Orion | 4X, turn-based strategy video game, space-themed video game
+Uncharted: Golden Abyss | action-adventure game, platform game
+Escape from Monkey Island | adventure video game
+Guitar Hero II | music video game, rhythm game
+Ace Combat 6: Fires of Liberation | combat flight simulator game
+The Godfather II | action-adventure game, third-person shooter
+Mega Man X | action game, platform game
+Wii Party | party video game
+Kirby's Dream Land 3 | platform game
+Overlord | action game, action-adventure game
+R4: Ridge Racer Type 4 | racing video game
+Sonic the Hedgehog 4: Episode I | platform game
+Mario Party DS | party video game
+Sonic Rush | action game, platform game
+Sonic Rivals | racing video game
+Populous | real-time strategy, god game
+Cities in Motion | city-building game, business simulation game, traffic simulation game
+Crash Tag Team Racing | racing video game, vehicular combat game
+Crash of the Titans | platform game
+Tom Clancy's Splinter Cell: Double Agent | action-adventure game
+Black & White | god game, simulation video game
+I Am Alive | action-adventure game, post-apocalyptic video game
+Myst V: End of Ages | adventure video game
+Soulcalibur III | 3D fighting game
+Mega Man 9 | action game
+Call of Duty: World at War – Final Fronts | first-person shooter
+Soulcalibur IV | crossover fiction, 3D fighting game
+Mortal Kombat Trilogy | fighting game
+Mortal Kombat Mythologies: Sub-Zero | action-adventure game, beat 'em up, platform game
+Mortal Kombat: Shaolin Monks | action-adventure game
+Tony Hawk's Pro Skater | sports video game
+Slender: The Arrival | psychological horror fiction
+Purble Place | puzzle video game
+Daytona USA | racing video game
+Paperboy | action game
+Qix | action game
+The Warriors | action-adventure game, beat 'em up
+Viva Piñata | life simulation game
+Kirby's Dream Land 2 | platform game
+Castlevania: Dawn of Sorrow | Metroidvania
+Apollo Justice: Ace Attorney | adventure video game, visual novel
+Fatal Frame II: Crimson Butterfly | survival horror
+Crash Nitro Kart | racing video game, vehicular combat game
+The Movies | business simulation game
+Eternal Sonata | role-playing video game
+Brütal Legend | heavy metal music, real-time strategy, action-adventure game
+Marble Madness | racing video game, isometric platformer
+Iron Man | action game, action-adventure game
+The Dig | adventure video game, science fiction video game
+Magicka | fantasy video game
+Sam & Max Hit the Road | adventure video game
+Soldat | run and gun
+The Settlers II | real-time strategy, city-building game
+Jazz Jackrabbit 2 | action game, platform game, side-scrolling video game
+Project I.G.I. | first-person shooter
+Fatal Frame | psychological horror fiction
+The Saboteur | action-adventure game, third-person shooter
+James Cameron's Avatar: The Game | adventure video game, action-adventure game, third-person shooter
+Jak X: Combat Racing | vehicular combat game
+Rockstar Games presents Table Tennis | table tennis video game
+F.E.A.R. 3 | first-person shooter, psychological horror fiction
+Metroid: Other M | action-adventure game, science fiction video game
+Blue Dragon | role-playing video game
+Midnight Club: Los Angeles | racing video game, arcade
+Metroid Fusion | Metroidvania
+Dead Island: Riptide | action role-playing game, post-apocalyptic video game
+Wario Land 4 | platform game
+Mega Man 5 | action game
+Mega Man 6 | action game
+Phantasy Star | science fiction, role-playing video game
+Joust | platform game
+The Oregon Trail | simulation video game, text-based video game
+War Rock | massively multiplayer online role-playing game, first-person shooter, action game
+Sonic and the Secret Rings | action game, action-adventure game
+Wario Land II | platform game
+SimTower | construction and management simulation
+Mario Strikers Charged | association football video game
+Ratchet: Deadlocked | third-person shooter, platform game
+Soulcalibur II | crossover fiction, 3D fighting game
+Burnout 3: Takedown | racing video game
+Resistance 2 | first-person shooter, science fiction video game, post-apocalyptic video game
+Street Fighter Alpha | fighting game
+Phantasy Star Online | action role-playing game
+Deadpool | action game, third-person shooter, hack and slash
+Ratchet & Clank Future: Quest for Booty | platform game
+Avatar: The Last Airbender – The Burning Earth | action-adventure game
+Ace Combat Zero: The Belkan War | combat flight simulator game, flight simulation video game
+10-Yard Fight | American football video game
+Where's My Water? | puzzle video game
+Disney Infinity | action-adventure game, crossover fiction
+Murdered: Soul Suspect | survival horror, action-adventure game
+A Hat in Time | action-adventure game, platform game, collect-a-thon platformer
+Mario Party: Island Tour | party video game
+Plants vs. Zombies: Garden Warfare | third-person shooter, tower defense
+The Legend of Zelda: Tri Force Heroes | action-adventure game
+Dead Island 2 | survival horror, action role-playing game, zombie apocalyptic video game
+Monument Valley | puzzle video game
+Yooka-Laylee | action-adventure game, platform game, collect-a-thon platformer
+Arms | fighting game
+Brawlhalla | action game, platform game, fighting game
+The Evil Within 2 | survival horror, survival game
+Slime Rancher | action-adventure game, life simulation game, biological simulation video game
+Anno 1800 | real-time strategy, city-building game, science fiction video game
+Tropico 6 | city-building game
+The Awesome Adventures of Captain Spirit | graphic adventure game
+Wolfenstein: Youngblood | first-person shooter, action-adventure game
+Gears 5 | third-person shooter, post-apocalyptic video game
+Return of the Obra Dinn | adventure video game, puzzle video game, mystery video game
+Age of Empires II: Definitive Edition | real-time strategy
+Five Nights at Freddy's: Help Wanted | survival horror
+Helltaker | adventure video game, puzzle video game, dating sim
+Astro's Playroom | platform game
+Valheim | survival game
+The Lord of the Rings: Gollum | action-adventure game, platform game, stealth game
+Wolverine | action-adventure game
+Star Wars Outlaws | action-adventure game
+Civilization VII | turn-based strategy video game
+Sonic Chaos | platform game
+James Bond 007: Nightfire | first-person shooter
+007 Legends | first-person shooter
+Zero Wing | shoot 'em up, horizontally scrolling shooter
+Metin2 | massively multiplayer online role-playing game
+Lego Indiana Jones: The Original Adventures | action-adventure game
+Dragon Quest III | role-playing video game
+Lego Star Wars: The Complete Saga | action-adventure game
+R-Type | shoot 'em up, science fiction video game
+Cloud | puzzle video game
+V-Rally | racing video game
+Might and Magic Book One: The Secret of the Inner Sanctum | role-playing video game

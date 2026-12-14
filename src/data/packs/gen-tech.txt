@@ -1,0 +1,2050 @@
+@topic technology
+@sub Programming languages
+@fwd Who designed the programming language {0}? => {1}.
+@rev
+JavaScript | Brendan Eich
+Java | Sun Microsystems, James Gosling
+C++ | Bjarne Stroustrup
+C# | Microsoft, Anders Hejlsberg, Mads Torgersen
+SQL | Raymond F. Boyce, Donald D. Chamberlin
+Perl | Larry Wall
+Ruby | Yukihiro Matsumoto
+Lua | Roberto Ierusalimschy
+Fortran | John Backus
+COBOL | Grace Hopper
+MATLAB | Cleve Moler
+Ada | Jean Ichbiah, S. Tucker Taft
+Go | Rob Pike, Ken Thompson, Robert Griesemer
+Prolog | Alain Colmerauer, Philippe Roussel, Robert Kowalski
+Swift | Chris Lattner, Doug Gregor
+ActionScript | Gary Grossman
+Smalltalk | Adele Goldberg, Alan Kay, Palo Alto Research Center
+Objective-C | Brad Cox
+Logo | Seymour Papert, Cynthia Solomon, Wally Feurzeig
+Scala | Martin Odersky
+TypeScript | Microsoft
+Erlang | Joe Armstrong
+Forth | Charles H. Moore
+Common Lisp | Scott E. Fahlman, David Moon, Richard P. Gabriel
+Simula | Ole-Johan Dahl
+PL/I | IBM
+Gambas | Benoît Minisini
+F# | Microsoft Research, Don Syme
+Turbo Pascal | Anders Hejlsberg
+BCPL | Martin Richards
+make | Stuart Feldman
+ABC | Lambert Meertens, Steven Pemberton
+REXX | Mike Cowlishaw
+ML | Robin Milner
+Modula-2 | Niklaus Wirth
+Plankalkül | Konrad Zuse
+Boo | Rodrigo B. De Oliveira
+Sass | Hampton Lintorn-Catlin
+C-- | Simon Peyton Jones, Norman Ramsey
+CoffeeScript | Jeremy Ashkenas
+A+ | Arthur Whitney
+SNOBOL | David J. Farber
+Oberon | Niklaus Wirth
+CLU | Barbara Liskov
+Miranda | David Turner
+occam | David May
+ALGOL 60 | John Backus
+REBOL | Carl Sassenrath
+ALGOL 68 | Adriaan van Wijngaarden, Barry J. Mailloux, John E. L. Peck
+Snap! | Brian Harvey, Jens Mönig
+Icon | Ralph Griswold
+Oz | Gert Smolka
+CPL | Christopher Strachey
+Lean | Leonardo de Moura
+Nim | Andreas Rumpf
+Emacs Lisp | Guy L. Steele Jr.
+Raku | Audrey Tang, Larry Wall, Damian Conway
+Delphi | Anders Hejlsberg
+Wolfram Language | Stephen Wolfram
+m4 | Brian Kernighan
+Self | David Ungar, Randall Smith
+Inform | Graham Nelson
+JOVIAL | System Development Corporation
+MUMPS | Neil Pappalardo
+Karel | Richard E. Pattis
+Curl | Massachusetts Institute of Technology, Steve Ward
+Factor | Slava Pestov
+FLOW-MATIC | Grace Hopper
+BLISS | William Wulf
+SystemVerilog | Institute of Electrical and Electronics Engineers
+Mizar | Andrzej Trybulec
+CHILL | ITU Telecommunication Standardization Sector
+Argus | Barbara Liskov
+Cyclone | AT&T Labs
+BeanShell | Java Community Process
+Charm++ | Laxmikant Kale
+LPC | Lars Pensjö
+Information Processing Language | Herbert Simon, Allen Newell, Cliff Shaw
+COMIT | Victor Yngve
+Etoys | Alan Kay
+FP | John Backus
+ISWIM | Peter Landin
+XL | Christophe de Dinechin
+Dartmouth BASIC | John George Kemeny
+Incr Tcl | Michael McLennan
+XACML | Simon Blackwell
+Lustre | Nicolas Halbwachs, Paul Caspi
+rc | Tom Duff
+Planner | Carl Hewitt
+ColdFusion Markup Language | Jeremy Allaire
+Yorick | David H. Munro
+
+@topic technology
+@sub Programming languages
+@fwd In what year did the programming language {0} first appear? => {1}.
+@rev
+JavaScript | 1995
+Java | 1995
+C++ | 1983
+Cascading Style Sheets | 1996
+C# | 2001
+SQL | 1974
+Perl | 1987
+Ruby | 1995
+Lua | 1993
+Classic Visual Basic | 1991
+Fortran | 1957
+assembly language | 1949
+COBOL | 1959
+MATLAB | 1970, 1984
+Ada | 1980
+Haskell | 1990
+Go | 2009
+Prolog | 1972
+Rust | 2006
+Scratch | 2003
+ALGOL | 1959
+Swift | 2014
+ActionScript | 1998
+TeX | 1978
+GNU Octave | 1988
+Smalltalk | 1972
+Scala | 2004
+Objective-C | 1984
+Logo | 1967
+Brainfuck | 1993
+Active Server Pages | 1996
+TypeScript | 2012
+XSLT | 1999
+Mathematica | 1988
+Clojure | 2007
+Erlang | 1986
+Visual Basic for Applications | 1993
+Forth | 1970
+Common Lisp | 1984
+Gambas | 1999
+Simula | 1962
+PL/I | 1964
+F# | 2005
+Maple | 1982
+Turbo Pascal | 1983
+XPath | 1999
+BCPL | 1967
+PL/SQL | 1992
+QBasic | 1991
+Object Pascal | 1986
+ABC | 1975
+make | 1976
+REXX | 1979
+VisiCalc | 1978
+ML | 1973
+Processing | 2001
+Elixir | 2011
+WebGL | 2011
+FreeBASIC | 2004
+OpenCL | 2009
+Bourne shell | 1979
+Zig | 2015
+JScript | 1996
+G-code | 1950
+XML User Interface Language | 1999
+Visual FoxPro | 1984
+Modula-2 | 1978
+Common Intermediate Language | 2000
+Boo | 2003
+Plankalkül | 1942
+Extensible Application Markup Language | 2008
+Sass | 2006
+RPG | 1959
+INTERCAL | 1972
+C shell | 1978
+CoffeeScript | 2009
+Mathcad | 1986
+C-- | 1997
+Altair BASIC | 1975
+Malbolge | 1998
+J# | 2002
+Hack | 2014
+LOLCODE | 2007
+SNOBOL | 1962
+Squeak | 1996
+Clipper | 1985
+Oberon | 1987
+A+ | 1988
+bc | 1975
+Whitespace | 2003
+Netwide Assembler | 1996
+CLU | 1975
+QuickBASIC | 1985
+Dylan | 1992
+Haxe | 2005
+Svelte | 2016
+Microsoft Small Basic | 2008
+OpenGL Shading Language | 2004
+Miranda | 1985
+Befunge | 1993
+occam | 1983
+Cython | 2007
+Stata | 1985
+Racket | 1995
+REBOL | 1997
+Pawn | 1999
+Visual J++ | 1996
+Snap! | 2011
+Icon | 1977
+Oz | 1991
+CPL | 1963
+Lean | 2013
+Nim | 2008
+Solidity | 2014
+Carbon | 2020
+Limbo | 1995
+AspectJ | 2001
+AutoLISP | 1986
+MetaPost | 1994
+Emacs Lisp | 1985
+Ceylon | 2011
+Game Maker Language | 1999
+Raku | 2015
+NetLogo | 1999
+Turbo C++ | 1990
+Microsoft BASIC | 1975
+Blitz BASIC | 2000
+Modula | 1975
+Delphi | 1995
+Google Apps Script | 2009
+Wolfram Language | 1988
+Modelica | 1997
+Io | 2002
+QML | 2009
+CLIPS | 1985
+Mercury | 1995
+m4 | 1977
+AMOS | 1990
+TECO | 1962
+Microsoft Macro Assembler | 1981
+Paradox | 1985
+Self | 1987
+PL/M | 1973
+Inform | 1993
+BETA | 1992
+root | 1995
+JOVIAL | 1960
+Euphoria | 1993
+GNU Guile | 1993
+Piet | 1993
+Crystal | 2014
+DarkBASIC | 2000
+Clean | 1987
+Pike | 1994
+Interactive Data Language | 1977
+MUMPS | 1966
+PureBasic | 1998
+Curl | 1998
+CICS | 1968
+Turbo Basic | 1987
+Factor | 2003
+UCSD Pascal | 1978
+Karel | 1981
+PowerBASIC | 1989
+Modula-3 | 1989
+FoxPro | 1991
+DRAKON | 1996
+Blockly | 2012
+Integer BASIC | 1977
+COMAL | 1975
+A# | 2004
+FLOW-MATIC | 1955
+BLISS | 1970
+Cobra | 2006
+Applesoft BASIC | 1977
+GAP | 1986
+Asymptote | 2004
+UnrealScript | 1998
+SystemVerilog | 2002
+Agda | 2007
+Commodore BASIC | 1977
+Mizar | 1973
+SQL*Plus | 1982
+Idris | 2007
+BBC BASIC | 1981
+Amiga E | 1993
+CHILL | 1980
+Unlambda | 1999
+Atari BASIC | 1979
+Mesa | 1976
+Clarion | 1986
+IBM BASIC | 1981
+MSX BASIC | 1983
+Pharo | 2008
+ALGOL W | 1966
+Unified Parallel C | 1999
+LiveCode | 2001
+Argus | 1980
+Xojo | 1996
+BeanShell | 1999
+Cyclone | 2002
+LPC | 1989
+Alef | 2010
+Arc | 2008
+autocode | 1952, 1954
+Tiny BASIC | 1975
+JavaFX Script | 2008
+Information Processing Language | 1956
+Oxygene | 2005
+COMIT | 1957
+Etoys | 1996
+Zebra | 1989
+4DOS | 1988
+ARexx | 1987
+SolidThinking Embed | 1989
+FP | 1977
+GFA BASIC | 1986
+ISWIM | 1966
+XL | 2000
+Uniface | 1984
+SETL | 1969
+DataFlex | 1982
+Fantom | 2005
+Opa | 2011
+Address programming language | 1955
+Lustre | 1980
+Wiring | 2003
+WMLScript | 1998
+GAUSS | 1984
+RPL | 1984
+JOSS | 1963
+rc | 1989
+Cω | 2005
+Incr Tcl | 1993
+mIRC scripting language | 1995
+Action! | 1983
+GPSS | 1960
+Hollywood | 2002
+Liberty BASIC | 1992
+TTCN | 1992
+PEARL | 1977
+Jess | 1995
+Data Language Interface | 1966
+Planner | 1969
+Cilk | 1994
+Nemerle | 2003
+Yorick | 1996
+SPARK | 1988
+Ratfor | 1976
+Rapira | 1987
+Hy | 2013
+Ring | 2016
+
+@topic technology
+@sub Companies
+@fwd Who founded {0}? => {1}.
+@rev
+Google | Larry Page, Sergey Brin
+Apple Inc. | Steve Jobs, Steve Wozniak
+Toyota | Kiichirō Toyoda
+The Walt Disney Company | Walt Disney, Roy O. Disney
+McDonald's | Ray Kroc, Richard and Maurice McDonald
+Amazon | Jeff Bezos
+Mercedes-Benz | Carl Benz, Gottlieb Daimler, Wilhelm Maybach
+SpaceX | Elon Musk
+Ford Motor Company | Henry Ford
+Baskin-Robbins | Irv Robbins, Burt Baskin
+Audi AG | August Horch
+Sony Group | Akio Morita, Masaru Ibuka
+IBM | Thomas John Watson, Sr., Charles Ranlett Flint
+Tesla | Marc Tarpenning, Martin Eberhard
+Nokia | Leo Mechelin, Fredrik Idestam
+Adidas AG | Adolf Dassler
+Grupo Televisa | Emilio Azcárraga Milmo
+Intel | Robert Noyce, Gordon Moore, Andrew Grove
+Ferrari | Enzo Ferrari
+Huawei | Ren Zhengfei
+East India Company | John Watts, George White
+Pixar | Edwin Catmull, Alvy Ray Smith
+eBay | Pierre Omidyar
+Reuters | Paul Reuter
+General Motors | William Durant, Charles Stewart Mott
+WWE | Jess McMahon
+Nike | Phil Knight, Bill Bowerman
+Fiat | Giovanni Agnelli
+Xiaomi | Lei Jun, Lin Bin
+Lamborghini | Ferruccio Lamborghini
+Nvidia | Jensen Huang, Curtis Priem, Chris Malachowsky
+Adobe | John Warnock, Charles Geschke
+Hewlett-Packard | Bill Hewlett, David Packard
+TV Azteca | Ricardo Salinas Pliego
+Lenovo | Liu Chuanzhi
+Suzuki Motor Corporation | Michio Suzuki
+Škoda Auto | Emil Škoda, Václav Laurin, Václav Klement
+Oracle Corporation | Larry Ellison, Bob Miner, Ed Oates
+Siemens | Werner von Siemens
+Panasonic Holdings Corporation | Kōnosuke Matsushita
+AMD | Edwin Turney, Jerry Sanders, Jack Gifford
+Alfa Romeo | Nicola Romeo
+Gazprom | Government of Russia
+Koninklijke Philips NV | Gerard Philips, Frederik Philips
+Motorola | Paul Galvin, Joseph Galvin
+Metro-Goldwyn-Mayer | Louis B. Mayer, Marcus Loew
+Alphabet Inc. | Larry Page, Sergey Brin
+Pfizer | Charles Pfizer, Charles F. Erhart
+Bank of England | Charles Montagu, 1st Earl of Halifax
+Toshiba | Tanaka Hisashige
+Gucci | Guccio Gucci
+Yandex | Arkady Volozh, Ilya Segalovich
+AB Volvo | SKF
+Alexa Internet | Brewster Kahle, Bruce Gilliat
+The Coca-Cola Company | John Pemberton, Asa Griggs Candler
+Uber | Garrett Camp, Travis Kalanick
+AT&T | Alexander Graham Bell
+Baidu | Robin Li
+Mitsubishi | Iwasaki Yatarō
+Canon Inc. | Takeshi Mitarai
+Cisco | Sandra Lerner, Leonard Bosack
+Puma | Rudolf Dassler
+Alibaba Group | Jack Ma, Joseph Tsai
+H&M | Erling Persson
+Volkswagen Group | German Labor Front
+Aston Martin Lagonda | Lionel Martin, Robert Bamford
+Jeep | Ford Motor Company, Willys, American Bantam
+Robert Bosch | Robert Bosch
+HTC | Cher Wang, Peter Chou
+TotalEnergies | Ernest Mercier
+Land Rover | British Leyland
+GMM Grammy | Rewat Buddhinan, Paiboon Damrongchaitham
+Rolex | Hans Wilsdorf
+Bayer | Friedrich Bayer
+BP | William Knox D'Arcy, Charles Greenway, 1st Baron Greenway
+Visa Inc. | Dee Hock
+Unilever | Samuel van den Bergh, William Lever, 1st Viscount Leverhulme, James Darcy Lever
+Chanel | Coco Chanel
+Kodak | George Eastman, Henry A. Clark, Henry A. Strong
+Uniqlo | Tadashi Yanai
+Guinness | Arthur Guinness
+Procter & Gamble | James Gamble, William Procter
+Maserati | Alfieri Maserati
+Goldman Sachs | Marcus Goldman, Samuel Sachs
+Michelin | Édouard Michelin, André Michelin
+Rolls-Royce Motor Cars | Charles Rolls, Henry Royce
+Samsung Electronics | Lee Byung-chul
+HSBC | Thomas Sutherland
+Lancia | Vincenzo Lancia
+Ericsson | Lars Magnus Ericsson
+NASCAR | Bill France
+Bank of America | Amadeo Giannini
+Victoria’s Secret | Roy Raymond
+Red Hat | Bob Young, Marc Ewing
+Carl's Jr. | Carl Karcher, Margaret Karcher
+Hitachi | Namihei Odaira
+BASF | Friedrich Engelhorn
+Neuralink | Elon Musk, Jared Birchall
+Hermès | Thierry Hermès
+Lidl | Dieter Schwarz
+Sharp Corporation | Tokuji Hayakawa
+Czech Airlines | National Property Fund
+Domino's Pizza | Tom Monaghan, James Monaghan
+Google DeepMind | Demis Hassabis, Mustafa Suleyman, Shane Legg
+Christian Dior | Christian Dior
+American Express | William Fargo, Henry Wells, John Warren Butterfield
+Qualcomm | Andrew Viterbi, Irwin M. Jacobs
+Berkshire Hathaway | Oliver Chace
+BlackRock | Larry Fink, Rob Kapito, Susan Wagner
+Quora | Adam D'Angelo, Charlie Cheever
+Tesco | Jack Cohen
+Vimeo | Zach Klein, Jake Lodwick
+LVMH | Alain Chevalier, Henry Racamier
+Virgin Atlantic | Richard Branson, Alan Hellary, Randolph Fields
+Air Liquide | Georges Claude, Paul Delorme
+DHL | Larry Hillblom, Adrian Dalsey, Robert Lynn
+Dunkin' | William Rosenberg
+Vilnius University | Stephen Báthory
+Hanna-Barbera | Joseph Barbera, William Hanna, George Sidney
+Carlsberg Group | J. C. Jacobsen
+Volvo Cars | Assar Gabrielsson, Gustaf Larson
+Southwest Airlines | Herb Kelleher
+Dodge | Horace Elgin Dodge, John Francis Dodge
+Vespa | Enrico Piaggio
+Texas Instruments | Cecil Howard Green
+Xerox | Joseph C. Wilson
+LG Electronics | Koo In-hwoi
+Credit Suisse | Alfred Escher
+Walt Disney Studios Motion Pictures | Roy O. Disney
+AOL | Steve Case, Jim Kimsey, Marc Seriff
+Pirelli | Giovanni Battista Alberto Pirelli
+Airbnb | Brian Chesky, Nathan Blecharczyk, Joe Gebbia
+Johnson & Johnson | Edward Mead Johnson, James Wood Johnson, Robert Wood Johnson I
+Comcast | Ralph J. Roberts, Julian A. Brodsky
+ByteDance | Zhang Yiming
+Groupe PSA | Peugeot, Citroën
+Ajinomoto | Kikunae Ikeda
+Lukoil | Vagit Alekperov
+Viacom | Sumner Redstone
+Heineken International | Gerard Adriaan Heineken
+Bridgestone | Shōjirō Ishibashi
+Reebok | Joseph William Foster
+MyHeritage | Gilad Japhet
+Levi Strauss & Co. | Levi Strauss
+Petrobras | Getúlio Vargas
+Hulu | Jason Kilar
+Vivendi | Napoleon III
+News Corporation | Rupert Murdoch
+RCA Records | Emile Berliner, Eldridge R. Johnson
+Logitech | Daniel Borel, Pierluigi Zappacosta, Giacomo Marini
+Canonical Ltd. | Mark Shuttleworth
+Lehman Brothers | Henry Lehman, Emanuel Lehman, Mayer Lehman
+Citigroup | Sanford I. Weill
+AvtoVAZ | Council of Ministers of the USSR, Central Committee of the Communist Party of the Soviet Union
+smart | Mercedes-Benz Group, Swatch
+Allianz SE | Carl von Thieme, Wilhelm von Finck
+Stellantis | Groupe PSA, Fiat Chrysler Automobiles
+Fender Musical Instruments Corporation | Leo Fender
+FedEx | Frederick W. Smith
+Wells Fargo | William Fargo, Henry Wells
+Daewoo | Kim Woo-choong
+Geely | Li Shufu
+Maersk | Arnold Peter Møller
+Sberbank | Central Bank of Russia
+Colgate-Palmolive Company | William Colgate
+vivo | Duan Yongping, Shen Wei
+Alaska Airlines | Linious McGee
+ArcelorMittal | Lakshmi Mittal
+Virgin Records | Richard Branson, Tom Newman, Nik Powell
+Calvin Klein | Calvin Klein, Barry K. Schwartz
+Miramax | Harvey Weinstein, Bob Weinstein
+Leica Camera | Ernst Leitz senior
+Hudson's Bay Company | Pierre-Esprit Radisson, Médard des Groseilliers
+Mattel | Elliot Handler, Harold Matson
+The Trump Organization | Fred Trump, Elizabeth Christ Trump
+Hardee's | Wilbur Hardee
+OnePlus | Pete Lau, Carl Pei
+Swarovski | Daniel Swarovski
+Tiffany & Co. | Charles Lewis Tiffany, John B. Young
+Koenigsegg | Christianvon Koenigsegg
+Citibank | Samuel Osgood
+Converse | Marquis Mills Converse
+Goodyear Tire and Rubber Company | Frank Seiberling
+Commodore International | Jack Tramiel
+Kawasaki Heavy Industries | Shōzō Kawasaki
+Electrolux | Axel Wenner-Gren
+Deere & Company | John Deere
+Vinci | Louis Loucheur
+ATI Technologies | Kwok Yuen Ho
+United Parcel Service | James E. Casey
+Compaq | Jim Harris, Rod Canion
+Telefónica | Gumersindo Rico González
+BYD Auto | Ng
+3M | John Dwan
+De Beers | Cecil John Rhodes
+Heckler & Koch | Edmund Heckler, Alex Seidel, Theodor Koch
+Blue Origin | Jeff Bezos
+RKO Pictures | Joseph P. Kennedy Sr., David Sarnoff
+Tatra | Ignaz Schustala
+Jack Daniel's | Jack Daniel
+BioNTech | Uğur Şahin, Özlem Türeci
+AXA | Claude Bébéar
+Inditex | Amancio Ortega
+VMware | Diane Greene, Mendel Rosenblum
+Borgward | Carl F. W. Borgward
+ASML Holding | Koninklijke Philips NV, ASM International
+Total Nonstop Action Wrestling | Jeff Jarrett, Jerry Jarrett, Bob Ryder
+Ferrero SpA | Pietro Ferrero
+BlackBerry | Mike Lazaridis
+CouchSurfing | Casey Fenton
+Starz Entertainment | Frank Giustra
+Costco | James Sinegal, Jeffrey Brotman
+Paramount Global | Shari Redstone
+Bild | Axel Springer
+Douglas | Donald Wills Douglas, Sr.
+Kering | François Pinault
+Hennessy | Richard Hennessy
+Omegle | Leif K-Brooks
+Ilyushin | Government of the Soviet Union, Sergey Ilyushin
+United States Postal Service | United States Congress
+Red Bull GmbH | Dietrich Mateschitz, Chaleo Yoovidhya
+Virgin Group | Richard Branson, Nik Powell
+Enron | Kenneth Lay
+Eni | Enrico Mattei
+Ray-Ban | Bausch & Lomb, United States Army Air Corps
+Dailymotion | Benjamin Bejbaum, Olivier Poitrey
+Moët & Chandon | Claude Moët
+Toho | Ichizō Kobayashi
+NeXT | Steve Jobs
+Haribo | Hans Riegel
+Hoffmann-La Roche | Fritz Hoffmann-La Roche
+SpaceX Super Intelligence | Elon Musk, Igor Babuschkin, Tony Wu
+SoftBank Group | Masayoshi Son
+General Dynamics | John Philip Holland
+Cunard Line | Samuel Cunard
+Marvel Entertainment | Martin Goodman
+Gibson Brands | Orville Gibson
+Merck & Co. | George Merck
+Duracell | Samuel Ruben, Philip Mallory
+Seagate Technology | Alan Shugart
+Emlyon Business School | chamber of commerce of Lyon
+Mahindra & Mahindra | Jagdish Chandra Mahindra
+Sanyo | Toshio Iue
+Bank of China | Chen Jintao
+DJI | Frank Wang
+McAfee, LLC | John McAfee
+Mercedes-AMG | Erhard Melcher, Hans-Werner Aufrecht
+Carl Zeiss AG | Carl Zeiss
+Fiat Chrysler Automobiles | Stellantis North America, Fiat S.p.A.
+Polaroid Corporation | Edwin H. Land
+Patek Philippe | Adrien Philippe, Antoine Patek
+Gap Inc. | Donald Fisher, Doris F. Fisher
+Philip Morris International | Philip Morris
+Airbus Helicopters | Aérospatiale, Messerschmitt-Bölkow-Blohm
+Glencore | Marc Rich, Pincus Green
+Benetton Group | Benetton family
+Chupa Chups | Enric Bernat
+United Press International | E. W. Scripps
+Seiko | Kintaro Hattori
+Lonely Planet | Tony Wheeler, Maureen Wheeler
+Enel | Government of Italy
+Novell | Dennis Fairclough
+Under Armour | Kevin Plank
+Pioneer Corporation | Nozomu Matsumoto
+Vans | Paul Van Doren
+GoPro | Nick Woodman
+Coinbase | Fred Ehrsam, Brian Armstrong
+Bomis | Jimmy Wales, Tim Shell, Michael E. Davis
+Rosatom | Vladimir Putin
+METRO Group | Otto Beisheim
+Standard Chartered | James Wilson
+American International Group | Cornelius Vander Starr
+The Boring Company | SpaceX, Elon Musk
+Endemol | John de Mol Jr.
+Digital Equipment Corporation | Ken Olsen, Harlan Anderson
+The Vanguard Group | John C. Bogle
+Marriott International | J. Willard Marriott
+Ben & Jerry's | Ben Cohen, Jerry Greenfield
+Bacardi | Facundo Bacardi
+Eli Lilly and Company | Eli Lilly
+Discovery, Inc. | John Hendricks
+Macromedia | Marc Canter
+Zumba | Alberto “Beto”Perez
+Verisign | James Bidzos
+FN Herstal | Henri Pieper
+United Aircraft Corporation | Vladimir Putin
+Honeywell | Albert Butz, Mark C. Honeywell
+Dassault Systèmes | Marcel Dassault
+Steinway & Sons | Henry E. Steinway
+Pernod Ricard | Paul Ricard
+Academi | Erik Prince, Al Clark
+Lollapalooza | Perry Farrell
+Henkel KGaA | Fritz Henkel
+Pratt & Whitney | Frederick Rentschler
+JBL | James Bullough Lansing
+Rakuten Group, Inc. | Hiroshi Mikitani
+Boston Dynamics | Marc Raibert
+BHP Group | William Jamieson
+T-Mobile | Deutsche Telekom
+Bershka | Amancio Ortega
+Telefunken | Georg von Arco
+Tommy Hilfiger B.V. | Tommy Hilfiger
+Yukos | Mikhail Khodorkovsky
+Hormel | George A. Hormel
+Rolls-Royce Limited | Charles Rolls, Henry Royce
+The North Face, Inc. | Douglas Tompkins, Susie Tompkins Buell
+Merrill | Charles E. Merrill, Edmund C. Lynch
+Mil Moscow Helicopter Plant | Mikhail Mil
+Grumman | Leroy Grumman
+Kellogg's | Will Keith Kellogg
+Bouygues | Francis Bouygues
+RCA Corporation | Owen D. Young
+Breitling | Léon Breitling
+STMicroelectronics | SGS Microelettronica
+Texaco | Arnold Schlaet, Joseph Stephen Cullinan
+SolarCity | Lyndon Rive
+Razer Inc. | Min-Liang Tan
+Arm Holdings | Robin Saxby
+Meizu | Jack Wong
+Simca | Fiat
+Russian-American Company | Grigory Shelikhov, Nikolai Rezanov
+S.P. Korolev Rocket and Space Corporation Energia | Sergei Korolev
+Honor | Huawei
+Singer Corporation | Isaac Singer, Edward C. Clark
+SK Hynix | Jeong Ju-yung
+Kamov | Nikolay Kamov
+Dow Chemical Company | Herbert Henry Dow
+Bic | Marcel Bich
+Tim Hortons | Tim Horton, Ron Joyce
+Bata Limited | Tomáš Baťa
+Salesforce | Marc Benioff
+Ibanez | Hoshino Gakki
+Firestone Tire and Rubber Company | Harvey Samuel Firestone
+Palo Alto Research Center | Jack Goldman
+Smith & Wesson | Daniel B. Wesson, Horace Smith
+BBK Electronics | Duan Yongping
+GoDaddy | Bob Parsons
+Primark | Arthur Ryan
+Flipkart | Sachin Bansal, Binny Bansal
+Bandai | Naoharu Yamashina
+Bitdefender | Florin Talpeș, Măriuca Talpeș
+Hasselblad | Victor Hasselblad
+Sennheiser | Fritz Sennheiser
+Liebherr Group | Hans Liebherr
+AEG | Emil Rathenau
+Roland Corporation | Ikutaro Kakehashi
+Time Inc. | Briton Hadden, Henry Luce
+Banca Monte dei Paschi di Siena | Republic of Siena
+Victorinox | Karl Elsener
+Nuclear Blast | Marcus Staiger
+All Elite Wrestling | Shahid Khan, Tony Khan
+Accor | Gérard Pélisson, Paul Dubrule
+Tele2 | Jan Stenbeck
+Hindustan Aeronautics Limited | Walchand Hirachand
+Vale | Federal Government of Brazil
+Le Coq sportif | Émile Camuset
+Tripadvisor | Stephen Kaufer, Langley Steinert
+Opera | Jon Stephenson von Tetzchner, Geir Ivarsøy
+Stihl | Andreas Stihl
+Swatch | Nicolas Hayek
+Colt's Manufacturing Company | Samuel Colt
+Alexander McQueen | Alexander McQueen
+Jysk | Lars Larsen
+Koch, Inc. | Fred Chase Koch
+Olivetti | Camillo Olivetti
+Hilti | Martin Hilti, Eugen Hilti
+TCL Technology | Li Dongsheng
+Harland and Wolff | Edward Harland, Gustav Wilhelm Wolff
+Ural Airlines | Sergey Skuratov
+České dráhy | Ministry of Transport of the Czech Republic
+Teva Pharmaceutical Industries Ltd. | Günther Friedländer
+Cambridge Analytica | Alastair MacWillson
+WikiTribune | Jimmy Wales
+Mediaset | Silvio Berlusconi
+Grundig | Max Grundig
+Märklin | Theodor Friedrich Wilhelm Märklin, Caroline Märklin
+Velcro | George de Mestral
+Pemex | Lázaro Cárdenas segundo
+X Corp. | Elon Musk
+Bank of Latvia | Korff
+Mitsubishi Heavy Industries | Iwasaki Yatarō
+Haier | Zhang Ruimin
+SKF | Assar Gabrielsson, Sven Gustaf Wingqvist
+Stratfor | George Friedman
+Beriev | Georgy Beriev
+Tata Steel | Dorabji Tata
+Northrop | Jack Northrop
+Dolby | Ray Dolby
+Evergrande Group | Hui Ka Yan
+Faber-Castell | Kaspar Faber
+Turkcell | Mehmet Emin Karamehmet
+Braun | Max Braun
+Carl Walther GmbH | Carl Walther
+Nordea | Hans Dalborg
+Ferrovie dello Stato Italiane | Government of Italy
+Grupo Bimbo | Lorenzo Servitje
+Pride Fighting Championships | Nobuyuki Sakakibara
+ESET | Miroslav Trnka, Peter Paško, Rudolf Hrubý
+Assicurazioni Generali | Giuseppe Lazarus Morpurgo
+Shopify | Tobias Lütke
+Reckitt | Johann Benckiser
+Guess | Georges Marciano, Maurice Marciano
+UnitedHealth Group | Richard T. Burke
+Hugging Face | Thomas Wolf, Clement Delangue
+Industrial Light & Magic | George Lucas
+Beats Electronics | Dr. Dre
+VAIO | Sony Group
+Beiersdorf | Paul Carl Beiersdorf
+News Corp | Rupert Murdoch
+HP Inc. | Hewlett-Packard
+Warner Records Inc. | Jack Warner
+Miele | Carl Miele, Reinhard Zinkann
+Penguin Random House | Bertelsmann, Pearson plc
+World Championship Wrestling | Ted Turner
+Beko | Vehbi Koç
+Westinghouse Electric Corporation | George Westinghouse
+Learjet | Bill Lear
+Thomas Cook Group | Thomas Cook
+Valentino | Valentino
+Remington Arms | Eliphalet Remington
+Blackstone Inc. | Peter George Peterson, Stephen A. Schwarzman
+Gruppo Intesa Sanpaolo | Sanpaolo IMI, Banca Intesa
+Naftogaz of Ukraine | Cabinet of Ministers of Ukraine
+Abarth | Carlo Abarth
+The Hershey Company | Milton S. Hershey
+Swisscom | Postal Telegraph and Telephone
+Two Steps from Hell | Thomas Bergersen, Nick Phoenix
+Tata Consultancy Services | Tata Sons, F. C. Kohli
+Cargill | William Wallace Cargill
+Barilla Group | Pietro Barilla sr.
+American Society for Testing and Materials | Charles Benjamin Dudley
+Ülker | Sabri Ülker
+Best Buy | Richard M. Schulze
+Youku | Victor Koo
+Mango | Isak Andic
+Longines | Auguste Agassiz
+Xilinx | James V. Barnett II
+Sheraton Hotels and Resorts | Ernest Henderson
+Polygon | Sandeep Nailwal
+SLB | Schlumberger brothers
+Hispano-Suiza | Marc Birkigt, Damián Mateu
+América Móvil | Carlos Slim
+Otis Worldwide Corporation | Elisha Otis
+IMI Systems | Haganah
+Dell EMC | Richard Egan, Roger Marino
+Extreme Championship Wrestling | Paul Heyman, Tod Gordon
+Konica Minolta | Konica
+Swiss Re | Credit Suisse
+Mediterranean Shipping Company | Gianluigi Aponte
+VIA Technologies | Cher Wang
+Mitsui Group | Masuda Takashi
+Transneft | Government of Russia
+Hachette | Louis Christophe François Hachette
+Heidelberg Materials | Johann Philipp Schifferdecker
+San Miguel Corporation | Eduardo Cojuangco, Jr.
+Sanrio | Shintaro Tsuji
+Abercrombie & Fitch | David T. Abercrombie, Ezra Fitch
+CrowdStrike | Dmitri Alperovitch, George Kurtz
+Barnes & Noble | Leonard Riggio, Gilbert Clifford Noble, William Robbins Barnes
+Holiday Inn | Kemmons Wilson
+Ricoh | Kiyoshi Ichimura
+Suntory | Shinjirō Torii
+Similarweb | Or Offer
+Nothing Technology Ltd. | Carl Pei
+Wildberries | Tatjana Kim, Vladislav Bakalchuk
+Akamai Technologies | Daniel Lewin, F. Thomson Leighton, Randall Kaplan
+Billa | Karl Wlaschek
+Mozilla Corporation | Mozilla Foundation
+Hewlett Packard Enterprise | Hewlett-Packard
+Henschel & Sohn | Carl Henschel, Werner Henschel
+Blohm+Voss | Hermann Blohm
+Enercon | Aloys Wobben
+Gallup | George Gallup
+Rusal | Oleg Deripaska
+Canadian National Railway | Government of Canada
+Pinkerton Government Services | Allan Pinkerton
+Škoda Works | Emil Škoda, House of Waldstein
+POSCO | Park Tae-joon
+Norsk Hydro | Sam Eyde
+Parmalat | Calisto Tanzi
+BT Group | William Fothergill Cooke, John Lewis Ricardo
+Mondragon Corporation | José María Arizmendiarrieta
+Lavazza | Luigi Lavazza
+Comac | Aviation Industry Corporation of China, Ltd.
+Parker Pen Company | George Safford Parker
+Audemars Piguet | Jules Audemars
+Toei Company | Keita Gotō
+Smirnoff | Pyotr Arsenievich Smirnov
+Loro Piana | Pietro Loro Piana
+J.C. Bamford Excavators | Joseph Cyril Bamford
+Citrix Systems | Ed Iacobucci
+Gartner | Gideon Gartner
+NetEase | Ding Lei
+BuzzFeed | Jonah Peretti, John Seward Johnson III
+Stripe | Patrick Collison, John Collison
+Mizuno Corporation | Rihachi Mizuno
+Nio Inc. | William Li
+
+@topic technology
+@sub Companies
+@fwd In what year was {0} founded? => {1}.
+@rev
+Google | 1998
+Apple Inc. | 1976
+Toyota | 1937
+The Walt Disney Company | 1923
+McDonald's | 1940
+Juventus FC | 1897
+Amazon | 1994
+Mercedes-Benz | 1926
+SpaceX | 2002
+Ford Motor Company | 1903
+Baskin-Robbins | 1945
+Audi AG | 1909
+Sony Group | 1946
+IBM | 1911
+Nokia | 1865
+Tesla | 2003
+Adidas AG | 1924, 1949
+Grupo Televisa | 1973
+Intel | 1968
+Ferrari | 1947
+Huawei | 1987
+East India Company | 1600
+Pixar | 1986
+eBay | 1995
+Dutch East India Company | 1602
+WWE | 1952
+General Motors | 1908
+Reuters | 1851
+Nike | 1964
+Meta Platforms | 2004
+Fiat | 1899
+Xiaomi | 2010
+Lamborghini | 1948
+Adobe | 1982
+Nvidia | 1993
+Hewlett-Packard | 1939
+TV Azteca | 1993
+Lenovo | 1984
+Suzuki Motor Corporation | 1909
+Škoda Auto | 1895, 1990
+Kia | 1944
+Panasonic Holdings Corporation | 1918
+Oracle Corporation | 1977
+Siemens | 1847
+AMD | 1969
+Alfa Romeo | 1910
+Gazprom | 1989
+Koninklijke Philips NV | 1891
+Motorola | 1928
+Metro-Goldwyn-Mayer | 1924
+Rotten Tomatoes | 1998
+Pfizer | 1849
+Alphabet Inc. | 2015
+Toshiba | 1875
+Gucci | 1921
+Bank of England | 1694
+Delta Air Lines | 1925
+Yandex | 2000
+Sun Microsystems | 1982
+Mercedes-Benz Group | 1998
+AB Volvo | 1927
+Alexa Internet | 1996
+Uber | 2009
+The Coca-Cola Company | 1886
+AT&T | 2005
+ASUS | 1989
+Baidu | 2000
+Major League Soccer | 1993
+Canon Inc. | 1937
+ExxonMobil | 1882
+Mitsubishi | 1870, 1950
+Puma | 1948
+Cisco | 1984, 2021
+H&M | 1947
+Tata Motors Limited | 2024
+Alibaba Group | 1999
+Volkswagen Group | 1937
+Saudi Aramco | 1932, 1933, 1988
+Jeep | 1941
+Land Rover | 1978
+TotalEnergies | 1924
+HTC | 1997
+Robert Bosch | 1886
+GMM Grammy | 1983
+Bayer | 1863
+BP | 1909
+Rolex | 1905
+Visa Inc. | 1958
+Anthropic | 2021
+Unilever | 1929
+Sony Mobile Communications | 2001
+Uniqlo | 1984
+Chanel | 1899
+Kodak | 1880, 1882
+Mastercard | 1966, 1979
+oppo | 2004
+Maserati | 1914
+Stellantis North America | 2009
+Thai Airways | 1960
+Guinness | 1759
+Procter & Gamble | 1837
+Sony Music | 2009
+Samsung Electronics | 1969
+Michelin | 1889
+HSBC | 1865
+Goldman Sachs | 1869
+Rolls-Royce Motor Cars | 1998
+Ericsson | 1876
+Lancia | 1906
+Bank of America | 1998
+NASCAR | 1948
+Hitachi | 1910
+Victoria’s Secret | 1977
+Box Office Mojo | 1999
+Red Hat | 1993
+Tencent | 1998
+Carl's Jr. | 1941
+BASF | 1865
+WarnerMedia | 1990, 2016
+JPMorgan Chase | 1968, 2000
+Hermès | 1837
+Neuralink | 2016
+Sharp Corporation | 1912
+Lidl | 1973
+Czech Airlines | 1923, 1992
+Warner Bros. Discovery | 2022
+Domino's Pizza | 1960
+Google DeepMind | 2010
+Quora | 2009, 2010
+Vimeo | 2004
+AC Sparta Prague | 1893
+American Express | 1850
+SK Slavia Prague | 1892, 1995
+Berkshire Hathaway | 1955
+BlackRock | 1988
+Tesco | 1919
+LVMH | 1987
+Christian Dior | 1946, 1958
+Qualcomm | 1985
+Virgin Atlantic | 1984
+Pan Am | 1927
+Air Liquide | 1902
+Norwegian Broadcasting Corporation | 1933
+AstraZeneca | 1913
+DHL | 1969
+Dunkin' | 1950
+Dodge | 1900
+Xerox | 1906
+Carlsberg Group | 1847
+LG Electronics | 1958
+Texas Instruments | 1930
+Hanna-Barbera | 1957
+SkyTeam | 2000
+Volvo Cars | 1927, 2010
+Vespa | 1946
+PricewaterhouseCoopers | 1998
+Barclays | 1690
+Vilnius University | 1579
+Southwest Airlines | 1967
+Isuzu | 1934
+Industrial and Commercial Bank of China | 1984
+Dacia | 1966
+AOL | 1983, 1985
+Airbnb | 2008
+Johnson & Johnson | 1886
+Wizz Air | 2003
+Credit Suisse | 1856
+Pirelli | 1872, 1920
+Comcast | 1963
+Walt Disney Studios Motion Pictures | 1953
+ByteDance | 2016
+China Airlines | 1959
+Ajinomoto | 1917, 1925
+Lukoil | 1991
+Canadian Broadcasting Corporation | 1936
+Reebok | 1895
+Bridgestone | 1931
+Heineken International | 1864
+Fujitsu | 1935
+Viacom | 2005
+NEC | 1899
+7-Eleven | 1927
+Groupe PSA | 1976
+MyHeritage | 2003
+Supercell | 2010
+Levi Strauss & Co. | 1853
+Accenture | 2001
+Caterpillar Inc. | 1925
+Petrobras | 1953
+Saab Group | 1937
+China Southern Airlines | 1988
+Hulu | 2007
+Realme | 2018
+Canonical Ltd. | 2004
+Airbus | 1998
+Deutsche Telekom | 1995
+ZTE | 1985
+News Corporation | 1980
+RCA Records | 1901
+Verizon | 1983, 2000
+Lehman Brothers | 1850
+Citigroup | 1812, 1998
+Logitech | 1981
+Fuji Television | 1959
+Vivendi | 1981, 1987
+Orange | 1988
+ABB Group | 1988
+Kamaz | 1969
+AvtoVAZ | 1966
+Oneworld | 1999
+Maersk | 1904
+Daewoo | 1967
+smart | 1994
+FedEx | 1971
+Fender Musical Instruments Corporation | 1946
+Sberbank | 1991
+EL AL Israel Airlines Ltd. | 1948
+Sveriges Television | 1934, 1956, 1978
+Allianz SE | 1890, 1999
+Geely | 1986, 2003
+Wells Fargo | 1852
+Alaska Airlines | 1932
+Colgate-Palmolive Company | 1806, 1953
+vivo | 2009
+Stellantis | 2021
+ArcelorMittal | 2006
+Hudson's Bay Company | 1670
+Leica Camera | 1869
+Miramax | 1979
+AIESEC | 1948
+Virgin Records | 1972
+Central Bank of Russia | 1990
+Western Union | 1851, 1856
+Calvin Klein | 1968
+Mattel | 1945
+Hardee's | 1960
+The Trump Organization | 1923
+OnePlus | 2013
+Perplexity AI | 2022
+Koenigsegg | 1994
+Bloomberg L.P. | 1981
+Daihatsu | 1907
+Converse | 1910
+Fujifilm Corporation | 1934, 2006
+Standard Oil | 1870, 1882, 1890
+RIA Novosti | 1941
+Euronext | 2000
+Citibank | 1812, 1865
+Tiffany & Co. | 1837
+Swarovski | 1895, 1915
+BYD Auto | 2003
+White Star Line | 1869
+Compaq | 1982
+United Parcel Service | 1907
+3M | 1902
+Telefónica | 1924
+Goodyear Tire and Rubber Company | 1898
+Commodore International | 1958
+ATI Technologies | 1985
+ING Group | 1991
+Deere & Company | 1837, 1868
+BNP Paribas | 1848
+Electrolux | 1910
+Novartis | 1996
+Vinci | 1899
+Moderna | 2010, 2016
+Tatra | 1897, 2013
+Heckler & Koch | 1949
+Yle | 1926
+AXA | 1816
+Mercedes F1 Team | 1964
+De Beers | 1888
+Jack Daniel's | 1866
+TV Tokyo | 1964, 1973
+JVC | 1927
+Petronas | 1974
+Western Digital | 1970
+RKO Pictures | 1928
+Pegasus Airlines | 1989
+Blue Origin | 2000
+Safran | 2005
+BioNTech | 2008
+Islamic Development Bank | 1973, 1975
+Inditex | 1985
+CouchSurfing | 2003
+VMware | 1998
+Infosys limited | 1981
+Borgward | 1933
+thyssenkrupp AG | 1999
+Total Nonstop Action Wrestling | 2002, 2024
+Amazon Web Services | 2006
+Kappa | 1916
+Umbro | 1920
+Hasbro | 1923
+BlackBerry | 1984
+Starz Entertainment | 1997
+Ferrero SpA | 1946
+ASML Holding | 1984
+Costco | 1983
+RTL Group | 2000
+Fendi | 1925
+Paramount Global | 2019
+Omegle | 2009
+Bild | 1952
+DuPont | 1802, 2015
+FC Slovan Liberec | 1958
+SECAM | 1967
+ZiL | 1916
+Douglas | 1921
+Google Workspace | 2006
+Olympus Corporation | 1919
+Kering | 1955, 1962
+Hennessy | 1765
+State Bank of India | 1806, 1955
+Austrian Federal Railways | 1919, 2004
+Activision Blizzard | 2008
+Enron | 1985
+Ilyushin | 1933
+Virgin Group | 1970
+Ray-Ban | 1937
+Dailymotion | 2005
+United States Postal Service | 1971
+Eni | 1953
+Red Bull GmbH | 1987
+Moët & Chandon | 1743
+Toho | 1932
+Palantir Technologies | 2003
+Sanyo | 1947
+Diageo | 1997
+Haribo | 1920
+Raidió Teilifís Éireann | 1960
+SoftBank Group | 1981
+Aeroméxico | 1934
+Cunard Line | 1840
+Gibson Brands | 1902
+Hoffmann-La Roche | 1896
+BAE Systems | 1999
+SK Sigma Olomouc | 1919
+TAG Heuer | 1860
+Merck & Co. | 1891
+East Japan Railway Company | 1987
+General Dynamics | 1952
+PetroChina Company Limited | 1999
+Sinopec | 2000
+Bank of China | 1912
+Mahindra & Mahindra | 1945
+Duracell | 1930
+NeXT | 1985
+Seagate Technology | 1979
+EA Sports | 1991
+Marvel Entertainment | 1998
+Emlyon Business School | 1872
+DJI | 2006
+Shein | 2008
+SpaceX Super Intelligence | 2023
+UniCredit | 1998
+Lonely Planet | 1972
+Mercedes-AMG | 1967
+Anheuser-Busch InBev | 1977
+Seiko | 1881
+Gap Inc. | 1969
+Airbus Helicopters | 1989, 1992
+Pioneer Corporation | 1938
+Glencore | 1974
+Oricon | 1999
+Lay’s | 1934
+GoPro | 2002
+Novell | 1980
+Fila, Inc. | 1911
+New Balance | 1906
+United Press International | 1907
+Polaroid Corporation | 1937
+Enel | 1962
+McAfee, LLC | 1987
+Patek Philippe | 1839
+Omega SA | 1848
+Carl Zeiss AG | 1846
+Benetton Group | 1965
+Vans | 1966
+Chupa Chups | 1958
+Under Armour | 1996
+Philip Morris International | 2008
+CrossFit | 2000
+Fiat Chrysler Automobiles | 2014
+Coinbase | 2012
+Saudi Arabian Grand Prix | 2021
+ITA Airways | 2020
+
+@topic technology
+@sub Companies
+@fwd In which city is {0} headquartered? => {1}.
+@rev
+Google | Mountain View, Googleplex
+Apple Inc. | Cupertino
+Toyota | Toyota
+The Walt Disney Company | Burbank
+McDonald's | Chicago
+Juventus FC | Turin
+Amazon | Seattle
+Mercedes-Benz | Stuttgart
+SpaceX | Starbase
+Ford Motor Company | Dearborn
+Baskin-Robbins | Canton
+Audi AG | Ingolstadt
+Sony Group | Minato
+IBM | Armonk
+Nokia | Espoo
+Tesla | Austin
+Adidas AG | Herzogenaurach
+Grupo Televisa | Mexico City
+Intel | Santa Clara
+Ferrari | Maranello
+Huawei | Shenzhen
+East India Company | London
+Pixar | Emeryville
+eBay | San Jose
+Dutch East India Company | Oost-Indisch Huis
+General Motors | Detroit
+WWE | Stamford
+Reuters | London
+Nike | Beaverton
+Meta Platforms | Menlo Park
+Fiat | Turin
+Xiaomi | Beijing
+Adobe | San Jose
+Lamborghini | Sant'Agata Bolognese
+Nvidia | Santa Clara
+Hewlett-Packard | Palo Alto
+TV Azteca | Mexico City
+Lenovo | Beijing
+Suzuki Motor Corporation | Hamamatsu
+Škoda Auto | Mladá Boleslav
+Kia | Seoul
+Oracle Corporation | Austin
+Siemens | Munich
+Panasonic Holdings Corporation | Kadoma
+AMD | Santa Clara
+Alfa Romeo | Turin
+Gazprom | Saint Petersburg
+Koninklijke Philips NV | Amsterdam, Eindhoven
+Motorola | Schaumburg
+Metro-Goldwyn-Mayer | Los Angeles
+Rotten Tomatoes | San Francisco
+Pfizer | New York City
+Alphabet Inc. | Mountain View
+Toshiba | Minato
+Gucci | Italy, Florence
+Bank of England | Bank of England building in London
+Delta Air Lines | Atlanta
+Yandex | Moscow
+Sun Microsystems | Santa Clara
+Mercedes-Benz Group | Stuttgart
+AB Volvo | Gothenburg
+Alexa Internet | San Francisco, California
+Uber | San Francisco
+The Coca-Cola Company | Atlanta
+ASUS | Taipei
+AT&T | Dallas
+Baidu | Beijing
+Major League Soccer | Pennsylvania Plaza
+Canon Inc. | Ota, Krefeld
+ExxonMobil | Spring
+Mitsubishi | Tokyo
+Puma | Herzogenaurach
+Cisco | San Jose
+H&M | Stockholm
+Tata Motors Limited | Bombay House
+Alibaba Group | Binjiang District
+Volkswagen Group | Wolfsburg
+Aston Martin Lagonda | Gaydon
+Saudi Aramco | Dhahran
+Jeep | Toledo
+Land Rover | Coventry, Solihull, Gaydon
+TotalEnergies | Courbevoie
+HTC | New Taipei City
+Robert Bosch | Gerlingen
+GMM Grammy | GMM Grammy Place
+Rolex | Geneva
+Bayer | Leverkusen
+BP | London
+Visa Inc. | Mission Rock
+Anthropic | San Francisco
+Unilever | London, Rotterdam
+Sony Mobile Communications | Minato
+Uniqlo | Yamaguchi, Midtown Tower
+Kodak | New York City, Rochester
+Mastercard | Purchase
+Chanel | Paris, Neuilly-sur-Seine
+oppo | Dongguan, Chang'an Town
+Maserati | Modena, Bologna
+Stellantis North America | Chrysler Headquarters and Technology Center
+Thai Airways | Chatuchak
+Guinness | Guinness Brewery
+Procter & Gamble | Ohio, Cincinnati
+Sony Music | New York City
+Samsung Electronics | Seoul, Suwon
+Michelin | Clermont-Ferrand
+HSBC | 8 Canada Square
+Goldman Sachs | New York City, 200 West Street
+Rolls-Royce Motor Cars | Chichester
+Lancia | Turin
+Ericsson | Stockholm, Kista
+Bank of America | Charlotte
+NASCAR | Charlotte
+Hitachi | Marunouchi
+Victoria’s Secret | Reynoldsburg
+Red Hat | Raleigh
+Tencent | Grand Cayman, Maling
+Carl's Jr. | Carpinteria
+BASF | Ludwigshafen
+WarnerMedia | New York City, Delaware
+JPMorgan Chase | New York City
+Hermès | Paris
+Neuralink | San Francisco, California, Pioneer Building
+Sharp Corporation | Osaka
+Lidl | Neckarsulm
+Czech Airlines | Prague
+Warner Bros. Discovery | New York City
+Domino's Pizza | Ann Arbor Charter Township, Domino's Farms
+Google DeepMind | London, Googleplex
+Quora | Mountain View
+Vimeo | New York
+AC Sparta Prague | Prague
+American Express | New York City
+SK Slavia Prague | Prague
+Tesco | Welwyn Garden City
+Berkshire Hathaway | Omaha
+BlackRock | New York City
+LVMH | Headquarters of LVMH
+Christian Dior | Paris
+Qualcomm | San Diego
+Pan Am | New York City
+Virgin Atlantic | Crawley
+Air Liquide | quai d'Orsay
+Norwegian Broadcasting Corporation | NRK Marienlyst
+DHL | Post Tower
+Dunkin' | Quincy, Canton
+AstraZeneca | Cambridge, Cambridge Biomedical Campus
+Dodge | Dodge Building
+Xerox | Norwalk
+Carlsberg Group | Copenhagen
+LG Electronics | Seoul
+Texas Instruments | Dallas
+PricewaterhouseCoopers | London
+SkyTeam | Amstelveen
+Volvo Cars | Gothenburg
+Vespa | Pontedera
+Barclays | London, One Churchill Place
+Southwest Airlines | Dallas
+Vilnius University | Vilnius
+Hanna-Barbera | Los Angeles, Sherman Oaks Galleria
+Industrial and Commercial Bank of China | Beijing
+Dacia | Mioveni
+AOL | New York City
+Airbnb | San Francisco
+Isuzu | Yokohama
+Credit Suisse | Zurich
+Johnson & Johnson | New Brunswick
+Wizz Air | Budapest Ferenc Liszt International Airport
+Pirelli | Milan
+Comcast | Philadelphia
+Walt Disney Studios Motion Pictures | Burbank
+ByteDance | Beijing
+China Airlines | CAL Park
+Lukoil | Moscow
+Bridgestone | Tokyo
+Heineken International | Amsterdam
+Fujitsu | Shiodome City Center
+Canadian Broadcasting Corporation | Ottawa
+Reebok | Boston
+Ajinomoto | Ajinomoto Headquarters Building
+Viacom | One Astor Plaza
+NEC | Tokyo
+7-Eleven | Dallas, Irving
+Groupe PSA | Rueil-Malmaison
+MyHeritage | Or Yehuda
+Supercell | Ruoholahti
+Levi Strauss & Co. | San Francisco, Levi's Plaza
+Accenture | Dublin
+Caterpillar Inc. | Irving
+Petrobras | Rio de Janeiro
+Saab Group | Stockholm
+China Southern Airlines | Guangzhou
+Hulu | Santa Monica
+Realme | Shenzhen
+Airbus | Leiden
+Deutsche Telekom | Bonn
+ZTE | Shenzhen
+Canonical Ltd. | London
+Verizon | New York City
+Morgan Stanley | New York City
+News Corporation | New York City, Adelaide, 1211 Avenue of the Americas
+RCA Records | New York City
+Fuji Television | FCG Building
+Lehman Brothers | New York City
+Citigroup | 388 Greenwich Street
+Logitech | Lausanne, Newark
+Vivendi | Paris
+Orange | Issy-les-Moulineaux
+AliExpress | Hangzhou
+AvtoVAZ | Russia, Tolyatti, AvtoVAZ headquarter
+Oneworld | Fort Worth
+Maersk | Copenhagen
+ABB Group | Västerås, Zurich
+Kamaz | Naberezhnye Chelny
+Daewoo | Seoul
+smart | Stuttgart
+Fender Musical Instruments Corporation | Los Angeles
+FedEx | Memphis
+Geely | Hangzhou
+Wells Fargo | San Francisco
+Allianz SE | Munich
+Sberbank | Moscow
+EL AL Israel Airlines Ltd. | Tel Aviv, Ben Gurion Airport, Lod
+Sveriges Television | Stockholm
+Alaska Airlines | Seattle, SeaTac
+Colgate-Palmolive Company | New York City
+vivo | Dongguan
+Stellantis | Amsterdam
+Hudson's Bay Company | Toronto, Brampton
+ArcelorMittal | Luxembourg
+Leica Camera | Wetzlar
+Miramax | United States, Los Angeles, Toronto
+AIESEC | Montreal
+Virgin Records | Los Angeles
+Central Bank of Russia | Bank of Russia Building
+Western Union | Denver
+Mattel | El Segundo
+Calvin Klein | New York City
+Hardee's | St. Louis
+The Trump Organization | Trump Tower
+OnePlus | Shenzhen
+Perplexity AI | San Francisco
+Bloomberg L.P. | New York City, 731 Lexington Avenue
+Daihatsu | Osaka
+Koenigsegg | Ängelholm
+Converse | Boston
+Fujifilm Corporation | Tokyo, Minato
+Standard Oil | New York City, Ohio, Cleveland
+Euronext | place des Reflets
+Citibank | New York City, Sioux Falls
+RIA Novosti | Moscow
+Swarovski | Wattens
+Tiffany & Co. | New York City
+BYD Auto | Xi'an, Shenzhen
+White Star Line | Liverpool
+Compaq | Houston
+United Parcel Service | Sandy Springs
+3M | Maplewood
+Telefónica | Madrid, Telefónica Building
+Kawasaki Heavy Industries | Tokyo, Kobe, Kobe Crystal Tower
+Commodore International | West Chester
+ATI Technologies | Markham
+Deere & Company | Moline
+BNP Paribas | Paris
+ING Group | Amsterdam
+Electrolux | Stockholm
+Novartis | Basel
+Goodyear Tire and Rubber Company | Akron
+Vinci | Nanterre
+Moderna | Cambridge
+Yle | Länsi-Pasila
+Heckler & Koch | Oberndorf am Neckar
+Tatra | Kopřivnice
+AXA | Paris
+Jack Daniel's | Jack Daniel's Distillery
+Mercedes F1 Team | Brackley
+De Beers | London
+Western Digital | San Jose
+JVC | Yokohama
+Petronas | Kuala Lumpur
+RKO Pictures | Manhattan
+Pegasus Airlines | Istanbul
+Blue Origin | Washington, Kent
+TV Tokyo | Sumitomo Fudosan Roppongi Grand Tower
+Safran | Paris
+BioNTech | Mainz
+CouchSurfing | San Francisco
+VMware | Palo Alto
+Infosys limited | Bengaluru
+Borgward | Bremen
+thyssenkrupp AG | Essen
+Islamic Development Bank | Jeddah
+Inditex | Arteixo
+Total Nonstop Action Wrestling | Nashville
+Amazon Web Services | Seattle
+Hasbro | Pawtucket
+BlackBerry | Waterloo
+Starz Entertainment | Santa Monica
+Umbro | Manchester
+Ferrero SpA | Alba
+ASML Holding | Veldhoven
+Costco | Issaquah
+Kappa | Turin
+Fendi | Rome
+RTL Group | Luxembourg, Kirchberg
+Paramount Global | New York City, One Astor Plaza
+Bild | Berlin
+DuPont | Wilmington
+FC Slovan Liberec | Liberec
+ZiL | Moscow
+Douglas | Long Beach, Santa Monica
+Kering | Paris
+Olympus Corporation | Shinjuku
+Hennessy | Cognac
+State Bank of India | Mumbai
+Austrian Federal Railways | ÖBB Konzernzentrale Hauptbahnhof Wien
+Enron | Houston
+Activision Blizzard | Santa Monica
+Ilyushin | Moscow
+Virgin Group | London
+Dailymotion | Paris
+Ray-Ban | Milan
+United States Postal Service | L'Enfant Plaza
+Eni | Rome, San Donato Milanese
+Toho | Toho Hibiya Building
+Red Bull GmbH | Fuschl am See
+Moët & Chandon | Épernay
+Palantir Technologies | Miami
+Sanyo | Osaka
+Diageo | London
+Haribo | Grafschaft
+Aeroméxico | Mexico City
+SK Sigma Olomouc | Olomouc
+Raidió Teilifís Éireann | Donnybrook
+SoftBank Group | Minato
+BAE Systems | Farnborough
+Bank of China | Xicheng District
+Gibson Brands | Tennessee, Nashville
+Hoffmann-La Roche | Basel
+East Japan Railway Company | JR East Headquarters Building
+Merck & Co. | Rahway
+TAG Heuer | Biel/Bienne, La Chaux-de-Fonds, Marin-Epagnier
+General Dynamics | Reston
+PetroChina Company Limited | Beijing, Dongcheng District
+Mahindra & Mahindra | Mumbai
+Duracell | Chicago, Bethel
+Sinopec | Beijing
+EA Sports | Burnaby
+NeXT | Palo Alto, Redwood City
+Seagate Technology | Cupertino
+Cunard Line | Southampton
+Marvel Entertainment | New York City
+Emlyon Business School | Lyon
+DJI | Beijing, Shenzhen
+Shein | People's Republic of China, Singapore
+SpaceX Super Intelligence | San Francisco Bay Area
+Lonely Planet | Melbourne
+Mercedes-AMG | Affalterbach
+UniCredit | UniCredit Tower
+Anheuser-Busch InBev | Brussels, Leuven
+Seiko | Ginza
+Airbus Helicopters | Marignane
+Pioneer Corporation | Kawasaki
+Glencore | Baar
+Oricon | Roppongi
+Gap Inc. | San Francisco
+New Balance | Boston
+Fila, Inc. | Seoul
+United Press International | Washington, D.C.
+Polaroid Corporation | Concord, Minnetonka
+Novell | Provo, Waltham
+Enel | Rome
+Benetton Group | Treviso
+McAfee, LLC | San Jose, Santa Clara
+Carl Zeiss AG | Oberkochen
+Patek Philippe | Geneva
+Omega SA | Biel/Bienne
+Chupa Chups | Barcelona
+Vans | Costa Mesa
+GoPro | San Mateo
+CrossFit | Santa Cruz
+Philip Morris International | Lausanne, Stamford
+Under Armour | Baltimore
+Fiat Chrysler Automobiles | London, Amsterdam
+Coinbase | San Francisco
+ITA Airways | Palazzo delle Finanze
+
+@topic technology
+@sub Operating systems
+@fwd Who develops {0}? => {1}.
+@rev
+Windows 7 | Microsoft
+Windows 10 | Microsoft
+Windows 8 | Microsoft
+GNU | GNU Project
+Windows 95 | Microsoft
+Windows 1.0 | Microsoft, NEC
+Windows 2.0 | Microsoft
+Windows 8.1 | Microsoft
+Windows Server 2003 | Microsoft
+Windows Mobile | Microsoft
+Windows NT 4.0 | Microsoft
+Windows Server 2008 | Microsoft
+Haiku | Haiku Inc., Michael Phipps
+Windows 3.0 | Microsoft
+CP/M | Gary Kildall, Digital Research
+FreeDOS | Jim Hall
+Windows 10 Mobile | Microsoft
+Android Nougat | Google, Open Handset Alliance
+Android Marshmallow | Google, Open Handset Alliance
+Android Oreo | Google, Open Handset Alliance
+Windows Embedded Compact | Microsoft
+Windows NT 3.1 | Microsoft
+Android TV | Google
+AmigaOS | Commodore International, Hyperion Entertainment, Haage & Partner
+Multics | Massachusetts Institute of Technology, General Electric, Bell Labs
+Windows Home Server | Microsoft
+Palm OS | Access, Palm, Inc.
+Windows Neptune | Microsoft
+Windows Fundamentals for Legacy PCs | Microsoft
+Android Auto | Google
+Windows 3.1x | Microsoft
+Windows 8 RT | Microsoft
+Bada | Samsung Electronics
+Windows 3.x | Microsoft
+Android KitKat | Google, Open Handset Alliance
+Fuchsia | Google
+Android 11 | Open Handset Alliance
+webOS | LG Electronics
+Android Ice Cream Sandwich | Google
+Windows Server 2016 | Microsoft
+Android 10 | Google, Open Handset Alliance
+Mac OS X Leopard | Apple Inc.
+Mac OS X Lion | Apple Inc.
+BlackBerry OS | BlackBerry
+Windows 2.1 | Microsoft
+QNX | BlackBerry, QNX Software Systems
+NetWare | Novell
+Classic Mac OS | Apple Inc.
+TempleOS | Terry A. Davis
+Mac OS X Snow Leopard | Apple Inc.
+Windows NT 3.5 | Microsoft
+Mac OS X 10.0 | Apple Inc.
+EMUI | Huawei
+Mac OS X 10.1 | Apple Inc.
+Mac OS X 10.2 | Apple Inc.
+Windows NT 3.51 | Microsoft
+Mac OS 9 | Apple Inc.
+Android Gingerbread | Google
+Android Cupcake | Google
+OS X Mountain Lion | Apple Inc.
+UNIX System V | AT&T
+Mac OS X Tiger | Apple Inc.
+macOS Big Sur | Apple Inc.
+Mac OS X Panther | Apple Inc.
+IBM PC DOS | IBM
+Android Honeycomb | Google
+OS X El Capitan | Apple Inc.
+OS X Mavericks | Apple Inc.
+Android Eclair | Google
+Proxmox Virtual Environment | Proxmox Server Solutions GmbH
+86-DOS | Tim Paterson, Seattle Computer Products
+Windows Nashville | Microsoft
+Cairo | Microsoft
+OS X Yosemite | Apple Inc.
+Android Donut | Google
+Android Froyo | Google
+macOS Sierra | Apple Inc.
+Samsung Experience | Samsung Group
+KDE neon | KDE
+TrueNAS | iXsystems
+Mac OS 8 | Apple Inc.
+OxygenOS | OnePlus
+macOS Catalina | Apple Inc.
+BlackBerry 10 | BlackBerry
+DR-DOS | Digital Research, DRDOS Inc
+Windows Odyssey | Microsoft
+macOS High Sierra | Apple Inc.
+macOS Ventura | Apple Inc.
+macOS Sonoma | Apple Inc.
+iOS 27 | Apple Inc.
+Windows Preinstallation Environment | Microsoft
+macOS Mojave | Apple Inc.
+macOS Monterey | Apple Inc.
+Windows IoT | Microsoft
+macOS Server | Apple Inc.
+Windows Server 2025 | Microsoft
+Singularity | Microsoft
+Mac OS X Public Beta | Apple Inc.
+Ubuntu GNOME | Canonical Ltd.
+Windows Server 2012 R2 | Microsoft
+Windows XP Professional x64 Edition | Microsoft
+System 7 | Apple Inc.
+A/UX | Apple Inc.
+Compatible Time-Sharing System | Massachusetts Institute of Technology
+Windows Home Server 2011 | Microsoft
+Windows XP Media Center Edition | Microsoft
+Redox | Jeremy Soller
+System 6 | Apple Inc.
+Apple DOS | Apple Inc.
+Apple ProDOS | Apple Inc.
+AtheOS | Kurt Skauen
+MINIX 3 | Andrew S. Tanenbaum
+Midori | Microsoft
+Windows Embedded CE 6.0 | Microsoft
+Kylin | National University of Defense Technology
+OS/360 | IBM
+iPadOS 15 | Apple Inc.
+iPadOS 16 | Apple Inc.
+Rhapsody | Apple Inc.
+Ultrix | Digital Equipment Corporation
+MVS | IBM
+Windows Essential Business Server 2008 | Microsoft
+Atari TOS | Atari, Jack Tramiel
+Zeta | yellowTAB
+Mac OS X Server 1.0 | Apple Inc.
+PlayStation 3 system software | Sony Interactive Entertainment
+SunOS | Sun Microsystems
+Linux for PlayStation 2 | Sony Interactive Entertainment
+TOPS-20 | Daniel Murphy, Digital Equipment Corporation, Leonard Bosack
+UNIX System III | AT&T Corporation
+CP/M-86 | Digital Research
+Googlebook OS | Google, Google DeepMind
+Ubuntu for Android | Canonical Ltd.
+Windows Embedded Compact 7 | Microsoft
+Copland | Apple Inc.
+MkLinux | free software movement, Open Software Foundation
+TOPS-10 | Digital Equipment Corporation
+BlackBerry Tablet OS | BlackBerry
+Windows CE 5.0 | Microsoft
+THE multiprogramming system | Eindhoven University of Technology
+iPadOS 17 | Apple Inc.
+iPadOS 18 | Apple Inc.
+Newton OS | Apple Inc.
+UNICOS | Cray
+Oberon | Niklaus Wirth
+PTS-DOS | Paragon Software Group
+Qt Extended | Qt Group Plc
+RT-11 | Digital Equipment Corporation
+Apple GS/OS | Apple Inc.
+Open Enterprise Server | Novell
+z/VM | IBM
+AmigaOS 4 | Hyperion Entertainment
+RSX-11 | Digital Equipment Corporation
+Incompatible Timesharing System | Massachusetts Institute of Technology
+JavaOS | Sun Microsystems
+OS/390 | IBM
+PlayStation 4 system software | Sony Interactive Entertainment
+PocketPC 2000 | Microsoft
+HarmonyOS NEXT | Huawei
+Amiga Unix | Commodore International
+Atari DOS | Atari
+GEOS | blueway.Softworks
+Windows Embedded Automotive | Microsoft
+xv6 | Massachusetts Institute of Technology
+Nintendo 3DS system software | Nintendo
+MP/M | Digital Research, Tom Rolander
+Junos | Juniper Networks
+General Comprehensive Operating System | General Electric
+OS-9 | Microware
+TRIPOS | University of Cambridge, MetaComCo
+System 1 | Apple Inc.
+Android XR | Google, Samsung Electronics
+VSE | IBM
+Apple SOS | Apple Inc.
+Xinu | Douglas Comer
+Windows Mobile 6.0 | Microsoft
+VM | IBM
+BSD/OS | Berkeley Software Design
+Banyan VINES | Banyan Systems
+PlayStation Vita system software | Sony Interactive Entertainment
+Transaction Processing Facility | IBM
+Venix | IntervalZero
+Dartmouth Time Sharing System | Dartmouth College
+Windows for Workgroups 3.11 | Microsoft
+RSTS/E | Digital Equipment Corporation
+Sinclair QDOS | Sinclair Research
+Pocket PC 2002 | Microsoft
+Windows Mobile 2003 | Microsoft
+Windows Mobile 5.0 | Microsoft
+Windows Mobile 6.5 | Microsoft
+ArcaOS | Arca Noae
+audioOS | Apple Inc.
+
+@topic technology
+@sub Websites
+@fwd In what year was the website {0} launched? => {1}.
+@rev
+Facebook | 2004
+Netflix | 2007
+Skype | 2003
+Wikinews | 2004
+Google Maps | 2005
+Forbes | 1917
+Guinness World Records | 1955
+Time | 1923
+The Washington Post | 1877
+PayPal | 1998
+Myspace | 2003
+Nupedia | 2001
+VK | 2006
+The Wall Street Journal | 1889
+GitHub | 2007
+Project Gutenberg | 1971
+Microsoft Bing | 2009
+Billboard | 1894
+ABS-CBN Corporation | 1946, 1986
+St. Augustine | 1565
+The Economist | 1843
+Blogger | 1999
+Rolling Stone | 1967
+Alibaba Group | 1999
+Los Angeles Times | 1881
+Vogue | 1892
+TED | 1984
+Coursera | 2012
+WorldCat | 1971
+RT | 2005
+arXiv | 1991
+AllMusic | 1991
+Agence France-Presse | 1835, 1944
+Messenger | 2011
+Google Street View | 2007
+Google Scholar | 2004
+USA Today | 1982
+Signal | 2014
+Chicago Tribune | 1847
+JTBC | 2011
+Wikitravel | 2003
+Vimeo | 2004
+The New Yorker | 1925
+The Hollywood Reporter | 1930
+Variety | 1905
+Airbnb | 2008
+People | 1974
+France 24 | 2006
+Fortune | 1929
+Vine | 2013
+Hulu | 2007
+Temu | 2022
+Internet Broadway Database | 2000
+New York Post | 1801
+Cosmopolitan | 1886
+Reader's Digest | 1922
+Odnoklassniki | 2006
+HBO Max | 2020
+Vevo | 2009
+Encyclopædia Iranica | 1970
+iNaturalist | 2008
+CouchSurfing | 2003
+Orkut | 2004
+Knol | 2007
+Omegle | 2009
+Goodreads | 2006
+Wolfram Alpha | 2009
+BookCrossing | 2001
+Dailymotion | 2005
+YouTube Premium | 2014
+Weibo | 2010
+postcrossing | 2005
+Ecosia | 2009
+Pitchfork | 1995
+Bloomberg Businessweek | 1929
+TV.com | 2005
+Google Classroom | 2010
+Google Sites | 2008
+Harper's Bazaar | 1867
+Marks & Spencer | 1884
+Boston Globe | 1872
+Deadline Hollywood | 2006
+The Atlantic | 1857
+Vanity Fair | 1913
+Sports Illustrated | 1954
+Google Videos | 2005
+GQ | 1957
+The Plant List | 2010
+Flags of the World | 1993
+Marca | 1938
+Shazam | 1999
+Academia.edu | 2008
+Library Genesis | 2008
+Brave Search | 2021
+Flightradar24 | 2007
+Wattpad | 2006
+SourceForge | 1999
+Google Images | 2001
+Tencent QQ | 1999
+Great Russian Encyclopedia | 2004
+Tripadvisor | 2000
+Yandex Maps | 2004
+Lichess | 2010
+Wikiwand | 2013
+Panoramio | 2005
+The Sydney Morning Herald | 1831
+Taobao | 1985
+Bilibili | 2009
+DeepL | 2017
+XNXX | 2005
+San Francisco Chronicle | 1865
+Digg | 2004
+Delicious | 2003
+Google Arts & Culture | 2011
+New York Daily News | 1919
+TV Guide | 1953
+Encyclopaedia Metallum | 2002
+Esquire | 1933
+Breitbart News | 2007
+India Today | 1975
+The A.V. Club | 1993
+Youku | 2006
+freenode | 1995
+The Million Dollar Homepage | 2005
+Google Reader | 2005
+Yahoo! Mail | 1997
+The Big Cartoon DataBase | 1998
+Grammarly | 2009
+Figma | 2012
+lernu! | 2002
+iGoogle | 2005
+DistroWatch | 2001
+Microsoft Developer Network | 1992
+China Daily | 1981
+Kaufland | 1968
+Pasporta Servo | 1974
+eBird | 2002
+New York | 1968
+WebCite | 1998
+Lithuanian National Radio and Television | 1957
+W3Schools | 1998
+Similarweb | 2007
+Bellingcat | 2014
+Slashdot | 1997
+NetEase | 1997
+eRepublik | 2007
+WikiScanner | 2007
+Business Insider | 2007
+Tatoeba | 2006
+Chicago Sun-Times | 1948
+BuzzFeed | 2006
+PopMatters | 1999
+GitLab | 2011, 2014
+Plants of the World Online | 2017
+Bayerischer Rundfunk | 1945
+German Press Agency | 1949
+Frankfurter Rundschau | 1945
+Agenzia Nazionale Stampa Associata | 1945
+Google Trends | 2006
+Aviation Safety Network | 1996
+LiveLeak | 2006
+William Hill | 1934
+Wapedia | 2004
+The Journal of the American Medical Association | 1883
+Bitbucket | 2008
+Medium | 2012
+Kick | 2021
+VirusTotal | 2004
+Imgur | 2009
+Men's Health | 1987
+Free Software Foundation Europe | 2001
+Niconico | 2006
+Foreign Affairs | 1922
+JD.com | 2004
+Xeno-Canto | 2005
+Qwant | 2013
+Public Library of Science | 2000
+PC World | 1983
+Google Shopping | 2002
+Forvo | 2008
+Web of Science ResearcherID | 2008
+The Numbers | 1997
+X.com | 1999
+2channel | 1999
+Google Search Console | 2006
+Rutube | 2006
+Chatroulette | 2009
+Bollywood Hungama | 1998
+Harper's Magazine | 1850
+dblp computer science bibliography | 1993
+Codecademy | 2011
+Snopes | 1994
+Kinopoisk | 2003
+Tophit | 2003
+Fedora Project | 2003
+The Seattle Times | 1891
+Harvard Business Review | 1922
+Yahoo! Babel Fish | 2003
+Launchpad | 2004
+Google Developers | 2005
+Sohu | 1996
+Joystiq | 2004
+Digital Spy | 1999
+Pandora | 2000
+baike.com | 2005
+European Commission Data Portal | 2012
+Extrasolar Planets Encyclopaedia | 1995
+The New York Review of Books | 1963
+Rossiyskaya Gazeta | 1990
+edX | 2012
+bwin | 1997
+SNAC | 2010

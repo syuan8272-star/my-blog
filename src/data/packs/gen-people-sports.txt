@@ -1,0 +1,3514 @@
+@topic sports
+@sub Famous people
+@fwd What is {0} best known as? => {1}.
+@rev
+Lionel Messi | Footballer
+Cristiano Ronaldo | Footballer
+George H. W. Bush | Baseball player
+Niels Bohr | Footballer
+Muhammad Ali | Boxer
+Neymar | Footballer
+Rafael Nadal | Tennis player
+Vladimir Nabokov | Chess player
+Zinedine Zidane | Footballer
+Michael Jordan | Basketball player
+Kylian Mbappé | Footballer
+Johan Cruyff | Footballer
+Francesco Totti | Footballer
+Ronaldo | Footballer
+Garry Kasparov | Chess player
+George VI | Tennis player
+Bobby Fischer | Chess player
+Viktor Orbán | Footballer
+Franz Beckenbauer | Footballer
+Ronaldinho | Footballer
+LeBron James | Basketball player
+Alex Ferguson | Footballer
+Gianluigi Buffon | Footballer
+Maria Sharapova | Tennis player
+Magnus Carlsen | Chess player
+Luka Modrić | Footballer
+José Mourinho | Footballer
+Karim Benzema | Footballer
+Mesut Özil | Footballer
+Elie Wiesel | Footballer
+Robert Lewandowski | Footballer
+Mohamed Salah | Footballer
+Andrés Iniesta | Footballer
+Michel Platini | Footballer
+Frank Lampard | Footballer
+Thierry Henry | Footballer
+Viswanathan Anand | Chess player
+Lamine Yamal | Footballer
+Iker Casillas | Footballer
+Miroslav Klose | Footballer
+Wayne Rooney | Footballer
+Andre Agassi | Tennis player
+Antoine Griezmann | Footballer
+Kaká | Footballer
+Manuel Neuer | Footballer
+Erling Haaland | Footballer
+Robin van Persie | Footballer
+Harry Kane | Footballer
+Martina Navratilova | Tennis player
+Steven Gerrard | Footballer
+Xavi Hernández | Footballer
+Eusébio | Footballer
+Pep Guardiola | Footballer
+George Weah | Footballer
+Thomas Müller | Footballer
+Gareth Bale | Footballer
+Kevin De Bruyne | Footballer
+Ferenc Puskás | Footballer
+Venus Williams | Tennis player
+Arjen Robben | Footballer
+Paul Pogba | Footballer
+Eden Hazard | Footballer
+Fernando Torres | Footballer
+Mario Balotelli | Footballer
+Didier Drogba | Footballer
+Sadio Mané | Footballer
+Anatoly Karpov | Chess player
+Sepp Blatter | Ice hockey player
+Gerard Piqué | Footballer
+Gerd Müller | Footballer
+Alfredo Di Stéfano | Footballer
+Roberto Baggio | Footballer
+James Rodríguez | Footballer
+Samuel Eto'o | Footballer
+Javier Milei | Footballer
+Andy Murray Bartoli | Tennis player
+Lukas Podolski | Footballer
+Sergio Agüero | Footballer
+Carlo Ancelotti | Footballer
+Olivier Giroud | Footballer
+Franck Ribéry | Footballer
+Gary Lineker | Footballer
+Jürgen Klopp | Footballer
+Romelu Lukaku | Footballer
+Marco van Basten | Footballer
+José Raúl Capablanca | Chess player
+Ryan Giggs | Footballer
+Andriy Shevchenko | Footballer
+George Best | Footballer
+Lev Yashin | Footballer
+Thibaut Courtois | Footballer
+Marcus Rashford | Footballer
+Emanuel Lasker | Chess player
+Alessandro Del Piero | Footballer
+Philipp Lahm | Footballer
+Xabi Alonso | Footballer
+Diego Forlán | Footballer
+Andrea Pirlo | Footballer
+Ousmane Dembélé | Footballer
+Alexander Alekhine | Chess player
+Cesc Fàbregas | Footballer
+Toni Kroos | Footballer
+Edinson Cavani | Footballer
+Daniel Alves | Footballer
+Ahmad ibn Billah | Footballer
+Ángel Di María | Footballer
+David Villa | Footballer
+Anna Kournikova | Tennis player
+Naomi Osaka | Tennis player
+Hugo Lloris | Footballer
+Fabio Cannavaro | Footballer
+Joao Grimaldo | Footballer
+Boris Spassky | Chess player
+Mikhail Botvinnik | Chess player
+Nawaz Sharif | Cricketer
+Raúl | Footballer
+Michael Ballack | Footballer
+Oliver Kahn | Footballer
+Bobby Charlton | Footballer
+Paolo Maldini | Footballer
+Roberto Carlos | Footballer
+Vinícius Júnior | Footballer
+Edi Rama | Basketball player
+Martina Hingis | Tennis player
+David de Gea | Footballer
+Percy Liza | Footballer
+Björn Borg | Tennis player
+Sergio Busquets | Footballer
+John Terry | Footballer
+Jude Bellingham | Footballer
+Mikhail Tal | Chess player
+Marcelo Vieira | Footballer
+Ivan Rakitić | Footballer
+Paulo Dybala | Footballer
+Michael Owen | Footballer
+Romário | Footballer
+Luís Figo | Footballer
+Casemiro | Footballer
+Lester B. Pearson | Ice hockey player
+Carles Puyol | Footballer
+Jérôme Boateng | Footballer
+Garrincha | Footballer
+Jordi Alba | Footballer
+Son Heung-min | Footballer
+Rivaldo | Footballer
+Pete Sampras | Tennis player
+Boris Becker | Tennis player
+Babe Ruth | Baseball player
+Hernán Crespo | Footballer
+Marco Reus | Footballer
+Nemanja Vidić | Footballer
+Didier Deschamps | Footballer
+Edwin van der Sar | Footballer
+Raphaël Varane | Footballer
+Riyad Mahrez | Footballer
+Billie Jean King | Tennis player
+Aleister Crowley | Chess player
+Tigran Petrosian | Chess player
+Wesley Sneijder | Footballer
+Jürgen Klinsmann | Footballer
+Robinho | Footballer
+Louis van Gaal | Footballer
+Dennis Bergkamp | Footballer
+Mario Götze | Footballer
+Jordan Henderson | Footballer
+N'Golo Kanté | Footballer
+Max Euwe | Chess player
+Alec Douglas-Home | Cricketer
+Bastian Schweinsteiger | Footballer
+Ruud van Nistelrooy | Footballer
+Zico | Footballer
+Carlos Tevez | Footballer
+Sami Khedira | Footballer
+David Silva | Footballer
+Diego Godín | Footballer
+Yaya Touré | Footballer
+Mario Mandžukić | Footballer
+Arturo Vidal | Footballer
+Philippe Coutinho | Footballer
+Raheem Sterling | Footballer
+Gonzalo Higuaín | Footballer
+Pepe | Footballer
+Victoria Azarenka | Tennis player
+John McEnroe | Tennis player
+Niki pls | Racing driver
+Vladimir Kramnik | Chess player
+Mats Hummels | Footballer
+Pepe Reina | Footballer
+Thiago Silva | Footballer
+Ruud Gullit | Footballer
+Keisuke Honda | Footballer
+Petr Čech | Footballer
+Rio Ferdinand | Footballer
+Alan Shearer | Footballer
+Rodri | Footballer
+Virgil van Dijk | Footballer
+Víctor Valdés | Footballer
+Boyko Borissov | Footballer
+Juan Mata | Footballer
+Alexis Sánchez | Footballer
+Henrikh Mkhitaryan | Footballer
+Nani | Footballer
+Alisson Becker | Footballer
+Achraf Hakimi | Footballer
+Wilhelm Steinitz | Chess player
+Gukesh Dommaraju | Chess player
+Pierre-Emerick Aubameyang | Footballer
+Ashley Cole | Footballer
+Paul Scholes | Footballer
+Patrick Vieira | Footballer
+Kevin Keegan | Footballer
+Javier Mascherano | Footballer
+Giorgio Chiellini | Footballer
+David Luiz | Footballer
+Diego Costa | Footballer
+Diogo Jota | Footballer
+Kim Clijsters | Tennis player
+Judit Polgár | Chess player
+Wayne Gretzky | Ice hockey player
+Mario Gómez | Footballer
+Javier Zanetti | Footballer
+Ivan Perišić | Footballer
+Hidetoshi Nakata | Footballer
+Aaron Ramsey | Footballer
+Wojciech Szczęsny | Footballer
+Arda Turan | Footballer
+Roberto Firmino | Footballer
+Keylor Navas | Footballer
+Bukayo Saka | Footballer
+Caroline Wozniacki | Tennis player
+Angelique Kerber | Tennis player
+Andrey Arshavin | Footballer
+Álvaro Morata | Footballer
+Edvard Beneš | Footballer
+Leonardo Bonucci | Footballer
+Paolo Rossi | Footballer
+Álvaro Arbeloa | Footballer
+Xherdan Shaqiri | Footballer
+Hristo Stoichkov | Footballer
+Emmanuel Adebayor | Footballer
+Bruno Fernandes | Footballer
+Joshua Kimmich | Footballer
+Pedri | Footballer
+Jannik Sinner | Tennis player
+Felix Baumgartner | Boxer
+Nicolas Anelka | Footballer
+Ashley Young | Footballer
+Michael Carrick | Footballer
+Klaas-Jan Huntelaar | Footballer
+André Schürrle | Footballer
+Dani Carvajal | Footballer
+Frank Rijkaard | Footballer
+Mario Kempes | Footballer
+David Trezeguet | Footballer
+Mikel Arteta | Footballer
+Michael Laudrup | Footballer
+Deco | Footballer
+Ana Ivanovic | Tennis player
+Simona Halep | Tennis player
+Memphis Depay | Footballer
+Patrice Evra | Footballer
+Eric Abidal | Footballer
+Edin Džeko | Footballer
+Shinji Kagawa | Footballer
+Marc-André ter Stegen | Footballer
+Javier Hernández | Footballer
+Charles Scott Sherrington | Footballer
+Dunga | Footballer
+Christian Eriksen | Footballer
+Ronald Koeman | Footballer
+Ferran Torres | Footballer
+Amélie Mauresmo | Tennis player
+Chris Evert | Tennis player
+Gustaf V of Sweden | Tennis player
+Marat Safin | Tennis player
+Carlos Alcaraz | Tennis player
+Virat Kohli | Cricketer
+Raúl Albiol | Footballer
+Samuel Umtiti | Footballer
+David Alaba | Footballer
+Park Ji-Sung | Footballer
+Luis Enrique | Footballer
+Veronica Guerin | Footballer
+Dino Zoff | Footballer
+Salvatore Schillaci | Footballer
+Vincent Kompany | Footballer
+Shinji Okazaki | Footballer
+Mickey Rourke | Boxer
+Floyd Mayweather | Boxer
+Theo Walcott | Footballer
+Radamel Falcao | Footballer
+Rafael van der Vaart | Footballer
+Makoto Hasebe | Footballer
+Filippo Inzaghi | Footballer
+Yūto Nagatomo | Footballer
+Hulk | Footballer
+Per Mertesacker | Footballer
+Julian Draxler | Footballer
+Diego Simeone | Footballer
+Gheorghe Hagi | Footballer
+Giuseppe Meazza | Footballer
+Dejan Lovren | Footballer
+Takumi Minamino | Footballer
+Jamie Vardy | Footballer
+Jordan Pickford | Footballer
+Kai Havertz | Footballer
+Gavi | Footballer
+Αrda Güler | Footballer
+Monica Seles | Tennis player
+Li Na | Tennis player
+Justine Henin | Tennis player
+Sania Mirza | Tennis player
+George Foreman | Boxer
+Bonar Law | Chess player
+Samir Nasri | Footballer
+Freddie Ljungberg | Footballer
+Ole Gunnar Solskjær | Footballer
+Alan Dzagoev | Footballer
+Igor Akinfeev | Footballer
+İlkay Gündoğan | Footballer
+Bill Shankly | Footballer
+Takashi Inui | Footballer
+Mikel John Obi | Footballer
+Marta | Footballer
+Isco | Footballer
+Dirk Kuyt | Footballer
+César Azpilicueta | Footballer
+Oleh Blokhin | Footballer
+Davor Šuker | Footballer
+Luke Shaw | Footballer
+Antonio Rüdiger | Footballer
+Guus Hiddink | Footballer
+Clarence Seedorf | Footballer
+Michael Essien | Footballer
+Wataru Endō | Footballer
+Gianluigi Donnarumma | Footballer
+Lautaro Martínez | Footballer
+Khvicha Kvaratskhelia | Footballer
+Ansu Fati | Footballer
+Ding Liren | Chess player
+Hikaru Nakamura | Chess player
+Thiago Alcântara | Footballer
+Mauro Icardi | Footballer
+Gennaro Gattuso | Footballer
+Roberto Mancini | Footballer
+Karl-Heinz Rummenigge | Footballer
+Bebeto | Footballer
+Mia Hamm | Footballer
+Pavel Nedvěd | Footballer
+Jamie Carragher | Footballer
+Antonio Valencia | Footballer
+Cafu | Footballer
+Branislav Ivanović | Footballer
+Peter Schmeichel | Footballer
+Alberto Gilardino | Footballer
+Jesús Navas | Footballer
+Tim Cahill | Footballer
+Ricardo Quaresma | Footballer
+Marek Hamšík | Footballer
+Gary Neville | Footballer
+Shkodran Mustafi | Footballer
+Divock Origi | Footballer
+Dele Alli | Footballer
+Declan Rice | Footballer
+Phil Foden | Footballer
+Julián Alvarez | Footballer
+Cole Palmer | Footballer
+Arthur Ashe | Tennis player
+Veselin Topalov | Chess player
+Bacary Sagna | Footballer
+Antonio Conte | Footballer
+Daniele De Rossi | Footballer
+Claudio Ranieri | Footballer
+Willian | Footballer
+Yasuhito Endo | Footballer
+Sergio Romero | Footballer
+Kasper Schmeichel | Footballer
+Júlio César | Footballer
+Thomas Vermaelen | Footballer
+Robbie Keane | Footballer
+Santi Cazorla | Footballer
+Joe Hart | Footballer
+Danny Welbeck | Footballer
+Bruno Alves | Footballer
+Yuya Osako | Footballer
+Aleksandr Kerzhakov | Footballer
+Mário Zagallo | Footballer
+Fábio Coentrão | Footballer
+Ricardo Carvalho | Footballer
+Nacho | Footballer
+Martin Ødegaard | Footballer
+Trent Alexander-Arnold | Footballer
+Yao Ming | Basketball player
+Petra Kvitová | Tennis player
+Paul Morphy | Chess player
+Sergey Karjakin | Chess player
+Stephen Crane | Baseball player
+Leonardo Araújo | Footballer
+Kevin-Prince Boateng | Footballer
+Phil Jones | Footballer
+Kyle Walker | Footballer
+Toby Alderweireld | Footballer
+Nicklas Bendtner | Footballer
+Alex Morgan | Footballer
+Denis Cheryshev | Footballer
+Maya Yoshida | Footballer
+Leighton Baines | Footballer
+Roy Keane | Footballer
+Franco Baresi | Footballer
+James Milner | Footballer
+Fabien Barthez | Footballer
+Luiz Felipe Scolari | Footballer
+Marcel Desailly | Footballer
+Sócrates | Footballer
+Marouane Fellaini | Footballer
+Koke | Footballer
+Kazuyoshi Miura | Footballer
+Ciro Immobile | Footballer
+Fernandinho | Footballer
+Mateo Kovačić | Footballer
+Emiliano Martínez | Footballer
+Timo Werner | Footballer
+Bernardo Silva | Footballer
+Leroy Sané | Footballer
+Dani Olmo | Footballer
+Michael Olise | Footballer
+Jüri Ratas | Basketball player
+Garbiñe Muguruza | Tennis player
+Iga Świątek | Tennis player
+Siegbert Tarrasch | Chess player
+Nona Gaprindashvili | Chess player
+Tomáš Rosický | Footballer
+Jack Wilshere | Footballer
+Oscar | Footballer
+Marcello Lippi | Footballer
+Rudi Völler | Footballer
+Axel Witsel | Footballer
+Jupp Heynckes | Footballer
+Antonio Di Natale | Footballer
+Alessandro Nesta | Footballer
+Dimitar Berbatov | Footballer
+Nicolás Otamendi | Footballer
+Diego Milito | Footballer
+Bobby Robson | Footballer
+Patrick Kluivert | Footballer
+Maxi Rodriguez | Footballer
+Atsuto Uchida | Footballer
+Eiji Kawashima | Footballer
+Claudio Bravo | Footballer
+Jan Vertonghen | Footballer
+Kunishige Kamamoto | Footballer
+Granit Xhaka | Footballer
+Vicente del Bosque | Footballer
+Hiroshi Kiyotake | Footballer
+Hajime Moriyasu | Footballer
+Kepa Arrizabalaga | Footballer
+Lucas Vázquez | Footballer
+Benjamin Pavard | Footballer
+João Félix | Footballer
+Cody Gakpo | Footballer
+Rodrygo | Footballer
+Jamal Musiala | Footballer
+Margaret Court | Tennis player
+Jimmy Connors | Tennis player
+Blaise Matuidi | Footballer
+Chris Smalling | Footballer
+Adrien Rabiot | Footballer
+Emre Can | Footballer
+Alexandre Pato | Footballer
+Rafa Benítez | Footballer
+Andreas Brehme | Footballer
+Kolo Touré | Footballer
+Carlos Valderrama | Footballer
+Cacau | Footballer
+Rivelino | Footballer
+Claudio Marchisio | Footballer
+Guillermo Ochoa | Footballer
+Darijo Srna | Footballer
+Kenny Dalglish | Footballer
+Fernando Llorente | Footballer
+Shunsuke Nakamura | Footballer
+Thiago Motta | Footballer
+Just Fontaine | Footballer
+Juan Román Riquelme | Footballer
+Hakim Ziyech | Footballer
+Dimitri Payet | Footballer
+Marco Verratti | Footballer
+Gōtoku Sakai | Footballer
+John Stones | Footballer
+Gaku Shibasaki | Footballer
+Alexia Putellas | Footballer
+João Cancelo | Footballer
+Yoshinori Muto | Footballer
+Frenkie de Jong | Footballer
+Gabriel Jesus | Footballer
+Richarlison | Footballer
+Alexander Isak | Footballer
+Raphinha | Footballer
+Jadon Sancho | Footballer
+Rafael Leão | Footballer
+George Floyd | Basketball player
+Jelena Janković | Tennis player
+Marion Bartoli | Tennis player
+Fabiano Caruana | Chess player
+Adil Rami | Footballer
+Mark van Bommel | Footballer
+Benedikt Höwedes | Footballer
+Ibrahim Afellay | Footballer
+Gary Cahill | Footballer
+Giovanni van Bronckhorst | Footballer
+Bojan Krkić | Footballer
+Pedro | Footballer
+Gordon Banks | Footballer
+Rui Patrício | Footballer
+Fabio Capello | Footballer
+Marco Materazzi | Footballer
+Rafael Márquez | Footballer
+Aleksandar Mitrovic | Footballer
+Sulley Muntari | Footballer
+Andrea Barzagli | Footballer
+Marcus Tulio Tanaka | Footballer
+Yuji Nakazawa | Footballer
+Takashi Usami | Footballer
+Marcos Rojo | Footballer
+Hiroki Sakai | Footballer
+Sunil Chhetri | Footballer
+Lorenzo Insigne | Footballer
+Kingsley Coman | Footballer
+Takuma Asano | Footballer
+Marco Asensio | Footballer
+Victor Osimhen | Footballer
+Federico Chiesa | Footballer
+Luis Díaz | Footballer
+Eduardo Camavinga | Footballer
+Enzo Fernández | Footballer
+Lindsay Davenport | Tennis player
+Suzanne Lenglen | Tennis player
+Rocky Marciano | Boxer
+Demis Hassabis | Chess player
+Laurent Blanc | Footballer
+Florent Malouda | Footballer
+Stephan El Shaarawy | Footballer
+Paul Gascoigne | Footballer
+Bixente Lizarazu | Footballer
+Robert Pires | Footballer
+Carlos Vela | Footballer
+Vedran Ćorluka | Footballer
+Daley Blind | Footballer
+João Moutinho | Footballer
+Daniel Sturridge | Footballer
+Tito Vilanova | Footballer
+Roman Pavlyuchenko | Footballer
+Raul Meireles | Footballer
+Maicon | Footballer
+Henrik Larsson | Footballer
+Milan Baroš | Footballer
+Antonio Cassano | Footballer
+Dragan Stojković | Footballer
+Claude Makelélé | Footballer
+Hakan Şükür | Footballer
+Tim Howard | Footballer
+Landon Donovan | Footballer
+Gigi Riva | Footballer
+Takayuki Morimoto | Footballer
+Yoshito Okubo | Footballer
+Yasuyuki Konno | Footballer
+Hansi Flick | Footballer
+Sergi Roberto | Footballer
+Hakan Çalhanoğlu | Footballer
+Anthony Martial | Footballer
+Jan Oblak | Footballer
+Enner Valencia | Footballer
+Gen Shōji | Footballer
+Jack Grealish | Footballer
+Christian Pulisic | Footballer
+Marc Hagit Cucurella | Footballer
+Nico Williams | Footballer
+James Naismith | Basketball player
+Jackie Joyner-Kersee | Basketball player
+Pete Hegseth | Basketball player
+Luka Dončić | Basketball player
+Ivan Lendl | Tennis player
+Susan Polgar | Chess player
+Levon Aronian | Chess player
+Ian Nepomniachtchi | Chess player
+William Gallas | Footballer
+Fritz Walter | Footballer
+Miralem Pjanić | Footballer
+Ivica Olić | Footballer
+Martín Demichelis | Footballer
+Fernando Muslera | Footballer
+Serge Gnabry | Footballer
+Yoshikatsu Kawaguchi | Footballer
+Masaaki Higashiguchi | Footballer
+Adriano | Footballer
+Zbigniew Boniek | Footballer
+Stanley Matthews | Footballer
+Sven-Göran Eriksson | Footballer
+Nuri Şahin | Footballer
+Ivica Vastić | Footballer
+Unai Emery | Footballer
+David Moyes | Footballer
+Ryan Babel | Footballer
+Yuri Zhirkov | Footballer
+Edgar Davids | Footballer
+Fernando Gago | Footballer
+Jermain Defoe | Footballer
+Rui Costa | Footballer
+Gareth Barry | Footballer
+Clint Dempsey | Footballer
+Masato Morishige | Footballer
+Seigō Narazaki | Footballer
+Keiji Tamada | Footballer
+Shinji Ono | Footballer
+Douglas Costa | Footballer
+Ahmed Musa | Footballer
+Thomas Tuchel | Footballer
+Artem Dzyuba | Footballer
+Eric Dier | Footballer
+Shōgo Taniguchi | Footballer
+Lucas Hernandez | Footballer
+Dušan Vlahović | Footballer
+Matthijs de Ligt | Footballer
+Takefusa Kubo | Footballer
+Aurélien Tchouaméni | Footballer
+Viktor Gyökeres | Footballer
+Jules Koundé | Footballer
+Derrick Rose | Basketball player
+Dražen Petrović | Basketball player
+Juan Martín del Potro | Tennis player
+Francesca Schiavone | Tennis player
+Samantha Stosur | Tennis player
+Aryna Sabalenka | Tennis player
+Emma Raducanu | Tennis player
+Viktor Korchnoi | Chess player
+Ichiro Suzuki | Baseball player
+Steve Mandanda | Footballer
+Dries Mertens | Footballer
+Jean-Pierre Papin | Footballer
+Daniel Passarella | Footballer
+Raymond Kopa | Footballer
+Simon Mignolet | Footballer
+Omar Sívori | Footballer
+Roger Milla | Footballer
+Yochanan Vollach | Footballer
+Lucas Digne | Footballer
+Paulinho | Footballer
+Salomon Kalou | Footballer
+Peter Crouch | Footballer
+Javier Saviola | Footballer
+Luca Toni | Footballer
+John Arne Riise | Footballer
+Bobby Moore | Footballer
+Esteban Cambiasso | Footballer
+Alex Oxlade-Chamberlain | Footballer
+John O'Shea | Footballer
+Yūichi Komano | Footballer
+Junichi Inamoto | Footballer
+Georginio Wijnaldum | Footballer
+Filipe Luís | Footballer
+Massimiliano Allegri | Footballer
+Marko Arnautović | Footballer
+David Ospina | Footballer
+Daisuke Matsui | Footballer
+Yuki Abe | Footballer
+Takeshi Okada | Footballer
+Alessandro Santos | Footballer
+Masashi Nakayama | Footballer
+Nacho Monreal | Footballer
+Careca | Footballer
+André Ayew | Footballer
+Leon Goretzka | Footballer
+Shūichi Gonda | Footballer
+Berti Vogts | Footballer
+Genki Haraguchi | Footballer
+Tsukasa Shiotani | Footballer
+Jesse Lingard | Footballer
+Andreas Christensen | Footballer
+Mikel Merino | Footballer
+Renato Sanches | Footballer
+Mikel Oyarzabal | Footballer
+Ibrahima Konaté | Footballer
+Alexis Mac Allister | Footballer
+Mason Mount | Footballer
+Florian Wirtz | Footballer
+Désiré Doué | Footballer
+Paul-Henri Spaak | Tennis player
+Arantxa Sánchez Vicario | Tennis player
+Rod Laver | Tennis player
+Pompeu Fabra | Tennis player
+Paul Keres | Chess player
+Marquinhos | Footballer
+Łukasz Fabiański | Footballer
+Giovanni Trapattoni | Footballer
+Arkadiusz Milik | Footballer
+Fabio Quagliarella | Footballer
+Juan Sebastián Verón | Footballer
+Roman Weidenfeller | Footballer
+Marko Marin | Footballer
+Holger Badstuber | Footballer
+Jasper Cillessen | Footballer
+Santiago Bernabéu Yeste | Footballer
+Gervinho | Footballer
+Simon Kjær | Footballer
+Denis Law | Footballer
+Aleksandar Kolarov | Footballer
+Darren Fletcher | Footballer
+Mark Milligan | Footballer
+Youri Djorkaeff | Footballer
+Frank de Boer | Footballer
+Ezequiel Garay | Footballer
+Nemanja Matić | Footballer
+Maarten Stekelenburg | Footballer
+Gianluca Zambrotta | Footballer
+Daniel Agger | Footballer
+Glen Johnson | Footballer
+Dejan Stanković | Footballer
+Walter Samuel | Footballer
+Gareth Southgate | Footballer
+Javi Martínez | Footballer
+Rüştü Reçber | Footballer
+Oleh Protasov | Footballer
+Ramón Díaz | Footballer
+Lionel Scaloni | Footballer
+Danilo | Footballer
+Naoki Matsuda | Footballer
+Ryoichi Maeda | Footballer
+Masami Ihara | Footballer
+Tadanari Lee | Footballer
+Koji Nakata | Footballer
+Juan Cuadrado | Footballer
+Shusaku Nishikawa | Footballer
+Kensuke Nagai | Footballer
+Yann Sommer | Footballer
+Shinzō Kōroki | Footballer
+Peter Bosz | Footballer
+Hotaru Yamaguchi | Footballer
+Hiroki Fujiharu | Footballer
+Akira Nishino | Footballer
+Youri Tielemans | Footballer
+Héctor Bellerín | Footballer
+Alphonso Davies | Footballer
+Aitana Bonmatí | Footballer
+Reece James | Footballer
+Tony Parker | Basketball player
+Kyrie Irving | Basketball player
+Stefan Edberg | Tennis player
+Svetlana Kuznetsova | Tennis player
+Goran Ivanišević | Tennis player
+Elena Dementieva | Tennis player
+Gabriela Sabatini | Tennis player
+Dinara Safina | Tennis player
+Daniil Medvedev | Tennis player
+Elena Rybakina | Tennis player
+Ruslan Ponomariov | Chess player
+Hou Yifan | Chess player
+Jackie Robinson | Baseball player
+Laurent Koscielny | Footballer
+Philippe Mexès | Footballer
+Hatem Ben Arfa | Footballer
+Alexandre Lacazette | Footballer
+Éver Banega | Footballer
+Iago Aspas | Footballer
+Claudio Pizarro | Footballer
+Julen Lopetegui | Footballer
+Vincent Aboubakar | Footballer
+Lúcio | Footballer
+Stephan Lichtsteiner | Footballer
+Phil Jagielka | Footballer
+Yoichiro Kakitani | Footballer
+Gianni Rivera | Footballer
+Ignazio Abate | Footballer
+Haris Seferovic | Footballer
+Aaron Lennon | Footballer
+Peter Shilton | Footballer
+Hajime Hosogai | Footballer
+Paulo Ferreira | Footballer
+Joe Cole | Footballer
+Danny Rose | Footballer
+Dida | Footballer
+Christian Vieri | Footballer
+Joan Capdevila | Footballer
+Giorgos Karagounis | Footballer
+Martin Škrtel | Footballer
+Sokratis Papastathopoulos | Footballer
+Stefan de Vrij | Footballer
+Bryan Ruiz | Footballer
+Éric Maxim Choupo-Moting | Footballer
+José Antonio Reyes | Footballer
+Osvaldo Ardiles | Footballer
+Ross Barkley | Footballer
+Daniele Massaro | Footballer
+Owen Hargreaves | Footballer
+Roberto Martínez | Footballer
+Domagoj Vida | Footballer
+Kengo Nakamura | Footballer
+Kisho Yano | Footballer
+Masashi Oguro | Footballer
+Atsushi Yanagisawa | Footballer
+Mattia De Sciglio | Footballer
+Ivica Osim | Footballer
+Hiroaki Morishima | Footballer
+Yutaka Akita | Footballer
+Masahiko Inoha | Footballer
+Giovani dos Santos | Footballer
+Toshihiro Aoyama | Footballer
+Leandro Paredes | Footballer
+Fabinho | Footballer
+John Heitinga | Footballer
+Kieran Trippier | Footballer
+Ander Herrera | Footballer
+Thomas Meunier | Footballer
+Yassine Bounou | Footballer
+Marcelo Brozović | Footballer
+Yannick Carrasco | Footballer
+Andy Robertson | Footballer
+Luka Jović | Footballer
+Fabián Ruiz | Footballer
+Ritsu Dōan | Footballer
+Julian Nagelsmann | Footballer
+Unai Simón | Footballer
+Brahim Díaz | Footballer
+Éder Militão | Footballer
+Dominik Szoboszlai | Footballer
+Anthony Gordon | Footballer
+Pau Cubarsí | Footballer
+Arvydas Sabonis | Basketball player
+Jerry West | Basketball player
+Lleyton Hewitt | Tennis player
+Jennifer Capriati | Tennis player
+Hank Aaron | Baseball player
+Djibril Cissé | Footballer
+Jérémy Toulalan | Footballer
+Jonny Evans | Footballer
+Marcelo Bielsa | Footballer
+Dick Advocaat | Footballer
+Hamit Altıntop | Footballer
+Sepp Maier | Footballer
+Daniel Van Buyten | Footballer
+Matteo Darmian | Footballer
+Matthias Ginter | Footballer
+Niko Kovač | Footballer
+Mark Schwarzer | Footballer
+Riccardo Montolivo | Footballer
+Giorgos Samaras | Footballer
+Yakubu | Footballer
+Fernando Hierro | Footballer
+Kazuya Yamamura | Footballer
+Gylfi Sigurðsson | Footballer
+Adam Lallana | Footballer
+Moussa Sissoko | Footballer
+Johan Neeskens | Footballer
+Teddy Sheringham | Footballer
+Gianluca Vialli | Footballer
+Takayuki Suzuki | Footballer
+Neto | Footballer
+Pablo Zabaleta | Footballer
+Sol Campbell | Footballer
+Giacinto Facchetti | Footballer
+Michihiro Yasuda | Footballer
+Carlos Alberto Torres | Footballer
+Victor Moses | Footballer
+Jorge Valdano | Footballer
+Nigel de Jong | Footballer
+Eiður Guðjohnsen | Footballer
+Rafael Pereira da Silva | Footballer
+Gilberto Silva | Footballer
+Emile Heskey | Footballer
+Martín Cáceres | Footballer
+Bernd Leno | Footballer
+Emmanuel Petit | Footballer
+Robert Enke | Footballer
+Flórián Albert | Footballer
+Javier Pastore | Footballer
+Ryo Miyaichi | Footballer
+Brendan Rodgers | Footballer
+Carlos Queiroz | Footballer
+Hernanes | Footballer
+Danijel Subašić | Footballer
+Yohei Toyoda | Footballer
+Mitsuo Ogasawara | Footballer
+Daiki Iwamasa | Footballer
+Takashi Fukunishi | Footballer
+Tsuneyasu Miyamoto | Footballer
+Seiichiro Maki | Footballer
+Gerald Vanenburg | Footballer
+Medhi Benatia | Footballer
+Radja Nainggolan | Footballer
+Tomoaki Makino | Footballer
+Andrej Kramarić | Footballer
+Hitoshi Sogahata | Footballer
+Naoki Soma | Footballer
+Yuhei Tokunaga | Footballer
+Manabu Saito | Footballer
+Shoji Jo | Footballer
+Hiroshi Nanami | Footballer
+Alessandro Florenzi | Footballer
+Masayuki Okano | Footballer
+Wagner Lopes | Footballer
+Kalidou Koulibaly | Footballer
+Aymeric Laporte | Footballer
+Rodrigo De Paul | Footballer
+Jonathan Tah | Footballer
+Ederson | Footballer
+Presnel Kimpembe | Footballer
+André Onana | Footballer
+Marcos Llorente | Footballer
+Manuel Locatelli | Footballer
+Scott McTominay | Footballer
+Lisandro Martínez | Footballer
+Gabriel Martinelli | Footballer
+Nuno Mendes | Footballer
+Bradley Barcola | Footballer
+Bob Beamon | Basketball player
+Juan Carlos Ferrero | Tennis player
+Yevgeny Kafelnikov | Tennis player
+Mats Wilander | Tennis player
+Ashleigh Barty | Tennis player
+Elina Svitolina | Tennis player
+Coco Gauff | Tennis player
+Alexandra Kosteniuk | Chess player
+Javokhir Sindarov | Chess player
+Mario Lemieux | Ice hockey player
+Mathieu Valbuena | Footballer
+Jérémy Ménez | Footballer
+Gaël Clichy | Footballer
+Kieran Gibbs | Footballer
+Uli Hoeneß | Footballer
+Gunnar Nordahl | Footballer
+Yoann Gourcuff | Footballer
+Kevin Trapp | Footballer
+Julio Salinas | Footballer
+Andy Carroll | Footballer
+Ali Daei | Footballer
+Adrian Mutu | Footballer
+Matthias Sammer | Footballer
+Sead Kolašinac | Footballer
+Obafemi Martins | Footballer
+Jonás Gutiérrez | Footballer
+Giuseppe Bergomi | Footballer
+Shū Kurata | Footballer
+Álvaro Negredo | Footballer
+Arne Friedrich | Footballer
+Hélder Postiga | Footballer
+Ian Rush | Footballer
+Sándor Kocsis | Footballer
+Seydou Doumbia | Footballer
+Djalma Santos | Footballer
+Carlos Marchena | Footballer
+Wes Brown | Footballer
+Roberto Ayala | Footballer
+Javier Aguirre | Footballer
+Txiki Begiristain | Footballer
+Salvatore Sirigu | Footballer
+Ezequiel Lavezzi | Footballer
+Andriy Yarmolenko | Footballer
+Kazuyuki Toda | Footballer
+Sergei Aleinikov | Footballer
+Luuk de Jong | Footballer
+Naohiro Takahara | Footballer
+Erik Lamela | Footballer
+Ernesto Valverde | Footballer
+Mike Havenaar | Footballer
+Yōichi Doi | Footballer
+Akira Kaji | Footballer
+Jordan Ayew | Footballer
+Tomasz Kuszczak | Footballer
+Anderson | Footballer
+Vahid Halilhodžić | Footballer
+Ryuichi Sugiyama | Footballer
+Toshihiro Hattori | Footballer
+Masakiyo Maezono | Footballer
+Motohiro Yamaguchi | Footballer
+Ruy Ramos | Footballer
+Satoru Yamagishi | Footballer
+Atsuhiro Miura | Footballer
+Nwankwo Kanu | Footballer
+Ricardo Rodriguez | Footballer
+Jungo Fujimoto | Footballer
+Teruyuki Moniwa | Footballer
+Patrick Mboma | Footballer
+Mū Kanazaki | Footballer
+Kosuke Ota | Footballer
+Daisuke Suzuki | Footballer
+Jonas Hector | Footballer
+Masato Kudō | Footballer
+Tsuyoshi Kitazawa | Footballer
+Takuya Takagi | Footballer
+Teruyoshi Itō | Footballer
+Takashi Hirano | Footballer
+Takahiro Ogihara | Footballer
+Nobuyuki Kojima | Footballer
+Daijiro Takakuwa | Footballer
+Norio Omura | Footballer
+Naoto Otake | Footballer
+Yūki Mutō | Footballer
+Vozinha | Footballer
+Ryōta Ōshima | Footballer
+Raphaël Guerreiro | Footballer
+José María Giménez | Footballer
+Breel Embolo | Footballer
+Nélson Semedo | Footballer
+Franck Kessié | Footballer
+Rodrigo Bentancur | Footballer
+Manuel Akanji | Footballer
+Álvaro Odriozola | Footballer
+Oleksandr Zinchenko | Footballer
+Denzel Dumfries | Footballer
+Daichi Kamada | Footballer
+David Raya | Footballer
+Nicolò Barella | Footballer
+Denis Zakaria | Footballer
+Alex Iwobi | Footballer
+Rúben Dias | Footballer
+Takehiro Tomiyasu | Footballer
+Théo Hernandez | Footballer
+Ao Tanaka | Footballer
+Darwin Núñez | Footballer
+Carlos Moyá | Tennis player
+Agnieszka Radwańska | Tennis player
+Maria Kirilenko | Tennis player
+Jana Novotná | Tennis player
+George Russell | Racing driver
+Oscar Piastri | Racing driver
+Adolf Anderssen | Chess player
+Alexander Khalifman | Chess player
+Mathieu Debuchy | Footballer
+Gianfranco Zola | Footballer
+Tom Cleverley | Footballer
+Emiliano Sala | Footballer
+Manuel Almunia | Footballer
+Burak Yılmaz | Footballer
+Alfreð Finnbogason | Footballer
+Anatolii Tymoshchuk | Footballer
+Pablo Aimar | Footballer
+Hrant Dink | Footballer
+Emre Belözoğlu | Footballer
+Zinho | Footballer
+Jairzinho | Footballer
+Christian Panucci | Footballer
+René Higuita | Footballer
+Paulo Wanchope | Footballer
+Kamil Glik | Footballer
+Sergei Ignashevich | Footballer
+David Seaman | Footballer
+Lucas Neill | Footballer
+Andy Cole | Footballer
+Eduardo da Silva | Footballer
+Siniša Mihajlović | Footballer
+Avraam Papadopoulos | Footballer
+Nílton Santos | Footballer
+Fatih Terim | Footballer
+Philippe Senderos | Footballer
+Aliaksandr Hleb | Footballer
+Konstantin Zyryanov | Footballer
+Alex Song | Footballer
+Mauro Camoranesi | Footballer
+Jerzy Dudek | Footballer
+Seydou Keita | Footballer
+Alberto Aquilani | Footballer
+Sami Hyypiä | Footballer
+Luís Fabiano | Footballer
+Guti | Footballer
+César Sampaio | Footballer
+Grzegorz Lato | Footballer
+Joey Barton | Footballer
+Marc Bartra | Footballer
+Rodrigo Palacio | Footballer
+Gojko Kačar | Footballer
+Peter Odemwingie | Footballer
+Alpay Özalan | Footballer
+Lucas Biglia | Footballer
+Niclas Füllkrug | Footballer
+Nikola Kalinić | Footballer
+Paulo Roberto Falcão | Footballer
+Didi | Footballer
+Lucas Moura | Footballer
+César Luis Menotti | Footballer
+Gerardo Martino | Footballer
+Salomón Rondón | Footballer
+Jô | Footballer
+Gary Medel | Footballer
+Hisato Sato | Footballer
+Koki Mizuno | Footballer
+Uwe Bein | Footballer
+Paco Alcácer | Footballer
+Šime Vrsaljko | Footballer
+Yuki Otsu | Footballer
+Pablo Sarabia | Footballer
+Slaven Bilić | Footballer
+Makoto Tanaka | Footballer
+Tatsuya Tanaka | Footballer
+Tomokazu Myōjin | Footballer
+Yasuo Suzuki | Footballer
+Keisuke Tsuboi | Footballer
+Hideo Hashimoto | Footballer
+Keita Suzuki | Footballer
+Fabian Schär | Footballer
+Nobuhiro Takeda | Footballer
+Toshiya Fujita | Footballer
+Masahiro Fukuda | Footballer
+Sōta Hirayama | Footballer
+Nacer Chadli | Footballer
+Kota Yoshihara | Footballer
+Taizo Kawamoto | Footballer
+Daigo Nishi | Footballer
+Tetsuji Hashiratani | Footballer
+Hisashi Kurosaki | Footballer
+Shigeyoshi Mochizuki | Footballer
+Rihei Sano | Footballer
+Takaji Mori | Footballer
+Raúl Jiménez | Footballer
+Toshihide Saito | Footballer
+Wout Weghorst | Footballer
+Michy Batshuayi | Footballer
+Mitsuo Kamata | Footballer
+Satoshi Tsunami | Footballer
+Shigeyoshi Suzuki | Footballer
+Yasuyuki Kuwahara | Footballer
+Ryozo Suzuki | Footballer
+Daisuke Oku | Footballer
+Takuya Yamada | Footballer
+Akira Narahashi | Footballer
+Shigetatsu Matsunaga | Footballer
+Kenta Hasegawa | Footballer
+Takashi Shimoda | Footballer
+Saburo Kawabuchi | Footballer
+Tadao Horie | Footballer
+Teizo Takeuchi | Footballer
+Shōichi Nishimura | Footballer
+Yu Kobayashi | Footballer
+Niklas Süle | Footballer
+Mario Pašalić | Footballer
+Federico Bernardeschi | Footballer
+Dani Ceballos | Footballer
+Yerry Mina | Footballer
+Dayot Upamecano | Footballer
+Ben Chilwell | Footballer
+Ademola Lookman | Footballer
+Junya Itō | Footballer
+Ronald Araújo | Footballer
+William Saliba | Footballer
+Ryan Gravenberch | Footballer
+Ayase Ueda | Footballer
+Noni Madueke | Footballer
+Vitinha | Footballer
+Nikola Jokić | Basketball player
+Gaël Monfils | Tennis player
+Jim Courier | Tennis player
+Marin Čilić | Tennis player
+Kei Nishikori | Tennis player
+Mary Kom | Boxer
+Maia Chiburdanidze | Chess player
+Anna Muzychuk | Chess player
+Boris Gelfand | Chess player
+Rustam Kasimdzhanov | Chess player
+Yohan Cabaye | Footballer
+André-Pierre Gignac | Footballer
+Phillip Cocu | Footballer
+Daniel González Güiza | Footballer
+Andrés Guardado | Footballer
+Ottmar Hitzfeld | Footballer
+Takuji Yonemoto | Footballer
+Aggelos Charisteas | Footballer
+Idrissa Gueye | Footballer
+Felix Magath | Footballer
+Vedad Ibišević | Footballer
+Oliver Bierhoff | Footballer
+Marcell Jansen | Footballer
+José Callejón | Footballer
+Christian Abbiati | Footballer
+Fabio Grosso | Footballer
+Yosuke Kashiwagi | Footballer
+Juanfran Torres | Footballer
+Kurt Zouma | Footballer
+André Villas-Boas | Footballer
+Gabriel Heinze | Footballer
+Demetrio Albertini | Footballer
+Masao Uchino | Footballer
+Milivoje Novaković | Footballer
+Alessandro Costacurta | Footballer
+José Luis Chilavert | Footballer
+Marc Overmars | Footballer
+Stevan Jovetić | Footballer
+Tony Adams | Footballer
+Massimo Ambrosini | Footballer
+Khalid Boulahrouz | Footballer
+Vincenzo Iaquinta | Footballer
+Jürgen Kohler | Footballer
+Guillermo Stábile | Footballer
+Claudio Caniggia | Footballer
+Torsten Frings | Footballer
+Ryota Moriwaki | Footballer
+Robert Green | Footballer
+Luciano Spalletti | Footballer
+Alcides Ghiggia | Footballer
+Luiz Gustavo | Footballer
+Jon Andoni Goikoetxea | Footballer
+Ivan Strinić | Footballer
+Fernando Santos | Footballer
+Loris Karius | Footballer
+Müller | Footballer
+Yuichiro Nagai | Footballer
+Davide Astori | Footballer
+Shigeo Yaegashi | Footballer
+Louis Saha | Footballer
+Hugo Sánchez | Footballer
+Akihiro Ienaga | Footballer
+Akira Kitaguchi | Footballer
+Paco Gento | Footballer
+Hiroshige Yanagimoto | Footballer
+Kim Yong-sik | Footballer
+Ken Naganuma | Footballer
+Eisuke Nakanishi | Footballer
+Masashi Motoyama | Footballer
+Takuya Honda | Footballer
+Yasuhiko Okudera | Footballer
+Jay-Jay Okocha | Footballer
+Tatsuhiko Kubo | Footballer
+Ryota Tsuzuki | Footballer
+Akinori Nishizawa | Footballer
+Thorgan Hazard | Footballer
+Ryuzo Morioka | Footballer
+Koji Yamase | Footballer
+Saúl Ñíguez | Footballer
+Ikuo Matsumoto | Footballer
+Hideaki Kitajima | Footballer
+Hideto Takahashi | Footballer
+Motoo Tatsuhara | Footballer
+Masakuni Yamamoto | Footballer
+Yukio Shimomura | Footballer
+Naoemon Shimizu | Footballer
+Kenzo Yokoyama | Footballer
+Kazuya Maekawa | Footballer
+Hiroki Yamada | Footballer
+Masashi Watanabe | Footballer
+Takayuki Chano | Footballer
+Osamu Maeda | Footballer
+Yoshitada Yamaguchi | Footballer
+Takahiro Yamada | Footballer
+Yasuto Honda | Footballer
+Kenichi Shimokawa | Footballer
+Norihiro Nishi | Footballer
+Teruo Abe | Footballer
+Takumi Horiike | Footballer
+Kazuaki Tasaka | Footballer
+Masakatsu Miyamoto | Footballer
+Aritatsu Ogi | Footballer
+Katsumi Oenoki | Footballer
+Hideto Suzuki | Footballer
+Kiyoshi Tomizawa | Footballer
+Eizo Yuguchi | Footballer
+Kenichi Uemura | Footballer
+Takeshi Kamo | Footballer
+Yoshiyuki Matsuyama | Footballer
+Teruki Miyamoto | Footballer
+Yoshihiro Natsuka | Footballer
+Keiji Kaimoto | Footballer
+Toshinobu Katsuya | Footballer
+Koichi Oita | Footballer
+Tokutaro Ukon | Footballer
+Mitsunori Yoshida | Footballer
+Yuji Sakakura | Footballer
+Erik ten Hag | Footballer
+Victor Lindelöf | Footballer
+Alberto Moreno | Footballer
+Sardar Azmoun | Footballer
+Leandro Trossard | Footballer
+Manu Trigueros | Footballer
+Piotr Zieliński | Footballer
+Kosuke Nakamura | Footballer
+Thomas Lemar | Footballer
+Nabil Fekir | Footballer
+Alexander Sørloth | Footballer
+André Silva | Footballer
+Corentin Tolisso | Footballer
+Lucas Torreira | Footballer
+Patrik Schick | Footballer
+Ollie Watkins | Footballer
+Mike Maignan | Footballer
+Marcus Thuram | Footballer
+Ferland Mendy | Footballer
+Daizen Maeda | Footballer
+Matheus Cunha | Footballer
+Arthur Melo | Footballer
+Eric García | Footballer
+Rayan Cherki | Footballer
+Kobbie Mainoo | Footballer
+J. Cole | Basketball player
+John Stockton | Basketball player
+David Nalbandian | Tennis player
+David Ferrer | Tennis player
+Jo-Wilfried Tsonga | Tennis player
+Nadia Petrova | Tennis player
+Karolína Plíšková | Tennis player
+Jochen Rindt | Racing driver
+Yuki Tsunoda | Racing driver
+Koneru Humpy | Chess player
+Aaron Nimzovich | Chess player
+Shakhriyar Mamedyarov | Chess player
+Vasyl Ivanchuk | Chess player
+Ju Wenjun | Chess player
+Charles M. Schulz | Ice hockey player
+Abou Diaby | Footballer
+Antonio Candreva | Footballer
+Emilio Butragueño | Footballer
+Wynton Rufer | Footballer
+Łukasz Piszczek | Footballer
+Marcel Schmelzer | Footballer
+Joseph Yobo | Footballer
+Jan Koller | Footballer
+Roque Santa Cruz | Footballer
+Lars Bender | Footballer
+Kevin Kurányi | Footballer
+Juninho Pernambucano | Footballer
+Ramires | Footballer
+Nicolás Burdisso | Footballer
+Roman Shirokov | Footballer
+Wayne Bridge | Footballer
+Thomas Hitzlsperger | Footballer
+Joël Matip | Footballer
+Oleksandr Shovkovskyi | Footballer
+Saki Kumagai | Footballer
+Artur Boruc | Footballer
+Michael Bradley | Footballer
+Stipe Pletikosa | Footballer
+Enzo Francescoli | Footballer
+Homare Sawa | Footballer
+Goran Pandev | Footballer
+Andrés Escobar | Footballer
+Geoff Hurst | Footballer
+Nihat Kahveci | Footballer
+Christian Karembeu | Footballer
+Mark Hughes | Footballer
+Eren Derdiyok | Footballer
+Shay Given | Footballer
+Emerson | Footballer
+Sylvain Wiltord | Footballer
+Roberto Soldado | Footballer
+Roberto Donadoni | Footballer
+Silvio Piola | Footballer
+Vincenzo Montella | Footballer
+Robert Prosinečki | Footballer
+Sebastian Larsson | Footballer
+Niko Kranjčar | Footballer
+Carlos Alberto Parreira | Footballer
+Pedro Cea | Footballer
+Kakha Kaladze | Footballer
+Iván Zamorano | Footballer
+Dwight Yorke | Footballer
+Mirko Vučinić | Footballer
+Steven Pienaar | Footballer
+Miloš Krasić | Footballer
+Mile Jedinak | Footballer
+Diego Lugano | Footballer
+Vavá | Footballer
+Joshua Kennedy | Footballer
+Leônidas | Footballer
+Luizão | Footballer
+Marcos Alonso Mendoza | Footballer
+Edmundo | Footballer
+Mircea Lucescu | Footballer
+Pedro Troglio | Footballer
+Alex Sandro | Footballer
+André Gomes | Footballer
+Daiki Takamatsu | Footballer
+Naotake Hanyu | Footballer
+Daigo Kobayashi | Footballer
+Yuzo Kurihara | Footballer
+Hiroshi Katayama | Footballer
+Piotr Świerczewski | Footballer
+Richard Witschge | Footballer
+Hiroki Mizumoto | Footballer
+Ryuzo Shimizu | Footballer
+Shozo Tsugitani | Footballer
+Daisuke Sakata | Footballer
+Takahagi Yojiro | Footballer
+Daiki Niwa | Footballer
+Isao Iwabuchi | Footballer
+Ryuzo Hiraki | Footballer
+Naohiro Ishikawa | Footballer
+Daisuke Ichikawa | Footballer
+Mitsuru Nagata | Footballer
+Luis Muriel | Footballer
+Graham Arnold | Footballer
+Kazuhiko Chiba | Footballer
+Shigemaru Takenokoshi | Footballer
+Masao Nozawa | Footballer
+Go Oiwa | Footballer
+Masahiro Ando | Footballer
+Nathan Aké | Footballer
+Shigeru Takahashi | Footballer
+Setsu Sawagata | Footballer
+Toshio Hirabayashi | Footballer
+Waichiro Omura | Footballer
+Sakae Takahashi | Footballer
+Rinus Michels | Footballer
+Tadao Takayama | Footballer
+Nobuhisa Yamada | Footballer
+Yasuo Takamori | Footballer
+Tomoyuki Sakai | Footballer
+Michihiro Ozawa | Footballer
+Kakuichi Mimura | Footballer
+Ryuji Michiki | Footballer
+George Yonashiro | Footballer
+Yasuharu Sorimachi | Footballer
+Shunichiro Okano | Footballer
+Yoshiteru Yamashita | Footballer
+Toshihiro Yamaguchi | Footballer
+Takashi Takabayashi | Footballer
+Masanori Tokita | Footballer
+Kozo Tashima | Footballer
+Shojiro Sugimura | Footballer
+Shogo Kamo | Footballer
+Yukio Goto | Footballer
+Alphonse Areola | Footballer
+Julian Brandt | Footballer
+Ante Rebić | Footballer
+Yuya Kubo | Footballer
+Andrea Belotti | Footballer
+Leonardo Spinazzola | Footballer
+Naomichi Ueda | Footballer
+Aleksandr Golovin | Footballer
+Giovanni Di Lorenzo | Footballer
+Robin Gosens | Footballer
+Thomas Partey | Footballer
+Joe Gomez | Footballer
+Sofyan Amrabat | Footballer
+Noussair Mazraoui | Footballer
+Eberechi Eze | Footballer
+Karim Adeyemi | Footballer
+Hidemasa Morita | Footballer
+Jérémy Doku | Footballer
+Joško Gvardiol | Footballer
+Charles De Ketelaere | Footballer
+Fermín López | Footballer
+Marion Jones | Basketball player
+Kawhi Leonard | Basketball player
+Anastasia Myskina | Tennis player
+Flavia Pennetta | Tennis player
+Bill Tilden | Tennis player
+Vera Zvonareva | Tennis player
+Mick Schumacher | Racing driver
+Sugar Ray Robinson | Boxer
+Joe DiMaggio | Baseball player
+Ivan Hašek | Footballer
+Boban Babunski | Footballer
+Marco Borriello | Footballer
+Wolfgang Overath | Footballer
+Wissam Ben Yedder | Footballer
+Diego Benaglio | Footballer
+Allan Simonsen | Footballer
+Mehmet Scholl | Footballer
+Andreas Möller | Footballer
+Paolo Guerrero | Footballer
+Ernst Happel | Footballer
+Kevin Großkreutz | Footballer
+Simone Pepe | Footballer
+Roy Hodgson | Footballer
+Álvaro Recoba | Footballer
+Harry Kewell | Footballer
+Aritz Aduriz | Footballer
+Christian Benteke | Footballer
+Fabian Delph | Footballer
+Harry Redknapp | Footballer
+Michael Krohn-Dehli | Footballer
+Josef Masopust | Footballer
+Volkan Demirel | Footballer
+Zvonimir Boban | Footballer
+Francesco Toldo | Footballer
+Savo Milošević | Footballer
+Cristian Chivu | Footballer
+Esteban Granero | Footballer
+Yūto Satō | Footballer
+Mitsugu Nomura | Footballer
+Scott Parker | Footballer
+Valon Behrami | Footballer
+Morgan De Sanctis | Footballer
+Rinat Dasayev | Footballer
+Gaizka Mendieta | Footballer
+Cláudio Taffarel | Footballer
+Mauricio Isla | Footballer
+Cesare Maldini | Footballer
+Simone Inzaghi | Footballer
+Gaetano Scirea | Footballer
+Craig Bellamy | Footballer
+Raymond Domenech | Footballer
+Jaroslav Plašil | Footballer
+Séamus Coleman | Footballer
+Andoni Iraola | Footballer
+Kentaro Sawada | Footballer
+Naoki Sakai | Footballer
+Hugo Almeida | Footballer
+Vasilis Torosidis | Footballer
+Stewart Downing | Footballer
+Wilfried Bony | Footballer
+Igor Tudor | Footballer
+Vasili Berezutski | Footballer
+Renato Augusto | Footballer
+Juan Alberto Schiaffino | Footballer
+
+@topic sports
+@sub Famous people
+@fwd Which country is {0} associated with? => {1}.
+@rev
+Cristiano Ronaldo | Portugal
+George H. W. Bush | United States
+Niels Bohr | Kingdom of Denmark
+Muhammad Ali | United States
+Neymar | Brazil
+Rafael Nadal | Spain
+Zinedine Zidane | France
+Michael Jordan | United States
+Kylian Mbappé | France
+Johan Cruyff | Kingdom of the Netherlands
+Francesco Totti | Italy
+Ronaldo | Brazil
+Viktor Orbán | Hungary
+LeBron James | United States
+Alex Ferguson | United Kingdom
+Gianluigi Buffon | Italy
+Magnus Carlsen | Norway
+Luka Modrić | Croatia
+José Mourinho | Portugal
+Karim Benzema | France
+Robert Lewandowski | Poland
+Mohamed Salah | Egypt
+Andrés Iniesta | Spain
+Michel Platini | France
+Frank Lampard | United Kingdom
+Thierry Henry | France
+Viswanathan Anand | India
+Iker Casillas | Spain
+Wayne Rooney | United Kingdom
+Andre Agassi | United States
+Antoine Griezmann | France
+Manuel Neuer | Germany
+Erling Haaland | Norway
+Robin van Persie | Kingdom of the Netherlands
+Harry Kane | United Kingdom
+Steven Gerrard | United Kingdom
+Xavi Hernández | Spain
+Eusébio | Portugal
+Pep Guardiola | Spain
+Thomas Müller | Germany
+Gareth Bale | United Kingdom
+Kevin De Bruyne | Belgium
+Venus Williams | United States
+Arjen Robben | Kingdom of the Netherlands
+Paul Pogba | France
+Eden Hazard | Belgium
+Fernando Torres | Spain
+Anatoly Karpov | Russia
+Sepp Blatter | Switzerland
+Gerard Piqué | Spain
+Gerd Müller | Germany
+Roberto Baggio | Italy
+Andy Murray Bartoli | United Kingdom
+Sergio Agüero | Argentina
+Carlo Ancelotti | Italy
+Olivier Giroud | France
+Franck Ribéry | France
+Gary Lineker | United Kingdom
+Jürgen Klopp | Germany
+Romelu Lukaku | Belgium
+Marco van Basten | Kingdom of the Netherlands
+José Raúl Capablanca | Cuba
+Ryan Giggs | United Kingdom
+Andriy Shevchenko | Ukraine
+George Best | United Kingdom
+Lev Yashin | Soviet Union
+Thibaut Courtois | Belgium
+Marcus Rashford | United Kingdom
+Alessandro Del Piero | Italy
+Philipp Lahm | Germany
+Xabi Alonso | Spain
+Andrea Pirlo | Italy
+Ousmane Dembélé | France
+Cesc Fàbregas | Spain
+Toni Kroos | Germany
+Edinson Cavani | Uruguay
+Ahmad ibn Billah | Algeria
+David Villa | Spain
+Naomi Osaka | Japan
+Hugo Lloris | France
+Fabio Cannavaro | Italy
+Joao Grimaldo | Peru
+Raúl | Spain
+Michael Ballack | Germany
+Oliver Kahn | Germany
+Bobby Charlton | United Kingdom
+Paolo Maldini | Italy
+Roberto Carlos | Brazil
+Edi Rama | Albania
+David de Gea | Spain
+Percy Liza | Peru
+Björn Borg | Sweden
+Sergio Busquets | Spain
+John Terry | United Kingdom
+Jude Bellingham | England
+Michael Owen | United Kingdom
+Romário | Brazil
+Luís Figo | Portugal
+Casemiro | Brazil
+Lester B. Pearson | Canada
+Carles Puyol | Spain
+Jérôme Boateng | Germany
+Garrincha | Brazil
+Jordi Alba | Spain
+Son Heung-min | South Korea
+Pete Sampras | United States
+Boris Becker | Germany
+Babe Ruth | United States
+Marco Reus | Germany
+Nemanja Vidić | Serbia
+Didier Deschamps | France
+Edwin van der Sar | Kingdom of the Netherlands
+Raphaël Varane | France
+Billie Jean King | United States
+Tigran Petrosian | Soviet Union
+Wesley Sneijder | Kingdom of the Netherlands
+Jürgen Klinsmann | Germany
+Robinho | Brazil
+Louis van Gaal | Kingdom of the Netherlands
+Dennis Bergkamp | Kingdom of the Netherlands
+Mario Götze | Germany
+Jordan Henderson | United Kingdom
+Max Euwe | Kingdom of the Netherlands
+Bastian Schweinsteiger | Germany
+Ruud van Nistelrooy | Kingdom of the Netherlands
+Carlos Tevez | Argentina
+David Silva | Spain
+Diego Godín | Uruguay
+Yaya Touré | Ivory Coast
+Mario Mandžukić | Croatia
+Arturo Vidal | Chile
+Raheem Sterling | United Kingdom
+Victoria Azarenka | Belarus
+John McEnroe | United States
+Niki pls | Austria
+Mats Hummels | Germany
+Pepe Reina | Spain
+Ruud Gullit | Kingdom of the Netherlands
+Keisuke Honda | Japan
+Petr Čech | Czech Republic
+Rio Ferdinand | United Kingdom
+Alan Shearer | United Kingdom
+Rodri | Spain
+Virgil van Dijk | Kingdom of the Netherlands
+Víctor Valdés | Spain
+Boyko Borissov | Bulgaria
+Juan Mata | Spain
+Alexis Sánchez | Chile
+Henrikh Mkhitaryan | Armenia
+Nani | Portugal
+Alisson Becker | Brazil
+Gukesh Dommaraju | India
+Ashley Cole | United Kingdom
+Paul Scholes | United Kingdom
+Patrick Vieira | France
+Kevin Keegan | United Kingdom
+Giorgio Chiellini | Italy
+David Luiz | Brazil
+Diogo Jota | Portugal
+Kim Clijsters | Belgium
+Judit Polgár | Hungary
+Mario Gómez | Germany
+Javier Zanetti | Argentina
+Ivan Perišić | Croatia
+Hidetoshi Nakata | Japan
+Aaron Ramsey | United Kingdom
+Wojciech Szczęsny | Poland
+Arda Turan | Turkey
+Roberto Firmino | Brazil
+Bukayo Saka | United Kingdom
+Caroline Wozniacki | Kingdom of Denmark
+Angelique Kerber | Germany
+Andrey Arshavin | Russia
+Álvaro Morata | Spain
+Leonardo Bonucci | Italy
+Paolo Rossi | Italy
+Álvaro Arbeloa | Spain
+Xherdan Shaqiri | Switzerland
+Hristo Stoichkov | Bulgaria
+Emmanuel Adebayor | Togo
+Bruno Fernandes | Portugal
+Joshua Kimmich | Canda
+Pedri | Spain
+Jannik Sinner | Italy
+Felix Baumgartner | Austria
+Nicolas Anelka | France
+Ashley Young | United Kingdom
+Michael Carrick | United Kingdom
+Klaas-Jan Huntelaar | Kingdom of the Netherlands
+André Schürrle | Germany
+Dani Carvajal | Spain
+Frank Rijkaard | Kingdom of the Netherlands
+Mario Kempes | Argentina
+Mikel Arteta | Spain
+Michael Laudrup | Kingdom of Denmark
+Ana Ivanovic | Serbia
+Simona Halep | Romania
+Eric Abidal | France
+Edin Džeko | Bosnia and Herzegovina
+Shinji Kagawa | Japan
+Marc-André ter Stegen | Germany
+Javier Hernández | Mexico
+Dunga | Brazil
+Christian Eriksen | Kingdom of Denmark
+Ronald Koeman | Kingdom of the Netherlands
+Ferran Torres | Spain
+Amélie Mauresmo | France
+Chris Evert | United States
+Gustaf V of Sweden | Sweden
+Marat Safin | Russia
+Carlos Alcaraz | Spain
+Virat Kohli | India
+Raúl Albiol | Spain
+David Alaba | Austria
+Park Ji-Sung | South Korea
+Luis Enrique | Spain
+Veronica Guerin | Ireland
+Dino Zoff | Italy
+Salvatore Schillaci | Italy
+Vincent Kompany | Belgium
+Shinji Okazaki | Japan
+Mickey Rourke | United States
+Floyd Mayweather | United States
+Theo Walcott | United Kingdom
+Rafael van der Vaart | Kingdom of the Netherlands
+Makoto Hasebe | Japan
+Filippo Inzaghi | Italy
+Yūto Nagatomo | Japan
+Hulk | Brazil
+Per Mertesacker | Germany
+Julian Draxler | Germany
+Diego Simeone | Argentina
+Gheorghe Hagi | Romania
+Giuseppe Meazza | Italy
+Dejan Lovren | Croatia
+Takumi Minamino | Japan
+Jamie Vardy | United Kingdom
+Jordan Pickford | United Kingdom
+Kai Havertz | Germany
+Gavi | Spain
+Αrda Güler | Turkey
+Li Na | People's Republic of China
+Justine Henin | Belgium
+Sania Mirza | India
+George Foreman | United States
+Bonar Law | United Kingdom of Great Britain and Ireland
+Freddie Ljungberg | Sweden
+Ole Gunnar Solskjær | Norway
+Alan Dzagoev | Russia
+Igor Akinfeev | Russia
+İlkay Gündoğan | Germany
+Takashi Inui | Japan
+Mikel John Obi | Nigeria
+Isco | Spain
+Dirk Kuyt | Kingdom of the Netherlands
+César Azpilicueta | Spain
+Luke Shaw | United Kingdom
+Antonio Rüdiger | Germany
+Guus Hiddink | Kingdom of the Netherlands
+Clarence Seedorf | Kingdom of the Netherlands
+Michael Essien | Ghana
+Wataru Endō | Japan
+Gianluigi Donnarumma | Italy
+Lautaro Martínez | Argentina
+Khvicha Kvaratskhelia | Georgia
+Ding Liren | People's Republic of China
+Hikaru Nakamura | United States
+Gennaro Gattuso | Italy
+Roberto Mancini | Italy
+Karl-Heinz Rummenigge | Germany
+Bebeto | Brazil
+Mia Hamm | United States
+Pavel Nedvěd | Czech Republic
+Jamie Carragher | United Kingdom
+Antonio Valencia | Ecuador
+Cafu | Brazil
+Branislav Ivanović | Serbia
+Peter Schmeichel | Kingdom of Denmark
+Alberto Gilardino | Italy
+Jesús Navas | Spain
+Ricardo Quaresma | Portugal
+Marek Hamšík | Slovakia
+Gary Neville | United Kingdom
+Shkodran Mustafi | Germany
+Divock Origi | Belgium
+Dele Alli | United Kingdom
+Declan Rice | United Kingdom
+Phil Foden | United Kingdom
+Cole Palmer | United Kingdom
+Arthur Ashe | United States
+Veselin Topalov | Bulgaria
+Bacary Sagna | France
+Antonio Conte | Italy
+Daniele De Rossi | Italy
+Claudio Ranieri | Italy
+Willian | Brazil
+Yasuhito Endo | Japan
+Sergio Romero | Argentina
+Kasper Schmeichel | Kingdom of Denmark
+Júlio César | Brazil
+Thomas Vermaelen | Belgium
+Robbie Keane | Ireland
+Santi Cazorla | Spain
+Joe Hart | United Kingdom
+Danny Welbeck | United Kingdom
+Bruno Alves | Portugal
+Yuya Osako | Japan
+Aleksandr Kerzhakov | Russia
+Mário Zagallo | Brazil
+Fábio Coentrão | Portugal
+Ricardo Carvalho | Portugal
+Nacho | Spain
+Martin Ødegaard | Norway
+Trent Alexander-Arnold | United Kingdom
+Yao Ming | People's Republic of China
+Petra Kvitová | Czech Republic
+Paul Morphy | United States
+Stephen Crane | United States
+Leonardo Araújo | Brazil
+Phil Jones | United Kingdom
+Kyle Walker | United Kingdom
+Toby Alderweireld | Belgium
+Nicklas Bendtner | Kingdom of Denmark
+Alex Morgan | United States
+Maya Yoshida | Japan
+Leighton Baines | United Kingdom
+Roy Keane | Ireland
+Franco Baresi | Italy
+James Milner | United Kingdom
+Fabien Barthez | France
+Luiz Felipe Scolari | Brazil
+Sócrates | Brazil
+Marouane Fellaini | Belgium
+Koke | Spain
+Kazuyoshi Miura | Japan
+Ciro Immobile | Italy
+Fernandinho | Brazil
+Mateo Kovačić | Croatia
+Emiliano Martínez | Argentina
+Timo Werner | Germany
+Bernardo Silva | Portugal
+Dani Olmo | Spain
+Michael Olise | France
+Jüri Ratas | Estonia
+Iga Świątek | Poland
+Tomáš Rosický | Czech Republic
+Jack Wilshere | United Kingdom
+Oscar | Brazil
+Marcello Lippi | Italy
+Rudi Völler | Germany
+Axel Witsel | Belgium
+Jupp Heynckes | Germany
+Antonio Di Natale | Italy
+Alessandro Nesta | Italy
+Dimitar Berbatov | Bulgaria
+Nicolás Otamendi | Argentina
+Diego Milito | Argentina
+Bobby Robson | United Kingdom
+Patrick Kluivert | Kingdom of the Netherlands
+Maxi Rodriguez | Argentina
+Atsuto Uchida | Japan
+Eiji Kawashima | Japan
+Jan Vertonghen | Belgium
+Kunishige Kamamoto | Japan
+Granit Xhaka | Switzerland
+Vicente del Bosque | Spain
+Hiroshi Kiyotake | Japan
+Hajime Moriyasu | Japan
+Kepa Arrizabalaga | Spain
+Lucas Vázquez | Spain
+Benjamin Pavard | France
+João Félix | Portugal
+Cody Gakpo | Kingdom of the Netherlands
+Margaret Court | Australia
+Jimmy Connors | United States
+Chris Smalling | United Kingdom
+Adrien Rabiot | France
+Alexandre Pato | Brazil
+Rafa Benítez | Spain
+Andreas Brehme | Germany
+Kolo Touré | Ivory Coast
+Carlos Valderrama | Colombia
+Rivelino | Brazil
+Claudio Marchisio | Italy
+Guillermo Ochoa | Mexico
+Darijo Srna | Croatia
+Kenny Dalglish | United Kingdom
+Fernando Llorente | Spain
+Shunsuke Nakamura | Japan
+Just Fontaine | France
+Juan Román Riquelme | Argentina
+Hakim Ziyech | Morocco
+Dimitri Payet | Réunion
+Marco Verratti | Italy
+Gōtoku Sakai | Japan
+John Stones | United Kingdom
+Gaku Shibasaki | Japan
+Alexia Putellas | Spain
+João Cancelo | Portugal
+Yoshinori Muto | Japan
+Frenkie de Jong | Kingdom of the Netherlands
+Gabriel Jesus | Brazil
+Richarlison | Brazil
+Alexander Isak | Sweden
+Raphinha | Brazil
+Jadon Sancho | United Kingdom
+Rafael Leão | Portugal
+George Floyd | United States
+Marion Bartoli | France
+Mark van Bommel | Kingdom of the Netherlands
+Benedikt Höwedes | Germany
+Ibrahim Afellay | Kingdom of the Netherlands
+Gary Cahill | United Kingdom
+Giovanni van Bronckhorst | Kingdom of the Netherlands
+Pedro | Spain
+Gordon Banks | United Kingdom
+Rui Patrício | Portugal
+Fabio Capello | Italy
+Marco Materazzi | Italy
+Rafael Márquez | Mexico
+Aleksandar Mitrovic | Serbia
+Sulley Muntari | Ghana
+Andrea Barzagli | Italy
+Yuji Nakazawa | Japan
+Takashi Usami | Japan
+Marcos Rojo | Argentina
+Hiroki Sakai | Japan
+Sunil Chhetri | India
+Lorenzo Insigne | Italy
+Kingsley Coman | France
+Takuma Asano | Japan
+Marco Asensio | Spain
+Victor Osimhen | Nigeria
+Federico Chiesa | Italy
+Luis Díaz | Israel
+Enzo Fernández | Argentina
+Lindsay Davenport | United States
+Suzanne Lenglen | France
+Rocky Marciano | United States
+Demis Hassabis | United Kingdom
+Laurent Blanc | France
+Florent Malouda | France
+Paul Gascoigne | United Kingdom
+Bixente Lizarazu | France
+Robert Pires | France
+Carlos Vela | Mexico
+Vedran Ćorluka | Croatia
+Daley Blind | Kingdom of the Netherlands
+João Moutinho | Portugal
+Daniel Sturridge | United Kingdom
+Tito Vilanova | Spain
+Roman Pavlyuchenko | Russia
+Raul Meireles | Portugal
+Maicon | Brazil
+Henrik Larsson | Sweden
+Antonio Cassano | Italy
+Hakan Şükür | Turkey
+Tim Howard | United States
+Landon Donovan | United States
+Gigi Riva | Italy
+Takayuki Morimoto | Japan
+Yoshito Okubo | Japan
+Yasuyuki Konno | Japan
+Hansi Flick | Germany
+Sergi Roberto | Spain
+Anthony Martial | France
+Jan Oblak | Slovenia
+Enner Valencia | Ecuador
+Gen Shōji | Japan
+Jack Grealish | United Kingdom
+Marc Hagit Cucurella | Spain
+Jackie Joyner-Kersee | United States
+Pete Hegseth | United States
+Luka Dončić | Slovenia
+Ian Nepomniachtchi | Russia
+William Gallas | France
+Fritz Walter | Germany
+Fernando Muslera | Uruguay
+Yoshikatsu Kawaguchi | Japan
+Masaaki Higashiguchi | Japan
+Adriano | Brazil
+Zbigniew Boniek | Poland
+Stanley Matthews | United Kingdom
+Sven-Göran Eriksson | Sweden
+Ivica Vastić | Austria
+Unai Emery | Spain
+David Moyes | United Kingdom
+Ryan Babel | Kingdom of the Netherlands
+Yuri Zhirkov | Russia
+Edgar Davids | Kingdom of the Netherlands
+Fernando Gago | Argentina
+Jermain Defoe | United Kingdom
+Rui Costa | Portugal
+Gareth Barry | United Kingdom
+Clint Dempsey | United States
+Masato Morishige | Japan
+Seigō Narazaki | Japan
+Keiji Tamada | Japan
+Shinji Ono | Japan
+Douglas Costa | Brazil
+Ahmed Musa | Nigeria
+Thomas Tuchel | Germany
+Artem Dzyuba | Russia
+Eric Dier | United Kingdom
+Shōgo Taniguchi | Japan
+Dušan Vlahović | Serbia
+Matthijs de Ligt | Kingdom of the Netherlands
+Takefusa Kubo | Japan
+Aurélien Tchouaméni | France
+Viktor Gyökeres | Sweden
+Jules Koundé | France
+Derrick Rose | United States
+Juan Martín del Potro | Argentina
+Francesca Schiavone | Italy
+Samantha Stosur | Australia
+Aryna Sabalenka | Belarus
+Emma Raducanu | United Kingdom
+Ichiro Suzuki | Japan
+Dries Mertens | Belgium
+Jean-Pierre Papin | France
+Daniel Passarella | Argentina
+Simon Mignolet | Belgium
+Omar Sívori | Argentina
+Yochanan Vollach | Israel
+Lucas Digne | France
+Paulinho | Brazil
+Salomon Kalou | Ivory Coast
+Peter Crouch | United Kingdom
+Luca Toni | Italy
+John Arne Riise | Norway
+Bobby Moore | United Kingdom
+Esteban Cambiasso | Argentina
+Alex Oxlade-Chamberlain | United Kingdom
+John O'Shea | Ireland
+Yūichi Komano | Japan
+Junichi Inamoto | Japan
+Georginio Wijnaldum | Kingdom of the Netherlands
+Filipe Luís | Brazil
+Massimiliano Allegri | Italy
+Marko Arnautović | Austria
+Daisuke Matsui | Japan
+Yuki Abe | Japan
+Takeshi Okada | Japan
+Masashi Nakayama | Japan
+Nacho Monreal | Spain
+Careca | Brazil
+Leon Goretzka | Germany
+Shūichi Gonda | Japan
+Berti Vogts | Germany
+Genki Haraguchi | Japan
+Tsukasa Shiotani | Japan
+Jesse Lingard | United Kingdom
+Andreas Christensen | Kingdom of Denmark
+Mikel Merino | Shobra
+Renato Sanches | Portugal
+Mikel Oyarzabal | Spain
+Ibrahima Konaté | France
+Alexis Mac Allister | Argentina
+Mason Mount | United Kingdom
+Florian Wirtz | Germany
+Paul-Henri Spaak | Belgium
+Arantxa Sánchez Vicario | Spain
+Rod Laver | Australia
+Pompeu Fabra | Spain
+Łukasz Fabiański | Poland
+Giovanni Trapattoni | Italy
+Arkadiusz Milik | Poland
+Fabio Quagliarella | Italy
+Juan Sebastián Verón | Argentina
+Roman Weidenfeller | Germany
+Marko Marin | Germany
+Holger Badstuber | Germany
+Jasper Cillessen | Kingdom of the Netherlands
+Santiago Bernabéu Yeste | Spain
+Gervinho | Ivory Coast
+Simon Kjær | Kingdom of Denmark
+Denis Law | United Kingdom
+Aleksandar Kolarov | Serbia
+Darren Fletcher | United Kingdom
+Mark Milligan | Australia
+Youri Djorkaeff | France
+Frank de Boer | Kingdom of the Netherlands
+Ezequiel Garay | Argentina
+Nemanja Matić | Serbia
+Maarten Stekelenburg | Kingdom of the Netherlands
+Gianluca Zambrotta | Italy
+Daniel Agger | Kingdom of Denmark
+Glen Johnson | United Kingdom
+Walter Samuel | Argentina
+Gareth Southgate | United Kingdom
+Javi Martínez | Spain
+Rüştü Reçber | Turkey
+Ramón Díaz | Argentina
+Lionel Scaloni | Argentina
+Danilo | Brazil
+Naoki Matsuda | Japan
+Ryoichi Maeda | Japan
+Masami Ihara | Japan
+Tadanari Lee | Japan
+Koji Nakata | Japan
+Juan Cuadrado | Colombia
+Shusaku Nishikawa | Japan
+Kensuke Nagai | Japan
+Yann Sommer | Switzerland
+Shinzō Kōroki | Japan
+Peter Bosz | Kingdom of the Netherlands
+Hotaru Yamaguchi | Japan
+Hiroki Fujiharu | Japan
+Akira Nishino | Japan
+Youri Tielemans | Belgium
+Héctor Bellerín | Spain
+Aitana Bonmatí | Spain
+Reece James | United Kingdom
+Stefan Edberg | Sweden
+Svetlana Kuznetsova | Russia
+Elena Dementieva | Russia
+Dinara Safina | Russia
+Daniil Medvedev | Russia
+Elena Rybakina | Kazakhstan
+Ruslan Ponomariov | Ukraine
+Hou Yifan | People's Republic of China
+Jackie Robinson | United States
+Laurent Koscielny | France
+Philippe Mexès | France
+Alexandre Lacazette | France
+Éver Banega | Argentina
+Iago Aspas | Spain
+Julen Lopetegui | Spain
+Vincent Aboubakar | Cameroon
+Lúcio | Brazil
+Stephan Lichtsteiner | Switzerland
+Phil Jagielka | United Kingdom
+Yoichiro Kakitani | Japan
+Gianni Rivera | Italy
+Ignazio Abate | Italy
+Haris Seferovic | Switzerland
+Aaron Lennon | United Kingdom
+Peter Shilton | United Kingdom
+Hajime Hosogai | Japan
+Paulo Ferreira | Portugal
+Joe Cole | United Kingdom
+Danny Rose | United Kingdom
+Christian Vieri | Italy
+Joan Capdevila | Spain
+Giorgos Karagounis | Greece
+Martin Škrtel | Slovakia
+Sokratis Papastathopoulos | Greece
+Stefan de Vrij | Kingdom of the Netherlands
+Bryan Ruiz | Costa Rica
+José Antonio Reyes | Spain
+Osvaldo Ardiles | Argentina
+Ross Barkley | United Kingdom
+Daniele Massaro | Italy
+Owen Hargreaves | United Kingdom
+Roberto Martínez | Spain
+Domagoj Vida | Croatia
+Kengo Nakamura | Japan
+Kisho Yano | Japan
+Masashi Oguro | Japan
+Atsushi Yanagisawa | Japan
+Mattia De Sciglio | Italy
+Hiroaki Morishima | Japan
+Yutaka Akita | Japan
+Masahiko Inoha | Japan
+Giovani dos Santos | Mexico
+Toshihiro Aoyama | Japan
+Leandro Paredes | Argentina
+Fabinho | Brazil
+John Heitinga | Kingdom of the Netherlands
+Kieran Trippier | United Kingdom
+Ander Herrera | Spain
+Thomas Meunier | Belgium
+Marcelo Brozović | Croatia
+Yannick Carrasco | Belgium
+Andy Robertson | United Kingdom
+Luka Jović | Serbia
+Fabián Ruiz | Spain
+Ritsu Dōan | Japan
+Julian Nagelsmann | Germany
+Unai Simón | Spain
+Éder Militão | Brazil
+Dominik Szoboszlai | Hungary
+Anthony Gordon | United Kingdom
+Pau Cubarsí | Spain
+Jerry West | United States
+Lleyton Hewitt | Australia
+Jennifer Capriati | United States
+Hank Aaron | United States
+Jérémy Toulalan | France
+Marcelo Bielsa | Argentina
+Dick Advocaat | Kingdom of the Netherlands
+Hamit Altıntop | Turkey
+Sepp Maier | Germany
+Daniel Van Buyten | Belgium
+Matteo Darmian | Italy
+Matthias Ginter | Germany
+Niko Kovač | Croatia
+Mark Schwarzer | Australia
+Riccardo Montolivo | Italy
+Giorgos Samaras | Greece
+Yakubu | Nigeria
+Fernando Hierro | Spain
+Kazuya Yamamura | Japan
+Gylfi Sigurðsson | Iceland
+Adam Lallana | United Kingdom
+Moussa Sissoko | France
+Johan Neeskens | Kingdom of the Netherlands
+Teddy Sheringham | United Kingdom
+Gianluca Vialli | Italy
+Takayuki Suzuki | Japan
+Neto | Brazil
+Pablo Zabaleta | Argentina
+Sol Campbell | United Kingdom
+Michihiro Yasuda | Japan
+Carlos Alberto Torres | Brazil
+Nigel de Jong | Kingdom of the Netherlands
+Eiður Guðjohnsen | Iceland
+Rafael Pereira da Silva | Brazil
+Gilberto Silva | Brazil
+Emile Heskey | United Kingdom
+Martín Cáceres | Uruguay
+Bernd Leno | Germany
+Emmanuel Petit | France
+Flórián Albert | Hungary
+Javier Pastore | Argentina
+Ryo Miyaichi | Japan
+Brendan Rodgers | United Kingdom
+Carlos Queiroz | Portugal
+Hernanes | Brazil
+Danijel Subašić | Croatia
+Yohei Toyoda | Japan
+Mitsuo Ogasawara | Japan
+Daiki Iwamasa | Japan
+Takashi Fukunishi | Japan
+Tsuneyasu Miyamoto | Japan
+Seiichiro Maki | Japan
+Gerald Vanenburg | Kingdom of the Netherlands
+Radja Nainggolan | Belgium
+Tomoaki Makino | Japan
+Andrej Kramarić | Croatia
+Hitoshi Sogahata | Japan
+Naoki Soma | Japan
+Yuhei Tokunaga | Japan
+Manabu Saito | Japan
+Shoji Jo | Japan
+Hiroshi Nanami | Japan
+Alessandro Florenzi | Italy
+Masayuki Okano | Japan
+Jonathan Tah | Germany
+Presnel Kimpembe | France
+André Onana | Cameroon
+Marcos Llorente | Spain
+Manuel Locatelli | Italy
+Scott McTominay | United Kingdom
+Lisandro Martínez | Argentina
+Gabriel Martinelli | Brazil
+Nuno Mendes | Portugal
+Bradley Barcola | France
+Bob Beamon | United States
+Juan Carlos Ferrero | Spain
+Yevgeny Kafelnikov | Russia
+Mats Wilander | Sweden
+Ashleigh Barty | Australia
+Elina Svitolina | Ukraine
+Coco Gauff | United States
+Javokhir Sindarov | Uzbekistan
+Mathieu Valbuena | France
+Jérémy Ménez | France
+Gaël Clichy | France
+Kieran Gibbs | United Kingdom
+Uli Hoeneß | Germany
+Gunnar Nordahl | Sweden
+Yoann Gourcuff | France
+Kevin Trapp | Germany
+Julio Salinas | Spain
+Andy Carroll | United Kingdom
+Ali Daei | Pahlavi Iran
+Adrian Mutu | Romania
+Obafemi Martins | Nigeria
+Jonás Gutiérrez | Argentina
+Giuseppe Bergomi | Italy
+Shū Kurata | Japan
+Álvaro Negredo | Spain
+Arne Friedrich | Germany
+Hélder Postiga | Portugal
+Ian Rush | United Kingdom
+Sándor Kocsis | Hungary
+Seydou Doumbia | Ivory Coast
+Djalma Santos | Brazil
+Carlos Marchena | Spain
+Wes Brown | United Kingdom
+Roberto Ayala | Argentina
+Javier Aguirre | Mexico
+Txiki Begiristain | Spain
+Salvatore Sirigu | Italy
+Ezequiel Lavezzi | Argentina
+Andriy Yarmolenko | Ukraine
+Kazuyuki Toda | Japan
+Luuk de Jong | Kingdom of the Netherlands
+Naohiro Takahara | Japan
+Erik Lamela | Argentina
+Ernesto Valverde | Spain
+Mike Havenaar | Japan
+Yōichi Doi | Japan
+Akira Kaji | Japan
+Tomasz Kuszczak | Poland
+Anderson | Brazil
+Ryuichi Sugiyama | Japan
+Toshihiro Hattori | Japan
+Masakiyo Maezono | Japan
+Motohiro Yamaguchi | Japan
+Ruy Ramos | Japan
+Satoru Yamagishi | Japan
+Atsuhiro Miura | Japan
+Nwankwo Kanu | Nigeria
+Ricardo Rodriguez | Switzerland
+Jungo Fujimoto | Japan
+Teruyuki Moniwa | Japan
+Mū Kanazaki | Japan
+Kosuke Ota | Japan
+Daisuke Suzuki | Japan
+Jonas Hector | Germany
+Masato Kudō | Japan
+Tsuyoshi Kitazawa | Japan
+Takuya Takagi | Japan
+Teruyoshi Itō | Japan
+Takashi Hirano | Japan
+Takahiro Ogihara | Japan
+Nobuyuki Kojima | Japan
+Daijiro Takakuwa | Japan
+Norio Omura | Japan
+Naoto Otake | Japan
+Yūki Mutō | Japan
+Vozinha | Cape Verde
+Ryōta Ōshima | Japan
+José María Giménez | Uruguay
+Nélson Semedo | Portugal
+Franck Kessié | Ivory Coast
+Rodrigo Bentancur | Uruguay
+Álvaro Odriozola | Spain
+Oleksandr Zinchenko | Ukraine
+Denzel Dumfries | Kingdom of the Netherlands
+Daichi Kamada | Japan
+David Raya | Spain
+Nicolò Barella | Italy
+Denis Zakaria | Switzerland
+Alex Iwobi | Nigeria
+Rúben Dias | Portugal
+Takehiro Tomiyasu | Japan
+Théo Hernandez | France
+Ao Tanaka | Japan
+Darwin Núñez | Uruguay
+Carlos Moyá | Spain
+Agnieszka Radwańska | Poland
+Maria Kirilenko | Russia
+George Russell | United Kingdom
+Oscar Piastri | Australia
+Adolf Anderssen | Kingdom of Prussia
+Alexander Khalifman | Russia
+Mathieu Debuchy | France
+Gianfranco Zola | Italy
+Tom Cleverley | United Kingdom
+Manuel Almunia | Spain
+Burak Yılmaz | Turkey
+Alfreð Finnbogason | Iceland
+Anatolii Tymoshchuk | Ukraine
+Pablo Aimar | Argentina
+Hrant Dink | Turkey
+Emre Belözoğlu | Turkey
+Zinho | Brazil
+Jairzinho | Brazil
+Christian Panucci | Italy
+René Higuita | Colombia
+Paulo Wanchope | Costa Rica
+Sergei Ignashevich | Russia
+David Seaman | United Kingdom
+Lucas Neill | Australia
+Andy Cole | United Kingdom
+Nílton Santos | Brazil
+Fatih Terim | Turkey
+Philippe Senderos | Switzerland
+Aliaksandr Hleb | Belarus
+Konstantin Zyryanov | Russia
+Jerzy Dudek | Poland
+Alberto Aquilani | Italy
+Sami Hyypiä | Finland
+Luís Fabiano | Brazil
+Guti | Spain
+César Sampaio | Brazil
+Joey Barton | United Kingdom
+Marc Bartra | Spain
+Rodrigo Palacio | Argentina
+Gojko Kačar | Serbia
+Alpay Özalan | Turkey
+Lucas Biglia | Argentina
+Niclas Füllkrug | Germany
+Nikola Kalinić | Croatia
+Paulo Roberto Falcão | Brazil
+Didi | Brazil
+Lucas Moura | Brazil
+César Luis Menotti | Argentina
+Gerardo Martino | Argentina
+Salomón Rondón | Venezuela
+Jô | Brazil
+Gary Medel | Chile
+Hisato Sato | Japan
+Koki Mizuno | Japan
+Uwe Bein | Germany
+Paco Alcácer | Spain
+Šime Vrsaljko | Croatia
+Yuki Otsu | Japan
+Pablo Sarabia | Spain
+Slaven Bilić | Croatia
+Makoto Tanaka | Japan
+Tatsuya Tanaka | Japan
+Tomokazu Myōjin | Japan
+Keisuke Tsuboi | Japan
+Hideo Hashimoto | Japan
+Keita Suzuki | Japan
+Fabian Schär | Switzerland
+Nobuhiro Takeda | Japan
+Toshiya Fujita | Japan
+Masahiro Fukuda | Japan
+Sōta Hirayama | Japan
+Kota Yoshihara | Japan
+Daigo Nishi | Japan
+Tetsuji Hashiratani | Japan
+Hisashi Kurosaki | Japan
+Shigeyoshi Mochizuki | Japan
+Raúl Jiménez | Mexico
+Toshihide Saito | Japan
+Wout Weghorst | Kingdom of the Netherlands
+Michy Batshuayi | Belgium
+Mitsuo Kamata | Japan
+Satoshi Tsunami | Japan
+Ryozo Suzuki | Japan
+Daisuke Oku | Japan
+Takuya Yamada | Japan
+Akira Narahashi | Japan
+Shigetatsu Matsunaga | Japan
+Kenta Hasegawa | Japan
+Takashi Shimoda | Japan
+Saburo Kawabuchi | Japan
+Teizo Takeuchi | Japan
+Yu Kobayashi | Japan
+Niklas Süle | Germany
+Mario Pašalić | Croatia
+Federico Bernardeschi | Italy
+Dani Ceballos | Spain
+Yerry Mina | Colombia
+Dayot Upamecano | France
+Ben Chilwell | United Kingdom
+Junya Itō | Japan
+Ronald Araújo | Uruguay
+William Saliba | France
+Ryan Gravenberch | Kingdom of the Netherlands
+Ayase Ueda | Japan
+Noni Madueke | United Kingdom
+Vitinha | Portugal
+Nikola Jokić | Serbia
+Gaël Monfils | France
+Jim Courier | United States
+Marin Čilić | Croatia
+Kei Nishikori | Japan
+Mary Kom | India
+Maia Chiburdanidze | Georgia
+Anna Muzychuk | Ukraine
+Rustam Kasimdzhanov | Uzbekistan
+Yohan Cabaye | France
+André-Pierre Gignac | France
+Phillip Cocu | Kingdom of the Netherlands
+Daniel González Güiza | Spain
+Ottmar Hitzfeld | Germany
+Takuji Yonemoto | Japan
+Aggelos Charisteas | Greece
+Idrissa Gueye | Senegal
+Felix Magath | Germany
+Vedad Ibišević | Bosnia and Herzegovina
+Oliver Bierhoff | Germany
+Marcell Jansen | Germany
+José Callejón | Spain
+Christian Abbiati | Italy
+Fabio Grosso | Italy
+Yosuke Kashiwagi | Japan
+Juanfran Torres | Spain
+Kurt Zouma | France
+André Villas-Boas | Portugal
+Demetrio Albertini | Italy
+Milivoje Novaković | Slovenia
+Alessandro Costacurta | Italy
+José Luis Chilavert | Paraguay
+Marc Overmars | Kingdom of the Netherlands
+Stevan Jovetić | Montenegro
+Tony Adams | United Kingdom
+Massimo Ambrosini | Italy
+Khalid Boulahrouz | Kingdom of the Netherlands
+Vincenzo Iaquinta | Italy
+Jürgen Kohler | Germany
+Guillermo Stábile | Argentina
+Claudio Caniggia | Argentina
+
+@topic sports
+@sub Famous people
+@fwd In what year was {0} born? => {1}.
+@rev
+Lionel Messi | 1987
+Cristiano Ronaldo | 1985
+George H. W. Bush | 1924
+Niels Bohr | 1885
+Muhammad Ali | 1942
+Neymar | 1992
+Rafael Nadal | 1986
+Vladimir Nabokov | 1899
+Zinedine Zidane | 1972
+Michael Jordan | 1963
+Kylian Mbappé | 1998
+Johan Cruyff | 1947
+Francesco Totti | 1976
+Ronaldo | 1976
+Garry Kasparov | 1963
+George VI | 1895
+Bobby Fischer | 1943
+Viktor Orbán | 1963
+Franz Beckenbauer | 1945
+Ronaldinho | 1980
+LeBron James | 1984
+Alex Ferguson | 1941
+Gianluigi Buffon | 1978
+Maria Sharapova | 1987
+Magnus Carlsen | 1990
+Luka Modrić | 1985
+José Mourinho | 1963
+Karim Benzema | 1987
+Mesut Özil | 1988
+Elie Wiesel | 1928
+Robert Lewandowski | 1988
+Mohamed Salah | 1992
+Andrés Iniesta | 1984
+Michel Platini | 1955
+Frank Lampard | 1978
+Thierry Henry | 1977
+Viswanathan Anand | 1969
+Lamine Yamal | 2007
+Iker Casillas | 1981
+Miroslav Klose | 1978
+Wayne Rooney | 1985
+Andre Agassi | 1970
+Antoine Griezmann | 1991
+Kaká | 1982
+Manuel Neuer | 1986
+Erling Haaland | 2000
+Robin van Persie | 1983
+Harry Kane | 1993
+Martina Navratilova | 1956
+Steven Gerrard | 1980
+Xavi Hernández | 1980
+Eusébio | 1942
+Pep Guardiola | 1971
+George Weah | 1966
+Thomas Müller | 1989
+Gareth Bale | 1989
+Kevin De Bruyne | 1991
+Ferenc Puskás | 1927
+Venus Williams | 1980
+Arjen Robben | 1984
+Paul Pogba | 1993
+Eden Hazard | 1991
+Fernando Torres | 1984
+Mario Balotelli | 1990
+Didier Drogba | 1978
+Sadio Mané | 1992
+Anatoly Karpov | 1951
+Sepp Blatter | 1936
+Gerard Piqué | 1987
+Gerd Müller | 1945
+Alfredo Di Stéfano | 1926
+Roberto Baggio | 1967
+James Rodríguez | 1991
+Samuel Eto'o | 1981
+Javier Milei | 1970
+Andy Murray Bartoli | 1987
+Lukas Podolski | 1985
+Sergio Agüero | 1988
+Carlo Ancelotti | 1959
+Olivier Giroud | 1986
+Franck Ribéry | 1983
+Gary Lineker | 1960
+Jürgen Klopp | 1967
+Romelu Lukaku | 1993
+Marco van Basten | 1964
+José Raúl Capablanca | 1888
+Ryan Giggs | 1973
+Andriy Shevchenko | 1976
+George Best | 1946
+Lev Yashin | 1929
+Thibaut Courtois | 1992
+Marcus Rashford | 1997
+Emanuel Lasker | 1868
+Alessandro Del Piero | 1974
+Philipp Lahm | 1983
+Xabi Alonso | 1981
+Diego Forlán | 1979
+Andrea Pirlo | 1979
+Ousmane Dembélé | 1997
+Alexander Alekhine | 1892
+Cesc Fàbregas | 1987
+Toni Kroos | 1990
+Edinson Cavani | 1987
+Daniel Alves | 1983
+Ahmad ibn Billah | 1916
+Ángel Di María | 1988
+David Villa | 1981
+Anna Kournikova | 1981
+Naomi Osaka | 1997
+Hugo Lloris | 1986
+Fabio Cannavaro | 1973
+Joao Grimaldo | 2003
+Boris Spassky | 1937
+Mikhail Botvinnik | 1911
+Nawaz Sharif | 1949
+Raúl | 1977
+Michael Ballack | 1976
+Oliver Kahn | 1969
+Bobby Charlton | 1937
+Paolo Maldini | 1968
+Roberto Carlos | 1973
+Vinícius Júnior | 2000
+Edi Rama | 1964
+Martina Hingis | 1980
+David de Gea | 1990
+Percy Liza | 2000
+Björn Borg | 1956
+Sergio Busquets | 1988
+John Terry | 1980
+Jude Bellingham | 2003
+Mikhail Tal | 1936
+Marcelo Vieira | 1988
+Ivan Rakitić | 1988
+Paulo Dybala | 1993
+Michael Owen | 1979
+Romário | 1966
+Luís Figo | 1972
+Casemiro | 1992
+Lester B. Pearson | 1897
+Carles Puyol | 1978
+Jérôme Boateng | 1988
+Garrincha | 1933
+Jordi Alba | 1989
+Son Heung-min | 1992
+Rivaldo | 1972
+Pete Sampras | 1971
+Boris Becker | 1967
+Babe Ruth | 1895
+Hernán Crespo | 1975
+Marco Reus | 1989
+Nemanja Vidić | 1981
+Didier Deschamps | 1968
+Edwin van der Sar | 1970
+Raphaël Varane | 1993
+Riyad Mahrez | 1991
+Billie Jean King | 1943
+Aleister Crowley | 1875
+Tigran Petrosian | 1929
+Wesley Sneijder | 1984
+Jürgen Klinsmann | 1964
+Robinho | 1984
+Louis van Gaal | 1951
+Dennis Bergkamp | 1969
+Mario Götze | 1992
+Jordan Henderson | 1990
+N'Golo Kanté | 1991
+Max Euwe | 1901
+Alec Douglas-Home | 1903
+Bastian Schweinsteiger | 1984
+Ruud van Nistelrooy | 1976
+Zico | 1953
+Carlos Tevez | 1984
+Sami Khedira | 1987
+David Silva | 1986
+Diego Godín | 1986
+Yaya Touré | 1983
+Mario Mandžukić | 1986
+Arturo Vidal | 1987
+Philippe Coutinho | 1992
+Raheem Sterling | 1994
+Gonzalo Higuaín | 1987
+Victoria Azarenka | 1989
+John McEnroe | 1959
+Niki pls | 1949
+Vladimir Kramnik | 1975
+Mats Hummels | 1988
+Pepe Reina | 1982
+Thiago Silva | 1984
+Ruud Gullit | 1962
+Keisuke Honda | 1986
+Petr Čech | 1982
+Rio Ferdinand | 1978
+Alan Shearer | 1970
+Rodri | 1996
+Virgil van Dijk | 1991
+Víctor Valdés | 1982
+Boyko Borissov | 1959
+Juan Mata | 1988
+Alexis Sánchez | 1988
+Henrikh Mkhitaryan | 1989
+Nani | 1986
+Alisson Becker | 1992
+Achraf Hakimi | 1998
+Wilhelm Steinitz | 1836
+Gukesh Dommaraju | 2006
+Pierre-Emerick Aubameyang | 1989
+Ashley Cole | 1980
+Paul Scholes | 1974
+Patrick Vieira | 1976
+Kevin Keegan | 1951
+Javier Mascherano | 1984
+Giorgio Chiellini | 1984
+David Luiz | 1987
+Diego Costa | 1988
+Diogo Jota | 1996
+Kim Clijsters | 1983
+Judit Polgár | 1976
+Wayne Gretzky | 1961
+Mario Gómez | 1985
+Javier Zanetti | 1973
+Ivan Perišić | 1989
+Hidetoshi Nakata | 1977
+Aaron Ramsey | 1990
+Wojciech Szczęsny | 1990
+Arda Turan | 1987
+Roberto Firmino | 1991
+Keylor Navas | 1986
+Bukayo Saka | 2001
+Caroline Wozniacki | 1990
+Angelique Kerber | 1988
+Andrey Arshavin | 1981
+Álvaro Morata | 1992
+Edvard Beneš | 1884
+Leonardo Bonucci | 1987
+Paolo Rossi | 1956
+Álvaro Arbeloa | 1983
+Xherdan Shaqiri | 1991
+Hristo Stoichkov | 1966
+Emmanuel Adebayor | 1984
+Bruno Fernandes | 1994
+Joshua Kimmich | 1995
+Pedri | 2002
+Jannik Sinner | 2001
+Felix Baumgartner | 1969
+Nicolas Anelka | 1979
+Ashley Young | 1985
+Michael Carrick | 1981
+Klaas-Jan Huntelaar | 1983
+André Schürrle | 1990
+Dani Carvajal | 1992
+Frank Rijkaard | 1962
+Mario Kempes | 1954
+David Trezeguet | 1977
+Mikel Arteta | 1982
+Michael Laudrup | 1964
+Deco | 1977
+Ana Ivanovic | 1987
+Simona Halep | 1991
+Memphis Depay | 1994
+Patrice Evra | 1981
+Eric Abidal | 1979
+Edin Džeko | 1986
+Shinji Kagawa | 1989
+Marc-André ter Stegen | 1992
+Javier Hernández | 1988
+Charles Scott Sherrington | 1857
+Dunga | 1963
+Christian Eriksen | 1992
+Ronald Koeman | 1963
+Ferran Torres | 2000
+Amélie Mauresmo | 1979
+Chris Evert | 1954
+Gustaf V of Sweden | 1858
+Marat Safin | 1980
+Carlos Alcaraz | 2003
+Virat Kohli | 1988
+Raúl Albiol | 1985
+Samuel Umtiti | 1993
+David Alaba | 1992
+Park Ji-Sung | 1981
+Luis Enrique | 1970
+Veronica Guerin | 1959
+Dino Zoff | 1942
+Salvatore Schillaci | 1964
+Vincent Kompany | 1986
+Shinji Okazaki | 1986
+Mickey Rourke | 1952
+Floyd Mayweather | 1977
+Theo Walcott | 1989
+Radamel Falcao | 1986
+Rafael van der Vaart | 1983
+Makoto Hasebe | 1984
+Filippo Inzaghi | 1973
+Yūto Nagatomo | 1986
+Hulk | 1986
+Per Mertesacker | 1984
+Julian Draxler | 1993
+Diego Simeone | 1970
+Gheorghe Hagi | 1965
+Giuseppe Meazza | 1910
+Dejan Lovren | 1989
+Takumi Minamino | 1995
+Jamie Vardy | 1987
+Jordan Pickford | 1994
+Kai Havertz | 1999
+Gavi | 2004
+Αrda Güler | 2005
+Monica Seles | 1973
+Li Na | 1982
+Justine Henin | 1982
+Sania Mirza | 1986
+George Foreman | 1949
+Bonar Law | 1858
+Samir Nasri | 1987
+Freddie Ljungberg | 1977
+Ole Gunnar Solskjær | 1973
+Alan Dzagoev | 1990
+Igor Akinfeev | 1986
+İlkay Gündoğan | 1990
+Bill Shankly | 1913
+Takashi Inui | 1988
+Mikel John Obi | 1987
+Marta | 1986
+Isco | 1992
+Dirk Kuyt | 1980
+César Azpilicueta | 1989
+Oleh Blokhin | 1952
+Davor Šuker | 1968
+Luke Shaw | 1995
+Antonio Rüdiger | 1993
+Guus Hiddink | 1946
+Clarence Seedorf | 1976
+Michael Essien | 1982
+Wataru Endō | 1993
+Gianluigi Donnarumma | 1999
+Lautaro Martínez | 1997
+Khvicha Kvaratskhelia | 2001
+Ansu Fati | 2002
+Ding Liren | 1992
+Hikaru Nakamura | 1987
+Thiago Alcântara | 1991
+Mauro Icardi | 1993
+Gennaro Gattuso | 1978
+Roberto Mancini | 1964
+Karl-Heinz Rummenigge | 1955
+Bebeto | 1964
+Mia Hamm | 1972
+Pavel Nedvěd | 1972
+Jamie Carragher | 1978
+Antonio Valencia | 1985
+Cafu | 1970
+Branislav Ivanović | 1984
+Peter Schmeichel | 1963
+Alberto Gilardino | 1982
+Jesús Navas | 1985
+Tim Cahill | 1979
+Ricardo Quaresma | 1983
+Marek Hamšík | 1987
+Gary Neville | 1975
+Shkodran Mustafi | 1992
+Divock Origi | 1995
+Dele Alli | 1996
+Declan Rice | 1999
+Phil Foden | 2000
+Julián Alvarez | 2000
+Cole Palmer | 2002
+Arthur Ashe | 1943
+Veselin Topalov | 1975
+Bacary Sagna | 1983
+Antonio Conte | 1969
+Daniele De Rossi | 1983
+Claudio Ranieri | 1951
+Willian | 1988
+Yasuhito Endo | 1980
+Sergio Romero | 1987
+Kasper Schmeichel | 1986
+Júlio César | 1979
+Thomas Vermaelen | 1985
+Robbie Keane | 1980
+Santi Cazorla | 1984
+Joe Hart | 1987
+Danny Welbeck | 1990
+Bruno Alves | 1981
+Yuya Osako | 1990
+Aleksandr Kerzhakov | 1982
+Mário Zagallo | 1931
+Fábio Coentrão | 1988
+Ricardo Carvalho | 1978
+Nacho | 1990
+Martin Ødegaard | 1998
+Trent Alexander-Arnold | 1998
+Yao Ming | 1980
+Petra Kvitová | 1990
+Paul Morphy | 1837
+Sergey Karjakin | 1990
+Stephen Crane | 1871
+Leonardo Araújo | 1969
+Kevin-Prince Boateng | 1987
+Phil Jones | 1992
+Kyle Walker | 1990
+Toby Alderweireld | 1989
+Nicklas Bendtner | 1988
+Alex Morgan | 1989
+Denis Cheryshev | 1990
+Maya Yoshida | 1988
+Leighton Baines | 1984
+Roy Keane | 1971
+Franco Baresi | 1960
+James Milner | 1986
+Fabien Barthez | 1971
+Luiz Felipe Scolari | 1948
+Marcel Desailly | 1968
+Sócrates | 1954
+Marouane Fellaini | 1987
+Koke | 1992
+Kazuyoshi Miura | 1967
+Ciro Immobile | 1990
+Fernandinho | 1985
+Mateo Kovačić | 1994
+Emiliano Martínez | 1992
+Timo Werner | 1996
+Bernardo Silva | 1994
+Leroy Sané | 1996
+Dani Olmo | 1998
+Michael Olise | 2001
+Jüri Ratas | 1978
+Garbiñe Muguruza | 1993
+Iga Świątek | 2001
+Siegbert Tarrasch | 1862
+Nona Gaprindashvili | 1941
+Tomáš Rosický | 1980
+Jack Wilshere | 1992
+Oscar | 1991
+Marcello Lippi | 1948
+Rudi Völler | 1960
+Axel Witsel | 1989
+Jupp Heynckes | 1945
+Antonio Di Natale | 1977
+Alessandro Nesta | 1976
+Dimitar Berbatov | 1981
+Nicolás Otamendi | 1988
+Diego Milito | 1979
+Bobby Robson | 1933
+Patrick Kluivert | 1976
+Maxi Rodriguez | 1981
+Atsuto Uchida | 1988
+Eiji Kawashima | 1983
+Claudio Bravo | 1983
+Jan Vertonghen | 1987
+Kunishige Kamamoto | 1944
+Granit Xhaka | 1992
+Vicente del Bosque | 1950
+Hiroshi Kiyotake | 1989
+Hajime Moriyasu | 1968
+Kepa Arrizabalaga | 1994
+Lucas Vázquez | 1991
+Benjamin Pavard | 1996
+João Félix | 1999
+Cody Gakpo | 1999
+Rodrygo | 2001
+Jamal Musiala | 2003
+Margaret Court | 1942
+Jimmy Connors | 1952
+Blaise Matuidi | 1987
+Chris Smalling | 1989
+Adrien Rabiot | 1995
+Emre Can | 1994
+Alexandre Pato | 1989
+Rafa Benítez | 1960
+Andreas Brehme | 1960
+Kolo Touré | 1981
+Carlos Valderrama | 1961
+Cacau | 1981
+Rivelino | 1946
+Claudio Marchisio | 1986
+Guillermo Ochoa | 1985
+Darijo Srna | 1982
+Kenny Dalglish | 1951
+Fernando Llorente | 1985
+Shunsuke Nakamura | 1978
+Thiago Motta | 1982
+Just Fontaine | 1933
+Juan Román Riquelme | 1978
+Hakim Ziyech | 1993
+Dimitri Payet | 1987
+Marco Verratti | 1992
+Gōtoku Sakai | 1991
+John Stones | 1994
+Gaku Shibasaki | 1992
+Alexia Putellas | 1994
+João Cancelo | 1994
+Yoshinori Muto | 1992
+Frenkie de Jong | 1997
+Gabriel Jesus | 1997
+Richarlison | 1997
+Alexander Isak | 1999
+Raphinha | 1996
+Jadon Sancho | 2000
+Rafael Leão | 1999
+George Floyd | 1973
+Jelena Janković | 1985
+Marion Bartoli | 1984
+Fabiano Caruana | 1992
+Adil Rami | 1985
+Mark van Bommel | 1977
+Benedikt Höwedes | 1988
+Ibrahim Afellay | 1986
+Gary Cahill | 1985
+Giovanni van Bronckhorst | 1975
+Bojan Krkić | 1990
+Pedro | 1987
+Gordon Banks | 1937
+Rui Patrício | 1988
+Fabio Capello | 1946
+Marco Materazzi | 1973
+Rafael Márquez | 1979
+Aleksandar Mitrovic | 1994
+Sulley Muntari | 1984
+Andrea Barzagli | 1981
+Marcus Tulio Tanaka | 1981
+Yuji Nakazawa | 1978
+Takashi Usami | 1992
+Marcos Rojo | 1990
+Hiroki Sakai | 1990
+Sunil Chhetri | 1984
+Lorenzo Insigne | 1991
+Kingsley Coman | 1996
+Takuma Asano | 1994
+Marco Asensio | 1996
+Victor Osimhen | 1998
+Federico Chiesa | 1997
+Luis Díaz | 1997
+Eduardo Camavinga | 2002
+Enzo Fernández | 2001
+Lindsay Davenport | 1976
+Suzanne Lenglen | 1899
+Rocky Marciano | 1923
+Demis Hassabis | 1976
+Laurent Blanc | 1965
+Florent Malouda | 1980
+Stephan El Shaarawy | 1992
+Paul Gascoigne | 1967
+Bixente Lizarazu | 1969
+Robert Pires | 1973
+Carlos Vela | 1989
+Vedran Ćorluka | 1986
+Daley Blind | 1990
+João Moutinho | 1986
+Daniel Sturridge | 1989
+Tito Vilanova | 1968
+Roman Pavlyuchenko | 1981
+Raul Meireles | 1983
+Maicon | 1981
+Henrik Larsson | 1971
+Milan Baroš | 1981
+Antonio Cassano | 1982
+Dragan Stojković | 1965
+Claude Makelélé | 1973
+Hakan Şükür | 1971
+Tim Howard | 1979
+Landon Donovan | 1982
+Gigi Riva | 1944
+Takayuki Morimoto | 1988
+Yoshito Okubo | 1982
+Yasuyuki Konno | 1983
+Hansi Flick | 1965
+Sergi Roberto | 1992
+Hakan Çalhanoğlu | 1994
+Anthony Martial | 1995
+Jan Oblak | 1993
+Enner Valencia | 1989
+Gen Shōji | 1992
+Jack Grealish | 1995
+Christian Pulisic | 1998
+Marc Hagit Cucurella | 1998
+Nico Williams | 2002
+James Naismith | 1861
+Jackie Joyner-Kersee | 1962
+Pete Hegseth | 1980
+Luka Dončić | 1999
+Ivan Lendl | 1960
+Susan Polgar | 1969
+Levon Aronian | 1982
+Ian Nepomniachtchi | 1990
+William Gallas | 1977
+Fritz Walter | 1920
+Miralem Pjanić | 1990
+Ivica Olić | 1979
+Martín Demichelis | 1980
+Fernando Muslera | 1986
+Serge Gnabry | 1995
+Yoshikatsu Kawaguchi | 1975
+Masaaki Higashiguchi | 1986
+Adriano | 1982
+Zbigniew Boniek | 1956
+Stanley Matthews | 1915
+Sven-Göran Eriksson | 1948
+Nuri Şahin | 1988
+Ivica Vastić | 1969
+Unai Emery | 1971
+David Moyes | 1963
+Ryan Babel | 1986
+Yuri Zhirkov | 1983
+Edgar Davids | 1973
+Fernando Gago | 1986
+Jermain Defoe | 1982
+Rui Costa | 1972
+Gareth Barry | 1981
+Clint Dempsey | 1983
+Masato Morishige | 1987
+Seigō Narazaki | 1976
+Keiji Tamada | 1980
+Shinji Ono | 1979
+Douglas Costa | 1990
+Ahmed Musa | 1992
+Thomas Tuchel | 1973
+Artem Dzyuba | 1988
+Eric Dier | 1994
+Shōgo Taniguchi | 1991
+Lucas Hernandez | 1996
+Dušan Vlahović | 2000
+Matthijs de Ligt | 1999
+Takefusa Kubo | 2001
+Aurélien Tchouaméni | 2000
+Viktor Gyökeres | 1998
+Jules Koundé | 1998
+Derrick Rose | 1988
+Dražen Petrović | 1964
+Juan Martín del Potro | 1988
+Francesca Schiavone | 1980
+Samantha Stosur | 1984
+Aryna Sabalenka | 1998
+Emma Raducanu | 2002
+Viktor Korchnoi | 1931
+Ichiro Suzuki | 1973
+Steve Mandanda | 1985
+Dries Mertens | 1987
+Jean-Pierre Papin | 1963
+Daniel Passarella | 1953
+Raymond Kopa | 1931
+Simon Mignolet | 1988
+Omar Sívori | 1935
+Roger Milla | 1952
+Yochanan Vollach | 1945
+Lucas Digne | 1993
+Paulinho | 1988
+Salomon Kalou | 1985
+Peter Crouch | 1981
+Javier Saviola | 1981
+Luca Toni | 1977
+John Arne Riise | 1980
+Bobby Moore | 1941
+Esteban Cambiasso | 1980
+Alex Oxlade-Chamberlain | 1993
+John O'Shea | 1981
+Yūichi Komano | 1981
+Junichi Inamoto | 1979
+Georginio Wijnaldum | 1990
+Filipe Luís | 1985
+Massimiliano Allegri | 1967
+Marko Arnautović | 1989
+David Ospina | 1988
+Daisuke Matsui | 1981
+Yuki Abe | 1981
+Takeshi Okada | 1956
+Alessandro Santos | 1977
+Masashi Nakayama | 1967
+Nacho Monreal | 1986
+Careca | 1960
+André Ayew | 1989
+Leon Goretzka | 1995
+Shūichi Gonda | 1989
+Berti Vogts | 1946
+Genki Haraguchi | 1991
+Tsukasa Shiotani | 1988
+Jesse Lingard | 1992
+Andreas Christensen | 1996
+Mikel Merino | 1996
+Renato Sanches | 1997
+Mikel Oyarzabal | 1997
+Ibrahima Konaté | 1999
+Alexis Mac Allister | 1998
+Mason Mount | 1999
+Florian Wirtz | 2003
+Désiré Doué | 2005
+Paul-Henri Spaak | 1899
+Arantxa Sánchez Vicario | 1971
+Rod Laver | 1938
+Pompeu Fabra | 1868
+Paul Keres | 1916
+Marquinhos | 1994
+Łukasz Fabiański | 1985
+Giovanni Trapattoni | 1939
+Arkadiusz Milik | 1994
+Fabio Quagliarella | 1983
+Juan Sebastián Verón | 1975
+Roman Weidenfeller | 1980
+Marko Marin | 1989
+Holger Badstuber | 1989
+Jasper Cillessen | 1989
+Santiago Bernabéu Yeste | 1895
+Gervinho | 1987
+Simon Kjær | 1989
+Denis Law | 1940
+Aleksandar Kolarov | 1985
+Darren Fletcher | 1984
+Mark Milligan | 1985
+Youri Djorkaeff | 1968
+Frank de Boer | 1970
+Ezequiel Garay | 1986
+Nemanja Matić | 1988
+Maarten Stekelenburg | 1982
+Gianluca Zambrotta | 1977
+Daniel Agger | 1984
+Glen Johnson | 1984
+Dejan Stanković | 1978
+Walter Samuel | 1978
+Gareth Southgate | 1970
+Javi Martínez | 1988
+Rüştü Reçber | 1973
+Oleh Protasov | 1964
+Ramón Díaz | 1959
+Lionel Scaloni | 1978
+Danilo | 1991
+Naoki Matsuda | 1977
+Ryoichi Maeda | 1981
+Masami Ihara | 1967
+Tadanari Lee | 1985
+Koji Nakata | 1979
+Juan Cuadrado | 1988
+Shusaku Nishikawa | 1986
+Kensuke Nagai | 1989
+Yann Sommer | 1988
+Shinzō Kōroki | 1986
+Peter Bosz | 1963
+Hotaru Yamaguchi | 1990
+Hiroki Fujiharu | 1988
+Akira Nishino | 1955
+Youri Tielemans | 1997
+Héctor Bellerín | 1995
+Alphonso Davies | 2000
+Aitana Bonmatí | 1998
+Reece James | 1999
+Tony Parker | 1982
+Kyrie Irving | 1992
+Stefan Edberg | 1966
+Svetlana Kuznetsova | 1985
+Goran Ivanišević | 1971
+Elena Dementieva | 1981
+Gabriela Sabatini | 1970
+Dinara Safina | 1986
+Daniil Medvedev | 1996
+Elena Rybakina | 1999
+Ruslan Ponomariov | 1983
+Hou Yifan | 1994
+Jackie Robinson | 1919
+Laurent Koscielny | 1985
+Philippe Mexès | 1982
+Hatem Ben Arfa | 1987
+Alexandre Lacazette | 1991
+Éver Banega | 1988
+Iago Aspas | 1987
+Claudio Pizarro | 1978
+Julen Lopetegui | 1966
+Vincent Aboubakar | 1992
+Lúcio | 1978
+Stephan Lichtsteiner | 1984
+Phil Jagielka | 1982
+Yoichiro Kakitani | 1990
+Gianni Rivera | 1943
+Ignazio Abate | 1986
+Haris Seferovic | 1992
+Aaron Lennon | 1987
+Peter Shilton | 1949
+Hajime Hosogai | 1986
+Paulo Ferreira | 1979
+Joe Cole | 1981
+Danny Rose | 1990
+Dida | 1973
+Christian Vieri | 1973
+Joan Capdevila | 1978
+Giorgos Karagounis | 1977
+Martin Škrtel | 1984
+Sokratis Papastathopoulos | 1988
+Stefan de Vrij | 1992
+Bryan Ruiz | 1985
+Éric Maxim Choupo-Moting | 1989
+José Antonio Reyes | 1983
+Osvaldo Ardiles | 1952
+Ross Barkley | 1993
+Daniele Massaro | 1961
+Owen Hargreaves | 1981
+Roberto Martínez | 1973
+Domagoj Vida | 1989
+Kengo Nakamura | 1980
+Kisho Yano | 1984
+Masashi Oguro | 1980
+Atsushi Yanagisawa | 1977
+Mattia De Sciglio | 1992
+Ivica Osim | 1941
+Hiroaki Morishima | 1972
+Yutaka Akita | 1970
+Masahiko Inoha | 1985
+Giovani dos Santos | 1989
+Toshihiro Aoyama | 1986
+Leandro Paredes | 1994
+Fabinho | 1993
+John Heitinga | 1983
+Kieran Trippier | 1990
+Ander Herrera | 1989
+Thomas Meunier | 1991
+Yassine Bounou | 1991
+Marcelo Brozović | 1992
+Yannick Carrasco | 1993
+Andy Robertson | 1994
+Luka Jović | 1997
+Fabián Ruiz | 1996
+Ritsu Dōan | 1998
+Julian Nagelsmann | 1987
+Unai Simón | 1997
+Brahim Díaz | 1999
+Éder Militão | 1998
+Dominik Szoboszlai | 2000
+Anthony Gordon | 2001
+Pau Cubarsí | 2007
+Arvydas Sabonis | 1964
+Jerry West | 1938
+Lleyton Hewitt | 1981
+Jennifer Capriati | 1976
+Hank Aaron | 1934
+Djibril Cissé | 1981
+Jérémy Toulalan | 1983
+Jonny Evans | 1988
+Marcelo Bielsa | 1955
+Dick Advocaat | 1947
+Hamit Altıntop | 1982
+Sepp Maier | 1944
+Daniel Van Buyten | 1978
+Matteo Darmian | 1989
+Matthias Ginter | 1994
+Niko Kovač | 1971
+Mark Schwarzer | 1972
+Riccardo Montolivo | 1985
+Giorgos Samaras | 1985
+Yakubu | 1982
+Fernando Hierro | 1968
+Kazuya Yamamura | 1989
+Gylfi Sigurðsson | 1989
+Adam Lallana | 1988
+Moussa Sissoko | 1989
+Johan Neeskens | 1951
+Teddy Sheringham | 1966
+Gianluca Vialli | 1964
+Takayuki Suzuki | 1976
+Neto | 1989
+Pablo Zabaleta | 1985
+Sol Campbell | 1974
+Giacinto Facchetti | 1942
+Michihiro Yasuda | 1987
+Carlos Alberto Torres | 1944
+Victor Moses | 1990
+Jorge Valdano | 1955
+Nigel de Jong | 1984
+Eiður Guðjohnsen | 1978
+Rafael Pereira da Silva | 1990
+Gilberto Silva | 1976
+Emile Heskey | 1978
+Martín Cáceres | 1987
+Bernd Leno | 1992
+Emmanuel Petit | 1970
+Robert Enke | 1977
+Flórián Albert | 1941
+Javier Pastore | 1989
+Ryo Miyaichi | 1992
+Brendan Rodgers | 1973
+Carlos Queiroz | 1953
+Hernanes | 1985
+Danijel Subašić | 1984
+Yohei Toyoda | 1985
+Mitsuo Ogasawara | 1979
+Daiki Iwamasa | 1982
+Takashi Fukunishi | 1976
+Tsuneyasu Miyamoto | 1977
+Seiichiro Maki | 1980
+Gerald Vanenburg | 1964
+Medhi Benatia | 1987
+Radja Nainggolan | 1988
+Tomoaki Makino | 1987
+Andrej Kramarić | 1991
+Hitoshi Sogahata | 1979
+Naoki Soma | 1971
+Yuhei Tokunaga | 1983
+Manabu Saito | 1990
+Shoji Jo | 1975
+Hiroshi Nanami | 1972
+Alessandro Florenzi | 1991
+Masayuki Okano | 1972
+Wagner Lopes | 1969
+Kalidou Koulibaly | 1991
+Aymeric Laporte | 1994
+Rodrigo De Paul | 1994
+Jonathan Tah | 1996
+Ederson | 1993
+Presnel Kimpembe | 1995
+André Onana | 1996
+Marcos Llorente | 1995
+Manuel Locatelli | 1998
+Scott McTominay | 1996
+Lisandro Martínez | 1998
+Gabriel Martinelli | 2001
+Nuno Mendes | 2002
+Bradley Barcola | 2002
+Bob Beamon | 1946
+Juan Carlos Ferrero | 1980
+Yevgeny Kafelnikov | 1974
+Mats Wilander | 1964
+Ashleigh Barty | 1996
+Elina Svitolina | 1994
+Coco Gauff | 2004
+Alexandra Kosteniuk | 1984
+Javokhir Sindarov | 2005
+Mario Lemieux | 1965
+Mathieu Valbuena | 1984
+Jérémy Ménez | 1987
+Gaël Clichy | 1985
+Kieran Gibbs | 1989
+Uli Hoeneß | 1952
+Gunnar Nordahl | 1921
+Yoann Gourcuff | 1986
+Kevin Trapp | 1990
+Julio Salinas | 1962
+Andy Carroll | 1989
+Ali Daei | 1969
+Adrian Mutu | 1979
+Matthias Sammer | 1967
+Sead Kolašinac | 1993
+Obafemi Martins | 1984
+Jonás Gutiérrez | 1983
+Giuseppe Bergomi | 1963
+Shū Kurata | 1988
+Álvaro Negredo | 1985
+Arne Friedrich | 1979
+Hélder Postiga | 1982
+Ian Rush | 1961
+Sándor Kocsis | 1929
+Seydou Doumbia | 1987
+Djalma Santos | 1929
+Carlos Marchena | 1979
+Wes Brown | 1979
+Roberto Ayala | 1973
+Javier Aguirre | 1958
+Txiki Begiristain | 1964
+Salvatore Sirigu | 1987
+Ezequiel Lavezzi | 1985
+Andriy Yarmolenko | 1989
+Kazuyuki Toda | 1977
+Sergei Aleinikov | 1961
+Luuk de Jong | 1990
+Naohiro Takahara | 1979
+Erik Lamela | 1992
+Ernesto Valverde | 1964
+Mike Havenaar | 1987
+Yōichi Doi | 1973
+Akira Kaji | 1980
+Jordan Ayew | 1991
+Tomasz Kuszczak | 1982
+Anderson | 1988
+Vahid Halilhodžić | 1952
+Ryuichi Sugiyama | 1941
+Toshihiro Hattori | 1973
+Masakiyo Maezono | 1973
+Motohiro Yamaguchi | 1969
+Ruy Ramos | 1957
+Satoru Yamagishi | 1983
+Atsuhiro Miura | 1974
+Nwankwo Kanu | 1976
+Ricardo Rodriguez | 1992
+Jungo Fujimoto | 1984
+Teruyuki Moniwa | 1981
+Patrick Mboma | 1970
+Mū Kanazaki | 1989
+Kosuke Ota | 1987
+Daisuke Suzuki | 1990
+Jonas Hector | 1990
+Masato Kudō | 1990
+Tsuyoshi Kitazawa | 1968
+Takuya Takagi | 1967
+Teruyoshi Itō | 1974
+Takashi Hirano | 1974
+Takahiro Ogihara | 1991
+Nobuyuki Kojima | 1966
+Daijiro Takakuwa | 1973
+Norio Omura | 1969
+Naoto Otake | 1968
+Yūki Mutō | 1988
+Vozinha | 1986
+Ryōta Ōshima | 1993
+Raphaël Guerreiro | 1993
+José María Giménez | 1995
+Breel Embolo | 1997

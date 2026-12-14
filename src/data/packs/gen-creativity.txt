@@ -1,0 +1,2712 @@
+@topic creativity
+@sub Famous paintings
+@fwd Who painted {0}? => {1}.
+@rev
+The Starry Night | Vincent van Gogh
+Girl with a Pearl Earring | Johannes Vermeer
+Guernica | Pablo Picasso
+Liberty Leading the People | Eugène Delacroix
+The Night Watch | Rembrandt
+Las Meninas | Diego Velázquez
+The Potato Eaters | Vincent van Gogh
+Impression, Sunrise | Claude Monet
+The Death of Socrates | Jacques-Louis David
+L'Origine du monde | Gustave Courbet
+Lady with an Ermine | Leonardo da Vinci
+Salvator Mundi | Leonardo da Vinci, Leonardeschi
+The Garden of Earthly Delights | Hieronymus Bosch
+The Persistence of Memory | Salvador Dalí
+Wanderer above the Sea younes non non non ci je ne le connais plus je t envoie moi | Caspar David Friedrich
+The Raft of the Medusa | Théodore Géricault
+Reply of the Zaporozhian Cossacks | Ilya Repin
+La maja desnuda | Francisco Goya
+The Anatomy Lesson of Dr. Nicolaes Tulp | Rembrandt
+American Gothic | Grant Wood
+The Third of May 1808 | Francisco Goya
+The Milkmaid | Johannes Vermeer
+Bal du moulin de la Galette | Pierre-Auguste Renoir
+Wheatfield with Crows | Vincent van Gogh
+Arnolfini Portrait | Jan van Eyck
+Olympia | Édouard Manet
+Irises | Vincent van Gogh
+The Oath of the Horatii | Jacques-Louis David
+Primavera | Sandro Botticelli
+View of Delft | Johannes Vermeer
+The Death of Marat | Jacques-Louis David
+Venus of Urbino | Titian
+Café Terrace at Night | Vincent van Gogh
+Ginevra de' Benci | Leonardo da Vinci
+The Hunters in the Snow | Pieter Bruegel the Elder
+The Virgin and Child with Saint Anne | Leonardo da Vinci
+The Blue Boy | Thomas Gainsborough
+Ghent Altarpiece | Jan van Eyck, Hubert van Eyck
+A Bar at the Folies-Bergère | Édouard Manet
+Netherlandish Proverbs | Pieter Bruegel the Elder
+Nighthawks | Edward Hopper
+The Night Café | Vincent van Gogh
+Sistine Madonna | Raphael
+The Surrender of Breda | Diego Velázquez
+Benois Madonna | Leonardo da Vinci
+The Coronation of Napoleon | Jacques-Louis David
+Starry Night Over the Rhône | Vincent van Gogh
+Sleeping Venus | Giorgione, Titian
+Les Demoiselles d'Avignon | Pablo Picasso
+Saturn Devouring His Son | Francisco Goya
+Black Square (1915) | Kazimir Malevich
+The Church at Auvers | Vincent van Gogh
+The Ninth Wave | Ivan Aivazovsky
+The Red Vineyard | Vincent van Gogh
+The Yellow House | Vincent van Gogh
+Barge Haulers on the Volga | Ilya Repin
+La Belle Ferronnière | Leonardo da Vinci
+A Sunday Afternoon on the Island of La Grande Jatte | Georges Seurat
+Portrait of Adele Bloch-Bauer I | Gustav Klimt
+The Tempest | Giorgione
+A Burial at Ornans | Gustave Courbet
+The Ambassadors | Hans Holbein the Younger
+Grande Odalisque | Jean-Auguste-Dominique Ingres
+Ivan the Terrible and his son Ivan on November 16, 1581 | Ilya Repin
+The Astronomer | Johannes Vermeer
+The Art of Painting | Johannes Vermeer
+The Sleepers | Gustave Courbet
+Where Do We Come From? What Are We? Where Are We Going? | Paul Gauguin
+The Calling of Saint Matthew | Caravaggio
+The Jewish Bride | Rembrandt
+Ophelia | John Everett Millais
+The Yellow Christ | Paul Gauguin
+Theotokos of Vladimir | http://www.wikidata.org/.well-known/genid/8ae9eff5d369995d380e8b3a3c59c98e
+The Wedding at Cana | Paolo Veronese
+The Treachery of Images | René Magritte
+The Storm on the Sea of Galilee | Rembrandt
+The Little Street | Johannes Vermeer
+La fornarina | Raphael
+The Triumph of Death | Pieter Bruegel the Elder
+Whistler's Mother | James McNeill Whistler
+Madonna of the Carnation | Leonardo da Vinci
+Rokeby Venus | Diego Velázquez
+Morning in a Pine Forest | Ivan Shishkin, Konstantin Savitsky
+Doni Tondo | Michelangelo
+When Will You Marry? | Paul Gauguin
+Sunset at Montmajour | Vincent van Gogh
+The Wounded Angel | Hugo Simberg
+Return of the Prodigal Son | Rembrandt
+The Peasant Wedding | Pieter Bruegel the Elder
+Charles IV of Spain and His Family | Francisco Goya
+Las Hilanderas | Diego Velázquez
+The Beheading of Saint John the Baptist | Caravaggio
+Death of Sardanapalus | Eugène Delacroix
+The Painter's Studio | Gustave Courbet
+Luncheon of the Boating Party | Pierre-Auguste Renoir
+The Blind Leading the Blind | Pieter Bruegel the Elder
+L'Absinthe | Edgar Degas
+Madonna Litta | Leonardo da Vinci
+The Hay Wain | John Constable
+At Eternity's Gate | Vincent van Gogh
+The Burial of the Count of Orgaz | El Greco
+A Young Girl Reading | Jean-Honoré Fragonard
+A Philosopher Lecturing on the Orrery | Joseph Wright of Derby
+The Massacre at Chios | Eugène Delacroix
+Medusa | Caravaggio
+Madonna of the Goldfinch | Raphael
+Amor Vincit Omnia | Caravaggio
+The Abbey in the Oakwood | Caspar David Friedrich
+View of Toledo | El Greco
+The Clothed Maja | Francisco Goya
+The Three Philosophers | Giorgione
+The Balcony | Édouard Manet
+The Magpie on the Gallows | Pieter Bruegel the Elder
+Portrait of an Unknown Woman | Ivan Kramskoi
+Self-Portrait as Bacchus | Caravaggio
+Portrait of a Musician | Leonardo da Vinci
+The Sea of Ice | Caspar David Friedrich
+Girl Reading a Letter at an Open Window | Johannes Vermeer
+Woman Holding a Balance | Johannes Vermeer
+The Sleeping Gypsy | Henri Rousseau
+The Turkish Bath | Jean-Auguste-Dominique Ingres
+The Barque of Dante | Eugène Delacroix
+The Last Day of Pompeii | Karl Bryullov
+Music in the Tuileries | Édouard Manet
+Ship of Fools | Hieronymus Bosch
+Campbell's Soup Cans | Andy Warhol
+Sacred and Profane Love | Titian
+An Experiment on a Bird in the Air Pump | Joseph Wright of Derby
+Belshazzar's Feast | Rembrandt
+Landscape with the Fall of Icarus | http://www.wikidata.org/.well-known/genid/20e9cd436e0998b3d9617764a486424c
+The Gleaners | Jean-François Millet
+Madonna of Chancellor Rolin | Jan van Eyck
+The Battle of Anghiari | Leonardo da Vinci
+Rain, Steam and Speed – The Great Western Railway | J. M. W. Turner
+The Geographer | Johannes Vermeer
+Woman in Blue Reading a Letter | Johannes Vermeer
+The Cardsharps | Caravaggio
+Crucifixion of Saint Peter | Caravaggio
+Garden at Sainte-Adresse | Claude Monet
+La velata | Raphael
+The Harvesters | Pieter Bruegel the Elder
+The Concert | Johannes Vermeer
+The Second of May 1808 | Francisco Goya
+The Alchemist Discovering Phosphorus | Joseph Wright of Derby
+Judith Slaying Holofernes | Artemisia Gentileschi
+The Music Lesson | Johannes Vermeer
+Three Graces | Raphael
+Woman with a Parasol – Madame Monet and Her Son | Claude Monet
+Portrait of a Young Girl | Petrus Christus
+Road with Cypress and Star | Vincent van Gogh
+Skull of a Skeleton with Burning Cigarette | Vincent van Gogh
+The Parsonage Garden at Nuenen | Vincent van Gogh
+Washington Crossing the Delaware | Emanuel Leutze
+The Musicians | Caravaggio
+Alba Madonna | Raphael
+The Fighting Temeraire | J. M. W. Turner
+Saint Jerome in the Wilderness | Leonardo da Vinci
+The Elevation of the Cross | Peter Paul Rubens
+Dante and Virgil in Hell | William-Adolphe Bouguereau
+Officer and Laughing Girl | Johannes Vermeer
+Flaming June | Frederic Leighton
+Madonna with the Long Neck | Parmigianino
+The Son of Man | René Magritte
+White House at Night | Vincent van Gogh
+The Lacemaker | Johannes Vermeer
+Temptation of Saint Anthony | Hieronymus Bosch
+Venus, Cupid, Folly and Time | Bronzino
+Madonna del Granduca | Raphael
+The Large Bathers | Paul Cézanne
+The Seven Deadly Sins and the Four Last Things | Hieronymus Bosch
+The Martyrdom of Saint Matthew | Caravaggio
+Transfiguration | Raphael
+Boy with a Basket of Fruit | Caravaggio
+Woman with a Parrot | Gustave Courbet
+Portrait of Père Tanguy | Vincent van Gogh
+The Dream of a Knight | Raphael
+The Woman in the Waves | Gustave Courbet
+The Battle of Alexander at Issus | Albrecht Altdorfer
+Woman with a Water Jug | Johannes Vermeer
+Tahitian Women on the Beach | Paul Gauguin
+The Feast in the House of Levi | Paolo Veronese
+Madonna della Seggiola | Raphael
+Women in the Garden | Claude Monet
+Rest on the Flight into Egypt | Caravaggio
+The Two Fridas | Frida Kahlo
+Nymphs and Satyr | William-Adolphe Bouguereau
+Flagellation of Christ | Piero della Francesca
+Equestrian Portrait of Charles V | Titian
+Portrait of Innocent X | Diego Velázquez
+The Intervention of the Sabine Women | Jacques-Louis David
+The Nightmare | Henry Fuseli
+Judith I | Gustav Klimt
+The Torment of Saint Anthony | Michelangelo
+The Inspiration of Saint Matthew | Caravaggio
+La Belle Jardinière | Raphael
+Aristotle with a Bust of Homer | Rembrandt
+Girls at the Piano | Pierre-Auguste Renoir
+Old Woman Cooking Eggs | Diego Velázquez
+Les Grandes Baigneuses | Pierre-Auguste Renoir
+The Lunch | Diego Velázquez
+Stańczyk | Jan Matejko
+Hylas and the Nymphs | John William Waterhouse
+Beauty Revealed | Sarah Goodridge
+The Embarkation for Cythera | Jean-Antoine Watteau
+Gabrielle d'Estrées et une de ses sœurs | http://www.wikidata.org/.well-known/genid/aff25ac9d91201867caca2ac3df7ceb8
+Boy Bitten by a Lizard | Caravaggio
+Garçon à la pipe | Pablo Picasso
+Two Sisters | Pierre-Auguste Renoir
+Nude Descending a Staircase, No. 2 | Marcel Duchamp
+The Girl with the Wine Glass | Johannes Vermeer
+Syndics of the Drapers' Guild | Rembrandt
+The Entombment of Christ | Caravaggio
+The Umbrellas | Pierre-Auguste Renoir
+The Stone Breakers | Gustave Courbet
+The Valpinçon Bather | Jean-Auguste-Dominique Ingres
+Paris Street; Rainy Day | Gustave Caillebotte
+The Madonna in the Church | Jan van Eyck
+No. 5, 1948 | Jackson Pollock
+Chalk Cliffs on Rügen | Caspar David Friedrich
+Agostina Segatori Sitting in the Café du Tambourin | Vincent van Gogh
+Oddi Altarpiece | Raphael
+Christ in the Wilderness | Ivan Kramskoi
+Christina's World | Andrew Wyeth
+Last Supper | Jacopo Tintoretto
+Madonna with Canon Joris van der Paele | Jan van Eyck
+Portrait of Leo X | Raphael
+The Tortoise Trainer | Osman Hamdi Bey
+The Feast of the Gods | Giovanni Bellini, Titian
+Mary Untier of Knots | Johann Georg Melchior Schmittner
+The Fifer | Édouard Manet
+La loge | Pierre-Auguste Renoir
+The Triumph of Bacchus | Diego Velázquez
+The Rape of the Daughters of Leucippus | Peter Paul Rubens, Jan Wildens
+A Girl Asleep | Johannes Vermeer
+The Fight Between Carnival and Lent | Pieter Bruegel the Elder
+The Monk by the Sea | Caspar David Friedrich
+Children's Games | Pieter Bruegel the Elder
+The Return of the Herd | Pieter Bruegel the Elder
+Jupiter and Io | Antonio da Correggio
+Apollo in the Forge of Vulcan | Diego Velázquez
+The Roses of Heliogabalus | Lawrence Alma-Tadema
+The Bellelli Family | Edgar Degas
+Battle of Grunwald | Jan Matejko
+The Disrobing of Christ | El Greco
+Bacchus and Ariadne | Titian
+The Railway | Édouard Manet
+Bathers at Asnières | Georges Seurat
+The Meeting, or Bonjour, Monsieur Courbet! | Gustave Courbet
+Almond Blossom | Vincent van Gogh
+Mr and Mrs Andrews | Thomas Gainsborough
+Moonlit Night on the Dnieper | Arkhip Kuindzhi
+Indian Widow | Joseph Wright of Derby
+Conversion on the Way to Damascus | Caravaggio
+Portrait of a Lady with a Unicorn | Raphael
+The Lady of Shalott | John William Waterhouse
+Dawn | William-Adolphe Bouguereau
+The Deposition | Raphael
+Allegory of Prudence | Titian
+Diana and Actaeon | Titian
+The Angelus | Jean-François Millet
+The Magpie | Claude Monet
+Echo and Narcissus | John William Waterhouse
+They Did Not Expect Him | Ilya Repin
+Portinari Triptych | Hugo van der Goes
+The Fallen Angel | Alexandre Cabanel
+The Blind Girl | John Everett Millais
+Saint Jerome Writing | Caravaggio
+Solly Madonna | Raphael
+Circe Offering the Cup to Ulysses | John William Waterhouse
+Dull Gret | Pieter Bruegel the Elder
+Lady Writing a Letter with her Maid | Johannes Vermeer
+The Gloomy Day | Pieter Bruegel the Elder
+Madonna of the Rosary | Caravaggio
+Conestabile Madonna | Raphael
+The Seven Works of Mercy | Caravaggio
+Madonna di Loreto | Caravaggio
+The Love Letter | Johannes Vermeer
+Narcissus | Caravaggio
+The Glass of Wine | Johannes Vermeer
+The Massacre of the Innocents | Pieter Bruegel the Elder
+The Last Judgment (Beaune Altarpiece) | Rogier van der Weyden
+The Women of Algiers | Eugène Delacroix
+The Hay Harvest | Pieter Bruegel the Elder
+Opening of the Fifth Seal | El Greco
+Pollice Verso | Jean-Léon Gérôme
+Madonna of the Pinks | Raphael
+Napoleon I on his Imperial Throne | Jean-Auguste-Dominique Ingres
+Young Ladies Beside the Seine | Gustave Courbet
+Portrait of Eleanor of Toledo and her son Giovanni de' Medici | Bronzino
+The Slave Market | Jean-Léon Gérôme
+Nu couché | Amedeo Modigliani
+Jacob’s Dream | Jusepe de Ribera
+Portrait of a Young Fiancée | Leonardo da Vinci
+The Circus | Georges Seurat
+The Wayfarer | Hieronymus Bosch
+The Incredulity of Saint Thomas | Caravaggio
+Women Gladiators | Jusepe de Ribera
+Madonna of the Magnificat | Sandro Botticelli
+Rudolf II as Vertumnus | Giuseppe Arcimboldo
+The Goldfinch | Carel Fabritius
+The Dog | Francisco Goya
+Nana | Édouard Manet
+Portrait of Baldassare Castiglione | Raphael
+The Land of Cockaigne | Pieter Bruegel the Elder
+Pesaro Madonna | Titian
+The Fall of the Rebel Angels | Pieter Bruegel the Elder
+Diana and her Nymphs | Johannes Vermeer
+Woman with a Pearl Necklace | Johannes Vermeer
+Girl with a Red Hat | Johannes Vermeer
+A Militiaman Holding a Berkemeyer, Known as the ‘Merry Drinker’ | Frans Hals
+Woman in the Garden | Claude Monet
+The Procession to Calvary | Pieter Bruegel the Elder
+Mérode Altarpiece | http://www.wikidata.org/.well-known/genid/f1664f0be42080933843168150f70f32
+Allegory of the Catholic Faith | Johannes Vermeer
+Christ in the House of His Parents | John Everett Millais
+Annunciation with Saints Maxima and Ansanus | Simone Martini, Lippo Memmi
+A Young Woman Standing at a Virginal | Johannes Vermeer
+The Waterseller of Seville | Diego Velázquez
+Diana leaving her Bath | François Boucher
+Van Gogh's Chair | Vincent van Gogh
+Berthe Morisot with a Bouquet of Violets | Édouard Manet
+The Stages of Life | Caspar David Friedrich
+Calumny of Apelles | Sandro Botticelli
+Romeo and Juliet: the Tomb Scene | Joseph Wright of Derby
+The Emperor Napoleon in His Study at the Tuileries | Jacques-Louis David
+Greece on the Ruins of Missolonghi | Eugène Delacroix
+In the Summer | Pierre-Auguste Renoir
+Vision After the Sermon | Paul Gauguin
+Les raboteurs de parquet | Gustave Caillebotte
+Death and the Miser | Hieronymus Bosch
+The Ancient of Days | William Blake
+Pallas and the Centaur | Sandro Botticelli
+Poppy Flowers | Vincent van Gogh
+Girl with peaches | Valentin Serov
+The Wheat Sifters | Gustave Courbet
+Madonna of Foligno | Raphael
+The Nobleman with his Hand on his Chest | El Greco
+Phryne before the Areopagus | Jean-Léon Gérôme
+The Rape of Europa | Titian
+Lucca Madonna | Jan van Eyck
+The Shepherdess | William-Adolphe Bouguereau
+Judith and Her Maidservant | Artemisia Gentileschi
+Rubens and Isabella Brant in the honeysuckle bower | Peter Paul Rubens
+Mond Crucifixion | Raphael
+An Old Man and his Grandson | Domenico Ghirlandaio
+Woman with a Mirror | Titian
+Bathsheba at Her Bath | Rembrandt
+The Old Musician | Édouard Manet
+Dora Maar au Chat | Pablo Picasso
+The Great Masturbator | Salvador Dalí
+Saint Luke Drawing the Virgin | Rogier van der Weyden
+Moses Breaking the Tablets of the Law | Rembrandt
+The First Mourning | William-Adolphe Bouguereau
+Study of a Young Woman | Johannes Vermeer
+The Last of England | Ford Madox Brown
+Tiger in a Tropical Storm | Henri Rousseau
+Symphony in White, No. 1: The White Girl | James McNeill Whistler
+Portrait of Elisabetta Gonzaga | Raphael
+Saint Jerome | Caravaggio
+Lise with a Parasol | Pierre-Auguste Renoir
+Manaò tupapaú | Paul Gauguin
+The Plum | Édouard Manet
+Weeping Woman | Pablo Picasso
+The Farmers' Lunch | Diego Velázquez
+The Execution of Lady Jane Grey | Paul Delaroche
+Dance in the Country | Pierre-Auguste Renoir
+Prisoners Exercising | Vincent van Gogh
+The Three Ages of Woman | Gustav Klimt
+At the Moulin Rouge | Henri de Toulouse-Lautrec
+Broadway Boogie Woogie | Piet Mondrian
+Madame Moitessier | Jean-Auguste-Dominique Ingres
+The Child's Bath | Mary Cassatt
+Dance in the City | Pierre-Auguste Renoir
+Portrait of Wally | Egon Schiele
+Vampire | Edvard Munch
+The Light of the World | William Holman Hunt
+Brera Madonna | Piero della Francesca
+The Wedding Dance | Pieter Bruegel the Elder
+Ognissanti Madonna | Giotto
+The Misanthrope | Pieter Bruegel the Elder
+A Young Woman seated at a Virginal | Johannes Vermeer
+Portrait of a Man (Self Portrait?) | Jan van Eyck
+Alice | Amedeo Modigliani
+The Apotheosis of War | Vasily Vereshchagin
+The Demon Seated | Mikhail Vrubel
+The Beguiling of Merlin | Edward Burne-Jones
+Portrait of Bindo Altoviti | Raphael
+Samson and Delilah | Peter Paul Rubens, http://www.wikidata.org/.well-known/genid/d4b4117da05a2b47b8d8581dd75900f1
+Small Cowper Madonna | Raphael
+Idealized Portrait of a Lady (Portrait of Simonetta Vespucci as Nymph) | Sandro Botticelli
+A Young Woman Seated at the Virginals | Johannes Vermeer
+Truth Coming Out of Her Well | Jean-Léon Gérôme
+Self-portrait without beard | Vincent van Gogh
+After the Deluge | George Frederic Watts
+Lady with a Fan | Gustav Klimt
+Suprematist Composition: White on White | Kazimir Malevich
+Pope Paul III and His Grandsons | Titian
+Nocturne in Black and Gold – The Falling Rocket | James McNeill Whistler
+Resurrection of Christ | Raphael
+Freedom of Speech | Norman Rockwell
+Two Men Contemplating the Moon | Caspar David Friedrich
+Dresden Triptych | Jan van Eyck
+Heart of the Andes | Frederic Edwin Church
+The People's Census at Bethlehem | Pieter Bruegel the Elder
+Salisbury Cathedral from the Bishop's Grounds | John Constable
+La Mousmé | Vincent van Gogh
+Laughing Cavalier | Frans Hals
+Proserpine | Dante Gabriel Rossetti
+Portrait of Giovanna Tornabuoni | Domenico Ghirlandaio
+Madonna and Child with the Book | Raphael
+The Stoning of Saint Stephen | Rembrandt
+Beata Beatrix | Dante Gabriel Rossetti
+Ansidei Madonna | Raphael
+Swimming | Thomas Eakins
+Mars Being Disarmed by Venus | Jacques-Louis David
+Le Suicidé | Édouard Manet
+The Models | Georges Seurat
+Léal Souvenir | Jan van Eyck
+The Absinthe Drinker | Édouard Manet
+Christ and the Woman Taken in Adultery | Pieter Bruegel the Elder
+Rembrandt and Saskia in the parable of the Prodigal Son | Rembrandt
+Bridal Procession on the Hardangerfjord | Adolph Tidemand, Hans Gude
+Girl Interrupted at her Music | Johannes Vermeer
+Diptych of Federico da Montefeltro and Battista Sforza | Piero della Francesca
+The Abduction of Europa | Rembrandt
+Victory Boogie Woogie | Piet Mondrian
+Orphan Girl at the Cemetery | Eugène Delacroix
+Declaration of Independence | John Trumbull
+Woman with a Hat | Henri Matisse
+Laocoön | El Greco
+Cutting the Stone | Hieronymus Bosch
+David and Goliath | Caravaggio
+Miracle of the Slave | Jacopo Tintoretto
+The Epiphany | Hieronymus Bosch
+La donna gravida | Raphael
+Religious Procession in Kursk Province | Ilya Repin
+Venus and Mars Surprised by Vulcan | Jacopo Tintoretto
+Mistress and Maid | Johannes Vermeer
+The Maiden | Gustav Klimt
+The Beggars | Pieter Bruegel the Elder
+La Bella | Titian
+Walk on the Beach | Joaquín Sorolla
+Constitution of May 3, 1791 | Jan Matejko
+The Green Christ | Paul Gauguin
+Emile Zola | Édouard Manet
+Judith | Giorgione
+Dance at Bougival | Pierre-Auguste Renoir
+The Adoration of the Kings | Pieter Bruegel the Elder
+Portrait of Juan de Pareja | Diego Velázquez
+Automat | Edward Hopper
+Jewess with Oranges | Aleksander Gierymski
+Red Square | Kazimir Malevich
+Night-Shining White | Han Gan
+Mountain Landscape with Rainbow | Caspar David Friedrich
+Marilyn Diptyque | Andy Warhol
+The Horse Fair | Rosa Bonheur
+Saint Praxedis | Johannes Vermeer
+The Peasant Dance | Pieter Bruegel the Elder
+Nude, Green Leaves and Bust | Pablo Picasso
+The Annunciation, with Saint Emidius | Carlo Crivelli
+Dwelling in the Fuchun Mountains | Huang Gongwang
+Freedom of Worship | Norman Rockwell
+Freedom from Fear | Norman Rockwell
+The Slave Ship | J. M. W. Turner
+Three Musicians | Diego Velázquez
+The Dessert: Harmony in Red (The Red Room) | Henri Matisse
+The Mystical Nativity | Sandro Botticelli
+The Face of War | Salvador Dalí
+Christ Falling on the Way to Calvary | Raphael
+Saint Jerome in His Study | Antonello da Messina
+Winter Landscape with a Bird Trap | Pieter Bruegel the Elder
+Columba Triptych | Rogier van der Weyden
+Head of a Woman | Leonardo da Vinci
+Woman with a Lute | Johannes Vermeer
+Virgin Annunciate | Antonello da Messina
+Winter Landscape with Skaters | Hendrick Avercamp
+The Old Guitarist | Pablo Picasso
+September Morn | Paul Émile Chabas
+The Wine of Saint Martin's Day | Pieter Bruegel the Elder
+Jupiter, Neptune and Pluto | Caravaggio
+Bonaparte Before the Sphinx | Jean-Léon Gérôme
+Bonaparte Visiting the Plague Victims of Jaffa | Antoine-Jean Gros
+Romulus and Remus | Peter Paul Rubens
+Portrait of Monsieur Bertin | Jean-Auguste-Dominique Ingres
+Dido building Carthage | J. M. W. Turner
+The Magdalen Reading | Rogier van der Weyden
+Killing a Deer | Gustave Courbet
+Self-Portrait as the Allegory of Painting | Artemisia Gentileschi
+The Bacchanal of the Andrians | Titian
+Self-Portrait with Death Playing the Fiddle | Arnold Böcklin
+Aha Oe Feii? | Paul Gauguin
+Tarquin and Lucretia | Titian
+Gipsy Girl | Frans Hals
+The Pink Dress | Frédéric Bazille
+The Stolen Kiss | Jean-Honoré Fragonard, Marguerite Gérard
+Watson and the Shark | John Singleton Copley
+Le Rêve | Pablo Picasso
+The Spanish Singer | Édouard Manet
+Vincent van Gogh Painting Sunflowers | Paul Gauguin
+The Skating Minister | Henry Raeburn
+The Colossus | Francisco Goya
+Madonna of the Rose | Raphael
+Portrait of a Young Man | Raphael
+The Wounded Man | Gustave Courbet
+Portrait of Irène Cahen d'Anvers | Pierre-Auguste Renoir
+La Promenade | Pierre-Auguste Renoir
+Memory of the Garden at Etten | Vincent van Gogh
+Tree Roots | Vincent van Gogh
+Judith at the Banquet of Holofernes | Rembrandt
+Portrait of a Cardinal | Raphael
+Le bonheur de vivre | Henri Matisse
+Saint Francis of Assisi in Ecstasy | Caravaggio
+Portrait of Madame Récamier | Jacques-Louis David
+Venus with a Mirror | Titian
+The Body of the Dead Christ in the Tomb | Hans Holbein the Younger
+The Guitar Player | Johannes Vermeer
+Hope | George Frederic Watts
+The Appearance of Christ Before the People | Alexander Ivanov
+The Problem We All Live With | Norman Rockwell
+Astronomer Copernicus, or Conversations with God | Jan Matejko
+Portrait of the Artist's Mother | Vincent van Gogh
+In a Roman Osteria | Carl Bloch
+Death and Life | Gustav Klimt
+Portrait of Jacob de Gheyn III | Rembrandt
+The Architect's Dream | Thomas Cole
+The Broken Column | Frida Kahlo
+Love is in the Bin | Banksy
+Portrait of Andrea Doria as Neptune | Bronzino
+The Dream | Henri Rousseau
+Crucifixion and Last Judgement diptych | Jan van Eyck
+The Burning Giraffe | Salvador Dalí
+Head of Medusa | Peter Paul Rubens
+Balaam and the Ass | Rembrandt
+The Peasant and the Nest Robber | Pieter Bruegel the Elder
+Miraflores Altarpiece | Rogier van der Weyden
+Heller Altarpiece | Matthias Grünewald, Jobst Harrich, http://www.wikidata.org/.well-known/genid/13f2bd0795b0d518c703a2cbff80f758
+Darmstadt Madonna | Hans Holbein the Younger
+Cross in the Mountains | Caspar David Friedrich
+A Lady Writing a Letter | Johannes Vermeer
+Madonna della Vittoria | Andrea Mantegna
+Madonna with the Fish | Raphael
+Portrait of Simonetta Vespucci | Piero di Cosimo
+The Ugly Duchess | Quinten Massijs
+Canigiani Holy Family | Raphael
+Our Lady of the Gate of Dawn | http://www.wikidata.org/.well-known/genid/31aba5c4e69fdd64b4aaacaa16df5bed
+Portrait of Maffeo Barberini, later Pope Urban VIII | Caravaggio
+Martha and Mary Magdalene | Caravaggio
+Regatta at Sainte-Adresse | Claude Monet
+Isabella | John Everett Millais
+Erasistratus Discovering the Cause of Antiochus' Disease | Jacques-Louis David
+Ia Orana Maria | Paul Gauguin
+Magdalena Ventura with Her Husband and Son | Jusepe de Ribera
+The Green Stripe | Henri Matisse
+Allegory of Inclination | Artemisia Gentileschi
+The Elder Sister | William-Adolphe Bouguereau
+Manuel Osorio Manrique de Zúñiga | Francisco Goya
+La Nymphe surprise | Édouard Manet
+Mardi Gras | Paul Cézanne
+Self-Portrait at the Age of 34 | Rembrandt
+Parable of the Sower | Pieter Bruegel the Elder
+Portrait of Doña Isabel de Porcel | Francisco Goya
+La Schiavona | Titian
+Le Désespéré | Gustave Courbet
+Pastoral Concert | Titian
+Castelfranco Madonna | Giorgione
+Portrait of Doge Leonardo Loredan | Giovanni Bellini
+Wilton Diptych | http://www.wikidata.org/.well-known/genid/ffbef093f41550ffa45b30c5b91a3156
+Woman III | Willem de Kooning
+The Suicide of Saul | Pieter Bruegel the Elder
+Portrait of a Lady in Blue | Thomas Gainsborough
+The Milkmaid of Bordeaux | Francisco Goya
+The Conjurer | http://www.wikidata.org/.well-known/genid/89011985b6d726cc4876ec47e46dfece
+Infanta Margarita Teresa in a Blue Dress | Diego Velázquez
+The Flagellation of Christ | Caravaggio
+Basket of Fruit | Caravaggio
+The Boy in the Red Vest | Paul Cézanne
+Self-portrait with a friend | Raphael
+L'Amour et Psyché, enfants | William-Adolphe Bouguereau
+The Hands Resist Him | Bill Stoneham
+Madonna of Loreto | Raphael
+Sleeping Cupid | Caravaggio
+Woman Reading | Henri Matisse
+Portrait of a young man with a skull | Frans Hals
+Helena Fourment in a Fur Robe | Peter Paul Rubens
+The Red Tree | Piet Mondrian
+Autumn Leaves | John Everett Millais
+The Tribute Money | Titian
+The Crying Boy | Giovanni Bragolin
+Garvagh Madonna | Raphael
+The Lictors Bring to Brutus the Bodies of His Sons | Jacques-Louis David
+Tempi Madonna | Raphael
+Saint Martin and the Beggar | El Greco
+Pink and Blue | Pierre-Auguste Renoir
+Morning of the Execution of the Streltsy | Vasily Surikov
+Landscape with Snow | Vincent van Gogh
+Femme nue couchée | Gustave Courbet
+Harvest at La Crau, with Montmajour in the Background | Vincent van Gogh
+Bulb Fields | Vincent van Gogh
+Saint Eulalia | John William Waterhouse
+Circe Invidiosa | John William Waterhouse
+The Awakening Conscience | William Holman Hunt
+Cleopatra and Caesar | Jean-Léon Gérôme
+Green Wheat Field with Cypress | Vincent van Gogh
+Ploughing in the Nivernais | Rosa Bonheur
+La Japonaise | Claude Monet
+Young Greeks Attending a Cock Fight | Jean-Léon Gérôme
+Candaules, King of Lydia, Shews his Wife by Stealth to Gyges, One of his Ministers, as She Goes to Bed | William Etty
+The Sirens and Ulysses | William Etty
+In the Arbour | Aleksander Gierymski
+One Hundred Horses | Giuseppe Castiglione
+Malle Babbe | Frans Hals
+In the Conservatory | Édouard Manet
+Massacre in Korea | Pablo Picasso
+Slave Market in Rome | Jean-Léon Gérôme
+The City Rises | Umberto Boccioni
+Laura | Giorgione
+Golconda | René Magritte
+Self-portrait in a Convex Mirror | Parmigianino
+Prussian Homage | Jan Matejko
+The Adoration of the Golden Calf | Nicolas Poussin
+The Return of Spring | William-Adolphe Bouguereau
+The Chocolate Girl | Jean-Étienne Liotard
+Portrait of a Young Woman | Raphael
+Rejtan | Jan Matejko
+Ganymede Abducted by the Eagle | Antonio da Correggio
+Rucellai Madonna | Duccio di Buoninsegna
+Leonidas at Thermopylae | Jacques-Louis David
+Scene at the Signing of the Constitution of the United States | Howard Chandler Christy
+Cestello Annunciation | Sandro Botticelli
+Madonna and Child with Saint Anne | Caravaggio
+View of the Village | Frédéric Bazille
+The Fall of the Damned | Peter Paul Rubens
+Two Tahitian Women | Paul Gauguin
+View of Arles, Flowering Orchards | Vincent van Gogh
+Régates à Argenteuil | Claude Monet
+Atropos | Francisco Goya
+Portrait of a Man with a Blue Chaperon | Jan van Eyck
+The Farm | Joan Miró
+The Garden of Love | Peter Paul Rubens
+The Fourth Estate | Giuseppe Pellizza da Volpedo
+The Blinding of Samson | Rembrandt
+The Gross Clinic | Thomas Eakins
+Andromeda Chained to the Rocks | Rembrandt
+Infanta Margarita Teresa in a Pink Dress | Juan Bautista Martínez del Mazo
+Lilac Bush | Vincent van Gogh
+Le Chahut | Georges Seurat
+The Windmill at Wijk bij Duurstede | Jacob van Ruisdael
+Amor and Psyche | Anthony van Dyck
+Bonaparte Crossing the Alps | Paul Delaroche
+Madonna of the Harpies | Andrea del Sarto
+Luncheon in the Studio | Édouard Manet
+Entry of the Crusaders in Constantinople | Eugène Delacroix
+Hip, Hip, Hurrah! | Peder Severin Krøyer
+The Apotheosis of Homer | Jean-Auguste-Dominique Ingres
+A Slaughtered Ox | Rembrandt
+Nativity with Saint Francis and Saint Lawrence | Caravaggio
+Suprematist Composition | Kazimir Malevich
+Le pigeon aux petits pois | Pablo Picasso
+Tobias and the Angel | http://www.wikidata.org/.well-known/genid/07f718c29caf0064631cf14e5c147a4d
+Jacob Blessing the Sons of Joseph | Rembrandt
+Manchester Madonna | Michelangelo
+Dance of Life | Edvard Munch
+Andromache Mourning Hector | Jacques-Louis David
+Magdalene with the Smoking Flame | Georges de La Tour
+The Death of Seneca | Jacques-Louis David
+Venus Rising | Jean-Léon Gérôme
+Portrait of Isabella d'Este | Titian
+Nude Sitting on a Divan | Amedeo Modigliani
+The Battle of Trafalgar | J. M. W. Turner
+Still Life with Old Shoe | Joan Miró
+Landscape with the Flight into Egypt | Pieter Bruegel the Elder
+Portrait of Lucrezia Panciatichi | Bronzino
+The Rooks Have Returned | Alexei Savrasov
+Saint Mark Preaching in Alexandria | Giovanni Bellini, Gentile Bellini
+The Conspiracy of Claudius Civilis | Rembrandt
+Madonna of the Pomegranate | Sandro Botticelli
+San Zaccaria Altarpiece | Giovanni Bellini
+The Raising of Lazarus | Caravaggio
+Saint Michael | Raphael
+Charles I in Three Positions | Anthony van Dyck
+Naval Battle in the Gulf of Naples | Pieter Bruegel the Elder
+Virgin and Child with a Rosary | Bartolomé Esteban Murillo
+The Worship of Venus | Titian
+The Open Window | Henri Matisse
+Hercules Fighting the Nemean Lion | Francisco de Zurbarán
+Violante | Titian
+Heroes | Viktor Vasnetsov
+The artist's garden at Giverny | Claude Monet
+Portrait of the actress Jeanne Samary | Pierre-Auguste Renoir
+Interior | Edgar Degas
+The Ballet Class | Edgar Degas
+View of the Sea at Scheveningen | Vincent van Gogh
+Diana and Callisto | Titian
+The Pearl and the Wave | Paul-Jacques-Aimé Baudry
+Mariana | John Everett Millais
+Portrait of a Princess | Pisanello
+Vienna Diptych | Hugo van der Goes
+Boy Peeling Fruit | Caravaggio
+The Tribuna of the Uffizi | Johann Zoffany
+The Hanging of the Sigismund bell at the Cathedral Tower in 1521 in Kraków | Jan Matejko
+Sadko | Ilya Repin
+Adele Bloch-Bauer II | Gustav Klimt
+Agnus Dei | Francisco de Zurbarán
+Les Alyscamps | Vincent van Gogh
+Bocca Baciata | Dante Gabriel Rossetti
+Portrait of a Carthusian | Petrus Christus
+Portrait of Clarissa Strozzi | Titian
+Portrait of Sir Thomas More | Hans Holbein the Younger
+The Favourites of the Emperor Honorius | John William Waterhouse
+Godiva | John Collier
+La Parisienne | Pierre-Auguste Renoir
+The Lady with a Fan, The Artist's Wife | Alexander Roslin
+Abraham's Sacrifice | Rembrandt
+Crab on its Back | Vincent van Gogh
+Portrait of Charles V with a Dog | Titian
+Self-Portrait with Bandaged Ear | Vincent van Gogh
+The fountain of youth | Lucas Cranach the Elder
+The Dawn of Love | William Etty
+Self-Portrait with a Black Dog | Gustave Courbet
+Portrait of an Artist (Pool with Two Figures) | David Hockney
+The Captive King | Joseph Wright of Derby
+The Woman Taken in Adultery | Rembrandt
+Madonna and Child with an Angel | Sandro Botticelli
+Mademoiselle Caroline Rivière | Jean-Auguste-Dominique Ingres
+The Clubfoot | Jusepe de Ribera
+Braque Triptych | Rogier van der Weyden
+Soft Construction with Boiled Beans | Salvador Dalí
+Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening | Salvador Dalí
+Young Girls in Black | Pierre-Auguste Renoir
+Portrait of Antoine-Laurent Lavoisier and his wife | Jacques-Louis David
+Saint Jerome penitent | Caravaggio
+Conversion of Paul | Pieter Bruegel the Elder
+Madame Georges Charpentier and her Children | Pierre-Auguste Renoir
+Freedom from Want | Norman Rockwell
+The Black Brunswicker | John Everett Millais
+Advent and Triumph of Christ | Hans Memling
+The 1821 Derby at Epsom | Théodore Géricault
+The Seven Sacraments | Rogier van der Weyden
+St Mark's Body Brought to Venice | Jacopo Tintoretto
+Jupiter and Thetis | Jean-Auguste-Dominique Ingres
+Fray Hortensio Félix Paravicino | El Greco
+The Shadow of Death | William Holman Hunt
+The Death of General Wolfe | Benjamin West
+Portrait of a Man with a Medal of Cosimo the Elder | Sandro Botticelli
+The Bohemian | William-Adolphe Bouguereau
+Madonna with Beardless Saint Joseph | Raphael
+Portrait of a Young Man with an Apple | Raphael
+Christ Crowned with Thorns | Hieronymus Bosch
+The Vale of Rest | John Everett Millais
+Jeremiah Lamenting the Destruction of Jerusalem | Rembrandt
+Joseph the Carpenter | Georges de La Tour
+The Order of Release | John Everett Millais
+Cypresses | Vincent van Gogh
+The Lament for Icarus | Herbert James Draper
+The Lock | Jean-Honoré Fragonard
+Portrait of Cardinal Niccolò Albergati | Jan van Eyck
+The Scapegoat | William Holman Hunt
+Puberty | Edvard Munch
+The Duel After the Masquerade | Jean-Léon Gérôme
+The Cheat with the Ace of Diamonds | Georges de La Tour
+The Chess Players | Thomas Eakins
+Solitary Tree | Caspar David Friedrich
+The Ecstasy of Saint Cecilia | Raphael
+The Story of Lucretia | Sandro Botticelli
+Agony in the Garden | Giovanni Bellini
+The Burial of Saint Lucy | Caravaggio
+Miss La La at the Cirque Fernando | Edgar Degas
+Self Portrait with Two Circles | Rembrandt
+The Moneylender and his Wife | Quinten Massijs
+Finding of the body of St Mark | Jacopo Tintoretto
+The Bean Eater | Annibale Carracci
+The Stonemason's Yard | Giovanni Antonio Canal
+Cleopatra Testing Poisons on Condemned Prisoners | Alexandre Cabanel
+Composition VII | Wassily Kandinsky
+Alone in the World | William-Adolphe Bouguereau
+Prince Balthasar Charles With a Dwarf | Diego Velázquez
+The Reading | Édouard Manet
+April Love | Arthur Hughes
+Madonna and Child Enthroned with Angels and Prophets. ˋSanta Trinità Maestà´ | Cimabue
+The Garden of Death | Hugo Simberg
+La encantadora de serpientes | Henri Rousseau
+The Gypsy Madonna | Titian
+The Polish Rider | Rembrandt
+The Basket of Apples | Paul Cézanne
+The Altar of St. John | Rogier van der Weyden
+Fight with Cudgels | Francisco Goya
+Madonna and Child enthroned with Saints and Angels | Giovanni Bellini
+Baronci Altarpiece | Raphael, Evangelista da Pian di Meleto
+La Vie | Pablo Picasso
+Man with a Glove | Titian
+Vue de toits | Gustave Caillebotte
+Girl at Sewing Machine | Edward Hopper
+Girl in White | Vincent van Gogh
+Jerusalem | Jean-Léon Gérôme
+The Garden of Eden with the Fall of Man | Peter Paul Rubens, Jan Brueghel the Elder
+Music | Henri Matisse
+San Zeno Altarpiece | Andrea Mantegna
+Beach in Pourville | Claude Monet
+An Allegory of Intemperance | Hieronymus Bosch
+The anatomy lesson of Dr. Joan Deijman | Rembrandt
+Paris and Helen | Jacques-Louis David
+Portrait of Doctor Felix Rey | Vincent van Gogh
+Arena in Arles | Vincent van Gogh
+The Cornfield | John Constable
+Le Pont de l'Europe | Gustave Caillebotte
+The Hermit Saint | Hieronymus Bosch
+Ecce Ancilla Domini | Dante Gabriel Rossetti
+Scenes from the Passion of Christ | Hans Memling
+The Flaying of Marsyas | Titian
+The Rape of Ganymede | Peter Paul Rubens
+En L'An 2000 | Jean-Marc Côté
+Two Women at a Window | Bartolomé Esteban Murillo
+Empress Eugenie Surrounded by her Ladies in Waiting | Franz Xaver Winterhalter
+Nevermore | Paul Gauguin
+Marie Antoinette and Her Children | Élisabeth Louise Vigée Le Brun
+Young Woman Powdering Herself | Georges Seurat
+Boys playing soldiers | Francisco Goya
+View from Theo’s apartment | Vincent van Gogh
+Tahitian Woman with a Flower | Paul Gauguin
+The Immaculate Conception of Los Venerables | Bartolomé Esteban Murillo
+The Death of Procris | Piero di Cosimo
+The Dance | William-Adolphe Bouguereau
+Ahasuerus and Haman at the Feast of Esther | Rembrandt
+Portrait of Maddalena Doni | Raphael
+Fatata te Miti | Paul Gauguin
+Skarga's Sermon | Jan Matejko
+Pink Roses | Vincent van Gogh
+Portrait of Jorge Manuel Theotocópuli | El Greco
+House by the Railroad | Edward Hopper
+Bazille's Studio | Frédéric Bazille
+Thatched Cottages and Houses | Vincent van Gogh
+Study of a Nude | Paul Gauguin
+A Lane near Arles | Vincent van Gogh
+Lady Lilith | Dante Gabriel Rossetti
+A nude woman doing her hair before a mirror | Christoffer Wilhelm Eckersberg
+The Ambassadors of Agamemnon in the tent of Achilles | Jean-Auguste-Dominique Ingres
+Farmhouse in Provence | Vincent van Gogh
+The Age of Innocence | Joshua Reynolds
+The Threatened Swan | Jan Asselijn
+Jealousy | Edvard Munch
+The Librarian | Giuseppe Arcimboldo
+Black Woman | Anna Bilińska-Bohdanowicz
+God Speed | Edmund Blair Leighton
+Anxiety | Edvard Munch
+Man Proposes, God Disposes | Edwin Landseer
+Joséphine-Éléonore-Marie-Pauline de Galard de Brassac de Béarn (1825–1860), Princesse de Broglie | Jean-Auguste-Dominique Ingres
+The Death of Caesar | Jean-Léon Gérôme
+Brown Odalisque | François Boucher
+Our English Coasts | William Holman Hunt
+Gabrielle Cot | William-Adolphe Bouguereau
+Two Crabs | Vincent van Gogh
+Portrait of a violinist | Anne Vallayer-Coster
+My Wife's Lovers | Carl Kahler
+Portrait of the Artist's Sisters Playing Chess | Sofonisba Anguissola
+Pool in a Harem | Jean-Léon Gérôme
+Lilith | John Collier
+Portrait of Elisabeth Lederer | Gustav Klimt
+Terranuova Madonna | Raphael
+St. Michael Vanquishing Satan | Raphael
+Peasant Woman Against a Background of Wheat | Vincent van Gogh
+Christ of Saint John of the Cross | Salvador Dalí
+Mademoiselle V. . . in the Costume of an Espada | Édouard Manet
+In the Water | Eugene de Blaas
+The Resurrection | El Greco
+Landscape with a Carriage and a Train | Vincent van Gogh
+The Vision of Saint Eustace | Pisanello
+A Bigger Splash | David Hockney
+Portrait of Jacopo Strada | Titian
+Two Chained Monkeys | Pieter Bruegel the Elder
+The Sermon of Saint John the Baptist | Pieter Bruegel the Elder
+Wheat Field with a Lark | Vincent van Gogh
+The Choice of Hercules | Annibale Carracci
+Réunion de famille | Frédéric Bazille
+Salisbury Cathedral from the Meadows | John Constable
+Blue Nude | Henri Matisse
+The Burial of the Sardine | Francisco Goya
+Portrait of the Marchioness of Santa Cruz | Francisco Goya
+Belisarius Begging for Alms | Jacques-Louis David
+Diptych of Maarten van Nieuwenhove | Hans Memling
+The Death of Hyacinthos | Jean Broc
+Self-portrait with Dr Arrieta | Francisco Goya
+Monforte Altarpiece | Hugo van der Goes
+Cupid Complaining to Venus | Lucas Cranach the Elder
+Willem van Heythuysen posing with a sword | Frans Hals
+Madonna with the Blue Diadem | Gianfrancesco Penni
+The Feast of Saint Nicholas | Jan Steen
+Titus as a Monk | Rembrandt
+The Young Shepherdess | William-Adolphe Bouguereau
+Spoliarium | Juan Luna
+Pierrot | Jean-Antoine Watteau
+Portrait of Margareta van Eyck | Jan van Eyck
+Portrait of Susanna Lunden | Peter Paul Rubens
+Luxe, Calme et Volupté | Henri Matisse
+A Pilgrimage to San Isidro | Francisco Goya
+Myself: Portrait – Landscape | Henri Rousseau
+Early Sunday Morning | Edward Hopper
+Ezekiel's Vision | Raphael
+Masked Ball at the Opera | Édouard Manet
+The Tower of Blue Horses | Franz Marc
+The Lady with a Fan | Diego Velázquez
+Dusk | William-Adolphe Bouguereau
+Corpse of Christ | Annibale Carracci
+Portrait of Pablo de Valladolid | Diego Velázquez
+The Martyrdom of Saint Ursula | Caravaggio
+Saint Peter and Saint Paul | El Greco
+Arearea | Paul Gauguin
+San Marco Altarpiece | Fra Angelico
+Portrait of Gerolamo (?) Barbarigo | Titian
+Bonaparte at the Pont d'Arcole | Antoine-Jean Gros
+The Bull | Paulus Potter
+Whistlejacket | George Stubbs
+Doña Joanna the Mad | Francisco Pradilla y Ortiz
+Dormition of the Virgin | El Greco
+Saint Francis in the Desert | Giovanni Bellini
+San Giorgio Maggiore at Dusk | Claude Monet
+The Oxbow | Thomas Cole
+Marriage of Sisley | Pierre-Auguste Renoir
+The Battle of the Amazons | Peter Paul Rubens
+Little Girl in a Blue Armchair | Mary Cassatt
+Red Cavalry Riding | Kazimir Malevich
+The Anger of Achilles | Jacques-Louis David
+Madonna Bardi | Sandro Botticelli
+The Death of Leonardo da Vinci | Jean-Auguste-Dominique Ingres
+The Nativity | Piero della Francesca
+Marriage of the Virgin | Pietro Perugino
+Conversion of the Magdalene | Artemisia Gentileschi
+Farms near Auvers | Vincent van Gogh
+The Creation of the Sun, Moon and Planets | Michelangelo
+Female Nude | Amedeo Modigliani
+White Crucifixion | Marc Chagall
+Contarini Madonna | Giovanni Bellini
+Boy Carrying a Sword | Édouard Manet
+Ulysses and the Sirens | John William Waterhouse
+The Concert of the Angels | El Greco
+Descent from Mount Sinai | Cosimo Rosselli
+Nude woman, Anna | Pierre-Auguste Renoir
+A Philosopher by Lamplight | Joseph Wright of Derby
+The Just Judges | Jan van Eyck, Hubert van Eyck
+Artist in his studio | Rembrandt
+Coronation of the Virgin with Saints (Valle Romita Polyptych) | Gentile da Fabriano
+Joseph's Tunic | Diego Velázquez
+General Johnson Saving a Wounded French Officer from the Tomahawk of a North American Indian | Benjamin West
+Portrait of a Couple probably Isaac Massa and Beatrix van der Laen | Frans Hals
+Rideau, Cruchon et Compotier | Paul Cézanne
+A Goldsmith in His Shop | Petrus Christus
+The Toilette of Esther | Théodore Chassériau
+Jeune Fille au piano (Girl at the Piano - The Overture to Tannhauser) | Paul Cézanne
+Girl in a Wood | Vincent van Gogh
+Esther before Ahasuerus | Artemisia Gentileschi
+Self-Portrait with Thorn Necklace and Hummingbird | Frida Kahlo
+The Immaculate Conception | Giovanni Battista Tiepolo
+The Coronation of the Virgin | El Greco
+Charles I (1600-1649) with M. de St Antoine | Anthony van Dyck
+Charles I at the Hunt | Anthony van Dyck
+Jael and Sisera | Artemisia Gentileschi
+Naked Young Woman in Front of the Mirror | Giovanni Bellini
+The Nut Gatherers | William-Adolphe Bouguereau
+Miracle of the Holy Cross at the Rialto Bridge | Vittore Carpaccio
+Lady in Blue | Paul Cézanne
+Bubbles | John Everett Millais
+The Hippopotamus and Crocodile Hunt | Peter Paul Rubens
+The siesta (after Millet) | Vincent van Gogh
+The Temptation of St Anthony | http://www.wikidata.org/.well-known/genid/fa628cbc9f70f4ff7584bf1bc4877086
+Portrait of Agnolo Doni | Raphael
+The Parasol | Francisco Goya
+Hope I | Gustav Klimt
+The abduction of Psyche | William-Adolphe Bouguereau
+Isleworth Mona Lisa | Leonardo da Vinci, http://www.wikidata.org/.well-known/genid/08baf84a5792bd25943dcc4bba823144
+Rye Fields | Ivan Shishkin
+Saturn | Peter Paul Rubens
+Jason and Medea | John William Waterhouse
+Judgement of Cambyses | Gerard David
+The Swan Princess | Mikhail Vrubel
+Black Circle | Kazimir Malevich
+Sunset | Caspar David Friedrich
+A Girl with a Watering Can | Pierre-Auguste Renoir
+King Cophetua and the Beggar Maid | Edward Burne-Jones
+Snow Storm: Steam-Boat off a Harbour's Mouth | J. M. W. Turner
+Frenzy of Exultations | Władysław Podkowiński
+Boreas | John William Waterhouse
+Cart with Black Ox | Vincent van Gogh
+Madonnina | Roberto Ferruzzi
+Countess of Chinchon | Francisco Goya
+The Gallant Conversation, known as Paternal Admonition | Gerard ter Borch
+Durán Madonna | Rogier van der Weyden
+Sleep and his Half-brother Death | John William Waterhouse
+Still Life with Straw Hat | Vincent van Gogh
+Portrait of Winston Churchill | Graham Sutherland
+Comtesse d'Haussonville | Jean-Auguste-Dominique Ingres
+After Dinner at Ornans | Gustave Courbet
+Ceremonial Sitting of the State Council on 7 May 1901 Marking the Centenary of its Foundation | Ilya Repin
+The Hireling Shepherd | William Holman Hunt
+Woman with a Pearl Necklace in a Loge | Mary Cassatt
+Three Studies of Lucian Freud | Francis Bacon
+Boating | Édouard Manet
+Witches' Flight | Francisco Goya
+Pine Trees | Hasegawa Tōhaku
+Girl in a Picture Frame | Rembrandt
+The Bacchante | Gustave Courbet
+Odalisque à l'esclave | Jean-Auguste-Dominique Ingres
+Madame de Pompadour | François Boucher
+Inger on the Beach | Edvard Munch
+Hope II | Gustav Klimt
+Self-Portrait With a Bandaged Ear | Vincent van Gogh
+The Destruction of Sodom And Gomorrah | John Martin
+The Triumph of Cleopatra | William Etty
+Boys drawing | Sofie Ribbing
+The Wounded Deer | Frida Kahlo
+Gas | Edward Hopper
+The Execution of Marshal Ney | Jean-Léon Gérôme
+Madonna and Child Enthroned with Saints | Raphael
+Young Man Holding a Roundel | Sandro Botticelli
+Holy Family with Saint Elizabeth and the infant St. John | Raphael
+The Tree of Crows | Caspar David Friedrich
+The Sacrament of the Last Supper | Salvador Dalí
+Lola de Valence | Édouard Manet
+The Temptation of St. Anthony | Salvador Dalí
+Leda Atomica | Salvador Dalí
+Diana Bathing with her Nymphs with Actaeon and Callisto | Rembrandt
+The Battle of the Kearsarge and the Alabama | Édouard Manet
+Swans Reflecting Elephants | Salvador Dalí
+Dante's Dream | Dante Gabriel Rossetti
+Self-Portrait with Palette | Édouard Manet
+Nocturne: Blue and Silver – Chelsea | James McNeill Whistler
+Pont Boieldieu in Rouen, Rainy Weather | Camille Pissarro
+A Huguenot | John Everett Millais
+Stuppach Madonna | Matthias Grünewald
+Madonna Diotallevi | Raphael
+Colonna Madonna | Raphael
+Frederick the Great Playing the Flute at Sanssouci | Adolph von Menzel
+Asmodea | Francisco Goya
+Allegory of Virtue and Vice | Paolo Veronese
+Philip II in Armour | Titian
+Portrait of Cardinal Alessandro Farnese | Raphael
+Madonna della Loggia | Sandro Botticelli
+Truth, Time and History | Francisco Goya
+The Martyrdom of Saint Philip | Jusepe de Ribera
+The Harlequin's Carnival | Joan Miró
+Antiochus and Stratonice | Jean-Auguste-Dominique Ingres
+The Virgin and Child | http://www.wikidata.org/.well-known/genid/99c08bd43e48a9a0452d6a9082774678, http://www.wikidata.org/.well-known/genid/be91161d8bb8dfba330a07b2410d2628
+Antea | Parmigianino
+Napoleon on the Battlefield of Eylau | Antoine-Jean Gros
+Philosopher in Meditation | Rembrandt
+Portrait of a Young woman with a Winged Bonnet | Rogier van der Weyden
+Portrait of Louis XIV | Hyacinthe Rigaud
+The Tennis Court Oath | Jacques-Louis David
+Boy blowing bubbles | Édouard Manet
+The Poppy Field near Argenteuil | Claude Monet
+The Vision of Saint Jerome | Parmigianino
+Medici Madonna | Rogier van der Weyden
+Ruggiero Rescuing Angelica | Jean-Auguste-Dominique Ingres
+The Graham Children | William Hogarth
+Saint Barbara | Jan van Eyck
+Saint Margaret of Antioch | Francisco de Zurbarán
+Equestrian Portrait of Prince Balthasar Charles | Diego Velázquez
+The Jurist | Giuseppe Arcimboldo
+The Man with the Golden Helmet | http://www.wikidata.org/.well-known/genid/d0552731ecc5454ffb740868eb039983
+The Watzmann | Caspar David Friedrich
+Adoration of the Magi in a Winter Landscape | Pieter Bruegel the Elder
+The Virgin of the Navigators | Alejo Fernández
+Philip IV in Brown and Silver | Diego Velázquez
+The Annunciation | Sandro Botticelli
+Autumn Rhythm (Number 30) | Jackson Pollock
+The Four Philosophers | Peter Paul Rubens
+The Death of Actaeon | Titian
+Allegory of the Battle of Lepanto | Paolo Veronese
+Martyrdom of Saint Sebastian | Antonio del Pollaiuolo, Piero del Pollaiuolo
+The Bride Stripped Bare By Her Bachelors, Even | Marcel Duchamp
+Seated Nude | Amedeo Modigliani
+Danae | Jacopo Tintoretto
+The Peacemakers | George Peter Alexander Healy
+Saint George | Andrea Mantegna
+Portrait of Frédéric Bazille Painting | Pierre-Auguste Renoir
+Werl Triptych | Robert Campin
+Christ's Entry Into Brussels in 1889 | James Ensor
+The Dead Toreador | Édouard Manet
+Portrait of Cosimo I de' Medici | Bronzino
+Self-Portrait at the Age of 63 | Rembrandt
+At the Moulin Rouge, The Dance | Henri de Toulouse-Lautrec
+The Bravo | Titian
+Woman at a Window | Caspar David Friedrich
+Portrait of Pope Paul V | Caravaggio
+Madonna and Child with a Pomegranate | Lorenzo di Credi
+At the Père Lathuille Restaurant | Édouard Manet
+Portrait of the Infanta Maria Theresa of Spain | Diego Velázquez
+The Family of Philip V | Louis-Michel van Loo
+The Needlewoman | Diego Velázquez
+The Distribution of the Eagle Standards | Jacques-Louis David
+Mont Sainte-Victoire seen from Bellevue | Paul Cézanne
+Surrender of Lord Cornwallis | John Trumbull
+Portrait of Mariana of Austria | Diego Velázquez
+Alzano Madonna | Giovanni Bellini
+The Mill | Rembrandt
+Crucifixion of Christ | Francisco de Zurbarán
+Christ as the Suffering Redeemer | Andrea Mantegna
+Cleopatra | Artemisia Gentileschi
+Consequences of War | Peter Paul Rubens
+The Millinery Shop by Edgar Degas | Edgar Degas
+Testament and Death of Moses | Luca Signorelli, Bartolomeo della Gatta
+Gray Tree | Piet Mondrian
+Self-Portrait (?) | El Greco
+Landscape with Charon Crossing the Styx | Joachim Patinir
+The Birth of the Virgin | Bartolomé Esteban Murillo
+Cupid Untying the Zone of Venus | Joshua Reynolds
+The Defense of Cadiz Against the English | Francisco de Zurbarán
+Madonna d'Orleans | Raphael
+The Battle of the Milvian Bridge | Giulio Romano
+Vädersolstavlan | Jacob Heinrich Elbfas
+Polyptych of the Misericordia | Piero della Francesca
+Madonna and Child and Two Angels | Sandro Botticelli
+Madonna of the Book | Sandro Botticelli
+Portrait of Giuliano de' Medici | Sandro Botticelli
+Miravan Breaking Open the Tomb of his Ancestors | Joseph Wright of Derby
+St. John on Patmos | Hieronymus Bosch
+Crucifixion with a Donor | Hieronymus Bosch
+Earthstopper on the Banks of the Derwent | Joseph Wright of Derby
+Triumph of the Virtues | Andrea Mantegna
+The Captive | Joseph Wright of Derby
+St John Altarpiece | Hans Memling
+Grape and Melon Eaters | Bartolomé Esteban Murillo
+The Judgement of Solomon | Giorgione
+The Three Ages of Man | Titian
+Vanity | Titian
+A View of Het Steen in the Early Morning | Peter Paul Rubens
+The Unequal Marriage | Vassili Vladimirovich Pukiryov
+Girl with a Flute | http://www.wikidata.org/.well-known/genid/f85e79bb94a03fc07b214d712e4a8441
+The Proposition | Judith Leyster
+Hercules and the Hydra | Francisco de Zurbarán
+The Madonna of Charity | El Greco
+The Fall of the Titans | Cornelis van Haarlem
+The Cradle | Berthe Morisot
+Lady in a Fur Wrap | Alonso Sánchez Coello
+Les orangers | Gustave Caillebotte
+Boyarina Morozova | Vasily Surikov
+Portrait of Giulio Clovio | El Greco
+Portrait of Maria Portinari | Hans Memling
+Portrait of Pope Paul III | Titian
+A Woman Bathing in a Stream (Hendrickje Stoffels?) | Rembrandt
+The Blue Rider | Wassily Kandinsky
+Jacques and Berthe Lipchitz | Amedeo Modigliani
+Paradise | Jacopo Tintoretto
+Pandora | John William Waterhouse
+The Inquisition Tribunal | Francisco Goya
+The Hanged Man's House | Paul Cézanne
+Evening Bells | Isaac Levitan
+The Vladimirka | Isaac Levitan
+Isabella and the Pot of Basil | William Holman Hunt
+The Stone Bridge | Rembrandt
+The Family of the Infante Don Luis | Francisco Goya
+Portrait of a Kleptomaniac | Théodore Géricault
+Holy Family of Francis I | Raphael
+Landscape Near Figueras | Salvador Dalí
+A Dance to the Music of Time | Nicolas Poussin
+Saint Christopher Carrying the Christ Child | Hieronymus Bosch
+Blue Horse I | Franz Marc
+Niccolini-Cowper Madonna | Raphael
+Portrait of Charles V | Titian
+Young Man at His Window | Gustave Caillebotte
+A Studio at Les Batignolles | Henri Fantin-Latour
+Christina of Denmark, Duchess of Milan | Hans Holbein the Younger
+Portrait of Antonio de Covarrubias | El Greco
+The Madhouse | Francisco Goya
+A Game of Chess | Lucas van Leyden
+The Penitent Mary Magdalene | El Greco
+La Toilette | Frédéric Bazille
+A Quiet Monastery | Isaac Levitan
+The Ages and Death | Hans Baldung Grien
+L'Asperge | Édouard Manet
+Bathsheba at her Bath | Hans Memling
+The Girlhood of Mary Virgin | Dante Gabriel Rossetti
+The Mystic Marriage of St. Catherine | Paolo Veronese
+Veronica Veronese | Dante Gabriel Rossetti
+Monna Rosa | Dante Gabriel Rossetti
+The Beloved | Dante Gabriel Rossetti
+A Polish Nobleman | Rembrandt
+Portrait of Suzanne Bloch | Pablo Picasso
+Dante and Beatrice | Henry Holiday
+Hay Harvest at Éragny | Camille Pissarro
+Springtime | Claude Monet
+Symphony in White, No. 2: The Little White Girl | James McNeill Whistler
+The Courtyard of a House in Delft | Pieter de Hooch
+Hikone screen | http://www.wikidata.org/.well-known/genid/f3e45e00835e8462575681a7c8324321
+The Sorceress | John William Waterhouse
+The Family of Darius Before Alexander | Paolo Veronese
+The Magic Circle | John William Waterhouse
+The Holy Family with a Bird | Bartolomé Esteban Murillo
+At the Dressing-Table | Zinaida Serebryakova
+Saints Peter and Paul | El Greco
+Summer's Day | Berthe Morisot
+Man at His Bath | Gustave Caillebotte
+Woman with White Stockings (La Femme aux bas blancs) | Gustave Courbet
+The Dying Dandy | Nils von Dardel
+Christ before the High Priest | Gerard van Honthorst
+Summer Evening on Skagen's Southern Beach | Peder Severin Krøyer
+Cymon and Iphigenia | Frederic Leighton
+Starry Night | Edvard Munch
+View from the Artist's Window | Martinus Rørbye
+Summer Evening at Skagen Beach – The Artist and his Wife | Peder Severin Krøyer
+The Bath of Psyche | Frederic Leighton
+Autumn | Édouard Manet
+
+@topic creativity
+@sub Painting years
+@fwd Around which year was {0} painted? => {1}.
+@rev
+The Starry Night | 1889
+Girl with a Pearl Earring | 1665
+Guernica | 1937
+Liberty Leading the People | 1830
+The Night Watch | 1642
+Las Meninas | 1656
+The Potato Eaters | 1885
+Impression, Sunrise | 1872
+The Death of Socrates | 1787
+L'Origine du monde | 1866
+Lady with an Ermine | 1490
+Salvator Mundi | 1500
+The Garden of Earthly Delights | 1490
+Wanderer above the Sea younes non non non ci je ne le connais plus je t envoie moi | 1817
+The Persistence of Memory | 1931
+The Raft of the Medusa | 1819
+Reply of the Zaporozhian Cossacks | 1890
+American Gothic | 1930
+The Anatomy Lesson of Dr. Nicolaes Tulp | 1632
+La maja desnuda | 1795
+The Third of May 1808 | 1814
+Bal du moulin de la Galette | 1876
+The Milkmaid | 1660
+Arnolfini Portrait | 1434
+Wheatfield with Crows | 1890
+Olympia | 1863
+Irises | 1889
+The Oath of the Horatii | 1784
+Primavera | 1480
+View of Delft | 1661
+The Death of Marat | 1793
+Venus of Urbino | 1538
+Café Terrace at Night | 1888
+Ginevra de' Benci | 1476
+The Hunters in the Snow | 1565
+The Virgin and Child with Saint Anne | 1511
+The Blue Boy | 1770
+Ghent Altarpiece | 1432
+A Bar at the Folies-Bergère | 1882
+Netherlandish Proverbs | 1559
+Sistine Madonna | 1512
+The Night Café | 1888
+Nighthawks | 1942
+The Surrender of Breda | 1634, 1635
+Benois Madonna | 1480
+The Coronation of Napoleon | 1807
+Starry Night Over the Rhône | 1888
+Sleeping Venus | 1509
+Les Demoiselles d'Avignon | 1907
+Saturn Devouring His Son | 1820
+Black Square (1915) | 1915
+The Ninth Wave | 1850
+The Church at Auvers | 1890
+The Red Vineyard | 1888
+The Yellow House | 1888
+La Belle Ferronnière | 1495
+Barge Haulers on the Volga | 1870
+A Sunday Afternoon on the Island of La Grande Jatte | 1884
+Portrait of Adele Bloch-Bauer I | 1907
+The Tempest | 1506
+A Burial at Ornans | 1900
+The Ambassadors | 1533
+Ivan the Terrible and his son Ivan on November 16, 1581 | 1883
+Grande Odalisque | 1814
+The Astronomer | 1664
+The Art of Painting | 1667
+The Sleepers | 1866
+Where Do We Come From? What Are We? Where Are We Going? | 1897
+The Calling of Saint Matthew | 1600
+The Jewish Bride | 1667
+Ophelia | 1851
+The Yellow Christ | 1889
+Theotokos of Vladimir | 1125
+The Wedding at Cana | 1562
+The Treachery of Images | 1929
+The Storm on the Sea of Galilee | 1633
+The Little Street | 1658
+Rokeby Venus | 1644
+The Triumph of Death | 1560
+Whistler's Mother | 1871
+Madonna of the Carnation | 1475
+La fornarina | 1519
+Morning in a Pine Forest | 1889
+Doni Tondo | 1500
+When Will You Marry? | 1892
+Sunset at Montmajour | 1888
+The Wounded Angel | 1903
+Return of the Prodigal Son | 1668
+The Peasant Wedding | 1568
+Charles IV of Spain and His Family | 1800
+Las Hilanderas | 1655
+The Beheading of Saint John the Baptist | 1608
+Death of Sardanapalus | 1827
+The Painter's Studio | 1850
+Luncheon of the Boating Party | 1880
+The Blind Leading the Blind | 1568
+L'Absinthe | 1875, 1876
+Madonna Litta | 1490
+The Hay Wain | 1821
+At Eternity's Gate | 1890
+The Burial of the Count of Orgaz | 1586
+A Young Girl Reading | 1770
+A Philosopher Lecturing on the Orrery | 1766
+The Massacre at Chios | 1824
+Medusa | 1598
+Madonna of the Goldfinch | 1505
+Self-Portrait with Fur-Trimmed Robe | 1500
+Amor Vincit Omnia | 1601
+The Abbey in the Oakwood | 1809
+View of Toledo | 1596
+The Clothed Maja | 1800
+The Balcony | 1868
+The Three Philosophers | 1508
+The Magpie on the Gallows | 1568
+Portrait of an Unknown Woman | 1883
+Self-Portrait as Bacchus | 1595
+Portrait of a Musician | 1485
+Girl Reading a Letter at an Open Window | 1658
+The Sea of Ice | 1823
+Woman Holding a Balance | 1665
+Madame X | 1884
+The Sleeping Gypsy | 1897
+The Barque of Dante | 1822
+The Turkish Bath | 1862
+The Last Day of Pompeii | 1833
+Music in the Tuileries | 1862
+Ship of Fools | 1500
+Campbell's Soup Cans | 1962
+An Experiment on a Bird in the Air Pump | 1768
+Belshazzar's Feast | 1636
+Sacred and Profane Love | 1514
+Landscape with the Fall of Icarus | 1603
+The Gleaners | 1857
+Madonna of Chancellor Rolin | 1432
+Rain, Steam and Speed – The Great Western Railway | 1844
+The Battle of Anghiari | 1503
+Garden at Sainte-Adresse | 1867
+The Cardsharps | 1596
+Crucifixion of Saint Peter | 1600
+The Geographer | 1668
+Woman in Blue Reading a Letter | 1664
+La velata | 1513
+The Concert | 1663
+The Harvesters | 1565
+The Second of May 1808 | 1814
+The Alchemist Discovering Phosphorus | 1771
+Judith Slaying Holofernes | 1613
+The Music Lesson | 1662
+Three Graces | 1500
+Woman with a Parasol – Madame Monet and Her Son | 1875
+Portrait of a Young Girl | 1470
+Road with Cypress and Star | 1890
+Skull of a Skeleton with Burning Cigarette | 1886
+The Parsonage Garden at Nuenen | 1884
+Washington Crossing the Delaware | 1851
+Alba Madonna | 1510
+The Fighting Temeraire | 1839
+The Musicians | 1595
+Saint Jerome in the Wilderness | 1480
+The Elevation of the Cross | 1610
+Dante and Virgil in Hell | 1850
+The Son of Man | 1964
+White House at Night | 1890
+Officer and Laughing Girl | 1658
+Flaming June | 1895
+Madonna with the Long Neck | 1537
+The Lacemaker | 1669
+Temptation of Saint Anthony | 1501
+Venus, Cupid, Folly and Time | 1545
+The Large Bathers | 1906
+The Seven Deadly Sins and the Four Last Things | 1507
+The Martyrdom of Saint Matthew | 1600
+Transfiguration | 1518
+Madonna del Granduca | 1506
+Boy with a Basket of Fruit | 1594
+Portrait of Père Tanguy | 1887
+Woman with a Parrot | 1866
+The Dream of a Knight | 1504
+The Battle of Alexander at Issus | 1529
+Woman with a Water Jug | 1660
+The Woman in the Waves | 1868
+Tahitian Women on the Beach | 1890
+The Feast in the House of Levi | 1573
+Madonna della Seggiola | 1513
+Women in the Garden | 1866
+Flagellation of Christ | 1459
+Rest on the Flight into Egypt | 1597
+Equestrian Portrait of Charles V | 1548
+The Two Fridas | 1939
+Portrait of Innocent X | 1649
+The Intervention of the Sabine Women | 1799
+Girls at the Piano | 1892
+Nymphs and Satyr | 1873
+The Nightmare | 1781
+Judith I | 1901
+The Torment of Saint Anthony | 1487
+The Inspiration of Saint Matthew | 1602
+La Belle Jardinière | 1507
+Aristotle with a Bust of Homer | 1653
+Stańczyk | 1862
+Old Woman Cooking Eggs | 1618
+Les Grandes Baigneuses | 1885
+The Lunch | 1617
+Beauty Revealed | 1828
+Hylas and the Nymphs | 1896
+The Embarkation for Cythera | 1717
+Gabrielle d'Estrées et une de ses sœurs | 1594
+Boy Bitten by a Lizard | 1594
+Nude Descending a Staircase, No. 2 | 1912
+Two Sisters | 1881
+Garçon à la pipe | 1905
+The Girl with the Wine Glass | 1658
+Syndics of the Drapers' Guild | 1662
+The Entombment of Christ | 1600
+The Stone Breakers | 1849
+The Umbrellas | 1881
+The Valpinçon Bather | 1808
+Paris Street; Rainy Day | 1877
+Carnation, Lily, Lily, Rose | 1885
+The Madonna in the Church | 1500
+No. 5, 1948 | 1948
+Chalk Cliffs on Rügen | 1818
+Agostina Segatori Sitting in the Café du Tambourin | 1887
+Oddi Altarpiece | 1502
+Christ in the Wilderness | 1872
+Christina's World | 1948
+Last Supper | 1563
+Madonna with Canon Joris van der Paele | 1436
+Portrait of Leo X | 1518
+The Feast of the Gods | 1514, 1529
+The Tortoise Trainer | 1906
+Mary Untier of Knots | 1700
+Apollo in the Forge of Vulcan | 1630
+The Roses of Heliogabalus | 1888
+The Rape of the Daughters of Leucippus | 1618
+A Girl Asleep | 1657
+The Fight Between Carnival and Lent | 1559
+The Monk by the Sea | 1809
+Children's Games | 1560
+The Return of the Herd | 1565
+Jupiter and Io | 1530
+The Fifer | 1866
+La loge | 1874
+The Triumph of Bacchus | 1628
+The Bellelli Family | 1863
+Battle of Grunwald | 1878
+The Disrobing of Christ | 1578
+Bacchus and Ariadne | 1520
+The Railway | 1873
+Bathers at Asnières | 1884
+Moonlit Night on the Dnieper | 1880
+Almond Blossom | 1890
+Mr and Mrs Andrews | 1750
+Indian Widow | 1785
+The Meeting, or Bonjour, Monsieur Courbet! | 1854
+Conversion on the Way to Damascus | 1600
+Portrait of a Lady with a Unicorn | 1505
+The Lady of Shalott | 1888
+The Magpie | 1868
+The Deposition | 1507
+Allegory of Prudence | 1550
+Diana and Actaeon | 1557
+The Angelus | 1858
+Echo and Narcissus | 1903
+Dawn | 1881
+They Did Not Expect Him | 1888
+Portinari Triptych | 1475
+The Fallen Angel | 1847
+The Blind Girl | 1856
+Saint Jerome Writing | 1607
+Solly Madonna | 1500, 1501
+Lady Writing a Letter with her Maid | 1670
+The Gloomy Day | 1565
+Madonna of the Rosary | 1607
+Circe Offering the Cup to Ulysses | 1891
+Dull Gret | 1563
+Conestabile Madonna | 1504
+The Seven Works of Mercy | 1600, 1607
+Madonna di Loreto | 1605
+The Massacre of the Innocents | 1566
+The Last Judgment (Beaune Altarpiece) | 1443
+The Women of Algiers | 1834
+The Hay Harvest | 1565
+The Love Letter | 1668
+Narcissus | 1600
+The Glass of Wine | 1659
+The Slave Market | 1866
+Opening of the Fifth Seal | 1610
+Pollice Verso | 1872
+Madonna of the Pinks | 1506
+Napoleon I on his Imperial Throne | 1806
+Young Ladies Beside the Seine | 1857
+Portrait of Eleanor of Toledo and her son Giovanni de' Medici | 1544
+The Circus | 1891
+The Wayfarer | 1500
+The Incredulity of Saint Thomas | 1601
+Jacob’s Dream | 1639
+Portrait of a Young Fiancée | 1495
+Nu couché | 1917
+Women Gladiators | 1636
+Madonna of the Magnificat | 1483
+The Goldfinch | 1654
+Rudolf II as Vertumnus | 1591
+The Dog | 1820
+Nana | 1877
+Portrait of Baldassare Castiglione | 1515
+The Land of Cockaigne | 1567
+Pesaro Madonna | 1522
+The Fall of the Rebel Angels | 1562
+Mérode Altarpiece | 1500
+Girl with a Red Hat | 1669
+A Militiaman Holding a Berkemeyer, Known as the ‘Merry Drinker’ | 1629
+Woman in the Garden | 1867
+The Procession to Calvary | 1564
+Diana and her Nymphs | 1650
+Woman with a Pearl Necklace | 1664
+Christ in the House of His Parents | 1849
+Annunciation with Saints Maxima and Ansanus | 1333
+A Young Woman Standing at a Virginal | 1670
+The Waterseller of Seville | 1620
+Feast of the Rosary | 1506
+Allegory of the Catholic Faith | 1670
+Berthe Morisot with a Bouquet of Violets | 1872
+Van Gogh's Chair | 1889
+Greece on the Ruins of Missolonghi | 1826
+The Stages of Life | 1834
+Calumny of Apelles | 1497
+Romeo and Juliet: the Tomb Scene | 1790
+The Emperor Napoleon in His Study at the Tuileries | 1812
+Diana leaving her Bath | 1742
+Poppy Flowers | 1887
+Girl with peaches | 1887
+In the Summer | 1868
+Vision After the Sermon | 1888
+Les raboteurs de parquet | 1875
+Death and the Miser | 1500
+The Ancient of Days | 1794
+Self-Portrait | 1498
+Pallas and the Centaur | 1482
+Phryne before the Areopagus | 1861
+The Wheat Sifters | 1854
+Madonna of Foligno | 1511
+The Nobleman with his Hand on his Chest | 1580
+The Rape of Europa | 1560
+Lucca Madonna | 1437
+The Shepherdess | 1889
+Judith and Her Maidservant | 1610
+Rubens and Isabella Brant in the honeysuckle bower | 1609
+Mond Crucifixion | 1502
+Saint Luke Drawing the Virgin | 1437
+Moses Breaking the Tablets of the Law | 1659
+The First Mourning | 1888
+An Old Man and his Grandson | 1490
+Woman with a Mirror | 1515
+Bathsheba at Her Bath | 1654
+The Old Musician | 1862
+Dora Maar au Chat | 1941
+The Great Masturbator | 1929
+Study of a Young Woman | 1665
+The Last of England | 1853
+Tiger in a Tropical Storm | 1891
+Symphony in White, No. 1: The White Girl | 1862
+Portrait of Elisabetta Gonzaga | 1504
+Saint Jerome | 1606
+Lise with a Parasol | 1867
+Prisoners Exercising | 1890
+The Execution of Lady Jane Grey | 1833
+Manaò tupapaú | 1892
+The Plum | 1878
+Broadway Boogie Woogie | 1942
+Dance in the Country | 1883
+Madame Moitessier | 1856
+The Child's Bath | 1893
+Weeping Woman | 1937
+Portrait of Wally | 1912
+Alice | 1918
+The Apotheosis of War | 1871
+The Farmers' Lunch | 1618
+At the Moulin Rouge | 1892
+The Three Ages of Woman | 1905
+The Demon Seated | 1890
+The Beguiling of Merlin | 1872
+Vampire | 1893
+The Light of the World | 1853
+Brera Madonna | 1472
+Dance in the City | 1883
+A Young Woman seated at a Virginal | 1670
+Portrait of a Man (Self Portrait?) | 1433
+Portrait of the Artist Holding a Thistle | 1493
+Ognissanti Madonna | 1300
+The Misanthrope | 1568
+Idealized Portrait of a Lady (Portrait of Simonetta Vespucci as Nymph) | 1482
+A Young Woman Seated at the Virginals | 1670
+The Wedding Dance | 1566
+Portrait of Bindo Altoviti | 1515
+Samson and Delilah | 1609
+Small Cowper Madonna | 1505
+Truth Coming Out of Her Well | 1896
+Self-portrait without beard | 1889
+After the Deluge | 1888
+Lady with a Fan | 1917
+Suprematist Composition: White on White | 1918
+Two Men Contemplating the Moon | 1819
+Dresden Triptych | 1437
+Heart of the Andes | 1859
+The People's Census at Bethlehem | 1566
+Salisbury Cathedral from the Bishop's Grounds | 1823
+The Daughters of Edward Darley Boit | 1882
+Nocturne in Black and Gold – The Falling Rocket | 1875
+Resurrection of Christ | 1500
+Freedom of Speech | 1943
+Pope Paul III and His Grandsons | 1546
+La Mousmé | 1888
+Laughing Cavalier | 1624
+Proserpine | 1874
+Portrait of Giovanna Tornabuoni | 1489
+Madonna and Child with the Book | 1503
+The Stoning of Saint Stephen | 1624
+Beata Beatrix | 1872
+Ansidei Madonna | 1505
+Léal Souvenir | 1432
+The Absinthe Drinker | 1859
+Swimming | 1885
+Mars Being Disarmed by Venus | 1824
+Bridal Procession on the Hardangerfjord | 1848
+Christ and the Woman Taken in Adultery | 1565
+Rembrandt and Saskia in the parable of the Prodigal Son | 1635
+Orphan Girl at the Cemetery | 1824
+Declaration of Independence | 1817
+Le Suicidé | 1877, 1879
+The Models | 1886
+Girl Interrupted at her Music | 1660
+Diptych of Federico da Montefeltro and Battista Sforza | 1470
+The Abduction of Europa | 1632
+Victory Boogie Woogie | 1942
+Mistress and Maid | 1666
+Woman with a Hat | 1905
+The Beggars | 1568
+La Bella | 1537
+Constitution of May 3, 1791 | 1891
+Laocoön | 1610
+Cutting the Stone | 1503
+David and Goliath | 1600
+Miracle of the Slave | 1547
+The Epiphany | 1494
+La donna gravida | 1505
+Religious Procession in Kursk Province | 1880
+Venus and Mars Surprised by Vulcan | 1555
+Dance at Bougival | 1883
+The Adoration of the Kings | 1563, 1564
+Portrait of Juan de Pareja | 1650
+Automat | 1927
+The Green Christ | 1889
+Emile Zola | 1868
+Judith | 1504
+The Maiden | 1913
+Walk on the Beach | 1909
+Red Square | 1915
+Jewess with Oranges | 1880
+Night-Shining White | 800
+Mountain Landscape with Rainbow | 1809
+Marilyn Diptyque | 1962
+The Slave Ship | 1840
+Three Musicians | 1618
+The Annunciation, with Saint Emidius | 1486
+Dwelling in the Fuchun Mountains | 1348
+Freedom of Worship | 1943
+The Horse Fair | 1853
+Saint Praxedis | 1655
+The Peasant Dance | 1568
+Nude, Green Leaves and Bust | 1932
+The Dessert: Harmony in Red (The Red Room) | 1908
+The Mystical Nativity | 1500
+The Face of War | 1940
+Christ Falling on the Way to Calvary | 1515
+The Wine of Saint Martin's Day | 1566
+Freedom from Fear | 1943
+Head of a Woman | 1500
+Woman with a Lute | 1662
+Winter Landscape with a Bird Trap | 1565
+Columba Triptych | 1453
+Bonaparte Before the Sphinx | 1867
+Bonaparte Visiting the Plague Victims of Jaffa | 1804
+Jupiter, Neptune and Pluto | 1597
+The Stolen Kiss | 1787
+Killing a Deer | 1867
+The Old Guitarist | 1903
+Portrait of Monsieur Bertin | 1832
+Dido building Carthage | 1815
+The Magdalen Reading | 1435
+The Wounded Man | 1849
+September Morn | 1912
+Virgin Annunciate | 1475
+Winter Landscape with Skaters | 1608
+Gipsy Girl | 1626
+The Pink Dress | 1864
+Self-Portrait with Death Playing the Fiddle | 1872
+Aha Oe Feii? | 1892
+Tarquin and Lucretia | 1571
+La Promenade | 1870
+Portrait of Irène Cahen d'Anvers | 1880
+Memory of the Garden at Etten | 1888
+Tree Roots | 1890
+The Body of the Dead Christ in the Tomb | 1520
+Watson and the Shark | 1778
+Le Rêve | 1932
+Romulus and Remus | 1615
+Self-Portrait as the Allegory of Painting | 1638
+The Bacchanal of the Andrians | 1523
+The Colossus | 1818
+Madonna of the Rose | 1517
+Portrait of a Young Man | 1513
+The Spanish Singer | 1860
+Vincent van Gogh Painting Sunflowers | 1888
+The Skating Minister | 1795
+The Guitar Player | 1672
+The Appearance of Christ Before the People | 1847
+The Problem We All Live With | 1965
+Astronomer Copernicus, or Conversations with God | 1873
+Judith at the Banquet of Holofernes | 1634
+Portrait of a Cardinal | 1510
+Le bonheur de vivre | 1906
+Gassed | 1919
+Saint Francis of Assisi in Ecstasy | 1594
+Portrait of Madame Récamier | 1800
+Portrait of the Artist's Mother | 1888
+In a Roman Osteria | 1866
+Death and Life | 1910
+Venus with a Mirror | 1555
+Hope | 1886
+Portrait of Jacob de Gheyn III | 1632
+The Architect's Dream | 1840
+The Broken Column | 1944
+Love is in the Bin | 2018
+Portrait of Andrea Doria as Neptune | 1545
+The Dream | 1910
+Crucifixion and Last Judgement diptych | 1437
+Miraflores Altarpiece | 1443
+Heller Altarpiece | 1500, 1610
+Darmstadt Madonna | 1526
+Head of Medusa | 1618
+Balaam and the Ass | 1626
+The Peasant and the Nest Robber | 1568
+The Burning Giraffe | 1937
+Cross in the Mountains | 1807
+A Lady Writing a Letter | 1665
+Madonna della Vittoria | 1495
+Madonna with the Fish | 1513
+Portrait of Simonetta Vespucci | 1480
+The Ugly Duchess | 1513
+Canigiani Holy Family | 1505
+Our Lady of the Gate of Dawn | 1630
+Portrait of Maffeo Barberini, later Pope Urban VIII | 1598
+Martha and Mary Magdalene | 1598
+Regatta at Sainte-Adresse | 1867
+Isabella | 1849
+The Green Stripe | 1905
+Ia Orana Maria | 1891
+Le Désespéré | 1840
+Mardi Gras | 1888
+Manuel Osorio Manrique de Zúñiga | 1780
+La Nymphe surprise | 1861
+The Elder Sister | 1869
+Parable of the Sower | 1557
+Portrait of Doña Isabel de Porcel | 1805
+La Schiavona | 1510
+Woman Reading | 1895
+Portrait of a young man with a skull | 1620
+Helena Fourment in a Fur Robe | 1630
+Erasistratus Discovering the Cause of Antiochus' Disease | 1774
+The Red Tree | 2000
+Allegory of Inclination | 1610
+Magdalena Ventura with Her Husband and Son | 1631
+Autumn Leaves | 1856
+Castelfranco Madonna | 1503
+Portrait of Doge Leonardo Loredan | 1500
+Wilton Diptych | 1397
+Woman III | 1953
+Self-Portrait at the Age of 34 | 1640
+Infanta Margarita Teresa in a Blue Dress | 1659
+The Flagellation of Christ | 1607
+Basket of Fruit | 1600
+The Boy in the Red Vest | 1889
+Self-portrait with a friend | 1510
+L'Amour et Psyché, enfants | 1890
+The Hands Resist Him | 1972
+Madonna of Loreto | 1509
+Sleeping Cupid | 1608
+The Milkmaid of Bordeaux | 1827
+The Conjurer | 1502
+Pastoral Concert | 1510
+Morning of the Execution of the Streltsy | 1881
+Portrait of a Lady in Blue | 1780
+Femme nue couchée | 1862
+Harvest at La Crau, with Montmajour in the Background | 1888
+Bulb Fields | 1883
+Circe Invidiosa | 1892
+The Tribute Money | 1516
+The Crying Boy | 1950
+Garvagh Madonna | 1600
+The Lictors Bring to Brutus the Bodies of His Sons | 1789
+Tempi Madonna | 1508
+The Suicide of Saul | 1562
+La Japonaise | 1876
+Cleopatra and Caesar | 1866
+Saint Eulalia | 1885
+Saint Martin and the Beggar | 1597
+The Awakening Conscience | 1853
+Pink and Blue | 1881
+Landscape with Snow | 1888
+Ploughing in the Nivernais | 1849
+Green Wheat Field with Cypress | 1889
+Young Greeks Attending a Cock Fight | 1846
+Candaules, King of Lydia, Shews his Wife by Stealth to Gyges, One of his Ministers, as She Goes to Bed | 1830
+The Sirens and Ulysses | 1837
+In the Arbour | 1882
+One Hundred Horses | 1728
+Malle Babbe | 1640
+In the Conservatory | 1878
+Massacre in Korea | 1951
+Slave Market in Rome | 1884
+Angelus Novus | 1920
+The City Rises | 1910
+Laura | 1506
+Prussian Homage | 1900
+The Adoration of the Golden Calf | 1634
+The Return of Spring | 1886
+The Chocolate Girl | 1744
+Golconda | 1953
+Martyrdom of the Ten Thousand | 1508
+Self-portrait in a Convex Mirror | 1523
+The Fall of the Damned | 1621
+Portrait of a Young Woman | 1507
+Rejtan | 1866
+Ganymede Abducted by the Eagle | 1530
+Rucellai Madonna | 1285
+Leonidas at Thermopylae | 1814
+Scene at the Signing of the Constitution of the United States | 1940
+Cestello Annunciation | 1489
+Madonna and Child with Saint Anne | 1605
+View of the Village | 1868
+The Farm | 1920
+The Garden of Love | 1630
+The Fourth Estate | 1901
+The Blinding of Samson | 1636
+The Windmill at Wijk bij Duurstede | 1670
+Andromeda Chained to the Rocks | 1630
+Infanta Margarita Teresa in a Pink Dress | 1665
+Hip, Hip, Hurrah! | 1888
+The Apotheosis of Homer | 1827
+Two Tahitian Women | 1899
+Entry of the Crusaders in Constantinople | 1840
+The Gross Clinic | 1875
+Bonaparte Crossing the Alps | 1848
+Madonna of the Harpies | 1517
+Luncheon in the Studio | 1868
+The Worship of Venus | 1518
+The Open Window | 1905
+View of Arles, Flowering Orchards | 1889
+Dance of Life | 2000
+Andromache Mourning Hector | 1782
+Magdalene with the Smoking Flame | 1642
+The Death of Seneca | 1773
+Venus Rising | 1890
+Régates à Argenteuil | 1872
+Nativity with Saint Francis and Saint Lawrence | 1600
+Suprematist Composition | 1916
+Le pigeon aux petits pois | 1911
+Tobias and the Angel | 1470
+Saint Mark Preaching in Alexandria | 1500
+Virgin and Child with a Rosary | 1650
+Violante | 1515
+Heroes | 1890
+View of the Sea at Scheveningen | 1882
+The artist's garden at Giverny | 1900
+Portrait of the actress Jeanne Samary | 1877
+Atropos | 1819, 1820
+Portrait of a Man with a Blue Chaperon | 1435
+The Ballet Class | 1871
+Amor and Psyche | 1639
+Lilac Bush | 1889
+Le Chahut | 1889
+Diana and Callisto | 1557
+The Pearl and the Wave | 1862
+Mariana | 1851
+Jacob Blessing the Sons of Joseph | 1656
+Manchester Madonna | 1494
+The Battle of Trafalgar | 1823
+Still Life with Old Shoe | 1937
+Landscape with the Flight into Egypt | 1563
+A Slaughtered Ox | 1655
+The Conspiracy of Claudius Civilis | 1661
+Madonna of the Pomegranate | 1487
+San Zaccaria Altarpiece | 1505
+The Raising of Lazarus | 1609
+Saint Michael | 1504
+Portrait of Lucrezia Panciatichi | 1545
+The Rooks Have Returned | 1871
+Sadko | 1876
+Portrait of Isabella d'Este | 1535
+Nude Sitting on a Divan | 1917
+Adele Bloch-Bauer II | 1912
+Agnus Dei | 1635
+Les Alyscamps | 1888
+Bocca Baciata | 1859
+Portrait of Clarissa Strozzi | 1542
+Portrait of a Princess | 1437
+Vienna Diptych | 1470
+Boy Peeling Fruit | 1592
+Portrait of Sir Thomas More | 1527
+Charles I in Three Positions | 1635
+Naval Battle in the Gulf of Naples | 1554, 1556, 1558
+Hercules Fighting the Nemean Lion | 1634
+Portrait of a Carthusian | 1446
+Interior | 1868
+The Lady with a Fan, The Artist's Wife | 1768
+Abraham's Sacrifice | 1635
+The Favourites of the Emperor Honorius | 1883
+Godiva | 1897
+The Tribuna of the Uffizi | 1774
+The Hanging of the Sigismund bell at the Cathedral Tower in 1521 in Kraków | 1874
+La Parisienne | 1874
+The Sin | 1893
+Crab on its Back | 1887
+Self-Portrait with Bandaged Ear | 1889
+Portrait of Charles V with a Dog | 1533
+The fountain of youth | 1546
+The Dawn of Love | 1828
+Self-Portrait with a Black Dog | 1842
+Portrait of an Artist (Pool with Two Figures) | 1972
+The Captive King | 1772
+The Woman Taken in Adultery | 1644
+Madonna and Child with an Angel | 1465
+The Black Brunswicker | 1860
+Advent and Triumph of Christ | 1480
+The 1821 Derby at Epsom | 1821
+The Seven Sacraments | 1440, 1453
+Young Girls in Black | 1880
+Portrait of Antoine-Laurent Lavoisier and his wife | 1788
+Saint Jerome penitent | 1600
+Conversion of Paul | 1567
+Madame Georges Charpentier and her Children | 1878
+Adoration of the Trinity | 1511
+Freedom from Want | 1943
+Mademoiselle Caroline Rivière | 1806
+The Clubfoot | 1642
+Braque Triptych | 1452
+Soft Construction with Boiled Beans | 1936
+Dream Caused by the Flight of a Bee Around a Pomegranate a Second Before Awakening | 1944
+St Mark's Body Brought to Venice | 1564
+Jupiter and Thetis | 1811
+Fray Hortensio Félix Paravicino | 1609
+The Shadow of Death | 1873
+The Death of General Wolfe | 1770
+Portrait of a Man with a Medal of Cosimo the Elder | 1474
+The Bohemian | 1890
+Madonna with Beardless Saint Joseph | 1506
+Portrait of a Young Man with an Apple | 1504
+Christ Crowned with Thorns | 1495
+The Burial of Saint Lucy | 1608
+The Cheat with the Ace of Diamonds | 1635
+The Chess Players | 1876
+Solitary Tree | 1822
+The Vale of Rest | 1858
+Jeremiah Lamenting the Destruction of Jerusalem | 1630
+Joseph the Carpenter | 1642
+The Order of Release | 1852
+Cypresses | 1889
+The Lament for Icarus | 1898
+Self Portrait with Two Circles | 1665
+The Moneylender and his Wife | 1514
+The Ecstasy of Saint Cecilia | 1514
+The Story of Lucretia | 1500
+Agony in the Garden | 1459
+Alone in the World | 1867
+Prince Balthasar Charles With a Dwarf | 1631
+The Reading | 1865
+The Lock | 1777
+The Stonemason's Yard | 1725
+Cleopatra Testing Poisons on Condemned Prisoners | 1887
+Composition VII | 1913
+The Bean Eater | 1580
+Two Women at a Window | 1657, 1665, 1670
+La encantadora de serpientes | 1907
+Portrait of Cardinal Niccolò Albergati | 1438
+The Scapegoat | 1854
+Puberty | 1895
+April Love | 1855
+Madonna and Child Enthroned with Angels and Prophets. ˋSanta Trinità Maestà´ | 1290
+Nevermore | 1897
+View from Theo’s apartment | 1887
+Young Woman Powdering Herself | 1889
+The Flaying of Marsyas | 1573
+The Rape of Ganymede | 1637
+The Duel After the Masquerade | 1857
+Empress Eugenie Surrounded by her Ladies in Waiting | 1855
+Miss La La at the Cirque Fernando | 1879
+Portrait of Hieronymus Holzschuher | 1526
+Marie Antoinette and Her Children | 1787
+Tahitian Woman with a Flower | 1891
+The Garden of Death | 1896
+The Altar of St. John | 1455
+Fight with Cudgels | 1820
+Madonna and Child enthroned with Saints and Angels | 1487
+Baronci Altarpiece | 1500
+La Vie | 1903
+Man with a Glove | 1520
+Vue de toits | 1878
+Finding of the body of St Mark | 1562
+The Gypsy Madonna | 1510
+The Polish Rider | 1655
+The anatomy lesson of Dr. Joan Deijman | 1656
+Paris and Helen | 1788
+Portrait of Doctor Felix Rey | 1889
+Arena in Arles | 1888
+The Cornfield | 1826
+Le Pont de l'Europe | 1876
+The Hermit Saint | 1493
+Ecce Ancilla Domini | 1850
+Music | 1910
+San Zeno Altarpiece | 1457
+Beach in Pourville | 1882
+An Allegory of Intemperance | 1500
+Fatata te Miti | 1892
+Skarga's Sermon | 1864
+Pink Roses | 1890
+The Garden of Eden with the Fall of Man | 1615
+Thatched Cottages and Houses | 1890
+Study of a Nude | 1880
+A Lane near Arles | 1888
+Lady Lilith | 1866
+A nude woman doing her hair before a mirror | 1841
+Scenes from the Passion of Christ | 1470
+Christ Among the Doctors | 1506
+The Immaculate Conception of Los Venerables | 1660
+The Death of Procris | 1495
+The Dance | 1856
+Ahasuerus and Haman at the Feast of Esther | 1660
+The Basket of Apples | 1893
+Farmhouse in Provence | 1888
+Girl at Sewing Machine | 1921
+Girl in White | 1890
+Jerusalem | 1867
+Portrait of Maddalena Doni | 1505
+Boys playing soldiers | 1778, 1779
+Portrait of Jorge Manuel Theotocópuli | 1600
+The Age of Innocence | 1788
+Jealousy | 1895
+The Threatened Swan | 1650
+The Librarian | 1556
+Black Woman | 1884
+House by the Railroad | 1925
+Bazille's Studio | 1870
+The Ambassadors of Agamemnon in the tent of Achilles | 1801
+God Speed | 1900
+Anxiety | 1894
+Man Proposes, God Disposes | 1864
+Joséphine-Éléonore-Marie-Pauline de Galard de Brassac de Béarn (1825–1860), Princesse de Broglie | 1853
+Lady Agnew of Lochnaw | 1892
+The Death of Caesar | 1859
+Brown Odalisque | 1740
+Our English Coasts | 1852
+Two Crabs | 1889
+Gabrielle Cot | 1890
+Portrait of a violinist | 1773
+Portrait of the Artist's Sisters Playing Chess | 1555
+My Wife's Lovers | 1891
+Pool in a Harem | 1876
+Lilith | 1889
+Portrait of Elisabeth Lederer | 1914
+Terranuova Madonna | 1505
+St. Michael Vanquishing Satan | 1518
+Peasant Woman Against a Background of Wheat | 1890
+Two Chained Monkeys | 1562
+The Sermon of Saint John the Baptist | 1566
+Wheat Field with a Lark | 1887
+The Choice of Hercules | 1596
+Réunion de famille | 1867
+Salisbury Cathedral from the Meadows | 1831
+The Resurrection | 1598
+Landscape with a Carriage and a Train | 1890
+The Vision of Saint Eustace | 1400
+A Bigger Splash | 1967
+Portrait of Jacopo Strada | 1567
+Christ of Saint John of the Cross | 1951
+Mademoiselle V. . . in the Costume of an Espada | 1862
+In the Water | 1914
+Blue Nude | 1907
+The Burial of the Sardine | 1900
+Portrait of the Marchioness of Santa Cruz | 1805
+Belisarius Begging for Alms | 1781
+Diptych of Maarten van Nieuwenhove | 1487
+The Death of Hyacinthos | 1801
+Self-portrait with Dr Arrieta | 1820
+Monforte Altarpiece | 1470
+Cupid Complaining to Venus | 1526
+The Martyrdom of Saint Ursula | 1610
+Ezekiel's Vision | 1518
+Masked Ball at the Opera | 1873
+The Tower of Blue Horses | 1913, 1914
+The Lady with a Fan | 1637
+Willem van Heythuysen posing with a sword | 1625
+Madonna with the Blue Diadem | 1515
+The Feast of Saint Nicholas | 1665
+Titus as a Monk | 1660
+Saint Peter and Saint Paul | 1595
+Dusk | 1882
+Corpse of Christ | 1582
+Portrait of Pablo de Valladolid | 1632, 1635
+Marriage of the Virgin | 1501
+The Oxbow | 1836
+Marriage of Sisley | 1868
+Portrait of Susanna Lunden | 1622
+Luxe, Calme et Volupté | 1904
+The Bull | 1647
+Whistlejacket | 1762
+Doña Joanna the Mad | 1877
+Dormition of the Virgin | 1565
+San Marco Altarpiece | 1500
+Portrait of Gerolamo (?) Barbarigo | 1510
+Bonaparte at the Pont d'Arcole | 1796
+Esther before Ahasuerus | 1629
+Jael and Sisera | 1620
+A Pilgrimage to San Isidro | 1819, 1820
+Myself: Portrait – Landscape | 1890
+The Young Shepherdess | 1885
+Spoliarium | 1884
+Pierrot | 1718
+The Anger of Achilles | 1819
+Madonna Bardi | 1500
+The Death of Leonardo da Vinci | 1818
+The Nativity | 1480
+Portrait of Margareta van Eyck | 1439
+Red Cavalry Riding | 1932
+Artist in his studio | 1628
+Coronation of the Virgin with Saints (Valle Romita Polyptych) | 1408
+The Toilette of Esther | 1841
+Naked Young Woman in Front of the Mirror | 1515
+Miracle of the Holy Cross at the Rialto Bridge | 1494
+Jeune Fille au piano (Girl at the Piano - The Overture to Tannhauser) | 1869
+Girl in a Wood | 1882
+Early Sunday Morning | 1930
+Charles I (1600-1649) with M. de St Antoine | 1636
+Charles I at the Hunt | 1635
+Lady in Blue | 1904
+The Hippopotamus and Crocodile Hunt | 1616
+Bubbles | 1886
+Contarini Madonna | 1475
+Boy Carrying a Sword | 1861
+Arearea | 1892
+The Battle of the Amazons | 1618
+Little Girl in a Blue Armchair | 1878
+Joseph's Tunic | 1630
+General Johnson Saving a Wounded French Officer from the Tomahawk of a North American Indian | 1764
+Portrait of a Couple probably Isaac Massa and Beatrix van der Laen | 1622
+Rideau, Cruchon et Compotier | 1893
+A Goldsmith in His Shop | 1449
+A Philosopher by Lamplight | 1769
+The Just Judges | 1432
+Saint Francis in the Desert | 1480
+San Giorgio Maggiore at Dusk | 1908
+Hope I | 1903
+The abduction of Psyche | 1895
+Isleworth Mona Lisa | 1502
+Rye Fields | 1878
+Conversion of the Magdalene | 1620
+Farms near Auvers | 1890
+The Creation of the Sun, Moon and Planets | 1511
+St. Jerome in the Wilderness | 1496
+Female Nude | 1916
+Judgement of Cambyses | 1498
+The Swan Princess | 1900
+Black Circle | 1924
+Sunset | 1837
+A Girl with a Watering Can | 1876
+White Crucifixion | 1938
+Descent from Mount Sinai | 1481
+Frenzy of Exultations | 1893
+Boreas | 1903
+Cart with Black Ox | 1884
+Nude woman, Anna | 1876
+The Temptation of St Anthony | 1510
+Portrait of Agnolo Doni | 1500
+The Parasol | 1777
+Countess of Chinchon | 1800
+The Gallant Conversation, known as Paternal Admonition | 1654
+Durán Madonna | 1435
+Ulysses and the Sirens | 1891
+Madonnina | 1897
+The Concert of the Angels | 1600
+Self-Portrait with Thorn Necklace and Hummingbird | 1940
+The Immaculate Conception | 1767
+The Coronation of the Virgin | 1597, 1600
+The Nut Gatherers | 1882
+Saturn | 1637
+Sleep and his Half-brother Death | 1874
+Still Life with Straw Hat | 1881
+Portrait of Winston Churchill | 1954
+Jason and Medea | 1907
+King Cophetua and the Beggar Maid | 1884
+The Hireling Shepherd | 1851
+After Dinner at Ornans | 1848, 1849
+Ceremonial Sitting of the State Council on 7 May 1901 Marking the Centenary of its Foundation | 1903
+Woman with a Pearl Necklace in a Loge | 1879
+Three Studies of Lucian Freud | 1969
+Boating | 1874
+Pine Trees | 1580, 1600
+Girl in a Picture Frame | 1641
+Comtesse d'Haussonville | 1845
+The siesta (after Millet) | 1890
+Witches' Flight | 1797, 1798
+Snow Storm: Steam-Boat off a Harbour's Mouth | 1842
+The Bacchante | 1844
+Madame de Pompadour | 1759
+Odalisque à l'esclave | 1839
+Inger on the Beach | 1889
+Self-Portrait With a Bandaged Ear | 1889
+Hope II | 1907
+The Destruction of Sodom And Gomorrah | 1852
+The Triumph of Cleopatra | 1821
+The Wounded Deer | 1946
+Gas | 1940
+Boys drawing | 1864
+The Execution of Marshal Ney | 1868
+Madonna and Child Enthroned with Saints | 1504
+Young Man Holding a Roundel | 1480
+Holy Family with Saint Elizabeth and the infant St. John | 1517
+Pont Boieldieu in Rouen, Rainy Weather | 1896
+A Huguenot | 1852
+Stuppach Madonna | 1514
+Madonna Diotallevi | 1502
+Colonna Madonna | 1500
+Dante's Dream | 1900
+Self-Portrait with Palette | 1879
+The Tree of Crows | 1822
+The Sacrament of the Last Supper | 1955
+Lola de Valence | 1862
+The Temptation of St. Anthony | 1946
+Leda Atomica | 1949
+Diana Bathing with her Nymphs with Actaeon and Callisto | 1634
+The Battle of the Kearsarge and the Alabama | 1865
+Swans Reflecting Elephants | 1937
+Frederick the Great Playing the Flute at Sanssouci | 1852
+Asmodea | 1819, 1820
+Allegory of Virtue and Vice | 1565
+Philip II in Armour | 1551
+Portrait of Cardinal Alessandro Farnese | 1509
+Madonna della Loggia | 1467
+Truth, Time and History | 1797
+Equestrian Portrait of Prince Balthasar Charles | 1634
+The Jurist | 1566
+The Man with the Golden Helmet | 1650
+The Watzmann | 1824
+Adoration of the Magi in a Winter Landscape | 1563
+Nocturne: Blue and Silver – Chelsea | 1871
+The Martyrdom of Saint Philip | 1639
+The Harlequin's Carnival | 1924
+Antiochus and Stratonice | 1840
+The Virgin and Child | 1441
+Antea | 1535
+The Bride Stripped Bare By Her Bachelors, Even | 1915
+Autumn Rhythm (Number 30) | 1950
+The Four Philosophers | 1611
+The Death of Actaeon | 1567
+Philip IV in Brown and Silver | 1635
+The Annunciation | 1487, 1490
+Crucifixion of Christ | 1627
+Christ as the Suffering Redeemer | 1488
+Werl Triptych | 1438
+Christ's Entry Into Brussels in 1889 | 1888
+The Dead Toreador | 1864
+Portrait of the Infanta Maria Theresa of Spain | 1652
+The Mill | 1645, 1648
+The Tennis Court Oath | 1791
+Boy blowing bubbles | 1867
+The Poppy Field near Argenteuil | 1873
+The Vision of Saint Jerome | 1526
+Medici Madonna | 1460
+Seated Nude | 1917
+Danae | 1570
+The Peacemakers | 1868
+Portrait of Frédéric Bazille Painting | 1867
+The Virgin of the Navigators | 1533
+Allegory of the Battle of Lepanto | 1571
+Girl with a Flute | 1669
+Napoleon on the Battlefield of Eylau | 1807
+Philosopher in Meditation | 1632
+Portrait of a Young woman with a Winged Bonnet | 1440
+Portrait of Louis XIV | 1701
+The Family of Philip V | 1743
+The Needlewoman | 1635
+The Distribution of the Eagle Standards | 1810
+Mont Sainte-Victoire seen from Bellevue | 1892
+Surrender of Lord Cornwallis | 1819
+Portrait of Mariana of Austria | 1652
+Ruggiero Rescuing Angelica | 1819
+The Graham Children | 1742
+Saint Barbara | 1437
+Saint Margaret of Antioch | 1630, 1631
+Martyrdom of Saint Sebastian | 1475
+Woman at a Window | 1822
+Portrait of Pope Paul V | 1605
+Madonna and Child with a Pomegranate | 1477
+At the Père Lathuille Restaurant | 1879
+The Unequal Marriage | 1875
+Les orangers | 1878
+Boyarina Morozova | 1887
+Evening Bells | 1892
+A Woman Bathing in a Stream (Hendrickje Stoffels?) | 1654
+The Blue Rider | 1903
+Jacques and Berthe Lipchitz | 1916
+Emperor Maximilian I | 1519
+The Inquisition Tribunal | 1812
+The Hanged Man's House | 1874
+The Family of the Infante Don Luis | 1783, 1784
+Portrait of Giulio Clovio | 1571
+Portrait of Maria Portinari | 1470
+Portrait of Pope Paul III | 1543
+The Vladimirka | 1892
+Isabella and the Pot of Basil | 1867
+The Stone Bridge | 1638
+Portrait of Cosimo I de' Medici | 1544
+Self-Portrait at the Age of 63 | 1669
+At the Moulin Rouge, The Dance | 1890
+Alzano Madonna | 1486
+The Bravo | 1517
+Cleopatra | 1620
+Polyptych of the Misericordia | 1460
+Madonna and Child and Two Angels | 1468
+Madonna of the Book | 1480
+Portrait of Giuliano de' Medici | 1478
+Miravan Breaking Open the Tomb of his Ancestors | 1772
+St. John on Patmos | 1489
+Crucifixion with a Donor | 1485
+Earthstopper on the Banks of the Derwent | 1773
+Triumph of the Virtues | 1487
+The Captive | 1774
+St John Altarpiece | 1470
+Madonna d'Orleans | 1506
+The Battle of the Milvian Bridge | 1520
+Vädersolstavlan | 1535, 1636
+Saint George | 1460
+Christina of Denmark, Duchess of Milan | 1538
+The Millinery Shop by Edgar Degas | 1879
+Consequences of War | 1637
+Landscape with Charon Crossing the Styx | 1515, 1520
+La Toilette | 1870
+A Quiet Monastery | 1890
+The Ages and Death | 1541
+Veronica Veronese | 1872
+Grape and Melon Eaters | 1650
+The Judgement of Solomon | 1500
+Portrait of a Kleptomaniac | 1820
+Holy Family of Francis I | 1518
+Landscape Near Figueras | 1912
+A Dance to the Music of Time | 1635
+Saint Christopher Carrying the Christ Child | 1500
+Blue Horse I | 1911
+Dante and Beatrice | 1884
+Hay Harvest at Éragny | 1901
+Testament and Death of Moses | 1482
+The Three Ages of Man | 1513
+Vanity | 1515
+A View of Het Steen in the Early Morning | 1636
+Gray Tree | 1911
+Self-Portrait (?) | 1595
+Monna Rosa | 1867
+Mary and Child | 1512
+Niccolini-Cowper Madonna | 1511
+Portrait of Charles V | 1548
+The Birth of the Virgin | 1660, 1661
+Cupid Untying the Zone of Venus | 1788
+The Defense of Cadiz Against the English | 1634
+The Proposition | 1631
+Hercules and the Hydra | 1634
+The Madonna of Charity | 1597
+The Fall of the Titans | 1580
+The Cradle | 1872
+Lady in a Fur Wrap | 1577, 1580
+Portrait of Suzanne Bloch | 1904
+Paradise | 1588
+The Holy Family with a Bird | 1650
+At the Dressing-Table | 1909
+Woman with White Stockings (La Femme aux bas blancs) | 1864
+The Dying Dandy | 1918
+Pandora | 1896
+Portrait of Antonio de Covarrubias | 1590
+Springtime | 1872
+Symphony in White, No. 2: The Little White Girl | 1864
+The Courtyard of a House in Delft | 1658
+The Family of Darius Before Alexander | 1565
+The Magic Circle | 1886
+The Sorceress | 1911
+Man at His Bath | 1884
+Summer's Day | 1879
+Christ before the High Priest | 1617
+Hikone screen | 1700
+Young Man at His Window | 1876
+A Studio at Les Batignolles | 1870
+The Madhouse | 1814
+
+@topic creativity
+@sub Sculptures
+@fwd Who made the sculpture {0}? => {1}.
+@rev
+The Little Mermaid | Edvard Eriksen
+Venus of Willendorf | http://www.wikidata.org/.well-known/genid/841d86749d55a5ffaf095ada11071352
+Trevi Fountain | Nicola Salvi
+Wikipedia Monument | Mihran Hakobjan
+Pietà | Michelangelo
+Laocoön and His Sons | Athanadoros, Agesander of Rhodes, Polydoros
+Bust of Queen Nefertiti | Thutmose
+Ecstasy of Saint Teresa | Gian Lorenzo Bernini
+Venus of Dolní Věstonice | http://www.wikidata.org/.well-known/genid/68328ce9e71d6c605a67713f86deffe5
+Mesha Stele | Mesha
+Aztec sun stone | Mexica
+Lion man of the Hohlenstein Stadel | http://www.wikidata.org/.well-known/genid/9ebacfa58aa960bffdd8681ce27b726e, http://www.wikidata.org/.well-known/genid/f6b1ccd6be55906d719b969518fc4538
+Riace bronzes | Greeks, http://www.wikidata.org/.well-known/genid/f3c4144ef44455ac135951f875e19c69
+Merlion | Lim Nang Seng
+Moses | Michelangelo
+Jeanneke Pis | Denis-Adrien Debouvrie
+Madonna of Bruges | Michelangelo
+Fallen Astronaut | Paul Van Hoeydonck
+Angel of the North | Antony Gormley
+Crystal skull | http://www.wikidata.org/.well-known/genid/3dc9e472abf680f6f0e2fb83f3609751
+Chimera of Arezzo | http://www.wikidata.org/.well-known/genid/bcd5bd141a930dcd08c0152e94291709
+Cloud Gate | Anish Kapoor
+Fountain | Marcel Duchamp
+Venus of Brassempouy | http://www.wikidata.org/.well-known/genid/e25523f70681979dbde6eb7b25e051c0
+Venus of Hohle Fels | http://www.wikidata.org/.well-known/genid/0ede24c9138df081bc40a5b9e3f01aeb
+Unisphere | Gilmore David Clarke, Peter Muller-Munk Associates
+Kryptos | Jim Sanborn
+Triton Fountain | Gian Lorenzo Bernini
+Hermannsdenkmal | Ernst von Bandel
+Chair of Saint Peter | Gian Lorenzo Bernini
+Bronze Soldier of Tallinn | Enn Roos
+Apollo and Daphne | Gian Lorenzo Bernini
+Havis Amanda | Ville Vallgren
+Norra skenet | Ernst Nordin
+Marine Corps War Memorial | Felix de Weldon, Horace W. Peaslee
+Charging Bull | Arturo Di Modica
+Liberty Statue | Zsigmond Kisfaludi Strobl
+The Sphere | Fritz Koenig
+The Rape of Proserpina | Gian Lorenzo Bernini
+Grön eld | Vicke Lindstrand
+Lion Monument | Bertel Thorvaldsen, Lukas Ahorn
+Venus of Tan-Tan | http://www.wikidata.org/.well-known/genid/9c44ebb45d0e944c86b4e0198a5d6a8e
+Lion Capital of Asoka | http://www.wikidata.org/.well-known/genid/ed96343dc2e71619ae25b2d9399643dc
+David | Gian Lorenzo Bernini
+Shoes on the Danube Bank | Can Togay, Gyula Pauer
+Sea organ | Nikola Bašić
+Artemision Bronze | http://www.wikidata.org/.well-known/genid/ed71b079039a42bfc7dd7529c4fc398e
+Bacchus | Michelangelo
+Victims of Communism Memorial | Thomas Marsh
+Apoxyomenos | Lysippos
+Farnese Bull | Apollonius of Tralles, Tauriskos of Tralles
+Cellini Salt Cellar | Benvenuto Cellini
+Venus of Galgenberg | http://www.wikidata.org/.well-known/genid/87a0543e74ec3f55afcaf7117bbe83ab
+Altarpiece of Veit Stoss in Kraków | Veit Stoss
+The Kiss | Auguste Rodin
+Sibelius Monument | Eila Hiltunen
+Diana of Versailles | http://www.wikidata.org/.well-known/genid/37811c622f817f5a5a21687759c3f09c
+Dona i Ocell | Joan Miró, Joan Gardy Artigas
+Venus of Berekhat Ram | http://www.wikidata.org/.well-known/genid/4461f0cb3b1d05bb7954509af74b14ca
+Chollima Statue | Mansudae Art Studio
+Venus of Moravany | http://www.wikidata.org/.well-known/genid/d91f964f15a84bb4db71b8c5a4d88a53
+Maman | Louise Bourgeois
+World Clock | Erich John, Hans-Joachim Kunsch
+Venus of Laussel | http://www.wikidata.org/.well-known/genid/b47464d2df74faf44fe1d50d99cd383c
+Rondanini Pietà | Michelangelo
+St. Peter's Baldachin | Gian Lorenzo Bernini
+ArcelorMittal Orbit | Anish Kapoor, Cecil Balmond
+Heirloom Seal of the Realm | Qin Shi Huang
+Sarcophagus of the Spouses | http://www.wikidata.org/.well-known/genid/71b929cf9c535e99fec43f81a5b77268
+Pillar of Shame | Jens Galschiøt
+Monument to Salavat Yulaev | Soslanbek Tavasiev
+Gemma Augustea | Dioscurides
+Venus of Savignano | http://www.wikidata.org/.well-known/genid/f4a4b02af672f5cdaf37f33818833a04
+Monument to the Revolution of the people of Moslavina | Dušan Džamonja
+Memorial to the Sinti and Roma victims of National Socialism | Dani Karavan
+Het Zinneke | Tom Frantzen
+Madonna of the Stairs | Michelangelo
+Battle of the Centaurs | Michelangelo
+The Deposition | Michelangelo
+Dendera zodiac | http://www.wikidata.org/.well-known/genid/e6875d3cba15b7839d4ccfa68506f6c1
+Veiled Christ | Giuseppe Sanmartino
+Gommateshwara statue | http://www.wikidata.org/.well-known/genid/65cbc19a267b13d59a93829e46c450fc
+Pompeii Lakshmi | http://www.wikidata.org/.well-known/genid/b46e4aa7d5e30e525c8f27d7cff3b4da
+Memorial to Homosexuals Persecuted Under Nazism in Berlin | Elmgreen & Dragset
+Ludovisi Throne | http://www.wikidata.org/.well-known/genid/bb9c3d63e815fb4850ed4ea4dbca5a40
+Boy with Thorn | http://www.wikidata.org/.well-known/genid/1a4808ac7d091227d82c174101c313ea
+Karl Marx Monument | Lev Kerbel
+Kritios Boy | Kritios
+Entropa | David Černý
+Head of a Faun | Michelangelo
+Antikythera Ephebe | http://www.wikidata.org/.well-known/genid/5498e199a99550d2d8d1e64d6d3cb7a5
+The Kelpies | Andy Scott
+Rape of the Sabine Women | Giambologna
+Comedian | Maurizio Cattelan
+Mano del Desierto | Mario Irarrázabal
+Bismarck Memorial | Ludwig Cauer, Reinhold Begas, August Gaul
+Bamberg Horseman | http://www.wikidata.org/.well-known/genid/a46706f12b39eb5d22270ba22f8e4958
+Equestrian statue of Gattamelata | Donatello
+Victory Arch | Mohammed Ghani Hikmat, Khaled al-Rahal
+Lemnian Athena | Phidias
+Angel | Michelangelo
+Kyffhäuser Monument | Bruno Schmitz, Emil Hundrieser
+Spiral Jetty | Robert Smithson
+Elephant and Obelisk | Gian Lorenzo Bernini
+Rampin Rider | http://www.wikidata.org/.well-known/genid/6e5f1d479eab3f39265537da5403d732
+The Comb of the Wind | Eduardo Chillida, Luis Peña Ganchegui
+Venus of Petřkovice | http://www.wikidata.org/.well-known/genid/210d147a6754afce7d188cd2444816bc
+Saint Petronius | Michelangelo
+Brutus | Michelangelo
+Broken Chair | Daniel Berset
+Torres de Satélite | Mathias Goeritz, Luis Barragán
+Homunculus Loxodontus | Margriet van Breevoort
+Stalin Monument | Sándor Mikus
+Frédéric Chopin Monument in Warsaw | Wacław Szymanowski
+Venus of Monruz | http://www.wikidata.org/.well-known/genid/02d777d67a2d97abde44e8829bdb4f37
+L'Homme qui marche I | Alberto Giacometti, Susse Frères
+Kroisos Kouros | http://www.wikidata.org/.well-known/genid/7c3a49d855b46a075d8c95801a8c9aaf
+Barberini ivory | http://www.wikidata.org/.well-known/genid/c22b97f546194689421b5d0c1e4d0f15
+Statue of Lenin, Seattle | Emil Venkov
+Unique Forms of Continuity in Space | Umberto Boccioni
+Venus Victrix | Antonio Canova
+Monument to the Tsar Liberator | Arnaldo Zocchi
+For the Love of God | Damien Hirst
+Peace Monument | Franklin Simmons
+Seated Woman of Çatalhöyük | http://www.wikidata.org/.well-known/genid/8e8edf722ddd258844e31d8140474691
+Ludovisi Gaul | Epigonus of Pergamum
+The Three Smiths | Felix Nylund
+Bronze Head from Ife | http://www.wikidata.org/.well-known/genid/0ade2294f6bf52050990a89723561e18
+Prague Metronome | Vratislav Karel Novák
+Ram in a Thicket | http://www.wikidata.org/.well-known/genid/8f68312112944c430217b2afaf970082
+Oviri | Paul Gauguin
+Head of Franz Kafka | David Černý
+Gero Cross | http://www.wikidata.org/.well-known/genid/35dcdaf78399a29930239591bfb1ef16
+Pitti Tondo | Michelangelo
+Judith and Holofernes | Donatello
+Gilt Bronzes from Cartoceto di Pergola | http://www.wikidata.org/.well-known/genid/c38be9a4ba95ae996eb4840fb39c2fa2
+Great Cameo of France | Dioscurides
+Cristo de La Laguna | Louis Van Der Vule
+Stravinsky Fountain | Jean Tinguely, Niki de Saint Phalle
+Adam Mickiewicz Monument | Teodor Rygier
+Järnpojke | Liss Eriksson
+Crouching Venus | Doidalsa
+Saint Proculus | Michelangelo
+Taddei Tondo | Michelangelo
+Atlas | Lee Lawrie, Rene Paul Chambellan
+equestrian statue of the Duke of Wellington | Carlo Marochetti
+Crown Fountain | Jaume Plensa
+Kouros of Tenea | http://www.wikidata.org/.well-known/genid/c1b9a4b68344af8310c0b7a296be5e13
+Freedom Monument in Tbilisi | Zurab Tsereteli
+Frankfurter Engel | Rosemarie Trockel, Hannchen-Mehrzweck-Stiftung
+Golden Rider | Jean-Joseph Vinache
+Headington Shark | John Buckley
+The Four Columns | Josep Puig i Cadafalch
+Stone Flower | Bogdan Bogdanović
+Swimming Reindeer | http://www.wikidata.org/.well-known/genid/2eac0ba105e86e79c30b64a1d5008d0b
+Ludovisi Battle sarcophagus | http://www.wikidata.org/.well-known/genid/301e3d1239ed07d34ce8e12f051f7ed6
+To the Struggle Against World Terrorism | Zurab Tsereteli
+Chekhov Monument | Iulian Rukavishnikov
+Saint Matthew | Michelangelo
+Monument to Nizami Ganjavi in Baku | Fuad Abdurahmanov
+Flying Horse of Gansu | http://www.wikidata.org/.well-known/genid/a8f59e4000aeb11bd42275989bd349b1
+Lobster Telephone | Salvador Dalí
+Jules Rimet Trophy | Abel Lafleur
+Dawn | Michelangelo
+Antinous Mondragone | http://www.wikidata.org/.well-known/genid/ce84dde723294147da4d17e7da2f749d
+Napoleon as Mars the Peacemaker | Antonio Canova
+Elogio del horizonte | Eduardo Chillida
+National Kaiser Wilhelm Monument | Reinhold Begas
+Statue of Humanity | Mehmet Aksoy
+Matthias Corvinus Monument | János Fadrusz
+Saint Ludovica Albertoni | Gian Lorenzo Bernini
+Gate of the Catalan Countries | Emili Armengol i Abril
+Night | Michelangelo
+Palestrina Pietà | Michelangelo
+Monument to Bohdan Khmelnytsky in Kyiv | Mikhail Mikeshin
+Monument to the Women of World War II | John W. Mills
+The Hand | Mario Irarrázabal
+Monument to Giuseppe Garibaldi | Eugenio Maccagnani
+Memorial to the Dog Dżok | Bronisław Chromy
+Neptune and Triton | Gian Lorenzo Bernini
+Battle of Britain Monument | Paul Day
+Namara inscription | http://www.wikidata.org/.well-known/genid/b820bc141feeb9b318d3d78b3059847f
+America | Maurizio Cattelan
+Isted Lion | Herman Wilhelm Bissen
+Salvation Mountain | Leonard Knight
+Holbeinpferd | Werner Gürtner
+Cadillac Ranch | Ant Farm
+Dusk | Michelangelo
+Day | Michelangelo
+Hermes Belvedere | http://www.wikidata.org/.well-known/genid/c8bd85d76b94726f14a8fbdfd7595da3
+The Endless Column | Constantin Brâncuși
+Biche of Balazote | http://www.wikidata.org/.well-known/genid/a1b0b3a28feafcb72f1938d1839b76ad
+Lady of Ibiza | http://www.wikidata.org/.well-known/genid/e2f4c034c026ee93d2549fb1bfcceb1a
+Wawel Dragon (statue) | Bronisław Chromy
+Borghese Vase | http://www.wikidata.org/.well-known/genid/317dd3fbaa40a7399af9ac0c0f51aa0e
+Vietnam Women's Memorial | Glenna Goodacre
+The Bride Stripped Bare By Her Bachelors, Even | Marcel Duchamp
+Marly horses | Guillaume Coustou the Elder
+Parthenon Frieze | Phidias
+Brno astronomical clock | Oldřich Rujbr
+Angels Unawares | Timothy P. Schmalz
+Molecule Man sculpture series | Jonathan Borofsky
+Battersea Shield | http://www.wikidata.org/.well-known/genid/0e803489c76d16d667fc54976d99e087
+Three Soldiers | Frederick Hart
+Group of Aphrodite, Pan and Eros | http://www.wikidata.org/.well-known/genid/6728d4eb05f7a5bf6bb5df46716b62da
+Monument to Prince Józef Poniatowski in Warsaw | Bertel Thorvaldsen
+Khafre Enthroned | http://www.wikidata.org/.well-known/genid/a73aa3360285310f71ca6939a5b196de
+The Sun Voyager | Jón Gunnar Árnason
+Castor and Pollux | http://www.wikidata.org/.well-known/genid/48ee26698a71a4845581f44bac4215ff
+Harbaville Triptych | http://www.wikidata.org/.well-known/genid/2c59f9071547e66a68d87197f98a4f8e
+Nine Views | Ivan Kožarić
+Adam Mickiewicz Monument, Warsaw | Cyprian Godebski
+Monument to Cuauhtémoc | Miguel Noreña
+tomb of Pope Alexander VII | Gian Lorenzo Bernini
+Japanese American Memorial to Patriotism During World War II | Paul Matisse, Nina Akamu
+Hercules of the Forum Boarium | http://www.wikidata.org/.well-known/genid/6ec4b785383fc04f5117cdb70cbba55d
+Equestrian Monument of Cosimo I | Giambologna
+Silesian Insurgents' Monument | Wojciech Zabłocki, Kazimierz Gustaw Zemła
+Statue of Honor | Heinrich Krippel
+Puppy | Jeff Koons
+Beautiful Virgin Mary from Krużlowa | http://www.wikidata.org/.well-known/genid/7e79531f2597d87ffba0990ad7577d19
+Grave Stele of Hegeso | Callimachus
+Venus Italica | Antonio Canova
+A Faun Teased by Children | Gian Lorenzo Bernini, Pietro Bernini
+Adam of Macedonia | http://www.wikidata.org/.well-known/genid/aa84a62a0ee1b373fa2369f006c03bb4
+The Veiled Virgin | Giovanni Strazza
+Poseidon of Melos | http://www.wikidata.org/.well-known/genid/a740f21a1bcb86cc447008abe6a9fb53
+Fountain of Time | Lorado Taft
+Medusa Rondanini | http://www.wikidata.org/.well-known/genid/dd6e79ba8232d305ae8006b5874058e2
+The Face of Barcelona | Roy Lichtenstein
+Memorial to the Engine Room Heroes of the Titanic | William Goscombe John
+Memoria Urbana Berlin | Juan Garaizabal
+Piccolomini Altarpiece | Michelangelo, Andrea Bregno
+Washington Monument | Robert Mills, Enrico Causici
+
+@topic creativity
+@sub Architecture
+@fwd Who designed {0}? => {1}.
+@rev
+Royal Swedish Academy of Sciences | Axel Anderberg
+Neue Pinakothek | Alexander von Branca
+Somerset House | William Chambers
+Kremlin Armoury | Konstantin Thon
+Villa Savoye | Le Corbusier
+Loggia dei Lanzi | Benci di Cione Dami, Simone Talenti
+Monte Carlo Casino | Charles Garnier
+King Power Mahanakhon | Ole Scheeren
+Shrine of the Book | Frederick John Kiesler, Armand Phillip Bartos
+Khan Shatyr Entertainment Center | Foster and Partners
+Terem Palace | Aloisio da Milano
+Royal Exchange | William Tite
+Sa'dabad Palace | Hossein Behzad, Eugene Aftandelians
+Chase Field | Ellerbe Becket
+Leatop Plaza | Francisco Gonzalez Pulido
+Old House of Bank | Axel Cederberg
+Sambadrome Marquês de Sapucaí | Oscar Niemeyer
+Palais Brongniart | Alexandre-Théodore Brongniart, Éloi Labarre
+Derzhprom | Sergei Savvich Serafimov
+Küçüksu Pavillion | Nigoğayos Balyan
+Aleksandar Nikolić Hall | Ljiljana Bakić
+German Chancellery in Berlin | Charlotte Frank, Axel Schultes
+General Staff Building, Saint Petersburg | Carlo Rossi
+Carinhall | Werner March
+National Headquarters of the Israel Police | Dan Eytan
+Metropol Parasol | Jürgen Mayer
+Government House | Lev Rudnev
+Red University Building | Vincent Beretti
+Wisma 46 | DP Architects, Zeidler Roberts
+Guangzhou Circle | Joseph di Pasquale
+Casa de los Botines | Antoni Gaudí
+Museum für Hamburgische Geschichte | Fritz Schumacher
+Yellow Palace | Nicolas-Henri Jardin
+Ukiranian Government Building | Ivan Fomin, Pavel Wasilievich Abrosimov
+Presidential Office Building | Matsunosuke Moriyama, Uheiji Nagano
+Koncerthuset | Jean Nouvel
+Casina Pio IV | Pirro Ligorio
+Stari Dvor | Aleksandar Bugarski
+Beli dvor | Maison Jansen
+Ismailiyya building | Józef Plośko
+Connecticut State Capitol | Richard M. Upjohn, James Goodwin Batterson
+Montreal Biosphère | Shoji Sadao
+Ruhmeshalle | Leo von Klenze
+Hôtel de Ville de Lyon | Jules Hardouin-Mansart, Gérard Desargues, Simon Maupin
+main building of the University of Tartu | Johann Wilhelm Krause
+Cité de la musique | Christian de Portzamparc
+The House of Culture | Peter Celsing, Celsing Arkitekter
+Klov Palace | Gottfried Schädel
+Lancaster House | Benjamin Dean Wyatt
+Crystal Palace | Ricardo Velázquez Bosco
+Victoria Palace | Duiliu Marcu
+Secretariat Building | Herbert Baker
+Marselisborg Palace | Hack Kampmann
+Crown Sydney | WilkinsonEyre
+Building of the Presidency of Bosnia and Herzegovina | Josip Vancaš
+Palace of Happiness | Józef Plośko
+Lviv Town Hall | Joseph Markle
+White House State Ballroom | Shalom Baranes Associates, James C. McCrery, II
+Keret House | Jakub Szczęsny
