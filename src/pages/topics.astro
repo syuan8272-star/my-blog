@@ -4,19 +4,18 @@ import { TOPICS } from '../data/cards';
 ---
 <Layout title="ShengYuan | Pick what you like">
   <main>
-    <header>
-      <span class="brand">SHENGYUAN</span><span class="spacer"></span>
-      <span class="steps"><i></i><i class="on"></i></span>
+    <header class="sy-top">
+      <a href="/" class="sy-logo">Sheng<b>Yuan</b></a>
     </header>
     <section>
-      <h1>What would you like<br /><span>to learn about?</span></h1>
-      <p class="lede">Pick at least one. We'll show these first, and adjust as you like or skip cards.</p>
+      <h1>Pick your topics</h1>
+      <p class="lede">Choose at least one. We'll show these first in your feed.</p>
       <div class="grid" id="grid">
         {Object.entries(TOPICS).map(([id, t]) => (
-          <button data-id={id} style={`--c:${t.color}`}><span class="ic">{t.icon}</span><b>{t.name}</b><small>{t.blurb}</small></button>
+          <button data-id={id} style={`--c:${t.color}`}><b>{t.name}</b><small>{t.blurb}</small></button>
         ))}
       </div>
-      <button class="go" id="go" disabled>Start learning →</button>
+      <button class="go" id="go" disabled>Save &amp; start learning</button>
     </section>
   </main>
 </Layout>
@@ -40,25 +39,20 @@ import { TOPICS } from '../data/cards';
 </script>
 
 <style is:global>
-  body { margin: 0; background: #0A0A0B; }
-</style>
-<style>
-  main { min-height: 100vh; color: #fff; background: radial-gradient(ellipse at 50% 0%, #1a1a1c 0%, #0A0A0B 60%); font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
-  header { display: flex; align-items: center; padding: 28px 40px; font-size: 11px; }
-  .brand { letter-spacing: .42em; font-weight: 600; color: rgba(255,255,255,.45); }
-  .spacer { flex: 1; }
-  .steps { display: flex; gap: 4px; }
-  .steps i { width: 24px; height: 2px; border-radius: 2px; background: rgba(255,255,255,.2); }
-  .steps i.on { background: rgba(255,255,255,.8); }
-  section { max-width: 640px; margin: 0 auto; padding: 40px 20px 60px; }
-  h1 { font-size: clamp(32px, 6vw, 44px); line-height: 1.1; font-weight: 600; letter-spacing: -.03em; margin: 0 0 16px; }
-  h1 span { color: rgba(255,255,255,.4); }
-  .lede { color: rgba(255,255,255,.55); margin: 0 0 28px; }
-  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(170px, 1fr)); gap: 10px; margin-bottom: 28px; }
-  .grid button { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; padding: 16px; border: 1px solid rgba(255,255,255,.12); border-radius: 16px; background: rgba(255,255,255,.04); color: #fff; text-align: left; font: inherit; cursor: pointer; }
-  .grid button.on { border-color: var(--c); background: color-mix(in srgb, var(--c) 22%, transparent); }
-  .ic { font-size: 24px; } small { color: rgba(255,255,255,.5); font-size: 12px; }
-  .go { width: 100%; padding: 16px; border: 0; border-radius: 9999px; background: #F5F0E8; color: #0A0A0B; font: 600 15px inherit; cursor: pointer; }
+  html, body { margin: 0; min-height: 100%; background: #f9fafb; color: #111827; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+  .sy-top { height: 64px; display: flex; align-items: center; padding: 0 32px; background: #fff; border-bottom: 1px solid #e5e7eb; }
+  .sy-logo { font-weight: 800; font-size: 20px; letter-spacing: -.03em; color: #111827; text-decoration: none; }
+  .sy-logo b { color: #2563eb; }
+  section { max-width: 760px; margin: 0 auto; padding: 40px 20px calc(60px + env(safe-area-inset-bottom)); }
+  h1 { margin: 0 0 8px; font-size: 32px; font-weight: 800; letter-spacing: -.04em; color: #111827; }
+  .lede { margin: 0 0 28px; color: #6b7280; }
+  .grid { display: grid; grid-template-columns: repeat(auto-fill, minmax(200px, 1fr)); gap: 10px; margin-bottom: 28px; }
+  .grid button { display: flex; flex-direction: column; gap: 4px; align-items: flex-start; padding: 16px; border: 1px solid #e5e7eb; border-radius: 16px; background: #fff; color: #111827; text-align: left; font: inherit; cursor: pointer; }
+  .grid button b { font-size: 15px; }
+  .grid button small { color: #6b7280; font-size: 12px; }
+  .grid button.on { background: #0f172a; border-color: #0f172a; color: #fff; }
+  .grid button.on small { color: #94a3b8; }
+  .go { width: 100%; padding: 16px; border: 0; border-radius: 14px; background: #0f172a; color: #fff; font: 700 15px Inter, sans-serif; cursor: pointer; }
   .go:disabled { opacity: .35; cursor: not-allowed; }
-  @media (max-width: 600px) { header { padding: 20px; } }
+  @media (max-width: 767px) { .sy-top { padding: 0 20px; } h1 { font-size: 26px; } .grid { grid-template-columns: 1fr 1fr; } }
 </style>

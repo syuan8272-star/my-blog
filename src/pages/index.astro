@@ -1,9 +1,16 @@
 ---
 import Layout from '../layouts/Layout.astro';
-import { TOPICS } from '../data/cards';
+import { allCards, TOPICS } from '../data/cards';
+import { ICONS } from '../data/icons';
+
+const counts: Record<string, number> = {};
+for (const c of allCards) counts[c.topic] = (counts[c.topic] || 0) + 1;
+const shelves = Object.entries(TOPICS)
+  .map(([id, t]) => ({ id, name: t.name, n: counts[id] || 0 }))
+  .sort((a, b) => b.n - a.n);
 ---
 <Layout title="ShengYuan | Free Micro-Learning — Beat doomscrolling with knowledge">
-  <!-- first visit: intro -> topic picker -> feed -->
+  <!-- first visit: cover (/intro) -> topic picker -> this feed -->
   <script is:inline>
     try {
       if (!localStorage.sy_intro) location.replace('/intro');
@@ -11,125 +18,311 @@ import { TOPICS } from '../data/cards';
     } catch (e) {}
   </script>
 
-  <header class="bar">
-    <a href="/" class="logo">Sheng<b>Yuan</b></a>
-    <span id="count"></span>
-    <a href="/topics" class="chg">Topics</a>
+  <header class="sy-top">
+    <a href="/" class="sy-logo">Sheng<b>Yuan</b></a>
+    <nav class="tabs" id="tabs-top">
+      <button data-view="home" class="on"><Fragment set:html={ICONS.home} />Home</button>
+      <button data-view="saved"><Fragment set:html={ICONS.bookmark} />Saved</button>
+      <button data-view="profile"><Fragment set:html={ICONS.user} />Profile</button>
+    </nav>
+    <div class="auth">
+      <span class="count" id="count"></span>
+      <button class="signin" data-auth-open data-signed-out><Fragment set:html={ICONS.user} />Sign In</button>
+      <span data-signed-in hidden class="who"><span data-user-email></span><button class="signin" data-auth-out>Sign out</button></span>
+    </div>
   </header>
 
-  <main id="feed" tabindex="0" aria-label="Flashcards. Swipe up for the next card."></main>
-  <p id="msg">Loading cards…</p>
+  <dialog id="auth-modal">
+    <form id="auth-form">
+      <h2>Sign in or sign up</h2>
+      <input id="auth-email" type="email" placeholder="Email" autocomplete="email" required />
+      <input id="auth-password" type="password" placeholder="Password (6+ chars)" autocomplete="current-password" required />
+      <p id="auth-msg" role="status"></p>
+      <div class="auth-actions">
+        <button type="submit" class="primary">Sign in</button>
+        <button type="button" id="auth-signup">Sign up</button>
+        <button type="button" id="auth-cancel">Cancel</button>
+      </div>
+    </form>
+  </dialog>
+  <script is:inline src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4"></script>
+  <script is:inline src="/signin.js"></script>
+
+  <div class="shell">
+    <aside class="side" id="side">
+      <label class="search"><Fragment set:html={ICONS.search} /><input id="q" type="search" placeholder="Search cards and topics" autocomplete="off" /></label>
+      <p class="label">Shelves</p>
+      <ul id="shelves">
+        <li><button data-shelf="" class="on">For You</button></li>
+        {shelves.map((s) => <li><button data-shelf={s.id}>{s.name}<span>{s.n}</span></button></li>)}
+      </ul>
+    </aside>
+
+    <main class="main">
+      <section id="home"><div id="feed" tabindex="0" aria-label="Flashcards. Scroll for the next card."></div></section>
+      <section id="saved" hidden></section>
+      <section id="profile" hidden></section>
+    </main>
+  </div>
+
+  <nav class="tabbar" id="tabs-bottom">
+    <button data-view="home" class="on"><Fragment set:html={ICONS.home} />Home</button>
+    <button data-view="saved"><Fragment set:html={ICONS.bookmark} />Saved</button>
+    <button data-view="profile"><Fragment set:html={ICONS.user} />Profile</button>
+  </nav>
 </Layout>
 
-<script define:vars={{ TOPICS }}>
+<script define:vars={{ TOPICS, ICONS }}>
   const get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
   const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+  const $ = (s) => document.querySelector(s);
+  const $$ = (s) => [...document.querySelectorAll(s)];
 
   const selected = get('sy_topics', []);
   const seen = new Set(get('sy_seen', []));
   const saved = new Set(get('sy_saved', []));
   const liked = new Set(get('sy_liked', []));
   const lean = get('sy_lean', {}); // topic -> net likes (+) / dislikes (-)
-  const feed = document.getElementById('feed');
-  let pools = {}, last = '', byId = {};
+  const feed = $('#feed');
+  let pools = {}, last = '', byId = {}, cur = 0, shelf = '', query = '';
 
-  // Personalised pick: chosen topics weigh 10x more than the rest, likes/dislikes tilt it further,
-  // and the same topic is discouraged twice in a row. Unchosen topics still appear a little for discovery.
+  // Chosen topics weigh 10x more; likes/dislikes tilt further; same topic twice in a row is discouraged.
   function weight(t) {
     const w = (selected.includes(t) ? 3 : 0.3) * Math.exp(0.35 * Math.max(-4, Math.min(4, lean[t] || 0)));
     return t === last ? w * 0.3 : w;
   }
+  const match = (c) => {
+    if (shelf && c.topic !== shelf) return false;
+    const q = query.trim().toLowerCase();
+    return !q || `${c.front} ${c.back} ${TOPICS[c.topic].name} ${c.sub}`.toLowerCase().includes(q);
+  };
+  function buildPools() {
+    pools = {};
+    for (const c of Object.values(byId)) if (!seen.has(c.id) && match(c)) (pools[c.topic] ||= []).push(c);
+    for (const a of Object.values(pools)) for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  }
   function next() {
     let ts = Object.keys(pools).filter((t) => pools[t].length);
     if (!ts.length) { seen.clear(); put('sy_seen', []); buildPools(); ts = Object.keys(pools).filter((t) => pools[t].length); }
+    if (!ts.length) return null; // nothing matches the search
     let r = Math.random() * ts.reduce((s, t) => s + weight(t), 0);
     let pick = ts[ts.length - 1];
     for (const t of ts) { r -= weight(t); if (r <= 0) { pick = t; break; } }
     last = pick;
     return pools[pick].pop();
   }
-  function buildPools() {
-    pools = {};
-    for (const c of Object.values(byId)) if (!seen.has(c.id)) (pools[c.topic] ||= []).push(c);
-    for (const a of Object.values(pools)) for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
-  }
 
   function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+  const iconBtn = (a, label) => { const b = el('button'); b.dataset.a = a; b.setAttribute('aria-label', label); b.innerHTML = ICONS[a === 'like' ? 'up' : a === 'dislike' ? 'down' : a === 'save' ? 'bookmark' : 'share']; return b; };
+
   function addCard() {
     const c = next(); if (!c) return;
     const t = TOPICS[c.topic];
-    const card = el('article', 'card'); card.dataset.id = c.id; card.dataset.topic = c.topic; card.style.setProperty('--accent', t.color);
-    const body = el('div', 'body');
-    body.append(el('p', 'kicker', `${t.icon} ${t.name}${c.sub ? ' · ' + c.sub : ''}`), el('h2', '', c.front));
+    const slide = el('article', 'slide'); slide.dataset.id = c.id; slide.dataset.topic = c.topic;
+    const card = el('div', 'sy-card');
+    const body = el('div', 'cbody');
+    body.append(el('span', 'sy-pill', c.sub || t.name), el('h2', '', c.front));
     const ans = el('p', 'answer', c.back); ans.hidden = true;
-    const show = el('button', 'show', 'Show answer');
+    const show = el('button', 'sy-reveal', 'Tap to reveal insight');
     show.onclick = () => { ans.hidden = false; show.remove(); };
     body.append(ans, show);
     const acts = el('div', 'acts');
-    for (const [a, icon, label] of [['like', '👍', 'Like'], ['dislike', '👎', 'Show less like this'], ['save', '🔖', 'Save'], ['share', '↗', 'Share']]) {
-      const b = el('button', '', icon); b.dataset.a = a; b.setAttribute('aria-label', label);
+    for (const [a, l] of [['share', 'Share'], ['dislike', 'Show less like this'], ['like', 'Like'], ['save', 'Save']]) {
+      const b = iconBtn(a, l);
       if ((a === 'like' && liked.has(c.id)) || (a === 'save' && saved.has(c.id))) b.classList.add('on');
       acts.append(b);
     }
-    card.append(body, acts, el('p', 'hint', '↑ Swipe up for next'));
-    feed.append(card);
-    io.observe(card);
+    card.append(el('div', 'bar'), body, acts);
+    slide.append(card);
+    feed.append(slide);
+    io.observe(slide);
   }
   const fill = () => { while (feed.children.length - cur < 6) { const n = feed.children.length; addCard(); if (feed.children.length === n) break; } };
-
-  let cur = 0;
   const io = new IntersectionObserver((es) => es.forEach((e) => {
     if (!e.isIntersecting) return;
     cur = [...feed.children].indexOf(e.target);
     seen.add(e.target.dataset.id); put('sy_seen', [...seen]);
-    document.getElementById('count').textContent = `${seen.size} learned`;
+    $('#count').textContent = `${seen.size} learned`;
     fill();
   }), { root: feed, threshold: 0.6 });
 
+  function reload() {
+    feed.replaceChildren(); cur = 0; buildPools(); fill();
+    if (!feed.children.length) feed.append(el('p', 'sy-empty', 'No cards found.'));
+    feed.scrollTop = 0;
+  }
+
   feed.addEventListener('click', (e) => {
     const b = e.target.closest('[data-a]'); if (!b) return;
-    const card = b.closest('.card'), id = card.dataset.id, topic = card.dataset.topic, a = b.dataset.a;
+    const slide = b.closest('.slide'), id = slide.dataset.id, topic = slide.dataset.topic, a = b.dataset.a;
     if (a === 'like') { liked.has(id) ? liked.delete(id) : (liked.add(id), lean[topic] = (lean[topic] || 0) + 1); b.classList.toggle('on'); }
     if (a === 'save') { saved.has(id) ? saved.delete(id) : saved.add(id); b.classList.toggle('on'); }
-    if (a === 'dislike') { lean[topic] = (lean[topic] || 0) - 1; b.classList.add('on'); card.nextElementSibling?.scrollIntoView({ behavior: 'smooth' }); }
+    if (a === 'dislike') { lean[topic] = (lean[topic] || 0) - 1; b.classList.add('on'); slide.nextElementSibling?.scrollIntoView({ behavior: 'smooth' }); }
     if (a === 'share') {
-      const title = card.querySelector('h2').textContent;
+      const title = slide.querySelector('h2').textContent;
       if (navigator.share) navigator.share({ title, url: location.origin }).catch(() => {});
-      else navigator.clipboard?.writeText(location.origin).then(() => { b.textContent = '✓'; setTimeout(() => (b.textContent = '↗'), 1200); });
+      else navigator.clipboard?.writeText(location.origin);
     }
     put('sy_liked', [...liked]); put('sy_saved', [...saved]); put('sy_lean', lean);
   });
 
+  // ---- shelves + search
+  $('#shelves').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-shelf]'); if (!b) return;
+    shelf = b.dataset.shelf;
+    $$('#shelves button').forEach((x) => x.classList.toggle('on', x === b));
+    show('home'); reload();
+  });
+  let t0;
+  $('#q').addEventListener('input', (e) => { clearTimeout(t0); t0 = setTimeout(() => { query = e.target.value; show('home'); reload(); }, 200); });
+
+  // ---- views (Home / Saved / Profile)
+  function show(view) {
+    $$('[data-view]').forEach((b) => b.classList.toggle('on', b.dataset.view === view));
+    for (const v of ['home', 'saved', 'profile']) $('#' + v).hidden = v !== view;
+    document.body.dataset.view = view;
+    if (view === 'saved') renderSaved();
+    if (view === 'profile') renderProfile();
+  }
+  $$('[data-view]').forEach((b) => b.addEventListener('click', () => show(b.dataset.view)));
+
+  function renderSaved() {
+    const box = $('#saved'); box.replaceChildren(el('h1', 'ptitle', 'Saved'));
+    const list = [...saved].map((id) => byId[id]).filter(Boolean);
+    if (!list.length) { box.append(el('p', 'sy-empty', 'Nothing saved yet. Tap the bookmark on a card.')); return; }
+    for (const c of list) {
+      const row = el('div', 'row');
+      const txt = el('div'); txt.append(el('span', 'sy-pill', c.sub || TOPICS[c.topic].name), el('h3', '', c.front), el('p', '', c.back));
+      const rm = el('button', 'rm', 'Remove');
+      rm.onclick = () => { saved.delete(c.id); put('sy_saved', [...saved]); renderSaved(); };
+      row.append(txt, rm); box.append(row);
+    }
+  }
+  function renderProfile() {
+    const box = $('#profile'); box.replaceChildren(el('h1', 'ptitle', 'Profile'));
+    const stats = el('div', 'stats');
+    for (const [n, l] of [[seen.size, 'Learned'], [saved.size, 'Saved'], [liked.size, 'Liked']]) { const d = el('div'); d.append(el('b', '', String(n)), el('span', '', l)); stats.append(d); }
+    box.append(stats, el('p', 'label', 'Your topics'));
+    const chips = el('div', 'chips');
+    for (const id of selected) if (TOPICS[id]) chips.append(el('span', 'chip', TOPICS[id].name));
+    const edit = el('a', 'sy-btn', 'Edit topic preferences'); edit.href = '/topics';
+    const acct = el('div', 'acct');
+    if (window.syUser) {
+      const o = el('button', 'sy-btn', 'Sign out'); o.dataset.authOut = '';
+      acct.append(el('p', '', 'Signed in as ' + window.syUser.email), o);
+    } else {
+      const i = el('button', 'sy-btn', 'Sign In'); i.dataset.authOpen = '';
+      acct.append(el('p', '', 'Sign in to keep your account.'), i);
+    }
+    box.append(chips, edit, acct);
+  }
+  document.addEventListener('sy-auth', () => { if (!$('#profile').hidden) renderProfile(); });
+
   fetch('/cards.json').then((r) => r.json()).then((rows) => {
     for (const [id, topic, sub, front, back] of rows) byId[id] = { id, topic, sub, front, back };
-    document.getElementById('msg').remove();
-    buildPools(); fill(); feed.focus();
-  }).catch(() => { document.getElementById('msg').textContent = 'Could not load cards. Please refresh.'; });
+    reload();
+  }).catch(() => { feed.append(el('p', 'sy-empty', 'Could not load cards. Please refresh.')); });
 </script>
 
 <style is:global>
-  html, body { margin: 0; height: 100%; overflow: hidden; background: #0A0A0B; color: #fff; font-family: -apple-system, system-ui, "Segoe UI", Roboto, sans-serif; }
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #f9fafb; color: #111827; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+  [hidden] { display: none !important; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  h1, h2, h3 { color: #111827; }
+  svg { width: 1em; height: 1em; flex: none; }
 </style>
-<style>
-  .bar { position: fixed; inset: 0 0 auto 0; z-index: 5; display: flex; align-items: center; justify-content: space-between; padding: 14px 20px; padding-top: max(14px, env(safe-area-inset-top)); background: linear-gradient(#0A0A0B, #0A0A0B00); pointer-events: none; }
-  .bar > * { pointer-events: auto; }
-  .logo { font-weight: 800; font-size: 18px; color: #fff; text-decoration: none; letter-spacing: -.02em; }
-  .logo b { background: linear-gradient(90deg, #0ea5a4, #60a5fa); -webkit-background-clip: text; color: transparent; }
-  #count { font-size: 12px; color: #ffffff80; }
-  .chg { font-size: 13px; font-weight: 600; color: #fff; text-decoration: none; padding: 6px 12px; border: 1px solid #ffffff30; border-radius: 99px; }
-  #feed { height: 100dvh; overflow-y: scroll; scroll-snap-type: y mandatory; overscroll-behavior-y: contain; outline: none; scrollbar-width: none; }
+<style is:global>
+  :root { --line: #e5e7eb; --ink: #111827; --mute: #6b7280; --nav: 64px; }
+  .sy-top { position: fixed; inset: 0 0 auto 0; height: var(--nav); z-index: 10; display: flex; align-items: center; justify-content: space-between; padding: 0 32px; background: #fff; border-bottom: 1px solid var(--line); }
+  .sy-logo { font-weight: 800; font-size: 20px; letter-spacing: -.03em; color: var(--ink); text-decoration: none; }
+  .sy-logo b { color: #2563eb; }
+  .auth { display: flex; align-items: center; gap: 16px; min-width: 90px; justify-content: flex-end; }
+  .count { font-size: 13px; color: var(--mute); }
+  .signin { display: flex; align-items: center; gap: 8px; padding: 9px 16px; border: 1px solid var(--line); border-radius: 12px; background: #fff; font-size: 14px; font-weight: 600; }
+  .signin svg { font-size: 16px; }
+  .who { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--mute); }
+  .acct { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); } .acct p { margin: 0 0 12px; color: var(--mute); font-size: 14px; }
+  .sy-btn { border: 0; cursor: pointer; } .sy-btn + .sy-btn, a.sy-btn { margin-right: 8px; }
+  dialog { margin: auto; width: min(90vw, 360px); padding: 24px; border: 1px solid var(--line); border-radius: 20px; background: #fff; color: var(--ink); }
+  dialog::backdrop { background: #0008; }
+  dialog h2 { margin: 0 0 16px; font-size: 18px; }
+  dialog input { display: block; width: 100%; box-sizing: border-box; margin-bottom: 12px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; font: inherit; }
+  #auth-msg { min-height: 1.2em; margin: 0 0 12px; font-size: 13px; }
+  .auth-actions { display: flex; gap: 8px; }
+  .auth-actions button { padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: #fff; font-weight: 600; }
+  .auth-actions .primary { background: #0f172a; border-color: #0f172a; color: #fff; }
+  .tabs { display: flex; gap: 4px; padding: 6px; background: #f3f4f6; border: 1px solid var(--line); border-radius: 16px; }
+  .tabs button { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border: 0; border-radius: 12px; background: none; color: var(--mute); font-size: 14px; font-weight: 600; }
+  .tabs button.on { background: #fff; color: var(--ink); box-shadow: 0 1px 3px #0001; }
+  .tabs svg { font-size: 18px; }
+
+  .shell { display: flex; height: 100dvh; padding-top: var(--nav); }
+  .side { width: 300px; flex: none; overflow-y: auto; padding: 24px 16px; background: #fff; border-right: 1px solid var(--line); }
+  .search { display: flex; align-items: center; gap: 10px; padding: 10px 14px; margin-bottom: 24px; border: 1px solid var(--line); border-radius: 12px; color: var(--mute); }
+  .search input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: 500 14px inherit; color: var(--ink); }
+  .label { margin: 0 4px 10px; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #9ca3af; }
+  .side ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+  .side li button { display: flex; width: 100%; justify-content: space-between; padding: 12px 14px; border: 0; border-radius: 12px; background: none; text-align: left; font-size: 14px; font-weight: 600; color: #4b5563; }
+  .side li button span { font-size: 12px; font-weight: 500; color: #9ca3af; }
+  .side li button:hover { background: #f3f4f6; }
+  .side li button.on { background: #0f172a; color: #fff; }
+  .side li button.on span { color: #94a3b8; }
+
+  .main { flex: 1; min-width: 0; min-height: 0; position: relative; }
+  .main > section { position: absolute; inset: 0; }
+  #saved, #profile { overflow-y: auto; padding: 32px; max-width: 760px; margin: 0 auto; width: 100%; box-sizing: border-box; }
+  #feed { height: 100%; overflow-y: scroll; scroll-snap-type: y mandatory; overscroll-behavior-y: contain; outline: none; scrollbar-width: none; }
   #feed::-webkit-scrollbar { display: none; }
-  /* one card per screen; stop at every card so a hard flick can't skip past the next one */
-  .card { position: relative; box-sizing: border-box; height: 100dvh; scroll-snap-align: start; scroll-snap-stop: always; display: flex; align-items: center; justify-content: center; padding: 72px 20px 64px;
-    background: radial-gradient(ellipse at 50% 0%, color-mix(in srgb, var(--accent) 28%, #0A0A0B) 0%, #0A0A0B 70%); }
-  .body { width: 100%; max-width: 560px; padding-right: 44px; box-sizing: border-box; }
-  .kicker { margin: 0 0 14px; font: 700 12px ui-monospace, monospace; letter-spacing: .14em; text-transform: uppercase; color: var(--accent); }
-  h2 { margin: 0 0 24px; font-size: clamp(24px, 6vw, 34px); line-height: 1.25; font-weight: 650; letter-spacing: -.01em; }
-  .answer { margin: 0; padding: 18px; border: 1px solid color-mix(in srgb, var(--accent) 50%, transparent); border-radius: 16px; background: color-mix(in srgb, var(--accent) 14%, transparent); font-size: clamp(17px, 4.4vw, 21px); line-height: 1.5; }
-  .show { width: 100%; padding: 15px; border: 0; border-radius: 14px; background: var(--accent); color: #0A0A0B; font: 700 15px inherit; cursor: pointer; }
-  .acts { position: absolute; right: 12px; bottom: 120px; display: flex; flex-direction: column; gap: 10px; }
-  .acts button { width: 44px; height: 44px; border: 1px solid #ffffff25; border-radius: 50%; background: #ffffff10; color: #fff; font-size: 18px; cursor: pointer; opacity: .65; }
-  .acts button.on { opacity: 1; background: var(--accent); }
-  .hint { position: absolute; bottom: max(18px, env(safe-area-inset-bottom)); left: 0; right: 0; margin: 0; text-align: center; font-size: 12px; color: #ffffff55; }
-  #msg { position: fixed; inset: 50% 0 auto; text-align: center; color: #ffffff80; }
+  .slide { height: 100%; box-sizing: border-box; padding: 40px 32px; scroll-snap-align: start; scroll-snap-stop: always; display: flex; justify-content: center; }
+  .sy-card { position: relative; display: flex; flex-direction: column; width: 100%; max-width: 760px; overflow: hidden; background: #fff; border-radius: 28px; box-shadow: 0 20px 50px -12px #0002, 0 0 0 1px #0000000a; }
+  .bar { height: 4px; flex: none; background: linear-gradient(90deg, #34d399 50%, #fb7185 50%); }
+  .cbody { flex: 1; display: flex; flex-direction: column; align-items: flex-start; padding: 32px 36px; overflow-y: auto; }
+  .sy-pill { display: inline-block; padding: 6px 14px; border-radius: 99px; background: #0f172a; color: #fff; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+  h2 { margin: 20px 0 20px; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; font-weight: 800; letter-spacing: -.04em; }
+  .answer { margin: 0; font-size: 19px; line-height: 1.6; color: #374151; }
+  .sy-reveal { margin: auto; padding: 8px 20px; border: 1px solid var(--line); border-radius: 99px; background: #fff; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #9ca3af; }
+  .acts { flex: none; display: flex; justify-content: space-around; margin: 8px 12px 12px; padding: 4px; background: #f3f6fb; border: 1px solid var(--line); border-radius: 20px; }
+  .acts button { width: 64px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 14px; background: none; color: #4b5563; font-size: 20px; }
+  .acts button.on { background: #fff; color: #2563eb; box-shadow: 0 1px 3px #0002; }
+  .sy-empty { margin: 40px auto; text-align: center; color: var(--mute); }
+
+  .ptitle { margin: 0 0 24px; font-size: 28px; font-weight: 800; letter-spacing: -.03em; }
+  .row { display: flex; gap: 16px; justify-content: space-between; align-items: flex-start; padding: 20px; margin-bottom: 12px; background: #fff; border: 1px solid var(--line); border-radius: 20px; }
+  .row h3 { margin: 12px 0 6px; font-size: 18px; } .row p { margin: 0; color: #4b5563; }
+  .rm { border: 1px solid var(--line); border-radius: 99px; background: #fff; padding: 6px 14px; font-size: 12px; font-weight: 600; }
+  .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 32px; }
+  .stats div { padding: 20px; background: #fff; border: 1px solid var(--line); border-radius: 20px; display: grid; gap: 4px; }
+  .stats b { font-size: 28px; letter-spacing: -.03em; } .stats span { font-size: 12px; color: var(--mute); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+  .chip { padding: 8px 14px; border-radius: 99px; background: #0f172a; color: #fff; font-size: 13px; font-weight: 600; }
+  .sy-btn { display: inline-block; padding: 12px 20px; border-radius: 12px; background: #0f172a; color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; }
+
+  .tabbar { display: none; }
+
+  /* ---- mobile: chip shelves on top, bottom tab bar, full-bleed card ---- */
+  @media (max-width: 767px) {
+    :root { --nav: 0px; }
+    .sy-top { display: none; }
+    .shell { flex-direction: column; padding-bottom: 64px; box-sizing: border-box; }
+    .side { width: auto; display: flex; align-items: center; gap: 8px; padding: 10px 12px; overflow: visible; border-right: 0; border-bottom: 1px solid var(--line); }
+    .side .label { display: none; }
+    .side ul { display: flex; flex: 1; gap: 8px; overflow-x: auto; scrollbar-width: none; order: 1; }
+    .side li button { white-space: nowrap; gap: 8px; padding: 9px 16px; border: 1px solid var(--line); border-radius: 99px; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .side li button span { display: none; }
+    /* search collapses to an icon button that expands on focus */
+    .search { order: 2; margin: 0; padding: 0; width: 40px; height: 40px; justify-content: center; border-radius: 50%; flex: none; transition: width .2s; }
+    .search:focus-within { position: absolute; inset: 8px 12px; width: auto; height: 44px; justify-content: flex-start; padding: 0 14px; background: #fff; z-index: 2; border-radius: 12px; }
+    .search input { width: 0; } .search:focus-within input { width: auto; }
+    .slide { padding: 0; }
+    .sy-card { max-width: none; border-radius: 0; box-shadow: none; }
+    .cbody { padding: 20px; }
+    #saved, #profile { padding: 20px; }
+    .acts button { width: 20%; }
+    .tabbar { position: fixed; inset: auto 0 0 0; z-index: 10; height: 64px; display: flex; padding-bottom: env(safe-area-inset-bottom); box-sizing: content-box; background: #fff; border-top: 1px solid var(--line); }
+    .tabbar button { flex: 1; display: grid; place-content: center; justify-items: center; gap: 2px; border: 0; background: none; color: #9ca3af; font-size: 11px; font-weight: 600; }
+    .tabbar svg { font-size: 24px; }
+    .tabbar button.on { color: #ec4899; }
+    /* feed-only chrome: hide shelves while on Saved/Profile */
+    body[data-view='saved'] .side, body[data-view='profile'] .side { display: none; }
+  }
 </style>
