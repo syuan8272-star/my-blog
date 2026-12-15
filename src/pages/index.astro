@@ -194,13 +194,22 @@ const shelves = Object.entries(TOPICS)
     return true;
   }
   // ---- hand-written lessons (src/data/lessons.ts), one renderer per x.t ----
+  // x.img = slug of assets/images/<slug>-480.jpg + -800.jpg, x.gif = slug of assets/gifs/<slug>.gif; x.alt describes it
+  function media(x) {
+    if (!x.img && !x.gif) return [];
+    const i = el('img'); i.alt = x.alt || ''; i.loading = 'lazy'; i.decoding = 'async'; i.width = 800; i.height = 500;
+    if (x.gif) i.src = '/assets/gifs/' + x.gif + '.gif';
+    else { const u = '/assets/images/' + x.img; i.src = u + '-800.jpg'; i.srcset = u + '-480.jpg 480w, ' + u + '-800.jpg 800w'; i.sizes = '(max-width: 560px) 90vw, 480px'; }
+    const f = el('figure', 'card-media'); f.append(i);
+    return [f];
+  }
   const F = {
     reveal(c, body) { // 1. tap to reveal a surprise
       const a = el('div', 'answer'); a.hidden = true;
       a.append(el('b', '', c.back), el('p', '', c.x.more));
       const b = el('button', 'sy-reveal', 'Tap to reveal');
       b.onclick = () => { a.hidden = false; b.remove(); };
-      body.append(el('h2', '', c.front), a, b);
+      body.append(el('h2', '', c.front), ...media(c.x), a, b);
     },
     truth(c, body) { // 2. truth vs myth, then the full explanation
       body.append(el('h2', '', c.front), el('p', 'hint', 'Truth or myth?'));
@@ -504,6 +513,8 @@ const shelves = Object.entries(TOPICS)
   .ba-box.good { background: #ecfdf5; }
   .ba-box b { display: block; margin-bottom: 4px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #6b7280; }
   input[type=range] { width: 100%; accent-color: #0f172a; }
+  .card-media { margin: 14px auto; width: 100%; max-width: 480px; aspect-ratio: 16 / 10; border-radius: 12px; overflow: hidden; background: #f3f4f6; }
+  .card-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
   .sy-reveal { margin: auto; padding: 8px 20px; border: 1px solid var(--line); border-radius: 99px; background: #fff; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #9ca3af; }
   .acts { flex: none; display: flex; justify-content: space-around; margin: 8px 12px 12px; padding: 4px; background: #f3f6fb; border: 1px solid var(--line); border-radius: 20px; }
   .acts button { width: 64px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 14px; background: none; color: #4b5563; font-size: 20px; }
