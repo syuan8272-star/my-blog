@@ -30,6 +30,9 @@ const { title, description = 'DoomLearner — Free microlearning platform. Learn
   <body>
     <slot />
     <script is:inline>
+      if ('serviceWorker' in navigator) navigator.serviceWorker.register('/sw.js');
+    </script>
+    <script is:inline>
       // Intersection Observer for reveal animations
       (function() {
         if (window.matchMedia('(prefers-reduced-motion: reduce)').matches) {
