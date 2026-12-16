@@ -198,15 +198,6 @@ const shelves = Object.entries(TOPICS)
       body.append(el('h2', '', c.front), el('p', 'hint', 'Truth or myth?'));
       quiz(body, ['Truth', 'Myth'], c.x.ok ? 0 : 1, c.back);
     },
-    shift(c, body) { // 3. before -> after, drag to transform, one-line rule
-      const stack = el('div', 'ba'), a = el('div', 'ba-box', c.x.before), z = el('div', 'ba-box good', c.x.after);
-      a.prepend(el('b', '', 'Before')); z.prepend(el('b', '', 'After')); z.style.opacity = 0;
-      stack.append(a, z);
-      const r = el('input'); r.type = 'range'; r.min = 0; r.max = 100; r.value = 0; r.setAttribute('aria-label', 'Drag to transform');
-      const out = el('p', 'answer', c.back); out.hidden = true;
-      r.oninput = () => { const v = r.value / 100; z.style.opacity = v; a.style.opacity = 1 - v; out.hidden = v < 0.9; };
-      body.append(el('h2', '', c.front), stack, el('p', 'hint', 'Drag to transform'), r, out);
-    },
     branch(c, body) { // 4. scenario: your choice decides what you learn
       const box = el('div', 'opts'), out = el('div', 'answer'); out.hidden = true;
       c.x.go.forEach((g, i) => {

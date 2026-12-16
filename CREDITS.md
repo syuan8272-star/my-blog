@@ -464,3 +464,22 @@ Media is downloaded locally from Wikimedia Commons (CC0, public domain or CC BY;
 | k29-classroom | Students and teacher in a high school classroom in North Carolina 07.jpg | Harrison Keely | https://commons.wikimedia.org/wiki/File:Students_and_teacher_in_a_high_school_classroom_in_North_Carolina_07.jpg | CC BY 4.0 |
 | k34-milgram | Stanley Milgram 1974.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Stanley_Milgram_1974.jpg | Public domain |
 | k34-guard | Private factory guard.jpg | Robbie Sproule from Montreal, Canada | https://commons.wikimedia.org/wiki/File:Private_factory_guard.jpg | CC BY 2.0 |
+| ba07-enceladus | PIA17202 - Approaching Enceladus.jpg | National Aeronautics and Space Administration (NASA) / Jet Propulsion Laboratory (JPL) | https://commons.wikimedia.org/wiki/File:PIA17202_-_Approaching_Enceladus.jpg | Public domain |
+| ba07-stalactites | Tham Lot (cave), Stalactites, Ceiling, Thailand.jpg | Vyacheslav Argenberg | https://commons.wikimedia.org/wiki/File:Tham_Lot_(cave),_Stalactites,_Ceiling,_Thailand.jpg | CC BY 4.0 |
+| fx08-slaveship | Brookes slave ship, British Library.jpg | Printed by James Phillips, George Yard, Lombard Street, London | https://commons.wikimedia.org/wiki/File:Brookes_slave_ship,_British_Library.jpg | Public domain |
+| fx09-tomatoes | Grape tomatoes on the vine at Ljubljana Central Market.JPG | domdomegg | https://commons.wikimedia.org/wiki/File:Grape_tomatoes_on_the_vine_at_Ljubljana_Central_Market.JPG | CC BY 4.0 |
+| fx09-feynman | Richard Feynman 1959.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Richard_Feynman_1959.png | Public domain |
+| fx09-marshmallow | White Marshmallows.jpg | John Morgan | https://commons.wikimedia.org/wiki/File:White_Marshmallows.jpg | CC BY 2.0 |
+| fx09-tea | Black Coffee and Tea in White Cup is Hot.png | epSos.de | https://commons.wikimedia.org/wiki/File:Black_Coffee_and_Tea_in_White_Cup_is_Hot.png | CC BY 2.0 |
+| fx04-cumulonimbus | Cumulonimbus cloud over Africa.jpg | NASA | https://commons.wikimedia.org/wiki/File:Cumulonimbus_cloud_over_Africa.jpg | Public domain |
+| fx13-eisenhower | Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg | White House | https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg | Public domain |
+| fx03-coffee-cup | Cup of coffee on the table and woman playing guitar in a blurry background.jpg | Shixart1985 | https://commons.wikimedia.org/wiki/File:Cup_of_coffee_on_the_table_and_woman_playing_guitar_in_a_blurry_background.jpg | CC BY 2.0 |
+| fx10-mco | Mars Climate Orbiter - launch.jpg | NASA/KSC | https://commons.wikimedia.org/wiki/File:Mars_Climate_Orbiter_-_launch.jpg | Public domain |
+| fx01-enron | December 2017- Enron Code of Ethics.jpg | Federal Bureau of Investigation (FBI) | https://commons.wikimedia.org/wiki/File:December_2017-_Enron_Code_of_Ethics.jpg | Public domain |
+| fx13-frog | The Green and Golden Bell Frog.jpg | Bernard Spragg. NZ | https://commons.wikimedia.org/wiki/File:The_Green_and_Golden_Bell_Frog.jpg | CC0 |
+| fx03-phone-battery | Samsung Galaxy Nexus battery 2.JPG | MKFI | https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Nexus_battery_2.JPG | Public domain |
+| fx13-walk | Woman walking along the Myrstigen trail.jpg | W.carter | https://commons.wikimedia.org/wiki/File:Woman_walking_along_the_Myrstigen_trail.jpg | CC BY 4.0 |
+| fx01-cardfee | P059743-237708.jpg | European Commission | https://commons.wikimedia.org/wiki/File:P059743-237708.jpg | CC BY 4.0 |
+| fx01-cart | Shopping Cart Supermarket.jpg | safaritravelplus | https://commons.wikimedia.org/wiki/File:Shopping_Cart_Supermarket.jpg | CC0 |
+| fx02-wall-calendar | WallCalendar.jpg | Claudio Elias | https://commons.wikimedia.org/wiki/File:WallCalendar.jpg | Public domain |
+| fx01-trireme | Trireme (PSF).png | Pearson Scott Foresman | https://commons.wikimedia.org/wiki/File:Trireme_(PSF).png | Public domain |

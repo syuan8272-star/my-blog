@@ -18,7 +18,7 @@ export const TOPICS = {
 } as const;
 export type Topic = keyof typeof TOPICS;
 
-export type Extra = { opts?: string[]; claim?: string; ok?: boolean; t?: string; more?: string; before?: string; after?: string; best?: number; go?: { c: string; r: string }[]; lines?: string[]; ex?: string; img?: string; gif?: string; alt?: string };
+export type Extra = { opts?: string[]; claim?: string; ok?: boolean; t?: string; more?: string; best?: number; go?: { c: string; r: string }[]; lines?: string[]; ex?: string; img?: string; gif?: string; alt?: string };
 export type Card = { id: string; topic: Topic; sub: string; front: string; back: string; x?: Extra };
 
 import { lessons } from './lessons';

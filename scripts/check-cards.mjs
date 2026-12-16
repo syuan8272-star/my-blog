@@ -32,8 +32,7 @@ for (const f of all) {
     if (!str(d.sub) || !str(d.front, 4) || !str(d.back, 4)) bad(f, i, 'missing sub/front/back');
     if (/—|–/.test(line)) bad(f, i, 'em/en dash (use commas, colons or full stops)');
     if (/\{[01]\}|TODO|lorem/i.test(line)) bad(f, i, 'placeholder text');
-    if (t === 'shift') { if (!str(x.before) || !str(x.after)) bad(f, i, 'shift needs before/after'); }
-    else if (t === 'truth') { if (typeof x.ok !== 'boolean') bad(f, i, 'truth needs boolean ok'); else if (!d.back.startsWith(x.ok ? 'Truth' : 'Myth') && !(x.ok && d.back.startsWith('True'))) bad(f, i, 'truth back must start with "Truth"/"True" (ok:true) or "Myth" (ok:false)'); }
+    if (t === 'truth') { if (typeof x.ok !== 'boolean') bad(f, i, 'truth needs boolean ok'); else if (!d.back.startsWith(x.ok ? 'Truth' : 'Myth') && !(x.ok && d.back.startsWith('True'))) bad(f, i, 'truth back must start with "Truth"/"True" (ok:true) or "Myth" (ok:false)'); }
     else if (t === 'branch') {
       if (!Array.isArray(x.go) || x.go.length < 2 || x.go.length > 3 || x.go.some((g) => !str(g.c) || !str(g.r))) bad(f, i, 'branch needs 2-3 go {c,r}');
       else if (!Number.isInteger(x.best) || x.best < 0 || x.best >= x.go.length) bad(f, i, 'branch best out of range');
