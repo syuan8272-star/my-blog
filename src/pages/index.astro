@@ -27,26 +27,9 @@ const shelves = Object.entries(TOPICS)
     </nav>
     <div class="auth">
       <span class="count" id="count"></span>
-      <button class="signin" data-auth-open data-signed-out><Fragment set:html={ICONS.user} />Sign In</button>
-      <span data-signed-in hidden class="who"><span data-user-email></span><button class="signin" data-auth-out>Sign out</button></span>
     </div>
   </header>
 
-  <dialog id="auth-modal">
-    <form id="auth-form">
-      <h2>Sign in or sign up</h2>
-      <input id="auth-email" type="email" placeholder="Email" autocomplete="email" required />
-      <input id="auth-password" type="password" placeholder="Password (6+ chars)" autocomplete="current-password" required />
-      <p id="auth-msg" role="status"></p>
-      <div class="auth-actions">
-        <button type="submit" class="primary">Sign in</button>
-        <button type="button" id="auth-signup">Sign up</button>
-        <button type="button" id="auth-cancel">Cancel</button>
-      </div>
-    </form>
-  </dialog>
-  <script is:inline src="https://cdn.jsdelivr.net/npm/@supabase/supabase-js@2.45.4"></script>
-  <script is:inline src="/signin.js"></script>
 
   <div class="shell">
     <aside class="side" id="side">

@@ -1,0 +1,8 @@
+[{
+      "relation": ["delegate_permission/common.handle_all_urls"],
+      "target": {
+        "namespace": "android_app",
+        "package_name": "app.shengyuan.twa",
+        "sha256_cert_fingerprints": ["C8:E6:4F:D8:8B:58:62:1E:63:6D:FF:C4:AA:E3:8B:4B:95:17:1F:A1:52:82:F0:2A:C0:25:03:43:94:09:53:CC"]
+      }
+    }]
