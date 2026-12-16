@@ -22,6 +22,7 @@ const shelves = Object.entries(TOPICS)
     <a href="/" class="sy-logo">Doom<b>Learner</b></a>
     <nav class="tabs" id="tabs-top">
       <button data-view="home" class="on"><Fragment set:html={ICONS.home} />Home</button>
+      <button data-view="stories"><Fragment set:html={ICONS.story} />Story</button>
       <button data-view="saved"><Fragment set:html={ICONS.bookmark} />Saved</button>
       <button data-view="profile"><Fragment set:html={ICONS.user} />Profile</button>
     </nav>
@@ -43,6 +44,7 @@ const shelves = Object.entries(TOPICS)
 
     <main class="main">
       <section id="home"><div id="feed" tabindex="0" aria-label="Flashcards. Scroll for the next card."></div></section>
+      <section id="stories" hidden></section>
       <section id="saved" hidden></section>
       <section id="profile" hidden></section>
     </main>
@@ -50,7 +52,8 @@ const shelves = Object.entries(TOPICS)
 
   <nav class="tabbar" id="tabs-bottom">
     <button data-view="home" class="on"><Fragment set:html={ICONS.home} />Home</button>
-    <button data-view="saved"><Fragment set:html={ICONS.bookmark} />Saved</button>
+    <button data-view="stories"><Fragment set:html={ICONS.story} />Story</button>
+      <button data-view="saved"><Fragment set:html={ICONS.bookmark} />Saved</button>
     <button data-view="profile"><Fragment set:html={ICONS.user} />Profile</button>
   </nav>
 </Layout>
@@ -364,12 +367,55 @@ const shelves = Object.entries(TOPICS)
   // ---- views (Home / Saved / Profile)
   function show(view) {
     $$('[data-view]').forEach((b) => b.classList.toggle('on', b.dataset.view === view));
-    for (const v of ['home', 'saved', 'profile']) $('#' + v).hidden = v !== view;
+    for (const v of ['home', 'stories', 'saved', 'profile']) $('#' + v).hidden = v !== view;
     document.body.dataset.view = view;
+    put('sy_view', view);
+    if (view === 'stories') renderStories();
     if (view === 'saved') renderSaved();
     if (view === 'profile') renderProfile();
   }
   $$('[data-view]').forEach((b) => b.addEventListener('click', () => show(b.dataset.view)));
+
+  // ---- Stories: hook, image, short description, "Read full story" expands the body in place (stories.json loads on first visit)
+  let storyRows;
+  const storyRead = new Set(get('sy_stories_read', [])); // opened with "Read full story": sinks furthest
+  const storySeen = new Set(get('sy_stories_seen', [])); // scrolled into view: sinks below unseen ones
+  let seenTimer;
+  // a card counts as seen once 60% of it has been on screen; saved a moment later so scrolling stays smooth
+  const seenIO = new IntersectionObserver((es) => {
+    for (const e of es) if (e.isIntersecting) { storySeen.add(e.target.dataset.slug); seenIO.unobserve(e.target); }
+    clearTimeout(seenTimer); seenTimer = setTimeout(() => put('sy_stories_seen', [...storySeen]), 500);
+  }, { root: $('#stories'), threshold: 0.6 });
+  function renderStories() {
+    const box = $('#stories');
+    if (box.childElementCount) return;
+    box.append(el('h1', 'ptitle', 'Stories'));
+    fetch('/stories.json').then((r) => r.json()).then((rows) => {
+      // fresh random order each load (Fisher-Yates); stories already opened sink to the bottom
+      for (let i = rows.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [rows[i], rows[j]] = [rows[j], rows[i]]; }
+      // tiers (each already shuffled): unseen, then seen, then opened
+      const tier = (r) => (storyRead.has(r[0]) ? 2 : storySeen.has(r[0]) ? 1 : 0);
+      storyRows = [0, 1, 2].flatMap((t) => rows.filter((r) => tier(r) === t));
+      const list = el('div'); const more = el('div'); box.append(list, more);
+      let n = 0;
+      const next = () => { for (const r of storyRows.slice(n, n += 12)) list.append(storyCard(r)); if (n >= storyRows.length) io.disconnect(); };
+      const io = new IntersectionObserver((e) => e[0].isIntersecting && next(), { root: box, rootMargin: '800px' });
+      next(); io.observe(more);
+    }).catch(() => box.append(el('p', 'sy-empty', 'Could not load stories. Please refresh.')));
+  }
+  function storyCard([slug, hook, desc, body]) {
+    const c = el('article', 'story'); c.dataset.slug = slug; seenIO.observe(c);
+    const img = el('img'); img.src = '/assets/stories/' + slug + '.jpg'; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+    img.onerror = () => img.remove();
+    const full = el('div', 'full'); full.hidden = true;
+    for (const t of body.split('\n\n')) full.append(el('p', '', t));
+    const btn = el('button', 'sy-btn', 'Read full story');
+    btn.onclick = () => {
+      if (!storyRead.has(slug)) { storyRead.add(slug); put('sy_stories_read', [...storyRead]); } // takes effect on the next refresh, so the list doesn't jump while reading
+      full.hidden = !full.hidden; btn.textContent = full.hidden ? 'Read full story' : 'Show less'; };
+    c.append(el('h3', '', hook), img, el('p', 'desc', desc), full, btn);
+    return c;
+  }
 
   function renderSaved() {
     const box = $('#saved'); box.replaceChildren(el('h1', 'ptitle', 'Saved'));
@@ -404,6 +450,8 @@ const shelves = Object.entries(TOPICS)
     const btns = el('div', 'chips'); btns.append(edit, tg); // .chips = wrapping flex row with gap
     box.append(chips, btns);
   }
+
+  if (get('sy_view', 'home') === 'stories') show('stories'); // refresh while in Story mode: come back to it, not Home
 
   fetch('/cards.json').then((r) => r.json()).then((rows) => {
     for (const [id, topic, sub, front, back, x] of rows) byId[id] = { id, topic, sub, front, back, x };
@@ -445,7 +493,7 @@ const shelves = Object.entries(TOPICS)
 
   .main { flex: 1; min-width: 0; min-height: 0; position: relative; }
   .main > section { position: absolute; inset: 0; }
-  #saved, #profile { overflow-y: auto; padding: 32px; max-width: 760px; margin: 0 auto; width: 100%; box-sizing: border-box; }
+  #stories, #saved, #profile { overflow-y: auto; padding: 32px; max-width: 760px; margin: 0 auto; width: 100%; box-sizing: border-box; }
   #feed { height: 100%; overflow-y: scroll; scroll-snap-type: y mandatory; overscroll-behavior-y: contain; outline: none; scrollbar-width: none; }
   #feed::-webkit-scrollbar { display: none; }
   .slide { height: 100%; box-sizing: border-box; padding: 40px 32px; scroll-snap-align: start; scroll-snap-stop: always; display: flex; justify-content: center; }
@@ -487,6 +535,11 @@ const shelves = Object.entries(TOPICS)
 
   .ptitle { margin: 0 0 24px; font-size: 28px; font-weight: 800; letter-spacing: -.03em; }
   .row { display: flex; gap: 16px; justify-content: space-between; align-items: flex-start; padding: 20px; margin-bottom: 12px; background: #fff; border: 1px solid var(--line); border-radius: 20px; }
+  .story { margin-bottom: 24px; padding: 20px; background: #fff; border: 1px solid var(--line); border-radius: 20px; }
+  .story h3 { margin: 0 0 14px; font-size: 22px; line-height: 1.25; letter-spacing: -.02em; }
+  .story img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 25%; border-radius: 14px; background: #e5e7eb; }
+  .story .desc { margin: 14px 0; color: #4b5563; line-height: 1.5; }
+  .story .full p { margin: 0 0 14px; line-height: 1.7; }
   .row h3 { margin: 12px 0 6px; font-size: 18px; } .row p { margin: 0; color: #4b5563; }
   .rm { border: 1px solid var(--line); border-radius: 99px; background: #fff; padding: 6px 14px; font-size: 12px; font-weight: 600; }
   .stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-bottom: 32px; }
@@ -531,14 +584,15 @@ const shelves = Object.entries(TOPICS)
       .opt { padding: 10px 12px; font-size: 14px; }
       .acts button { height: 38px; }
     }
-    #saved, #profile { padding: 20px; }
+    #stories, #saved, #profile { padding: 20px; }
+    #stories { padding-bottom: 96px; } /* clear the fixed tab bar */
     .acts button { width: 20%; }
     .tabbar { position: fixed; inset: auto 0 0 0; z-index: 10; height: 64px; display: flex; padding-bottom: env(safe-area-inset-bottom); box-sizing: content-box; background: #fff; border-top: 1px solid var(--line); }
     .tabbar button { flex: 1; display: grid; place-content: center; justify-items: center; gap: 2px; border: 0; background: none; color: #9ca3af; font-size: 11px; font-weight: 600; }
     .tabbar svg { font-size: 24px; }
     .tabbar button.on { color: #ec4899; }
     /* feed-only chrome: hide shelves while on Saved/Profile */
-    body[data-view='saved'] .side, body[data-view='profile'] .side { display: none; }
+    body[data-view='stories'] .side, body[data-view='saved'] .side, body[data-view='profile'] .side { display: none; }
   }
 </style>
 
@@ -547,12 +601,12 @@ const shelves = Object.entries(TOPICS)
     & { color-scheme: dark; --line: #262b33; --ink: #f3f4f6; --mute: #9ca3af; }
     &, body { background: #0b0d10; color: #f3f4f6; }
     h1, h2, h3 { color: #f3f4f6; }
-    .sy-top, .side, .tabbar, .sy-card, .opt, .sy-reveal, .row, .rm, .stats div, .search:focus-within { background: #14171c; }
+    .sy-top, .side, .tabbar, .sy-card, .opt, .sy-reveal, .row, .story, .rm, .stats div, .search:focus-within { background: #14171c; }
     .tabs, .clue, .acts, .card-media, .msg, .side li button:hover { background: #1b1f26; }
     .tabs button.on, .acts button.on { background: #262b33; }
     .sy-logo b, .acts button.on { color: #60a5fa; }
     .sy-card { box-shadow: 0 20px 50px -12px #0008, 0 0 0 1px #ffffff10; }
-    .answer, .clue, .msg, .ba-box, .side li button, .row p, .acts button { color: #d1d5db; }
+    .answer, .clue, .msg, .ba-box, .side li button, .row p, .story .desc, .story .full p, .acts button { color: #d1d5db; }
     .take, .msg b, .ba-box b { color: #9ca3af; }
     .side li button.on, .sy-pill, .chip, .sy-btn { background: #e5e7eb; color: #0f172a; }
     .side li button.on span { color: #475569; }
