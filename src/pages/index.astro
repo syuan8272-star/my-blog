@@ -400,17 +400,8 @@ const shelves = Object.entries(TOPICS)
     const chips = el('div', 'chips');
     for (const id of selected) if (TOPICS[id]) chips.append(el('span', 'chip', TOPICS[id].name));
     const edit = el('a', 'sy-btn', 'Edit topic preferences'); edit.href = '/topics';
-    const acct = el('div', 'acct');
-    if (window.syUser) {
-      const o = el('button', 'sy-btn', 'Sign out'); o.dataset.authOut = '';
-      acct.append(el('p', '', 'Signed in as ' + window.syUser.email), o);
-    } else {
-      const i = el('button', 'sy-btn', 'Sign In'); i.dataset.authOpen = '';
-      acct.append(el('p', '', 'Sign in to keep your account.'), i);
-    }
-    box.append(chips, edit, acct);
+    box.append(chips, edit);
   }
-  document.addEventListener('sy-auth', () => { if (!$('#profile').hidden) renderProfile(); });
 
   fetch('/cards.json').then((r) => r.json()).then((rows) => {
     for (const [id, topic, sub, front, back, x] of rows) byId[id] = { id, topic, sub, front, back, x };
@@ -432,19 +423,7 @@ const shelves = Object.entries(TOPICS)
   .sy-logo b { color: #2563eb; }
   .auth { display: flex; align-items: center; gap: 16px; min-width: 90px; justify-content: flex-end; }
   .count { font-size: 13px; color: var(--mute); }
-  .signin { display: flex; align-items: center; gap: 8px; padding: 9px 16px; border: 1px solid var(--line); border-radius: 12px; background: #fff; font-size: 14px; font-weight: 600; }
-  .signin svg { font-size: 16px; }
-  .who { display: flex; align-items: center; gap: 10px; font-size: 13px; color: var(--mute); }
-  .acct { margin-top: 32px; padding-top: 24px; border-top: 1px solid var(--line); } .acct p { margin: 0 0 12px; color: var(--mute); font-size: 14px; }
   .sy-btn { border: 0; cursor: pointer; } .sy-btn + .sy-btn, a.sy-btn { margin-right: 8px; }
-  dialog { margin: auto; width: min(90vw, 360px); padding: 24px; border: 1px solid var(--line); border-radius: 20px; background: #fff; color: var(--ink); }
-  dialog::backdrop { background: #0008; }
-  dialog h2 { margin: 0 0 16px; font-size: 18px; }
-  dialog input { display: block; width: 100%; box-sizing: border-box; margin-bottom: 12px; padding: 12px; border: 1px solid var(--line); border-radius: 12px; font: inherit; }
-  #auth-msg { min-height: 1.2em; margin: 0 0 12px; font-size: 13px; }
-  .auth-actions { display: flex; gap: 8px; }
-  .auth-actions button { padding: 10px 14px; border: 1px solid var(--line); border-radius: 12px; background: #fff; font-weight: 600; }
-  .auth-actions .primary { background: #0f172a; border-color: #0f172a; color: #fff; }
   .tabs { display: flex; gap: 4px; padding: 6px; background: #f3f4f6; border: 1px solid var(--line); border-radius: 16px; }
   .tabs button { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border: 0; border-radius: 12px; background: none; color: var(--mute); font-size: 14px; font-weight: 600; }
   .tabs button.on { background: #fff; color: var(--ink); box-shadow: 0 1px 3px #0001; }
