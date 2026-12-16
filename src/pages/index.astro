@@ -400,7 +400,18 @@ const shelves = Object.entries(TOPICS)
     const chips = el('div', 'chips');
     for (const id of selected) if (TOPICS[id]) chips.append(el('span', 'chip', TOPICS[id].name));
     const edit = el('a', 'sy-btn', 'Edit topic preferences'); edit.href = '/topics';
-    box.append(chips, edit);
+    const tg = el('button', 'sy-btn', '');
+    const dark = () => document.documentElement.dataset.theme === 'dark';
+    const label = () => { tg.textContent = dark() ? 'Switch to light mode' : 'Switch to dark mode'; };
+    tg.onclick = () => {
+      const t = dark() ? 'light' : 'dark';
+      document.documentElement.dataset.theme = t; localStorage.sy_theme = t;
+      document.querySelector('meta[name=theme-color]').content = t === 'dark' ? '#14171c' : '#ffffff';
+      label();
+    };
+    label();
+    const btns = el('div', 'chips'); btns.append(edit, tg); // .chips = wrapping flex row with gap
+    box.append(chips, btns);
   }
 
   fetch('/cards.json').then((r) => r.json()).then((rows) => {
@@ -537,5 +548,29 @@ const shelves = Object.entries(TOPICS)
     .tabbar button.on { color: #ec4899; }
     /* feed-only chrome: hide shelves while on Saved/Profile */
     body[data-view='saved'] .side, body[data-view='profile'] .side { display: none; }
+  }
+</style>
+
+<style is:global>
+  :root[data-theme=dark] {
+    & { color-scheme: dark; --line: #262b33; --ink: #f3f4f6; --mute: #9ca3af; }
+    &, body { background: #0b0d10; color: #f3f4f6; }
+    h1, h2, h3 { color: #f3f4f6; }
+    .sy-top, .side, .tabbar, .sy-card, .opt, .sy-reveal, .row, .rm, .stats div, .search:focus-within { background: #14171c; }
+    .tabs, .clue, .acts, .card-media, .msg, .side li button:hover { background: #1b1f26; }
+    .tabs button.on, .acts button.on { background: #262b33; }
+    .sy-logo b, .acts button.on { color: #60a5fa; }
+    .sy-card { box-shadow: 0 20px 50px -12px #0008, 0 0 0 1px #ffffff10; }
+    .answer, .clue, .msg, .ba-box, .side li button, .row p, .acts button { color: #d1d5db; }
+    .take, .msg b, .ba-box b { color: #9ca3af; }
+    .side li button.on, .sy-pill, .chip, .sy-btn { background: #e5e7eb; color: #0f172a; }
+    .side li button.on span { color: #475569; }
+    .opt:not(:disabled):hover { border-color: #e5e7eb; }
+    .opt.ok { background: #052e22; }
+    .opt.no { background: #3b0d17; }
+    .msg.r { background: #26305c; }
+    .ba-box { background: #3b0d17; }
+    .ba-box.good { background: #052e22; }
+    input[type=range] { accent-color: #e5e7eb; }
   }
 </style>

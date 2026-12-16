@@ -56,3 +56,14 @@ import { TOPICS } from '../data/cards';
   .go:disabled { opacity: .35; cursor: not-allowed; }
   @media (max-width: 767px) { .sy-top { padding: 0 20px; } h1 { font-size: 26px; } .grid { grid-template-columns: 1fr 1fr; } }
 </style>
+<style is:global>
+  :root[data-theme=dark] {
+    & { color-scheme: dark; }
+    &, body { background: #0b0d10; color: #f3f4f6; }
+    .sy-top, .grid button { background: #14171c; border-color: #262b33; color: #f3f4f6; }
+    .sy-logo, h1 { color: #f3f4f6; }
+    .lede, .grid button small { color: #9ca3af; }
+    .grid button.on, .go { background: #e5e7eb; border-color: #e5e7eb; color: #0f172a; }
+    .grid button.on small { color: #475569; }
+  }
+</style>
