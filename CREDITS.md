@@ -1384,3 +1384,18 @@ derivative work: Trizek here or on fr:wp | https://commons.wikimedia.org/wiki/Fi
 | stories/21-tilly-smith-tsunami | Tilly Whim Caves - geograph.org.uk - 7102038.jpg | Wayland Smith | https://commons.wikimedia.org/wiki/File:Tilly_Whim_Caves_-_geograph.org.uk_-_7102038.jpg | CC BY-SA 2.0 |
 | stories/22-lincoln-hall-left-for-dead-everest | CHVRCHES @ Lincoln Hall, Chicago, 6-11-2013 (9071176119).jpg | swimfinfan from Chicago | https://commons.wikimedia.org/wiki/File:CHVRCHES_@_Lincoln_Hall,_Chicago,_6-11-2013_(9071176119).jpg | CC BY-SA 2.0 |
 | stories/22-ed-stafford-walking-the-amazon | 2021 Castaways Sculpture Awards, "The Eye of the Storm" by Ed Stafford 01.jpg | Calistemon | https://commons.wikimedia.org/wiki/File:2021_Castaways_Sculpture_Awards,_%22The_Eye_of_the_Storm%22_by_Ed_Stafford_01.jpg | CC BY-SA 4.0 |
+| stories/28-ross-sea-party-aurora | Shackleton Endurance Aurora map2.png | Finetooth, Like tears in rain, U.S Central Intelligence Agency | https://commons.wikimedia.org/wiki/File:Shackleton_Endurance_Aurora_map2.png | Public domain |
+| stories/29-dick-turpin-york-ride-myth | Dick turpin jumping hornsey tollgate.jpg | George Cruikshank; the book was written by William Harrison Ainsworth | https://commons.wikimedia.org/wiki/File:Dick_turpin_jumping_hornsey_tollgate.jpg | Public domain |
+| stories/29-pony-express-ten-days | Pony Express'60 West bound 1860.jpg | pony express | https://commons.wikimedia.org/wiki/File:Pony_Express%2760_West_bound_1860.jpg | Public domain |
+| stories/29-talaat-pasha-operation-nemesis | Soghomon Tehlirian 1921.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Soghomon_Tehlirian_1921.jpg | Public domain |
+| stories/29-jack-sheppard-newgate-escapes | Jack Sheppard - Thornhill.jpg | James Thornhill | https://commons.wikimedia.org/wiki/File:Jack_Sheppard_-_Thornhill.jpg | Public domain |
+| stories/30-zenger-trial | John Peter Zenger trial.jpg | [Andrew Hamilton defending John Peter Zenger in court, 1734-1735, unknown artist | https://commons.wikimedia.org/wiki/File:John_Peter_Zenger_trial.jpg | Public domain |
+| stories/30-pierson-v-post-fox | Seal of Pierson, Florida.png | Town of Pierson, Florida | https://commons.wikimedia.org/wiki/File:Seal_of_Pierson,_Florida.png | Public domain |
+| stories/30-busby-stoop-chair | Sign for the Busby Stoop - geograph.org.uk - 2147526.jpg | Maigheach-gheal | https://commons.wikimedia.org/wiki/File:Sign_for_the_Busby_Stoop_-_geograph.org.uk_-_2147526.jpg | CC BY-SA 2.0 |
+| stories/31-binti-jua-gorilla-rescue | Binti Jua, Photographed October 2025.jpg | Blodeuwedding | https://commons.wikimedia.org/wiki/File:Binti_Jua,_Photographed_October_2025.jpg | CC0 |
+| stories/31-christian-lion-reunion | CTL OP - ETE.jpg | Emma Towers-Evans | https://commons.wikimedia.org/wiki/File:CTL_OP_-_ETE.jpg | CC BY-SA 4.0 |
+| stories/31-black-footed-ferret-lazarus | Mustela nigripes 2.jpg | USFWS Mountain Prairie | https://commons.wikimedia.org/wiki/File:Mustela_nigripes_2.jpg | Public domain |
+| stories/31-przewalskis-horse-twelve-founders | Przewalskis horse 02.jpg | Claudia Feh | https://commons.wikimedia.org/wiki/File:Przewalskis_horse_02.jpg | CC BY-SA 4.0 |
+| stories/32-hetty-green-witch-of-wall-street | Hetty Green cph.3a42973.jpg | Hollinger &amp; Rockey | https://commons.wikimedia.org/wiki/File:Hetty_Green_cph.3a42973.jpg | Public domain |
+| stories/29-wild-bill-hickok-dead-mans-hand | Wild Bill Hickok sepia (cropped).png | unattributed | https://commons.wikimedia.org/wiki/File:Wild_Bill_Hickok_sepia_(cropped).png | Public domain |
+| stories/32-minamata-disease-dancing-cats | Minamata Disease Cenotaph.jpg | STA3816 | https://commons.wikimedia.org/wiki/File:Minamata_Disease_Cenotaph.jpg | CC BY-SA 3.0 |
