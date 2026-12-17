@@ -390,7 +390,7 @@ const shelves = Object.entries(TOPICS)
     let h = 0; for (const c of slug) h = (h * 31 + c.charCodeAt(0)) % 360;
     const d = el('div', 'bkimg'); d.style.background = `linear-gradient(145deg, hsl(${h} 55% 38%), hsl(${(h + 40) % 360} 60% 22%))`;
     d.append(el('b', '', title), el('span', '', author));
-    const i = el('img'); i.src = '/assets/books/' + slug + '.jpg'; i.alt = title + ' cover'; i.decoding = 'async';
+    const i = el('img'); i.src = '/assets/books/' + slug + '.jpg'; i.alt = title + ' cover'; i.decoding = 'async'; i.loading = 'lazy';
     i.onerror = () => i.remove(); i.onload = () => { if (i.naturalWidth < 50) i.remove(); };
     d.append(i); return d;
   }
@@ -400,16 +400,23 @@ const shelves = Object.entries(TOPICS)
     box.append(el('h1', 'ptitle', 'Books'));
     loadBooks().then((rows) => {
       rows = shuffle(rows.slice()).sort((a, b) => booksRead.has(a[0]) - booksRead.has(b[0])); // unread first
-      for (const r of rows) {
-        const [slug, short, author, hook, desc] = r;
-        const c = el('article', 'story book');
-        const t = el('b', 'btitle', short);
-        const btn = el('button', 'sy-btn', booksRead.has(slug) ? 'Read again' : 'Read book');
-        btn.onclick = () => openBook(r);
-        c.append(t, el('h3', '', hook), cover(slug, short, author), el('p', 'desc', desc), btn);
-        box.append(c);
-      }
-      if (!rows.length) box.append(el('p', 'sy-empty', 'No books yet.'));
+      if (!rows.length) { box.append(el('p', 'sy-empty', 'No books yet.')); return; }
+      // 2000 cards at once would be slow, so render 12 at a time as the list nears its end (same idea as Stories)
+      const list = el('div'), more = el('div'); box.append(list, more);
+      let n = 0;
+      const next = () => {
+        for (const r of rows.slice(n, n += 12)) {
+          const [slug, short, author, hook, desc] = r;
+          const c = el('article', 'story book');
+          const btn = el('button', 'sy-btn', booksRead.has(slug) ? 'Read again' : 'Read book');
+          btn.onclick = () => openBook(r);
+          c.append(el('b', 'btitle', short), el('h3', '', hook), cover(slug, short, author), el('p', 'desc', desc), btn);
+          list.append(c);
+        }
+        if (n >= rows.length) io.disconnect();
+      };
+      const io = new IntersectionObserver((e) => e[0].isIntersecting && next(), { root: box, rootMargin: '800px' });
+      next(); io.observe(more);
     }).catch(() => box.append(el('p', 'sy-empty', 'Could not load books. Please refresh.')));
   }
   function openBook([slug, short, author, , , concepts, takeaways, action]) {
