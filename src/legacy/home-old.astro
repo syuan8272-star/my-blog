@@ -1,0 +1,782 @@
+---
+import Layout from '../layouts/Layout.astro';
+import { allCards, TOPICS } from '../data/cards';
+import { ICONS } from '../data/icons';
+
+const counts: Record<string, number> = {};
+for (const c of allCards) counts[c.topic] = (counts[c.topic] || 0) + 1;
+const shelves = Object.entries(TOPICS)
+  .map(([id, t]) => ({ id, name: t.name, n: counts[id] || 0 }))
+  .sort((a, b) => b.n - a.n);
+---
+<Layout title="DoomLearner | Free Micro-Learning — Beat doomscrolling with knowledge">
+  <!-- first visit: cover (/intro) -> topic picker -> this feed -->
+  <script is:inline>
+    try {
+      if (!localStorage.sy_intro) location.replace('/intro');
+      else if (!JSON.parse(localStorage.sy_topics || '[]').length) location.replace('/topics');
+    } catch (e) {}
+  </script>
+
+  <header class="sy-top">
+    <a href="/" class="sy-logo">Doom<b>Learner</b></a>
+    <nav class="tabs" id="tabs-top">
+      <button data-view="home" class="on"><Fragment set:html={ICONS.home} />Home</button>
+      <button data-view="books"><Fragment set:html={ICONS.book} />Book</button>
+      <button data-view="stories"><Fragment set:html={ICONS.story} />Story</button>
+      <button data-view="saved"><Fragment set:html={ICONS.bookmark} />Saved</button>
+      <button data-view="profile"><Fragment set:html={ICONS.user} />Profile</button>
+    </nav>
+    <div class="auth">
+      <span class="count" id="count"></span>
+    </div>
+  </header>
+
+
+  <div class="shell">
+    <aside class="side" id="side">
+      <label class="search"><Fragment set:html={ICONS.search} /><input id="q" type="search" placeholder="Search cards and topics" autocomplete="off" /></label>
+      <p class="label">Shelves</p>
+      <ul id="shelves">
+        <li><button data-shelf="" class="on">For You</button></li>
+        {shelves.map((s) => <li><button data-shelf={s.id}>{s.name}<span>{s.n}</span></button></li>)}
+      </ul>
+    </aside>
+
+    <main class="main">
+      <section id="home"><div id="feed" tabindex="0" aria-label="Flashcards. Scroll for the next card."></div></section>
+      <section id="books" hidden></section>
+      <section id="stories" hidden></section>
+      <section id="saved" hidden></section>
+      <section id="profile" hidden></section>
+    </main>
+  </div>
+
+  <nav class="tabbar" id="tabs-bottom">
+    <button data-view="home" class="on"><Fragment set:html={ICONS.home} />Home</button>
+    <button data-view="books"><Fragment set:html={ICONS.book} />Book</button>
+      <button data-view="stories"><Fragment set:html={ICONS.story} />Story</button>
+      <button data-view="saved"><Fragment set:html={ICONS.bookmark} />Saved</button>
+    <button data-view="profile"><Fragment set:html={ICONS.user} />Profile</button>
+  </nav>
+</Layout>
+
+<script define:vars={{ TOPICS, ICONS }}>
+  const get = (k, d) => { try { return JSON.parse(localStorage.getItem(k)) ?? d; } catch { return d; } };
+  const put = (k, v) => { try { localStorage.setItem(k, JSON.stringify(v)); } catch {} };
+  const $ = (s) => document.querySelector(s);
+  const $$ = (s) => [...document.querySelectorAll(s)];
+
+  const selected = get('sy_topics', []);
+  const seen = new Set(get('sy_seen', []));
+  const saved = new Set(get('sy_saved', []));
+  const liked = new Set(get('sy_liked', []));
+  const lean = get('sy_lean', {}); // topic -> net likes (+) / dislikes (-)
+  const feed = $('#feed');
+  let pools = {}, last = '', byId = {}, cur = 0, shelf = '', query = '';
+
+  // Chosen topics weigh 10x more; likes/dislikes tilt further; same topic twice in a row is discouraged.
+  function weight(t) {
+    const w = (selected.includes(t) ? 3 : 0.3) * Math.exp(0.35 * Math.max(-4, Math.min(4, lean[t] || 0)));
+    return t === last ? w * 0.3 : w;
+  }
+  const match = (c) => {
+    if (shelf && c.topic !== shelf) return false;
+    const q = query.trim().toLowerCase();
+    return !q || `${c.front} ${c.back} ${TOPICS[c.topic].name} ${c.sub}`.toLowerCase().includes(q);
+  };
+  function buildPools() {
+    pools = {};
+    for (const c of Object.values(byId)) if (!seen.has(c.id) && match(c)) (pools[c.topic] ||= []).push(c);
+    for (const a of Object.values(pools)) for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; }
+  }
+  function next() {
+    let ts = Object.keys(pools).filter((t) => pools[t].length);
+    if (!ts.length) { seen.clear(); put('sy_seen', []); buildPools(); ts = Object.keys(pools).filter((t) => pools[t].length); }
+    if (!ts.length) return null; // nothing matches the search
+    let r = Math.random() * ts.reduce((s, t) => s + weight(t), 0);
+    let pick = ts[ts.length - 1];
+    for (const t of ts) { r -= weight(t); if (r <= 0) { pick = t; break; } }
+    last = pick;
+    return pools[pick].pop();
+  }
+
+  function el(tag, cls, text) { const e = document.createElement(tag); if (cls) e.className = cls; if (text) e.textContent = text; return e; }
+  const iconBtn = (a, label) => { const b = el('button'); b.dataset.a = a; b.setAttribute('aria-label', label); b.innerHTML = ICONS[a === 'like' ? 'up' : a === 'dislike' ? 'down' : a === 'save' ? 'bookmark' : 'share']; return b; };
+
+  // ---- interaction types: chosen per card from its front prefix + a stable hash, so the data stays plain front|back ----
+  const PRE = /^([A-Z][A-Za-z.\- ]{2,22}): /;
+  const kind = (c) => (c.front.match(PRE) || [, 'qa'])[1];
+  const title = (c) => c.front.replace(PRE, '');
+  const short = (c) => c.back.split(/(?<=\.)\s/)[0].replace(/\.$/, '');
+  const shuffle = (a) => { for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
+  // wrong options: same kind of card, same sub-topic first, then same topic
+  function others(c, n, f) {
+    const k = kind(c), mine = f(c);
+    const all = Object.values(byId).filter((d) => d.id !== c.id && d.topic === c.topic && kind(d) === k && f(d) !== mine);
+    const out = [...new Set([...shuffle(all.filter((d) => d.sub === c.sub)), ...shuffle(all.filter((d) => d.sub !== c.sub))].map(f))];
+    return out.slice(0, n);
+  }
+  function quiz(body, opts, right, result, after) {
+    const box = el('div', 'opts'), out = el('p', 'answer'); out.hidden = true;
+    opts.forEach((o, i) => {
+      const b = el('button', 'opt', o);
+      b.onclick = () => {
+        [...box.children].forEach((x, j) => { x.disabled = true; if (j === right) x.classList.add('ok'); });
+        if (i !== right) b.classList.add('no');
+        out.replaceChildren(el('b', '', i === right ? '✓ Correct' : '✗ Not quite'), document.createTextNode(result ? ' — ' + result : ''));
+        out.hidden = false; out.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        after?.(i === right);
+      };
+      box.append(b);
+    });
+    body.append(box, out);
+  }
+  function pickOne(body, c, right, wrongs, result, after) {
+    const opts = shuffle([right, ...wrongs]);
+    quiz(body, opts, opts.indexOf(right), result, after);
+  }
+  function reveal(c, body) {
+    const ans = el('p', 'answer', c.back); ans.hidden = true;
+    const show = el('button', 'sy-reveal', 'Tap to reveal insight');
+    show.onclick = () => { ans.hidden = false; show.remove(); };
+    body.append(el('h2', '', c.front), ans, show);
+  }
+  function slider(c, body) {
+    // "Vague: X Better: Y rule" -> drag from X to Y
+    const m = c.back.match(/^\w+: (.+?) Better: (.+)$/s);
+    if (!m) return false;
+    let after = m[2], rule = '';
+    const q = after.startsWith('"') ? after.indexOf('"', 1) + 1 : after.search(/\.\s/) + 1;
+    if (q > 0 && q < after.length) { rule = after.slice(q).trim(); after = after.slice(0, q); }
+    const stack = el('div', 'ba'), a = el('div', 'ba-box', m[1]), z = el('div', 'ba-box good', after);
+    a.prepend(el('b', '', 'Before')); z.prepend(el('b', '', 'After')); z.style.opacity = 0;
+    stack.append(a, z);
+    const r = el('input'); r.type = 'range'; r.min = 0; r.max = 100; r.value = 0; r.setAttribute('aria-label', 'Drag to transform');
+    const out = el('p', 'answer', rule); out.hidden = true;
+    r.oninput = () => { const v = r.value / 100; z.style.opacity = v; a.style.opacity = 1 - v; out.hidden = !(rule && v > 0.9); };
+    body.append(el('h2', '', c.front), stack, el('p', 'hint', 'Drag to transform'), r, out);
+    return true;
+  }
+  function order(c, body) {
+    // "1) a 2) b 3) c. Takeaway" -> tap the steps in order
+    if (!c.back.startsWith('1)')) return false;
+    const parts = c.back.split(/(?:^|\s)\d+\)\s*/).filter(Boolean);
+    if (parts.length < 3 || parts.length > 7) return false;
+    const end = parts[parts.length - 1].search(/\.\s/); // shortcut: a step containing ". " splits early, fix if a pack needs it
+    let tail = '';
+    if (end > 0) { tail = parts[parts.length - 1].slice(end + 1).trim(); parts[parts.length - 1] = parts[parts.length - 1].slice(0, end + 1); }
+    let mix = shuffle(parts.map((s, i) => [s, i]));
+    if (mix.every(([, i], j) => i === j)) mix = shuffle(mix);
+    let n = 0;
+    const box = el('div', 'opts'), out = el('p', 'answer', tail || 'Nice, that is the right order.'); out.hidden = true;
+    for (const [s, i] of mix) {
+      const b = el('button', 'opt', s);
+      b.onclick = () => {
+        if (i !== n) { b.classList.add('no'); setTimeout(() => b.classList.remove('no'), 500); return; }
+        b.disabled = true; b.classList.add('ok'); b.prepend(el('b', 'num', ++n + '. '));
+        if (n === parts.length) out.hidden = false;
+      };
+      box.append(b);
+    }
+    body.append(el('h2', '', c.front), el('p', 'hint', 'Tap the steps in the right order'), box, out);
+    return true;
+  }
+  // ---- hand-written lessons (src/data/lessons.ts), one renderer per x.t ----
+  // x.img = slug of assets/images/<slug>-480.jpg + -800.jpg, x.gif = slug of assets/gifs/<slug>.gif; x.alt describes it
+  function media(x) {
+    if (!x.img && !x.gif) return [];
+    const i = el('img'); i.alt = x.alt || ''; i.loading = 'lazy'; i.decoding = 'async'; i.width = 800; i.height = 500;
+    if (x.gif) i.src = '/assets/gifs/' + x.gif + '.gif';
+    else { const u = '/assets/images/' + x.img; i.src = u + '-800.jpg'; i.srcset = u + '-480.jpg 480w, ' + u + '-800.jpg 800w'; i.sizes = '(max-width: 560px) 90vw, 480px'; }
+    const f = el('figure', 'card-media'); f.append(i);
+    return [f];
+  }
+  const F = {
+    reveal(c, body) { // 1. tap to reveal a surprise
+      const a = el('div', 'answer'); a.hidden = true;
+      a.append(el('b', '', c.back), el('p', '', c.x.more));
+      const b = el('button', 'sy-reveal', 'Tap to reveal');
+      b.onclick = () => { a.hidden = false; b.remove(); };
+      body.append(el('h2', '', c.front), ...media(c.x), a, b);
+    },
+    truth(c, body) { // 2. truth vs myth, then the full explanation
+      body.append(el('h2', '', c.front), el('p', 'hint', 'Truth or myth?'));
+      quiz(body, ['Truth', 'Myth'], c.x.ok ? 0 : 1, c.back);
+    },
+    branch(c, body) { // 4. scenario: your choice decides what you learn
+      const box = el('div', 'opts'), out = el('div', 'answer'); out.hidden = true;
+      c.x.go.forEach((g, i) => {
+        const b = el('button', 'opt', g.c);
+        b.onclick = () => {
+          [...box.children].forEach((x, j) => { x.disabled = true; if (j === c.x.best) x.classList.add('ok'); });
+          if (i !== c.x.best) b.classList.add('no');
+          out.replaceChildren(el('b', '', i === c.x.best ? '✓ Good call. ' : '✗ Here is what happens. '), document.createTextNode(g.r), el('p', 'take', 'Takeaway: ' + c.back));
+          if (i !== c.x.best) out.append(el('p', 'take', 'Best move: ' + c.x.go[c.x.best].c));
+          out.hidden = false; out.scrollIntoView({ block: 'nearest', behavior: 'smooth' });
+        };
+        box.append(b);
+      });
+      body.append(el('h2', '', c.front), el('p', 'hint', 'What do you do?'), box, out);
+    },
+    chat(c, body) { // 5. dialogue: tap through the lines, then name what went wrong
+      const log = el('div', 'chat'), more = el('button', 'sy-reveal', 'Tap for next line');
+      const rest = [...c.x.lines], quizBox = el('div');
+      const step = () => {
+        const [who, ...t] = rest.shift().split(': ');
+        const m = el('p', 'msg ' + (log.children.length % 2 ? 'r' : 'l')); m.append(el('b', '', who), document.createTextNode(t.join(': ')));
+        log.append(m);
+        if (!rest.length) { more.remove(); quizBox.append(el('p', 'hint', 'What went wrong in this conversation?')); pickOne(quizBox, c, c.x.opts[0], c.x.opts.slice(1), c.back); }
+      };
+      more.onclick = step; step();
+      body.append(el('h2', '', c.front), log, more, quizBox);
+    },
+    spot(c, body) { // 6. here is an example: identify it
+      body.append(el('h2', '', c.front), el('p', 'clue', c.x.ex), el('p', 'hint', 'Pick one'));
+      pickOne(body, c, c.x.opts[0], c.x.opts.slice(1), c.back);
+    },
+  };
+  // Each type returns false (and adds nothing) when the card can't support it, so interact() can fall through.
+  const T = {
+    mc(c, body) { // hand-written options: the first is correct
+      if (!c.x?.opts) return false;
+      body.append(el('p', 'clue', c.front), el('p', 'hint', 'Pick one'));
+      pickOne(body, c, c.x.opts[0], c.x.opts.slice(1), c.back);
+      return true;
+    },
+    judge(c, body) { // hand-written claim that may be right or off
+      if (!c.x?.claim) return false;
+      body.append(el('p', 'hint', c.front), el('p', 'clue', c.x.claim));
+      quiz(body, ['Sounds right', 'Sounds off'], c.x.ok ? 0 : 1, c.back);
+      return true;
+    },
+    myth(c, body) {
+      if (kind(c) !== 'Myth vs. Fact') return false;
+      const right = /^Myth\./.test(c.back) ? 0 : /^Fact\./.test(c.back) ? 2 : 1;
+      body.append(el('h2', '', c.front), el('p', 'hint', 'Myth, fact, or a bit of both?'));
+      quiz(body, ['Myth', 'A bit of both', 'Fact'], right, c.back);
+      return true;
+    },
+    pick(c, body) {
+      const k = kind(c), w = others(c, k === 'Scenario' ? 1 : 2, k === 'Fill the gap' ? short : (d) => d.back);
+      if (w.length < (k === 'Scenario' ? 1 : 2)) return false;
+      const hint = { 'Fill the gap': 'Pick the word that fits', 'Spot the error': 'What is the hidden trap?', Scenario: 'What happens next?' }[k] || 'Pick the best answer';
+      body.append(el('h2', '', c.front), el('p', 'hint', hint));
+      pickOne(body, c, k === 'Fill the gap' ? short(c) : c.back, w, k === 'Fill the gap' ? c.back : '');
+      return true;
+    },
+    tf(c, body) {
+      const w = others(c, 1, (d) => d.back);
+      if (!w.length) return false;
+      const ok = Math.random() < 0.5;
+      body.append(el('h2', '', c.front), el('p', 'hint', 'Does this answer fit?'), el('p', 'clue', ok ? c.back : w[0]));
+      quiz(body, ['Sounds right', 'Sounds off'], ok ? 0 : 1, ok ? 'that is the real answer.' : 'actual answer: ' + c.back);
+      return true;
+    },
+    rev(c, body) { // clue -> name the idea
+      const w = others(c, 2, title);
+      if (kind(c) === 'qa' || w.length < 2) return false;
+      body.append(el('p', 'hint', 'Which idea is this?'), el('p', 'clue', c.back));
+      pickOne(body, c, title(c), w, title(c));
+      return true;
+    },
+    cloze(c, body) { // blank out the key term, offer look-alike words from sibling cards
+      const words = (s) => s.match(/[A-Za-z][A-Za-z'-]{5,}/g) || [];
+      const bad = new Set(words(c.front).map((x) => x.toLowerCase()));
+      const key = words(c.back).filter((x) => !bad.has(x.toLowerCase()) && !STOP.has(x.toLowerCase()) && c.back.split(x).length === 2).sort((x, y) => y.length - x.length)[0];
+      if (!key) return false;
+      const up = /[A-Z]/.test(key[0]), tail = key.slice(-2).toLowerCase();
+      const have = new Set(words(c.back).map((x) => x.toLowerCase()));
+      const sib = Object.values(byId).filter((d) => d.id !== c.id && d.topic === c.topic);
+      const pool = [...new Set([...shuffle(sib.filter((d) => d.sub === c.sub)), ...shuffle(sib.filter((d) => d.sub !== c.sub))].flatMap((d) => words(d.back)))]
+        .filter((x) => /[A-Z]/.test(x[0]) === up && !have.has(x.toLowerCase()) && !STOP.has(x.toLowerCase()) && Math.abs(x.length - key.length) <= 3);
+      const w = [...pool.filter((x) => x.slice(-2).toLowerCase() === tail), ...pool].filter((x, i, a) => a.indexOf(x) === i).slice(0, 2);
+      if (w.length < 2) return false;
+      const clue = el('p', 'clue', c.back.replace(key, '_____'));
+      body.append(el('h2', '', c.front), el('p', 'hint', 'Fill in the blank'), clue);
+      pickOne(body, c, key, w, '', () => { clue.textContent = c.back; });
+      return true;
+    },
+  };
+  const STOP = new Set('because between through without another something someone anything everything however whether before after during against around should would could might their there these those which while where about being having doing using often usually really simply always never other another every'.split(' '));
+  // Auto-made distractors (other cards' answers, look-alike words) never made sense, so cards without
+  // hand-written options only use myth/slider/order, whose options are real, and otherwise reveal.
+  function interact(c, body) {
+    if (F[c.x?.t]) return F[c.x.t](c, body);
+    const k = kind(c);
+    const plan = c.x ? ['mc', 'judge'] : k === 'Myth vs. Fact' ? ['myth'] : k === 'Before and after' ? ['slider'] : k === 'Step by step' ? ['order'] : [];
+    for (const f of plan) if ({ ...T, slider, order }[f](c, body)) return;
+    reveal(c, body);
+  }
+
+  function addCard() {
+    const c = next(); if (!c) return;
+    const t = TOPICS[c.topic];
+    const slide = el('article', 'slide'); slide.dataset.id = c.id; slide.dataset.topic = c.topic;
+    const card = el('div', 'sy-card');
+    const body = el('div', 'cbody');
+    body.append(el('span', 'sy-pill', c.sub || t.name));
+    interact(c, body);
+    const acts = el('div', 'acts');
+    for (const [a, l] of [['share', 'Share'], ['dislike', 'Show less like this'], ['like', 'Like'], ['save', 'Save']]) {
+      const b = iconBtn(a, l);
+      if ((a === 'like' && liked.has(c.id)) || (a === 'save' && saved.has(c.id))) b.classList.add('on');
+      acts.append(b);
+    }
+    card.append(el('div', 'bar'), body, acts);
+    slide.append(card);
+    feed.append(slide);
+    io.observe(slide);
+  }
+  const fill = () => { while (feed.children.length - cur < 6) { const n = feed.children.length; addCard(); if (feed.children.length === n) break; } };
+  const io = new IntersectionObserver((es) => es.forEach((e) => {
+    if (!e.isIntersecting) return;
+    cur = [...feed.children].indexOf(e.target);
+    seen.add(e.target.dataset.id); put('sy_seen', [...seen]);
+    $('#count').textContent = `${seen.size} learned`;
+    fill();
+  }), { root: feed, threshold: 0.6 });
+
+  function reload() {
+    feed.replaceChildren(); cur = 0; buildPools(); fill();
+    if (!feed.children.length) feed.append(el('p', 'sy-empty', 'No cards found.'));
+    feed.scrollTop = 0;
+  }
+
+  feed.addEventListener('click', (e) => {
+    const b = e.target.closest('[data-a]'); if (!b) return;
+    const slide = b.closest('.slide'), id = slide.dataset.id, topic = slide.dataset.topic, a = b.dataset.a;
+    if (a === 'like') { liked.has(id) ? liked.delete(id) : (liked.add(id), lean[topic] = (lean[topic] || 0) + 1); b.classList.toggle('on'); }
+    if (a === 'save') { saved.has(id) ? saved.delete(id) : saved.add(id); b.classList.toggle('on'); }
+    if (a === 'dislike') { lean[topic] = (lean[topic] || 0) - 1; b.classList.add('on'); slide.nextElementSibling?.scrollIntoView({ behavior: 'smooth' }); }
+    if (a === 'share') {
+      const title = slide.querySelector('h2').textContent;
+      if (navigator.share) navigator.share({ title, url: location.origin }).catch(() => {});
+      else navigator.clipboard?.writeText(location.origin);
+    }
+    put('sy_liked', [...liked]); put('sy_saved', [...saved]); put('sy_lean', lean);
+  });
+
+  // ---- shelves + search
+  $('#shelves').addEventListener('click', (e) => {
+    const b = e.target.closest('[data-shelf]'); if (!b) return;
+    shelf = b.dataset.shelf;
+    $$('#shelves button').forEach((x) => x.classList.toggle('on', x === b));
+    show('home'); reload();
+  });
+  let t0;
+  $('#q').addEventListener('input', (e) => { clearTimeout(t0); t0 = setTimeout(() => { query = e.target.value; show('home'); reload(); }, 200); });
+
+  // ---- views (Home / Saved / Profile)
+  function show(view) {
+    $$('[data-view]').forEach((b) => b.classList.toggle('on', b.dataset.view === view));
+    for (const v of ['home', 'books', 'stories', 'saved', 'profile']) $('#' + v).hidden = v !== view;
+    document.body.dataset.view = view;
+    put('sy_view', view);
+    if (view === 'books') renderBooks();
+    if (view === 'stories') renderStories();
+    if (view === 'saved') renderSaved();
+    if (view === 'profile') renderProfile();
+  }
+  $$('[data-view]').forEach((b) => b.addEventListener('click', () => show(b.dataset.view)));
+
+
+  // ---- Books: hook cards -> full-screen reader (cover, one PEEL card per concept, takeaways, action plan) -> "Finish book" adds a gold book to the profile
+  const booksRead = new Set(get('sy_books_read', []));
+  let booksP;
+  const loadBooks = () => (booksP ||= fetch('/books.json').then((r) => r.json()));
+  // cover: text cover underneath (colour from slug) so a missing image still looks intentional
+  function cover(slug, title, author) {
+    let h = 0; for (const c of slug) h = (h * 31 + c.charCodeAt(0)) % 360;
+    const d = el('div', 'bkimg'); d.style.background = `linear-gradient(145deg, hsl(${h} 55% 38%), hsl(${(h + 40) % 360} 60% 22%))`;
+    d.append(el('b', '', title), el('span', '', author));
+    const i = el('img'); i.src = '/assets/books/' + slug + '.jpg'; i.alt = title + ' cover'; i.decoding = 'async'; i.loading = 'lazy';
+    i.onerror = () => i.remove(); i.onload = () => { if (i.naturalWidth < 50) i.remove(); };
+    d.append(i); return d;
+  }
+  function renderBooks() {
+    const box = $('#books');
+    if (box.childElementCount) return;
+    box.append(el('h1', 'ptitle', 'Books'));
+    loadBooks().then((rows) => {
+      rows = shuffle(rows.slice()).sort((a, b) => booksRead.has(a[0]) - booksRead.has(b[0])); // unread first
+      if (!rows.length) { box.append(el('p', 'sy-empty', 'No books yet.')); return; }
+      // 2000 cards at once would be slow, so render 12 at a time as the list nears its end (same idea as Stories)
+      const list = el('div'), more = el('div'); box.append(list, more);
+      let n = 0;
+      const next = () => {
+        for (const r of rows.slice(n, n += 12)) {
+          const [slug, short, author, hook, desc] = r;
+          const c = el('article', 'story book');
+          const btn = el('button', 'sy-btn', booksRead.has(slug) ? 'Read again' : 'Read book');
+          btn.onclick = () => openBook(r);
+          c.append(el('b', 'btitle', short), el('h3', '', hook), cover(slug, short, author), el('p', 'desc', desc), btn);
+          list.append(c);
+        }
+        if (n >= rows.length) io.disconnect();
+      };
+      const io = new IntersectionObserver((e) => e[0].isIntersecting && next(), { root: box, rootMargin: '800px' });
+      next(); io.observe(more);
+    }).catch(() => box.append(el('p', 'sy-empty', 'Could not load books. Please refresh.')));
+  }
+  function openBook([slug, short, author, , , concepts, takeaways, action]) {
+    const n = concepts.length, total = n + 3; // cover + concepts + takeaways + action
+    let i = 0;
+    const ov = el('div', 'reader'); ov.setAttribute('role', 'dialog'); ov.setAttribute('aria-label', short);
+    const bar = el('div', 'rbar'), fill = el('i'); bar.append(fill);
+    const x = el('button', 'rx'); x.innerHTML = ICONS.close; x.setAttribute('aria-label', 'Close');
+    const stage = el('div', 'rstage');
+    const mk = (d) => { const b = el('button', 'rarrow ' + d); b.innerHTML = ICONS[d]; b.setAttribute('aria-label', d === 'left' ? 'Previous' : 'Next'); return b; };
+    const L = mk('left'), R = mk('right');
+    ov.append(bar, x, stage, L, R);
+    const list = (cls, items) => { const u = el('ul', cls); for (const t of items) u.append(el('li', '', t)); return u; };
+    function slide() {
+      const s = el('div', 'rslide');
+      if (i === 0) {
+        s.classList.add('rcover');
+        const cv = cover(slug, short, author); s.append(cv, el('h2', '', short), el('p', 'rby', 'by ' + author), el('p', 'hint', `${n} concepts · tap › to begin`));
+      } else if (i <= n) {
+        const c = concepts[i - 1];
+        s.append(el('span', 'sy-pill', `Concept ${i} of ${n}`), el('h2', '', c.t));
+        for (const [k, name, txt] of [['P', 'Point', c.p], ['E', 'Evidence', c.e], ['E', 'Explanation', c.x], ['L', 'Link', c.l]]) {
+          const row = el('div', 'peel ' + name.toLowerCase()); const b = el('i', '', k);
+          const d = el('div'); d.append(el('small', '', name), el('p', '', txt)); row.append(b, d); s.append(row);
+        }
+      } else if (i === n + 1) {
+        s.append(el('span', 'sy-pill', 'Key takeaways'), el('h2', '', 'What to remember'), list('rlist', takeaways));
+      } else {
+        s.append(el('span', 'sy-pill', 'Action plan'), el('h2', '', 'Start this week'), list('rlist num', action));
+        const f = el('button', 'sy-btn rfinish', 'Finish book'); f.onclick = finish; s.append(f);
+      }
+      return s;
+    }
+    function go(d) {
+      i = Math.max(0, Math.min(total - 1, i + d));
+      stage.replaceChildren(slide()); stage.scrollTop = 0;
+      fill.style.width = ((i + 1) / total) * 100 + '%';
+      L.hidden = i === 0; R.hidden = i === total - 1;
+    }
+    const key = (e) => { if (e.key === 'ArrowRight') go(1); else if (e.key === 'ArrowLeft') go(-1); else if (e.key === 'Escape') close(); };
+    function close() { document.removeEventListener('keydown', key); ov.remove(); }
+    function finish() {
+      const first = !booksRead.has(slug);
+      if (first) { booksRead.add(slug); put('sy_books_read', [...booksRead]); }
+      close(); flyGold(first);
+    }
+    L.onclick = () => go(-1); R.onclick = () => go(1); x.onclick = close;
+    let x0; // swipe
+    stage.addEventListener('touchstart', (e) => { x0 = e.touches[0].clientX; }, { passive: true });
+    stage.addEventListener('touchend', (e) => { const d = e.changedTouches[0].clientX - x0; if (Math.abs(d) > 60) go(d < 0 ? 1 : -1); });
+    document.addEventListener('keydown', key);
+    document.body.append(ov); go(0); R.focus();
+  }
+  // golden book pops up, then flies into the Profile tab; the Profile count is shown as a toast
+  function flyGold(first) {
+    const g = el('div', 'gold-fly'); g.innerHTML = ICONS.book; document.body.append(g);
+    const tab = $$('[data-view=profile]').find((b) => b.offsetParent) || document.body;
+    const r = tab.getBoundingClientRect(), dx = r.left + r.width / 2 - innerWidth / 2, dy = r.top + r.height / 2 - innerHeight / 2;
+    const C = 'translate(-50%,-50%)';
+    const a = g.animate([
+      { transform: `${C} scale(0) rotate(-30deg)`, opacity: 0 },
+      { transform: `${C} scale(1.4) rotate(8deg)`, opacity: 1, offset: .35 },
+      { transform: `${C} scale(1.2) rotate(0)`, opacity: 1, offset: .6 },
+      { transform: `${C} translate(${dx}px,${dy}px) scale(.25)`, opacity: .9 },
+    ], { duration: 1500, easing: 'ease-in-out' });
+    a.onfinish = () => {
+      g.remove(); tab.animate([{ transform: 'scale(1)' }, { transform: 'scale(1.35)', color: '#f5b301' }, { transform: 'scale(1)' }], 500);
+      const t = el('div', 'toast', first ? `Book added to your profile · ${booksRead.size} read` : 'Already in your library');
+      document.body.append(t); setTimeout(() => t.remove(), 2600);
+      if ($('#profile').childElementCount) renderProfile();
+    };
+  }
+
+  // ---- Stories: hook, image, short description, "Read full story" expands the body in place (stories.json loads on first visit)
+  let storyRows;
+  const storyRead = new Set(get('sy_stories_read', [])); // opened with "Read full story": sinks furthest
+  const storySeen = new Set(get('sy_stories_seen', [])); // scrolled into view: sinks below unseen ones
+  let seenTimer;
+  // a card counts as seen once 60% of it has been on screen; saved a moment later so scrolling stays smooth
+  const seenIO = new IntersectionObserver((es) => {
+    for (const e of es) if (e.isIntersecting) { storySeen.add(e.target.dataset.slug); seenIO.unobserve(e.target); }
+    clearTimeout(seenTimer); seenTimer = setTimeout(() => put('sy_stories_seen', [...storySeen]), 500);
+  }, { root: $('#stories'), threshold: 0.6 });
+  function renderStories() {
+    const box = $('#stories');
+    if (box.childElementCount) return;
+    box.append(el('h1', 'ptitle', 'Stories'));
+    fetch('/stories.json').then((r) => r.json()).then((rows) => {
+      // fresh random order each load (Fisher-Yates); stories already opened sink to the bottom
+      for (let i = rows.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [rows[i], rows[j]] = [rows[j], rows[i]]; }
+      // tiers (each already shuffled): unseen, then seen, then opened
+      const tier = (r) => (storyRead.has(r[0]) ? 2 : storySeen.has(r[0]) ? 1 : 0);
+      storyRows = [0, 1, 2].flatMap((t) => rows.filter((r) => tier(r) === t));
+      const list = el('div'); const more = el('div'); box.append(list, more);
+      let n = 0;
+      const next = () => { for (const r of storyRows.slice(n, n += 12)) list.append(storyCard(r)); if (n >= storyRows.length) io.disconnect(); };
+      const io = new IntersectionObserver((e) => e[0].isIntersecting && next(), { root: box, rootMargin: '800px' });
+      next(); io.observe(more);
+    }).catch(() => box.append(el('p', 'sy-empty', 'Could not load stories. Please refresh.')));
+  }
+  function storyCard([slug, hook, desc, body]) {
+    const c = el('article', 'story'); c.dataset.slug = slug; seenIO.observe(c);
+    const img = el('img'); img.src = '/assets/stories/' + slug + '.jpg'; img.alt = ''; img.loading = 'lazy'; img.decoding = 'async';
+    img.onerror = () => img.remove();
+    const full = el('div', 'full'); full.hidden = true;
+    for (const t of body.split('\n\n')) full.append(el('p', '', t));
+    const btn = el('button', 'sy-btn', 'Read full story');
+    btn.onclick = () => {
+      if (!storyRead.has(slug)) { storyRead.add(slug); put('sy_stories_read', [...storyRead]); } // takes effect on the next refresh, so the list doesn't jump while reading
+      full.hidden = !full.hidden; btn.textContent = full.hidden ? 'Read full story' : 'Show less'; };
+    c.append(el('h3', '', hook), img, el('p', 'desc', desc), full, btn);
+    return c;
+  }
+
+  function renderSaved() {
+    const box = $('#saved'); box.replaceChildren(el('h1', 'ptitle', 'Saved'));
+    const list = [...saved].map((id) => byId[id]).filter(Boolean);
+    if (!list.length) { box.append(el('p', 'sy-empty', 'Nothing saved yet. Tap the bookmark on a card.')); return; }
+    for (const c of list) {
+      const row = el('div', 'row');
+      const txt = el('div'); txt.append(el('span', 'sy-pill', c.sub || TOPICS[c.topic].name), el('h3', '', c.front), el('p', '', c.back));
+      const rm = el('button', 'rm', 'Remove');
+      rm.onclick = () => { saved.delete(c.id); put('sy_saved', [...saved]); renderSaved(); };
+      row.append(txt, rm); box.append(row);
+    }
+  }
+  function renderProfile() {
+    const box = $('#profile'); box.replaceChildren(el('h1', 'ptitle', 'Profile'));
+    const stats = el('div', 'stats');
+    for (const [n, l] of [[seen.size, 'Learned'], [saved.size, 'Saved'], [liked.size, 'Liked'], [booksRead.size, 'Books read']]) { const d = el('div'); d.append(el('b', '', String(n)), el('span', '', l)); stats.append(d); }
+    box.append(stats);
+    if (booksRead.size) {
+      box.append(el('p', 'label', 'Your library'));
+      const shelf = el('div', 'chips');
+      loadBooks().then((rows) => { for (const r of rows) if (booksRead.has(r[0])) { const c = el('span', 'chip gold'); c.innerHTML = ICONS.book; c.append(r[1]); shelf.append(c); } });
+      box.append(shelf);
+    }
+    box.append(el('p', 'label', 'Your topics'));
+    const chips = el('div', 'chips');
+    for (const id of selected) if (TOPICS[id]) chips.append(el('span', 'chip', TOPICS[id].name));
+    const edit = el('a', 'sy-btn', 'Edit topic preferences'); edit.href = '/topics';
+    const tg = el('button', 'sy-btn', '');
+    const dark = () => document.documentElement.dataset.theme === 'dark';
+    const label = () => { tg.textContent = dark() ? 'Switch to light mode' : 'Switch to dark mode'; };
+    tg.onclick = () => {
+      const t = dark() ? 'light' : 'dark';
+      document.documentElement.dataset.theme = t; localStorage.sy_theme = t;
+      document.querySelector('meta[name=theme-color]').content = t === 'dark' ? '#14171c' : '#ffffff';
+      label();
+    };
+    label();
+    const btns = el('div', 'chips'); btns.append(edit, tg); // .chips = wrapping flex row with gap
+    box.append(chips, btns);
+  }
+
+  if (['books', 'stories'].includes(get('sy_view', 'home'))) show(get('sy_view')); // refresh while in Book/Story mode: come back to it, not Home
+
+  fetch('/cards.json').then((r) => r.json()).then((rows) => {
+    for (const [id, topic, sub, front, back, x] of rows) byId[id] = { id, topic, sub, front, back, x };
+    reload();
+  }).catch(() => { feed.append(el('p', 'sy-empty', 'Could not load cards. Please refresh.')); });
+</script>
+
+<style is:global>
+  html, body { margin: 0; height: 100%; overflow: hidden; background: #f9fafb; color: #111827; font-family: Inter, ui-sans-serif, system-ui, sans-serif; }
+  [hidden] { display: none !important; }
+  button { font: inherit; color: inherit; cursor: pointer; }
+  h1, h2, h3 { color: #111827; }
+  svg { width: 1em; height: 1em; flex: none; }
+</style>
+<style is:global>
+  :root { --line: #e5e7eb; --ink: #111827; --mute: #6b7280; --nav: 64px; }
+  .sy-top { position: fixed; inset: 0 0 auto 0; height: var(--nav); z-index: 10; display: flex; align-items: center; justify-content: space-between; padding: 0 32px; background: #fff; border-bottom: 1px solid var(--line); }
+  .sy-logo { font-weight: 800; font-size: 20px; letter-spacing: -.03em; color: var(--ink); text-decoration: none; }
+  .sy-logo b { color: #2563eb; }
+  .auth { display: flex; align-items: center; gap: 16px; min-width: 90px; justify-content: flex-end; }
+  .count { font-size: 13px; color: var(--mute); }
+  .sy-btn { border: 0; cursor: pointer; } .sy-btn + .sy-btn, a.sy-btn { margin-right: 8px; }
+  .tabs { display: flex; gap: 4px; padding: 6px; background: #f3f4f6; border: 1px solid var(--line); border-radius: 16px; }
+  .tabs button { display: flex; align-items: center; gap: 8px; padding: 8px 16px; border: 0; border-radius: 12px; background: none; color: var(--mute); font-size: 14px; font-weight: 600; }
+  .tabs button.on { background: #fff; color: var(--ink); box-shadow: 0 1px 3px #0001; }
+  .tabs svg { font-size: 18px; }
+
+  .shell { display: flex; height: 100dvh; padding-top: var(--nav); }
+  .side { width: 300px; flex: none; overflow-y: auto; padding: 24px 16px; background: #fff; border-right: 1px solid var(--line); }
+  .search { display: flex; align-items: center; gap: 10px; padding: 10px 14px; margin-bottom: 24px; border: 1px solid var(--line); border-radius: 12px; color: var(--mute); }
+  .search input { flex: 1; min-width: 0; border: 0; outline: 0; background: none; font: 500 14px inherit; color: var(--ink); }
+  .label { margin: 0 4px 10px; font-size: 11px; font-weight: 700; letter-spacing: .2em; text-transform: uppercase; color: #9ca3af; }
+  .side ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px; }
+  .side li button { display: flex; width: 100%; justify-content: space-between; padding: 12px 14px; border: 0; border-radius: 12px; background: none; text-align: left; font-size: 14px; font-weight: 600; color: #4b5563; }
+  .side li button span { font-size: 12px; font-weight: 500; color: #9ca3af; }
+  .side li button:hover { background: #f3f4f6; }
+  .side li button.on { background: #0f172a; color: #fff; }
+  .side li button.on span { color: #94a3b8; }
+
+  .main { flex: 1; min-width: 0; min-height: 0; position: relative; }
+  .main > section { position: absolute; inset: 0; }
+  #books, #stories, #saved, #profile { overflow-y: auto; padding: 32px; max-width: 760px; margin: 0 auto; width: 100%; box-sizing: border-box; }
+  #feed { height: 100%; overflow-y: scroll; scroll-snap-type: y mandatory; overscroll-behavior-y: contain; outline: none; scrollbar-width: none; }
+  #feed::-webkit-scrollbar { display: none; }
+  .slide { height: 100%; box-sizing: border-box; padding: 40px 32px; scroll-snap-align: start; scroll-snap-stop: always; display: flex; justify-content: center; }
+  .sy-card { position: relative; display: flex; flex-direction: column; width: 100%; max-width: 760px; overflow: hidden; background: #fff; border-radius: 28px; box-shadow: 0 20px 50px -12px #0002, 0 0 0 1px #0000000a; }
+  .bar { height: 4px; flex: none; background: linear-gradient(90deg, #34d399 50%, #fb7185 50%); }
+  .cbody { flex: 1; display: flex; flex-direction: column; align-items: flex-start; padding: 32px 36px; overflow-y: auto; }
+  .sy-pill { display: inline-block; padding: 6px 14px; border-radius: 99px; background: #0f172a; color: #fff; font-size: 11px; font-weight: 800; letter-spacing: .12em; text-transform: uppercase; }
+  h2 { margin: 20px 0 20px; font-size: clamp(28px, 4vw, 40px); line-height: 1.1; font-weight: 800; letter-spacing: -.04em; }
+  .answer { margin: 0; font-size: 19px; line-height: 1.6; color: #374151; }
+  .hint { margin: 4px 0 0; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #9ca3af; }
+  .clue { white-space: pre-wrap; margin: 0; padding: 14px 16px; border-radius: 14px; background: #f3f6fb; font-size: 17px; line-height: 1.5; color: #374151; }
+  .opts, .ba, .clue, input[type=range] { align-self: stretch; }
+  .opts { display: grid; gap: 10px; margin: 8px 0; }
+  .opt { padding: 14px 16px; border: 1.5px solid var(--line); border-radius: 14px; background: #fff; text-align: left; font-family: inherit; font-size: 16px; font-weight: 600; line-height: 1.4; color: var(--ink); }
+  .opt { min-height: 44px; touch-action: manipulation; }
+  input[type=range] { min-height: 44px; }
+  .opt:not(:disabled):hover { border-color: #0f172a; }
+  .opt.ok { border-color: #10b981; background: #ecfdf5; opacity: 1; }
+  .opt.no { border-color: #f43f5e; background: #fff1f2; }
+  .opt:disabled:not(.ok):not(.no) { opacity: .5; }
+  .num { color: #10b981; }
+  .take { margin: 8px 0 0; font-size: 15px; color: #6b7280; }
+  .chat { display: grid; gap: 8px; align-self: stretch; }
+  .msg { margin: 0; max-width: 85%; padding: 10px 14px; border-radius: 16px; font-size: 16px; line-height: 1.45; background: #f3f4f6; color: #374151; }
+  .msg.r { justify-self: end; background: #e0e7ff; }
+  .msg b { display: block; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #6b7280; }
+  .ba { display: grid; }
+  .ba-box { grid-area: 1 / 1; padding: 14px 16px; border-radius: 14px; background: #fff1f2; font-size: 17px; line-height: 1.5; color: #374151; }
+  .ba-box.good { background: #ecfdf5; }
+  .ba-box b { display: block; margin-bottom: 4px; font-size: 11px; letter-spacing: .14em; text-transform: uppercase; color: #6b7280; }
+  input[type=range] { width: 100%; accent-color: #0f172a; }
+  .card-media { margin: 14px auto; width: 100%; max-width: 480px; aspect-ratio: 16 / 10; border-radius: 12px; overflow: hidden; background: #f3f4f6; }
+  .card-media img { display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 25%; }
+  .sy-reveal { margin: auto; padding: 8px 20px; border: 1px solid var(--line); border-radius: 99px; background: #fff; font-size: 11px; font-weight: 700; letter-spacing: .14em; text-transform: uppercase; color: #9ca3af; }
+  .acts { flex: none; display: flex; justify-content: space-around; margin: 8px 12px 12px; padding: 4px; background: #f3f6fb; border: 1px solid var(--line); border-radius: 20px; }
+  .acts button { width: 64px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 14px; background: none; color: #4b5563; font-size: 20px; }
+  .acts button.on { background: #fff; color: #2563eb; box-shadow: 0 1px 3px #0002; }
+  .sy-empty { margin: 40px auto; text-align: center; color: var(--mute); }
+
+  .ptitle { margin: 0 0 24px; font-size: 28px; font-weight: 800; letter-spacing: -.03em; }
+  .row { display: flex; gap: 16px; justify-content: space-between; align-items: flex-start; padding: 20px; margin-bottom: 12px; background: #fff; border: 1px solid var(--line); border-radius: 20px; }
+  .story { margin-bottom: 24px; padding: 20px; background: #fff; border: 1px solid var(--line); border-radius: 20px; }
+  .story h3 { margin: 0 0 14px; font-size: 22px; line-height: 1.25; letter-spacing: -.02em; }
+  .story img { display: block; width: 100%; aspect-ratio: 16 / 10; object-fit: cover; object-position: 50% 25%; border-radius: 14px; background: #e5e7eb; }
+  .story .desc { margin: 14px 0; color: #4b5563; line-height: 1.5; }
+  .story .full p { margin: 0 0 14px; line-height: 1.7; }
+  .row h3 { margin: 12px 0 6px; font-size: 18px; } .row p { margin: 0; color: #4b5563; }
+  .rm { border: 1px solid var(--line); border-radius: 99px; background: #fff; padding: 6px 14px; font-size: 12px; font-weight: 600; }
+  .stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; margin-bottom: 32px; }
+  .stats div { padding: 20px; background: #fff; border: 1px solid var(--line); border-radius: 20px; display: grid; gap: 4px; }
+  .stats b { font-size: 28px; letter-spacing: -.03em; } .stats span { font-size: 12px; color: var(--mute); }
+  .chips { display: flex; flex-wrap: wrap; gap: 8px; margin-bottom: 24px; }
+  .chip { padding: 8px 14px; border-radius: 99px; background: #0f172a; color: #fff; font-size: 13px; font-weight: 600; }
+  .sy-btn { display: inline-block; padding: 12px 20px; border-radius: 12px; background: #0f172a; color: #fff; font-size: 14px; font-weight: 600; text-decoration: none; }
+
+  .tabbar { display: none; }
+
+  /* ---- books ---- */
+  .btitle { display: block; margin-bottom: 8px; font-size: 13px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; color: #2563eb; }
+  .bkimg { position: relative; display: flex; flex-direction: column; justify-content: center; gap: 8px; width: 170px; aspect-ratio: 2 / 3; margin: 0 auto; padding: 14px; box-sizing: border-box; border-radius: 4px 10px 10px 4px; overflow: hidden; text-align: center; color: #fff; box-shadow: 0 14px 30px -10px #0006, inset 6px 0 8px -6px #0008; }
+  .bkimg b { font-size: 17px; line-height: 1.15; } .bkimg span { font-size: 11px; opacity: .8; }
+  .bkimg img { position: absolute; inset: 0; width: 100%; height: 100%; object-fit: cover; border-radius: 0; }
+  .story .bkimg { aspect-ratio: 2 / 3; }
+  .reader { position: fixed; inset: 0; z-index: 50; display: flex; flex-direction: column; background: #fff; color: var(--ink); animation: rin .25s ease-out; }
+  @keyframes rin { from { opacity: 0; transform: scale(.98); } }
+  .rbar { height: 4px; background: var(--line); } .rbar i { display: block; height: 100%; width: 0; background: linear-gradient(90deg, #f5b301, #fb7185); transition: width .3s; }
+  .rx { position: absolute; top: 14px; right: 14px; z-index: 2; width: 44px; height: 44px; display: grid; place-items: center; border: 0; border-radius: 50%; background: #f3f4f6; font-size: 22px; }
+  .rstage { flex: 1; overflow-y: auto; display: grid; padding: 56px 88px 40px; }
+  .rslide { align-self: center; justify-self: center; width: 100%; max-width: 720px; animation: rslide .3s ease-out; }
+  @keyframes rslide { from { opacity: 0; transform: translateX(24px); } }
+  .rslide h2 { margin: 16px 0 22px; font-size: clamp(30px, 5vw, 48px); }
+  .rcover { display: flex; flex-direction: column; align-items: center; text-align: center; }
+  .rcover .bkimg { width: min(300px, 62vw); } .rcover h2 { margin-bottom: 4px; }
+  .rby { margin: 0 0 16px; color: var(--mute); font-size: 18px; }
+  .peel { display: flex; gap: 14px; margin: 0 0 14px; padding: 14px 16px; border-radius: 16px; background: #f3f6fb; }
+  .peel i { flex: none; width: 34px; height: 34px; display: grid; place-items: center; border-radius: 10px; background: #0f172a; color: #fff; font-style: normal; font-weight: 800; }
+  .peel small { display: block; font-size: 11px; font-weight: 800; letter-spacing: .14em; text-transform: uppercase; color: #9ca3af; }
+  .peel p { margin: 2px 0 0; font-size: 18px; line-height: 1.5; color: #374151; }
+  .peel.point { background: #fff7e0; } .peel.point i { background: #f5b301; color: #111827; } .peel.point p { font-size: 22px; font-weight: 700; line-height: 1.35; color: var(--ink); }
+  .peel.link { background: #ecfdf5; } .peel.link i { background: #10b981; }
+  .rlist { margin: 0 0 24px; padding: 0; list-style: none; counter-reset: n; display: grid; gap: 12px; }
+  .rlist li { counter-increment: n; padding: 16px 18px 16px 56px; position: relative; border-radius: 16px; background: #f3f6fb; font-size: 19px; line-height: 1.45; color: #374151; }
+  .rlist li::before { content: counter(n); position: absolute; left: 16px; top: 14px; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: #f5b301; color: #111827; font-weight: 800; font-size: 14px; }
+  .rarrow { position: absolute; top: 50%; translate: 0 -50%; z-index: 2; width: 56px; height: 56px; display: grid; place-items: center; border: 0; background: none; font-size: 44px; color: var(--mute); }
+  .rarrow:hover { color: var(--ink); } .rarrow.left { left: 16px; } .rarrow.right { right: 16px; }
+  .rarrow svg { stroke-width: 2.5; }
+  .rfinish { margin: 8px 0 0; padding: 16px 28px; font-size: 17px; background: linear-gradient(135deg, #f5b301, #f59e0b); color: #111827; box-shadow: 0 8px 20px -6px #f5b301aa; }
+  .gold-fly { position: fixed; left: 50%; top: 50%; z-index: 80; width: 120px; height: 120px; color: #f5b301; pointer-events: none; filter: drop-shadow(0 0 22px #f5b301cc); }
+  .gold-fly svg { width: 100%; height: 100%; fill: #fcd34d; stroke-width: 1.5; }
+  .chip.gold { display: inline-flex; align-items: center; gap: 6px; background: #fff7e0; color: #92400e; } .chip.gold svg { color: #f5b301; fill: #fcd34d; }
+  .toast { position: fixed; left: 50%; bottom: 90px; translate: -50% 0; z-index: 90; padding: 12px 20px; border-radius: 99px; background: #111827; color: #fff; font-weight: 600; font-size: 14px; animation: rin .25s; }
+
+  /* ---- mobile: chip shelves on top, bottom tab bar, full-bleed card ---- */
+  @media (max-width: 767px) {
+    :root { --nav: 0px; }
+    .sy-top { display: none; }
+    .shell { flex-direction: column; padding-bottom: 64px; box-sizing: border-box; }
+    .side { width: auto; display: flex; align-items: center; gap: 8px; padding: 10px 12px; overflow: visible; border-right: 0; border-bottom: 1px solid var(--line); }
+    .side .label { display: none; }
+    .side ul { display: flex; flex: 1; gap: 8px; overflow-x: auto; scrollbar-width: none; order: 1; }
+    .side li button { white-space: nowrap; gap: 8px; padding: 9px 16px; border: 1px solid var(--line); border-radius: 99px; font-size: 11px; font-weight: 800; letter-spacing: .1em; text-transform: uppercase; }
+    .side li button span { display: none; }
+    /* search collapses to an icon button that expands on focus */
+    .search { order: 2; margin: 0; padding: 0; width: 40px; height: 40px; justify-content: center; border-radius: 50%; flex: none; transition: width .2s; }
+    .search:focus-within { position: absolute; inset: 8px 12px; width: auto; height: 44px; justify-content: flex-start; padding: 0 14px; background: #fff; z-index: 2; border-radius: 12px; }
+    .search input { width: 0; } .search:focus-within input { width: auto; }
+    .slide { padding: 0; }
+    .sy-card { max-width: none; border-radius: 0; box-shadow: none; }
+    .cbody { padding: 16px 20px; }
+    .cbody h2 { font-size: 24px; margin: 10px 0 8px; }
+    .answer, .clue, .ba-box { font-size: 15.5px; line-height: 1.5; }
+    .clue, .ba-box { padding: 12px 14px; }
+    .opts { gap: 8px; margin: 6px 0; }
+    .opt { padding: 12px 14px; font-size: 15px; }
+    .acts { margin: 4px 10px 8px; }
+    @media (max-height: 700px) {
+      .cbody { padding: 12px 16px; }
+      .cbody h2 { font-size: 20px; margin: 8px 0 6px; }
+      .sy-pill { padding: 4px 10px; font-size: 10px; }
+      .hint { font-size: 10px; }
+      .answer, .clue, .ba-box { font-size: 14px; line-height: 1.45; }
+      .clue, .ba-box { padding: 10px 12px; }
+      .opt { padding: 10px 12px; font-size: 14px; }
+      .acts button { height: 38px; }
+    }
+    #books, #stories, #saved, #profile { padding: 20px; }
+    #books, #stories { padding-bottom: 96px; } /* clear the fixed tab bar */
+    .acts button { width: 20%; }
+    .rstage { padding: 56px 20px 100px; }
+    .rarrow { top: auto; bottom: 18px; translate: 0 0; width: 56px; height: 56px; border-radius: 50%; background: #f3f4f6; }
+    .rarrow.left { left: 20px; } .rarrow.right { right: 20px; }
+    .peel p { font-size: 16px; } .peel.point p { font-size: 18px; } .rlist li { font-size: 16px; }
+    .tabbar { position: fixed; inset: auto 0 0 0; z-index: 10; height: 64px; display: flex; padding-bottom: env(safe-area-inset-bottom); box-sizing: content-box; background: #fff; border-top: 1px solid var(--line); }
+    .tabbar button { flex: 1; display: grid; place-content: center; justify-items: center; gap: 2px; border: 0; background: none; color: #9ca3af; font-size: 11px; font-weight: 600; }
+    .tabbar svg { font-size: 24px; }
+    .tabbar button.on { color: #ec4899; }
+    /* feed-only chrome: hide shelves while on Saved/Profile */
+    body[data-view='books'] .side, body[data-view='stories'] .side, body[data-view='saved'] .side, body[data-view='profile'] .side { display: none; }
+  }
+</style>
+
+<style is:global>
+  :root[data-theme=dark] {
+    & { color-scheme: dark; --line: #262b33; --ink: #f3f4f6; --mute: #9ca3af; }
+    &, body { background: #0b0d10; color: #f3f4f6; }
+    h1, h2, h3 { color: #f3f4f6; }
+    .reader { background: #0b0d10; } .rx, .rarrow { background: #1b1f26; } .peel, .rlist li { background: #1b1f26; } .peel p, .rlist li { color: #d1d5db; } .peel.point { background: #3a2f0b; } .peel.point p { color: #fff; } .peel.link { background: #052e22; } .chip.gold { background: #3a2f0b; color: #fcd34d; } .btitle { color: #60a5fa; }
+    .sy-top, .side, .tabbar, .sy-card, .opt, .sy-reveal, .row, .story, .rm, .stats div, .search:focus-within { background: #14171c; }
+    .tabs, .clue, .acts, .card-media, .msg, .side li button:hover { background: #1b1f26; }
+    .tabs button.on, .acts button.on { background: #262b33; }
+    .sy-logo b, .acts button.on { color: #60a5fa; }
+    .sy-card { box-shadow: 0 20px 50px -12px #0008, 0 0 0 1px #ffffff10; }
+    .answer, .clue, .msg, .ba-box, .side li button, .row p, .story .desc, .story .full p, .acts button { color: #d1d5db; }
+    .take, .msg b, .ba-box b { color: #9ca3af; }
+    .side li button.on, .sy-pill, .chip, .sy-btn { background: #e5e7eb; color: #0f172a; }
+    .side li button.on span { color: #475569; }
+    .opt:not(:disabled):hover { border-color: #e5e7eb; }
+    .opt.ok { background: #052e22; }
+    .opt.no { background: #3b0d17; }
+    .msg.r { background: #26305c; }
+    .ba-box { background: #3b0d17; }
+    .ba-box.good { background: #052e22; }
+    input[type=range] { accent-color: #e5e7eb; }
+  }
+</style>
