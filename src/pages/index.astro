@@ -85,13 +85,18 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     const hash = (s: string) => { let h = 5381; for (const c of s) h = (h * 33) ^ c.charCodeAt(0); return h >>> 0; };
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
-    type Slide = { h?: string; t: string };
+    type Slide = { h?: string; t: string; cut?: { sep: string; min: number } };
     type Item = { id: string; k: 's' | 'b'; slug: string; hook: string; desc: string; body?: string; concepts?: any[]; takeaways?: string[]; action?: string[]; short?: string; img: string; user: string; _s?: Slide[] };
 
     const seen = new Set<string>(get('dl_seen', []));
     const liked = new Set<string>(get('dl_liked', []));
     const saved = new Set<string>(get('dl_saved', []));
     const covers = new Set<string>(JSON.parse($('#app').dataset.covers!));
+    // how often each item has been seen (feed impressions + story opens); counted once per page load
+    const views: Record<string, number> = get('dl_views', {});
+    for (const id of seen) views[id] ??= 1;
+    const counted = new Set<string>();
+    const bump = (id: string) => { if (counted.has(id)) return; counted.add(id); views[id] = (views[id] || 0) + 1; put('dl_views', views); };
     const FEED_BATCH = 5;
     let items: Item[] = [];
     let byId = new Map<string, Item>();
@@ -103,49 +108,36 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       return ['_N_', 'N_', '__N', 'N__'][hash(slug) % 4].replace('N', n);
     };
 
-    // slides never scroll: text is split (stories) or trimmed at sentence ends (books) to fit one screen
-    const MAX = 500;
+    // stories: short pages, long paragraphs are split at sentence ends so nothing needs scrolling
+    const LIM = 480;
     const sents = (t: string) => (t.match(/[^.!?]+(?:[.!?]+["')\]]*|$)\s*/g) || [t]).map((x) => x.trim()).filter(Boolean);
-    const pack = (t: string, n: number) => {
-      const out: string[] = [];
-      let cur = '';
-      for (const x of sents(t)) { if (cur && (cur + ' ' + x).length > n) { out.push(cur); cur = x; } else cur = cur ? cur + ' ' + x : x; }
-      if (cur) out.push(cur);
-      return out;
-    };
-    const trim = (t: string, n: number) => {
-      if (t.length <= n) return t;
-      let o = '';
-      for (const x of sents(t)) { if ((o + ' ' + x).trim().length > n) break; o = (o + ' ' + x).trim(); }
-      return o || t.slice(0, n).replace(/\s+\S*$/, '') + '…';
-    };
-    // share MAX chars between parts (short parts keep everything), so every part survives
-    const fit = (parts: string[]) => {
-      let rem = MAX, left = parts.length;
-      const lim: number[] = [];
-      [...parts.keys()].sort((a, b) => parts[a].length - parts[b].length).forEach((i) => {
-        lim[i] = Math.min(parts[i].length, Math.floor(rem / left)); rem -= lim[i]; left--;
-      });
-      return parts.map((t, i) => trim(t, lim[i]));
-    };
     const chunk = (body: string): Slide[] => {
-      const ps = body.split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean).flatMap((x) => pack(x, MAX));
-      const lim = Math.min(MAX, Math.max(450, body.length / 7));
       const out: Slide[] = [];
       let cur = '';
-      for (const x of ps) {
-        if (cur && (cur + x).length > lim) { out.push({ t: cur }); cur = x; } else cur = cur ? cur + '\n\n' + x : x;
+      const add = (x: string, sep: string) => { if (cur && (cur + sep + x).length > LIM) { out.push({ t: cur }); cur = x; } else cur = cur ? cur + sep + x : x; };
+      for (const para of body.split(/\n\s*\n/).map((x) => x.trim()).filter(Boolean)) {
+        if (para.length <= LIM) add(para, '\n\n');
+        else sents(para).forEach((x, n) => add(x, n ? ' ' : '\n\n'));
       }
       if (cur) out.push({ t: cur });
       return out;
     };
+    // books: concept = point, evidence, explanation, link (labels hidden). If it does not fit the screen, fitSlide drops the link; lists lose their last items
+    const list = (xs: string[], f: (x: string, n: number) => string): Slide => ({ t: xs.map(f).join('\n'), cut: { sep: '\n', min: Math.min(2, xs.length) } });
     const slides = (it: Item): Slide[] => (it._s ||= it.k === 's'
       ? chunk(it.body!)
-      : [{ t: trim(it.desc, MAX) },
-         // PEEL order, labels hidden: point, evidence, explanation, link
-         ...it.concepts!.map((c) => ({ h: c.t, t: fit([c.p, c.e, c.x, c.l].filter(Boolean)).join('\n\n') })),
-         ...(it.takeaways?.length ? [{ h: 'Key takeaways', t: fit(it.takeaways).map((x) => '• ' + x).join('\n') }] : []),
-         ...(it.action?.length ? [{ h: 'Action plan', t: fit(it.action).map((x, n) => `${n + 1}. ${x}`).join('\n') }] : [])]);
+      : [{ t: it.desc },
+         ...it.concepts!.map((c) => { const ps = [c.p, c.e, c.x, c.l].filter(Boolean); return { h: c.t, t: ps.join('\n\n'), cut: { sep: '\n\n', min: Math.max(1, ps.length - 1) } }; }),
+         ...(it.takeaways?.length ? [{ h: 'Key takeaways', ...list(it.takeaways, (x) => '• ' + x) }] : []),
+         ...(it.action?.length ? [{ h: 'Action plan', ...list(it.action, (x, n) => `${n + 1}. ${x}`) }] : [])]);
+    const slideHtml = (s: Slide) => `${s.h ? `<h4>${esc(s.h)}</h4>` : ''}<p${s.cut ? ` data-sep="${s.cut.sep === '\n' ? 'l' : 'p'}" data-min="${s.cut.min}"` : ''}>${esc(s.t)}</p>`;
+    // remove trailing parts until the text fits its box (no scrolling anywhere)
+    const fitSlide = (box: Element) => {
+      const p = box.querySelector('p[data-min]') as HTMLElement | null;
+      if (!p) return;
+      const sep = p.dataset.sep === 'l' ? '\n' : '\n\n', parts = p.textContent!.split(sep);
+      while (box.scrollHeight > box.clientHeight + 1 && parts.length > +p.dataset.min!) { parts.pop(); p.textContent = parts.join(sep); }
+    };
 
     const likes = (it: Item) => 200 + (hash(it.id) % 40000) + (liked.has(it.id) ? 1 : 0);
     const ago = (it: Item) => 1 + (hash(it.id + 't') % 23);
@@ -158,15 +150,17 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       if (!V) return;
       const it = V.list[V.i], s = vSlides(it), sl = s[V.j];
       seen.add(it.id);
+      bump(it.id);
       vEl.innerHTML = `<div class="frame">
         <img class="bg" src="${it.img}" alt="" />
         <div class="shade"></div>
         <div class="bars">${s.map((_, n) => `<i class="${n <= V!.j ? 'on' : ''}"></i>`).join('')}</div>
         <div class="vh"><img src="${it.img}" alt="" /><b>${esc(it.user)}</b><span>${it.k === 's' ? 'Story' : 'Book'}</span>
           <button class="vx" aria-label="Close">${ICONS.x}</button></div>
-        <div class="vt ${V.j === 0 ? 'big' : ''}">${sl.h ? `<h4>${esc(sl.h)}</h4>` : ''}<p>${esc(sl.t)}</p></div>
+        <div class="vt ${V.j === 0 ? 'big' : ''}">${slideHtml(sl)}</div>
         <div class="vf"><span>Send message</span>${ICONS.heart}${ICONS.share}</div>
       </div>`;
+      fitSlide(vEl.querySelector('.vt')!);
     };
     const closeV = () => { V = null; vEl.hidden = true; document.body.style.overflow = ''; put('dl_seen', [...seen]); drawTray(); };
     const openV = (list: Item[], i: number) => { V = { list, i, j: 0 }; vEl.hidden = false; document.body.style.overflow = 'hidden'; drawV(); };
@@ -209,7 +203,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         <div class="ph"><img class="av" src="${it.img}" alt="" loading="lazy" /><b>${esc(it.user)}</b><span class="dim">• ${ago(it)}h</span><button class="ib mr" aria-label="More">${ICONS.dots}</button></div>
         <div class="carw"><div class="car">
           <div class="sl"><img src="${it.img}" alt="" loading="lazy" /></div>
-          ${sl.map((s) => `<div class="sl txt">${s.h ? `<h4>${esc(s.h)}</h4>` : ''}<p>${esc(s.t)}</p></div>`).join('')}
+          ${sl.map((s) => `<div class="sl txt">${slideHtml(s)}</div>`).join('')}
         </div><button class="arr l" hidden aria-label="Previous">${ICONS.l}</button><button class="arr r" aria-label="Next">${ICONS.r}</button></div>
         <div class="act">
           <button class="ib like ${liked.has(it.id) ? 'on' : ''}" aria-label="Like">${ICONS.heart}</button>
@@ -223,10 +217,15 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         <div class="vc dim">View all ${(hash(it.id + 'c') % 900) + 12} comments</div>
       </article>`;
     };
+    const io = new IntersectionObserver((en) => en.forEach((e) => {
+      if (e.isIntersecting) { bump((e.target as HTMLElement).dataset.id!); io.unobserve(e.target); }
+    }), { threshold: 0.6 });
     let shown = 0;
     const loadMore = () => {
       if (shown >= items.length) return;
       $('#feed').insertAdjacentHTML('beforeend', items.slice(shown, shown + FEED_BATCH).map(post).join(''));
+      document.querySelectorAll('.post:not([data-o]) .sl.txt').forEach(fitSlide);
+      document.querySelectorAll('.post:not([data-o])').forEach((p) => { (p as HTMLElement).dataset.o = '1'; io.observe(p); });
       // captions that fit in two lines need no "… more"
       document.querySelectorAll<HTMLElement>('.cap.clamp').forEach((c) => c.scrollHeight <= c.clientHeight + 1 && c.classList.remove('clamp'));
       shown += FEED_BATCH;
@@ -249,7 +248,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         put('dl_saved', [...saved]);
       } else if (t.closest('.arr')) {
         car.scrollBy({ left: t.closest('.arr')!.classList.contains('r') ? car.clientWidth : -car.clientWidth, behavior: 'smooth' });
-      } else if (t.closest('.more')) p.querySelector('.cap')!.classList.remove('clamp');
+      } else if (t.closest('.cap.clamp')) p.querySelector('.cap')!.classList.remove('clamp');
       else if (t.closest('.ph b, .ph .av')) openV([it], 0);
     });
     // swipe position -> dots and arrows
@@ -263,7 +262,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     }, true);
     new IntersectionObserver((en) => en[0].isIntersecting && loadMore(), { rootMargin: '800px' }).observe($('#more'));
 
-    // ---------- grid views (reels = the stories tray, books, saved, profile) ----------
+    // ---------- grid views (reels = every story and book, saved, profile) ----------
     const lists: Record<string, Item[]> = {};
     const grid = (name: string, list: Item[]) => {
       lists[name] = list;
@@ -280,7 +279,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     const show = (v: string) => {
       document.querySelectorAll('.view').forEach((s) => ((s as HTMLElement).hidden = s.id !== 'v-' + v));
       document.querySelectorAll('.ni[data-v]').forEach((b) => b.classList.toggle('on', (b as HTMLElement).dataset.v === v));
-      if (v === 'reels') grid('reels', tray);
+      if (v === 'reels') grid('reels', items);
       if (v === 'books') grid('books', items.filter((i) => i.k === 'b'));
       if (v === 'saved') grid('saved', ids(saved));
       if (v === 'profile') {
@@ -302,7 +301,9 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         id: 'b' + slug, k: 'b', slug, short, hook, desc, concepts, takeaways, action, img: `/assets/books/${slug}.jpg`,
         user: uname(author.split(/\s+(?:with|and|&)\s+|,/i)[0].split(/\s+/), slug),
       }));
-      items = [...S, ...B].sort((a, b) => hash(a.id + 'x') - hash(b.id + 'x'));
+      // fresh random order every load; each past view cuts an item's weight, so seen items drift later
+      const key = new Map([...S, ...B].map((i) => [i.id, -Math.log(Math.random()) * (1 + 3 * (views[i.id] || 0))]));
+      items = [...S, ...B].sort((a, b) => key.get(a.id)! - key.get(b.id)!);
       byId = new Map(items.map((i) => [i.id, i]));
       tray = items.slice(0, 40);
       drawTray();
@@ -363,7 +364,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     .dots{position:absolute;left:50%;translate:-50% 0;display:flex;gap:4px}
     .dots i{width:6px;height:6px;border-radius:50%;background:#555}.dots i.on{background:#0095f6}
     .lk,.cap,.vc{padding:0 12px}.lk{margin:2px 0 6px}
-    .cap{white-space:pre-line}.cap.clamp{position:relative;max-height:36px;overflow:hidden}
+    .cap{white-space:pre-line}.cap.clamp{cursor:pointer;position:relative;max-height:36px;overflow:hidden}
     .cap.clamp .more{position:absolute;right:12px;bottom:0;color:#a8a8a8;padding-left:28px;background:linear-gradient(90deg,transparent,#000 24px)}
     .cap:not(.clamp) .more{display:none}
     .vc{margin-top:6px}
