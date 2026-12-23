@@ -157,13 +157,21 @@ const nav: [string, keyof typeof I, string, boolean][] = [
          ...(it.takeaways?.length ? [{ h: 'Key takeaways', ...list(it.takeaways, (x) => '• ' + x) }] : []),
          ...(it.action?.length ? [{ h: 'Action plan', ...list(it.action, (x, n) => `${n + 1}. ${x}`) }] : [])]);
     const slideHtml = (s: Slide) => `${s.h ? `<h4>${esc(s.h)}</h4>` : ''}<p${s.cut ? ` data-sep="${s.cut.sep === '\n' ? 'l' : 'p'}" data-min="${s.cut.min}"` : ''}>${esc(s.t)}</p>`;
-    // remove trailing parts until the text fits its box (no scrolling anywhere)
+    // Book slides: if the text runs past the bottom of its box, cut the whole last part (the link; last items for lists).
+    // Measures the text's real bottom edge, so a half-visible line counts as overflow. Hidden slides are fitted when shown.
     const fitSlide = (box: Element) => {
       const p = box.querySelector('p[data-min]') as HTMLElement | null;
-      if (!p) return;
-      const sep = p.dataset.sep === 'l' ? '\n' : '\n\n', parts = p.textContent!.split(sep);
-      while (box.scrollHeight > box.clientHeight + 1 && parts.length > +p.dataset.min!) { parts.pop(); p.textContent = parts.join(sep); }
+      if (!p || !box.clientHeight) return;
+      const sep = p.dataset.sep === 'l' ? '\n' : '\n\n', full = (p.dataset.full ||= p.textContent!), parts = full.split(sep);
+      const pad = parseFloat(getComputedStyle(box).paddingBottom) || 0;
+      const over = () => p.getBoundingClientRect().bottom > box.getBoundingClientRect().bottom - pad + 0.5;
+      p.textContent = full;
+      while (over() && parts.length > +p.dataset.min!) { parts.pop(); p.textContent = parts.join(sep); }
+      p.dataset.fit = '1';
     };
+    const fitPending = () => document.querySelectorAll('p[data-min]:not([data-fit])').forEach((p) => fitSlide(p.parentElement!));
+    let rz = 0;
+    addEventListener('resize', () => { clearTimeout(rz); rz = setTimeout(() => document.querySelectorAll('p[data-fit]').forEach((p) => fitSlide(p.parentElement!)), 250) as unknown as number; });
 
     const likes = (it: Item) => 200 + (hash(it.id) % 40000) + (liked.has(it.id) ? 1 : 0);
     const ago = (it: Item) => 1 + (hash(it.id + 't') % 23);
@@ -319,6 +327,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         $('#pstats').textContent = `${liked.size} liked · ${saved.size} saved · ${seen.size} viewed`;
         grid('profile', ids(liked));
       }
+      fitPending();
       scrollTo(0, 0);
     };
     const go = (v: string) => {
