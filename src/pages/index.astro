@@ -169,8 +169,10 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       </div>`;
       fitSlide(vEl.querySelector('.vt')!);
     };
-    const closeV = () => { V = null; vEl.hidden = true; document.body.style.overflow = ''; put('dl_seen', [...seen]); drawTray(); };
-    const openV = (list: Item[], i: number) => { V = { list, i, j: 0 }; vEl.hidden = false; document.body.style.overflow = 'hidden'; drawV(); };
+    // the browser/phone Back button closes the viewer first, then returns a tab to Home
+    const closeV = () => history.back();
+    const doClose = () => { V = null; vEl.hidden = true; document.body.style.overflow = ''; put('dl_seen', [...seen]); drawTray(); };
+    const openV = (list: Item[], i: number) => { history.pushState({ viewer: 1 }, ''); V = { list, i, j: 0 }; vEl.hidden = false; document.body.style.overflow = 'hidden'; drawV(); };
     const nextV = () => {
       if (!V) return;
       if (V.j < vSlides(V.list[V.i]).length - 1) V.j++;
@@ -283,7 +285,9 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     });
     const ids = (s: Set<string>) => [...s].map((i) => byId.get(i)).filter(Boolean) as Item[];
 
+    let cur = 'home';
     const show = (v: string) => {
+      cur = v;
       // every press on Home / Reels / Books deals a new order
       if (v === 'home' || v === 'reels' || v === 'books') reshuffle();
       if (v === 'home') { drawTray(); feed.innerHTML = ''; shown = 0; loadMore(); }
@@ -298,8 +302,14 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       }
       scrollTo(0, 0);
     };
-    document.querySelectorAll('.ni[data-v]').forEach((b) => b.addEventListener('click', () => show((b as HTMLElement).dataset.v!)));
-    document.querySelector('.logo')!.addEventListener('click', (e) => { e.preventDefault(); show('home'); });
+    const go = (v: string) => {
+      if (v === 'home' && cur !== 'home') return history.back(); // popstate below shows Home
+      if (v !== 'home') cur === 'home' ? history.pushState({ v }, '') : history.replaceState({ v }, '');
+      show(v);
+    };
+    addEventListener('popstate', () => { if (V) doClose(); else if (cur !== 'home') show('home'); });
+    document.querySelectorAll('.ni[data-v]').forEach((b) => b.addEventListener('click', () => go((b as HTMLElement).dataset.v!)));
+    document.querySelector('.logo')!.addEventListener('click', (e) => { e.preventDefault(); go('home'); });
 
     // ---------- boot ----------
     Promise.all([fetch('/stories.json').then((r) => r.json()), fetch('/books.json').then((r) => r.json())]).then(([sr, br]) => {
@@ -330,7 +340,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     .dim{color:#a8a8a8}
     .logo{font:30px/1 "Grand Hotel",cursive;color:#f5f5f5;text-decoration:none}
     /* mobile: top bar + bottom nav */
-    .top{position:sticky;top:0;z-index:5;display:flex;justify-content:space-between;align-items:center;height:60px;padding:0 16px;background:#000;border-bottom:1px solid #262626}
+    .top{display:flex;justify-content:space-between;align-items:center;height:60px;padding:0 16px;background:#000;border-bottom:1px solid #262626}
     .side-logo{display:none}
     .nav{position:fixed;left:0;right:0;bottom:0;z-index:6;display:flex;justify-content:space-around;height:50px;background:#000;border-top:1px solid #262626;padding-bottom:env(safe-area-inset-bottom)}
     .ni{display:flex;align-items:center;gap:16px;color:#f5f5f5}
