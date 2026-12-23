@@ -326,7 +326,10 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       if (v !== 'home') cur === 'home' ? history.pushState({ v }, '') : history.replaceState({ v }, '');
       show(v);
     };
-    addEventListener('popstate', () => { if (V) doClose(); else if (cur !== 'home') show('home'); });
+    addEventListener('popstate', () => {
+      if (!cc.hidden) return showCrop(false); // Back: crop -> Edit profile -> profile page
+      if (!ep.hidden) { ep.hidden = true; return; }
+      if (V) doClose(); else if (cur !== 'home') show('home'); });
     document.querySelectorAll('.ni[data-v]').forEach((b) => b.addEventListener('click', () => go((b as HTMLElement).dataset.v!)));
     document.querySelector('.logo')!.addEventListener('click', (e) => { e.preventDefault(); go('home'); });
 
@@ -344,9 +347,9 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       $('#epav').style.backgroundImage = draft.pic ? `url(${draft.pic})` : '';
       ep.querySelectorAll<HTMLElement>('.seg button').forEach((b) => b.classList.toggle('on', b.dataset.t === draft.theme));
     };
-    $('#edit').addEventListener('click', () => { draft = { ...prof }; epName.value = prof.name; showCrop(false); drawEp(); ep.hidden = false; });
-    $('#epcancel').addEventListener('click', () => (ep.hidden = true));
-    ep.addEventListener('click', (e) => { if (e.target === ep) ep.hidden = true; });
+    $('#edit').addEventListener('click', () => { draft = { ...prof }; epName.value = prof.name; showCrop(false); drawEp(); history.pushState({ ep: 1 }, ''); ep.hidden = false; });
+    $('#epcancel').addEventListener('click', () => history.back()); // popstate closes it, so the phone Back button does the same
+    ep.addEventListener('click', (e) => { if (e.target === ep) history.back(); });
     ep.querySelector('.seg')!.addEventListener('click', (e) => {
       const b = (e.target as HTMLElement).closest('button');
       if (b) { draft.theme = b.dataset.t!; drawEp(); }
@@ -371,7 +374,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       ci.onload = () => {
         base = S / Math.min(ci.naturalWidth, ci.naturalHeight); z = 1; cz.value = '1';
         ox = (S - ci.naturalWidth * base) / 2; oy = (S - ci.naturalHeight * base) / 2;
-        place(); showCrop(true);
+        place(); history.pushState({ crop: 1 }, ''); showCrop(true);
       };
       ci.src = URL.createObjectURL(f);
       inp.value = ''; // lets the same file be picked again
@@ -382,21 +385,21 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     $('#cv').addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY }; ($('#cv') as HTMLElement).setPointerCapture(e.pointerId); });
     $('#cv').addEventListener('pointermove', (e) => { if (!drag) return; ox += e.clientX - drag.x; oy += e.clientY - drag.y; drag = { x: e.clientX, y: e.clientY }; place(); });
     $('#cv').addEventListener('pointerup', () => (drag = null));
-    $('#cropcancel').addEventListener('click', () => showCrop(false));
+    $('#cropcancel').addEventListener('click', () => history.back());
     $('#cropdone').addEventListener('click', () => {
       const k = base * z, c = document.createElement('canvas');
       c.width = c.height = 256;
       c.getContext('2d')!.drawImage(ci, -ox / k, -oy / k, S / k, S / k, 0, 0, 256, 256);
       draft.pic = c.toDataURL('image/jpeg', 0.85);
       URL.revokeObjectURL(ci.src);
-      showCrop(false); drawEp();
+      drawEp(); history.back();
     });
     ep.querySelector('form')!.addEventListener('submit', (e) => {
       e.preventDefault();
       Object.assign(prof, draft, { name: epName.value.trim() || 'dooomlearner' });
       put('dl_profile', prof);
       applyProfile();
-      ep.hidden = true;
+      history.back();
     });
     applyProfile();
     // the heart at the top right opens the profile page, which lists everything you liked
