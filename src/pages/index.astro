@@ -428,7 +428,8 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     :root{--bg:#000;--fg:#f5f5f5;--bd:#262626;--card:#121212;--dim:#a8a8a8;--btn:#363636;--hover:#1a1a1a}
     [data-theme=light]{--bg:#fff;--fg:#000;--bd:#dbdbdb;--card:#f2f2f2;--dim:#737373;--btn:#efefef;--hover:#f2f2f2}
     .topic{color:var(--fg)}.arr{color:#fff}.tile span{color:#fff}
-    .pav{background-size:cover;background-position:center}
+    /* beats the later `.pav{background:...}` shorthand, which reset size to auto and showed only a corner of the photo */
+    .pav[style]{background-size:cover;background-position:center}
     .modal{position:fixed;inset:0;z-index:60;background:rgba(0,0,0,.65);display:flex;align-items:center;justify-content:center;padding:16px}
     .modal[hidden]{display:none}
     .card{width:min(400px,100%);background:var(--bg);color:var(--fg);border:1px solid var(--bd);border-radius:12px;padding:20px}
@@ -492,7 +493,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     .dots{position:absolute;left:50%;translate:-50% 0;display:flex;gap:4px}
     .dots i{width:6px;height:6px;border-radius:50%;background:#555}.dots i.on{background:#0095f6}
     .lk,.cap,.vc{padding:0 12px}.lk{margin:2px 0 6px}
-    .cap{white-space:pre-line}.cap.clamp{cursor:pointer;position:relative;max-height:36px;overflow:hidden}
+    .cap{white-space:pre-line}.cap.clamp{cursor:pointer;position:relative;max-height:54px;overflow:hidden}
     .cap.clamp .more{position:absolute;right:12px;bottom:0;color:var(--dim);padding-left:28px;background:linear-gradient(90deg,transparent,var(--bg) 24px)}
     .cap:not(.clamp) .more{display:none}
     .vc{margin-top:6px}
