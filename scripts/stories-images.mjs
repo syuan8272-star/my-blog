@@ -19,7 +19,17 @@ async function get(url, tries = 8) {
     await sleep(3000 * (i + 1));
   }
 }
-const api = async (host, params) => (await get(`https://${host}/w/api.php?format=json&${params}`)).json();
+// the API also answers HTTP 200 with {error: ...busy/ratelimit}: wait and retry instead of treating it as "no result"
+const api = async (host, params) => {
+  for (let i = 0; ; i++) {
+    const r = await get(`https://${host}/w/api.php?format=json&${params}`);
+    let j; try { j = JSON.parse(await r.text()); } catch { j = null; } // rate-limit replies are plain text, not JSON
+    const busy = !j || /busy|ratelimit|maxlag/i.test(j.error?.code || '');
+    if (!busy) return j;
+    if (i >= 10) throw new Error('api busy');
+    await sleep(6000 * (i + 1));
+  }
+};
 const clean = (v) => (v?.value || '?').replace(/<[^>]*>/g, '').replace(/\|/g, '/').trim();
 const credit = (s, file, e, url) => appendFileSync(credits, `| stories/${s.slug} | ${file} | ${clean(e.Artist)} | ${url} | ${clean(e.LicenseShortName)} |\n`);
 async function save(s, url) {
@@ -63,5 +73,5 @@ async function one(s) {
   if (++n % 50 === 0) console.log(`${n}/${todo.length}`);
 }
 const q = [...todo];
-await Promise.all(Array.from({ length: 4 }, async () => { for (let s; (s = q.shift()); ) { await one(s); await sleep(150); } }));
+await Promise.all(Array.from({ length: 1 }, async () => { for (let s; (s = q.shift()); ) { await one(s); await sleep(150); } }));
 console.log(fails.join('\n') + `\n${rows.length - fails.length - todo.length + todo.length - fails.length >= 0 ? '' : ''}done: ${fails.length} stories still without an image`);

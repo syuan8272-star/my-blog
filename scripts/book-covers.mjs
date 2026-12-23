@@ -1,7 +1,7 @@
-// Downloads missing covers from Open Library into public/assets/books/<slug>.jpg. Run: node scripts/book-covers.mjs
+// Downloads missing covers from Open Library into public/assets/books/<slug>.jpg. Run: node scripts/book-covers.mjs [file-regex]
 import { readdirSync, readFileSync, existsSync, writeFileSync, mkdirSync } from 'node:fs';
 mkdirSync('public/assets/books', { recursive: true });
-const rows = readdirSync('src/data/books').filter((f) => f.endsWith('.jsonl'))
+const rows = readdirSync('src/data/books').filter((f) => f.endsWith('.jsonl') && new RegExp(process.argv[2] || '').test(f)) // optional arg: only files matching this regex, e.g. '^n[57]-'
   .flatMap((f) => readFileSync(`src/data/books/${f}`, 'utf8').split('\n').filter(Boolean).map((l) => JSON.parse(l)));
 for (const b of rows) {
   const out = `public/assets/books/${b.slug}.jpg`;

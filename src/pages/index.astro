@@ -104,8 +104,8 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     const hash = (s: string) => { let h = 5381; for (const c of s) h = (h * 33) ^ c.charCodeAt(0); return h >>> 0; };
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
-    type Slide = { h?: string; t: string; cut?: { sep: string; min: number } };
-    type Item = { id: string; k: 's' | 'b'; slug: string; hook: string; desc: string; body?: string; concepts?: any[]; takeaways?: string[]; action?: string[]; short?: string; img: string; user: string; _s?: Slide[] };
+    type Slide = { h?: string; k?: string; cover?: boolean; c?: boolean; t: string; cut?: { sep: string; min: number } };
+    type Item = { id: string; k: 's' | 'b' | 'c' | 'p'; slug: string; arc?: string[][]; tl?: string[]; pb?: string[]; ex?: string; why?: string; apply?: string[]; hook: string; desc: string; body?: string; concepts?: any[]; takeaways?: string[]; action?: string[]; short?: string; img: string; user: string; _s?: Slide[] };
 
     const seen = new Set<string>(get('dl_seen', []));
     const liked = new Set<string>(get('dl_liked', []));
@@ -150,13 +150,19 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     };
     // books: concept = point, evidence, explanation, link (labels hidden). If it does not fit the screen, fitSlide drops the link; lists lose their last items
     const list = (xs: string[], f: (x: string, n: number) => string): Slide => ({ t: xs.map(f).join('\n'), cut: { sep: '\n', min: Math.min(2, xs.length) } });
+    const kindLabel = (it: Item) => ({ s: 'Story', b: 'Book', c: 'Concept', p: 'Biography' })[it.k];
     const slides = (it: Item): Slide[] => (it._s ||= it.k === 's'
-      ? chunk(it.body!)
+      ? [{ t: it.hook, c: true }, ...chunk(it.body!)] // stories: hook right after the cover, centred
+      : it.k === 'p'
+      ? [...it.arc!.map(([era, k, t], n) => ({ h: `${['The Early Spark', 'The Pre-Fame Hustle', 'The First Big Break', 'The Crucible', 'The Breakthrough'][n]} · ${era}`, k, t })),
+         { h: 'Career milestones', k: it.tl![0], ...list(it.tl!.slice(1), (x) => '• ' + x) }, { h: 'The Playbook', k: it.pb![0], ...list(it.pb!.slice(1), (x, n) => `${n + 1}. ${x}`) }]
+      : it.k === 'c'
+      ? [{ h: 'What it is', t: it.desc }, { h: 'In real life', t: `${it.ex}\n\nWhy it counts: ${it.why}` }, { h: 'Use it', t: it.apply!.map((x, n) => `${n + 1}. ${x}`).join('\n') }]
       : [{ t: it.desc },
          ...it.concepts!.map((c) => { const ps = [c.p, c.e, c.x, c.l].filter(Boolean); return { h: c.t, t: ps.join('\n\n'), cut: { sep: '\n\n', min: Math.max(1, ps.length - 1) } }; }),
          ...(it.takeaways?.length ? [{ h: 'Key takeaways', ...list(it.takeaways, (x) => '• ' + x) }] : []),
          ...(it.action?.length ? [{ h: 'Action plan', ...list(it.action, (x, n) => `${n + 1}. ${x}`) }] : [])]);
-    const slideHtml = (s: Slide) => `${s.h ? `<h4>${esc(s.h)}</h4>` : ''}<p${s.cut ? ` data-sep="${s.cut.sep === '\n' ? 'l' : 'p'}" data-min="${s.cut.min}"` : ''}>${esc(s.t)}</p>`;
+    const slideHtml = (s: Slide) => `${s.h ? `<h4>${esc(s.h)}</h4>` : ''}${s.k ? `<h5>${esc(s.k)}</h5>` : ''}<p${s.cut ? ` data-sep="${s.cut.sep === '\n' ? 'l' : 'p'}" data-min="${s.cut.min}"` : ''}>${esc(s.t)}</p>`;
     // Book slides: if the text runs past the bottom of its box, cut the whole last part (the link; last items for lists).
     // Measures the text's real bottom edge, so a half-visible line counts as overflow. Hidden slides are fitted when shown.
     const fitSlide = (box: Element) => {
@@ -179,7 +185,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     // ---------- story viewer ----------
     let V: { list: Item[]; i: number; j: number } | null = null;
     const vEl = $('#v');
-    const vSlides = (it: Item): Slide[] => [{ t: it.hook, h: '' }, ...slides(it)];
+    const vSlides = (it: Item): Slide[] => (it.k === 's' ? slides(it) : [it.k === 'p' ? { h: it.hook, t: it.desc, cover: true } : it.k === 'c' ? { h: it.short, t: it.hook, cover: true } : { t: it.hook, h: '' }, ...slides(it)]);
     const drawV = () => {
       if (!V) return;
       const it = V.list[V.i], s = vSlides(it), sl = s[V.j];
@@ -189,9 +195,9 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         <img class="bg" src="${it.img}" alt="" />
         <div class="shade"></div>
         <div class="bars">${s.map((_, n) => `<i class="${n <= V!.j ? 'on' : ''}"></i>`).join('')}</div>
-        <div class="vh"><img src="${it.img}" alt="" /><b>${esc(it.user)}</b><span>${it.k === 's' ? 'Story' : 'Book'}</span>
+        <div class="vh"><img src="${it.img}" alt="" /><b>${esc(it.user)}</b><span>${kindLabel(it)}</span>
           <button class="vx" aria-label="Close">${ICONS.x}</button></div>
-        <div class="vt ${V.j === 0 ? 'big' : ''}">${slideHtml(sl)}</div>
+        <div class="vt ${V.j === 0 ? 'big' : ''}${sl.cover ? ' cvr' : ''}${sl.c ? ' ctr' : ''}">${slideHtml(sl)}${sl.cover ? `<img class="cimg" src="${it.img}" alt="" />` : ''}</div>
         <div class="vf"><span>Send message</span>${ICONS.heart}${ICONS.share}</div>
       </div>`;
       fitSlide(vEl.querySelector('.vt')!);
@@ -238,8 +244,8 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       return `<article class="post" data-id="${it.id}">
         <div class="ph"><img class="av" src="${it.img}" alt="" loading="lazy" /><b>${esc(it.user)}</b><span class="dim">• ${ago(it)}h</span><button class="ib mr" aria-label="More">${ICONS.dots}</button></div>
         <div class="carw"><div class="car">
-          <div class="sl"><img src="${it.img}" alt="" loading="lazy" /></div>
-          ${sl.map((s) => `<div class="sl txt">${slideHtml(s)}</div>`).join('')}
+          ${it.k === 'c' || it.k === 'p' ? `<div class="sl cov${it.k === 'p' ? ' pc' : ''}"><h3>${esc(it.k === 'p' ? it.hook : it.short!)}</h3><p>${esc(it.k === 'p' ? it.desc : it.hook)}</p><img src="${it.img}" alt="" loading="lazy" /></div>` : `<div class="sl"><img src="${it.img}" alt="" loading="lazy" /></div>`}
+          ${sl.map((s) => `<div class="sl txt${it.k === 'c' ? ' cc' : it.k === 'p' ? ' pp' : ''}${s.c ? ' ctr' : ''}">${slideHtml(s)}</div>`).join('')}
         </div><button class="arr l" hidden aria-label="Previous">${ICONS.l}</button><button class="arr r" aria-label="Next">${ICONS.r}</button></div>
         <div class="act">
           <button class="ib like ${liked.has(it.id) ? 'on' : ''}" aria-label="Like">${ICONS.heart}</button>
@@ -415,7 +421,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     $('#topheart').addEventListener('click', () => go('profile'));
 
     // ---------- boot ----------
-    Promise.all([fetch('/stories.json').then((r) => r.json()), fetch('/books.json').then((r) => r.json())]).then(([sr, br]) => {
+    Promise.all([fetch('/stories.json').then((r) => r.json()), fetch('/books.json').then((r) => r.json()), fetch('/concepts.json').then((r) => r.json()).catch(() => []), fetch('/people.json').then((r) => r.json()).catch(() => [])]).then(([sr, br, cr, pr]) => {
       const S: Item[] = sr.map(([slug, hook, desc, body]: string[]) => ({
         id: 's' + slug, k: 's', slug, hook, desc, body, img: `/assets/stories/${slug}.jpg`,
         user: uname(slug.replace(/^\d+-/, '').split('-'), slug),
@@ -424,14 +430,22 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         id: 'b' + slug, k: 'b', slug, short, hook, desc, concepts, takeaways, action, img: `/assets/books/${slug}.jpg`,
         user: uname(author.split(/\s+(?:with|and|&)\s+|,/i)[0].split(/\s+/), slug),
       }));
-      all = [...S, ...B];
+      const C: Item[] = cr.map(([slug, short, topic, hook, desc, ex, why, apply]: any[]) => ({
+        id: 'c' + slug, k: 'c', slug, short, hook, desc, ex, why, apply, img: `/assets/concepts/${slug}.jpg`,
+        user: uname(slug.split('-').filter((w: string) => !/^(the|of|a|an|and|vs)$/.test(w)), slug),
+      }));
+      const P: Item[] = pr.map(([slug, short, role, hook, desc, arc, tl, pb]: any[]) => ({
+        id: 'p' + slug, k: 'p', slug, short, hook, desc, arc, tl, pb, img: `/assets/people/${slug}.jpg`,
+        user: uname(slug.split('-').filter((w: string) => !/^(the|of|a|an|and|vs|de|von|van|al|bin)$/.test(w)), slug),
+      }));
+      all = [...S, ...B, ...C, ...P]; if (location.search === '?p') all = P; // TMPTEST
       reshuffle();
       byId = new Map(items.map((i) => [i.id, i]));
       drawTray();
       loadMore();
       $('#side').innerHTML = `<div class="me"><div class="pav sm"></div><div><b class="pn">dooomlearner</b><div class="dim">Doom-scroll something useful</div></div></div>
         <div class="sg"><b class="dim">Suggested for you</b></div>` +
-        items.slice(40, 45).map((it) => `<div class="me"><img class="av" src="${it.img}" alt="" /><div><b>${esc(it.user)}</b><div class="dim">${it.k === 's' ? 'Story' : 'Book'} · suggested</div></div><button class="fl">Follow</button></div>`).join('');
+        items.slice(40, 45).map((it) => `<div class="me"><img class="av" src="${it.img}" alt="" /><div><b>${esc(it.user)}</b><div class="dim">${kindLabel(it)} · suggested</div></div><button class="fl">Follow</button></div>`).join('');
       applyProfile();
     });
   </script>
@@ -497,6 +511,17 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     .sl>img{width:100%;height:100%;object-fit:cover;display:block}
     .sl.txt{padding:24px 22px;font-size:16px;line-height:24px}
     .sl.txt h4{margin:0 0 10px;font-size:18px}.sl.txt p{margin:0;white-space:pre-line}
+    .sl.txt.ctr{display:flex;flex-direction:column;justify-content:center;text-align:center;padding:32px;font-size:22px;line-height:32px;font-weight:700}
+    .vt.ctr{text-align:center}
+    .sl.cov{display:flex;flex-direction:column;gap:6px;padding:22px 18px 18px;text-align:center;background:var(--card)}
+    .sl.cov h3{margin:0;font-size:25px;line-height:30px}.sl.cov p{margin:0;font-size:14px;line-height:19px;color:var(--dim)}
+    .sl.cov img{flex:1;min-height:0;width:100%;height:auto;margin-top:8px;border-radius:10px;object-fit:cover}
+    .sl.cov.pc h3{font-size:21px;line-height:27px}
+    .sl.txt.pp{font-size:20px;line-height:29px}.sl.txt.pp h4{margin:0 0 8px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#0095f6}.sl.txt.pp h5{margin:0 0 12px;font-size:25px;line-height:31px}
+    .vt h5{margin:0 0 12px;font-size:24px;line-height:30px}
+    .sl.txt.cc{font-size:20px;line-height:29px}.sl.txt.cc h4{margin:0 0 12px;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:#0095f6}
+    .vt h4{margin:0 0 12px}.vt.cvr{text-align:center}.vt.cvr h4{font-size:28px;line-height:34px;text-transform:none;letter-spacing:0;color:inherit}.vt.big.cvr p{font-size:16px;line-height:23px;font-weight:400}
+    .vt .cimg{width:100%;height:42%;margin-top:16px;border-radius:12px;object-fit:cover}
     .arr{position:absolute;top:50%;translate:0 -50%;width:28px;height:28px;border-radius:50%;background:rgba(26,26,26,.8);display:none;align-items:center;justify-content:center}
     .arr.l{left:8px}.arr.r{right:8px}
     .arr svg{width:16px;height:16px}
