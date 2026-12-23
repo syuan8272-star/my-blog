@@ -83,6 +83,13 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         <div class="seg"><button type="button" data-t="dark">Dark</button><button type="button" data-t="light">Light</button></div>
         <div class="go"><button type="button" id="epcancel">Cancel</button><button type="submit" class="save">Save</button></div>
       </form>
+      <div class="card" id="cropcard" hidden>
+        <h3>Crop photo</h3>
+        <div class="cv" id="cv"><img id="cropimg" alt="" draggable="false" /><i></i></div>
+        <p class="dim hint">Drag to move, slide to zoom</p>
+        <input type="range" id="cz" min="1" max="4" step="0.01" value="1" />
+        <div class="go"><button type="button" id="cropcancel">Back</button><button type="button" class="save" id="cropdone">Done</button></div>
+      </div>
     </div>
   </div>
 
@@ -337,28 +344,52 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       $('#epav').style.backgroundImage = draft.pic ? `url(${draft.pic})` : '';
       ep.querySelectorAll<HTMLElement>('.seg button').forEach((b) => b.classList.toggle('on', b.dataset.t === draft.theme));
     };
-    $('#edit').addEventListener('click', () => { draft = { ...prof }; epName.value = prof.name; drawEp(); ep.hidden = false; });
+    $('#edit').addEventListener('click', () => { draft = { ...prof }; epName.value = prof.name; showCrop(false); drawEp(); ep.hidden = false; });
     $('#epcancel').addEventListener('click', () => (ep.hidden = true));
     ep.addEventListener('click', (e) => { if (e.target === ep) ep.hidden = true; });
     ep.querySelector('.seg')!.addEventListener('click', (e) => {
       const b = (e.target as HTMLElement).closest('button');
       if (b) { draft.theme = b.dataset.t!; drawEp(); }
     });
+    // crop: drag to pan, slider/wheel to zoom; the square viewport (S px) is what gets saved at 256px
+    const S = 260, form = ep.querySelector('form')!, cc = $('#cropcard'), ci = $('#cropimg') as HTMLImageElement, cz = $('#cz') as HTMLInputElement;
+    let base = 1, z = 1, ox = 0, oy = 0;
+    const place = () => {
+      const dw = ci.naturalWidth * base * z, dh = ci.naturalHeight * base * z;
+      ox = Math.min(0, Math.max(S - dw, ox)); oy = Math.min(0, Math.max(S - dh, oy));
+      Object.assign(ci.style, { width: dw + 'px', height: dh + 'px', transform: `translate(${ox}px,${oy}px)` });
+    };
+    const zoom = (nz: number) => { // zoom around the viewport centre
+      const k = nz / z, c = S / 2;
+      ox = c - (c - ox) * k; oy = c - (c - oy) * k; z = nz; cz.value = String(nz); place();
+    };
+    const showCrop = (on: boolean) => { cc.hidden = !on; (form as HTMLElement).hidden = on; };
     $('#epbtn').addEventListener('click', () => $('#epfile').click());
-    // shrink the chosen photo to 256px so it fits in localStorage
     $('#epfile').addEventListener('change', (e) => {
-      const f = (e.target as HTMLInputElement).files?.[0];
+      const inp = e.target as HTMLInputElement, f = inp.files?.[0];
       if (!f) return;
-      const img = new Image();
-      img.onload = () => {
-        const c = document.createElement('canvas'), n = Math.min(img.width, img.height);
-        c.width = c.height = 256;
-        c.getContext('2d')!.drawImage(img, (img.width - n) / 2, (img.height - n) / 2, n, n, 0, 0, 256, 256);
-        draft.pic = c.toDataURL('image/jpeg', 0.85);
-        URL.revokeObjectURL(img.src);
-        drawEp();
+      ci.onload = () => {
+        base = S / Math.min(ci.naturalWidth, ci.naturalHeight); z = 1; cz.value = '1';
+        ox = (S - ci.naturalWidth * base) / 2; oy = (S - ci.naturalHeight * base) / 2;
+        place(); showCrop(true);
       };
-      img.src = URL.createObjectURL(f);
+      ci.src = URL.createObjectURL(f);
+      inp.value = ''; // lets the same file be picked again
+    });
+    cz.addEventListener('input', () => zoom(+cz.value));
+    $('#cv').addEventListener('wheel', (e) => { e.preventDefault(); zoom(Math.min(4, Math.max(1, z - e.deltaY / 500))); }, { passive: false });
+    let drag: { x: number; y: number } | null = null;
+    $('#cv').addEventListener('pointerdown', (e) => { drag = { x: e.clientX, y: e.clientY }; ($('#cv') as HTMLElement).setPointerCapture(e.pointerId); });
+    $('#cv').addEventListener('pointermove', (e) => { if (!drag) return; ox += e.clientX - drag.x; oy += e.clientY - drag.y; drag = { x: e.clientX, y: e.clientY }; place(); });
+    $('#cv').addEventListener('pointerup', () => (drag = null));
+    $('#cropcancel').addEventListener('click', () => showCrop(false));
+    $('#cropdone').addEventListener('click', () => {
+      const k = base * z, c = document.createElement('canvas');
+      c.width = c.height = 256;
+      c.getContext('2d')!.drawImage(ci, -ox / k, -oy / k, S / k, S / k, 0, 0, 256, 256);
+      draft.pic = c.toDataURL('image/jpeg', 0.85);
+      URL.revokeObjectURL(ci.src);
+      showCrop(false); drawEp();
     });
     ep.querySelector('form')!.addEventListener('submit', (e) => {
       e.preventDefault();
@@ -405,6 +436,10 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     .card label{display:block;margin:14px 0 6px;font-weight:600}
     .card input[type=text]{width:100%;padding:10px 12px;border-radius:8px;border:1px solid var(--bd);background:var(--card);color:var(--fg);font:inherit}
     .card .row{display:flex;align-items:center;gap:16px}
+    .cv{position:relative;width:260px;height:260px;margin:0 auto;overflow:hidden;background:#000;touch-action:none;cursor:grab;border-radius:4px}
+    .cv img{position:absolute;left:0;top:0;max-width:none;user-select:none}
+    .cv i{position:absolute;inset:0;pointer-events:none;box-shadow:inset 0 0 0 1px rgba(255,255,255,.6);background:radial-gradient(circle,transparent 63%,rgba(0,0,0,.55) 64%)}
+    .hint{text-align:center;margin:8px 0}#cz{width:100%}
     .seg{display:flex;gap:8px}.seg button{flex:1;padding:9px;border-radius:8px;background:var(--btn);font-weight:600}.seg button.on{background:#0095f6;color:#fff}
     .card .go{display:flex;gap:8px;margin-top:20px}.card .go button{flex:1;padding:10px;border-radius:8px;font-weight:600;background:var(--btn)}.card .go .save{background:#0095f6;color:#fff}
 
