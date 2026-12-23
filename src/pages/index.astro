@@ -98,7 +98,14 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     const counted = new Set<string>();
     const bump = (id: string) => { if (counted.has(id)) return; counted.add(id); views[id] = (views[id] || 0) + 1; put('dl_views', views); };
     const FEED_BATCH = 5;
+    let all: Item[] = [];
     let items: Item[] = [];
+    // fresh random order; each past view cuts an item's weight, so seen items drift later
+    const reshuffle = () => {
+      const key = new Map(all.map((i) => [i.id, -Math.log(Math.random()) * (1 + 3 * (views[i.id] || 0))]));
+      items = [...all].sort((a, b) => key.get(a.id)! - key.get(b.id)!);
+      tray = items.slice(0, 40);
+    };
     let byId = new Map<string, Item>();
     let tray: Item[] = [];
 
@@ -277,6 +284,9 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     const ids = (s: Set<string>) => [...s].map((i) => byId.get(i)).filter(Boolean) as Item[];
 
     const show = (v: string) => {
+      // every press on Home / Reels / Books deals a new order
+      if (v === 'home' || v === 'reels' || v === 'books') reshuffle();
+      if (v === 'home') { drawTray(); feed.innerHTML = ''; shown = 0; loadMore(); }
       document.querySelectorAll('.view').forEach((s) => ((s as HTMLElement).hidden = s.id !== 'v-' + v));
       document.querySelectorAll('.ni[data-v]').forEach((b) => b.classList.toggle('on', (b as HTMLElement).dataset.v === v));
       if (v === 'reels') grid('reels', items);
@@ -301,11 +311,9 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         id: 'b' + slug, k: 'b', slug, short, hook, desc, concepts, takeaways, action, img: `/assets/books/${slug}.jpg`,
         user: uname(author.split(/\s+(?:with|and|&)\s+|,/i)[0].split(/\s+/), slug),
       }));
-      // fresh random order every load; each past view cuts an item's weight, so seen items drift later
-      const key = new Map([...S, ...B].map((i) => [i.id, -Math.log(Math.random()) * (1 + 3 * (views[i.id] || 0))]));
-      items = [...S, ...B].sort((a, b) => key.get(a.id)! - key.get(b.id)!);
+      all = [...S, ...B];
+      reshuffle();
       byId = new Map(items.map((i) => [i.id, i]));
-      tray = items.slice(0, 40);
       drawTray();
       loadMore();
       $('#side').innerHTML = `<div class="me"><div class="pav sm"></div><div><b>dooomlearner</b><div class="dim">Doom-scroll something useful</div></div></div>
