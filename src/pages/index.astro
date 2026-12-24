@@ -160,9 +160,8 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       : it.k === 'c'
       ? [{ h: 'What it is', t: it.desc }, { h: 'In real life', t: `${it.ex}\n\nWhy it counts: ${it.why}` }, { h: 'Use it', t: it.apply!.map((x, n) => `${n + 1}. ${x}`).join('\n') }]
       : [{ t: it.desc },
-         ...it.concepts!.map((c) => { const ps = [c.p, c.e, c.x, c.l].filter(Boolean); return { h: c.t, t: ps.join('\n\n'), cut: { sep: '\n\n', min: Math.max(1, ps.length - 1) } }; }),
-         ...(it.takeaways?.length ? [{ h: 'Key takeaways', ...list(it.takeaways, (x) => '• ' + x) }] : []),
-         ...(it.action?.length ? [{ h: 'Action plan', ...list(it.action, (x, n) => `${n + 1}. ${x}`) }] : [])]);
+         ...it.concepts!.map((c) => { const ps = [c.p, c.e, c.x].filter(Boolean); return { h: c.t, t: ps.join('\n\n'), cut: { sep: '\n\n', min: Math.max(1, ps.length - 1) } }; }),
+         ...(it.takeaways?.length ? [{ h: 'Key takeaways', ...list(it.takeaways, (x) => '• ' + x) }] : []),]);
     const slideHtml = (s: Slide) => `${s.h ? `<h4>${esc(s.h)}</h4>` : ''}${s.k ? `<h5>${esc(s.k)}</h5>` : ''}<p${s.cut ? ` data-sep="${s.cut.sep === '\n' ? 'l' : 'p'}" data-min="${s.cut.min}"` : ''}>${esc(s.t)}</p>`;
     // Book slides: if the text runs past the bottom of its box, cut the whole last part (the link; last items for lists).
     // Measures the text's real bottom edge, so a half-visible line counts as overflow. Hidden slides are fitted when shown.
@@ -240,12 +239,12 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     });
 
     const post = (it: Item) => {
-      const sl = slides(it);
+      const sl = it.k === 's' ? slides(it).slice(1) : slides(it); // stories: the hook sits on the cover
       const n = sl.length + 1;
       return `<article class="post" data-id="${it.id}">
         <div class="ph"><img class="av" src="${it.img}" alt="" loading="lazy" /><b>${esc(it.user)}</b><span class="dim">• ${ago(it)}h</span><button class="ib mr" aria-label="More">${ICONS.dots}</button></div>
         <div class="carw"><div class="car">
-          ${it.k === 'c' || it.k === 'p' || it.k === 'b' ? `<div class="sl cov${it.k === 'p' ? ' pc' : it.k === 'b' ? ' bc' : ''}"><h3>${esc(it.k === 'p' ? it.hook : it.short!)}</h3>${it.k === 'b' ? '' : `<p>${esc(it.k === 'p' ? it.desc : it.hook)}</p>`}<img src="${it.img}" alt="" loading="lazy" /></div>` : `<div class="sl"><img src="${it.img}" alt="" loading="lazy" /></div>`}
+          ${`<div class="sl cov${it.k === 'p' ? ' pc' : it.k === 'b' ? ' bc' : it.k === 's' ? ' sc' : ''}"><h3>${esc(it.k === 'p' || it.k === 's' ? it.hook : it.short!)}</h3>${it.k === 'b' || it.k === 's' ? '' : `<p>${esc(it.k === 'p' ? it.desc : it.hook)}</p>`}<img src="${it.img}" alt="" loading="lazy" /></div>`}
           ${sl.map((s) => `<div class="sl txt${it.k === 'c' ? ' cc' : it.k === 'p' ? ' pp' : ''}${s.c ? ' ctr' : ''}">${slideHtml(s)}</div>`).join('')}
         </div><button class="arr l" hidden aria-label="Previous">${ICONS.l}</button><button class="arr r" aria-label="Next">${ICONS.r}</button></div>
         <div class="act">
@@ -427,8 +426,8 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         id: 's' + slug, k: 's', slug, hook, desc, body, img: `/assets/stories/${slug}.jpg`,
         user: uname(slug.replace(/^\d+-/, '').split('-'), slug),
       }));
-      const B: Item[] = br.filter((b: any) => covers.has(b[0])).map(([slug, short, author, hook, desc, concepts, takeaways, action]: any[]) => ({
-        id: 'b' + slug, k: 'b', slug, short, hook, desc, concepts, takeaways, action, img: `/assets/books/${slug}.jpg`,
+      const B: Item[] = br.filter((b: any) => covers.has(b[0])).map(([slug, short, author, hook, desc, concepts, takeaways]: any[]) => ({
+        id: 'b' + slug, k: 'b', slug, short, hook, desc, concepts, takeaways, img: `/assets/books/${slug}.jpg`,
         user: uname(author.split(/\s+(?:with|and|&)\s+|,/i)[0].split(/\s+/), slug),
       }));
       const C: Item[] = cr.map(([slug, short, topic, hook, desc, ex, why, apply]: any[]) => ({
@@ -519,6 +518,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     .sl.cov img{flex:1;min-height:0;width:100%;height:auto;margin-top:8px;border-radius:10px;object-fit:cover}
     .sl.cov.bc img,.vt.bk .cimg{object-fit:contain}
     .vt.bk .cimg{height:62%}
+    .sl.cov.sc h3{font-size:19px;line-height:25px}
     .sl.cov.pc h3{font-size:21px;line-height:27px}
     .sl.txt.pp{font-size:19px;line-height:27px}.sl.txt.pp h4{margin:0 0 8px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#0095f6}.sl.txt.pp h5{margin:0 0 12px;font-size:25px;line-height:31px}
     .vt h5{margin:0 0 12px;font-size:24px;line-height:30px}

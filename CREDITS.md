@@ -6068,3 +6068,510 @@ Later version(s) were uploaded by Cristianocampo93, JJMC89, Ridwan97 at en.wikip
 | stories/48-andy-grove-intel-memory-exit | Intel Inside (3607903903) (cropped).jpg | Steve Jurvetson from Los Altos, USA | https://commons.wikimedia.org/wiki/File:Intel_Inside_(3607903903)_(cropped).jpg | CC BY 2.0 |
 | stories/48-traitorous-eight-fairchild | Fairchild Bldg.jpg | en:User:Dicklyon | https://commons.wikimedia.org/wiki/File:Fairchild_Bldg.jpg | Copyrighted free use |
 | stories/48-boo-com-fashion-flop | Boo-com.png | Boo.com | https://commons.wikimedia.org/wiki/File:Boo-com.png | Public domain |
+| people/preston-tucker | Preston Tucker.png | ? | https://commons.wikimedia.org/wiki/File:Preston_Tucker.png | CC BY-SA 2.5 |
+| stories/51-rene-caillie-timbuktu-disguise | René Caillié.jpg | Amélie Legrand de Saint-Aubin | https://commons.wikimedia.org/wiki/File:Ren%C3%A9_Cailli%C3%A9.jpg | Public domain |
+| stories/51-sara-baartman-journey-home | Saartjie Baartman (portrait).jpg | Wermer, Maréchal, Huet, designers ; C. de Lasteyrie, lithograph ; Etienne Geoffroy Saint-Hilaire, Frédéric Cuvier, authors of the text. Uploaded, stitched and restored by Jebulon | https://commons.wikimedia.org/wiki/File:Saartjie_Baartman_(portrait).jpg | Public domain |
+| stories/51-soweto-uprising-hector-pieterson | Mbuyisa Makhubu carries Hector Pieterson at Soweto Uprising.jpg | Sam Nzima | https://commons.wikimedia.org/wiki/File:Mbuyisa_Makhubu_carries_Hector_Pieterson_at_Soweto_Uprising.jpg | Public domain |
+| stories/51-haile-selassie-league-of-nations | Haile Selassie in full dress (3x4 cropped).jpg | unknown; according to [1] and [2] an official portrait of which b/w copies were distributed by the Ethiopian government | https://commons.wikimedia.org/wiki/File:Haile_Selassie_in_full_dress_(3x4_cropped).jpg | Public domain |
+| stories/51-casement-congo-report-1904 | Celebrated spies and famous mysteries of the great war (1919) (14765772825).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Celebrated_spies_and_famous_mysteries_of_the_great_war_(1919)_(14765772825).jpg | No restrictions |
+| stories/51-anglo-zanzibar-war-38-minutes | AngloZanzibarWar.jpg | Richard Mohun | https://commons.wikimedia.org/wiki/File:AngloZanzibarWar.jpg | Public domain |
+| stories/51-blood-river-voortrekker-laager | Bloedrivier monument.jpg | Renier Maritz | https://commons.wikimedia.org/wiki/File:Bloedrivier_monument.jpg | CC BY-SA 3.0 |
+| stories/51-hurrem-sultan-roxelana | Titian - Portrait of a Woman (La Sultana Rossa).jpg | Workshop of Titian | https://commons.wikimedia.org/wiki/File:Titian_-_Portrait_of_a_Woman_(La_Sultana_Rossa).jpg | Public domain |
+| stories/51-ibn-saud-seizes-riyadh-1902 | Masmak Fort (12753717253).jpg | Francisco Anzola | https://commons.wikimedia.org/wiki/File:Masmak_Fort_(12753717253).jpg | CC BY 2.0 |
+| stories/51-belzoni-strongman-moved-ramesses | G. Belzoni Esq.r (BM 1860,1013.3).jpg | Print made by: Maxim Gauci
+
+Printed by: Charles Joseph Hullmandel | https://commons.wikimedia.org/wiki/File:G._Belzoni_Esq.r_(BM_1860,1013.3).jpg | Public domain |
+| stories/51-abu-simbel-moved-block-by-block | Ramsis, Aswan Governorate, Egypt - panoramio.jpg | youssef_alam | https://commons.wikimedia.org/wiki/File:Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg | CC BY 3.0 |
+| stories/51-sadat-jerusalem-visit-1977 | Anwar Sadat cropped (cropped)(2).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Anwar_Sadat_cropped_(cropped)(2).jpg | Public domain |
+| stories/51-mogadishu-1993-black-hawk-down | Black Hawk Down Super64 over Mogadishu coast.jpg | ? | https://commons.wikimedia.org/wiki/File:Black_Hawk_Down_Super64_over_Mogadishu_coast.jpg | Public domain |
+| stories/51-omdurman-maxims-versus-spears | 21lancers.JPG | Edward Matthew Hale (1852-1924). Original uploader was Raoulduke47 4 January 2007 (original upload date) at en.wikipedia | https://commons.wikimedia.org/wiki/File:21lancers.JPG | Public domain |
+| stories/51-tsavo-man-eating-lions-1898 | Lionsoftsavo2008.jpg | Superx308 Jeffrey Jung email: superx308 at gmail.com | https://commons.wikimedia.org/wiki/File:Lionsoftsavo2008.jpg | CC BY-SA 3.0 |
+| stories/51-cullinan-diamond-premier-mine | Rough cullinan diamond.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Rough_cullinan_diamond.jpg | Public domain |
+| stories/51-benin-expedition-1897-bronzes | Benin brass plaque 03 (cropped).jpg | ? | https://commons.wikimedia.org/wiki/File:Benin_brass_plaque_03_(cropped).jpg | CC BY-SA 3.0 |
+| stories/51-ranavalona-madagascar-tangena | Ranavalona I.jpg | Philippe-Auguste Ramanankirahina (1860-1915) | https://commons.wikimedia.org/wiki/File:Ranavalona_I.jpg | Public domain |
+| stories/51-almasy-cave-of-swimmers | Almásy László, Abu Ramla, a Homok Atyja.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Alm%C3%A1sy_L%C3%A1szl%C3%B3,_Abu_Ramla,_a_Homok_Atyja.jpg | Public domain |
+| stories/51-halabja-chemical-attack-1988 | Omer Khawar and his infant by Mehdi Jamshidi.jpg | Mehdi Jamshidi | https://commons.wikimedia.org/wiki/File:Omer_Khawar_and_his_infant_by_Mehdi_Jamshidi.jpg | Public domain |
+| stories/51-grand-mosque-seizure-mecca-1979 | Saudi soldiers, Mecca, 1979.JPG | Not cited. | https://commons.wikimedia.org/wiki/File:Saudi_soldiers,_Mecca,_1979.JPG | Public domain |
+| stories/51-seretse-khama-ruth-royal-marriage | Seretse Khama 1977 (2).png | European Communities
+Director: Allan Watson
+
+Architect: Jean Polak,Jean Gilson,Lucien De Vestel,André Polak | https://commons.wikimedia.org/wiki/File:Seretse_Khama_1977_(2).png | CC BY 4.0 |
+| people/william-wallace | WilliamWallaceByDavidofBuchan.jpg | 11th Earl of Buchan, David Stuart Erskine, | https://commons.wikimedia.org/wiki/File:WilliamWallaceByDavidofBuchan.jpg | Public domain |
+| stories/51-kamkwamba-windmill-malawi | William Kamkwamba at TED in 2007.jpg | Erik (HASH) Hersman from Orlando | https://commons.wikimedia.org/wiki/File:William_Kamkwamba_at_TED_in_2007.jpg | CC BY 2.0 |
+| people/grigory-potemkin | Princepotemkin.jpg | After Johann Baptist von Lampi the Elder | https://commons.wikimedia.org/wiki/File:Princepotemkin.jpg | Public domain |
+| stories/51-yaa-asantewaa-golden-stool-war | Ejisu Roundabout.jpg | Noahalorwu | https://commons.wikimedia.org/wiki/File:Ejisu_Roundabout.jpg | CC BY-SA 4.0 |
+| stories/51-turkana-boy-skeleton-nariokotome | Richard Leakey (1986).jpg | Rob Bogaerts / Anefo | https://commons.wikimedia.org/wiki/File:Richard_Leakey_(1986).jpg | CC BY 4.0 |
+| stories/51-timbuktu-manuscripts-smuggled-out | Timbuktu-manuscripts-astronomy-mathematics.jpg | Elias Altmimi | https://commons.wikimedia.org/wiki/File:Timbuktu-manuscripts-astronomy-mathematics.jpg | Public domain |
+| stories/51-mamluk-massacre-cairo-citadel-1811 | ModernEgypt, Muhammad Ali by Auguste Couder, BAP 17996.jpg | Auguste Couder | https://commons.wikimedia.org/wiki/File:ModernEgypt,_Muhammad_Ali_by_Auguste_Couder,_BAP_17996.jpg | Public domain |
+| stories/51-kuwait-oil-well-fires-1991 | Kuwaiti oil fires in Al-Maqwa.tif | Habib Hassan Kuwait | https://commons.wikimedia.org/wiki/File:Kuwaiti_oil_fires_in_Al-Maqwa.tif | CC BY-SA 4.0 |
+| stories/51-operation-solomon-ethiopian-jews-airlift | Flickr - Government Press Office (GPO) - LINE OF ETHIOPIAN IMMIGRANTS STREAMING OUT OF THE HERCULES.jpg | Tsvika Israeli | https://commons.wikimedia.org/wiki/File:Flickr_-_Government_Press_Office_(GPO)_-_LINE_OF_ETHIOPIAN_IMMIGRANTS_STREAMING_OUT_OF_THE_HERCULES.jpg | CC BY-SA 3.0 |
+| stories/51-grogan-cape-to-cairo-walk | Ewart Grogan c1900.jpg | unattributed | https://commons.wikimedia.org/wiki/File:Ewart_Grogan_c1900.jpg | Public domain |
+| stories/51-nader-shah-sack-of-delhi-1739 | Contemporary portrait of Nader Shah. Artist unknown, created in ca. 1740 in Iran (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Contemporary_portrait_of_Nader_Shah._Artist_unknown,_created_in_ca._1740_in_Iran_(cropped).jpg | Public domain |
+| stories/51-abd-al-qadir-saved-damascus-christians | الأمير عبد القادر.jpg | Ange Tissier | https://commons.wikimedia.org/wiki/File:%D8%A7%D9%84%D8%A3%D9%85%D9%8A%D8%B1_%D8%B9%D8%A8%D8%AF_%D8%A7%D9%84%D9%82%D8%A7%D8%AF%D8%B1.jpg | Public domain |
+| stories/51-umm-kulthum-funeral-cairo-1975 | Umm Kulthum as Fatimah.jpg | Production company | https://commons.wikimedia.org/wiki/File:Umm_Kulthum_as_Fatimah.jpg | Public domain |
+| stories/51-piri-reis-map-gazelle-skin | Piri reis world map 01.jpg | Piri Reis | https://commons.wikimedia.org/wiki/File:Piri_reis_world_map_01.jpg | Public domain |
+| stories/51-laetoli-footprints-mary-leakey | Test-pit L8 at Laetoli Site S.jpg | Fidelis T Masao and colleagues | https://commons.wikimedia.org/wiki/File:Test-pit_L8_at_Laetoli_Site_S.jpg | CC BY 4.0 |
+| stories/51-george-smith-flood-tablet-1872 | Mr. George Smith (cropped).jpg | Osama Shukir Muhammed Amin FRCP(Glasg) | https://commons.wikimedia.org/wiki/File:Mr._George_Smith_(cropped).jpg | CC BY-SA 4.0 |
+| stories/51-lost-boys-of-sudan-walk | (2011 Education for All Global Monitoring Report) -School children in Kakuma refugee camp, Kenya 1.jpg | D. Willetts | https://commons.wikimedia.org/wiki/File:(2011_Education_for_All_Global_Monitoring_Report)_-School_children_in_Kakuma_refugee_camp,_Kenya_1.jpg | CC BY-SA 3.0 igo |
+| stories/51-beirut-port-explosion-2020 | Damages after 2020 Beirut explosions 1.jpg | Mahdi Shojaeian | https://commons.wikimedia.org/wiki/File:Damages_after_2020_Beirut_explosions_1.jpg | CC BY 4.0 |
+| stories/51-evliya-celebi-ten-volume-travels | Evliya Celebi by Piros Rostás Bea (2014) in Eger, 2016 Hungary.jpg | Globetrotter19 | https://commons.wikimedia.org/wiki/File:Evliya_Celebi_by_Piros_Rost%C3%A1s_Bea_(2014)_in_Eger,_2016_Hungary.jpg | CC BY-SA 3.0 |
+| stories/51-shaka-zulu-iklwa-buffalo-horns | KingShaka.jpg | James King | https://commons.wikimedia.org/wiki/File:KingShaka.jpg | Public domain |
+| stories/52-tu-youyou-artemisinin-self-test | D810 4987 Tu Youyou, medicine (22945001843) (cropped).jpg | Bengt Nyman from Vaxholm, Sweden | https://commons.wikimedia.org/wiki/File:D810_4987_Tu_Youyou,_medicine_(22945001843)_(cropped).jpg | CC BY 2.0 |
+| stories/52-wang-yuanlu-dunhuang-cave | Wang Yuanlu.jpg | Aurel Stein[1] | https://commons.wikimedia.org/wiki/File:Wang_Yuanlu.jpg | Public domain |
+| stories/52-sanxingdui-bronze-masks | Gold Mask (黄金面罩).jpg | momo | https://commons.wikimedia.org/wiki/File:Gold_Mask_(%E9%BB%84%E9%87%91%E9%9D%A2%E7%BD%A9).jpg | CC BY 2.0 |
+| stories/52-macartney-embassy-kowtow | LordMacartneyEmbassyToChina1793.jpg | William Alexander | https://commons.wikimedia.org/wiki/File:LordMacartneyEmbassyToChina1793.jpg | Public domain |
+| stories/52-luding-bridge-chain-crossing | Luding bridge.jpg | Rolf Müller (User:Rolfmueller) | https://commons.wikimedia.org/wiki/File:Luding_bridge.jpg | CC BY-SA 3.0 |
+| stories/52-koxinga-expels-dutch-taiwan | The Portrait of Koxinga.jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:The_Portrait_of_Koxinga.jpg | Public domain |
+| stories/52-lady-dai-mawangdui-tomb | Xin Zhui.jpg | Flazaza | https://commons.wikimedia.org/wiki/File:Xin_Zhui.jpg | CC BY-SA 4.0 |
+| stories/52-xian-incident-chiang-kidnapped | Zhang Xueliang, Yang Hucheng and Chiang Kai-shek.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Zhang_Xueliang,_Yang_Hucheng_and_Chiang_Kai-shek.jpg | Public domain |
+| stories/52-ino-tadataka-walked-japan-map | Ino Tadataka (cropped).jpg | Aoki Katsujirō | https://commons.wikimedia.org/wiki/File:Ino_Tadataka_(cropped).jpg | Public domain |
+| stories/52-yasuke-african-samurai-nobunaga | Rinpa style ink-stone box (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Rinpa_style_ink-stone_box_(cropped).jpg | Public domain |
+| stories/52-tokyo-subway-sarin-attack | 【地下鉄サリン事件】除染を行う自衛隊員.jpg | 陸上自衛隊（Japan Ground Self-Defense Force） | https://commons.wikimedia.org/wiki/File:%E3%80%90%E5%9C%B0%E4%B8%8B%E9%89%84%E3%82%B5%E3%83%AA%E3%83%B3%E4%BA%8B%E4%BB%B6%E3%80%91%E9%99%A4%E6%9F%93%E3%82%92%E8%A1%8C%E3%81%86%E8%87%AA%E8%A1%9B%E9%9A%8A%E5%93%A1.jpg | CC BY 4.0 |
+| stories/52-mishima-ichigaya-coup-attempt | Yukio Mishima, 1955 (cropped 850×950 px).jpg | Ken Domon | https://commons.wikimedia.org/wiki/File:Yukio_Mishima,_1955_(cropped_850%C3%97950_px).jpg | Public domain |
+| stories/52-shoichi-yokoi-guam-holdout | Shouichi yokoi.jpg | 投稿者が出典雑誌より取り込み | https://commons.wikimedia.org/wiki/File:Shouichi_yokoi.jpg | Public domain |
+| stories/52-hakkoda-mountains-march-1902 | HakkodaStatue1.jpg | No machine-readable author provided. Fg2 assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:HakkodaStatue1.jpg | Public domain |
+| stories/52-ahn-jung-geun-harbin-assassination | An Jung-geun.JPG | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:An_Jung-geun.JPG | Public domain |
+| stories/52-hendrick-hamel-korea-shipwreck | Gorinchem kunstwerk hendrick hamel.jpg | Wikifrits | https://commons.wikimedia.org/wiki/File:Gorinchem_kunstwerk_hendrick_hamel.jpg | CC BY-SA 3.0 |
+| stories/52-jose-rizal-last-farewell | Jose Rizal full.jpg | unknown author | https://commons.wikimedia.org/wiki/File:Jose_Rizal_full.jpg | Public domain |
+| people/mo-ibrahim | Mo Ibrahim.jpg | World Economic Forum from Cologny, Switzerland | https://commons.wikimedia.org/wiki/File:Mo_Ibrahim.jpg | CC BY-SA 2.0 |
+| stories/52-mongkut-predicted-1868-eclipse | First King of Siam MET DP-573-001 (cropped).jpg | John Thomson | https://commons.wikimedia.org/wiki/File:First_King_of_Siam_MET_DP-573-001_(cropped).jpg | CC0 |
+| stories/52-diponegoro-java-war-trap | Diponegoro.jpg | Lithograph by C. C. A. Last in 1835 to an original pencil drawing by A. J. Bik from 1830 | https://commons.wikimedia.org/wiki/File:Diponegoro.jpg | Public domain |
+| stories/52-badung-puputan-1906-bali | Dutch troops landing at Sanur 1906.jpg | Dutch government | https://commons.wikimedia.org/wiki/File:Dutch_troops_landing_at_Sanur_1906.jpg | Public domain |
+| stories/52-jim-thompson-vanished-cameron-highlands | Jim Thompson (จิม-ทอมป์สัน).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Jim_Thompson_(%E0%B8%88%E0%B8%B4%E0%B8%A1-%E0%B8%97%E0%B8%AD%E0%B8%A1%E0%B8%9B%E0%B9%8C%E0%B8%AA%E0%B8%B1%E0%B8%99).jpg | Public domain |
+| stories/52-radcliffe-line-partition-boundary | Partition of India 1947 en.svg | Own work | https://commons.wikimedia.org/wiki/File:Partition_of_India_1947_en.svg | CC BY-SA 4.0 |
+| stories/52-nanda-devi-plutonium-cia-device | Mt. Nanda Devi.jpg | Sumod K Mohan | https://commons.wikimedia.org/wiki/File:Mt._Nanda_Devi.jpg | CC BY-SA 4.0 |
+| stories/52-ajanta-caves-tiger-hunt-1819 | Ajanta (63).jpg | No machine-readable author provided. Soman assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Ajanta_(63).jpg | CC BY 2.5 |
+| stories/52-kailasa-temple-ellora-carved-down | Courtyard and Mahabharata Reliefs at the Kailasa Temple, Ellora 01.jpg | Rohit Sharma | https://commons.wikimedia.org/wiki/File:Courtyard_and_Mahabharata_Reliefs_at_the_Kailasa_Temple,_Ellora_01.jpg | CC BY-SA 4.0 |
+| stories/52-bakhshali-manuscript-oldest-zero | Bakhshali manuscript.jpg | National Geographic | https://commons.wikimedia.org/wiki/File:Bakhshali_manuscript.jpg | Public domain |
+| stories/52-sleeman-thuggee-stranglers | Thugs About To Strangle Traveller.jpg | Anonymous Indian artist.  Made for Capt. James Paton, Assistant to the British Resident at Lucknow | https://commons.wikimedia.org/wiki/File:Thugs_About_To_Strangle_Traveller.jpg | Public domain |
+| people/theodoric-the-great | Teodorico re dei Goti (493-526).png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Teodorico_re_dei_Goti_(493-526).png | CC BY 3.0 |
+| people/thorstein-veblen | Veblen3a.jpg | ? | https://commons.wikimedia.org/wiki/File:Veblen3a.jpg | Public domain |
+| stories/52-tarim-mummies-loulan-beauty | Felt hat, Tarim mummies, Xiaohe cemetery.jpg | Scott Newman | https://commons.wikimedia.org/wiki/File:Felt_hat,_Tarim_mummies,_Xiaohe_cemetery.jpg | CC BY-SA 2.0 |
+| people/robert-a-heinlein | Robert A. Heinlein (Doubleday photo) (retouched).jpg | Photographer unknown, published by Doubleday | https://commons.wikimedia.org/wiki/File:Robert_A._Heinlein_(Doubleday_photo)_(retouched).jpg | Public domain |
+| stories/52-rum-rebellion-bligh-arrested | Arrest of Govenor Bligh.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Arrest_of_Govenor_Bligh.jpg | Public domain |
+| stories/52-john-flynn-flying-doctor-radio | Rev John Flynn 1929.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Rev_John_Flynn_1929.jpg | Public domain |
+| stories/52-leichhardt-vanished-1848 | Ludwig Leichhardt.jpg | Friedrich August Schmalfuß (1791–1876), (Leichhardt-Museum, Trebatsch) | https://commons.wikimedia.org/wiki/File:Ludwig_Leichhardt.jpg | Public domain |
+| stories/52-whitlam-dismissal-1975 | Coat of arms of the Commonwealth of Australia.svg | Sodacan | https://commons.wikimedia.org/wiki/File:Coat_of_arms_of_the_Commonwealth_of_Australia.svg | Public domain |
+| stories/52-wahine-ferry-disaster-1968 | Wahine - at sea.jpg | Author not listed | https://commons.wikimedia.org/wiki/File:Wahine_-_at_sea.jpg | CC0 |
+| stories/52-tarawera-eruption-1886 | Okataina.jpg | Richard Waitt, U.S. Geological Survey | https://commons.wikimedia.org/wiki/File:Okataina.jpg | Public domain |
+| stories/52-burt-munro-bonneville-speed-record | The Burt Munro Special on display at E Hayes and Sons 02.jpg | Marshelec | https://commons.wikimedia.org/wiki/File:The_Burt_Munro_Special_on_display_at_E_Hayes_and_Sons_02.jpg | CC BY-SA 4.0 |
+| stories/52-richard-pearse-flew-before-wrights | Richard Pearse 1903.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Richard_Pearse_1903.jpg | Public domain |
+| stories/52-opo-the-friendly-dolphin | "Opo" (Known as "Opo Jack"), the celebrity dolphin of Opononi, entertains visitors in 1956 (16260412919).jpg | Archives New Zealand from New Zealand | https://commons.wikimedia.org/wiki/File:%22Opo%22_(Known_as_%22Opo_Jack%22),_the_celebrity_dolphin_of_Opononi,_entertains_visitors_in_1956_(16260412919).jpg | CC BY-SA 2.0 |
+| stories/52-michael-rockefeller-asmat-vanished | SUNY Fredonia - 20200418 - 02 - King Concert Hall & Michael C. Rockefeller Arts Center.jpg | Andre Carrotflower | https://commons.wikimedia.org/wiki/File:SUNY_Fredonia_-_20200418_-_02_-_King_Concert_Hall_%26_Michael_C._Rockefeller_Arts_Center.jpg | CC BY-SA 4.0 |
+| stories/52-harold-holt-cheviot-beach-disappearance | Harold Holt SEATO.jpg | Frank Wolfe, White House Photo Office | https://commons.wikimedia.org/wiki/File:Harold_Holt_SEATO.jpg | Public domain |
+| stories/52-mau-piailug-hokulea-navigator | Mau Piailug.gif | Maiden Voyage Productions | https://commons.wikimedia.org/wiki/File:Mau_Piailug.gif | CC BY-SA 3.0 |
+| stories/52-william-mariner-tonga-captive | William Mariner (1791-1853) crop.jpg | William_Mariner_(1791-1853).jpg: I think the credit line under the artwork says "Bragg sc"
+derivative work: Avenue (talk) | https://commons.wikimedia.org/wiki/File:William_Mariner_(1791-1853)_crop.jpg | Public domain |
+| stories/53-tupac-amaru-ii-andes-uprising | TupacAmaruII.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:TupacAmaruII.jpg | Public domain |
+| stories/53-hatuey-burned-at-the-stake | Hatuey monument, Baracoa, Cuba.JPG | Michal Zalewski | https://commons.wikimedia.org/wiki/File:Hatuey_monument,_Baracoa,_Cuba.JPG | CC BY-SA 3.0 |
+| stories/53-las-casas-valladolid-debate | Fray Bartolomé de las Casas.jpg | anonymous / Unidentified painter | https://commons.wikimedia.org/wiki/File:Fray_Bartolom%C3%A9_de_las_Casas.jpg | Public domain |
+| stories/53-sor-juana-inez-de-la-cruz | Sor Juana by Miguel Cabrera (cropped).jpg | Miguel Cabrera | https://commons.wikimedia.org/wiki/File:Sor_Juana_by_Miguel_Cabrera_(cropped).jpg | Public domain |
+| stories/53-catalina-de-erauso-lieutenant-nun | Catalina de Erauso.jpg | Attributed to Juan van der Hamen / Formerly attributed to Francisco Pacheco | https://commons.wikimedia.org/wiki/File:Catalina_de_Erauso.jpg | Public domain |
+| stories/53-tackys-war-jamaica-1760 | Soulèvement des esclaves à la Jamaïque en 1760 (cropped 02).jpg | François-Anne David | https://commons.wikimedia.org/wiki/File:Soul%C3%A8vement_des_esclaves_%C3%A0_la_Jama%C3%AFque_en_1760_(cropped_02).jpg | Public domain |
+| stories/53-sequoyah-cherokee-syllabary | Henry Inman - Sequoyah - Google Art Project.jpg | Henry Inman | https://commons.wikimedia.org/wiki/File:Henry_Inman_-_Sequoyah_-_Google_Art_Project.jpg | Public domain |
+| stories/53-chaco-canyon-great-houses | Chaco Culture NHP (8023723138).jpg | Greg Willis from Denver, CO, usa | https://commons.wikimedia.org/wiki/File:Chaco_Culture_NHP_(8023723138).jpg | CC BY-SA 2.0 |
+| stories/53-klondike-gold-rush-chilkoot-pass | ChilkootPass steps.jpg | Cantwell, George G. | https://commons.wikimedia.org/wiki/File:ChilkootPass_steps.jpg | Public domain |
+| stories/53-louis-riel-metis-leader | Louis Riel.jpg | Photographer: I. Bennetto &amp; Co. (Israel Bennetto, 1860-1946[2])(possibly) Engraver: Octave-Henri Julien (1852-1908) | https://commons.wikimedia.org/wiki/File:Louis_Riel.jpg | Public domain |
+| stories/53-san-martin-crossing-the-andes | José de San Martín (retrato, c.1828).jpg | The exact author is disputed. Some sources attribute it to Jean Baptiste Madou, others to the art teacher of San Martin's daughter, and others suspect it to be the work of many different people. | https://commons.wikimedia.org/wiki/File:Jos%C3%A9_de_San_Mart%C3%ADn_(retrato,_c.1828).jpg | Public domain |
+| stories/53-juana-azurduy-warrior-of-alto-peru | Juana Azurduy.jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Juana_Azurduy.jpg | Public domain |
+| stories/53-saint-patricks-battalion-mexico | Erin Go Bragh Banner.svg | John Patrick O'Riley (Brevet Major) | https://commons.wikimedia.org/wiki/File:Erin_Go_Bragh_Banner.svg | Public domain |
+| stories/53-komagata-maru-vancouver-1914 | Komogata Maru LAC a034014 1914.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Komogata_Maru_LAC_a034014_1914.jpg | Public domain |
+| stories/53-mary-jemison-white-woman-of-the-genesee | Mary Jemison - 1892.jpg | Harriet S. Caswell (author of book in which this image appears) | https://commons.wikimedia.org/wiki/File:Mary_Jemison_-_1892.jpg | Public domain |
+| stories/53-champlain-founding-quebec-1608 | Samchamprifle.jpg | Samuel de Champlain | https://commons.wikimedia.org/wiki/File:Samchamprifle.jpg | Public domain |
+| stories/53-jacques-cartier-donnacona-kanata | Jacques Cartier 1851-1852.jpg | Théophile Hamel / After François Nicholas Riss | https://commons.wikimedia.org/wiki/File:Jacques_Cartier_1851-1852.jpg | CC BY-SA 4.0 |
+| stories/53-acadian-expulsion-1755 | A View of the Plundering and Burning of the City of Grymross, by Thomas Davies, 1758.JPG | Thomas Davies | https://commons.wikimedia.org/wiki/File:A_View_of_the_Plundering_and_Burning_of_the_City_of_Grymross,_by_Thomas_Davies,_1758.JPG | Public domain |
+| stories/53-laura-secord-beaver-dams-walk | Mrs James Secord.jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Mrs_James_Secord.jpg | Public domain |
+| stories/53-balboa-sees-the-pacific | Retrato de Vasco Nuñez de Balboa (1475-1517) - Anónimo.jpg | Anonymous (Spain)Unknown author after a 18th-century engraving | https://commons.wikimedia.org/wiki/File:Retrato_de_Vasco_Nu%C3%B1ez_de_Balboa_(1475-1517)_-_An%C3%B3nimo.jpg | Public domain |
+| stories/53-zumbi-quilombo-dos-palmares | Antônio Parreiras - Zumbi 2.jpg | Antônio Parreiras | https://commons.wikimedia.org/wiki/File:Ant%C3%B4nio_Parreiras_-_Zumbi_2.jpg | Public domain |
+| stories/53-aleijadinho-sculptor-of-minas-gerais | Suposto retrato de Aleijadinho (cropped).png | Euclásio Ventura | https://commons.wikimedia.org/wiki/File:Suposto_retrato_de_Aleijadinho_(cropped).png | Public domain |
+| stories/53-pedro-ii-emperor-who-loved-science | Pedro II of Brazil - Brady-Handy.jpg | Mathew Benjamin Brady / Levin Corbin Handy | https://commons.wikimedia.org/wiki/File:Pedro_II_of_Brazil_-_Brady-Handy.jpg | Public domain |
+| stories/53-gaspar-yanga-first-free-town | EstatuaYanga.jpg | Erasmo Vasquez Lendechy | https://commons.wikimedia.org/wiki/File:EstatuaYanga.jpg | CC BY-SA 4.0 |
+| stories/53-cuauhtemoc-last-aztec-emperor | Relieve de Cuauhtémoc (Jesús F. Contreras) 09.jpg | Luis Alvaz | https://commons.wikimedia.org/wiki/File:Relieve_de_Cuauht%C3%A9moc_(Jes%C3%BAs_F._Contreras)_09.jpg | CC BY-SA 4.0 |
+| stories/53-eva-peron-embalmed-body-odyssey | Evita (cropped).JPG | Pinélides Fusco | https://commons.wikimedia.org/wiki/File:Evita_(cropped).JPG | Public domain |
+| stories/53-trail-of-tears-cherokee-removal | TrailofTearsMemorial-3.jpg | http://en.wikipedia.org/wiki/User:Cculber007 | https://commons.wikimedia.org/wiki/File:TrailofTearsMemorial-3.jpg | Public domain |
+| stories/53-marquette-jolliet-mississippi-1673 | Pere Marquette close-up.jpg | Wilhelm Lamprecht | https://commons.wikimedia.org/wiki/File:Pere_Marquette_close-up.jpg | Public domain |
+| stories/53-mountain-meadows-massacre-1857 | Mmm 1999 cairn.jpg | Mangoman88 | https://commons.wikimedia.org/wiki/File:Mmm_1999_cairn.jpg | CC BY-SA 3.0 |
+| stories/53-ponce-de-leon-names-florida | Juan Ponce de León.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Juan_Ponce_de_Le%C3%B3n.jpg | Public domain |
+| stories/53-hernando-de-soto-mississippi | De Soto by Telfer & Sartain.jpg | John Sartain | https://commons.wikimedia.org/wiki/File:De_Soto_by_Telfer_%26_Sartain.jpg | Public domain |
+| stories/53-nezahualcoyotl-poet-king-of-texcoco | El invernadero de Nezahualcoyotl.JPG | Misaelos | https://commons.wikimedia.org/wiki/File:El_invernadero_de_Nezahualcoyotl.JPG | CC BY-SA 3.0 |
+| stories/53-nanny-of-the-maroons | Nanny of the Maroons.jpg | Jamaica1962 | https://commons.wikimedia.org/wiki/File:Nanny_of_the_Maroons.jpg | CC0 |
+| stories/53-henri-christophe-citadelle-laferriere | Henri Christophe.jpg | Richard Evans | https://commons.wikimedia.org/wiki/File:Henri_Christophe.jpg | Public domain |
+| stories/53-salem-witch-trials-1692 | Salem witch2.jpg | Joseph E., ca. 1837-1914, artist. | https://commons.wikimedia.org/wiki/File:Salem_witch2.jpg | Public domain |
+| stories/53-pancho-villa-columbus-raid-pershing | VillaUncleSamBerrymanCartoon.png | Clifford K. Berryman | https://commons.wikimedia.org/wiki/File:VillaUncleSamBerrymanCartoon.png | Public domain |
+| stories/53-plains-of-abraham-wolfe-montcalm | Benjamin West 005.jpg | Benjamin West | https://commons.wikimedia.org/wiki/File:Benjamin_West_005.jpg | Public domain |
+| stories/53-point-du-sable-founder-of-chicago | Jean Baptiste Point du Sable Andreas 1884.jpg | Copyrighted to Moses Engineering Company, New York | https://commons.wikimedia.org/wiki/File:Jean_Baptiste_Point_du_Sable_Andreas_1884.jpg | Public domain |
+| stories/53-geronimo-last-apache-surrender | Geronimo (Goyathlay), a Chiricahua Apache, full-length, kneeling with rifle, 1887 - NARA - 530880.jpg | Ben Wittick | https://commons.wikimedia.org/wiki/File:Geronimo_(Goyathlay),_a_Chiricahua_Apache,_full-length,_kneeling_with_rifle,_1887_-_NARA_-_530880.jpg | Public domain |
+| stories/53-mary-prince-first-black-woman-memoir | The History of A West Indian Slave, Mary Prince Front Cover.jpg | Mary Prince | https://commons.wikimedia.org/wiki/File:The_History_of_A_West_Indian_Slave,_Mary_Prince_Front_Cover.jpg | Public domain |
+| stories/53-john-horse-black-seminole-escape | John Horse, Black Seminole.jpg | N. Orr | https://commons.wikimedia.org/wiki/File:John_Horse,_Black_Seminole.jpg | Public domain |
+| stories/53-battle-of-puebla-cinco-de-mayo | Batalla de Puebla, 5-5-1862 (1870).png | anonymous | https://commons.wikimedia.org/wiki/File:Batalla_de_Puebla,_5-5-1862_(1870).png | Public domain |
+| stories/53-wounded-knee-massacre-1890 | Soldiers at a burial for the dead at Wounded Knee, South Dakota, c. 1891.jpg | Northwestern Photo Co. | https://commons.wikimedia.org/wiki/File:Soldiers_at_a_burial_for_the_dead_at_Wounded_Knee,_South_Dakota,_c._1891.jpg | Public domain |
+| stories/53-pontiacs-war-1763-fort-pitt | Pontiac conspiracy.jpg | Alfred Bobbett | https://commons.wikimedia.org/wiki/File:Pontiac_conspiracy.jpg | Public domain |
+| stories/54-eyam-village-quarantine-1666 | Eyam Church - geograph.org.uk - 21749.jpg | Alan Fleming | https://commons.wikimedia.org/wiki/File:Eyam_Church_-_geograph.org.uk_-_21749.jpg | CC BY-SA 2.0 |
+| stories/54-lola-montez-bavarian-king | Antoine-Samuel Adam-Salomon - Lola Montez c1860 - (MeisterDrucke-148433).jpg | Antoine Samuel Adam-Salomon | https://commons.wikimedia.org/wiki/File:Antoine-Samuel_Adam-Salomon_-_Lola_Montez_c1860_-_(MeisterDrucke-148433).jpg | CC BY-SA 4.0 |
+| stories/54-anna-ivanovna-ice-palace-wedding | Портрет императрицы Анны Иоанновны - Google Cultural Institute.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%B8%D0%BC%D0%BF%D0%B5%D1%80%D0%B0%D1%82%D1%80%D0%B8%D1%86%D1%8B_%D0%90%D0%BD%D0%BD%D1%8B_%D0%98%D0%BE%D0%B0%D0%BD%D0%BD%D0%BE%D0%B2%D0%BD%D1%8B_-_Google_Cultural_Institute.jpg | Public domain |
+| stories/54-gustav-iii-masked-ball-shot | Gustav III by Alexander Roslin - no frame (Nationalmuseum, 15330).png | Alexander Roslin | https://commons.wikimedia.org/wiki/File:Gustav_III_by_Alexander_Roslin_-_no_frame_(Nationalmuseum,_15330).png | Public domain |
+| stories/54-charles-xii-kalabalik-fredriksten | Copy Charles XII - Nationalmuseum - 17886.png | Workshop of Hyacinthe Rigaud | https://commons.wikimedia.org/wiki/File:Copy_Charles_XII_-_Nationalmuseum_-_17886.png | Public domain |
+| stories/54-jeanne-baret-disguised-circumnavigator | Jeanne Barret.jpg | Unkwown | https://commons.wikimedia.org/wiki/File:Jeanne_Barret.jpg | Public domain |
+| stories/54-merian-surinam-insect-expedition | Bildnis der Maria Sibylla Merian, 1679.jpg | Jacob Marrel | https://commons.wikimedia.org/wiki/File:Bildnis_der_Maria_Sibylla_Merian,_1679.jpg | Public domain |
+| stories/54-decembrist-revolt-senate-square | Georg Wilhelm Timm - Dekabristen-Aufstand.jpg | Vasily Timm | https://commons.wikimedia.org/wiki/File:Georg_Wilhelm_Timm_-_Dekabristen-Aufstand.jpg | Public domain |
+| stories/54-great-frost-fair-thames-1683 | Thomas Wyke- Thames frost fair.JPG | Thomas Wyke | https://commons.wikimedia.org/wiki/File:Thomas_Wyke-_Thames_frost_fair.JPG | Public domain |
+| stories/54-affair-of-the-poisons-la-voisin | Catherine Deshayes (Monvoisin, dite «La Voisin») 1680.jpg | Antoine Coypel | https://commons.wikimedia.org/wiki/File:Catherine_Deshayes_(Monvoisin,_dite_%C2%ABLa_Voisin%C2%BB)_1680.jpg | Public domain |
+| stories/54-sophie-germain-monsieur-le-blanc | Germain - Œuvres philosophiques, 1896 (Illustration page 4).jpg | s:fr:Auteur:Sophie Germain | https://commons.wikimedia.org/wiki/File:Germain_-_%C5%92uvres_philosophiques,_1896_(Illustration_page_4).jpg | Public domain |
+| stories/54-caroline-herschel-comet-hunter | 1829 Melchior Gommar Tieleman, Ölgemälde Caroline Herschel Hannover.tif | Ölgemälde: Melchior Gommar Tieleman; Foto des gemeinfreien Gemäldes: unbekannt | https://commons.wikimedia.org/wiki/File:1829_Melchior_Gommar_Tieleman,_%C3%96lgem%C3%A4lde_Caroline_Herschel_Hannover.tif | Public domain |
+| stories/54-mesmer-franklin-commission-blind-test | Franz Anton Mesmer, MRF - Vizille.jpg | Pujos/Legrand | https://commons.wikimedia.org/wiki/File:Franz_Anton_Mesmer,_MRF_-_Vizille.jpg | CC BY-SA 4.0 |
+| stories/54-leeuwenhoek-animalcules-delft | Anthonie van Leeuwenhoek (1632-1723). Natuurkundige te Delft Rijksmuseum SK-A-957.jpeg | Jan Verkolje | https://commons.wikimedia.org/wiki/File:Anthonie_van_Leeuwenhoek_(1632-1723)._Natuurkundige_te_Delft_Rijksmuseum_SK-A-957.jpeg | Public domain |
+| stories/54-appert-canned-food-napoleon-prize | Appert Nicolas.jpg | Édouard Foucaud | https://commons.wikimedia.org/wiki/File:Appert_Nicolas.jpg | Public domain |
+| stories/54-siege-of-leiden-flooded-polders | Veen01.jpg | Otto van Veen | https://commons.wikimedia.org/wiki/File:Veen01.jpg | Public domain |
+| stories/54-defenestration-of-prague-1618 | Prager Fenstersturz Wahrhafftige Zeitung aus Prag.JPG | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Prager_Fenstersturz_Wahrhafftige_Zeitung_aus_Prag.JPG | Public domain |
+| stories/54-munster-anabaptist-kingdom-cages | MuensterUnderSiege1534.jpg | Erhard Schön | https://commons.wikimedia.org/wiki/File:MuensterUnderSiege1534.jpg | Public domain |
+| stories/54-catherine-i-peasant-girl-empress | Catherine I of Russia by Nattier.jpg | Jean-Marc Nattier | https://commons.wikimedia.org/wiki/File:Catherine_I_of_Russia_by_Nattier.jpg | Public domain |
+| stories/54-field-of-cloth-of-gold-1520 | The Field of the Cloth of Gold.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:The_Field_of_the_Cloth_of_Gold.jpg | Public domain |
+| stories/54-novgorod-massacre-ivan-terrible-1570 | Oprichnik by Vasnetsov.jpg | Apollinary Vasnetsov | https://commons.wikimedia.org/wiki/File:Oprichnik_by_Vasnetsov.jpg | Public domain |
+| stories/54-moscow-fire-1812-napoleon | Fire of Moscow 1812.jpg | A. Smirnov (Смирнов А.Ф.) | https://commons.wikimedia.org/wiki/File:Fire_of_Moscow_1812.jpg | Public domain |
+| stories/54-cagliostro-count-who-was-not | Portrait of Giuseppe Balsamo (called Count Alessandro Cagliostro) LACMA 62.18 (1 of 2).jpg | Jean-Antoine Houdon (France, Paris, 1741-1828) | https://commons.wikimedia.org/wiki/File:Portrait_of_Giuseppe_Balsamo_(called_Count_Alessandro_Cagliostro)_LACMA_62.18_(1_of_2).jpg | Public domain |
+| stories/54-louis-xvii-lost-dauphin-heart | Louis Charles of France5.jpg | Alexander Kucharsky | https://commons.wikimedia.org/wiki/File:Louis_Charles_of_France5.jpg | Public domain |
+| stories/54-madame-du-barry-guillotine | Élisabeth Vigée-Lebrun - Madame du Barry.jpg | Élisabeth Louise Vigée Le Brun | https://commons.wikimedia.org/wiki/File:%C3%89lisabeth_Vig%C3%A9e-Lebrun_-_Madame_du_Barry.jpg | Public domain |
+| stories/54-emma-hamilton-nelson-attitudes | George Romney - Emma Hart in a Straw Hat.jpg | George Romney | https://commons.wikimedia.org/wiki/File:George_Romney_-_Emma_Hart_in_a_Straw_Hat.jpg | Public domain |
+| stories/54-byron-missolonghi-greek-hero | Byron 1813 by Phillips.jpg | Thomas Phillips | https://commons.wikimedia.org/wiki/File:Byron_1813_by_Phillips.jpg | Public domain |
+| stories/54-ludwig-ii-neuschwanstein-drowned | Albert, Joseph - König Ludwig II. von Bayern (1845-1886) (Zeno Fotografie).jpg | Josef Albert | https://commons.wikimedia.org/wiki/File:Albert,_Joseph_-_K%C3%B6nig_Ludwig_II._von_Bayern_(1845-1886)_(Zeno_Fotografie).jpg | Public domain |
+| stories/54-mayerling-crown-prince-rudolf-1889 | Rudolph & mary.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Rudolph_%26_mary.jpg | Public domain |
+| stories/54-kovalevskaya-prix-bordin-1888 | Sofja Wassiljewna Kowalewskaja 1.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Sofja_Wassiljewna_Kowalewskaja_1.jpg | Public domain |
+| stories/54-faberge-imperial-easter-eggs | Fifteenth Anniversary (Fabergé egg).jpg | Guy Fawkes | https://commons.wikimedia.org/wiki/File:Fifteenth_Anniversary_(Faberg%C3%A9_egg).jpg | CC BY-SA 2.0 |
+| stories/54-le-gentil-missed-transit-of-venus | NASA's SDO Satellite Captures First Image of 2012 Venus Transit (Full Disc).jpg | NASA/SDO, HMI | https://commons.wikimedia.org/wiki/File:NASA%27s_SDO_Satellite_Captures_First_Image_of_2012_Venus_Transit_(Full_Disc).jpg | CC BY 2.0 |
+| stories/54-pepys-parmesan-great-fire-1666 | Samuel Pepys.jpg | John Hayls | https://commons.wikimedia.org/wiki/File:Samuel_Pepys.jpg | Public domain |
+| stories/54-great-siege-malta-1565-valette | Dimostrazione di tutte le batterie.png | Mattia Perez d'Aleccio | https://commons.wikimedia.org/wiki/File:Dimostrazione_di_tutte_le_batterie.png | Public domain |
+| stories/54-suvorov-alps-1799-crossing | Joseph Kreutzinger - Portrait of Count Alexander Suvorov - WGA12281.jpg | Joseph Kreutzinger | https://commons.wikimedia.org/wiki/File:Joseph_Kreutzinger_-_Portrait_of_Count_Alexander_Suvorov_-_WGA12281.jpg | Public domain |
+| stories/54-artemisia-gentileschi-trial-judith | Self-portrait as the Allegory of Painting (La Pittura) - Artemisia Gentileschi.jpg | Artemisia Gentileschi | https://commons.wikimedia.org/wiki/File:Self-portrait_as_the_Allegory_of_Painting_(La_Pittura)_-_Artemisia_Gentileschi.jpg | Public domain |
+| stories/54-caravaggio-murder-flight-malta | Bild-Ottavio Leoni, Caravaggio.jpg | Ottavio Leoni | https://commons.wikimedia.org/wiki/File:Bild-Ottavio_Leoni,_Caravaggio.jpg | Public domain |
+| stories/54-giordano-bruno-campo-de-fiori | Portrait of Giordano Bruno in "Opere" Wellcome L0015152 (cropped).jpg | ? | https://commons.wikimedia.org/wiki/File:Portrait_of_Giordano_Bruno_in_%22Opere%22_Wellcome_L0015152_(cropped).jpg | CC BY 4.0 |
+| stories/54-katharina-kepler-witch-trial | Katharina Kepler Eltingen.jpg | Harke | https://commons.wikimedia.org/wiki/File:Katharina_Kepler_Eltingen.jpg | CC BY-SA 3.0 |
+| stories/54-descartes-queen-christina-5am-lessons | Swedish queen Drottning Kristina portrait by Sébastien Bourdon stor.jpg | Sébastien Bourdon | https://commons.wikimedia.org/wiki/File:Swedish_queen_Drottning_Kristina_portrait_by_S%C3%A9bastien_Bourdon_stor.jpg | Public domain |
+| stories/54-spinoza-herem-amsterdam-1656 | Spinoza.jpg | anonymous | https://commons.wikimedia.org/wiki/File:Spinoza.jpg | Public domain |
+| stories/54-euler-blind-mathematician | Leonhard Euler - Jakob Emanuel Handmann (Kunstmuseum Basel).jpg | Jakob Emanuel Handmann | https://commons.wikimedia.org/wiki/File:Leonhard_Euler_-_Jakob_Emanuel_Handmann_(Kunstmuseum_Basel).jpg | Public domain |
+| stories/54-grace-darling-longstone-rescue-1838 | Grace Darling Thomas Musgrave Joy.jpg | Thomas Musgrave Joy | https://commons.wikimedia.org/wiki/File:Grace_Darling_Thomas_Musgrave_Joy.jpg | Public domain |
+| stories/55-snowden-moscow-transit-zone | Edward Snowden 2013-10-9 (1) (cropped).jpg | https://www.youtube.com/user/TheWikiLeaksChannel | https://commons.wikimedia.org/wiki/File:Edward_Snowden_2013-10-9_(1)_(cropped).jpg | CC BY 3.0 |
+| stories/55-operation-ajax-iran-1953 | Operationajax.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Operationajax.jpg | Public domain |
+| stories/55-sakharov-gorky-exile-phone-call | RIAN archive 25981 Academician Sakharov.jpg | Vladimir Fedorenko / Владимир Федоренко | https://commons.wikimedia.org/wiki/File:RIAN_archive_25981_Academician_Sakharov.jpg | CC BY-SA 3.0 |
+| stories/55-reykjavik-summit-nuclear-abolition | President Ronald Reagan Says Goodbye to Soviet General Secretary Gorbachev After The Last Meeting at Hofdi House Reykjavik Iceland - DPLA - 52e614a2e7c0706a37e0b9f3a873c385.jpg | President (1981-1989 : Reagan). White House Photographic Office. 1981-1989 | https://commons.wikimedia.org/wiki/File:President_Ronald_Reagan_Says_Goodbye_to_Soviet_General_Secretary_Gorbachev_After_The_Last_Meeting_at_Hofdi_House_Reykjavik_Iceland_-_DPLA_-_52e614a2e7c0706a37e0b9f3a873c385.jpg | Public domain |
+| stories/55-mathias-rust-red-square-landing | 4134Mathias Rust (cropped).JPG | Udo Grimberg | https://commons.wikimedia.org/wiki/File:4134Mathias_Rust_(cropped).JPG | CC BY-SA 3.0 de |
+| stories/55-mark-felt-deep-throat-revealed | FBI photo of Mark Felt.jpg | Federal Bureau of Investigation | https://commons.wikimedia.org/wiki/File:FBI_photo_of_Mark_Felt.jpg | Public domain |
+| stories/55-desert-one-eagle-claw-collision | Eagle Claw wrecks at Desert One.png | U.S. military | https://commons.wikimedia.org/wiki/File:Eagle_Claw_wrecks_at_Desert_One.png | Public domain |
+| stories/55-freedom-summer-three-missing-workers | Chaney, Goodman, Schwerner station wagon, 1964.jpg | Federal Bureau of Investigation | https://commons.wikimedia.org/wiki/File:Chaney,_Goodman,_Schwerner_station_wagon,_1964.jpg | Public domain |
+| stories/55-emmett-till-open-casket | Emmett Till 1954.jpg | Mamie Till Bradley | https://commons.wikimedia.org/wiki/File:Emmett_Till_1954.jpg | Public domain |
+| stories/55-harvey-milk-tapes-recorded-assassination | Harvey Milk in front of camera shop November 1977 (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Harvey_Milk_in_front_of_camera_shop_November_1977_(cropped).jpg | Public domain |
+| stories/55-bay-of-pigs-prisoners-ransom | (Map of the complete island of Cuba). LOC 2003623399.jpg | Vinckeboons, Joan | https://commons.wikimedia.org/wiki/File:(Map_of_the_complete_island_of_Cuba)._LOC_2003623399.jpg | Public domain |
+| stories/55-camp-david-thirteen-days-1978 | Close up of Menahem Begin, Jimmy Carter and Anwar Sadat at Camp David., 09-07-1978 - NARA - 181133.tif | Unknown authorUnknown author or not provided | https://commons.wikimedia.org/wiki/File:Close_up_of_Menahem_Begin,_Jimmy_Carter_and_Anwar_Sadat_at_Camp_David.,_09-07-1978_-_NARA_-_181133.tif | Public domain |
+| stories/55-hungarian-revolution-1956-statue | Hungarian Revolution of 1956 collage.jpg | Главцентроархив | https://commons.wikimedia.org/wiki/File:Hungarian_Revolution_of_1956_collage.jpg | CC0 |
+| stories/55-liu-xiaobo-empty-chair-oslo | Portrait of Liu Xiaobo by Wang Liming (2017, cropped).jpg | Wang Liming ('Rebel Pepper') | https://commons.wikimedia.org/wiki/File:Portrait_of_Liu_Xiaobo_by_Wang_Liming_(2017,_cropped).jpg | Copyrighted free use |
+| stories/55-ken-saro-wiwa-ogoni-nine | Bus Memorial to Ken Saro-Wiwa (5927206987).jpg | Alan Stanton | https://commons.wikimedia.org/wiki/File:Bus_Memorial_to_Ken_Saro-Wiwa_(5927206987).jpg | CC BY-SA 2.0 |
+| stories/55-biko-donald-woods-escape | Steve Biko on Flyer for Steve Biko Memorial at the Carver Cultural Center.jpg | Cape Argus | https://commons.wikimedia.org/wiki/File:Steve_Biko_on_Flyer_for_Steve_Biko_Memorial_at_the_Carver_Cultural_Center.jpg | Public domain |
+| stories/55-sharpeville-pass-laws-protest | Sharpeville massacre.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Sharpeville_massacre.jpg | Public domain |
+| stories/55-letelier-car-bomb-sheridan-circle | Orlando Letelier, Washingron DC, 1976 (de Marcelo Montecino) (4x5 cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Orlando_Letelier,_Washingron_DC,_1976_(de_Marcelo_Montecino)_(4x5_cropped).jpg | CC BY-SA 3.0 |
+| stories/55-politkovskaya-elevator-moscow | Anna Politkovskaja im Gespräch mit Christhard Läpple.jpg | Blaues Sofa | https://commons.wikimedia.org/wiki/File:Anna_Politkovskaja_im_Gespr%C3%A4ch_mit_Christhard_L%C3%A4pple.jpg | CC BY 2.0 |
+| stories/55-landshut-mogadishu-hijacking-1977 | D-ABCE B737-230C Lufthansa MAN 24OCT75 (6141698947).jpg | Ken Fielding | https://commons.wikimedia.org/wiki/File:D-ABCE_B737-230C_Lufthansa_MAN_24OCT75_(6141698947).jpg | CC BY-SA 3.0 |
+| stories/55-brandt-warsaw-kneefall-1970 | Bundesarchiv B 145 Bild-F057884-0009, Willy Brandt.jpg | Engelbert Reineke | https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F057884-0009,_Willy_Brandt.jpg | CC BY-SA 3.0 de |
+| stories/55-ceausescu-last-speech-balcony | Revolutia Bucuresti 1989 000.JPG | Not credited | https://commons.wikimedia.org/wiki/File:Revolutia_Bucuresti_1989_000.JPG | Attribution |
+| stories/55-ninoy-aquino-tarmac-1983 | Ninoy Aquino.jpg | Malacañang Palace | https://commons.wikimedia.org/wiki/File:Ninoy_Aquino.jpg | Public domain |
+| stories/55-fannie-lou-hamer-1964-convention | Fannie Lou Hamer 1964-08-22.png | Adam Cuerden | https://commons.wikimedia.org/wiki/File:Fannie_Lou_Hamer_1964-08-22.png | Public domain |
+| stories/55-smith-carlos-1968-olympic-salute | John Carlos, Tommie Smith, Peter Norman 1968cr.jpg | Angelo Cozzi (Mondadori Publishers) | https://commons.wikimedia.org/wiki/File:John_Carlos,_Tommie_Smith,_Peter_Norman_1968cr.jpg | Public domain |
+| stories/55-malala-swat-school-bus-shooting | Malala at the 2026 Nobel Peace Prize Ceremony (cropped).jpg | Jonathan Mazin | https://commons.wikimedia.org/wiki/File:Malala_at_the_2026_Nobel_Peace_Prize_Ceremony_(cropped).jpg | CC BY-SA 4.0 |
+| stories/55-chile-no-campaign-1988-plebiscite | Plebiscito 1988 mapa por comunas.svg | MP DDT | https://commons.wikimedia.org/wiki/File:Plebiscito_1988_mapa_por_comunas.svg | CC BY-SA 4.0 |
+| stories/55-prague-spring-dubcek-moscow | 10 Soviet Invasion of Czechoslovakia - Flickr - The Central Intelligence Agency.jpg | The Central Intelligence Agency | https://commons.wikimedia.org/wiki/File:10_Soviet_Invasion_of_Czechoslovakia_-_Flickr_-_The_Central_Intelligence_Agency.jpg | Public domain |
+| stories/55-kim-dae-jung-kidnapped-from-tokyo-hotel | Kim Dae-jung presidential portrait.jpg | 대한민국 국가기록원 | https://commons.wikimedia.org/wiki/File:Kim_Dae-jung_presidential_portrait.jpg | KOGL Type 1 |
+| stories/55-navalny-novichok-berlin-return | Alexey Navalny 2018 (cropped).png | Navalny's Team | https://commons.wikimedia.org/wiki/File:Alexey_Navalny_2018_(cropped).png | CC BY 3.0 |
+| stories/55-havel-greengrocer-sign-to-castle | Vaclav Havel.jpg | Kingkongphoto &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:Vaclav_Havel.jpg | CC BY-SA 2.0 |
+| stories/55-romero-last-sermon-san-salvador | Monseñor Romero (colour).jpg | Arzobispado de San Salvador; Congregatio de Causis Sanctorum | https://commons.wikimedia.org/wiki/File:Monse%C3%B1or_Romero_(colour).jpg | Public domain |
+| stories/55-rabin-song-sheet-bloodstained | Yitzhak Rabin 1994 Portrait (3x4 cropped).jpg | Yaakov Saar | https://commons.wikimedia.org/wiki/File:Yitzhak_Rabin_1994_Portrait_(3x4_cropped).jpg | CC BY-SA 3.0 |
+| stories/55-olof-palme-cinema-walk-home | (Olof Palme) Felipe González ofrece una rueda de prensa junto al primer ministro de Suecia. Pool Moncloa. 28 de septiembre de 1984 (cropped).jpeg | Ministerio de la Presidencia. Gobierno de España (Pool Moncloa) | https://commons.wikimedia.org/wiki/File:(Olof_Palme)_Felipe_Gonz%C3%A1lez_ofrece_una_rueda_de_prensa_junto_al_primer_ministro_de_Suecia._Pool_Moncloa._28_de_septiembre_de_1984_(cropped).jpeg | Attribution |
+| stories/55-lima-embassy-hostage-crisis-tunnels | Calle Thomas Edison 210 (2).jpg | Mayimbú | https://commons.wikimedia.org/wiki/File:Calle_Thomas_Edison_210_(2).jpg | CC BY-SA 4.0 |
+| stories/55-allende-la-moneda-last-broadcast | Salvador Allende Gossens-.jpg | Biblioteca del Congreso Nacional de Chile | https://commons.wikimedia.org/wiki/File:Salvador_Allende_Gossens-.jpg | CC BY 3.0 cl |
+| stories/55-medgar-evers-driveway-1963 | Medgar Evers press photo.jpg | Unknown; distributed by AP | https://commons.wikimedia.org/wiki/File:Medgar_Evers_press_photo.jpg | Public domain |
+| stories/55-pan-am-103-lockerbie-bomb | Pan Am Flight 103. Crashed Lockerbie, Scotland, 21 December 1988.jpg | Air Accident Investigation Branch | https://commons.wikimedia.org/wiki/File:Pan_Am_Flight_103._Crashed_Lockerbie,_Scotland,_21_December_1988.jpg | OGL 2 |
+| stories/55-kitchen-debate-moscow-1959 | Vice President Nixon delivering his presidential campaign speech - Saint Petersburg, Florida.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Vice_President_Nixon_delivering_his_presidential_campaign_speech_-_Saint_Petersburg,_Florida.jpg | Public domain |
+| stories/55-malcolm-x-audubon-ballroom | Malcolm X on stretcher.jpg | United Press International | https://commons.wikimedia.org/wiki/File:Malcolm_X_on_stretcher.jpg | Public domain |
+| stories/55-aung-san-suu-kyi-shwedagon-speech | Aung San Suu Kyi at the Enthronement of Naruhito (1).jpg | Cabinet Public Relations Office of the Cabinet Secretariat | https://commons.wikimedia.org/wiki/File:Aung_San_Suu_Kyi_at_the_Enthronement_of_Naruhito_(1).jpg | CC BY 4.0 |
+| stories/55-gwangju-uprising-may-1980 | Gwangju5.18FriedhofFotos.JPG | Schlarpi | https://commons.wikimedia.org/wiki/File:Gwangju5.18FriedhofFotos.JPG | CC BY-SA 3.0 |
+| stories/55-tlatelolco-massacre-1968 | Masacre de Tlatelolco.png | Andrés Barrios | https://commons.wikimedia.org/wiki/File:Masacre_de_Tlatelolco.png | CC BY-SA 4.0 |
+| stories/55-mau-mau-hanslope-park-files | KAR Mau Mau.jpg | Ministry of Defence POST-1945 OFFICIAL COLLECTION | https://commons.wikimedia.org/wiki/File:KAR_Mau_Mau.jpg | Public domain |
+| stories/55-alcatraz-occupation-1969-beads | Alcatraz Island - panoramio (3).jpg | Loco Steve | https://commons.wikimedia.org/wiki/File:Alcatraz_Island_-_panoramio_(3).jpg | CC BY 3.0 |
+| stories/55-wounded-knee-1973-seventy-one-days | AIM member in bunker outside Wounded Knee church.jpg | Jim Mone | https://commons.wikimedia.org/wiki/File:AIM_member_in_bunker_outside_Wounded_Knee_church.jpg | Public domain |
+| stories/55-suez-crisis-1956-eisenhower-pound | Port Said from air.jpg | Fleet Air Arm official photographer | https://commons.wikimedia.org/wiki/File:Port_Said_from_air.jpg | Public domain |
+| stories/55-bobby-sands-elected-mp-hunger-strike | Demonstratie in Amsterdam i.v.m. overlijden van IRA-activist Bobby Sands , beeld van de demonstratie in Amsterdam, Bestanddeelnr 931-4687.jpg | Marcel Antonisse / Anefo | https://commons.wikimedia.org/wiki/File:Demonstratie_in_Amsterdam_i.v.m._overlijden_van_IRA-activist_Bobby_Sands_,_beeld_van_de_demonstratie_in_Amsterdam,_Bestanddeelnr_931-4687.jpg | CC0 |
+| stories/56-teton-dam-collapse | (IDAHO-L-0010) Teton Dam Flood - Newdale.jpg | WaterArchives.org from Sacramento, California, USA | https://commons.wikimedia.org/wiki/File:(IDAHO-L-0010)_Teton_Dam_Flood_-_Newdale.jpg | CC BY-SA 2.0 |
+| stories/56-silver-bridge-collapse | Silver Bridge, 1928.jpg | ? | https://commons.wikimedia.org/wiki/File:Silver_Bridge,_1928.jpg | Public domain |
+| stories/56-ronan-point-tower-collapse | Ronan Point collapse closeup.jpg | Derek Voller | https://commons.wikimedia.org/wiki/File:Ronan_Point_collapse_closeup.jpg | CC BY-SA 2.0 |
+| stories/56-texas-city-ship-explosion | Txcitydisasterboat.jpg | ? | https://commons.wikimedia.org/wiki/File:Txcitydisasterboat.jpg | Public domain |
+| stories/56-aberfan-coal-tip-disaster | Rescuers searching through demolished school after Aberfan disaster.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Rescuers_searching_through_demolished_school_after_Aberfan_disaster.jpg | Public domain |
+| stories/56-sunshine-skyway-ship-strike | SunshineSkywayBridge-4SC 6643-15.jpg | Robert Neff | https://commons.wikimedia.org/wiki/File:SunshineSkywayBridge-4SC_6643-15.jpg | CC BY 2.0 |
+| stories/56-malpasset-dam-burst | Barrage de Malpasset 2014.JPG | Eolefr | https://commons.wikimedia.org/wiki/File:Barrage_de_Malpasset_2014.JPG | CC BY-SA 3.0 |
+| stories/56-r101-airship-crash | R101.jpg | U.K. Government | https://commons.wikimedia.org/wiki/File:R101.jpg | Public domain |
+| stories/56-cocoanut-grove-fire | Cocoanut Grove Memorial.jpg | ? | https://commons.wikimedia.org/wiki/File:Cocoanut_Grove_Memorial.jpg | CC BY-SA 2.5 |
+| stories/56-windscale-reactor-fire | Storm Clouds over Sellafield - geograph.org.uk - 330062.jpg | Chris Eaton | https://commons.wikimedia.org/wiki/File:Storm_Clouds_over_Sellafield_-_geograph.org.uk_-_330062.jpg | CC BY-SA 2.0 |
+| stories/56-kyshtym-nuclear-disaster | Map of the East Urals Radioactive Trace.png | Goran tek-en (following request by Kintetsubuffalo), Original Map: Jan Rieke, maps-for-free.com; Minimap: NordNordWest, Historicair, Bourrichon, Insider, Kneiphof | https://commons.wikimedia.org/wiki/File:Map_of_the_East_Urals_Radioactive_Trace.png | CC BY-SA 4.0 |
+| stories/56-fermi-chicago-pile-one | Stagg Field reactor.jpg | Melvin A. Miller of the Argonne National Laboratory | https://commons.wikimedia.org/wiki/File:Stagg_Field_reactor.jpg | Public domain |
+| stories/56-starfish-prime-space-blast | Operation Dominic Starfish-Prime nuclear test from plane.jpg | U.S. Air Force 1352nd Photographic Group, Lookout Mountain Station | https://commons.wikimedia.org/wiki/File:Operation_Dominic_Starfish-Prime_nuclear_test_from_plane.jpg | Public domain |
+| stories/56-ed-white-first-us-spacewalk | Edward White 1966 (4x5 cropped).jpeg | NASA | https://commons.wikimedia.org/wiki/File:Edward_White_1966_(4x5_cropped).jpeg | Public domain |
+| stories/56-hadfield-blinded-spacewalk | Chris Hadfield 2011.jpg | Robert Markowitz | https://commons.wikimedia.org/wiki/File:Chris_Hadfield_2011.jpg | Public domain |
+| stories/56-scott-kelly-year-in-space | Scott Kelly, Johnson Space Center portrait, 2019 (cropped) 2.tif | NASA, Johnson Space Center, Bill Ingalls | https://commons.wikimedia.org/wiki/File:Scott_Kelly,_Johnson_Space_Center_portrait,_2019_(cropped)_2.tif | Public domain |
+| stories/56-glenn-friendship-7-heat-shield | Glenn62.jpg | NASA | https://commons.wikimedia.org/wiki/File:Glenn62.jpg | Public domain |
+| stories/56-beagle-2-lost-mars-lander | Beagle 2 replica.jpg | user:geni | https://commons.wikimedia.org/wiki/File:Beagle_2_replica.jpg | CC BY-SA 4.0 |
+| stories/56-huygens-probe-lands-on-titan | Huygens probe model.jpg | David Monniaux | https://commons.wikimedia.org/wiki/File:Huygens_probe_model.jpg | CC BY-SA 3.0 |
+| stories/56-philae-comet-landing | Philae lander (transparent bg).png | ESA/ATG medialab | https://commons.wikimedia.org/wiki/File:Philae_lander_(transparent_bg).png | CC BY-SA 2.0 |
+| stories/56-new-horizons-pluto-flyby | Encounter 01 lg.jpg | Johns Hopkins University Applied Physics Laboratory/Southwest Research Institute | https://commons.wikimedia.org/wiki/File:Encounter_01_lg.jpg | Public domain |
+| stories/56-apollo-12-surveyor-3-visit | Surveyor 3 on Moon.jpg | Apollo 12 astronauts | https://commons.wikimedia.org/wiki/File:Surveyor_3_on_Moon.jpg | Public domain |
+| stories/56-soho-lost-and-found | SOHO ESA350759.jpg | European Space Agency | https://commons.wikimedia.org/wiki/File:SOHO_ESA350759.jpg | CC BY-SA 3.0 igo |
+| stories/56-genesis-capsule-crash-landing | GenSC collection2 150dpi.jpg | NASA/JPL | https://commons.wikimedia.org/wiki/File:GenSC_collection2_150dpi.jpg | Public domain |
+| stories/56-pioneer-plaque-message | Pioneer10-plaque.jpg | Designed by Carl Sagan and Frank Drake.  Artwork prepared by Linda Salzman Sagan.
+
+Photograph by NASA Ames Research Center (NASA-ARC) | https://commons.wikimedia.org/wiki/File:Pioneer10-plaque.jpg | Public domain |
+| stories/56-voyager-golden-record | The Sounds of Earth - GPN-2000-001976.jpg | NASA | https://commons.wikimedia.org/wiki/File:The_Sounds_of_Earth_-_GPN-2000-001976.jpg | Public domain |
+| stories/56-wow-signal-big-ear | Wow signal.jpg | Credit: Big Ear Radio Observatory and North American AstroPhysical Observatory (NAAPO). | https://commons.wikimedia.org/wiki/File:Wow_signal.jpg | Public domain |
+| stories/56-arecibo-message-m13 | Arecibo message monochrome transparent.png | Pablo Carlos Budassi | https://commons.wikimedia.org/wiki/File:Arecibo_message_monochrome_transparent.png | CC BY-SA 4.0 |
+| stories/56-pale-blue-dot-photograph | Pale Blue Dot.png | Voyager 1 | https://commons.wikimedia.org/wiki/File:Pale_Blue_Dot.png | Public domain |
+| stories/56-elizabeth-blackwell-first-woman-doctor | Elizabeth Blackwell.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:Elizabeth_Blackwell.jpg | Public domain |
+| stories/56-horace-wells-laughing-gas | Wells Horace.jpg | Henry Bryan Hall († 1884) | https://commons.wikimedia.org/wiki/File:Wells_Horace.jpg | Public domain |
+| stories/56-gertrude-elion-drug-design | Gertrude Elion.jpg | GlaxoSmithKline plc | https://commons.wikimedia.org/wiki/File:Gertrude_Elion.jpg | CC BY 4.0 |
+| stories/56-louise-brown-first-ivf-baby | Kate Louise Brown Portrait.png | Image 1: Boston Daily Globe
+Image 2: Kate Louise Brown
+
+Image 3: Kate Louise Brown | https://commons.wikimedia.org/wiki/File:Kate_Louise_Brown_Portrait.png | CC BY-SA 4.0 |
+| stories/56-albert-sabin-oral-polio-vaccine | Albert Sabin.jpg | Original uploader was Bobak at the English Wikipedia | https://commons.wikimedia.org/wiki/File:Albert_Sabin.jpg | Public domain |
+| stories/56-janet-parker-last-smallpox-death | Birmingham Medical School.jpg | Dr Graham Beards | https://commons.wikimedia.org/wiki/File:Birmingham_Medical_School.jpg | CC BY-SA 3.0 |
+| stories/56-cecilia-payne-stars-hydrogen | Cecilia Helena Payne-Gaposchkin (1900-1979) - Science Service.jpg | Smithsonian Institution/Science Service, restored by Adam Cuerden | https://commons.wikimedia.org/wiki/File:Cecilia_Helena_Payne-Gaposchkin_(1900-1979)_-_Science_Service.jpg | Public domain |
+| stories/56-henrietta-leavitt-cepheid-ruler | Henrietta Swan Leavitt.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Henrietta_Swan_Leavitt.jpg | Public domain |
+| stories/56-chandrasekhar-limit-shipboard | Subrahmanyan Chandrasekhar.jpg | AIP Emilio Segrè Visual Archives, Gift of Kameshwar Wali | https://commons.wikimedia.org/wiki/File:Subrahmanyan_Chandrasekhar.jpg | ? |
+| stories/56-kammerer-midwife-toad-scandal | Paul Kammerer.jpg | George Grantham Bain Collection (Library of Congress) | https://commons.wikimedia.org/wiki/File:Paul_Kammerer.jpg | Public domain |
+| stories/56-magdeburg-hemispheres-horses | Magdeburg.jpg | Gaspar Schott | https://commons.wikimedia.org/wiki/File:Magdeburg.jpg | Public domain |
+| stories/56-millikan-oil-drop-experiment | Millikan's setup for the oil drop experiment.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Millikan%27s_setup_for_the_oil_drop_experiment.jpg | Public domain |
+| stories/56-kittinger-excelsior-jump | Joseph Kittinger, Jr.jpg | U.S. Air Force | https://commons.wikimedia.org/wiki/File:Joseph_Kittinger,_Jr.jpg | Public domain |
+| stories/56-foucault-pendulum-paris | Panthéon Pendule de Foucault2.JPG | Rémih | https://commons.wikimedia.org/wiki/File:Panth%C3%A9on_Pendule_de_Foucault2.JPG | CC BY-SA 3.0 |
+| stories/56-lysenko-soviet-genetics-ban | Trofim Lysenko portrait.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Trofim_Lysenko_portrait.jpg | Public domain |
+| stories/57-michael-larson-press-your-luck | Press Your Luck intro board with 1983-85 colors.png | RSVBibleReader52738 | https://commons.wikimedia.org/wiki/File:Press_Your_Luck_intro_board_with_1983-85_colors.png | CC BY-SA 4.0 |
+| stories/57-eddie-gaedel-pinch-hitter | Grave of Edward Carl Gaedele (1925–1961) at Saint Mary Catholic Cemetery, Evergreen Park, IL.jpg | Nick Number | https://commons.wikimedia.org/wiki/File:Grave_of_Edward_Carl_Gaedele_(1925%E2%80%931961)_at_Saint_Mary_Catholic_Cemetery,_Evergreen_Park,_IL.jpg | CC BY 4.0 |
+| stories/57-harold-lloyd-clock-hanging | Harold Lloyd - A Pictorial History of the Silent Screen.jpg | Daniel Blum | https://commons.wikimedia.org/wiki/File:Harold_Lloyd_-_A_Pictorial_History_of_the_Silent_Screen.jpg | Public domain |
+| stories/57-buster-keaton-falling-house-front | Steamboat bill poster.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Steamboat_bill_poster.jpg | Public domain |
+| stories/57-yakima-canutt-stagecoach-stunt | Yakima Canutt in The Man from Utah.jpg | Lone Star Productions | https://commons.wikimedia.org/wiki/File:Yakima_Canutt_in_The_Man_from_Utah.jpg | Public domain |
+| stories/57-philippe-petit-twin-towers-walk | PhilippePetitAAFeb09.jpg | Chrisa Hickey at https://www.flickr.com/photos/chrisahickey/ | https://commons.wikimedia.org/wiki/File:PhilippePetitAAFeb09.jpg | CC BY 3.0 |
+| stories/57-deep-blue-kasparov-rematch | Deep Blue.jpg | James the photographer | https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg | CC BY 2.0 |
+| stories/57-marion-tinsley-checkers-chinook | Jonathan Schaeffer.jpg | Scott Mair | https://commons.wikimedia.org/wiki/File:Jonathan_Schaeffer.jpg | CC BY 2.0 |
+| stories/57-mechanical-turk-chess-automaton | Racknitz - The Turk 3.jpg | Joseph Racknitz | https://commons.wikimedia.org/wiki/File:Racknitz_-_The_Turk_3.jpg | Public domain |
+| stories/57-lizzie-magie-landlords-game | Lizzie Magie - My Betrothed, and Other Poems.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:Lizzie_Magie_-_My_Betrothed,_and_Other_Poems.jpg | Public domain |
+| stories/57-ear-reddening-game-shusaku | Honinbo Shusaku.jpg | 江馬天江 | https://commons.wikimedia.org/wiki/File:Honinbo_Shusaku.jpg | Public domain |
+| stories/57-ben-hogan-bus-crash-comeback | Ben Hogan NYWTS.jpg | Dick DeMarsico | https://commons.wikimedia.org/wiki/File:Ben_Hogan_NYWTS.jpg | Public domain |
+| stories/57-jim-abbott-one-handed-pitcher | Jim Abbott Cannons.jpg | John Traub / Albuquerque Isotopes Baseball Club | https://commons.wikimedia.org/wiki/File:Jim_Abbott_Cannons.jpg | CC BY-SA 3.0 |
+| stories/57-munich-air-disaster-busby-babes | G-ALZU Aircraft (cropped).jpg | Robert Newton | https://commons.wikimedia.org/wiki/File:G-ALZU_Aircraft_(cropped).jpg | CC0 |
+| stories/57-annette-kellerman-arrested-swimsuit | Annette Kellerman1.jpg | Bain News Service, publisher | https://commons.wikimedia.org/wiki/File:Annette_Kellerman1.jpg | Public domain |
+| stories/57-babe-didrikson-one-woman-team | Babe Didrikson Zaharias 1938cr.jpg | ACME | https://commons.wikimedia.org/wiki/File:Babe_Didrikson_Zaharias_1938cr.jpg | Public domain |
+| stories/57-psycho-shower-scene | Psycho (1960) theatrical poster (retouched).jpg | Designed by Macario Gómez Quibus. "© Shamley Productions, Inc." | https://commons.wikimedia.org/wiki/File:Psycho_(1960)_theatrical_poster_(retouched).jpg | Public domain |
+| stories/57-jaws-broken-shark-bruce | Jaws movie poster.jpg | Roger Kastel | https://commons.wikimedia.org/wiki/File:Jaws_movie_poster.jpg | Public domain |
+| stories/57-apocalypse-now-production-chaos | Flickr - law keven - Apocalypse Now^.......minus the Helicopters...jpg | Keven Law from Los Angeles, USA | https://commons.wikimedia.org/wiki/File:Flickr_-_law_keven_-_Apocalypse_Now%5E.......minus_the_Helicopters...jpg | CC BY-SA 2.0 |
+| stories/57-johnny-cash-at-folsom-prison | Folsom prison in 1893 when it was still without walls.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Folsom_prison_in_1893_when_it_was_still_without_walls.jpg | Public domain |
+| stories/57-django-reinhardt-burned-hand | Django Reinhardt (Gottlieb 07301).jpg | William P. Gottlieb / Adam Cuerden | https://commons.wikimedia.org/wiki/File:Django_Reinhardt_(Gottlieb_07301).jpg | Public domain |
+| stories/57-casablanca-script-written-daily | CasablancaPoster-Gold.jpg | Bill Gold | https://commons.wikimedia.org/wiki/File:CasablancaPoster-Gold.jpg | Public domain |
+| stories/57-wizard-of-oz-tin-man-aluminum | Wizard of oz movie poster.jpg | MGM | https://commons.wikimedia.org/wiki/File:Wizard_of_oz_movie_poster.jpg | Public domain |
+| stories/57-nosferatu-court-ordered-destroyed | Nosferatu title.jpg | Jofa-Atelier Berlin-Johannisthal, Prana-Film GmbH | https://commons.wikimedia.org/wiki/File:Nosferatu_title.jpg | Public domain |
+| stories/57-plan-9-bela-lugosi-stand-in | Plan 9 Alternative poster.jpg | Distributors Corporation of America | https://commons.wikimedia.org/wiki/File:Plan_9_Alternative_poster.jpg | Public domain |
+| stories/57-anna-may-wong-good-earth-snub | Anna May Wong - portrait.jpg | Paramount photo | https://commons.wikimedia.org/wiki/File:Anna_May_Wong_-_portrait.jpg | Public domain |
+| stories/57-sacheen-littlefeather-oscars-1973 | Sacheen Littlefeather Oscar 45 (cropped).jpg | Rick Browne, Los Angeles Times | https://commons.wikimedia.org/wiki/File:Sacheen_Littlefeather_Oscar_45_(cropped).jpg | CC BY 4.0 |
+| stories/57-oscars-envelope-la-la-land-moonlight | Tanya Hart Academy Awards.jpg | MrHollywood007 | https://commons.wikimedia.org/wiki/File:Tanya_Hart_Academy_Awards.jpg | CC BY-SA 4.0 |
+| stories/57-siegfried-roy-montecore-attack | Siegfried & Roy by Carol M. Highsmith (cropped 2).jpg | Carol M. Highsmith | https://commons.wikimedia.org/wiki/File:Siegfried_%26_Roy_by_Carol_M._Highsmith_(cropped_2).jpg | Public domain |
+| stories/57-glenn-gould-quit-concerts | Glenn Gould 1961 (cropped).jpg | Richard Avedon | https://commons.wikimedia.org/wiki/File:Glenn_Gould_1961_(cropped).jpg | Public domain |
+| stories/57-fyre-festival-bahamas-disaster | Fyre logo.svg | Fyre Media Inc. | https://commons.wikimedia.org/wiki/File:Fyre_logo.svg | Public domain |
+| stories/57-roberto-clemente-3000th-hit-and-last-flight | Roberto Clemente.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Roberto_Clemente.jpg | Public domain |
+| stories/57-ali-inoki-1976-tokyo-fight | Muhammad Ali vs. Antonio Inoki Ticket.jpg | Прикли | https://commons.wikimedia.org/wiki/File:Muhammad_Ali_vs._Antonio_Inoki_Ticket.jpg | CC BY 4.0 |
+| stories/57-1904-tour-de-france-cheating | Route of the 1904 Tour de France.png | Andrei loas | https://commons.wikimedia.org/wiki/File:Route_of_the_1904_Tour_de_France.png | CC BY 4.0 |
+| stories/57-ray-harroun-first-indy-500-mirror | Ray Harroun circa 1911.jpg | ? | https://commons.wikimedia.org/wiki/File:Ray_Harroun_circa_1911.jpg | Public domain |
+| stories/57-franz-klammer-innsbruck-downhill | Franz Klammer (Gala-Nacht des Sports 2009).jpg | Manfred Werner / Tsui | https://commons.wikimedia.org/wiki/File:Franz_Klammer_(Gala-Nacht_des_Sports_2009).jpg | CC BY-SA 3.0 |
+| stories/57-hungary-beats-england-wembley-1953 | Ferenc Puskas en 1965.jpg | Panini | https://commons.wikimedia.org/wiki/File:Ferenc_Puskas_en_1965.jpg | Public domain |
+| stories/57-tied-test-brisbane-1960 | Frank Worrell cropped.jpg | MenziesHassettLindwallWorrell.jpg: Original uploader was Phanto282 at en.wikipedia
+derivative work: BartBassist (talk) | https://commons.wikimedia.org/wiki/File:Frank_Worrell_cropped.jpg | CC BY-SA 3.0 |
+| stories/57-summit-series-1972-henderson | Paul Henderson - 2019 (32680141527) (cropped).jpg | Andrew Scheer | https://commons.wikimedia.org/wiki/File:Paul_Henderson_-_2019_(32680141527)_(cropped).jpg | CC0 |
+| stories/57-mister-rogers-senate-testimony-1969 | Fred-Rogers 1988 (full) (cropped).jpg | Family Communications, Inc. | https://commons.wikimedia.org/wiki/File:Fred-Rogers_1988_(full)_(cropped).jpg | Public domain |
+| stories/57-johnny-weissmuller-secret-birthplace | Johny Weissmuller-publicity.JPG | MGM studio | https://commons.wikimedia.org/wiki/File:Johny_Weissmuller-publicity.JPG | Public domain |
+| stories/57-ken-jennings-74-jeopardy-wins | Ken Jennings 2026 (cropped).jpg | Library of Congress Life | https://commons.wikimedia.org/wiki/File:Ken_Jennings_2026_(cropped).jpg | CC0 |
+| stories/57-heavens-gate-film-flop | Gates of Heaven (1978 film poster).jpg | Photographer unknown. Poster published and distributed by New Yorker Films. | https://commons.wikimedia.org/wiki/File:Gates_of_Heaven_(1978_film_poster).jpg | Public domain |
+| stories/57-garrincha-bent-legs-genius | Manoel Francisco dos Santos-Garrincha.jpg | El Gráfico, n° 2233 | https://commons.wikimedia.org/wiki/File:Manoel_Francisco_dos_Santos-Garrincha.jpg | Public domain |
+| stories/58-priams-treasure-schliemann | Priam's treasure (r).jpg | ? | https://commons.wikimedia.org/wiki/File:Priam%27s_treasure_(r).jpg | Public domain |
+| stories/58-glenn-miller-vanished-channel | Glenn Miller Billboard.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Glenn_Miller_Billboard.jpg | Public domain |
+| stories/58-rose-greenhow-confederate-spy | Mrs. Rose O'Neal Greenhow (cropped).jpg | Mathew Benjamin Brady | https://commons.wikimedia.org/wiki/File:Mrs._Rose_O%27Neal_Greenhow_(cropped).jpg | Public domain |
+| stories/58-culper-ring-washington-spies | Benjamin Tallmadge by Ralph Earl.jpeg | Ralph Earl
+
+(Life time: 1751-1801) | https://commons.wikimedia.org/wiki/File:Benjamin_Tallmadge_by_Ralph_Earl.jpeg | Public domain |
+| stories/58-hermione-mutiny-bloodiest-navy | Hermionecuttingout.jpg | Nicholas Pocock | https://commons.wikimedia.org/wiki/File:Hermionecuttingout.jpg | Public domain |
+| stories/58-klaus-barbie-butcher-of-lyon | Klaus Barbie in uniform.jpg | Unknown photographer (for the NSDAP) | https://commons.wikimedia.org/wiki/File:Klaus_Barbie_in_uniform.jpg | Public domain |
+| stories/58-violette-szabo-ravensbruck | Violette Szabo IWM photo.jpg | Unknown german soldier | https://commons.wikimedia.org/wiki/File:Violette_Szabo_IWM_photo.jpg | Public domain |
+| stories/58-zodiac-killer-cipher-340 | Zodiac-Killer.jpg | San Francisco Police Department | https://commons.wikimedia.org/wiki/File:Zodiac-Killer.jpg | Public domain |
+| stories/58-profumo-affair-keeler | John Profumo.jpg | Bassano Ltd | https://commons.wikimedia.org/wiki/File:John_Profumo.jpg | Public domain |
+| stories/58-sidney-reilly-ace-of-spies | Sidney Reilly German Passport September 1918.jpg | Deutsches Reich (September 1918) | https://commons.wikimedia.org/wiki/File:Sidney_Reilly_German_Passport_September_1918.jpg | Public domain |
+| stories/58-hoxne-hoard-metal-detector | Hoxne Hoard 1.jpg | Photograph by Mike Peel (www.mikepeel.net). | https://commons.wikimedia.org/wiki/File:Hoxne_Hoard_1.jpg | CC BY-SA 4.0 |
+| stories/58-jimmy-hoffa-disappearance | James R. Hoffa NYWTS (cropped).jpg | Garam | https://commons.wikimedia.org/wiki/File:James_R._Hoffa_NYWTS_(cropped).jpg | CC0 |
+| stories/58-hinterkaifeck-murders-bavaria | Hinterkaifeck-Hof (cropped).jpg | Andreas Biegleder. According to a letter from the City Archive of Munich from October 2, 2013, number 3053/3231.0, Andreas Biegleder was born 1880-10-25 in Ergoldsbach and died 1954-05-14 in Munich, last address from 1953-04-17 Munich, Weltenburger Straße 3/I. | https://commons.wikimedia.org/wiki/File:Hinterkaifeck-Hof_(cropped).jpg | Public domain |
+| stories/58-ted-kaczynski-unabomber-manifesto | Ted Kaczynski 2 (cropped).jpg | Federal Bureau of Investigation | https://commons.wikimedia.org/wiki/File:Ted_Kaczynski_2_(cropped).jpg | Public domain |
+| stories/58-black-dahlia-elizabeth-short | Elizabeth Short photo from police bulletin.jpg | Los Angeles Police Department | https://commons.wikimedia.org/wiki/File:Elizabeth_Short_photo_from_police_bulletin.jpg | Public domain |
+| stories/58-heavens-gate-hale-bopp | Heaven's Gate member lays in a room in Rancho Santa Fe.png | San Diego Sheriff's Department | https://commons.wikimedia.org/wiki/File:Heaven%27s_Gate_member_lays_in_a_room_in_Rancho_Santa_Fe.png | Public domain |
+| stories/58-kevin-mitnick-most-wanted-hacker | Kevin Mitnick ex hacker y ahora famoso consultor en redes en Campus Party México 2010 (cropped).jpg | Campus Party México | https://commons.wikimedia.org/wiki/File:Kevin_Mitnick_ex_hacker_y_ahora_famoso_consultor_en_redes_en_Campus_Party_M%C3%A9xico_2010_(cropped).jpg | CC BY 2.0 |
+| stories/58-phaistos-disc-undeciphered | Phaistos Disc — Side A.jpg | Gleb Simonov | https://commons.wikimedia.org/wiki/File:Phaistos_Disc_%E2%80%94_Side_A.jpg | Public domain |
+| stories/58-kennewick-man-ancient-skeleton | Kennewick Man.jpg | Ghedoghedo | https://commons.wikimedia.org/wiki/File:Kennewick_Man.jpg | CC BY-SA 4.0 |
+| stories/58-hwang-woo-suk-cloning-fraud | Hwang Woo-suk (3×4 cropped).jpg | MBC PD수첩 | https://commons.wikimedia.org/wiki/File:Hwang_Woo-suk_(3%C3%974_cropped).jpg | CC BY 3.0 |
+| stories/58-cyril-burt-twin-data-scandal | Cyril Burt 1930s.jpg | anonymous/unknown | https://commons.wikimedia.org/wiki/File:Cyril_Burt_1930s.jpg | Public domain |
+| stories/58-erik-jan-hanussen-nazi-clairvoyant | Erik Jan Hanussen.png | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Erik_Jan_Hanussen.png | Public domain |
+| stories/58-tasaday-stone-age-hoax | Lobo und gruppe or wald 322.jpg | Susanne Haerpfer | https://commons.wikimedia.org/wiki/File:Lobo_und_gruppe_or_wald_322.jpg | CC BY-SA 3.0 |
+| stories/58-invergordon-mutiny-1931 | Renown-7.jpg | Underwood &amp; Underwood | https://commons.wikimedia.org/wiki/File:Renown-7.jpg | Public domain |
+| stories/58-elizabeth-bentley-red-spy-queen | Elizabeth Bentley.jpg | C.M. Stieglitz,  World Telegram staff photographer | https://commons.wikimedia.org/wiki/File:Elizabeth_Bentley.jpg | Public domain |
+| stories/58-christopher-boyce-falcon-snowman | Christopher-Boyce-mugshot15.jpg | US Marshals Service | https://commons.wikimedia.org/wiki/File:Christopher-Boyce-mugshot15.jpg | Public domain |
+| stories/58-vinland-map-yale-forgery | Vinland Map HiRes.jpg | Yale University Press | https://commons.wikimedia.org/wiki/File:Vinland_Map_HiRes.jpg | Public domain |
+| stories/58-codex-sinaiticus-tischendorf | Codex Sinaiticus.pdf | UnknownUnknown | https://commons.wikimedia.org/wiki/File:Codex_Sinaiticus.pdf | Public domain |
+| stories/58-cocos-island-treasure-hunt | Isla del coco.jpg | J RAWLS | https://commons.wikimedia.org/wiki/File:Isla_del_coco.jpg | CC BY 2.0 |
+| stories/58-achille-lauro-hijacking-1985 | Achille39 b.jpg | D. R. Walker
+derivative work: Georgfotoart | https://commons.wikimedia.org/wiki/File:Achille39_b.jpg | CC BY-SA 3.0 |
+| stories/58-mildenhall-treasure-roman-silver | Mildenhall treasure.JPG | ? | https://commons.wikimedia.org/wiki/File:Mildenhall_treasure.JPG | CC BY-SA 3.0 |
+| stories/58-lewis-chessmen-uig-hoard | NMSLewisChessmen28.jpg | National Museums Scotland | https://commons.wikimedia.org/wiki/File:NMSLewisChessmen28.jpg | CC BY-SA 4.0 |
+| stories/58-wilhelm-canaris-abwehr-resistance | Bundesarchiv Bild 146-1979-013-43, Wilhelm Canaris.jpg | UnknownUnknown | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1979-013-43,_Wilhelm_Canaris.jpg | CC BY-SA 3.0 de |
+| stories/58-boss-tweed-nast-cartoon-arrest | William M. (Boss) Tweed, N.Y - NARA - 526217 (cropped).jpg | Mathew Benjamin Brady | https://commons.wikimedia.org/wiki/File:William_M._(Boss)_Tweed,_N.Y_-_NARA_-_526217_(cropped).jpg | Public domain |
+| stories/58-teapot-dome-scandal-albert-fall | OIL WELLS NEAR TEAPOT DOME, WYOMING - NARA - 549208 (restored).jpg | Boyd Norton | https://commons.wikimedia.org/wiki/File:OIL_WELLS_NEAR_TEAPOT_DOME,_WYOMING_-_NARA_-_549208_(restored).jpg | Public domain |
+| stories/58-credit-mobilier-scandal-oakes-ames | Dale Creek Bridge Union Pacific Railroad Company by Andrew J Russell.jpg | Andrew J. Russell / Adam Cuerden | https://commons.wikimedia.org/wiki/File:Dale_Creek_Bridge_Union_Pacific_Railroad_Company_by_Andrew_J_Russell.jpg | Public domain |
+| stories/58-william-joyce-lord-haw-haw | The Capture of William Joyce, Germany, 1945 BU6910.jpg | Hardy, Bert, No 5 Army Film &amp; Photographic Unit | https://commons.wikimedia.org/wiki/File:The_Capture_of_William_Joyce,_Germany,_1945_BU6910.jpg | Public domain |
+| stories/58-john-brinkley-goat-gland-doctor | Dr. John R. Brinkley.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Dr._John_R._Brinkley.jpg | Public domain |
+| stories/58-hh-holmes-murder-castle | H. H. Holmes.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:H._H._Holmes.jpg | Public domain |
+| stories/58-harold-shipman-family-doctor | Garden of Tranquility - geograph.org.uk - 1005040.jpg | Gerald England | https://commons.wikimedia.org/wiki/File:Garden_of_Tranquility_-_geograph.org.uk_-_1005040.jpg | CC BY-SA 2.0 |
+| stories/58-charlie-chaplin-body-stolen | Charlie Chaplin portrait Getty 1739411952.jpg | Strauss-Peyton Studio | https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg | Public domain |
+| stories/58-rajneeshee-salad-bar-attack | DallesRestaurantsCombined.jpg | Cacophony | https://commons.wikimedia.org/wiki/File:DallesRestaurantsCombined.jpg | CC BY 3.0 |
+| stories/58-rasputin-murder-1916 | Rasputin PA.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Rasputin_PA.jpg | Public domain |
+| stories/58-al-capone-tax-evasion | Al Capone in 1930 (manually dusted).jpg | Chicago Bureau (Federal Bureau of Investigation) - Wide World Photos. | https://commons.wikimedia.org/wiki/File:Al_Capone_in_1930_(manually_dusted).jpg | Public domain |
+| stories/58-elizabeth-holmes-theranos-fraud | Elizabeth Holmes 2014 (cropped 2).jpg | Photo by Max Morse for TechCrunch TechCrunch | https://commons.wikimedia.org/wiki/File:Elizabeth_Holmes_2014_(cropped_2).jpg | CC BY 2.0 |
+| stories/58-rudolf-hess-flight-scotland | Bundesarchiv Bild 183-1987-0313-507, Rudolf Hess (cropped)(b)(2).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-1987-0313-507,_Rudolf_Hess_(cropped)(b)(2).jpg | CC BY-SA 3.0 de |
+| stories/58-naundorff-lost-dauphin-dna | Naundorff1.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Naundorff1.jpg | Public domain |
+| stories/58-waco-siege-branch-davidians | Mountcarmelfire04-19-93-n.jpg | Federal Bureau of investigation | https://commons.wikimedia.org/wiki/File:Mountcarmelfire04-19-93-n.jpg | Public domain |
+| stories/58-kronstadt-rebellion-1921 | Kronstadt attack.JPG | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Kronstadt_attack.JPG | Public domain |
+| stories/59-tupperware-brownie-wise-parties | Brownie Wise photo on cover of Business Week (1954).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Brownie_Wise_photo_on_cover_of_Business_Week_(1954).jpg | Public domain |
+| stories/59-sylvan-goldman-shopping-cart | Frau mit Einkaufswagen (37939692236).jpg | Tim Reckmann from Hamm, Deutschland | https://commons.wikimedia.org/wiki/File:Frau_mit_Einkaufswagen_(37939692236).jpg | CC BY 2.0 |
+| stories/59-malcom-mclean-first-container-ship | Line3174 - Shipping Containers at the terminal at Port Elizabeth, New Jersey - NOAA.jpg | Captain Albert E. Theberge, NOAA Corps (ret.) | https://commons.wikimedia.org/wiki/File:Line3174_-_Shipping_Containers_at_the_terminal_at_Port_Elizabeth,_New_Jersey_-_NOAA.jpg | Public domain |
+| stories/59-first-barcode-scanned-wrigleys-gum | UPC-A-036000291452.svg | toguro | https://commons.wikimedia.org/wiki/File:UPC-A-036000291452.svg | CC0 |
+| stories/59-diners-club-forgotten-wallet | Credit-cards.jpg | Lotus Head from Johannesburg, Gauteng, South Africa | https://commons.wikimedia.org/wiki/File:Credit-cards.jpg | CC BY-SA 2.5 |
+| stories/59-clarence-birdseye-labrador-frozen-food | Clarence Birdseye 1930.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Clarence_Birdseye_1930.jpg | Public domain |
+| stories/59-harry-brearley-stainless-steel-accident | Harry Brearley from Sheffield.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Harry_Brearley_from_Sheffield.jpg | Public domain |
+| stories/59-elisha-otis-safe-elevator-crystal-palace | Otis.jpg | Unknown | https://commons.wikimedia.org/wiki/File:Otis.jpg | Public domain |
+| stories/59-karl-drais-laufmaschine-bicycle | KarlDrais.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:KarlDrais.jpg | Public domain |
+| stories/59-frisbee-walter-morrison-pluto-platter | Walter Frederick Morrison.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Walter_Frederick_Morrison.jpg | Public domain |
+| stories/59-henry-heinz-ketchup-clear-bottle | Henry John Heinz by the Pach Brothers Studio, c. 1914, gelatin silver print, from the National Portrait Gallery - NPG-NPG 93 388 14.jpg | Pach Brothers Studio | https://commons.wikimedia.org/wiki/File:Henry_John_Heinz_by_the_Pach_Brothers_Studio,_c._1914,_gelatin_silver_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_93_388_14.jpg | Public domain |
+| stories/59-edwin-land-polaroid-instant-photo | Edwin H. Land, founder, Polaroid (cropped).jpg | Gotfryd, Bernard, photographer | https://commons.wikimedia.org/wiki/File:Edwin_H._Land,_founder,_Polaroid_(cropped).jpg | Public domain |
+| stories/59-king-gillette-disposable-razor | King Camp Gillette.jpg | Benjamin Joseph Falk | https://commons.wikimedia.org/wiki/File:King_Camp_Gillette.jpg | Public domain |
+| stories/59-crayola-binney-smith-crayons | Crayola crayons.jpg | Conrad 7 | https://commons.wikimedia.org/wiki/File:Crayola_crayons.jpg | CC0 |
+| stories/59-weimar-hyperinflation-trillion-mark | Bundesarchiv Bild 183-R1215-506, Berlin, Reichsbank, Geldauflieferungsstelle.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-R1215-506,_Berlin,_Reichsbank,_Geldauflieferungsstelle.jpg | CC BY-SA 3.0 de |
+| stories/59-yap-rai-stone-money | Yap Stone Money.jpg | Eric Guinther | https://commons.wikimedia.org/wiki/File:Yap_Stone_Money.jpg | CC BY-SA 3.0 |
+| stories/59-bretton-woods-conference-1944 | Mt. Washington Hotel.jpg | rickpilot_2000 from Hooksett, USA | https://commons.wikimedia.org/wiki/File:Mt._Washington_Hotel.jpg | CC BY 2.0 |
+| stories/59-1973-oil-embargo-gas-lines | West Texas Intermediate oil prices 1950–2000 (with 1973 highlight).svg | Isochrone | https://commons.wikimedia.org/wiki/File:West_Texas_Intermediate_oil_prices_1950%E2%80%932000_(with_1973_highlight).svg | CC BY-SA 4.0 |
+| stories/59-beanie-babies-ty-warner-scarcity | Beanie Babies Logo.jpg | Ty Inc. | https://commons.wikimedia.org/wiki/File:Beanie_Babies_Logo.jpg | Public domain |
+| stories/59-cabbage-patch-kids-riots-1983 | Water-babies 2.jpg | Edward Linley Sambourne | https://commons.wikimedia.org/wiki/File:Water-babies_2.jpg | Public domain |
+| stories/59-crystal-pepsi-clear-cola-flop | Crystal Pepsi (2015).svg | PepsiCo | https://commons.wikimedia.org/wiki/File:Crystal_Pepsi_(2015).svg | CC BY-SA 3.0 |
+| stories/59-ingvar-kamprad-ikea-flat-pack | Ingvar Kamprad Haparanda June 2010.jpg | Ministry of Enterprise, Energy and Communications of Sweden/Sandra Baqirjazid | https://commons.wikimedia.org/wiki/File:Ingvar_Kamprad_Haparanda_June_2010.jpg | CC BY 2.0 |
+| stories/59-amancio-ortega-zara-founder | Maeztu Lleons 2015 02.jpg | Coentor | https://commons.wikimedia.org/wiki/File:Maeztu_Lleons_2015_02.jpg | CC BY-SA 4.0 |
+| stories/59-ruben-rausing-tetra-pak-milk-carton | Rausing384 147506a.jpg | C.A. Raasum | https://commons.wikimedia.org/wiki/File:Rausing384_147506a.jpg | Public domain |
+| stories/59-ford-pinto-fuel-tank-trial | Ford Pinto.jpg | User Morven on en.wikipedia | https://commons.wikimedia.org/wiki/File:Ford_Pinto.jpg | CC BY-SA 3.0 |
+| stories/59-sakichi-toyoda-loom-to-toyota | Sakichi Toyoda.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Sakichi_Toyoda.jpg | Public domain |
+| stories/59-swatch-nicolas-hayek-saves-swiss-watches | Swatch-Bienne-4.jpg | MHM55 | https://commons.wikimedia.org/wiki/File:Swatch-Bienne-4.jpg | CC BY-SA 4.0 |
+| stories/59-pringles-fredric-baur-ashes-can | The Pringles Salt & Vinegar chips.jpg | Doctorine Dark | https://commons.wikimedia.org/wiki/File:The_Pringles_Salt_%26_Vinegar_chips.jpg | CC BY-SA 4.0 |
+| stories/59-jell-o-sold-for-450-dollars | 2019-10-10 22 15 43 Gelatin from a single opened cup of Jell-O strawberry gelatin snack being lifted by a spoon in the Franklin Farm section of Oak Hill, Fairfax County, Virginia.jpg | Famartin | https://commons.wikimedia.org/wiki/File:2019-10-10_22_15_43_Gelatin_from_a_single_opened_cup_of_Jell-O_strawberry_gelatin_snack_being_lifted_by_a_spoon_in_the_Franklin_Farm_section_of_Oak_Hill,_Fairfax_County,_Virginia.jpg | CC BY-SA 4.0 |
+| stories/59-vesta-stoudt-duct-tape-letter | Duct-tape.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Duct-tape.jpg | Public domain |
+| stories/59-play-doh-wallpaper-cleaner-kay-zufall | Play doh craftbrand logo.svg | Hasbro | https://commons.wikimedia.org/wiki/File:Play_doh_craftbrand_logo.svg | Public domain |
+| stories/59-wd-40-water-displacement-40th-try | WD-40 logo.svg | WD-40 Company | https://commons.wikimedia.org/wiki/File:WD-40_logo.svg | Public domain |
+| stories/59-aspirin-felix-hoffmann-eichengrun-dispute | Acetylsalicylic acid.jpg | Oxetane lacx | https://commons.wikimedia.org/wiki/File:Acetylsalicylic_acid.jpg | CC BY 4.0 |
+| stories/59-listerine-halitosis-marketing-campaign | Listerine products.jpg | Jagwire | https://commons.wikimedia.org/wiki/File:Listerine_products.jpg | Public domain |
+| stories/59-mr-potato-head-first-tv-toy | Santa Claus Parade (4107912568).jpg | c'est la Viva | https://commons.wikimedia.org/wiki/File:Santa_Claus_Parade_(4107912568).jpg | CC BY 2.0 |
+| stories/59-ruth-handler-barbie-lilli-doll | Ruth Handler 1961 (cropped).jpg | Originally published by the Los Angeles Times. Photographer unknown. Restored by Adam Cuerden | https://commons.wikimedia.org/wiki/File:Ruth_Handler_1961_(cropped).jpg | CC BY 4.0 |
+| stories/59-isaac-singer-sewing-machine-installment | Edward Harrison May - Isaac Merrit Singer - Google Art Project.jpg | Edward Harrison May | https://commons.wikimedia.org/wiki/File:Edward_Harrison_May_-_Isaac_Merrit_Singer_-_Google_Art_Project.jpg | Public domain |
+| stories/59-leo-baekeland-bakelite-first-plastic | Leo Baekeland ca 1906.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Leo_Baekeland_ca_1906.jpg | Public domain |
+| stories/59-josiah-wedgwood-amputation-queens-ware | Josiah Wedgwood by George Stubbs, 1780, enamel on a Wedgwood ceramic tablet - Wedgwood Museum - Barlaston, Stoke-on-Trent, England - DSC09537.jpg | Daderot | https://commons.wikimedia.org/wiki/File:Josiah_Wedgwood_by_George_Stubbs,_1780,_enamel_on_a_Wedgwood_ceramic_tablet_-_Wedgwood_Museum_-_Barlaston,_Stoke-on-Trent,_England_-_DSC09537.jpg | Public domain |
+| stories/59-michelin-guide-free-for-tire-sales | Guidem michelin 1900.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Guidem_michelin_1900.jpg | Public domain |
+| stories/59-woolworth-five-cent-store-cash-skyscraper | View of Woolworth Building fixed.jpg | Copyright by The Pictorial News Co., N.Y. No. NN 98. {{PD-US}} | https://commons.wikimedia.org/wiki/File:View_of_Woolworth_Building_fixed.jpg | Public domain |
+| stories/59-jamsetji-tata-visionary-industrialist | Sir J. N. Tata (cropped).jpg | Unknown Publisher | https://commons.wikimedia.org/wiki/File:Sir_J._N._Tata_(cropped).jpg | CC BY 4.0 |
+| stories/59-thomas-lipton-worlds-best-loser | Thomas Johnstone Lipton.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Thomas_Johnstone_Lipton.jpg | Public domain |
+| stories/59-twinkie-james-dewar-banana-cream | Hostess twinkies.jpg | Larry D. Moore | https://commons.wikimedia.org/wiki/File:Hostess_twinkies.jpg | CC BY 4.0 |
+| stories/59-margarine-napoleon-iii-prize-butter-war | Margarine.jpg | ? | https://commons.wikimedia.org/wiki/File:Margarine.jpg | CC BY-SA 2.0 |
+| stories/59-fortune-cookie-japanese-tea-garden | Fortune cookies.jpg | Ksayer1 | https://commons.wikimedia.org/wiki/File:Fortune_cookies.jpg | CC BY-SA 2.0 |
+| stories/59-jakob-fugger-richest-man-loan-to-emperor | Albrecht Dürer 080.jpg | Albrecht Dürer | https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_080.jpg | Public domain |
+| stories/59-wrigley-free-gum-phone-book-mailing | William Wrigley, Jr.jpg | Bain News Service, publisher | https://commons.wikimedia.org/wiki/File:William_Wrigley,_Jr.jpg | Public domain |
+| stories/59-crisco-procter-gamble-cookbook | Crisco can 2007.128.jpg | Staff photographer | https://commons.wikimedia.org/wiki/File:Crisco_can_2007.128.jpg | CC BY-SA 3.0 |
+| stories/60-jeanne-calment-122-years | JeanneCalmentaged40.jpg | Gustave Ouvière | https://commons.wikimedia.org/wiki/File:JeanneCalmentaged40.jpg | Public domain |
+| stories/60-greenland-shark-400-years | Somniosus microcephalus okeanos.jpg | NOAA Okeanos Explorer Program | https://commons.wikimedia.org/wiki/File:Somniosus_microcephalus_okeanos.jpg | Public domain |
+| stories/60-pando-trembling-giant | Pando Land Mass Outline.jpg | Lance Oditt | https://commons.wikimedia.org/wiki/File:Pando_Land_Mass_Outline.jpg | CC BY-SA 4.0 |
+| stories/60-st-kilda-evacuation-1930 | Saint Kilda 20090611 Hirta - Village Bay overview.jpg | Otter | https://commons.wikimedia.org/wiki/File:Saint_Kilda_20090611_Hirta_-_Village_Bay_overview.jpg | CC BY-SA 3.0 |
+| stories/60-dick-proenneke-alone-cabin | Richard Proenneke.jpg | The original uploader was Osbojos at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Richard_Proenneke.jpg | Public domain |
+| stories/60-kanzi-bonobo-lexigrams | Kanzi in the indoor test apparatus.jpg | William H. Calvin, PhD | https://commons.wikimedia.org/wiki/File:Kanzi_in_the_indoor_test_apparatus.jpg | CC BY-SA 4.0 |
+| stories/60-robert-wadlow-tallest-man | Robert Wadlow postcard.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Robert_Wadlow_postcard.jpg | Public domain |
+| stories/60-charles-byrne-irish-giant | Charles Byrne; James Burnett, Lord Monboddo; William Richardson; John Bell; Baillie Kyd by John Kay.jpg | John Kay | https://commons.wikimedia.org/wiki/File:Charles_Byrne;_James_Burnett,_Lord_Monboddo;_William_Richardson;_John_Bell;_Baillie_Kyd_by_John_Kay.jpg | Public domain |
+| stories/60-chang-and-eng-bunker | ChangandEng.jpg | ? | https://commons.wikimedia.org/wiki/File:ChangandEng.jpg | Public domain |
+| stories/60-matthew-henson-north-pole | Matthew Henson 1910.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Matthew_Henson_1910.jpg | Public domain |
+| stories/60-nain-singh-rawat-pundit-spy | NainSingh.gif | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:NainSingh.gif | Public domain |
+| stories/60-gertrude-bell-desert-queen | BellK 218 Gertrude Bell in Iraq in 1909 age 41.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:BellK_218_Gertrude_Bell_in_Iraq_in_1909_age_41.jpg | Public domain |
+| stories/60-aleksander-doba-kayak-atlantic | JKRUK 20200726 ALEKSANDER DOBA BUSKO DSC 8583 (cropped).jpg | This image is a work by Wikipedia and Wikimedia Commons user Jarosław Kruk (Jrkruk).
+
+
+When reusing, please credit me as
+
+
+author: Jarosław Roland Kruk / Wikipedia, licence: CC-BY-SA-3.0
+
+
+If you use my image on your website, please send me an email with webpage adress. If you use my image in your book, please send me one copy to my home adres, which I will provide by email.
+
+
+Contact me at: jaroslaw.kruko2.pl
+
+
+More of my work can be found in my personal gallery.
+
+
+
+
+
+
+
+pl
+en
++/−
+
+
+
+pl
+en
++/− | https://commons.wikimedia.org/wiki/File:JKRUK_20200726_ALEKSANDER_DOBA_BUSKO_DSC_8583_(cropped).jpg | CC BY-SA 4.0 |
+| stories/60-annie-taylor-niagara-barrel | Annie Taylor.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Annie_Taylor.jpg | Public domain |
+| stories/60-blondin-niagara-tightrope | Undated Blondin Portrait.jpg | unknown photographer, picture taken before 1897 (probably 1860s-1870s) | https://commons.wikimedia.org/wiki/File:Undated_Blondin_Portrait.jpg | Public domain |
+| stories/60-karni-mata-rat-temple | 20191212 Świątynia Karni Maty w Deśnok 1031 8078 DxO.jpg | Jakub Hałun | https://commons.wikimedia.org/wiki/File:20191212_%C5%9Awi%C4%85tynia_Karni_Maty_w_De%C5%9Bnok_1031_8078_DxO.jpg | CC BY-SA 4.0 |
+| stories/60-kumari-living-goddess-nepal | Trishna Shakya kumari.jpg | Therajanmagar | https://commons.wikimedia.org/wiki/File:Trishna_Shakya_kumari.jpg | CC0 |
+| stories/60-moai-walking-statues-rapa-nui | AhuTongariki.JPG | Ian Sewell | https://commons.wikimedia.org/wiki/File:AhuTongariki.JPG | CC BY 2.5 |
+| stories/60-racetrack-playa-sailing-stones | Racetrack Playa in Death Valley National Park.jpg | Lgcharlot | https://commons.wikimedia.org/wiki/File:Racetrack_Playa_in_Death_Valley_National_Park.jpg | CC BY-SA 4.0 |
+| stories/60-brinicle-ice-finger-of-death | Brinicle formation.png | Nix Sunyata | https://commons.wikimedia.org/wiki/File:Brinicle_formation.png | CC BY 4.0 |
+| stories/60-jane-goodall-chimps-make-tools | Deputy Secretary Higginbottom Poses for a Photo With Dr. Jane Goodall and the State Department's Global Health Diplomacy Director Jordan in Washington (22365513310) (2) (cropped 2).jpg | U.S. Department of State from United States | https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_(22365513310)_(2)_(cropped_2).jpg | Public domain |
+| stories/60-simeon-stylites-pillar-saint | Plaque de Saint-Simeon (Louvre, Bj 2180) (cropped).jpg | Tangopaso | https://commons.wikimedia.org/wiki/File:Plaque_de_Saint-Simeon_(Louvre,_Bj_2180)_(cropped).jpg | Public domain |
+| stories/60-bullet-ant-glove-initiation | Paraponera clavata.jpg | Hans Hillewaert | https://commons.wikimedia.org/wiki/File:Paraponera_clavata.jpg | CC BY-SA 4.0 |
+| stories/60-last-thylacine-benjamin | Thylacinus cropped.png | E.J. Keller | https://commons.wikimedia.org/wiki/File:Thylacinus_cropped.png | Public domain |
+| stories/60-great-auk-last-pair-eldey | Great Auk (Pinguinis impennis) specimen, Kelvingrove, Glasgow - geograph.org.uk - 1108249.jpg | Mike Pennington | https://commons.wikimedia.org/wiki/File:Great_Auk_(Pinguinis_impennis)_specimen,_Kelvingrove,_Glasgow_-_geograph.org.uk_-_1108249.jpg | CC BY-SA 2.0 |
+| stories/60-okapi-discovery-johnston | Saint-Aignan (Loir-et-Cher). Okapi.jpg | Daniel Jolivet | https://commons.wikimedia.org/wiki/File:Saint-Aignan_(Loir-et-Cher)._Okapi.jpg | CC BY 2.0 |
+| stories/60-mary-kingsley-west-africa | Mary Kingsley01.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Mary_Kingsley01.jpg | Public domain |
+| stories/60-isabella-bird-unbeaten-tracks | Isabella Bird.jpg | ? | https://commons.wikimedia.org/wiki/File:Isabella_Bird.jpg | Public domain |
+| stories/60-doukhobors-burn-weapons-1895 | Vrouwen der Doukhobortzis.jpg | Carla Serena | https://commons.wikimedia.org/wiki/File:Vrouwen_der_Doukhobortzis.jpg | Public domain |
+| stories/60-wodaabe-gerewol-beauty-contest | 1997 275-15 young Wodaabe women.jpg | Dan Lundberg | https://commons.wikimedia.org/wiki/File:1997_275-15_young_Wodaabe_women.jpg | CC BY-SA 2.0 |
+| stories/60-nyepi-bali-day-of-silence | Sanur Beach.JPG | Matt Croxson | https://commons.wikimedia.org/wiki/File:Sanur_Beach.JPG | Public domain |
+| stories/60-granny-j2-oldest-orca | Granny Orca.jpg | Leigh Calvez  https://www.insidebainbridge.com/2011/08/21/lessons-from-the-shore-going-with-the-orca-flow/ | https://commons.wikimedia.org/wiki/File:Granny_Orca.jpg | Attribution |
+| stories/60-old-tjikko-spruce-9550 | Old-Tjikko-2011-07-19-001.jpg | Karl Brodowsky | https://commons.wikimedia.org/wiki/File:Old-Tjikko-2011-07-19-001.jpg | CC BY 3.0 |
+| stories/60-burden-komodo-dragon-king-kong | 202306 Varanus komodoensis.jpg | James Jolokia (james1203) | https://commons.wikimedia.org/wiki/File:202306_Varanus_komodoensis.jpg | CC BY 4.0 |
+| stories/60-harry-truman-mount-st-helens | Harry R. Truman.PNG | U.S. Forest Service, Pacific Northwest Region | https://commons.wikimedia.org/wiki/File:Harry_R._Truman.PNG | Public domain |
+| stories/60-hubert-wilkins-arctic-flight-1928 | Hubert Wilkins 1931.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Hubert_Wilkins_1931.jpg | Public domain |
+| stories/60-tschiffely-ride-two-horses | Tschiffely Frontier.JPG | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Tschiffely_Frontier.JPG | Public domain |
+| stories/60-carl-akeley-leopard-bare-hands | Carl Akeley 37036r.jpg | Bain News Service | https://commons.wikimedia.org/wiki/File:Carl_Akeley_37036r.jpg | Public domain |
+| stories/60-mount-washington-231-mph-wind | White Mountains 12 30 09 81.jpg | Harvey Barrison | https://commons.wikimedia.org/wiki/File:White_Mountains_12_30_09_81.jpg | CC BY-SA 2.0 |
+| stories/60-jerzy-kukuczka-fourteen-peaks | Jerzy Kukuczka Mount Everest 1980.jpg | Andrzej Heinrich | https://commons.wikimedia.org/wiki/File:Jerzy_Kukuczka_Mount_Everest_1980.jpg | Public domain |
+| stories/60-apa-sherpa-21-everest-summits | Apa Sherpa.jpg | Mogens Engelund | https://commons.wikimedia.org/wiki/File:Apa_Sherpa.jpg | CC BY-SA 3.0 |
+| stories/60-hadza-honeyguide-hunter-gatherers | Hadza montage.png | Hadzabe1.jpg: Idobi
+Hadzabe2.jpg: Idobi
+Hadzabe4.jpg: Idobi
+Hadazbe_returning_from_hunt.jpg: Andreas Lederer
+derivative work: Joey Roe | https://commons.wikimedia.org/wiki/File:Hadza_montage.png | CC BY-SA 3.0 |
+| stories/60-kawah-ijen-blue-fire-miners | Sulfur mining in Kawah Ijen - Indonesia - 20110608.jpg | Sémhur (talk) | https://commons.wikimedia.org/wiki/File:Sulfur_mining_in_Kawah_Ijen_-_Indonesia_-_20110608.jpg | CC BY-SA 4.0 |
+| stories/60-thomas-stevens-penny-farthing-world | Thomas Stevens.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Thomas_Stevens.jpg | Public domain |
+| stories/60-tree-of-tenere-lonely-acacia | Arbre-du-tenere-1961.jpg | Michel Mazeau | https://commons.wikimedia.org/wiki/File:Arbre-du-tenere-1961.jpg | CC BY-SA 2.0 |
+| stories/60-ann-hodges-meteorite-sylacauga | 2024-10-21 - Tuscaloosa, AL, USA - Hodges (Sylacauga) Meteorite (cropped).jpg | Kai NeSmith | https://commons.wikimedia.org/wiki/File:2024-10-21_-_Tuscaloosa,_AL,_USA_-_Hodges_(Sylacauga)_Meteorite_(cropped).jpg | CC BY 4.0 |
+| stories/60-huberta-hippo-walked-south-africa | Huberta uitstalling.jpg | Morné van Rooyen | https://commons.wikimedia.org/wiki/File:Huberta_uitstalling.jpg | Attribution |
+| stories/60-pale-male-fifth-avenue-hawk | Palemale.jpg | jeremy Seto | https://commons.wikimedia.org/wiki/File:Palemale.jpg | CC BY-SA 2.0 |
