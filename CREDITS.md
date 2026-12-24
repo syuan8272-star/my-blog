@@ -2213,3 +2213,3858 @@ derivative work: MachoCarioca | https://commons.wikimedia.org/wiki/File:Fotothek
 | stories/48-pepsi-number-fever-349 | Pepsi Number Fever 349 winning bottle cap.jpg | Interior of bottle cap contains unprotected "mere data" by Philppine copyright law and has no known author. Photograph by Geric Cruz. | https://commons.wikimedia.org/wiki/File:Pepsi_Number_Fever_349_winning_bottle_cap.jpg | Public domain |
 | stories/48-webvan-grocery-bust | Webvan.jpg | Mark Coggins from San Francisco | https://commons.wikimedia.org/wiki/File:Webvan.jpg | CC BY 2.0 |
 | stories/49-gangnam-style-billion-views | 2012 Gangnam Style weekly views.png | RCraig09 | https://commons.wikimedia.org/wiki/File:2012_Gangnam_Style_weekly_views.png | CC BY-SA 4.0 |
+| stories/49-live-aid-wembley-1985 | Live Aid at JFK Stadium, Philadelphia, PA.jpg | Squelle | https://commons.wikimedia.org/wiki/File:Live_Aid_at_JFK_Stadium,_Philadelphia,_PA.jpg | CC BY-SA 3.0 |
+| stories/50-peace-pilgrim-walked-25000-miles | Peace Pilgrim-1980-Hawaii.jpg | Benick at English Wikipedia | https://commons.wikimedia.org/wiki/File:Peace_Pilgrim-1980-Hawaii.jpg | CC BY-SA 3.0 |
+| stories/50-john-frum-cargo-cult-tanna | John Frum gathering area.jpg | Flickr user Charmaine Tham | https://commons.wikimedia.org/wiki/File:John_Frum_gathering_area.jpg | CC BY 2.0 |
+| stories/50-wesley-autrey-subway-hero | AutreyWesley.jpg | ? | https://commons.wikimedia.org/wiki/File:AutreyWesley.jpg | Public domain |
+| stories/51-piye-kushite-conquers-egypt | Stele Piye Mariette.jpg | Auguste Mariette (1821-1881) | https://commons.wikimedia.org/wiki/File:Stele_Piye_Mariette.jpg | Public domain |
+| stories/51-deir-el-medina-first-strike | Deir el-Medina, Luxor, Egipto, 2022-04-03, DD 18.jpg | Diego Delso | https://commons.wikimedia.org/wiki/File:Deir_el-Medina,_Luxor,_Egipto,_2022-04-03,_DD_18.jpg | CC BY-SA 4.0 |
+| stories/51-lost-army-of-cambyses | Cambyses II-lost-army.jpg | from: Jacob Abbott Makers of History: Darius the Great. page 35 | https://commons.wikimedia.org/wiki/File:Cambyses_II-lost-army.jpg | Public domain |
+| stories/51-tondibi-moroccan-guns-cross-sahara | Map of the Songhay Empire.png | HetmanTheResearcher | https://commons.wikimedia.org/wiki/File:Map_of_the_Songhay_Empire.png | CC BY-SA 4.0 |
+| stories/51-nzinga-queen-who-became-a-chair | Ann Zingha.jpg | Achille Devéria | https://commons.wikimedia.org/wiki/File:Ann_Zingha.jpg | Public domain |
+| stories/51-isandlwana-zulu-crush-british | Isandhlwana.jpg | Charles Edwin Fripp | https://commons.wikimedia.org/wiki/File:Isandhlwana.jpg | Public domain |
+| stories/51-tewodros-magdala-last-bullet | Téwodros II - 2.jpg | Uncredited
+
+derivative work: Vob08 (talk) | https://commons.wikimedia.org/wiki/File:T%C3%A9wodros_II_-_2.jpg | Public domain |
+| people/steve-jobs | Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg | Photo: Bernard Gotfryd - Edited from tif by Cart | https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer,_January_1984,_by_Bernard_Gotfryd_-_edited.jpg | Public domain |
+| people/bill-gates | Bill Gates mugshot.png | Albuquerque, New Mexico police department | https://commons.wikimedia.org/wiki/File:Bill_Gates_mugshot.png | Public domain |
+| people/mark-zuckerberg | Mark Zuckerberg - South by Southwest 2008.jpg | Jason McELweenie | https://commons.wikimedia.org/wiki/File:Mark_Zuckerberg_-_South_by_Southwest_2008.jpg | CC BY 2.0 |
+| people/tim-berners-lee | Tim Berners-Lee by Sean Henry, National Portrait Gallery.jpg | 14GTR | https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee_by_Sean_Henry,_National_Portrait_Gallery.jpg | CC BY-SA 4.0 |
+| people/larry-page | Larry Bateman portrait, Chanticleer 1959 page 234.jpg | Duke University | https://commons.wikimedia.org/wiki/File:Larry_Bateman_portrait,_Chanticleer_1959_page_234.jpg | Public domain |
+| people/sergey-brin | Page+brin by origa.jpg | Origafoundation | https://commons.wikimedia.org/wiki/File:Page%2Bbrin_by_origa.jpg | CC BY-SA 3.0 |
+| people/paul-allen | Paul H. Allen (1895–1956).png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Paul_H._Allen_(1895%E2%80%931956).png | Public domain |
+| people/linus-torvalds | RETAT 05 Linus Torvalds.jpg | JericoDelayah | https://commons.wikimedia.org/wiki/File:RETAT_05_Linus_Torvalds.jpg | CC BY-SA 3.0 |
+| people/jack-ma | 1969 Jack Backman Massachusetts House of Representatives.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:1969_Jack_Backman_Massachusetts_House_of_Representatives.png | Public domain |
+| people/sundar-pichai | Sundar pichai.png | YouTube | https://commons.wikimedia.org/wiki/File:Sundar_pichai.png | CC BY 3.0 |
+| people/tim-cook | Tim Cook March 2026.jpg | Tessa Bury | https://commons.wikimedia.org/wiki/File:Tim_Cook_March_2026.jpg | CC BY 4.0 |
+| people/michael-dell | Susan Dell in December 2025 (cropped).jpg | The White House (photographer: Molly Riley) | https://commons.wikimedia.org/wiki/File:Susan_Dell_in_December_2025_(cropped).jpg | Public domain |
+| people/jack-dorsey | President Trump Meets with Twitter CEO Jack Dorsey (40715975903).jpg | The White House from Washington, DC | https://commons.wikimedia.org/wiki/File:President_Trump_Meets_with_Twitter_CEO_Jack_Dorsey_(40715975903).jpg | Public domain |
+| people/peter-thiel | Workshop of Peter Paul Rubens - Anna van Oostenrijk.jpg | Workshop of Peter Paul Rubens | https://commons.wikimedia.org/wiki/File:Workshop_of_Peter_Paul_Rubens_-_Anna_van_Oostenrijk.jpg | Public domain |
+| people/grace-hopper | Commodore Grace M. Hopper, USN (covered).jpg | James S. Davis | https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered).jpg | Public domain |
+| people/dennis-ritchie | Ken Thompson and Dennis Ritchie--1973.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Ken_Thompson_and_Dennis_Ritchie--1973.jpg | Public domain |
+| people/brian-chesky | Brian Chesky 2025.jpg | Celeste Sloman | https://commons.wikimedia.org/wiki/File:Brian_Chesky_2025.jpg | CC BY-SA 4.0 |
+| people/jimmy-wales | Jimmy Wales Fundraiser Appeal.JPG | Manuel Archain, Buenos Aires, https://www.manuelarchain.com/ - work for hire, copyright owned by Jimmy Wales | https://commons.wikimedia.org/wiki/File:Jimmy_Wales_Fundraiser_Appeal.JPG | CC BY-SA 3.0 |
+| people/jeff-bezos | 260202-D-PM193-2205 SECWAR Arsenal of Freedom Tour - Florida (3x4 cropped on Bezos and rotated).jpg | SECWAR | https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg | Public domain |
+| people/steve-wozniak | Steve Wozniak by Gage Skidmore 3 (cropped).jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Steve_Wozniak_by_Gage_Skidmore_3_(cropped).jpg | CC BY-SA 3.0 |
+| people/larry-ellison | Larry Ellison 2016.png | Oracle PR Hartmann Studios | https://commons.wikimedia.org/wiki/File:Larry_Ellison_2016.png | CC BY 2.0 |
+| people/reed-hastings | Re publica 2015 - Tag 1 (17381870955) (cropped).jpg | re:publica from Germany | https://commons.wikimedia.org/wiki/File:Re_publica_2015_-_Tag_1_(17381870955)_(cropped).jpg | CC BY-SA 2.0 |
+| people/vint-cerf | Dr Vint Cerf ForMemRS (cropped).jpg | Duncan.Hull | https://commons.wikimedia.org/wiki/File:Dr_Vint_Cerf_ForMemRS_(cropped).jpg | CC BY-SA 4.0 |
+| people/marc-andreessen | Marc Andreessen-9 (cropped).jpg | JD Lasica | https://commons.wikimedia.org/wiki/File:Marc_Andreessen-9_(cropped).jpg | CC BY 2.0 |
+| people/evan-spiegel | Evan Spiegel, founder of Snapchat.jpg | cellanr | https://commons.wikimedia.org/wiki/File:Evan_Spiegel,_founder_of_Snapchat.jpg | CC BY-SA 2.0 |
+| people/pierre-omidyar | Pomidyarji (cropped).jpg | Joi 15:42, 2 August 2007 (UTC) | https://commons.wikimedia.org/wiki/File:Pomidyarji_(cropped).jpg | CC BY 2.0 |
+| people/gordon-moore | Gordon Moore 1978 (cropped).png | Intel Free Press | https://commons.wikimedia.org/wiki/File:Gordon_Moore_1978_(cropped).png | CC BY-SA 2.0 |
+| people/robert-noyce | Robert Noyce with Motherboard 1959.png | Intel Free Press | https://commons.wikimedia.org/wiki/File:Robert_Noyce_with_Motherboard_1959.png | CC BY-SA 2.0 |
+| people/andy-grove | Intel Inside (3607903903) (cropped).jpg | Steve Jurvetson from Los Altos, USA | https://commons.wikimedia.org/wiki/File:Intel_Inside_(3607903903)_(cropped).jpg | CC BY 2.0 |
+| people/douglas-engelbart | SRI Douglas Engelbart 1968 (cropped).jpg | SRI International | https://commons.wikimedia.org/wiki/File:SRI_Douglas_Engelbart_1968_(cropped).jpg | CC BY-SA 3.0 |
+| people/charles-babbage | Charles Babbage - 1860.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Charles_Babbage_-_1860.jpg | Public domain |
+| people/claude-shannon | C.E. Shannon. Tekniska museet 43069 (2x3 crop).jpg | Unknown photographer, Bell Telephone Laboratories | https://commons.wikimedia.org/wiki/File:C.E._Shannon._Tekniska_museet_43069_(2x3_crop).jpg | Public domain |
+| people/richard-stallman | Richard Stallman Bologna 2024 abc1 (3x4, rule of thirdscropped).jpg | Patafisik | https://commons.wikimedia.org/wiki/File:Richard_Stallman_Bologna_2024_abc1_(3x4,_rule_of_thirdscropped).jpg | CC BY-SA 4.0 |
+| people/masayoshi-son | Masayoshi Son (P066533-522034, cropped).jpg | European Communities, 2025 / EC - Audiovisual Service | https://commons.wikimedia.org/wiki/File:Masayoshi_Son_(P066533-522034,_cropped).jpg | CC BY 4.0 |
+| people/pony-ma | 马化腾 Pony Ma 2019.jpg | 中国新闻网 | https://commons.wikimedia.org/wiki/File:%E9%A9%AC%E5%8C%96%E8%85%BE_Pony_Ma_2019.jpg | CC BY 3.0 |
+| people/daniel-ek | Daniel Ek EC 2025 (cropped).jpg | Lukasz Kobus/European Commission | https://commons.wikimedia.org/wiki/File:Daniel_Ek_EC_2025_(cropped).jpg | CC BY 4.0 |
+| people/jerry-yang | Jerry Yang speaks to Village Global founders (Cropped).jpg | Village Global | https://commons.wikimedia.org/wiki/File:Jerry_Yang_speaks_to_Village_Global_founders_(Cropped).jpg | CC BY 2.0 |
+| people/reid-hoffman | 2022 Reid Hoffman (cropped).jpg | U.S. Secretary of Defense | https://commons.wikimedia.org/wiki/File:2022_Reid_Hoffman_(cropped).jpg | CC BY 2.0 |
+| people/sheryl-sandberg | Sheryl Sandberg WEF 2013 (crop by James Tamim).jpg | World Economic Forum from Cologny, Switzerland | https://commons.wikimedia.org/wiki/File:Sheryl_Sandberg_WEF_2013_(crop_by_James_Tamim).jpg | CC BY-SA 2.0 |
+| people/susan-wojcicki | Susan Wojcicki (29393944130).jpg | TechCrunch | https://commons.wikimedia.org/wiki/File:Susan_Wojcicki_(29393944130).jpg | CC BY 2.0 |
+| people/lei-jun | PM Sanchez with Lei Jun (2026) (cropped 2).jpg | Pool Moncloa/Borja Puig de la Bellacasa | https://commons.wikimedia.org/wiki/File:PM_Sanchez_with_Lei_Jun_(2026)_(cropped_2).jpg | Attribution |
+| people/jan-koum | Jan Koum - Whatsapp - 4 Years from Now (12791516533).jpg | Tech.eu Photostream | https://commons.wikimedia.org/wiki/File:Jan_Koum_-_Whatsapp_-_4_Years_from_Now_(12791516533).jpg | CC BY 2.0 |
+| people/eric-schmidt | Eric Schmidt at the 37th G8 Summit in Deauville 037 (cropped).jpg | Guillaume Paumier | https://commons.wikimedia.org/wiki/File:Eric_Schmidt_at_the_37th_G8_Summit_in_Deauville_037_(cropped).jpg | CC BY 3.0 |
+| people/ken-thompson | Ken Thompson, 2019.jpg | A.C.Diller | https://commons.wikimedia.org/wiki/File:Ken_Thompson,_2019.jpg | CC BY-SA 4.0 |
+| people/travis-kalanick | Travis Kalanick (55420304872) (cropped).jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Travis_Kalanick_(55420304872)_(cropped).jpg | CC BY-SA 4.0 |
+| people/kevin-systrom | Kevin Systrom 2018 (40980041741) (cropped).jpg | Christopher Michel from San Francisco, USA | https://commons.wikimedia.org/wiki/File:Kevin_Systrom_2018_(40980041741)_(cropped).jpg | CC BY 2.0 |
+| people/nolan-bushnell | Nolan Bushnell 2013 (3x4 cropped).jpg | Tech Cocktail | https://commons.wikimedia.org/wiki/File:Nolan_Bushnell_2013_(3x4_cropped).jpg | CC BY-SA 2.0 |
+| people/guido-van-rossum | Guido van Rossum in PyConUS24 (cropped).jpg | Kushal Das | https://commons.wikimedia.org/wiki/File:Guido_van_Rossum_in_PyConUS24_(cropped).jpg | CC BY-SA 4.0 |
+| people/marissa-mayer | Marissa Mayer, World Economic Forum 2013 III.jpg | World Economic Forum | https://commons.wikimedia.org/wiki/File:Marissa_Mayer,_World_Economic_Forum_2013_III.jpg | CC BY-SA 2.0 |
+| people/max-levchin | Max Levchin (2013).jpg | TechCrunch | https://commons.wikimedia.org/wiki/File:Max_Levchin_(2013).jpg | CC BY 2.0 |
+| people/john-d-rockefeller | Portrait of J. D. Rockefeller.jpg | Published by Scientific American Compiling Dep't, New York. 1907. | https://commons.wikimedia.org/wiki/File:Portrait_of_J._D._Rockefeller.jpg | Public domain |
+| people/andrew-carnegie | Andrew Carnegie, by Theodore Marceau (cropped) (2).jpg | Theodore C. Marceau | https://commons.wikimedia.org/wiki/File:Andrew_Carnegie,_by_Theodore_Marceau_(cropped)_(2).jpg | Public domain |
+| people/j-p-morgan | J.P. Morgan (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:J.P._Morgan_(cropped).jpg | Public domain |
+| people/henry-ford | Henry Ford portrait 1915 cropped.png | Ford Motor Company. Photographic Department | https://commons.wikimedia.org/wiki/File:Henry_Ford_portrait_1915_cropped.png | Public domain |
+| people/cornelius-vanderbilt | Cornelius Vanderbilt Daguerrotype2 (cropped)(b).jpg | Produced by Mathew Brady's studio, restored by Michel Vuijlsteke | https://commons.wikimedia.org/wiki/File:Cornelius_Vanderbilt_Daguerrotype2_(cropped)(b).jpg | Public domain |
+| people/warren-buffett | Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg | USA International Trade Administration | https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg | Public domain |
+| people/george-soros | George Soros, Founder and Chairman of the Open Society Foundations, visits the EC (3x4 cropped).jpg | Aris Oikonomou / European Commission | https://commons.wikimedia.org/wiki/File:George_Soros,_Founder_and_Chairman_of_the_Open_Society_Foundations,_visits_the_EC_(3x4_cropped).jpg | CC BY 4.0 |
+| people/ray-dalio | Web Summit 2018 - Forum - Day 2, November 7 HM1 7481 (44858045925).jpg | Web Summit | https://commons.wikimedia.org/wiki/File:Web_Summit_2018_-_Forum_-_Day_2,_November_7_HM1_7481_(44858045925).jpg | CC BY 2.0 |
+| people/charlie-munger | Charlie Munger (cropped).jpg | Nick | https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg | CC BY 2.0 |
+| people/peter-lynch | Mr W. Farren, as Sir Peter Teazle (BM 1877,0512.257).jpg | Print made by: James Henry Lynch
+
+Published by: Godefroy Engelmann I | https://commons.wikimedia.org/wiki/File:Mr_W._Farren,_as_Sir_Peter_Teazle_(BM_1877,0512.257).jpg | Public domain |
+| people/benjamin-graham | Benjamin Graham (1894-1976) portrait on 23 March 1950.jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Benjamin_Graham_(1894-1976)_portrait_on_23_March_1950.jpg | Public domain |
+| people/jesse-livermore | Press photo of Jesse Livermore in 1940 (cropped).jpg | Acme Photo | https://commons.wikimedia.org/wiki/File:Press_photo_of_Jesse_Livermore_in_1940_(cropped).jpg | Public domain |
+| people/paul-tudor-jones | Paul Tudor Jones 2006.jpg | Department of the Interior. National Business Center. Administrative Operations Directorate. Division of Employee and Public Services. Creative Communications Branch. Photographic Services. 2000 | https://commons.wikimedia.org/wiki/File:Paul_Tudor_Jones_2006.jpg | Public domain |
+| people/carl-icahn | Carl Icahn, 1980s.jpg | AviateHistory | https://commons.wikimedia.org/wiki/File:Carl_Icahn,_1980s.jpg | CC0 |
+| people/ken-griffin | Kenneth C. Griffin.jpg | Paul Elledge | https://commons.wikimedia.org/wiki/File:Kenneth_C._Griffin.jpg | CC BY-SA 4.0 |
+| people/jim-simons | Jim Simons at MSRI.jpg | Gleuschk | https://commons.wikimedia.org/wiki/File:Jim_Simons_at_MSRI.jpg | CC BY-SA 3.0 |
+| people/john-bogle | Photo of a John C. Bogle By Bill Cramer.jpg | BillCramer | https://commons.wikimedia.org/wiki/File:Photo_of_a_John_C._Bogle_By_Bill_Cramer.jpg | CC BY-SA 4.0 |
+| people/jack-welch | JackWelchApril2012.jpg | Hamilton83 | https://commons.wikimedia.org/wiki/File:JackWelchApril2012.jpg | CC BY-SA 3.0 |
+| people/amancio-ortega | Maeztu Lleons 2015 02.jpg | Coentor | https://commons.wikimedia.org/wiki/File:Maeztu_Lleons_2015_02.jpg | CC BY-SA 4.0 |
+| people/bernard-arnault | Bernard Arnault (3) - 2017 (cropped).jpg | Jérémy Barande | https://commons.wikimedia.org/wiki/File:Bernard_Arnault_(3)_-_2017_(cropped).jpg | CC BY-SA 2.0 |
+| people/michael-bloomberg | Michael Bloomberg by Gage Skidmore.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Michael_Bloomberg_by_Gage_Skidmore.jpg | CC BY-SA 3.0 |
+| people/larry-fink | Larry Fink with Valdis Dombrovskis (cropped).jpg | Kena Betancur/European Commission | https://commons.wikimedia.org/wiki/File:Larry_Fink_with_Valdis_Dombrovskis_(cropped).jpg | CC BY 4.0 |
+| people/stephen-schwarzman | DBT Magdalen College, Oxford & Stephen Schwarzman 19 March 2024-5 - 53600715712 (cropped).jpg | UKinUSA | https://commons.wikimedia.org/wiki/File:DBT_Magdalen_College,_Oxford_%26_Stephen_Schwarzman_19_March_2024-5_-_53600715712_(cropped).jpg | CC BY-SA 2.0 |
+| people/jamie-dimon | Chancellor Rachel Reeves meets Jamie Dimon (54838700663) (cropped) (cropped).jpg | Lauren Hurley / No 10 Downing Street | https://commons.wikimedia.org/wiki/File:Chancellor_Rachel_Reeves_meets_Jamie_Dimon_(54838700663)_(cropped)_(cropped).jpg | OGL 3 |
+| people/michael-milken | Announcement of Recipient of $25,000 Milken National Educator Award (cropped).jpg | Maryland GovPics | https://commons.wikimedia.org/wiki/File:Announcement_of_Recipient_of_$25,000_Milken_National_Educator_Award_(cropped).jpg | CC BY 2.0 |
+| people/mayer-amschel-rothschild | Mayer Amschel Rothschild.jpg | Elbert Hubbard - no picture credit | https://commons.wikimedia.org/wiki/File:Mayer_Amschel_Rothschild.jpg | Public domain |
+| people/jakob-fugger | Albrecht Dürer 080.jpg | Albrecht Dürer | https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_080.jpg | Public domain |
+| people/hetty-green | Hetty Green cph.3a42973.jpg | Hollinger &amp; Rockey | https://commons.wikimedia.org/wiki/File:Hetty_Green_cph.3a42973.jpg | Public domain |
+| people/conrad-hilton | Conrad Hilton (croped).jpg | Harry Pot | https://commons.wikimedia.org/wiki/File:Conrad_Hilton_(croped).jpg | CC BY-SA 3.0 nl |
+| people/richard-branson | Richard Branson Addresses the Our Ocean Conference 2015 in Valparaíso (21783214958) (cropped).jpg | U.S. Department of State from United States | https://commons.wikimedia.org/wiki/File:Richard_Branson_Addresses_the_Our_Ocean_Conference_2015_in_Valpara%C3%ADso_(21783214958)_(cropped).jpg | Public domain |
+| people/henry-kravis | Henry Kravis 2016 (cropped).jpg | Christopher Michel | https://commons.wikimedia.org/wiki/File:Henry_Kravis_2016_(cropped).jpg | CC BY-SA 4.0 |
+| people/john-templeton | John S. Templeton (38543832332).jpg | John Lavery | https://commons.wikimedia.org/wiki/File:John_S._Templeton_(38543832332).jpg | Public domain |
+| people/julian-robertson | George Romney - Major Archibald Robertson of Lawers 1981.98.jpg | George Romney | https://commons.wikimedia.org/wiki/File:George_Romney_-_Major_Archibald_Robertson_of_Lawers_1981.98.jpg | Public domain |
+| people/jay-gould | Jay Gould - Bain News Service (cropped).jpg | Bain News Service, publisher
+Restoration by Adam Cuerden | https://commons.wikimedia.org/wiki/File:Jay_Gould_-_Bain_News_Service_(cropped).jpg | Public domain |
+| people/andrew-mellon | MELLON, ANDREW. SECRETARY LCCN2016860986 (cropped).jpg | Harris &amp; Ewing, photographer | https://commons.wikimedia.org/wiki/File:MELLON,_ANDREW._SECRETARY_LCCN2016860986_(cropped).jpg | Public domain |
+| people/john-jacob-astor | John Wesley Jarvis - John Jacob Astor - Google Art Project.jpg | John Wesley Jarvis | https://commons.wikimedia.org/wiki/File:John_Wesley_Jarvis_-_John_Jacob_Astor_-_Google_Art_Project.jpg | Public domain |
+| people/alfred-sloan | Alfred P Sloan Bachrach portrait (cropped)(2).png | Louis Fabian Bachrach, Jr. | https://commons.wikimedia.org/wiki/File:Alfred_P_Sloan_Bachrach_portrait_(cropped)(2).png | Public domain |
+| people/jim-rogers | Jim-rogers-madrid-160610.jpg | FDV | https://commons.wikimedia.org/wiki/File:Jim-rogers-madrid-160610.jpg | CC BY-SA 3.0 |
+| people/david-tepper | David Tepper 01.jpg | Appaloosa Management | https://commons.wikimedia.org/wiki/File:David_Tepper_01.jpg | CC BY-SA 3.0 |
+| people/bill-ackman | Valeant Pharmaceuticals' Business Model (headshot).jpg | Senate Democrats | https://commons.wikimedia.org/wiki/File:Valeant_Pharmaceuticals%27_Business_Model_(headshot).jpg | CC BY 2.0 |
+| people/sandy-weill | Sanford Weill 2 Shankbone Metropolitan Opera 2009.jpg | David Shankbone | https://commons.wikimedia.org/wiki/File:Sanford_Weill_2_Shankbone_Metropolitan_Opera_2009.jpg | CC BY 3.0 |
+| people/henry-clay-frick | Henry Clay Frick (cropped).jpg | Bain News Service | https://commons.wikimedia.org/wiki/File:Henry_Clay_Frick_(cropped).jpg | Public domain |
+| people/leland-stanford | Leland Stanford, photographed in 1890 (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Leland_Stanford,_photographed_in_1890_(cropped).jpg | Public domain |
+| people/seth-klarman | Seth Klarman at 147th Preakness Stakes.jpg | Maryland GovPics | https://commons.wikimedia.org/wiki/File:Seth_Klarman_at_147th_Preakness_Stakes.jpg | CC BY 2.0 |
+| people/joseph-p-kennedy | Joseph P. Kennedy, Sr. 1938 (cropped).jpg | Wide World Photos | https://commons.wikimedia.org/wiki/File:Joseph_P._Kennedy,_Sr._1938_(cropped).jpg | Public domain |
+| people/cecil-rhodes | Cecil John Rhodes (Cropped).jpg | Alexander Bassano | https://commons.wikimedia.org/wiki/File:Cecil_John_Rhodes_(Cropped).jpg | Public domain |
+| people/nathan-mayer-rothschild | Nathan Rothschild.jpg | Moritz Daniel Oppenheim | https://commons.wikimedia.org/wiki/File:Nathan_Rothschild.jpg | Public domain |
+| people/george-peabody | George Peabody.jpg | Southwarth and Hawes | https://commons.wikimedia.org/wiki/File:George_Peabody.jpg | Public domain |
+| people/walt-disney | Walt Disney 1946 (cropped2).JPG | Boy Scouts of America | https://commons.wikimedia.org/wiki/File:Walt_Disney_1946_(cropped2).JPG | Public domain |
+| people/oprah-winfrey | Oprah Winfrey 2016.jpg | US Embassy  South Africa | https://commons.wikimedia.org/wiki/File:Oprah_Winfrey_2016.jpg | Public domain |
+| people/colonel-sanders | Colonel Harland Sanders in character (3x4 cropped).jpg | Edgy01/Dan Lindsay | https://commons.wikimedia.org/wiki/File:Colonel_Harland_Sanders_in_character_(3x4_cropped).jpg | CC BY-SA 3.0 |
+| people/enzo-ferrari | Enzo Ferrari Monza 1967.jpg | Rainer W. Schlegelmilch | https://commons.wikimedia.org/wiki/File:Enzo_Ferrari_Monza_1967.jpg | Public domain |
+| people/ferruccio-lamborghini | Ferruccio Lamborghini.jpg | ? | https://commons.wikimedia.org/wiki/File:Ferruccio_Lamborghini.jpg | Attribution |
+| people/levi-strauss | Levi Strauss 1.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Levi_Strauss_1.jpg | Public domain |
+| people/milton-hershey | Milton S. Hershey c1905.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Milton_S._Hershey_c1905.jpg | Public domain |
+| people/walter-chrysler | Walter Chrysler in 1937.jpg | Harris &amp; Ewing, photographer | https://commons.wikimedia.org/wiki/File:Walter_Chrysler_in_1937.jpg | Public domain |
+| people/henry-j-heinz | Henry John Heinz by the Pach Brothers Studio, c. 1914, gelatin silver print, from the National Portrait Gallery - NPG-NPG 93 388 14.jpg | Pach Brothers Studio | https://commons.wikimedia.org/wiki/File:Henry_John_Heinz_by_the_Pach_Brothers_Studio,_c._1914,_gelatin_silver_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_93_388_14.jpg | Public domain |
+| people/w-k-kellogg | William Keith Kellogg (1860-1951) portrait.png | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:William_Keith_Kellogg_(1860-1951)_portrait.png | Public domain |
+| people/martha-stewart | Martha stewart.jpg | Colleen Sturtevant | https://commons.wikimedia.org/wiki/File:Martha_stewart.jpg | CC BY-SA 4.0 |
+| people/rupert-murdoch | Rupert Murdoch - Flickr - Eva Rinaldi Celebrity and Live Music Photographer.jpg | Eva Rinaldi | https://commons.wikimedia.org/wiki/File:Rupert_Murdoch_-_Flickr_-_Eva_Rinaldi_Celebrity_and_Live_Music_Photographer.jpg | CC BY-SA 2.0 |
+| people/ted-turner | Ted Turner April 1985 (cropped).jpg | Gotfryd, Bernard, photographer | https://commons.wikimedia.org/wiki/File:Ted_Turner_April_1985_(cropped).jpg | Public domain |
+| people/louis-vuitton | Portrait-Louis-Vuitton.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Portrait-Louis-Vuitton.jpg | Public domain |
+| people/helena-rubinstein | Helena Rubinstein 2.jpg | George Grantham Bain Collection (Library of Congress) | https://commons.wikimedia.org/wiki/File:Helena_Rubinstein_2.jpg | Public domain |
+| people/adi-dassler | Adi dassler young.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Adi_dassler_young.jpg | Public domain |
+| people/kiichiro-toyoda | Kiichiro Toyoda.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Kiichiro_Toyoda.jpg | Public domain |
+| people/dave-thomas | Dave Thomas 1998.jpg | John Mathew Smith &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:Dave_Thomas_1998.jpg | CC BY-SA 2.0 |
+| people/ben-cohen | Ben Cohen SXSW 2026.jpg | Photographer.JuliaMustard | https://commons.wikimedia.org/wiki/File:Ben_Cohen_SXSW_2026.jpg | CC BY-SA 4.0 |
+| people/anita-roddick | The Body Shop, Oxford Street, London, March 2016 01.jpg | Edwardx | https://commons.wikimedia.org/wiki/File:The_Body_Shop,_Oxford_Street,_London,_March_2016_01.jpg | CC BY-SA 4.0 |
+| people/sara-blakely | Sara Blakely.jpg | Gillian Zoe Segal | https://commons.wikimedia.org/wiki/File:Sara_Blakely.jpg | CC BY-SA 4.0 |
+| people/tommy-hilfiger | Tommy Hilfiger portrait 2009 - Tommy Hilfiger (cropped).jpg | Tommy Hilfiger | https://commons.wikimedia.org/wiki/File:Tommy_Hilfiger_portrait_2009_-_Tommy_Hilfiger_(cropped).jpg | CC BY-SA 2.0 |
+| people/calvin-klein | Calvin Klein 2011 Shankbone.JPG | David Shankbone | https://commons.wikimedia.org/wiki/File:Calvin_Klein_2011_Shankbone.JPG | CC BY 3.0 |
+| people/diane-von-furstenberg | Diane von Furstenberg 2012 Shankbone.JPG | David Shankbone | https://commons.wikimedia.org/wiki/File:Diane_von_Furstenberg_2012_Shankbone.JPG | CC BY 3.0 |
+| people/mary-quant | Mary Quant (1966).jpg | Jack de Nijs for Anefo  / Anefo | https://commons.wikimedia.org/wiki/File:Mary_Quant_(1966).jpg | CC0 |
+| people/hubert-de-givenchy | Hubert de Givenchy in Beverly Hills, 1978.jpg | Larry Bessel, Los Angeles Times | https://commons.wikimedia.org/wiki/File:Hubert_de_Givenchy_in_Beverly_Hills,_1978.jpg | CC BY 4.0 |
+| people/gianni-versace | Berlin - Kurfürstendamm 193-194.jpg | Marek Śliwecki | https://commons.wikimedia.org/wiki/File:Berlin_-_Kurf%C3%BCrstendamm_193-194.jpg | CC BY-SA 4.0 |
+| people/elsa-schiaparelli | "Portrait d'Elsa Schiaparelli" de J. Dunand (musée des arts décoratifs, Paris).jpg | Jean Dunand | https://commons.wikimedia.org/wiki/File:%22Portrait_d%27Elsa_Schiaparelli%22_de_J._Dunand_(mus%C3%A9e_des_arts_d%C3%A9coratifs,_Paris).jpg | Public domain |
+| people/guccio-gucci | Guccio Gucci c.1940.JPG | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Guccio_Gucci_c.1940.JPG | Public domain |
+| people/tom-monaghan | Domino’s Pizza World Resource Center in Ann Arbor, Michigan 2026.jpg | MultiEditor03 | https://commons.wikimedia.org/wiki/File:Domino%E2%80%99s_Pizza_World_Resource_Center_in_Ann_Arbor,_Michigan_2026.jpg | CC0 |
+| people/truett-cathy | Truett Cathy.jpg | United States Rep. David Scott (D - Georgia) | https://commons.wikimedia.org/wiki/File:Truett_Cathy.jpg | Public domain |
+| people/ole-kirk-christiansen | Ole Kirk Christiansen, 1957 (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Ole_Kirk_Christiansen,_1957_(cropped).jpg | Public domain |
+| people/ruth-handler | Ruth Handler 1961 (cropped).jpg | Originally published by the Los Angeles Times. Photographer unknown. Restored by Adam Cuerden | https://commons.wikimedia.org/wiki/File:Ruth_Handler_1961_(cropped).jpg | CC BY 4.0 |
+| people/asa-candler | Asa G. C..jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Asa_G._C..jpg | Public domain |
+| people/caleb-bradham | Caleb Davis Bradham.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Caleb_Davis_Bradham.jpg | Public domain |
+| people/james-l-kraft | Jameslewis kraft portrait.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Jameslewis_kraft_portrait.jpg | Public domain |
+| people/f-w-woolworth | Portrait photo of Frank Winfield Woolworth.jpg | J. J. Oade | https://commons.wikimedia.org/wiki/File:Portrait_photo_of_Frank_Winfield_Woolworth.jpg | Public domain |
+| people/richard-sears | Richard Warren Sears.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Richard_Warren_Sears.jpg | Public domain |
+| people/j-c-penney | James Cash Penney (ca. 1902).jpg | ? | https://commons.wikimedia.org/wiki/File:James_Cash_Penney_(ca._1902).jpg | Public domain |
+| people/harry-gordon-selfridge | Harry Gordon Selfridge circa 1910.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Harry_Gordon_Selfridge_circa_1910.jpg | Public domain |
+| people/william-c-durant | WilliamCDurant.jpg | Unknown photographerUnknown photographer | https://commons.wikimedia.org/wiki/File:WilliamCDurant.jpg | Public domain |
+| people/ettore-bugatti | Ettore Bugatti in 1932.jpg | Agence de presse Meurisse | https://commons.wikimedia.org/wiki/File:Ettore_Bugatti_in_1932.jpg | Public domain |
+| people/colin-chapman | Colin Chapman (1965).jpg | Joost Evers / Anefo; | https://commons.wikimedia.org/wiki/File:Colin_Chapman_(1965).jpg | CC0 |
+| people/andre-citroen | AndreCitroen.jpg | Bain News Service | https://commons.wikimedia.org/wiki/File:AndreCitroen.jpg | Public domain |
+| people/ransom-e-olds | Olds2.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Olds2.jpg | Public domain |
+| people/joyce-hall | Hallmark logo.svg | Hallmark Cards; crown designed by Andrew Szoeke | https://commons.wikimedia.org/wiki/File:Hallmark_logo.svg | Public domain |
+| people/louis-chevrolet | 1919 Tacoma Speedway Louis Chevrolet Marvin D Boland Collection BOLANDB2009.jpg | Marvin Dement Boland | https://commons.wikimedia.org/wiki/File:1919_Tacoma_Speedway_Louis_Chevrolet_Marvin_D_Boland_Collection_BOLANDB2009.jpg | Public domain |
+| people/carroll-shelby | CarrollShelbyVIR2007.jpg | Sherry Lambert Stapleton from No.. I live in Halifax VA., USA! | https://commons.wikimedia.org/wiki/File:CarrollShelbyVIR2007.jpg | CC BY-SA 2.0 |
+| people/albert-einstein | Albert Einstein Head cleaned.jpg | Oren Jack Turner | https://commons.wikimedia.org/wiki/File:Albert_Einstein_Head_cleaned.jpg | Public domain |
+| people/isaac-newton | Portrait of Sir Isaac Newton, 1689 (brightened).jpg | Godfrey Kneller | https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg | Public domain |
+| people/marie-curie | Marie Curie c. 1920s.jpg | Henri Manuel | https://commons.wikimedia.org/wiki/File:Marie_Curie_c._1920s.jpg | Public domain |
+| people/richard-feynman | Richard Feynman 1939 MIT yearbook portrait.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Richard_Feynman_1939_MIT_yearbook_portrait.jpg | Public domain |
+| people/srinivasa-ramanujan | Srinivasa Ramanujan-Add. MS a94 version2 (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Srinivasa_Ramanujan-Add._MS_a94_version2_(cropped).jpg | CC BY 4.0 |
+| people/galileo-galilei | Galileo Galilei (1564-1642) RMG BHC2700.tiff | Justus Sustermans | https://commons.wikimedia.org/wiki/File:Galileo_Galilei_(1564-1642)_RMG_BHC2700.tiff | Public domain |
+| people/carl-friedrich-gauss | Carl Friedrich Gauss 1840 by Jensen.jpg | Christian Albrecht Jensen | https://commons.wikimedia.org/wiki/File:Carl_Friedrich_Gauss_1840_by_Jensen.jpg | Public domain |
+| people/niels-bohr | Niels Bohr.jpg | The American Institute of Physics credits the photo [1] to AB Lagrelius &amp; Westphal, which is the Swedish company used by the Nobel Foundation for most photos of its book series Les Prix Nobel. | https://commons.wikimedia.org/wiki/File:Niels_Bohr.jpg | Public domain |
+| people/max-planck | Max Planck (1858-1947).jpg | Unknown authorUnknown author, credited to Transocean Berlin (see imprint in the lower right corner) | https://commons.wikimedia.org/wiki/File:Max_Planck_(1858-1947).jpg | Public domain |
+| people/werner-heisenberg | Werner Heisenberg Portrait (3x4 cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Werner_Heisenberg_Portrait_(3x4_cropped).jpg | CC BY-SA 3.0 de |
+| people/erwin-schrodinger | Erwin Schrödinger - Narodowe Archiwum Cyfrowe (1-E-939).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Erwin_Schr%C3%B6dinger_-_Narodowe_Archiwum_Cyfrowe_(1-E-939).jpg | Public domain |
+| people/michael-faraday | Michael Faraday sitting crop.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Michael_Faraday_sitting_crop.jpg | Public domain |
+| people/james-clerk-maxwell | James-Clerk-Maxwell-1831-1879.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:James-Clerk-Maxwell-1831-1879.jpg | Public domain |
+| people/johannes-kepler | JKepler.jpg | August Köhler [1] | https://commons.wikimedia.org/wiki/File:JKepler.jpg | Public domain |
+| people/nicolaus-copernicus | Nikolaus Kopernikus MOT.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Nikolaus_Kopernikus_MOT.jpg | Public domain |
+| people/carl-sagan | Carl Sagan Planetary Society.JPG | NASA/JPL | https://commons.wikimedia.org/wiki/File:Carl_Sagan_Planetary_Society.JPG | Public domain |
+| people/edwin-hubble | Studio portrait photograph of Edwin Powell Hubble (cropped).JPG | Johan Hagemeyer | https://commons.wikimedia.org/wiki/File:Studio_portrait_photograph_of_Edwin_Powell_Hubble_(cropped).JPG | Public domain |
+| people/j-robert-oppenheimer | Oppenheimer (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Oppenheimer_(cropped).jpg | Public domain |
+| people/enrico-fermi | Enrico Fermi 1943-49.jpg | Department of Energy-Office of Public Affairs, restored by Yann | https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg | Public domain |
+| people/paul-dirac | Paul Dirac, 1933.jpg | Nobel Foundation | https://commons.wikimedia.org/wiki/File:Paul_Dirac,_1933.jpg | Public domain |
+| people/alan-turing | Alan turing header.jpg | Elliott &amp; Fry | https://commons.wikimedia.org/wiki/File:Alan_turing_header.jpg | Public domain |
+| people/leonhard-euler | Leonhard Euler - Jakob Emanuel Handmann (Kunstmuseum Basel).jpg | Jakob Emanuel Handmann | https://commons.wikimedia.org/wiki/File:Leonhard_Euler_-_Jakob_Emanuel_Handmann_(Kunstmuseum_Basel).jpg | Public domain |
+| people/archimedes | Domenico-Fetti Archimedes 1620.jpg | Domenico Fetti | https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg | Public domain |
+| people/gottfried-wilhelm-leibniz | Christoph Bernhard Francke - Bildnis des Philosophen Leibniz (ca. 1695).jpg | Christoph Bernhard Francke | https://commons.wikimedia.org/wiki/File:Christoph_Bernhard_Francke_-_Bildnis_des_Philosophen_Leibniz_(ca._1695).jpg | Public domain |
+| people/david-hilbert | Hilbert.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Hilbert.jpg | Public domain |
+| people/emmy-noether | Emmy Noether (3x4 cropped).jpg | Unknown authorUnknown author
+
+Publisher: Mathematical Association of America [3], Brooklyn Museum [4], Agnes Scott College [5], [6] | https://commons.wikimedia.org/wiki/File:Emmy_Noether_(3x4_cropped).jpg | Public domain |
+| people/kurt-godel | Kurt gödel.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Kurt_g%C3%B6del.jpg | Public domain |
+| people/john-von-neumann | JohnvonNeumann-LosAlamos.gif | LANL | https://commons.wikimedia.org/wiki/File:JohnvonNeumann-LosAlamos.gif | Attribution |
+| people/blaise-pascal | Blaise Pascal Versailles, circa 1690.JPG | unknown; a copy of the painting of François II Quesnel, which was made for Gérard Edelinck en 1691[réf. nécessaire]. | https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles,_circa_1690.JPG | Public domain |
+| people/rene-descartes | Frans Hals - Portret van René Descartes.jpg | After Frans Hals | https://commons.wikimedia.org/wiki/File:Frans_Hals_-_Portret_van_Ren%C3%A9_Descartes.jpg | Public domain |
+| people/dmitri-mendeleev | Dmitri Mendeleev.jpg | Original:  Unknown authorUnknown author
+Upload:  Germansociety2014 | https://commons.wikimedia.org/wiki/File:Dmitri_Mendeleev.jpg | Public domain |
+| people/antoine-lavoisier | David - Portrait of Monsieur Lavoisier (cropped)2.jpg | Jacques-Louis David | https://commons.wikimedia.org/wiki/File:David_-_Portrait_of_Monsieur_Lavoisier_(cropped)2.jpg | Public domain |
+| people/ernest-rutherford | Sir Ernest Rutherford LCCN2014716719 - restoration1.jpg | Bain News Service, publisher Restored by: Bammesk | https://commons.wikimedia.org/wiki/File:Sir_Ernest_Rutherford_LCCN2014716719_-_restoration1.jpg | Public domain |
+| people/lise-meitner | Lise Meitner NatGeo.jpg | Harris &amp; Ewing | https://commons.wikimedia.org/wiki/File:Lise_Meitner_NatGeo.jpg | Public domain |
+| people/rosalind-franklin | Rosalind Franklin (retouched).jpg | MRC Laboratory of Molecular Biology | https://commons.wikimedia.org/wiki/File:Rosalind_Franklin_(retouched).jpg | CC BY-SA 4.0 |
+| people/linus-pauling | Linus Pauling in the 1940s.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Linus_Pauling_in_the_1940s.jpg | CC BY-SA 2.0 |
+| people/subrahmanyan-chandrasekhar | Subrahmanyan Chandrasekhar.jpg | AIP Emilio Segrè Visual Archives, Gift of Kameshwar Wali | https://commons.wikimedia.org/wiki/File:Subrahmanyan_Chandrasekhar.jpg | ? |
+| people/vera-rubin | Vera Rubin with antique globes.jpg | Photograph by Mark Godfrey, courtesy of AIP Emilio Segrè Visual Archives, Gift of Vera Rubin | https://commons.wikimedia.org/wiki/File:Vera_Rubin_with_antique_globes.jpg | ? |
+| people/katherine-johnson | Katherine Johnson 1983.jpg | NASA | https://commons.wikimedia.org/wiki/File:Katherine_Johnson_1983.jpg | Public domain |
+| people/ada-lovelace | Ada Lovelace daguerreotype by Antoine Claudet 1843 - cropped.png | Antoine Claudet | https://commons.wikimedia.org/wiki/File:Ada_Lovelace_daguerreotype_by_Antoine_Claudet_1843_-_cropped.png | Public domain |
+| people/andrew-wiles | Andrew wiles1-3.jpg | "copyright C. J. Mozzochi, Princeton N.J" | https://commons.wikimedia.org/wiki/File:Andrew_wiles1-3.jpg | Attribution |
+| people/terence-tao | Terence Tao December 15 2026 (cropped).jpg | Christopher Michel | https://commons.wikimedia.org/wiki/File:Terence_Tao_December_15_2026_(cropped).jpg | CC BY 4.0 |
+| people/grigori-perelman | Grigori Perelman, 1993 (re-scanned) (cropped).jpg | George Bergman | https://commons.wikimedia.org/wiki/File:Grigori_Perelman,_1993_(re-scanned)_(cropped).jpg | CC BY-SA 4.0 |
+| people/roger-penrose | Roger Penrose at Festival della Scienza Oct 29 2011.jpg | Cirone-Musi, Festival della Scienza | https://commons.wikimedia.org/wiki/File:Roger_Penrose_at_Festival_della_Scienza_Oct_29_2011.jpg | CC BY-SA 2.0 |
+| people/evariste-galois | Evariste galois.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Evariste_galois.jpg | Public domain |
+| people/sophie-germain | Germain - Œuvres philosophiques, 1896 (Illustration page 4).jpg | s:fr:Auteur:Sophie Germain | https://commons.wikimedia.org/wiki/File:Germain_-_%C5%92uvres_philosophiques,_1896_(Illustration_page_4).jpg | Public domain |
+| people/jocelyn-bell-burnell | Launch of IYA 2009, Paris - Grygar, Bell Burnell cropped.jpg | Launch_of_IYA_2009,_Paris_-_Grygar,_Bell_Burnell.jpg: Astronomical Institute, Academy of Sciences of the Czech Republic
+derivative work: Anrie (talk) | https://commons.wikimedia.org/wiki/File:Launch_of_IYA_2009,_Paris_-_Grygar,_Bell_Burnell_cropped.jpg | CC BY-SA 3.0 |
+| people/georges-lemaitre | GLemaitre30.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:GLemaitre30.jpg | Public domain |
+| people/edmond-halley | Edmund Halley.jpg | Thomas Murray | https://commons.wikimedia.org/wiki/File:Edmund_Halley.jpg | Public domain |
+| people/tycho-brahe | Porträtt av Tycho Brahe - Skoklosters slott - 90153.tif | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Portr%C3%A4tt_av_Tycho_Brahe_-_Skoklosters_slott_-_90153.tif | Public domain |
+| people/charles-darwin | Charles Darwin seated crop.jpg | Charles_Darwin_seated.jpg: Henry Maull (1829–1914) and John Fox (1832–1907) (Maull &amp; Fox) [3]
+derivative work: Beao | https://commons.wikimedia.org/wiki/File:Charles_Darwin_seated_crop.jpg | Public domain |
+| people/louis-pasteur | Louis Pasteur, foto av Paul Nadar, Crisco edit.jpg | Paul Nadar | https://commons.wikimedia.org/wiki/File:Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg | Public domain |
+| people/alexander-fleming | Synthetic Production of Penicillin TR1468.jpg | Official photographer | https://commons.wikimedia.org/wiki/File:Synthetic_Production_of_Penicillin_TR1468.jpg | Public domain |
+| people/edward-jenner | Edward Jenner by James Northcote.jpg | James Northcote | https://commons.wikimedia.org/wiki/File:Edward_Jenner_by_James_Northcote.jpg | Public domain |
+| people/sigmund-freud | Sigmund Freud, by Max Halberstadt (cropped).jpg | Max Halberstadt | https://commons.wikimedia.org/wiki/File:Sigmund_Freud,_by_Max_Halberstadt_(cropped).jpg | Public domain |
+| people/jane-goodall | Deputy Secretary Higginbottom Poses for a Photo With Dr. Jane Goodall and the State Department's Global Health Diplomacy Director Jordan in Washington (22365513310) (2) (cropped 2).jpg | U.S. Department of State from United States | https://commons.wikimedia.org/wiki/File:Deputy_Secretary_Higginbottom_Poses_for_a_Photo_With_Dr._Jane_Goodall_and_the_State_Department%27s_Global_Health_Diplomacy_Director_Jordan_in_Washington_(22365513310)_(2)_(cropped_2).jpg | Public domain |
+| people/jonas-salk | Jonas Salk candid.jpg | SAS Scandinavian Airlines | https://commons.wikimedia.org/wiki/File:Jonas_Salk_candid.jpg | Public domain |
+| people/gregor-mendel | Gregor Mendel 2.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Gregor_Mendel_2.jpg | Public domain |
+| people/joseph-lister | Joseph Lister 1902.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Joseph_Lister_1902.jpg | Public domain |
+| people/robert-koch | RobertKoch cropped.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:RobertKoch_cropped.jpg | Public domain |
+| people/florence-nightingale | Florence Nightingale (H Hering NPG x82368).jpg | Henry Hering (1814-1893) | https://commons.wikimedia.org/wiki/File:Florence_Nightingale_(H_Hering_NPG_x82368).jpg | Public domain |
+| people/francis-crick | Francis Crick crop.jpg | Francis_Crick.png: Photo: Marc Lieberman, per ticket:2015100910022707
+derivative work: Materialscientist (talk) | https://commons.wikimedia.org/wiki/File:Francis_Crick_crop.jpg | CC BY 2.5 |
+| people/carl-jung | ETH-BIB-Jung, Carl Gustav (1875-1961)-Portrait-Portr 14163 (cropped).tif | Unbekannt | https://commons.wikimedia.org/wiki/File:ETH-BIB-Jung,_Carl_Gustav_(1875-1961)-Portrait-Portr_14163_(cropped).tif | PDM-owner |
+| people/bf-skinner | B.F. Skinner at Harvard circa 1950 (cropped).jpg | Silly rabbit | https://commons.wikimedia.org/wiki/File:B.F._Skinner_at_Harvard_circa_1950_(cropped).jpg | CC BY 3.0 |
+| people/ivan-pavlov | Ivan Pavlov NLM3.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Ivan_Pavlov_NLM3.jpg | Public domain |
+| people/jean-piaget | Standard Jean Piaget.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Standard_Jean_Piaget.jpg | PDM-owner |
+| people/alfred-russel-wallace | Alfred-Russel-Wallace-c1895.jpg | London Stereoscopic and Photographic Company (active 1855-1922) | https://commons.wikimedia.org/wiki/File:Alfred-Russel-Wallace-c1895.jpg | Public domain |
+| people/carl-linnaeus | Carl von Linné, 1707-1778, botanist, professor (Alexander Roslin) - Nationalmuseum - 15723 (cropped).tif | Alexander Roslin | https://commons.wikimedia.org/wiki/File:Carl_von_Linn%C3%A9,_1707-1778,_botanist,_professor_(Alexander_Roslin)_-_Nationalmuseum_-_15723_(cropped).tif | Public domain |
+| people/rachel-carson | Rachel-Carson.jpg | U.S. Fish and Wildlife Service | https://commons.wikimedia.org/wiki/File:Rachel-Carson.jpg | Public domain |
+| people/e-o-wilson | E. O. Wilson sitting, October 16, 2007.jpg | Ragesoss | https://commons.wikimedia.org/wiki/File:E._O._Wilson_sitting,_October_16,_2007.jpg | CC BY-SA 3.0 |
+| people/david-attenborough | David Attenborough in 2025.jpg | https://www.flickr.com/photos/ukgov/ | https://commons.wikimedia.org/wiki/File:David_Attenborough_in_2025.jpg | OGL 3 |
+| people/dian-fossey | Dian Fossey October 1968.jpg | Tribune Publishing, no photographer credited | https://commons.wikimedia.org/wiki/File:Dian_Fossey_October_1968.jpg | Public domain |
+| people/barbara-mcclintock | Barbara McClintock (1902-1992) shown in her laboratory in 1947.jpg | Smithsonian Institution/Science Service; Restored by Adam Cuerden | https://commons.wikimedia.org/wiki/File:Barbara_McClintock_(1902-1992)_shown_in_her_laboratory_in_1947.jpg | Public domain |
+| people/frederick-banting | F. G. Banting 1923.jpg | Louis Schmidt | https://commons.wikimedia.org/wiki/File:F._G._Banting_1923.jpg | Public domain |
+| people/elizabeth-blackwell | Elizabeth Blackwell.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:Elizabeth_Blackwell.jpg | Public domain |
+| people/andreas-vesalius | Man dressed in Black by Calcar (Hermitage).jpg | Jan van Calcar | https://commons.wikimedia.org/wiki/File:Man_dressed_in_Black_by_Calcar_(Hermitage).jpg | Public domain |
+| people/william-harvey | William Harvey 2.jpg | After Daniël Mijtens | https://commons.wikimedia.org/wiki/File:William_Harvey_2.jpg | Public domain |
+| people/santiago-ramon-y-cajal | Santiago Ramón y Cajal (1852-1934) portrait (restored).jpg | Original photo is anonymous although published by Clark University in 1899. Restoration by Garrondo | https://commons.wikimedia.org/wiki/File:Santiago_Ram%C3%B3n_y_Cajal_(1852-1934)_portrait_(restored).jpg | Public domain |
+| people/oliver-sacks | Dr. Oliver Sacks, Physician, Author.jpg | {{Creator:https://www.loc.gov/pictures/related/?fi=name&amp;q=Gotfryd%2C%20Bernard; photographer; Gotfryd, Bernard}} | https://commons.wikimedia.org/wiki/File:Dr._Oliver_Sacks,_Physician,_Author.jpg | Public domain |
+| people/abraham-maslow | Photo of Abraham Harold Maslow by William Carter (cropped).jpg | William Carter | https://commons.wikimedia.org/wiki/File:Photo_of_Abraham_Harold_Maslow_by_William_Carter_(cropped).jpg | Public domain |
+| people/viktor-frankl | Viktor Frankl2.jpg | Prof. Dr. Franz Vesely | https://commons.wikimedia.org/wiki/File:Viktor_Frankl2.jpg | CC BY-SA 3.0 de |
+| people/daniel-kahneman | Daniel Kahneman (3283955327) (cropped).jpg | nrkbeta | https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg | CC BY-SA 2.0 |
+| people/stanley-milgram | Stanley Milgram 1974.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Stanley_Milgram_1974.jpg | Public domain |
+| people/ignaz-semmelweis | Borsos & Doctor Semmelweis Ignác cropped.jpg | József Borsos / Albert Doctor | https://commons.wikimedia.org/wiki/File:Borsos_%26_Doctor_Semmelweis_Ign%C3%A1c_cropped.jpg | Public domain |
+| people/christiaan-barnard | Heart transplant pioneer Barnard here on Visit (FL61733185).jpg | IPPA photographer | https://commons.wikimedia.org/wiki/File:Heart_transplant_pioneer_Barnard_here_on_Visit_(FL61733185).jpg | CC BY 4.0 |
+| people/norman-borlaug | Norman Borlaug, 2004 (cropped).jpg | Ben Zinner, USAID | https://commons.wikimedia.org/wiki/File:Norman_Borlaug,_2004_(cropped).jpg | Public domain |
+| people/thomas-hunt-morgan | Thomas Hunt Morgan.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Thomas_Hunt_Morgan.jpg | Public domain |
+| people/richard-dawkins | Dinner with Richard Dawkins and CFI... like a candle in the dark.jpg | Steve Jurvetson | https://commons.wikimedia.org/wiki/File:Dinner_with_Richard_Dawkins_and_CFI..._like_a_candle_in_the_dark.jpg | CC BY 2.0 |
+| people/jacques-cousteau | Cousteau1972 (cropped).jpg | Hans Peters for Anefo . | https://commons.wikimedia.org/wiki/File:Cousteau1972_(cropped).jpg | CC0 |
+| people/louis-leakey | (left to right) Mary Douglas Nicol Leakey (1913-1996) and her husband Louis Seymour Bazett Leakey (1903-1972).jpg | Smithsonian Institution from United States | https://commons.wikimedia.org/wiki/File:(left_to_right)_Mary_Douglas_Nicol_Leakey_(1913-1996)_and_her_husband_Louis_Seymour_Bazett_Leakey_(1903-1972).jpg | No restrictions |
+| people/paul-ehrlich | Paul Ehrlich 1915.jpg | Harris &amp; Ewing | https://commons.wikimedia.org/wiki/File:Paul_Ehrlich_1915.jpg | Public domain |
+| people/mary-seacole | Mary Jane Seacole.jpeg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Mary_Jane_Seacole.jpeg | Public domain |
+| people/albert-sabin | Albert Sabin.jpg | Original uploader was Bobak at the English Wikipedia | https://commons.wikimedia.org/wiki/File:Albert_Sabin.jpg | Public domain |
+| people/hippocrates | Hippocrates.jpg | Unidentified engraver | https://commons.wikimedia.org/wiki/File:Hippocrates.jpg | Public domain |
+| people/galen | Galenus.jpg | Georg Paul Busch (engraver) | https://commons.wikimedia.org/wiki/File:Galenus.jpg | Public domain |
+| people/carl-rogers | Carl R. Rogers (Becoming partners marriage and its alternatives, 1972).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Carl_R._Rogers_(Becoming_partners_marriage_and_its_alternatives,_1972).jpg | Public domain |
+| people/alexander-von-humboldt | Stieler, Joseph Karl - Alexander von Humboldt - 1843.jpg | Joseph Karl Stieler | https://commons.wikimedia.org/wiki/File:Stieler,_Joseph_Karl_-_Alexander_von_Humboldt_-_1843.jpg | Public domain |
+| people/temple-grandin | TempleGrandin.jpg | Jonathunder | https://commons.wikimedia.org/wiki/File:TempleGrandin.jpg | GFDL 1.2 |
+| people/konrad-lorenz | Konrad Lorenz.JPG | Max Planck Gesellschaft (Eurobas) | https://commons.wikimedia.org/wiki/File:Konrad_Lorenz.JPG | CC BY-SA 3.0 |
+| people/stephen-jay-gould | SJ Gould 1985 Flamingos Smile Jacket Photo by Eric Taylor.png | Eric Taylor | https://commons.wikimedia.org/wiki/File:SJ_Gould_1985_Flamingos_Smile_Jacket_Photo_by_Eric_Taylor.png | Public domain |
+| people/thomas-edison | Thomas Edison2.jpg | Louis Bachrach, Bachrach Studios, restored by Michel Vuijlsteke | https://commons.wikimedia.org/wiki/File:Thomas_Edison2.jpg | Public domain |
+| people/nikola-tesla | Tesla circa 1890.jpeg | Napoleon Sarony | https://commons.wikimedia.org/wiki/File:Tesla_circa_1890.jpeg | Public domain |
+| people/wilbur-wright | Orville Wright 1905-crop.jpg | Orville Wright and Wilbur Wright (credited as photographers) [1], [2] | https://commons.wikimedia.org/wiki/File:Orville_Wright_1905-crop.jpg | Public domain |
+| people/james-watt | Watt James von Breda.jpg | Carl Frederik von Breda | https://commons.wikimedia.org/wiki/File:Watt_James_von_Breda.jpg | Public domain |
+| people/johannes-gutenberg | Mainz Gutenbergdenkmal 2016 (cropped).jpg | Kenneth C. Zirkel | https://commons.wikimedia.org/wiki/File:Mainz_Gutenbergdenkmal_2016_(cropped).jpg | CC BY-SA 4.0 |
+| people/alexander-graham-bell | Alexander Graham Bell 1895 NPG 77 363.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Alexander_Graham_Bell_1895_NPG_77_363.jpg | CC0 |
+| people/guglielmo-marconi | Guglielmo Marconi.jpg | Pach Brothers | https://commons.wikimedia.org/wiki/File:Guglielmo_Marconi.jpg | Public domain |
+| people/james-dyson | Sir James Dyson CBE FREng FRS.jpg | Royal Society uploader | https://commons.wikimedia.org/wiki/File:Sir_James_Dyson_CBE_FREng_FRS.jpg | CC BY-SA 4.0 |
+| people/karl-benz | Carl Benz circa 1920.jpg | Unknown (same photo credited to various stock photo agencies. The copyright is also claimed by the Mercedes-Benz Public Archive) | https://commons.wikimedia.org/wiki/File:Carl_Benz_circa_1920.jpg | Public domain |
+| people/rudolf-diesel | Rudolf Diesel2.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Rudolf_Diesel2.jpg | Public domain |
+| people/samuel-morse | Samuel Morse.jpg | Mathew Benjamin Brady | https://commons.wikimedia.org/wiki/File:Samuel_Morse.jpg | Public domain |
+| people/george-westinghouse | George Westinghouse 1884.png | unknown
+
+(Life time: subject died before 1914) | https://commons.wikimedia.org/wiki/File:George_Westinghouse_1884.png | Public domain |
+| people/isambard-kingdom-brunel | Robert Howlett (Isambard Kingdom Brunel Standing Before the Launching Chains of the Great Eastern), The Metropolitan Museum of Art - restoration1.jpg | Robert Howlett | https://commons.wikimedia.org/wiki/File:Robert_Howlett_(Isambard_Kingdom_Brunel_Standing_Before_the_Launching_Chains_of_the_Great_Eastern),_The_Metropolitan_Museum_of_Art_-_restoration1.jpg | Public domain |
+| people/george-stephenson | George Stephenson - Project Gutenberg etext 13103.jpg | ? | https://commons.wikimedia.org/wiki/File:George_Stephenson_-_Project_Gutenberg_etext_13103.jpg | Public domain |
+| people/charles-goodyear | Southworth and Hawes - Charles Goodyear (Zeno Fotografie) crop.png | Southworth &amp; Hawes | https://commons.wikimedia.org/wiki/File:Southworth_and_Hawes_-_Charles_Goodyear_(Zeno_Fotografie)_crop.png | Public domain |
+| people/john-logie-baird | John Logie Baird in 1917.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:John_Logie_Baird_in_1917.jpg | Public domain |
+| people/philo-farnsworth | Philo T Farnsworth.jpg | Harris &amp; Ewing | https://commons.wikimedia.org/wiki/File:Philo_T_Farnsworth.jpg | Public domain |
+| people/hedy-lamarr | Hedy Lamarr Publicity Photo for The Heavenly Body 1944.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Hedy_Lamarr_Publicity_Photo_for_The_Heavenly_Body_1944.jpg | Public domain |
+| people/igor-sikorsky | Sikorsky, Igor.jpg | SDASM Archives | https://commons.wikimedia.org/wiki/File:Sikorsky,_Igor.jpg | Public domain |
+| people/wernher-von-braun | Wernher von Braun crop.jpg | NASA/MSFC | https://commons.wikimedia.org/wiki/File:Wernher_von_Braun_crop.jpg | Public domain |
+| people/sergei-korolev | Нина и Сергей Королевы (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:%D0%9D%D0%B8%D0%BD%D0%B0_%D0%B8_%D0%A1%D0%B5%D1%80%D0%B3%D0%B5%D0%B9_%D0%9A%D0%BE%D1%80%D0%BE%D0%BB%D0%B5%D0%B2%D1%8B_(cropped).jpg | CC BY 4.0 |
+| people/kelly-johnson | ClarenceLeonardKellyJohnson.jpg | CIA | https://commons.wikimedia.org/wiki/File:ClarenceLeonardKellyJohnson.jpg | Public domain |
+| people/glenn-curtiss | Glenn Curtiss - 1909 (cropped).jpg | Unknown authorUnknown author (Bain News Service). | https://commons.wikimedia.org/wiki/File:Glenn_Curtiss_-_1909_(cropped).jpg | Public domain |
+| people/louis-bleriot | Louis Bleriot.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Louis_Bleriot.jpg | Public domain |
+| people/alberto-santos-dumont | Alberto Santos Dumont - 1-13669-0000-0000, Acervo do Museu Paulista da USP.jpg | José Rosael/Hélio Nobre/Museu Paulista da USP | https://commons.wikimedia.org/wiki/File:Alberto_Santos_Dumont_-_1-13669-0000-0000,_Acervo_do_Museu_Paulista_da_USP.jpg | Public domain |
+| people/ferdinand-von-zeppelin | Bildnis Ferdinand von Zeppelin.png | Nicola Perscheid | https://commons.wikimedia.org/wiki/File:Bildnis_Ferdinand_von_Zeppelin.png | CC BY-SA 3.0 |
+| people/frank-whittle | Frank Whittle CH 011867 crop.jpg | British Government | https://commons.wikimedia.org/wiki/File:Frank_Whittle_CH_011867_crop.jpg | Public domain |
+| people/willis-carrier | Willis Carrier 1915.jpg | 100th Anniversary Press Kit - Carrier Corp | https://commons.wikimedia.org/wiki/File:Willis_Carrier_1915.jpg | Public domain |
+| people/george-eastman | George Eastman 7.jpg | Published by B. C. Forbes Publishing Company, New York, 1917 | https://commons.wikimedia.org/wiki/File:George_Eastman_7.jpg | Public domain |
+| people/elisha-otis | Otis.jpg | Unknown | https://commons.wikimedia.org/wiki/File:Otis.jpg | Public domain |
+| people/henry-bessemer | Henry Bessemer 1890s2.jpg | Unknown (Mondadori Publishers) | https://commons.wikimedia.org/wiki/File:Henry_Bessemer_1890s2.jpg | Public domain |
+| people/gustave-eiffel | Gustave Eiffel 1888 Nadar2.jpg | Nadar | https://commons.wikimedia.org/wiki/File:Gustave_Eiffel_1888_Nadar2.jpg | Public domain |
+| people/sakichi-toyoda | Sakichi Toyoda.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Sakichi_Toyoda.jpg | Public domain |
+| people/richard-arkwright | Sir Richard Arkwright by Mather Brown 1790.jpeg | Mather Brown | https://commons.wikimedia.org/wiki/File:Sir_Richard_Arkwright_by_Mather_Brown_1790.jpeg | Public domain |
+| people/eli-whitney | Eli Whitney by Samuel Finley Breese Morse 1822.jpeg | Samuel Finley Breese Morse | https://commons.wikimedia.org/wiki/File:Eli_Whitney_by_Samuel_Finley_Breese_Morse_1822.jpeg | Public domain |
+| people/robert-fulton | Robert Fulton, 1806, London, England, painted by Benjamin West, American, 1738-1820 Fenimore Art Museum, Cooperstown, N.Y. N0218.1961.jpg | ? | https://commons.wikimedia.org/wiki/File:Robert_Fulton,_1806,_London,_England,_painted_by_Benjamin_West,_American,_1738-1820_Fenimore_Art_Museum,_Cooperstown,_N.Y._N0218.1961.jpg | Public domain |
+| people/louis-daguerre | Louis Daguerre 2.jpg | ? | https://commons.wikimedia.org/wiki/File:Louis_Daguerre_2.jpg | Public domain |
+| people/percy-spencer | Ex libris (bookplate) of Henry Spencer Ashbee,1399464.jpg | Charles Sherborn | https://commons.wikimedia.org/wiki/File:Ex_libris_(bookplate)_of_Henry_Spencer_Ashbee,1399464.jpg | Public domain |
+| people/joseph-swan | Joseph Wilson Swan.jpg | The original uploader was Maximus Rex at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Joseph_Wilson_Swan.jpg | Public domain |
+| people/richard-trevithick | Richard Trevithick portrait.jpg | John Linnell | https://commons.wikimedia.org/wiki/File:Richard_Trevithick_portrait.jpg | Public domain |
+| people/burt-rutan | Burt Rutan Oct 3 2004 photo Don Ramey Logan.jpg | Don Ramey Logan | https://commons.wikimedia.org/wiki/File:Burt_Rutan_Oct_3_2004_photo_Don_Ramey_Logan.jpg | CC BY-SA 3.0 |
+| people/bill-lear | Bill Lear.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Bill_Lear.jpg | Public domain |
+| people/garrett-morgan | Garrett Morphey (c.1665-1715-1716) - Miss Morgan as Saint Agnes - 227671 - National Trust.jpg | Garret Murphy | https://commons.wikimedia.org/wiki/File:Garrett_Morphey_(c.1665-1715-1716)_-_Miss_Morgan_as_Saint_Agnes_-_227671_-_National_Trust.jpg | Public domain |
+| people/robert-goddard | Dr. Robert H. Goddard - GPN-2002-000131.jpg | NASA | https://commons.wikimedia.org/wiki/File:Dr._Robert_H._Goddard_-_GPN-2002-000131.jpg | Public domain |
+| people/gottlieb-daimler | Gottlieb Daimler 1890s2.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Gottlieb_Daimler_1890s2.jpg | Public domain |
+| people/wilhelm-maybach | Wilhelm-maybach-1900.jpg | User Enslin on de.wikipedia | https://commons.wikimedia.org/wiki/File:Wilhelm-maybach-1900.jpg | Public domain |
+| people/werner-von-siemens | Wvs 1885.jpg | Photograph | https://commons.wikimedia.org/wiki/File:Wvs_1885.jpg | Public domain |
+| people/charles-kettering | Charles F. Kettering.jpg | ? | https://commons.wikimedia.org/wiki/File:Charles_F._Kettering.jpg | Public domain |
+| people/edwin-armstrong | EdwinHowardArmstrong.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:EdwinHowardArmstrong.jpg | Public domain |
+| people/lee-de-forest | Lee De Forest.jpg | The original uploader was Thbusch at English Wikipedia.
+
+Later versions were uploaded by Neutrality at en.wikipedia. | https://commons.wikimedia.org/wiki/File:Lee_De_Forest.jpg | Public domain |
+| people/george-washington | Gilbert Stuart Williamstown Portrait of George Washington.jpg | Gilbert Stuart | https://commons.wikimedia.org/wiki/File:Gilbert_Stuart_Williamstown_Portrait_of_George_Washington.jpg | Public domain |
+| people/john-adams | Gilbert Stuart, John Adams, c. 1800-1815, NGA 42933.jpg | Gilbert Stuart | https://commons.wikimedia.org/wiki/File:Gilbert_Stuart,_John_Adams,_c._1800-1815,_NGA_42933.jpg | CC0 |
+| people/thomas-jefferson | Official Presidential portrait of Thomas Jefferson (by Rembrandt Peale, 1800).jpg | Rembrandt Peale | https://commons.wikimedia.org/wiki/File:Official_Presidential_portrait_of_Thomas_Jefferson_(by_Rembrandt_Peale,_1800).jpg | Public domain |
+| people/james-madison | James Madison.jpg | John Vanderlyn | https://commons.wikimedia.org/wiki/File:James_Madison.jpg | Public domain |
+| people/alexander-hamilton | Alexander Hamilton (NPG).jpg | John Trumbull / Giuseppe Ceracchi | https://commons.wikimedia.org/wiki/File:Alexander_Hamilton_(NPG).jpg | Public domain |
+| people/benjamin-franklin | Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg | Joseph-Siffred Duplessis | https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg | Public domain |
+| people/abraham-lincoln | Abraham Lincoln O-77 matte collodion print.jpg | Alexander Gardner | https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg | Public domain |
+| people/ulysses-s-grant | Ulysses S. Grant 1870-1880 (cropped).jpg | Brady-Handy Photograph Collection, Library of Congress | https://commons.wikimedia.org/wiki/File:Ulysses_S._Grant_1870-1880_(cropped).jpg | Public domain |
+| people/theodore-roosevelt | Theodore Roosevelt by the Pach Bros (4x5 cropped) (3).jpg | Adam Cuerden | https://commons.wikimedia.org/wiki/File:Theodore_Roosevelt_by_the_Pach_Bros_(4x5_cropped)_(3).jpg | Public domain |
+| people/franklin-d-roosevelt | FDR-1944-Campaign-Portrait (3x4 retouched, cropped).jpg | Leon Perskie | https://commons.wikimedia.org/wiki/File:FDR-1944-Campaign-Portrait_(3x4_retouched,_cropped).jpg | CC BY 2.0 |
+| people/harry-s-truman | TRUMAN 58-766-06 (cropped).jpg | National Archives and Records Administration. Office of Presidential Libraries. Harry S. Truman Library. | https://commons.wikimedia.org/wiki/File:TRUMAN_58-766-06_(cropped).jpg | Public domain |
+| people/dwight-d-eisenhower | Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg | White House | https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg | Public domain |
+| people/john-f-kennedy | John F. Kennedy, White House color photo portrait.jpg | Cecil W. Stoughton | https://commons.wikimedia.org/wiki/File:John_F._Kennedy,_White_House_color_photo_portrait.jpg | Public domain |
+| people/lyndon-b-johnson | Lyndon B. Johnson, photo portrait, color (3x4 cropped)(2).jpg | Arnold Newman | https://commons.wikimedia.org/wiki/File:Lyndon_B._Johnson,_photo_portrait,_color_(3x4_cropped)(2).jpg | Public domain |
+| people/richard-nixon | Richard Nixon presidential portrait (2).jpg | Department of Defense. Department of the Army. Office of the Deputy Chief of Staff for Operations. U.S. Army Audiovisual Center.	 (ca. 1974 - 05/15/1984) | https://commons.wikimedia.org/wiki/File:Richard_Nixon_presidential_portrait_(2).jpg | Public domain |
+| people/ronald-reagan | Official Portrait of President Reagan 1981.jpg | Michael Evans | https://commons.wikimedia.org/wiki/File:Official_Portrait_of_President_Reagan_1981.jpg | Public domain |
+| people/jimmy-carter | Jimmy Carter (cropped).jpg | White House | https://commons.wikimedia.org/wiki/File:Jimmy_Carter_(cropped).jpg | Public domain |
+| people/george-h-w-bush | George H. W. Bush presidential portrait (cropped 5).jpg | David Valdez | https://commons.wikimedia.org/wiki/File:George_H._W._Bush_presidential_portrait_(cropped_5).jpg | Public domain |
+| people/bill-clinton | Bill Clinton.jpg | Bob McNeely, The White House[1] | https://commons.wikimedia.org/wiki/File:Bill_Clinton.jpg | Public domain |
+| people/george-w-bush | George-W-Bush.jpeg | Eric Draper | https://commons.wikimedia.org/wiki/File:George-W-Bush.jpeg | Public domain |
+| people/andrew-jackson | Andrew jackson head (cropped).jpg | Ralph Eleaser Whiteside Earl | https://commons.wikimedia.org/wiki/File:Andrew_jackson_head_(cropped).jpg | Public domain |
+| people/gerald-ford | Gerald Ford presidential portrait (cropped).jpg | David Hume Kennerly | https://commons.wikimedia.org/wiki/File:Gerald_Ford_presidential_portrait_(cropped).jpg | Public domain |
+| people/abigail-adams | Abigail Adams by Gilbert Stuart.jpg | Gilbert Stuart | https://commons.wikimedia.org/wiki/File:Abigail_Adams_by_Gilbert_Stuart.jpg | Public domain |
+| people/sandra-day-oconnor | Sandra Day O'Connor.jpg | Library of Congress (Transferred by Sven Manguard, | https://commons.wikimedia.org/wiki/File:Sandra_Day_O%27Connor.jpg | Public domain |
+| people/john-marshall | John Marshall by Henry Inman, 1832.jpg | Henry Inman | https://commons.wikimedia.org/wiki/File:John_Marshall_by_Henry_Inman,_1832.jpg | Public domain |
+| people/madeleine-albright | Secalbright.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Secalbright.jpg | Public domain |
+| people/hillary-clinton | Former United States Secretary of State Hillary Rodham Clinton at the U.S. Department of State on September 26, 2023 in Washington, D.C. 14 (cropped).jpg | U.S. Department of State | https://commons.wikimedia.org/wiki/File:Former_United_States_Secretary_of_State_Hillary_Rodham_Clinton_at_the_U.S._Department_of_State_on_September_26,_2023_in_Washington,_D.C._14_(cropped).jpg | Public domain |
+| people/condoleezza-rice | Condoleezza Rice cropped.jpg | Department of State | https://commons.wikimedia.org/wiki/File:Condoleezza_Rice_cropped.jpg | Public domain |
+| people/colin-powell | Colin Powell official Secretary of State photo.jpg | Department of State of the United States of America | https://commons.wikimedia.org/wiki/File:Colin_Powell_official_Secretary_of_State_photo.jpg | Public domain |
+| people/henry-kissinger | Henry A. Kissinger, U.S. Secretary of State, 1973-1977.jpg | U.S. Department of State from United States | https://commons.wikimedia.org/wiki/File:Henry_A._Kissinger,_U.S._Secretary_of_State,_1973-1977.jpg | Public domain |
+| people/thomas-paine | Laurent Dabos – Thomas Paine – Google Art Project.jpg | Laurent Dabos | https://commons.wikimedia.org/wiki/File:Laurent_Dabos_%E2%80%93_Thomas_Paine_%E2%80%93_Google_Art_Project.jpg | Public domain |
+| people/samuel-adams | Samuel Adams by John Singleton Copley.jpg | John Singleton Copley | https://commons.wikimedia.org/wiki/File:Samuel_Adams_by_John_Singleton_Copley.jpg | Public domain |
+| people/john-jay | John Jay (Gilbert Stuart portrait).jpg | Gilbert Stuart | https://commons.wikimedia.org/wiki/File:John_Jay_(Gilbert_Stuart_portrait).jpg | Public domain |
+| people/frances-perkins | PERKINS, FRANCES LCCN2016862692 (cropped).jpg | Harris &amp; Ewing, photographer | https://commons.wikimedia.org/wiki/File:PERKINS,_FRANCES_LCCN2016862692_(cropped).jpg | Public domain |
+| people/shirley-chisholm | Shirley Chisholm.jpg | Adam Cuerden | https://commons.wikimedia.org/wiki/File:Shirley_Chisholm.jpg | Public domain |
+| people/barbara-jordan | Barbara Jordan, Congresswoman, 1972-78 (cropped).tif | Bernard Gotfryd | https://commons.wikimedia.org/wiki/File:Barbara_Jordan,_Congresswoman,_1972-78_(cropped).tif | Public domain |
+| people/nancy-pelosi | Official photo of Speaker Nancy Pelosi in 2019.jpg | John Harrington | https://commons.wikimedia.org/wiki/File:Official_photo_of_Speaker_Nancy_Pelosi_in_2019.jpg | Public domain |
+| people/john-mccain | John McCain official portrait 2009 (3x4 cropped).jpg | United States Congress | https://commons.wikimedia.org/wiki/File:John_McCain_official_portrait_2009_(3x4_cropped).jpg | Public domain |
+| people/john-quincy-adams | JQA Photo Crop (cropped).jpg | Mathew Brady | https://commons.wikimedia.org/wiki/File:JQA_Photo_Crop_(cropped).jpg | Public domain |
+| people/james-monroe | James Monroe White House portrait 1819 (cropped)(2).jpg | Samuel Finley Breese Morse | https://commons.wikimedia.org/wiki/File:James_Monroe_White_House_portrait_1819_(cropped)(2).jpg | Public domain |
+| people/henry-clay | Clay 1848.jpg | Julian Vannerson or Montgomery P. Simons | https://commons.wikimedia.org/wiki/File:Clay_1848.jpg | Public domain |
+| people/george-c-marshall | General George C. Marshall, official military photo, 1946 (cropped)(c).JPEG | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:General_George_C._Marshall,_official_military_photo,_1946_(cropped)(c).JPEG | Public domain |
+| people/robert-f-kennedy | Robert F. Kennedy.jpg | Harry Warnecke | https://commons.wikimedia.org/wiki/File:Robert_F._Kennedy.jpg | Public domain |
+| people/al-gore | Al Gore, Vice President of the United States, official portrait 1994.jpg | Unknown photographerUnknown photographer | https://commons.wikimedia.org/wiki/File:Al_Gore,_Vice_President_of_the_United_States,_official_portrait_1994.jpg | Public domain |
+| people/joe-biden | Joe Biden presidential portrait.jpg | Adam Schultz | https://commons.wikimedia.org/wiki/File:Joe_Biden_presidential_portrait.jpg | Public domain |
+| people/calvin-coolidge | President Calvin Coolidge, 1924 portrait photograph (3x4 cropped 2).jpeg | Harris &amp; Ewing | https://commons.wikimedia.org/wiki/File:President_Calvin_Coolidge,_1924_portrait_photograph_(3x4_cropped_2).jpeg | Public domain |
+| people/herbert-hoover | President Hoover portrait.jpg | Underwood &amp; Underwood | https://commons.wikimedia.org/wiki/File:President_Hoover_portrait.jpg | Public domain |
+| people/william-howard-taft | William Howard Taft by Pach Brothers (3x4 ropped) (cropped).jpg | Pach Brothers, restored by Adam Cuerden | https://commons.wikimedia.org/wiki/File:William_Howard_Taft_by_Pach_Brothers_(3x4_ropped)_(cropped).jpg | Public domain |
+| people/dolley-madison | Dolley Madison.jpg | Gilbert Stuart | https://commons.wikimedia.org/wiki/File:Dolley_Madison.jpg | Public domain |
+| people/daniel-webster | Daniel Webster Photograph edited.jpg | Possibly John Adams Whipple | https://commons.wikimedia.org/wiki/File:Daniel_Webster_Photograph_edited.jpg | Public domain |
+| people/winston-churchill | Sir Winston Churchill - 19086236948 (restored).jpg | ? | https://commons.wikimedia.org/wiki/File:Sir_Winston_Churchill_-_19086236948_(restored).jpg | Public domain |
+| people/napoleon-bonaparte | Jacques-Louis David - The Emperor Napoleon in His Study at the Tuileries - Google Art Project.jpg | Jacques-Louis David | https://commons.wikimedia.org/wiki/File:Jacques-Louis_David_-_The_Emperor_Napoleon_in_His_Study_at_the_Tuileries_-_Google_Art_Project.jpg | Public domain |
+| people/elizabeth-i | Darnley stage 3.jpg | Unidentified painter | https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg | Public domain |
+| people/queen-victoria | Queen Victoria by Bassano.jpg | Alexander Bassano | https://commons.wikimedia.org/wiki/File:Queen_Victoria_by_Bassano.jpg | Public domain |
+| people/margaret-thatcher | Margaret Thatcher stock portrait (cropped).jpg | derivative work by Begoon | https://commons.wikimedia.org/wiki/File:Margaret_Thatcher_stock_portrait_(cropped).jpg | Copyrighted free use |
+| people/catherine-the-great | Catherine II after Roslin, Rokotov (1780s, Kunsthistorisches Museum).jpg | After Alexander Roslin | https://commons.wikimedia.org/wiki/File:Catherine_II_after_Roslin,_Rokotov_(1780s,_Kunsthistorisches_Museum).jpg | Public domain |
+| people/mikhail-gorbachev | RIAN archive 850809 General Secretary of the CPSU CC M. Gorbachev (crop).jpg | RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev.jpg: Vladimir Vyatkin / Владимир Вяткин
+derivative work: Jbarta | https://commons.wikimedia.org/wiki/File:RIAN_archive_850809_General_Secretary_of_the_CPSU_CC_M._Gorbachev_(crop).jpg | CC BY-SA 3.0 |
+| people/otto-von-bismarck | Otto von Bismarck 1885 (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Otto_von_Bismarck_1885_(cropped).jpg | Public domain |
+| people/charles-de-gaulle | De Gaulle-OWI (cropped) (c)(2).jpg | Office of War Information, Overseas Picture Division. [1]  
+
+The image prefix (LC-USW3) at the Library of Congress image page matches that of pictures from the OWI collection (see prefix list here. | https://commons.wikimedia.org/wiki/File:De_Gaulle-OWI_(cropped)_(c)(2).jpg | Public domain |
+| people/peter-the-great | Inconnu d'après J.-M. Nattier, Portrait de Pierre Ier (musée de l’Ermitage).jpg | Attributed to Jean-Marc Nattier | https://commons.wikimedia.org/wiki/File:Inconnu_d%27apr%C3%A8s_J.-M._Nattier,_Portrait_de_Pierre_Ier_(mus%C3%A9e_de_l%E2%80%99Ermitage).jpg | Public domain |
+| people/vladimir-lenin | Lenin in 1920 (cropped).jpg | Unknown, presumably official | https://commons.wikimedia.org/wiki/File:Lenin_in_1920_(cropped).jpg | Public domain |
+| people/louis-xiv | Louis XIV of France.jpg | Hyacinthe Rigaud | https://commons.wikimedia.org/wiki/File:Louis_XIV_of_France.jpg | Public domain |
+| people/frederick-the-great | Friedrich der Große - Johann Georg Ziesenis - Google Cultural Institute (cropped 2).jpg | Johann Georg Ziesenis | https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_-_Johann_Georg_Ziesenis_-_Google_Cultural_Institute_(cropped_2).jpg | Public domain |
+| people/maria-theresa | Kaiserin Maria Theresia (HRR).jpg | Martin van Meytens | https://commons.wikimedia.org/wiki/File:Kaiserin_Maria_Theresia_(HRR).jpg | Public domain |
+| people/queen-elizabeth-ii | Queen Elizabeth II official portrait for 1959 tour (retouched) (cropped) (3-to-4 aspect ratio).jpg | Donald McKague | https://commons.wikimedia.org/wiki/File:Queen_Elizabeth_II_official_portrait_for_1959_tour_(retouched)_(cropped)_(3-to-4_aspect_ratio).jpg | Public domain |
+| people/tony-blair | Tony Blair (2010).jpg | Pavel Golovkin | https://commons.wikimedia.org/wiki/File:Tony_Blair_(2010).jpg | CC BY 4.0 |
+| people/helmut-kohl | Helmut Kohl (1996) cropped (2).jpg | Christian Lambiotte | https://commons.wikimedia.org/wiki/File:Helmut_Kohl_(1996)_cropped_(2).jpg | CC BY 4.0 |
+| people/konrad-adenauer | Adenauer Bouserath3.jpg | Peter Bouserath | https://commons.wikimedia.org/wiki/File:Adenauer_Bouserath3.jpg | CC BY-SA 3.0 de |
+| people/willy-brandt | Bundesarchiv B 145 Bild-F057884-0009, Willy Brandt.jpg | Engelbert Reineke | https://commons.wikimedia.org/wiki/File:Bundesarchiv_B_145_Bild-F057884-0009,_Willy_Brandt.jpg | CC BY-SA 3.0 de |
+| people/francois-mitterrand | President François Mitterrand in 1983 (cropped).jpg | Comet Photo AG (Zürich) | https://commons.wikimedia.org/wiki/File:President_Fran%C3%A7ois_Mitterrand_in_1983_(cropped).jpg | CC BY-SA 4.0 |
+| people/emmanuel-macron | Emmanuel Macron 2025 (cropped).jpg | Nebojša Tejić | https://commons.wikimedia.org/wiki/File:Emmanuel_Macron_2025_(cropped).jpg | Public domain |
+| people/vladimir-putin | Vladimir Putin (2026 02 23) (cropped).jpg | Kremlin.ru | https://commons.wikimedia.org/wiki/File:Vladimir_Putin_(2026_02_23)_(cropped).jpg | CC BY 4.0 |
+| people/boris-yeltsin | Борис Николаевич Ельцин-1 (cropped).jpg | Presidential Press and Information Office | https://commons.wikimedia.org/wiki/File:%D0%91%D0%BE%D1%80%D0%B8%D1%81_%D0%9D%D0%B8%D0%BA%D0%BE%D0%BB%D0%B0%D0%B5%D0%B2%D0%B8%D1%87_%D0%95%D0%BB%D1%8C%D1%86%D0%B8%D0%BD-1_(cropped).jpg | CC BY 4.0 |
+| people/henry-viii | After Hans Holbein the Younger - Portrait of Henry VIII - Google Art Project.jpg | Workshop of Hans Holbein the Younger | https://commons.wikimedia.org/wiki/File:After_Hans_Holbein_the_Younger_-_Portrait_of_Henry_VIII_-_Google_Art_Project.jpg | Public domain |
+| people/oliver-cromwell | Oliver Cromwell by Samuel Cooper.jpg | After Samuel Cooper | https://commons.wikimedia.org/wiki/File:Oliver_Cromwell_by_Samuel_Cooper.jpg | Public domain |
+| people/cardinal-richelieu | Champaigne portrait richelieu eb.jpg | Philippe de Champaigne | https://commons.wikimedia.org/wiki/File:Champaigne_portrait_richelieu_eb.jpg | Public domain |
+| people/camillo-cavour | Camillo Benso Cavour di Ciseri.jpg | Antonio Ciseri | https://commons.wikimedia.org/wiki/File:Camillo_Benso_Cavour_di_Ciseri.jpg | Public domain |
+| people/giuseppe-garibaldi | Garibaldi (1866).jpg | Fratelli Alinari | https://commons.wikimedia.org/wiki/File:Garibaldi_(1866).jpg | Public domain |
+| people/klemens-von-metternich | Prince Metternich by Lawrence.jpeg | Thomas Lawrence | https://commons.wikimedia.org/wiki/File:Prince_Metternich_by_Lawrence.jpeg | Public domain |
+| people/william-gladstone | William Ewart Gladstone, 1892 (cropped).jpg | Samuel Alexander Walker | https://commons.wikimedia.org/wiki/File:William_Ewart_Gladstone,_1892_(cropped).jpg | Public domain |
+| people/benjamin-disraeli | Benjamin Disraeli, Earl of Beaconsfield (3x4 cropped).jpg | Cornelius Jabez Hughes | https://commons.wikimedia.org/wiki/File:Benjamin_Disraeli,_Earl_of_Beaconsfield_(3x4_cropped).jpg | Public domain |
+| people/david-lloyd-george | David Lloyd George.jpg | Harris &amp; Ewing | https://commons.wikimedia.org/wiki/File:David_Lloyd_George.jpg | Public domain |
+| people/clement-attlee | Person attlee2.jpg | Presumably Yousuf Karsh | https://commons.wikimedia.org/wiki/File:Person_attlee2.jpg | Public domain |
+| people/charles-v | Portrait of Charles V, Holy Roman Emperor, seated (1500–1558), formerly attributed to Titian (Alte Pinakothek, Munich).jpg | Attributed to Titian | https://commons.wikimedia.org/wiki/File:Portrait_of_Charles_V,_Holy_Roman_Emperor,_seated_(1500%E2%80%931558),_formerly_attributed_to_Titian_(Alte_Pinakothek,_Munich).jpg | Public domain |
+| people/franz-joseph-i | Franz Joseph I of Austria.1910 (cropped).jpg | Carl Pietzner | https://commons.wikimedia.org/wiki/File:Franz_Joseph_I_of_Austria.1910_(cropped).jpg | Public domain |
+| people/vaclav-havel | Vaclav Havel.jpg | Kingkongphoto &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:Vaclav_Havel.jpg | CC BY-SA 2.0 |
+| people/josip-broz-tito | Josip Broz Tito uniform portrait.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Josip_Broz_Tito_uniform_portrait.jpg | Public domain |
+| people/jean-monnet | Jean Monnet 1967.jpg | Christian Lambiotte / European Commission | https://commons.wikimedia.org/wiki/File:Jean_Monnet_1967.jpg | CC BY 4.0 |
+| people/alexander-ii-of-russia | Zar Alexander II (cropped) (cropped).jpg | Attributed to W. &amp; D. Downey | https://commons.wikimedia.org/wiki/File:Zar_Alexander_II_(cropped)_(cropped).jpg | Public domain |
+| people/ivan-the-terrible | Ivan grozny frame.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Ivan_grozny_frame.jpg | Public domain |
+| people/isabella-i-of-castile | IsabellaofCastile03.jpg | anonymous | https://commons.wikimedia.org/wiki/File:IsabellaofCastile03.jpg | Public domain |
+| people/maximilien-robespierre | Robespierre.jpg | Unidentified painter | https://commons.wikimedia.org/wiki/File:Robespierre.jpg | CC0 |
+| people/napoleon-iii | Alexandre Cabanel 002.jpg | Alexandre Cabanel | https://commons.wikimedia.org/wiki/File:Alexandre_Cabanel_002.jpg | Public domain |
+| people/olof-palme | (Olof Palme) Felipe González ofrece una rueda de prensa junto al primer ministro de Suecia. Pool Moncloa. 28 de septiembre de 1984 (cropped).jpeg | Ministerio de la Presidencia. Gobierno de España (Pool Moncloa) | https://commons.wikimedia.org/wiki/File:(Olof_Palme)_Felipe_Gonz%C3%A1lez_ofrece_una_rueda_de_prensa_junto_al_primer_ministro_de_Suecia._Pool_Moncloa._28_de_septiembre_de_1984_(cropped).jpeg | Attribution |
+| people/william-the-silent | William I, Prince of Orange by Adriaen Thomasz. Key Rijksmuseum Amsterdam SK-A-3148.jpg | Adriaen Thomasz. Key | https://commons.wikimedia.org/wiki/File:William_I,_Prince_of_Orange_by_Adriaen_Thomasz._Key_Rijksmuseum_Amsterdam_SK-A-3148.jpg | Public domain |
+| people/gustavus-adolphus | Attributed to Jacob Hoefnagel - Gustavus Adolphus, King of Sweden 1611-1632 - Google Art Project.jpg | Presumably Jacob Hoefnagel | https://commons.wikimedia.org/wiki/File:Attributed_to_Jacob_Hoefnagel_-_Gustavus_Adolphus,_King_of_Sweden_1611-1632_-_Google_Art_Project.jpg | Public domain |
+| people/alexander-i-of-russia | Alexander I of Russia by G.Dawe (1826, Peterhof)-crop.jpg | George Dawe | https://commons.wikimedia.org/wiki/File:Alexander_I_of_Russia_by_G.Dawe_(1826,_Peterhof)-crop.jpg | Public domain |
+| people/nikita-khrushchev | 1956 Press Photo Communist Party Secretary Nikita S. Khrushchev in Moscow (cropped).jpg | TASS | https://commons.wikimedia.org/wiki/File:1956_Press_Photo_Communist_Party_Secretary_Nikita_S._Khrushchev_in_Moscow_(cropped).jpg | Public domain |
+| people/lord-palmerston | Henry John Temple, 3rd Viscount Palmerston.jpg | ? | https://commons.wikimedia.org/wiki/File:Henry_John_Temple,_3rd_Viscount_Palmerston.jpg | Public domain |
+| people/jacques-delors | Jacques Delors (1993) (cropped).jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:Jacques_Delors_(1993)_(cropped).jpg | CC BY 4.0 |
+| people/mahatma-gandhi | Mahatma-Gandhi, studio, 1931.jpg | Elliott &amp; Fry | https://commons.wikimedia.org/wiki/File:Mahatma-Gandhi,_studio,_1931.jpg | Public domain |
+| people/martin-luther-king-jr | Martin Luther King, Jr. and Lyndon Johnson (cropped).jpg | Yoichi Okamoto | https://commons.wikimedia.org/wiki/File:Martin_Luther_King,_Jr._and_Lyndon_Johnson_(cropped).jpg | Public domain |
+| people/nelson-mandela | Nelson Mandela 1994.jpg | Kingkongphoto &amp; www.celebrity-photos.com from Laurel | https://commons.wikimedia.org/wiki/File:Nelson_Mandela_1994.jpg | CC BY-SA 2.0 |
+| people/mother-teresa | Mother Teresa 1.jpg | Kingkongphoto &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:Mother_Teresa_1.jpg | CC BY-SA 2.0 |
+| people/malala-yousafzai | Malala at the 2026 Nobel Peace Prize Ceremony (cropped).jpg | Jonathan Mazin | https://commons.wikimedia.org/wiki/File:Malala_at_the_2026_Nobel_Peace_Prize_Ceremony_(cropped).jpg | CC BY-SA 4.0 |
+| people/rosa-parks | Rosa Parks, November 1956 (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Rosa_Parks,_November_1956_(cropped).jpg | Public domain |
+| people/wangari-maathai | Wangari Maathai in 2001.jpg | Kingkongphoto &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:Wangari_Maathai_in_2001.jpg | CC BY-SA 2.0 |
+| people/sojourner-truth | Sojourner Truth, 1870 (cropped, restored).jpg | Randall Studio | https://commons.wikimedia.org/wiki/File:Sojourner_Truth,_1870_(cropped,_restored).jpg | Public domain |
+| people/elizabeth-cady-stanton | Elizabeth Stanton.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Elizabeth_Stanton.jpg | Public domain |
+| people/emmeline-pankhurst | Emmeline Pankhurst, seated (1913).jpg | Adam Cuerden | https://commons.wikimedia.org/wiki/File:Emmeline_Pankhurst,_seated_(1913).jpg | Public domain |
+| people/desmond-tutu | Archbishop-Tutu-medium.jpg | Benny Gool | https://commons.wikimedia.org/wiki/File:Archbishop-Tutu-medium.jpg | Public domain |
+| people/malcolm-x | Malcolm X 1964 press photo (cropped) (lighting diff).jpg | Eddie Adams | https://commons.wikimedia.org/wiki/File:Malcolm_X_1964_press_photo_(cropped)_(lighting_diff).jpg | Public domain |
+| people/john-lewis | John Lewis-2006 (cropped).jpg | United States House of Representatives | https://commons.wikimedia.org/wiki/File:John_Lewis-2006_(cropped).jpg | Public domain |
+| people/cesar-chavez | Cesar Chavez 40915a (cropped2)(c).tif | Trikosko, Marion S., photographer | https://commons.wikimedia.org/wiki/File:Cesar_Chavez_40915a_(cropped2)(c).tif | Public domain |
+| people/dolores-huerta | Dolores Clara Fernández Huerta, 1974.png | Bill Andrews for the Daily World | https://commons.wikimedia.org/wiki/File:Dolores_Clara_Fern%C3%A1ndez_Huerta,_1974.png | Public domain |
+| people/w-e-b-du-bois | W.E.B. Du Bois by James E. Purdy, 1907 (3x4).jpg | James E. Purdy / Adam Cuerden | https://commons.wikimedia.org/wiki/File:W.E.B._Du_Bois_by_James_E._Purdy,_1907_(3x4).jpg | Public domain |
+| people/booker-t-washington | Booker T Washington retouched flattened-crop.jpg | Harris &amp; Ewing | https://commons.wikimedia.org/wiki/File:Booker_T_Washington_retouched_flattened-crop.jpg | Public domain |
+| people/bayard-rustin | BayardRustinAug1963-LibraryOfCongress crop.jpg | Leffler, Warren K., photographer; cropped by Beyond My Ken (talk) 09:59, 25 November 2010 (UTC) | https://commons.wikimedia.org/wiki/File:BayardRustinAug1963-LibraryOfCongress_crop.jpg | Public domain |
+| people/ida-b-wells | Mary Garrity - Ida B. Wells-Barnett - Google Art Project - restoration crop.jpg | Adam Cuerden | https://commons.wikimedia.org/wiki/File:Mary_Garrity_-_Ida_B._Wells-Barnett_-_Google_Art_Project_-_restoration_crop.jpg | Public domain |
+| people/albert-schweitzer | Bundesarchiv Bild 183-D0116-0041-019, Albert Schweitzer.jpg | UnknownUnknown | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-D0116-0041-019,_Albert_Schweitzer.jpg | CC BY-SA 3.0 de |
+| people/henry-dunant | Henry Dunant-young.jpg | Frédéric Boissonnas | https://commons.wikimedia.org/wiki/File:Henry_Dunant-young.jpg | Public domain |
+| people/dorothea-dix | Dix-Dorothea-LOC.jpg | ? | https://commons.wikimedia.org/wiki/File:Dix-Dorothea-LOC.jpg | Public domain |
+| people/william-wilberforce | William wilberforce.jpg | Anton Hickel | https://commons.wikimedia.org/wiki/File:William_wilberforce.jpg | Public domain |
+| people/martin-luther | Lucas Cranach d.Ä. - Martin Luther, 1528 (Veste Coburg).jpg | Lucas Cranach the Elder | https://commons.wikimedia.org/wiki/File:Lucas_Cranach_d.%C3%84._-_Martin_Luther,_1528_(Veste_Coburg).jpg | Public domain |
+| people/mary-wollstonecraft | Mary Wollstonecraft by John Opie from the National Portrait Gallery.jpg | John Opie | https://commons.wikimedia.org/wiki/File:Mary_Wollstonecraft_by_John_Opie_from_the_National_Portrait_Gallery.jpg | Public domain |
+| people/betty-friedan | Betty Friedan 1960.jpg | Fred Palumbo,  World Telegram staff photographer. Restored by Adam Cuerden | https://commons.wikimedia.org/wiki/File:Betty_Friedan_1960.jpg | Public domain |
+| people/gloria-steinem | Gloria Steinem 1977 ©Lynn Gilbert (cropped).jpg | Lynn Gilbert | https://commons.wikimedia.org/wiki/File:Gloria_Steinem_1977_%C2%A9Lynn_Gilbert_(cropped).jpg | CC BY-SA 4.0 |
+| people/jane-addams | Jane Addams - Bain News Service.jpg | Adam Cuerden | https://commons.wikimedia.org/wiki/File:Jane_Addams_-_Bain_News_Service.jpg | Public domain |
+| people/pope-john-paul-ii | ADAMELLO - PAPA - Giovanni Paolo II - panoramio (cropped).jpg | Gregorini Demetrio | https://commons.wikimedia.org/wiki/File:ADAMELLO_-_PAPA_-_Giovanni_Paolo_II_-_panoramio_(cropped).jpg | CC BY-SA 3.0 |
+| people/billy-graham | Billy Graham bw photo, April 11, 1966.jpg | Warren K. Leffler | https://commons.wikimedia.org/wiki/File:Billy_Graham_bw_photo,_April_11,_1966.jpg | Public domain |
+| people/dietrich-bonhoeffer | Bundesarchiv Bild 146-1987-074-16, Dietrich Bonhoeffer.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1987-074-16,_Dietrich_Bonhoeffer.jpg | CC BY-SA 3.0 de |
+| people/oscar-romero | Monseñor Romero (colour).jpg | Arzobispado de San Salvador; Congregatio de Causis Sanctorum | https://commons.wikimedia.org/wiki/File:Monse%C3%B1or_Romero_(colour).jpg | Public domain |
+| people/ralph-nader | Ralph Nader Headshot 2000.jpg | Nader for President 2004 General Election Committee | https://commons.wikimedia.org/wiki/File:Ralph_Nader_Headshot_2000.jpg | CC BY-SA 4.0 |
+| people/fannie-lou-hamer | Fannie Lou Hamer 1964-08-22.png | Adam Cuerden | https://commons.wikimedia.org/wiki/File:Fannie_Lou_Hamer_1964-08-22.png | Public domain |
+| people/harvey-milk | Harvey Milk in front of camera shop November 1977 (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Harvey_Milk_in_front_of_camera_shop_November_1977_(cropped).jpg | Public domain |
+| people/steve-biko | Steve Biko on Flyer for Steve Biko Memorial at the Carver Cultural Center.jpg | Cape Argus | https://commons.wikimedia.org/wiki/File:Steve_Biko_on_Flyer_for_Steve_Biko_Memorial_at_the_Carver_Cultural_Center.jpg | Public domain |
+| people/bryan-stevenson | P20230321CS-0782 (cropped).jpg | The White House | https://commons.wikimedia.org/wiki/File:P20230321CS-0782_(cropped).jpg | Public domain |
+| people/helen-keller | Helen Keller (circa 1904).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Helen_Keller_(circa_1904).jpg | Public domain |
+| people/clara-barton | (Union nurse Clara Barton) (LOC).jpg | The Library of Congress | https://commons.wikimedia.org/wiki/File:(Union_nurse_Clara_Barton)_(LOC).jpg | No restrictions |
+| people/thich-nhat-hanh | Thich Nhat Hanh 12 (cropped).jpg | Duc (pixiduc) from Paris, France. | https://commons.wikimedia.org/wiki/File:Thich_Nhat_Hanh_12_(cropped).jpg | CC BY-SA 2.0 |
+| people/dorothy-day | Dorothy Day Vivian Cherry Portrait Edit.jpg | Vivian Cherry | https://commons.wikimedia.org/wiki/File:Dorothy_Day_Vivian_Cherry_Portrait_Edit.jpg | Public domain |
+| people/mary-mcleod-bethune | Mary McLeod Bethune by Carl Van Vechten.jpg | Carl Van Vechten / Adam Cuerden | https://commons.wikimedia.org/wiki/File:Mary_McLeod_Bethune_by_Carl_Van_Vechten.jpg | Public domain |
+| people/ella-baker | Ella J. Baker 1953 Edit (HQ).jpg | Jewish Daily Forward | https://commons.wikimedia.org/wiki/File:Ella_J._Baker_1953_Edit_(HQ).jpg | Public domain |
+| people/elie-wiesel | ELIE WIESEL (5112581267).jpg | John Mathew Smith &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:ELIE_WIESEL_(5112581267).jpg | CC BY-SA 2.0 |
+| people/medgar-evers | Medgar Evers press photo.jpg | Unknown; distributed by AP | https://commons.wikimedia.org/wiki/File:Medgar_Evers_press_photo.jpg | Public domain |
+| people/paul-farmer | Paul Green - Teacher, Philosopher, Playwright and Farmer (cropped to remove borders, caption).jpg | Photographer not credited | https://commons.wikimedia.org/wiki/File:Paul_Green_-_Teacher,_Philosopher,_Playwright_and_Farmer_(cropped_to_remove_borders,_caption).jpg | Public domain |
+| people/rigoberta-menchu | 20240620 NP PRESIDENTE BERNARDO AREVALO Y KARIN HERRERA PARTICIPAN EN DIALOGO PREMIO NOBEL DE LA PAZ 054 (cropped).jpg | Gobierno de Guatemala | https://commons.wikimedia.org/wiki/File:20240620_NP_PRESIDENTE_BERNARDO_AREVALO_Y_KARIN_HERRERA_PARTICIPAN_EN_DIALOGO_PREMIO_NOBEL_DE_LA_PAZ_054_(cropped).jpg | Public domain |
+| people/corrie-ten-boom | CorrieTenBoom.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:CorrieTenBoom.jpg | Public domain |
+| people/irena-sendler | Irena Sendlerowa 1942.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Irena_Sendlerowa_1942.jpg | Public domain |
+| people/maximilian-kolbe | Fr.Maximilian Kolbe in 1936.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Fr.Maximilian_Kolbe_in_1936.jpg | Public domain |
+| people/alexander-the-great | Alexander Mosaic detail of Alexander the Great (3x4 cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg | Public domain |
+| people/julius-caesar | Retrato de Julio César (26724093101) (cropped).jpg | Ángel M. Felicísimo from Mérida, España | https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg | Public domain |
+| people/cleopatra | Kleopatra-VII.-Altes-Museum-Berlin1.jpg | Louis le Grand | https://commons.wikimedia.org/wiki/File:Kleopatra-VII.-Altes-Museum-Berlin1.jpg | Public domain |
+| people/genghis-khan | YuanEmperorAlbumGenghisPortrait.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumGenghisPortrait.jpg | Public domain |
+| people/ashoka | Ashoka's visit to the Ramagrama stupa Sanchi Stupa 1 Southern gateway.jpg | Photo Dharma from Sadao, Thailand | https://commons.wikimedia.org/wiki/File:Ashoka%27s_visit_to_the_Ramagrama_stupa_Sanchi_Stupa_1_Southern_gateway.jpg | CC BY 2.0 |
+| people/qin-shi-huang | QinShiHuang19century.jpg | Unknown (18??–18??) | https://commons.wikimedia.org/wiki/File:QinShiHuang19century.jpg | Public domain |
+| people/saladin | Al-Nasir I Salah al-Din Yusuf (Saladin). AH 564-589 (1169-1193 CE) Æ Dirham (30.1mm, 13.28 g, 6h). Without mint-name. Dated AH 586 (AD 1190-91). Sultan sitting facing, cross-legged, on high-backed throne (obverse).jpg | Classical Numismatic Group (CNG) | https://commons.wikimedia.org/wiki/File:Al-Nasir_I_Salah_al-Din_Yusuf_(Saladin)._AH_564-589_(1169-1193_CE)_%C3%86_Dirham_(30.1mm,_13.28_g,_6h)._Without_mint-name._Dated_AH_586_(AD_1190-91)._Sultan_sitting_facing,_cross-legged,_on_high-backed_throne_(obverse).jpg | CC BY-SA 2.5 |
+| people/charlemagne | Charlemagne denier Mayence 812 814.jpg | Charlemagne. Autorité émettrice de monnaie
+
+indéterminé. Atelier monétaire. Émetteur | https://commons.wikimedia.org/wiki/File:Charlemagne_denier_Mayence_812_814.jpg | Public domain |
+| people/suleiman-the-magnificent | EmperorSuleiman.jpg | Circle of Titian | https://commons.wikimedia.org/wiki/File:EmperorSuleiman.jpg | Public domain |
+| people/mansa-musa | Catalan Atlas BNF Sheet 6 Mansa Musa (cropped).jpg | attributed to Abraham Cresques | https://commons.wikimedia.org/wiki/File:Catalan_Atlas_BNF_Sheet_6_Mansa_Musa_(cropped).jpg | Public domain |
+| people/augustus | Augustus of Prima Porta.jpg | Justin Benttinen | https://commons.wikimedia.org/wiki/File:Augustus_of_Prima_Porta.jpg | CC BY-SA 4.0 |
+| people/hannibal | Hannibal Barca bust from Capua photo.jpg | Fratelli Alinari | https://commons.wikimedia.org/wiki/File:Hannibal_Barca_bust_from_Capua_photo.jpg | Public domain |
+| people/cyrus-the-great | Cyrus II (The Great) (cropped).jpg | Surenae | https://commons.wikimedia.org/wiki/File:Cyrus_II_(The_Great)_(cropped).jpg | CC BY-SA 4.0 |
+| people/darius-the-great | Darius I.jpg | Rumlu | https://commons.wikimedia.org/wiki/File:Darius_I.jpg | Public domain |
+| people/ramesses-ii | Ramses II British Museum.jpg | Pbuergler | https://commons.wikimedia.org/wiki/File:Ramses_II_British_Museum.jpg | CC BY-SA 3.0 |
+| people/hatshepsut | Seated Statue of Hatshepsut MET Hatshepsut2012 (cropped).jpg | ? | https://commons.wikimedia.org/wiki/File:Seated_Statue_of_Hatshepsut_MET_Hatshepsut2012_(cropped).jpg | CC0 |
+| people/constantine-the-great | Constantine I the Great.jpg | Apaleutos25 | https://commons.wikimedia.org/wiki/File:Constantine_I_the_Great.jpg | CC BY-SA 4.0 |
+| people/justinian-i | Mosaic of Justinianus I - Basilica San Vitale (Ravenna).jpg | Petar Milošević | https://commons.wikimedia.org/wiki/File:Mosaic_of_Justinianus_I_-_Basilica_San_Vitale_(Ravenna).jpg | CC BY-SA 4.0 |
+| people/attila-the-hun | Relief of Attila the Hun by Giovanni Bonazza.jpg | Yair-haklai | https://commons.wikimedia.org/wiki/File:Relief_of_Attila_the_Hun_by_Giovanni_Bonazza.jpg | CC BY-SA 4.0 |
+| people/kublai-khan | YuanEmperorAlbumKhubilaiPortrait.jpg | Araniko | https://commons.wikimedia.org/wiki/File:YuanEmperorAlbumKhubilaiPortrait.jpg | Public domain |
+| people/timur | Timur reconstruction03.jpg | user:shakko | https://commons.wikimedia.org/wiki/File:Timur_reconstruction03.jpg | CC BY-SA 3.0 |
+| people/william-the-conqueror | William the Conqueror (TFA).jpg | Myrabella | https://commons.wikimedia.org/wiki/File:William_the_Conqueror_(TFA).jpg | Public domain |
+| people/richard-the-lionheart | Church of Fontevraud Abbey Richard I effigy.jpg | Adam Bishop | https://commons.wikimedia.org/wiki/File:Church_of_Fontevraud_Abbey_Richard_I_effigy.jpg | CC BY-SA 3.0 |
+| people/eleanor-of-aquitaine | Gisant d'Aliénor d'Aquitaine à l'abbaye de Fontevraud.jpg | ElanorGamgee | https://commons.wikimedia.org/wiki/File:Gisant_d%27Ali%C3%A9nor_d%27Aquitaine_%C3%A0_l%27abbaye_de_Fontevraud.jpg | CC BY-SA 4.0 |
+| people/alfred-the-great | Alfred the Great, silver penny; struck 875–880 (obverse).png | CNG - Classical Numismatic Group | https://commons.wikimedia.org/wiki/File:Alfred_the_Great,_silver_penny;_struck_875%E2%80%93880_(obverse).png | CC BY-SA 2.5 |
+| people/mehmed-the-conqueror | Bellini, Gentile - Sultan Mehmet II.jpg | Gentile Bellini | https://commons.wikimedia.org/wiki/File:Bellini,_Gentile_-_Sultan_Mehmet_II.jpg | Public domain |
+| people/wu-zetian | 唐后行從圖 (局部) - 武則天.png | Likely to be Zhang Xuan (张萱) | https://commons.wikimedia.org/wiki/File:%E5%94%90%E5%90%8E%E8%A1%8C%E5%BE%9E%E5%9C%96_(%E5%B1%80%E9%83%A8)_-_%E6%AD%A6%E5%89%87%E5%A4%A9.png | Public domain |
+| people/emperor-taizong-of-tang | Emperor Taizong Receiving the Tibetan Envoy crop.png | Yan Liben | https://commons.wikimedia.org/wiki/File:Emperor_Taizong_Receiving_the_Tibetan_Envoy_crop.png | Public domain |
+| people/emperor-gaozu-of-han | 三才圖會 漢高祖劉邦相.jpg | WangQi | https://commons.wikimedia.org/wiki/File:%E4%B8%89%E6%89%8D%E5%9C%96%E6%9C%83_%E6%BC%A2%E9%AB%98%E7%A5%96%E5%8A%89%E9%82%A6%E7%9B%B8.jpg | Public domain |
+| people/emperor-wu-of-han | 漢武帝.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:%E6%BC%A2%E6%AD%A6%E5%B8%9D.jpg | Public domain |
+| people/hammurabi | F0182 Louvre Code Hammourabi Bas-relief Sb8 rwk.jpg | Mbzt | https://commons.wikimedia.org/wiki/File:F0182_Louvre_Code_Hammourabi_Bas-relief_Sb8_rwk.jpg | CC BY 3.0 |
+| people/nebuchadnezzar-ii | Nebuchadnezzar II crop.png | ? | https://commons.wikimedia.org/wiki/File:Nebuchadnezzar_II_crop.png | Public domain |
+| people/xerxes-i | National Museum of Iran Darafsh (785).JPG | Darafsh | https://commons.wikimedia.org/wiki/File:National_Museum_of_Iran_Darafsh_(785).JPG | CC BY 3.0 |
+| people/pericles | Pericles Pio-Clementino Inv269 n2.jpg | Copy of Kresilas | https://commons.wikimedia.org/wiki/File:Pericles_Pio-Clementino_Inv269_n2.jpg | Public domain |
+| people/leonidas-i | Helmed Hoplite Sparta.JPG | de:Benutzer:Ticinese | https://commons.wikimedia.org/wiki/File:Helmed_Hoplite_Sparta.JPG | CC BY-SA 3.0 |
+| people/trajan | Traianus Glyptothek Munich 72.jpg | Unknown artistUnknown artist | https://commons.wikimedia.org/wiki/File:Traianus_Glyptothek_Munich_72.jpg | Public domain |
+| people/pachacuti | Brooklyn Museum - Pachacuti, Tenth Inca, 1 of 14 Portraits of Inca Kings (cropped).jpg | ? | https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Pachacuti,_Tenth_Inca,_1_of_14_Portraits_of_Inca_Kings_(cropped).jpg | Public domain |
+| people/hadrian | München SMAEK 2019-03-23n.jpg | Djehouty | https://commons.wikimedia.org/wiki/File:M%C3%BCnchen_SMAEK_2019-03-23n.jpg | CC BY-SA 4.0 |
+| people/harun-al-rashid | Gold dinar of Harun al-Rashid, AH 170-193.jpg | 8/9th-century master(s) | https://commons.wikimedia.org/wiki/File:Gold_dinar_of_Harun_al-Rashid,_AH_170-193.jpg | CC BY-SA 2.5 |
+| people/osman-i | I Osman.jpg | Ottoman miniature painting | https://commons.wikimedia.org/wiki/File:I_Osman.jpg | Public domain |
+| people/rajaraja-i | Raraja detail.png | No machine-readable author provided. Venu62~commonswiki assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Raraja_detail.png | Public domain |
+| people/chandragupta-maurya | Chandragupt maurya Birla mandir 6 dec 2009 (31) (cropped).JPG | आशीष भटनागर at Hindi Wikipedia | https://commons.wikimedia.org/wiki/File:Chandragupt_maurya_Birla_mandir_6_dec_2009_(31)_(cropped).JPG | Public domain |
+| people/hongwu-emperor | Portrait assis de l'empereur Ming Taizu.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Taizu.jpg | Public domain |
+| people/robert-the-bruce | Medieval coin, Penny of Robert the Bruce (FindID 961323-1097387) Cropped.jpg | National Museums Liverpool , Heather Beeton, 2020-03-24 09:13:46 | https://commons.wikimedia.org/wiki/File:Medieval_coin,_Penny_of_Robert_the_Bruce_(FindID_961323-1097387)_Cropped.jpg | CC BY-SA 4.0 |
+| people/otto-the-great | Siegel Otto I Posse.JPG | Otto Posse | https://commons.wikimedia.org/wiki/File:Siegel_Otto_I_Posse.JPG | Public domain |
+| people/frederick-ii-holy-roman-emperor | Frederick II and eagle.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Frederick_II_and_eagle.jpg | Public domain |
+| people/cnut-the-great | Canute and Ælfgifu cropped (Canute).jpg | See Description (unknown) | https://commons.wikimedia.org/wiki/File:Canute_and_%C3%86lfgifu_cropped_(Canute).jpg | Public domain |
+| people/vladimir-the-great | Coin of Vladimir the Great.JPG | Влад Федченко | https://commons.wikimedia.org/wiki/File:Coin_of_Vladimir_the_Great.JPG | Public domain |
+| people/minamoto-no-yoritomo | Minamoto no Yoritomo.jpg | Fujiwara no Takanobu | https://commons.wikimedia.org/wiki/File:Minamoto_no_Yoritomo.jpg | Public domain |
+| people/socrates | Socrates Louvre.jpg | Copy of Lysippos (?) | https://commons.wikimedia.org/wiki/File:Socrates_Louvre.jpg | Public domain |
+| people/plato | Plato Silanion Musei Capitolini MC1377.png | Marie-Lan Nguyen | https://commons.wikimedia.org/wiki/File:Plato_Silanion_Musei_Capitolini_MC1377.png | Public domain |
+| people/aristotle | Aristotle Altemps Inv8575.jpg | After Lysippos | https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg | Public domain |
+| people/confucius | Confucius, fresco from a Western Han tomb of Dongping County, Shandong province, China (cropped).jpg | Anonymous Chinese painter of the Western Han period | https://commons.wikimedia.org/wiki/File:Confucius,_fresco_from_a_Western_Han_tomb_of_Dongping_County,_Shandong_province,_China_(cropped).jpg | Public domain |
+| people/laozi | Laozi (Chinese characters).svg | White whirlwind | https://commons.wikimedia.org/wiki/File:Laozi_(Chinese_characters).svg | Public domain |
+| people/gautama-buddha | Buddha in Sarnath Museum (Dhammajak Mutra).jpg | พระมหาเทวประภาส วชิรญาณเมธี (ผู้ถ่าย-ปล่อยสัญญาอนุญาตภาพให้นำไปใช้ได้เพื่อการศึกษาโดยอยู่ภา่ยใต้ cc-by-sa-3.0)  ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย | https://commons.wikimedia.org/wiki/File:Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg | CC BY-SA 3.0 |
+| people/adam-smith | Adam Smith The Muir portrait.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Adam_Smith_The_Muir_portrait.jpg | Public domain |
+| people/karl-marx | Karl Marx by John Jabez Edwin Mayall 1875 - Restored.png | John Jabez Edwin Mayall | https://commons.wikimedia.org/wiki/File:Karl_Marx_by_John_Jabez_Edwin_Mayall_1875_-_Restored.png | Public domain |
+| people/john-maynard-keynes | John Maynard Keynes (1929).jpg | Unknown, dedicated to Bettmann Archive | https://commons.wikimedia.org/wiki/File:John_Maynard_Keynes_(1929).jpg | Public domain |
+| people/friedrich-nietzsche | Nietzsche187a.jpg | Friedrich Hermann Hartmann | https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg | Public domain |
+| people/simone-de-beauvoir | Simone De Beauvoir (cropped).jpg | Moshe Milner | https://commons.wikimedia.org/wiki/File:Simone_De_Beauvoir_(cropped).jpg | CC BY-SA 3.0 |
+| people/immanuel-kant | Immanuel Kant - Gemaelde 1.jpg | Johann Gottlieb Becker (1720-1782) | https://commons.wikimedia.org/wiki/File:Immanuel_Kant_-_Gemaelde_1.jpg | Public domain |
+| people/john-locke | Godfrey Kneller - Portrait of John Locke (Hermitage).jpg | Godfrey Kneller | https://commons.wikimedia.org/wiki/File:Godfrey_Kneller_-_Portrait_of_John_Locke_(Hermitage).jpg | Public domain |
+| people/jean-jacques-rousseau | Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - adjusted.jpg | Maurice Quentin de La Tour
+
+(Life time: 1788) | https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg | Public domain |
+| people/voltaire | Nicolas de Largillière - Portrait de Voltaire (1694-1778) en 1718 - P208 - musée Carnavalet - 5 (cropped).jpg | Nicolas de Largillière | https://commons.wikimedia.org/wiki/File:Nicolas_de_Largilli%C3%A8re_-_Portrait_de_Voltaire_(1694-1778)_en_1718_-_P208_-_mus%C3%A9e_Carnavalet_-_5_(cropped).jpg | CC0 |
+| people/david-hume | David Hume Ramsay.jpg | Allan Ramsay | https://commons.wikimedia.org/wiki/File:David_Hume_Ramsay.jpg | Public domain |
+| people/thomas-hobbes | Thomas Hobbes by John Michael Wright (colour) (3x4 cropped).jpg | John Michael Wright | https://commons.wikimedia.org/wiki/File:Thomas_Hobbes_by_John_Michael_Wright_(colour)_(3x4_cropped).jpg | Public domain |
+| people/baruch-spinoza | Spinoza.jpg | anonymous | https://commons.wikimedia.org/wiki/File:Spinoza.jpg | Public domain |
+| people/georg-wilhelm-friedrich-hegel | Jakob Schlesinger - Hegel 1831.jpg | Jakob Schlesinger | https://commons.wikimedia.org/wiki/File:Jakob_Schlesinger_-_Hegel_1831.jpg | Public domain |
+| people/arthur-schopenhauer | Arthur Schopenhauer by J Schäfer, 1859b.jpg | Johann Schäfer | https://commons.wikimedia.org/wiki/File:Arthur_Schopenhauer_by_J_Sch%C3%A4fer,_1859b.jpg | Public domain |
+| people/soren-kierkegaard | Søren Kierkegaard (1813-1855) - (cropped).jpg | La Biblioteca Real de Dinamarca | https://commons.wikimedia.org/wiki/File:S%C3%B8ren_Kierkegaard_(1813-1855)_-_(cropped).jpg | Public domain |
+| people/john-stuart-mill | John Stuart Mill by London Stereoscopic Company, c1870.jpg | London Stereoscopic Company | https://commons.wikimedia.org/wiki/File:John_Stuart_Mill_by_London_Stereoscopic_Company,_c1870.jpg | Public domain |
+| people/jean-paul-sartre | Jean Paul Sartre 1965.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Jean_Paul_Sartre_1965.jpg | CC BY-SA 3.0 nl |
+| people/ludwig-wittgenstein | Ludwig Wittgenstein 1929.jpg | Moritz Nähr | https://commons.wikimedia.org/wiki/File:Ludwig_Wittgenstein_1929.jpg | Public domain |
+| people/bertrand-russell | Bertrand Russell in 1936.jpg | Bassano Ltd | https://commons.wikimedia.org/wiki/File:Bertrand_Russell_in_1936.jpg | Public domain |
+| people/hannah-arendt | Hannah Arendt auf dem 1. Kulturkritikerkongress, Barbara Niggl Radloff, FM-2019-1-5-9-16 (cropped).jpg | Barbara Niggl Radloff | https://commons.wikimedia.org/wiki/File:Hannah_Arendt_auf_dem_1._Kulturkritikerkongress,_Barbara_Niggl_Radloff,_FM-2019-1-5-9-16_(cropped).jpg | CC BY-SA 4.0 |
+| people/friedrich-hayek | Friedrich Hayek portrait.jpg | The original uploader was DickClarkMises at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Friedrich_Hayek_portrait.jpg | CC BY-SA 3.0 |
+| people/milton-friedman | Portrait of Milton Friedman (4x5 cropped).jpg | Bachrach Studios | https://commons.wikimedia.org/wiki/File:Portrait_of_Milton_Friedman_(4x5_cropped).jpg | Public domain |
+| people/david-ricardo | Portrait of David Ricardo by Thomas Phillips.jpg | Thomas Phillips | https://commons.wikimedia.org/wiki/File:Portrait_of_David_Ricardo_by_Thomas_Phillips.jpg | Public domain |
+| people/max-weber | Max Weber, 1918.jpg | Ernst Gottmann | https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg | Public domain |
+| people/emile-durkheim | Émile Durkheim.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:%C3%89mile_Durkheim.jpg | Public domain |
+| people/michel-foucault | Photo of Michel Foucault on 1970 dustjacket of The Order of Things.jpg | Jerry Bauer | https://commons.wikimedia.org/wiki/File:Photo_of_Michel_Foucault_on_1970_dustjacket_of_The_Order_of_Things.jpg | Public domain |
+| people/thomas-aquinas | St-thomas-aquinasFXD.jpg | Carlo Crivelli | https://commons.wikimedia.org/wiki/File:St-thomas-aquinasFXD.jpg | Public domain |
+| people/augustine-of-hippo | Saint Augustine by Philippe de Champaigne.jpg | Philippe de Champaigne | https://commons.wikimedia.org/wiki/File:Saint_Augustine_by_Philippe_de_Champaigne.jpg | Public domain |
+| people/john-calvin | John Calvin Museum Catharijneconvent RMCC s84 cropped.png | Anonymous (France)Unknown author | https://commons.wikimedia.org/wiki/File:John_Calvin_Museum_Catharijneconvent_RMCC_s84_cropped.png | Public domain |
+| people/niccolo-machiavelli | Portrait of Niccolò Machiavelli by Santi di Tito.jpg | Santi di Tito | https://commons.wikimedia.org/wiki/File:Portrait_of_Niccol%C3%B2_Machiavelli_by_Santi_di_Tito.jpg | Public domain |
+| people/alexis-de-tocqueville | Portrait of Alexis de Tocqueville.jpg | Théodore Chassériau | https://commons.wikimedia.org/wiki/File:Portrait_of_Alexis_de_Tocqueville.jpg | Public domain |
+| people/ayn-rand | Ayn Rand (1943 Talbot portrait).jpg | Photo portrait credited to "Talbot" (though not on original dust jacket). Published by the Bobbs-Merrill Company. | https://commons.wikimedia.org/wiki/File:Ayn_Rand_(1943_Talbot_portrait).jpg | Public domain |
+| people/joseph-schumpeter | Joseph Schumpeter 1945 Bachrach portrait.png | Louis Fabian Bachrach | https://commons.wikimedia.org/wiki/File:Joseph_Schumpeter_1945_Bachrach_portrait.png | Public domain |
+| people/amartya-sen | Amartya Sen 20071128 cologne cropped.jpg | Amartya_Sen_20071128_cologne.jpg: Elke Wetzig (Elya)
+derivative work: ChaudhryAzan (talk) | https://commons.wikimedia.org/wiki/File:Amartya_Sen_20071128_cologne_cropped.jpg | CC BY-SA 3.0 |
+| people/guru-nanak | Mural painting of Guru Nanak from Gurdwara Baba Atal Rai.jpg | Amritpal Singh Mann. Painted by Jaimal Singh Naqqash (1860–1916), Mehtab Singh Naqqash (1871–1940), and Hukum Singh. | https://commons.wikimedia.org/wiki/File:Mural_painting_of_Guru_Nanak_from_Gurdwara_Baba_Atal_Rai.jpg | CC BY-SA 4.0 |
+| people/avicenna | Avicenna Bust, left profile (cropped).jpg | National Library of Medicine | https://commons.wikimedia.org/wiki/File:Avicenna_Bust,_left_profile_(cropped).jpg | No restrictions |
+| people/ibn-khaldun | Bust of Ibn Khaldun (Casbah of Bejaia, Algeria).jpg | Reda Kerbush | https://commons.wikimedia.org/wiki/File:Bust_of_Ibn_Khaldun_(Casbah_of_Bejaia,_Algeria).jpg | CC BY-SA 4.0 |
+| people/albert-camus | Albert Camus, gagnant de prix Nobel, portrait en buste, posé au bureau, faisant face à gauche, cigarette de tabagisme.jpg | Photograph by United Press International | https://commons.wikimedia.org/wiki/File:Albert_Camus,_gagnant_de_prix_Nobel,_portrait_en_buste,_pos%C3%A9_au_bureau,_faisant_face_%C3%A0_gauche,_cigarette_de_tabagisme.jpg | Public domain |
+| people/john-rawls | John Rawls (1971 photo portrait).jpg | Published by the Belknap Press of Harvard University Press. Photograph taken by Alec Rawls, John's son. The portrait was uncredited on the original dust jacket, but Alec is identified as its photographer on the copyright page of the 1994 German-language first edition of the book John Rawls by Thomas Pogge. | https://commons.wikimedia.org/wiki/File:John_Rawls_(1971_photo_portrait).jpg | Public domain |
+| people/karl-popper | Karl Popper.jpg | Franz Barta | https://commons.wikimedia.org/wiki/File:Karl_Popper.jpg | No restrictions |
+| people/seneca-the-younger | Duble herma of Socrates and Seneca Antikensammlung Berlin 07.jpg | Calidius | https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg | CC BY-SA 3.0 |
+| people/francis-bacon | Somer Francis Bacon.jpg | Paul van Somer I / Formerly attributed to Frans Pourbus the Younger | https://commons.wikimedia.org/wiki/File:Somer_Francis_Bacon.jpg | Public domain |
+| people/thomas-malthus | Thomas Robert Malthus Wellcome L0069037 -crop.jpg | John Linnell | https://commons.wikimedia.org/wiki/File:Thomas_Robert_Malthus_Wellcome_L0069037_-crop.jpg | CC BY 4.0 |
+| people/desiderius-erasmus | Holbein-erasmus.jpg | Hans Holbein the Younger | https://commons.wikimedia.org/wiki/File:Holbein-erasmus.jpg | Public domain |
+| people/william-shakespeare | William Shakespeare by John Taylor, edited.jpg | Attributed to John Taylor | https://commons.wikimedia.org/wiki/File:William_Shakespeare_by_John_Taylor,_edited.jpg | Public domain |
+| people/charles-dickens | Dickens Gurney head.jpg | Jeremiah Gurney | https://commons.wikimedia.org/wiki/File:Dickens_Gurney_head.jpg | Public domain |
+| people/leo-tolstoy | Leo Tolstoy 1908 Portrait (3x4 cropped).jpg | Sergei Prokudin-Gorskii | https://commons.wikimedia.org/wiki/File:Leo_Tolstoy_1908_Portrait_(3x4_cropped).jpg | Public domain |
+| people/jk-rowling | J. K. Rowling 2010.jpg | Daniel Ogren | https://commons.wikimedia.org/wiki/File:J._K._Rowling_2010.jpg | CC BY 2.0 |
+| people/maya-angelou | Angelou at Clinton inauguration (cropped 2).jpg | Clinton Library | https://commons.wikimedia.org/wiki/File:Angelou_at_Clinton_inauguration_(cropped_2).jpg | Public domain |
+| people/ernest-hemingway | ErnestHemingway.jpg | Lloyd Arnold | https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg | Public domain |
+| people/george-orwell | George Orwell press photo.jpg | Branch of the National Union of Journalists (BNUJ). | https://commons.wikimedia.org/wiki/File:George_Orwell_press_photo.jpg | Public domain |
+| people/jane-austen | CassandraAusten-JaneAusten(c.1810) hires.jpg | Cassandra Austen | https://commons.wikimedia.org/wiki/File:CassandraAusten-JaneAusten(c.1810)_hires.jpg | Public domain |
+| people/jrr-tolkien | J. R. R. Tolkien, ca. 1925.jpg | Unknown photo studio commissioned by Tolkien's students 1925/6 (private communication from Catherine McIlwaine, Tolkien Archivist, Bodleian Library) | https://commons.wikimedia.org/wiki/File:J._R._R._Tolkien,_ca._1925.jpg | Public domain |
+| people/dr-seuss | Theodor Seuss Geisel (01037v).jpg | Al Ravenna | https://commons.wikimedia.org/wiki/File:Theodor_Seuss_Geisel_(01037v).jpg | Public domain |
+| people/mark-twain | Mark Twain by AF Bradley (cropped 2).jpg | A.F. Bradley, New York | https://commons.wikimedia.org/wiki/File:Mark_Twain_by_AF_Bradley_(cropped_2).jpg | Public domain |
+| people/agatha-christie | Agatha Christie in Nederland (detectiveschrijfster), bij aankomst op Schiphol me, Bestanddeelnr 916-8898 (cropped).jpg | Joop van Bilsen for Anefo | https://commons.wikimedia.org/wiki/File:Agatha_Christie_in_Nederland_(detectiveschrijfster),_bij_aankomst_op_Schiphol_me,_Bestanddeelnr_916-8898_(cropped).jpg | CC0 |
+| people/stephen-king | Stephen King at the 2024 Toronto International Film Festival 2 (cropped).jpg | Kevin Payravi | https://commons.wikimedia.org/wiki/File:Stephen_King_at_the_2024_Toronto_International_Film_Festival_2_(cropped).jpg | CC BY-SA 4.0 |
+| people/fyodor-dostoevsky | Vasily Perov - Портрет Ф.М.Достоевского - Google Art Project.jpg | Vasily Perov | https://commons.wikimedia.org/wiki/File:Vasily_Perov_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%A4.%D0%9C.%D0%94%D0%BE%D1%81%D1%82%D0%BE%D0%B5%D0%B2%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg | Public domain |
+| people/victor-hugo | Victor Hugo by Étienne Carjat 1876 - full.jpg | Étienne Carjat | https://commons.wikimedia.org/wiki/File:Victor_Hugo_by_%C3%89tienne_Carjat_1876_-_full.jpg | Public domain |
+| people/gabriel-garcia-marquez | Gabriel Garcia Marquez.jpg | Jose Lara | https://commons.wikimedia.org/wiki/File:Gabriel_Garcia_Marquez.jpg | CC BY-SA 2.0 |
+| people/toni-morrison | Toni Morrison.jpg | John Mathew Smith (celebrity-photos.com) | https://commons.wikimedia.org/wiki/File:Toni_Morrison.jpg | CC BY-SA 2.0 |
+| people/roald-dahl | Roald Dahl (1982).jpg | Hans van Dijk for Anefo | https://commons.wikimedia.org/wiki/File:Roald_Dahl_(1982).jpg | CC BY-SA 3.0 |
+| people/cs-lewis | CS Lewis photo on dust jacket.jpg | John S. Murray | https://commons.wikimedia.org/wiki/File:CS_Lewis_photo_on_dust_jacket.jpg | Public domain |
+| people/virginia-woolf | George Charles Beresford - Virginia Woolf in 1902 - Restoration.jpg | George Charles Beresford / Adam Cuerden | https://commons.wikimedia.org/wiki/File:George_Charles_Beresford_-_Virginia_Woolf_in_1902_-_Restoration.jpg | Public domain |
+| people/f-scott-fitzgerald | F. Scott Fitzgerald (1921 portrait - crop) Retouched.jpg | Photographer unknown. The publicity photo was distributed by Fitzgerald's publisher, Scribner's (source: Curtis, William (April 15, 1922). "Some Recent Books". Town &amp; Country, Vol. LXXIX, pp. 62, 76; see photo caption). First known publication in The World's Work monthly magazine. | https://commons.wikimedia.org/wiki/File:F._Scott_Fitzgerald_(1921_portrait_-_crop)_Retouched.jpg | Public domain |
+| people/franz-kafka | Franz Kafka, 1923.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:Franz_Kafka,_1923.jpg | Public domain |
+| people/james-joyce | Revolutionary Joyce Better Contrast.jpg | Camille Ruf | https://commons.wikimedia.org/wiki/File:Revolutionary_Joyce_Better_Contrast.jpg | Public domain |
+| people/jorge-luis-borges | Jorge Luis Borges 1951, by Grete Stern (full).jpg | Grete Stern | https://commons.wikimedia.org/wiki/File:Jorge_Luis_Borges_1951,_by_Grete_Stern_(full).jpg | Public domain |
+| people/pablo-neruda | Pablo Neruda 1963.jpg | Unknown (Mondadori Publishers) | https://commons.wikimedia.org/wiki/File:Pablo_Neruda_1963.jpg | Public domain |
+| people/emily-dickinson | Black-white photograph of Emily Dickinson2.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Black-white_photograph_of_Emily_Dickinson2.png | Public domain |
+| people/walt-whitman | Walt Whitman - George Collins Cox.jpg | George Collins Cox / Adam Cuerden | https://commons.wikimedia.org/wiki/File:Walt_Whitman_-_George_Collins_Cox.jpg | Public domain |
+| people/robert-frost | Robert Frost NYWTS 4.jpg | Walter Albertin, World Telegram staff photographer | https://commons.wikimedia.org/wiki/File:Robert_Frost_NYWTS_4.jpg | Public domain |
+| people/langston-hughes | Langston Hughes by Carl Van Vechten Trim.jpg | Carl Van Vechten | https://commons.wikimedia.org/wiki/File:Langston_Hughes_by_Carl_Van_Vechten_Trim.jpg | Public domain |
+| people/sylvia-plath | Sylvia Plath.jpg | Giovanni Giovannetti/Grazia Neri | https://commons.wikimedia.org/wiki/File:Sylvia_Plath.jpg | Public domain |
+| people/edgar-allan-poe | Edgar Allan Poe, circa 1849, restored, squared off.jpg | Unknown authorUnknown author; Restored by Yann Forget and Adam Cuerden | https://commons.wikimedia.org/wiki/File:Edgar_Allan_Poe,_circa_1849,_restored,_squared_off.jpg | Public domain |
+| people/charlotte-bronte | Charlotte Brontë by Patrick Branwell Brontë restored.jpg | Branwell Brontë | https://commons.wikimedia.org/wiki/File:Charlotte_Bront%C3%AB_by_Patrick_Branwell_Bront%C3%AB_restored.jpg | Public domain |
+| people/jules-verne | Jules Verne by Étienne Carjat.jpg | Étienne Carjat / Adam Cuerden | https://commons.wikimedia.org/wiki/File:Jules_Verne_by_%C3%89tienne_Carjat.jpg | Public domain |
+| people/arthur-conan-doyle | Arthur Conan Doyle by Walter Benington, 1914.png | Walter Benington | https://commons.wikimedia.org/wiki/File:Arthur_Conan_Doyle_by_Walter_Benington,_1914.png | Public domain |
+| people/oscar-wilde | Oscar Wilde by Napoleon Sarony. Three-quarter-length photograph, seated (cropped).jpg | Napoleon Sarony / Adam Cuerden | https://commons.wikimedia.org/wiki/File:Oscar_Wilde_by_Napoleon_Sarony._Three-quarter-length_photograph,_seated_(cropped).jpg | Public domain |
+| people/chinua-achebe | Chinua Achebe, 1966.jpg | Carlo Bavagnoli | https://commons.wikimedia.org/wiki/File:Chinua_Achebe,_1966.jpg | Public domain |
+| people/haruki-murakami | Conversatorio Haruki Murakami (12 de 12) (45747009452) (cropped).jpg | Ministerio Cultura y Patrimonio from Quito, Ecuador | https://commons.wikimedia.org/wiki/File:Conversatorio_Haruki_Murakami_(12_de_12)_(45747009452)_(cropped).jpg | Public domain |
+| people/paulo-coelho | Paulo Coelho, June 2024.jpg | Lula Oficial | https://commons.wikimedia.org/wiki/File:Paulo_Coelho,_June_2024.jpg | CC BY-SA 2.0 |
+| people/margaret-atwood | Margaret Atwood (3x4 cropped).jpg | Collision Conf | https://commons.wikimedia.org/wiki/File:Margaret_Atwood_(3x4_cropped).jpg | CC BY 2.0 |
+| people/george-rr-martin | George R. R. Martin (54743316729) (cropped).jpg | Gage Skidmore from Surprise, AZ, United States of America | https://commons.wikimedia.org/wiki/File:George_R._R._Martin_(54743316729)_(cropped).jpg | CC BY-SA 4.0 |
+| people/beatrix-potter | Beatrix Potter by King cropped.jpg | Charles G.Y. King (1854-1937) | https://commons.wikimedia.org/wiki/File:Beatrix_Potter_by_King_cropped.jpg | Public domain |
+| people/hans-christian-andersen | HCA by Thora Hallager 1869 crop.jpg | Thora Hallager | https://commons.wikimedia.org/wiki/File:HCA_by_Thora_Hallager_1869_crop.jpg | Public domain |
+| people/lewis-carroll | LewisCarrollSelfPhoto.jpg | Lewis Carroll | https://commons.wikimedia.org/wiki/File:LewisCarrollSelfPhoto.jpg | Public domain |
+| people/anton-chekhov | Anton Chekhov 1889.jpg | V. Chekhovskii, Moscow | https://commons.wikimedia.org/wiki/File:Anton_Chekhov_1889.jpg | Public domain |
+| people/samuel-beckett | Samuel Beckett, Pic, 1 (cropped).jpg | Roger Pic | https://commons.wikimedia.org/wiki/File:Samuel_Beckett,_Pic,_1_(cropped).jpg | Public domain |
+| people/harper-lee | Photo portrait of Harper Lee (To Kill a Mockingbird dust jacket, 1960).jpg | Photo credited to Truman Capote. | https://commons.wikimedia.org/wiki/File:Photo_portrait_of_Harper_Lee_(To_Kill_a_Mockingbird_dust_jacket,_1960).jpg | Public domain |
+| people/john-steinbeck | John Steinbeck 1939 (cropped).jpg | McFadden Publications, Inc.; no photographer credited; photo likely the work of Sonya Noskowiak, as Steinbeck is wearing the same clothes from her 1935 studio session that produced the work shown here: https://www.si.edu/object/npg_NPG.2006.74 | https://commons.wikimedia.org/wiki/File:John_Steinbeck_1939_(cropped).jpg | Public domain |
+| people/ray-bradbury | Ray Bradbury (1975) -cropped-.jpg | Alan Light | https://commons.wikimedia.org/wiki/File:Ray_Bradbury_(1975)_-cropped-.jpg | CC BY 2.0 |
+| people/rumi | مولانا اثر حسین بهزاد (cropped).jpg | Hossein Behzad | https://commons.wikimedia.org/wiki/File:%D9%85%D9%88%D9%84%D8%A7%D9%86%D8%A7_%D8%A7%D8%AB%D8%B1_%D8%AD%D8%B3%DB%8C%D9%86_%D8%A8%D9%87%D8%B2%D8%A7%D8%AF_(cropped).jpg | Public domain |
+| people/dan-brown | Návštěva Dana Browna v NK ČR 17. - 18. 2025 03 (cropped).jpg | Zuzana Homolka Fedorová | https://commons.wikimedia.org/wiki/File:N%C3%A1v%C5%A1t%C4%9Bva_Dana_Browna_v_NK_%C4%8CR_17._-_18._2025_03_(cropped).jpg | CC BY-SA 4.0 |
+| people/leonardo-da-vinci | Francesco Melzi - Portrait of Leonardo (colour correction).png | Attributed to Francesco Melzi | https://commons.wikimedia.org/wiki/File:Francesco_Melzi_-_Portrait_of_Leonardo_(colour_correction).png | Public domain |
+| people/michelangelo | Michelangelo Daniele da Volterra (dettaglio).jpg | Attributed to Daniele da Volterra | https://commons.wikimedia.org/wiki/File:Michelangelo_Daniele_da_Volterra_(dettaglio).jpg | Public domain |
+| people/pablo-picasso | Pablo picasso 1.jpg | Argentina. Revista Vea y Lea | https://commons.wikimedia.org/wiki/File:Pablo_picasso_1.jpg | Public domain |
+| people/vincent-van-gogh | Vincent van Gogh - Self-Portrait - Google Art Project (454045).jpg | Vincent van Gogh | https://commons.wikimedia.org/wiki/File:Vincent_van_Gogh_-_Self-Portrait_-_Google_Art_Project_(454045).jpg | Public domain |
+| people/frida-kahlo | Frida Kahlo, by Guillermo Kahlo.jpg | Guillermo Kahlo | https://commons.wikimedia.org/wiki/File:Frida_Kahlo,_by_Guillermo_Kahlo.jpg | Public domain |
+| people/zaha-hadid | Zaha Hadid - Presentation 'What is new?' (cropped) (cropped).jpg | Columbia GSAPP | https://commons.wikimedia.org/wiki/File:Zaha_Hadid_-_Presentation_%27What_is_new%3F%27_(cropped)_(cropped).jpg | CC BY 2.0 |
+| people/frank-lloyd-wright | Frank Lloyd Wright portrait.jpg | New York World-Telegram and the Sun staff photographer: Al Ravenna | https://commons.wikimedia.org/wiki/File:Frank_Lloyd_Wright_portrait.jpg | Public domain |
+| people/andy-warhol | Andy Warhol by Bernard Gotfryd 1980.png | Bernard Gotfryd | https://commons.wikimedia.org/wiki/File:Andy_Warhol_by_Bernard_Gotfryd_1980.png | Public domain |
+| people/jony-ive | Jonathan Ive (OTRS).jpg | Marcus Dawes
+https://www.marcusdawes.com
+
+marcus@marcusdawes.com | https://commons.wikimedia.org/wiki/File:Jonathan_Ive_(OTRS).jpg | CC BY-SA 3.0 |
+| people/claude-monet | Claude Monet 1899 Nadar crop.jpg | Nadar | https://commons.wikimedia.org/wiki/File:Claude_Monet_1899_Nadar_crop.jpg | Public domain |
+| people/salvador-dali | Salvador Dalí 1939.jpg | Van Vechten, Carl, 1880-1964. | https://commons.wikimedia.org/wiki/File:Salvador_Dal%C3%AD_1939.jpg | Public domain |
+| people/rembrandt | Rembrandt van Rijn - Self-Portrait - Google Art Project.jpg | Rembrandt | https://commons.wikimedia.org/wiki/File:Rembrandt_van_Rijn_-_Self-Portrait_-_Google_Art_Project.jpg | Public domain |
+| people/auguste-rodin | Auguste Rodin by George Charles Beresford (NPG x6573).jpg | George Charles Beresford | https://commons.wikimedia.org/wiki/File:Auguste_Rodin_by_George_Charles_Beresford_(NPG_x6573).jpg | Public domain |
+| people/georgia-okeeffe | Georgia O'Keeffe MET DP230868.jpg | Alfred Stieglitz | https://commons.wikimedia.org/wiki/File:Georgia_O%27Keeffe_MET_DP230868.jpg | CC0 |
+| people/jackson-pollock | Jackson Pollock by Hans Namuth (cropped).jpg | Hans Namuth | https://commons.wikimedia.org/wiki/File:Jackson_Pollock_by_Hans_Namuth_(cropped).jpg | Public domain |
+| people/henri-matisse | Henri Matisse, 1913, photograph by Alvin Langdon Coburn.jpg | Alvin Langdon Coburn | https://commons.wikimedia.org/wiki/File:Henri_Matisse,_1913,_photograph_by_Alvin_Langdon_Coburn.jpg | Public domain |
+| people/ansel-adams | Ansel Adams and camera.jpg | J. Malcolm Greany | https://commons.wikimedia.org/wiki/File:Ansel_Adams_and_camera.jpg | Public domain |
+| people/annie-leibovitz | Annie Leibovitz-SF-1-Crop.jpg | Robert Scoble from Half Moon Bay, USA | https://commons.wikimedia.org/wiki/File:Annie_Leibovitz-SF-1-Crop.jpg | CC BY 2.0 |
+| people/le-corbusier | Le Corbusier (1964).jpg | Joop van Bilsen for Anefo | https://commons.wikimedia.org/wiki/File:Le_Corbusier_(1964).jpg | CC0 |
+| people/mies-van-der-rohe | Ludwig Mies van der Rohe in Arts & Architecture, June 1960 issue.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Ludwig_Mies_van_der_Rohe_in_Arts_%26_Architecture,_June_1960_issue.jpg | Public domain |
+| people/antoni-gaudi | Antoni Gaudi 1878.jpg | Pau Audouard Deglaire | https://commons.wikimedia.org/wiki/File:Antoni_Gaudi_1878.jpg | Public domain |
+| people/i-m-pei | Itzhak Perlman with I.M. Pei, architect, looking at model of NYC Convention Center (03124v) (cropped).jpg | Bernard Gotfryd | https://commons.wikimedia.org/wiki/File:Itzhak_Perlman_with_I.M._Pei,_architect,_looking_at_model_of_NYC_Convention_Center_(03124v)_(cropped).jpg | Public domain |
+| people/frank-gehry | Frank Gehry, Viljo Revell Centenary reception, 2010 (S2311 fl2969 it0089) (cropped).jpg | City of Toronto / Jose San Juan | https://commons.wikimedia.org/wiki/File:Frank_Gehry,_Viljo_Revell_Centenary_reception,_2010_(S2311_fl2969_it0089)_(cropped).jpg | Attribution |
+| people/norman-foster | Norman Foster dresden 061110.jpg | bigbug21 | https://commons.wikimedia.org/wiki/File:Norman_Foster_dresden_061110.jpg | CC BY-SA 2.5 |
+| people/renzo-piano | Renzo Piano, portrait.jpg | Cirone-Musi (Festival della Scienza, Genova)Color and edits by the uploader. | https://commons.wikimedia.org/wiki/File:Renzo_Piano,_portrait.jpg | CC BY-SA 2.0 |
+| people/tadao-ando | Tadao Ando 2004 (4x5 cropped).jpg | Christopher Schriner from Köln, Deutschland | https://commons.wikimedia.org/wiki/File:Tadao_Ando_2004_(4x5_cropped).jpg | CC BY-SA 2.0 |
+| people/jean-michel-basquiat | Jean-Michel Basquiat passport (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Jean-Michel_Basquiat_passport_(cropped).jpg | Public domain |
+| people/banksy | Image of Banksy street art in Walthamstow, London.jpg | Panicshouter | https://commons.wikimedia.org/wiki/File:Image_of_Banksy_street_art_in_Walthamstow,_London.jpg | CC0 |
+| people/yayoi-kusama | Yayoi Kusama in 2005.jpg | Muriel Guingand | https://commons.wikimedia.org/wiki/File:Yayoi_Kusama_in_2005.jpg | CC BY 3.0 |
+| people/keith-haring | Haringpalladium (cropped).jpg | Bernard Gotfryd | https://commons.wikimedia.org/wiki/File:Haringpalladium_(cropped).jpg | Public domain |
+| people/dieter-rams | Designer-Dieter Rams.jpg | Vitsœ at English Wikipedia | https://commons.wikimedia.org/wiki/File:Designer-Dieter_Rams.jpg | CC BY-SA 3.0 |
+| people/charles-eames | Charles Eames in Arts & Architecture, January 1945 (page 41 crop).jpg | Herbert Matter [1] | https://commons.wikimedia.org/wiki/File:Charles_Eames_in_Arts_%26_Architecture,_January_1945_(page_41_crop).jpg | Public domain |
+| people/alexander-mcqueen | Alexander McQueen by FashionWirePress (cropped 2).jpg | Ed Kavishe / fashionwirepress.com | https://commons.wikimedia.org/wiki/File:Alexander_McQueen_by_FashionWirePress_(cropped_2).jpg | CC BY 3.0 |
+| people/henri-cartier-bresson | Portrait of Henri Cartier-Bresson - Paris - 1954 - Kimura Ihei (cropped).png | Ihei Kimura | https://commons.wikimedia.org/wiki/File:Portrait_of_Henri_Cartier-Bresson_-_Paris_-_1954_-_Kimura_Ihei_(cropped).png | Public domain |
+| people/dorothea-lange | Dorothea Lange atop automobile in California (restored) (cropped).jpg | Rondal Partridge | https://commons.wikimedia.org/wiki/File:Dorothea_Lange_atop_automobile_in_California_(restored)_(cropped).jpg | Public domain |
+| people/edward-hopper | Edward Hopper, New York artist LCCN2016871478 (cropped).jpg | Harris &amp; Ewing, photographer | https://commons.wikimedia.org/wiki/File:Edward_Hopper,_New_York_artist_LCCN2016871478_(cropped).jpg | Public domain |
+| people/edvard-munch | Portrait of Edvard Munch (cropped).png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Portrait_of_Edvard_Munch_(cropped).png | CC BY 2.0 |
+| people/gustav-klimt | Klimt.jpg | Josef Anton Trčka | https://commons.wikimedia.org/wiki/File:Klimt.jpg | Public domain |
+| people/paul-cezanne | Paul-Cezanne.jpg | Unknown; Cézanne was born in 1839 and died in 1906 | https://commons.wikimedia.org/wiki/File:Paul-Cezanne.jpg | Public domain |
+| people/jeff-koons | Jeff Koons 01 (3x4 cropped).JPG | Bengt Oberger | https://commons.wikimedia.org/wiki/File:Jeff_Koons_01_(3x4_cropped).JPG | CC BY-SA 4.0 |
+| people/damien-hirst | Damien Hirst 2 - West London studio, Jul 16, 2021.jpg | Cointelegraph | https://commons.wikimedia.org/wiki/File:Damien_Hirst_2_-_West_London_studio,_Jul_16,_2021.jpg | CC BY 3.0 |
+| people/ai-weiwei | Aj Wej-wej I (2017).jpg | Jindřich Nosek (NoJin) | https://commons.wikimedia.org/wiki/File:Aj_Wej-wej_I_(2017).jpg | CC BY-SA 4.0 |
+| people/caravaggio | Bild-Ottavio Leoni, Caravaggio.jpg | Ottavio Leoni | https://commons.wikimedia.org/wiki/File:Bild-Ottavio_Leoni,_Caravaggio.jpg | Public domain |
+| people/raphael | Raffaello Sanzio.jpg | Raphael | https://commons.wikimedia.org/wiki/File:Raffaello_Sanzio.jpg | Public domain |
+| people/norman-rockwell | Rockwell-Norman-LOC.jpg | en:Underwood &amp; Underwood | https://commons.wikimedia.org/wiki/File:Rockwell-Norman-LOC.jpg | Public domain |
+| people/johannes-vermeer | Cropped version of Jan Vermeer van Delft 002.jpg | Johannes Vermeer | https://commons.wikimedia.org/wiki/File:Cropped_version_of_Jan_Vermeer_van_Delft_002.jpg | Public domain |
+| people/alexander-calder | Alexander Calder 1947 - Photo by Carl Van Vechten.jpg | Carl Van Vechten | https://commons.wikimedia.org/wiki/File:Alexander_Calder_1947_-_Photo_by_Carl_Van_Vechten.jpg | Public domain |
+| people/marc-chagall | Shagal Choumoff.jpg | Pierre Choumoff | https://commons.wikimedia.org/wiki/File:Shagal_Choumoff.jpg | Public domain |
+| people/louise-bourgeois | Oliver Mark - Louise Bourgeois, New York 1996.jpg | ? | https://commons.wikimedia.org/wiki/File:Oliver_Mark_-_Louise_Bourgeois,_New_York_1996.jpg | CC BY-SA 4.0 |
+| people/wassily-kandinsky | Kandinsky - Vassily Kandinsky by Adolf Elnain Photo credits - Georges Meguerditchian.jpg | Vassily Kandinsky by Adolf Elnain
+
+Photo credits : Georges Meguerditchian - Centre Pompidou, MNAM-CCI /Dist. RMN-GP Image reference : 4N55985 | https://commons.wikimedia.org/wiki/File:Kandinsky_-_Vassily_Kandinsky_by_Adolf_Elnain_Photo_credits_-_Georges_Meguerditchian.jpg | Public domain |
+| people/wolfgang-amadeus-mozart | The Mozart Family - Wolfgang Amadeus Mozart headshot.jpg | Johann Nepomuk della Croce | https://commons.wikimedia.org/wiki/File:The_Mozart_Family_-_Wolfgang_Amadeus_Mozart_headshot.jpg | Public domain |
+| people/ludwig-van-beethoven | Joseph Karl Stieler's Beethoven mit dem Manuskript der Missa solemnis.jpg | Joseph Karl Stieler | https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg | Public domain |
+| people/johann-sebastian-bach | Johann Sebastian Bach.jpg | Elias Gottlob Haussmann | https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach.jpg | Public domain |
+| people/elvis-presley | Elvis Presley promoting Jailhouse Rock.jpg | Metro-Goldwyn-Mayer, Inc. Reproduction Number: LC-USZ6-2067 Location: NYWTS -- BIOG | https://commons.wikimedia.org/wiki/File:Elvis_Presley_promoting_Jailhouse_Rock.jpg | Public domain |
+| people/john-lennon | John Lennon "Walls and Bridges" 1974 press photo 2 (color) (cropped).jpg | Bob Gruen; Distributed by Capitol Records | https://commons.wikimedia.org/wiki/File:John_Lennon_%22Walls_and_Bridges%22_1974_press_photo_2_(color)_(cropped).jpg | Public domain |
+| people/paul-mccartney | MaccaLyricsRFH051121 (15 of 18) (updated) (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:MaccaLyricsRFH051121_(15_of_18)_(updated)_(cropped).jpg | CC BY 2.0 |
+| people/george-harrison | George-wa-portrait.jpg | John Kelly | https://commons.wikimedia.org/wiki/File:George-wa-portrait.jpg | Public domain |
+| people/ringo-starr | ARTIST INTERVIEW - Ringo Starr (Former the Beatles) exclusive interview 0-14 screenshot (portrait crop).jpg | dearMoon | https://commons.wikimedia.org/wiki/File:ARTIST_INTERVIEW_-_Ringo_Starr_(Former_the_Beatles)_exclusive_interview_0-14_screenshot_(portrait_crop).jpg | CC BY 3.0 |
+| people/michael-jackson | Michael Jackson 1983 (3x4 cropped) (contrast).jpg | Matthew Rolston; Distributed by Epic Records | https://commons.wikimedia.org/wiki/File:Michael_Jackson_1983_(3x4_cropped)_(contrast).jpg | Public domain |
+| people/beyonce | Beyoncé - Tottenham Hotspur Stadium - 1st June 2023 (10 of 118) (52946364598) (best crop).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:Beyonc%C3%A9_-_Tottenham_Hotspur_Stadium_-_1st_June_2023_(10_of_118)_(52946364598)_(best_crop).jpg | CC BY 2.0 |
+| people/taylor-swift | Taylor Swift at the 2023 MTV Video Music Awards (3).png | iHeartRadioCA | https://commons.wikimedia.org/wiki/File:Taylor_Swift_at_the_2023_MTV_Video_Music_Awards_(3).png | CC BY 3.0 |
+| people/bob-marley | Bob Marley circa 1976 (cropped).jpg | Not credited | https://commons.wikimedia.org/wiki/File:Bob_Marley_circa_1976_(cropped).jpg | Public domain |
+| people/jay-z | Jay-Z meets with New York Senate Majority Leader in Albany (cropped).webp | Photo Courtesy of NYS Senate Media Services | https://commons.wikimedia.org/wiki/File:Jay-Z_meets_with_New_York_Senate_Majority_Leader_in_Albany_(cropped).webp | CC BY 2.0 |
+| people/dolly-parton | Young-Dolly-Parton (higher quality scan) (cropped).jpg | David Gahr | https://commons.wikimedia.org/wiki/File:Young-Dolly-Parton_(higher_quality_scan)_(cropped).jpg | Public domain |
+| people/madonna | MadonnaO2171023 (97 of 133) (53269593787) (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:MadonnaO2171023_(97_of_133)_(53269593787)_(cropped).jpg | CC BY 2.0 |
+| people/prince | Prince promo picture (1988; cropped and retouched).png | Unknown authorUnknown author, based on File:Prince promo picture (1988; cropped).png | https://commons.wikimedia.org/wiki/File:Prince_promo_picture_(1988;_cropped_and_retouched).png | Public domain |
+| people/david-bowie | David-Bowie Chicago 2002-08-08 photoby Adam-Bielawski-cropped.jpg | Adam Bielawski | https://commons.wikimedia.org/wiki/File:David-Bowie_Chicago_2002-08-08_photoby_Adam-Bielawski-cropped.jpg | CC BY-SA 3.0 |
+| people/bob-dylan | DylanYoungKilkenny140719v2 (50 of 52) (52246124397) (cropped) (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:DylanYoungKilkenny140719v2_(50_of_52)_(52246124397)_(cropped)_(cropped).jpg | CC BY 2.0 |
+| people/freddie-mercury | Freddie Mercury performing in New Haven, CT, November 1977.jpg | Carl Lender | https://commons.wikimedia.org/wiki/File:Freddie_Mercury_performing_in_New_Haven,_CT,_November_1977.jpg | CC BY-SA 3.0 |
+| people/aretha-franklin | Aretha Franklin 1968.jpg | Atlantic Records
+
+(Life time: Published before 1978 without a copyright notice) | https://commons.wikimedia.org/wiki/File:Aretha_Franklin_1968.jpg | Public domain |
+| people/stevie-wonder | SWonderBSTHyde060719-72 (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:SWonderBSTHyde060719-72_(cropped).jpg | CC BY 2.0 |
+| people/whitney-houston | Whitney Houston (cropped3).JPEG | PH2 Mark Kettenhofen | https://commons.wikimedia.org/wiki/File:Whitney_Houston_(cropped3).JPEG | Public domain |
+| people/frank-sinatra | Frank Sinatra (1957 studio portrait close-up).jpg | Photograph by Capitol Records, per a credit found in the 1959 edition of the International Celebrity Register at page 696. No known source credits an individual photographer. | https://commons.wikimedia.org/wiki/File:Frank_Sinatra_(1957_studio_portrait_close-up).jpg | Public domain |
+| people/louis-armstrong | Louis Armstrong in Color (restored).jpg | Harry Warnecke / Gus Schoenbaechler | https://commons.wikimedia.org/wiki/File:Louis_Armstrong_in_Color_(restored).jpg | Public domain |
+| people/johnny-cash | Johnny Cash 1977.jpg | CBS Television | https://commons.wikimedia.org/wiki/File:Johnny_Cash_1977.jpg | Public domain |
+| people/mick-jagger | RStonesHydePark030722 (49 of 125) (52193656268) (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:RStonesHydePark030722_(49_of_125)_(52193656268)_(cropped).jpg | CC BY 2.0 |
+| people/jimi-hendrix | Jimi Hendrix (1967) (cropped).jpg | Original photographer unknown | https://commons.wikimedia.org/wiki/File:Jimi_Hendrix_(1967)_(cropped).jpg | Public domain |
+| people/eminem | Eminem 2021 Color Corrected.jpg | Brendan_linden | https://commons.wikimedia.org/wiki/File:Eminem_2021_Color_Corrected.jpg | CC0 |
+| people/dr-dre | Dr Dre sig.svg | Respective commons pages (reuploaded as SVG) | https://commons.wikimedia.org/wiki/File:Dr_Dre_sig.svg | Public domain |
+| people/kanye-west | Kanye West at the 2009 Tribeca Film Festival (crop 2).jpg | David Shankbone | https://commons.wikimedia.org/wiki/File:Kanye_West_at_the_2009_Tribeca_Film_Festival_(crop_2).jpg | Public domain |
+| people/rihanna | Rihanna Fenty 2018.png | SIGMA | https://commons.wikimedia.org/wiki/File:Rihanna_Fenty_2018.png | CC BY 3.0 |
+| people/lady-gaga | Lady Gaga at Joe Biden's inauguration (cropped 5).jpg | Carlos M. Vazquez II | https://commons.wikimedia.org/wiki/File:Lady_Gaga_at_Joe_Biden%27s_inauguration_(cropped_5).jpg | CC BY 2.0 |
+| people/adele | Adele 2016.jpg | Marc E. | https://commons.wikimedia.org/wiki/File:Adele_2016.jpg | CC BY 2.0 |
+| people/ed-sheeran | Ed Sheeran 2022 (3x4 crop).jpg | Number 10 | https://commons.wikimedia.org/wiki/File:Ed_Sheeran_2022_(3x4_crop).jpg | CC BY 2.0 |
+| people/drake | Drake at The Carter Effect 2017 (36818935200) (cropped).jpg | GabboT | https://commons.wikimedia.org/wiki/File:Drake_at_The_Carter_Effect_2017_(36818935200)_(cropped).jpg | CC BY-SA 2.0 |
+| people/tupac-shakur | Tupac Shakur in 1995.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Tupac_Shakur_in_1995.jpg | Public domain |
+| people/quincy-jones | Quincy jones 1980 (cropped).jpg | Los Angeles Times | https://commons.wikimedia.org/wiki/File:Quincy_jones_1980_(cropped).jpg | CC BY 4.0 |
+| people/berry-gordy | Berry Gordy.jpg | Kingkongphoto &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:Berry_Gordy.jpg | CC BY-SA 2.0 |
+| people/simon-cowell | Simon Cowell at Greater Together LA 2026 (cropped) 2.jpg | UKinUSA | https://commons.wikimedia.org/wiki/File:Simon_Cowell_at_Greater_Together_LA_2026_(cropped)_2.jpg | CC BY-SA 4.0 |
+| people/diana-ross | DRossLongleat010722 (9 of 43) (52189231585) (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:DRossLongleat010722_(9_of_43)_(52189231585)_(cropped).jpg | CC BY 2.0 |
+| people/tina-turner | Tina Turner Breaks All the Rules.png | HBO | https://commons.wikimedia.org/wiki/File:Tina_Turner_Breaks_All_the_Rules.png | Public domain |
+| people/celine-dion | Céline Dion. La Plenitude Arena, París. 2026. 06 (cropped).jpg | Dionheart | https://commons.wikimedia.org/wiki/File:C%C3%A9line_Dion._La_Plenitude_Arena,_Par%C3%ADs._2026._06_(cropped).jpg | CC0 |
+| people/elton-john | EltonDocBFILFF101024 (4 of 17) (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:EltonDocBFILFF101024_(4_of_17)_(cropped).jpg | CC BY 2.0 |
+| people/bruce-springsteen | Bruce Springsteen Springsteen-79 (cropped).jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Bruce_Springsteen_Springsteen-79_(cropped).jpg | CC BY-SA 4.0 |
+| people/kendrick-lamar | KendrickSZASPurs230725-144 (cropped) desaturated.jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:KendrickSZASPurs230725-144_(cropped)_desaturated.jpg | CC BY 4.0 |
+| people/chuck-berry | Chuck Berry 1957.jpg | Universal Attractions (management) | https://commons.wikimedia.org/wiki/File:Chuck_Berry_1957.jpg | Public domain |
+| people/ray-charles | Ray Charles classic piano pose.jpg | William Morris Agency (management)/Photo by Maurice Seymour, New York. | https://commons.wikimedia.org/wiki/File:Ray_Charles_classic_piano_pose.jpg | Public domain |
+| people/ella-fitzgerald | Ella Fitzgerald 6 (cropped).jpg | Carl Van Vechten | https://commons.wikimedia.org/wiki/File:Ella_Fitzgerald_6_(cropped).jpg | Public domain |
+| people/pyotr-ilyich-tchaikovsky | Tchaikovsky by Reutlinger (cropped).jpg | Émile Reutlinger | https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger_(cropped).jpg | Public domain |
+| people/miles-davis | Miles Davis by Palumbo cropped.jpg | Tom Palumbo from New York City, USA | https://commons.wikimedia.org/wiki/File:Miles_Davis_by_Palumbo_cropped.jpg | CC BY-SA 2.0 |
+| people/charlie-chaplin | Charlie Chaplin portrait Getty 1739411952.jpg | Strauss-Peyton Studio | https://commons.wikimedia.org/wiki/File:Charlie_Chaplin_portrait_Getty_1739411952.jpg | Public domain |
+| people/steven-spielberg | MKr25402 Steven Spielberg (Berlinale 2023) (3x4 cropped).jpg | Martin Kraft | https://commons.wikimedia.org/wiki/File:MKr25402_Steven_Spielberg_(Berlinale_2023)_(3x4_cropped).jpg | CC BY-SA 4.0 |
+| people/alfred-hitchcock | Hitchcock, Alfred 02.jpg | Ante Brkan | https://commons.wikimedia.org/wiki/File:Hitchcock,_Alfred_02.jpg | Public domain |
+| people/marilyn-monroe | Monroecirca1953.jpg | Bert Parry | https://commons.wikimedia.org/wiki/File:Monroecirca1953.jpg | Public domain |
+| people/audrey-hepburn | AudreyKHepburn.jpg | Bud Fraker (1916-2002) [1] | https://commons.wikimedia.org/wiki/File:AudreyKHepburn.jpg | Public domain |
+| people/bruce-lee | Bruce Lee as Chen Zhen (4x5 cropped).jpg | National General Pictures (original photo); uploaded by User:999real, cropped by User:Wabbuh | https://commons.wikimedia.org/wiki/File:Bruce_Lee_as_Chen_Zhen_(4x5_cropped).jpg | Public domain |
+| people/stanley-kubrick | Stanley Kubrick in Dr. Strangelove Trailer (4) Cropped.jpg | Columbia Pictures | https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_in_Dr._Strangelove_Trailer_(4)_Cropped.jpg | Public domain |
+| people/tom-hanks | TomHanksPrincEdw031223 (11 of 41) (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:TomHanksPrincEdw031223_(11_of_41)_(cropped).jpg | CC BY 2.0 |
+| people/jackie-chan | Jackie Chan (3x4 cropped).jpg | Segolene Liger | https://commons.wikimedia.org/wiki/File:Jackie_Chan_(3x4_cropped).jpg | CC BY-SA 4.0 |
+| people/lucille-ball | LDBALL1950s.jpg | CBS Television | https://commons.wikimedia.org/wiki/File:LDBALL1950s.jpg | Public domain |
+| people/martin-scorsese | Martin Scorsese-68749.jpg | Harald Krichel | https://commons.wikimedia.org/wiki/File:Martin_Scorsese-68749.jpg | CC BY-SA 4.0 |
+| people/francis-ford-coppola | Francis Ford Coppola on December 8, 2024 in the White House Oval Office (cropped).jpg | The White House | https://commons.wikimedia.org/wiki/File:Francis_Ford_Coppola_on_December_8,_2024_in_the_White_House_Oval_Office_(cropped).jpg | Public domain |
+| people/george-lucas | George Lucas by Gage Skidmore.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:George_Lucas_by_Gage_Skidmore.jpg | CC BY-SA 3.0 |
+| people/james-cameron | James Cameron at 53rd Saturn Awards 2026-01 (cropped).jpg | Kevin Paul | https://commons.wikimedia.org/wiki/File:James_Cameron_at_53rd_Saturn_Awards_2026-01_(cropped).jpg | CC BY 4.0 |
+| people/christopher-nolan | ChristopherNolan-byPhilipRomano (cropped).jpg | PhilipRomano | https://commons.wikimedia.org/wiki/File:ChristopherNolan-byPhilipRomano_(cropped).jpg | CC BY-SA 4.0 |
+| people/quentin-tarantino | Quentin Tarantino by Gage Skidmore.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Quentin_Tarantino_by_Gage_Skidmore.jpg | CC BY-SA 3.0 |
+| people/orson-welles | Orson Welles 1937 cr3-4.jpg | Carl Van Vechten | https://commons.wikimedia.org/wiki/File:Orson_Welles_1937_cr3-4.jpg | Public domain |
+| people/marlon-brando | Marlon Brando publicity for One-Eyed Jacks.png | None visible/Paramount Pictures | https://commons.wikimedia.org/wiki/File:Marlon_Brando_publicity_for_One-Eyed_Jacks.png | Public domain |
+| people/robin-williams | Robin Williams 1996 (cropped) 2.jpg | Kingkongphoto &amp; www.celebrity-photos.com from Laurel, Maryland, USA | https://commons.wikimedia.org/wiki/File:Robin_Williams_1996_(cropped)_2.jpg | CC BY-SA 2.0 |
+| people/meryl-streep | Meryl Streep- Press conference for the film "The Devil Wears Prada 2" - 55194765350 (cropped1).jpg | Ministry of culture, sports and Tourism- Lee Jeong-woo | https://commons.wikimedia.org/wiki/File:Meryl_Streep-_Press_conference_for_the_film_%22The_Devil_Wears_Prada_2%22_-_55194765350_(cropped1).jpg | CC BY-SA 4.0 |
+| people/denzel-washington | Denzel Washington at the 2025 Cannes Film Festival.jpg | Gabriel Hutchinson | https://commons.wikimedia.org/wiki/File:Denzel_Washington_at_the_2025_Cannes_Film_Festival.jpg | CC BY-SA 4.0 |
+| people/leonardo-dicaprio | LeoPTABFI191125-28 (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:LeoPTABFI191125-28_(cropped).jpg | CC BY 4.0 |
+| people/clint-eastwood | Clint Eastwood visits MCB Camp Pendleton (1) (cropped).jpg | Lance Cpl. Melissa I. Ugalde | https://commons.wikimedia.org/wiki/File:Clint_Eastwood_visits_MCB_Camp_Pendleton_(1)_(cropped).jpg | Public domain |
+| people/sidney-poitier | Sidney Poitier 1968.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:Sidney_Poitier_1968.jpg | Public domain |
+| people/mary-pickford | Mary Pickford cph.3c17995u.jpg | Rufus Porter Moody | https://commons.wikimedia.org/wiki/File:Mary_Pickford_cph.3c17995u.jpg | Public domain |
+| people/buster-keaton | Busterkeaton edit.jpg | Bain News Service | https://commons.wikimedia.org/wiki/File:Busterkeaton_edit.jpg | Public domain |
+| people/elizabeth-taylor | Taylor, Elizabeth posed.jpg | Studio publicity still | https://commons.wikimedia.org/wiki/File:Taylor,_Elizabeth_posed.jpg | Public domain |
+| people/katharine-hepburn | Katharine Hepburn publicity photograph.jpg | Metro-Goldwyn-Mayer Studios; Restored by Adam Cuerden | https://commons.wikimedia.org/wiki/File:Katharine_Hepburn_publicity_photograph.jpg | Public domain |
+| people/jim-carrey | Jim Carrey 2020 cropped.jpg | SHOWTIME | https://commons.wikimedia.org/wiki/File:Jim_Carrey_2020_cropped.jpg | CC BY 3.0 |
+| people/eddie-murphy | Eddie Murphy by David Shankbone.jpg | David Shankbone | https://commons.wikimedia.org/wiki/File:Eddie_Murphy_by_David_Shankbone.jpg | Public domain |
+| people/richard-pryor | Richard Pryor The Midnight Show in April 1974.png | NBC Television | https://commons.wikimedia.org/wiki/File:Richard_Pryor_The_Midnight_Show_in_April_1974.png | Public domain |
+| people/johnny-carson | Johnny Carson Tonight Show 1965.JPG | NBC Television | https://commons.wikimedia.org/wiki/File:Johnny_Carson_Tonight_Show_1965.JPG | Public domain |
+| people/jim-henson | Jim Henson, creator, The Muppets.jpg | Gotfryd, Bernard, photographer | https://commons.wikimedia.org/wiki/File:Jim_Henson,_creator,_The_Muppets.jpg | Public domain |
+| people/mel-brooks | MelBrooksApr10.jpg | Angela George at https://www.flickr.com/photos/sharongraphics/ | https://commons.wikimedia.org/wiki/File:MelBrooksApr10.jpg | CC BY-SA 3.0 |
+| people/will-smith | TechCrunch Disrupt San Francisco 2019 - Day 1 (48834070763) (cropped).jpg | TechCrunch | https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2019_-_Day_1_(48834070763)_(cropped).jpg | CC BY 2.0 |
+| people/arnold-schwarzenegger | Arnold Schwarzenegger - Austrian World Summit 2026 BHO-2906.jpg | Bernhard Holub | https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_-_Austrian_World_Summit_2026_BHO-2906.jpg | CC BY-SA 4.0 |
+| people/sean-connery | Sean Connery as James Bond at Switzerland 1964 (two thirds crop).jpg | Unknown authorUnknown author – Comet Photo AG (Zürich) | https://commons.wikimedia.org/wiki/File:Sean_Connery_as_James_Bond_at_Switzerland_1964_(two_thirds_crop).jpg | CC BY-SA 4.0 |
+| people/robert-de-niro | Robert de Niro Cannes Film Festival (3x4 cropped).jpg | Harald Krichel | https://commons.wikimedia.org/wiki/File:Robert_de_Niro_Cannes_Film_Festival_(3x4_cropped).jpg | CC BY-SA 4.0 |
+| people/morgan-freeman | Morgan Freeman at The Pentagon on 2 August 2023 - 230802-D-PM193-3363 (cropped).jpg | U.S. Secretary of Defense | https://commons.wikimedia.org/wiki/File:Morgan_Freeman_at_The_Pentagon_on_2_August_2023_-_230802-D-PM193-3363_(cropped).jpg | Public domain |
+| people/harrison-ford | Harrison Ford - Televerse 2025-03.jpg | Kevin Paul | https://commons.wikimedia.org/wiki/File:Harrison_Ford_-_Televerse_2025-03.jpg | CC BY 4.0 |
+| people/dwayne-johnson | Dwayne Johnson-1764 (4x5 cropped with moderate headroom).jpg | Harald Krichel | https://commons.wikimedia.org/wiki/File:Dwayne_Johnson-1764_(4x5_cropped_with_moderate_headroom).jpg | CC BY-SA 4.0 |
+| people/jerry-seinfeld | Jerry Seinfeld 2023.jpg | Zafrir Keren - צפריר קרן | https://commons.wikimedia.org/wiki/File:Jerry_Seinfeld_2023.jpg | CC BY-SA 3.0 |
+| people/carol-burnett | Carol Burnett 2014.jpg | Dennis115 | https://commons.wikimedia.org/wiki/File:Carol_Burnett_2014.jpg | CC BY 3.0 |
+| people/jordan-peele | SXSW 2019 2 - Jordan Peele (47282560202) (cropped).jpg | Daniel Benavides from Austin, TX | https://commons.wikimedia.org/wiki/File:SXSW_2019_2_-_Jordan_Peele_(47282560202)_(cropped).jpg | CC BY 2.0 |
+| people/greta-gerwig | Greta Gerwig at Barbie Movie Reception (headshot).jpg | UKinUSA | https://commons.wikimedia.org/wiki/File:Greta_Gerwig_at_Barbie_Movie_Reception_(headshot).jpg | CC BY-SA 2.5 |
+| people/ridley-scott | Ridley Scott At BFI - BFI Southbank - Saturday 4th October 2025 (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:Ridley_Scott_At_BFI_-_BFI_Southbank_-_Saturday_4th_October_2025_(cropped).jpg | CC BY 4.0 |
+| people/peter-jackson | Peter Jackson SDCC 2014.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Peter_Jackson_SDCC_2014.jpg | CC BY-SA 2.0 |
+| people/spike-lee | Neil Grabosky - Spike Lee - NEG 0876 (54865282335) (straightened crop).jpg | Montclair Film | https://commons.wikimedia.org/wiki/File:Neil_Grabosky_-_Spike_Lee_-_NEG_0876_(54865282335)_(straightened_crop).jpg | CC BY 4.0 |
+| people/cary-grant | Cary-grant-lead.jpg | Uncredited studio photographer for Columbia Pictures | https://commons.wikimedia.org/wiki/File:Cary-grant-lead.jpg | Public domain |
+| people/gene-kelly | Committee for Free Spain. Portrait of M. Woolf and Jack (possibly Captain Jack White) Taken for the Committee. (Includes photo of film star Gene Kelly). Sep 1946 Slide 2 Trim Edit.png | Metro-Goldwyn-Mayer | https://commons.wikimedia.org/wiki/File:Committee_for_Free_Spain._Portrait_of_M._Woolf_and_Jack_(possibly_Captain_Jack_White)_Taken_for_the_Committee._(Includes_photo_of_film_star_Gene_Kelly)._Sep_1946_Slide_2_Trim_Edit.png | Public domain |
+| people/muhammad-ali | Muhammad Ali NYWTS.jpg | Ira Rosenberg | https://commons.wikimedia.org/wiki/File:Muhammad_Ali_NYWTS.jpg | Public domain |
+| people/michael-jordan | Michael Jordan in 2014.jpg | DOD photo by D. Myles Cullen | https://commons.wikimedia.org/wiki/File:Michael_Jordan_in_2014.jpg | Public domain |
+| people/pele | Pele con brasil (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Pele_con_brasil_(cropped).jpg | Public domain |
+| people/lionel-messi | Leo Messi Argentina v Egypt 7 July 2026-1.jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Leo_Messi_Argentina_v_Egypt_7_July_2026-1.jpg | CC BY-SA 4.0 |
+| people/serena-williams | Serena-Smiling-2020.png | AndrewHenkelman | https://commons.wikimedia.org/wiki/File:Serena-Smiling-2020.png | CC BY-SA 4.0 |
+| people/usain-bolt | 25th Laureus World Sports Awards - Red Carpet - Usain Bolt - 240422 190142 (cropped).jpg | Barcex | https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Usain_Bolt_-_240422_190142_(cropped).jpg | CC BY-SA 4.0 |
+| people/jesse-owens | Jesse Owens 1936.jpg | Acme News Photos | https://commons.wikimedia.org/wiki/File:Jesse_Owens_1936.jpg | Public domain |
+| people/roger-federer | Roger Federer 2015 (cropped).jpg | Tatiana from Moscow, Russia | https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_(cropped).jpg | CC BY-SA 2.0 |
+| people/jackie-robinson | Jackie Robinson, NPG 97 135.jpg | Harry Warnecke / Frank Livia / Robert F. Cranston / William Klein | https://commons.wikimedia.org/wiki/File:Jackie_Robinson,_NPG_97_135.jpg | CC0 |
+| people/nadia-comaneci | Nadia Comăneci at Sports Festival 2026.jpg | Nuță Lucian | https://commons.wikimedia.org/wiki/File:Nadia_Com%C4%83neci_at_Sports_Festival_2026.jpg | CC BY-SA 4.0 |
+| people/magnus-carlsen | Magnus Carlsen Tata 2023 - 71 (cropped v4).jpg | Frans Peeters Photography | https://commons.wikimedia.org/wiki/File:Magnus_Carlsen_Tata_2023_-_71_(cropped_v4).jpg | CC BY-SA 2.0 |
+| people/tiger-woods | President Donald Trump hosts a reception honoring Black History Month (54341713089) (cropped).jpg | The White House | https://commons.wikimedia.org/wiki/File:President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_(54341713089)_(cropped).jpg | Public domain |
+| people/cristiano-ronaldo | Cristiano Ronaldo Croatia v Portugal 2 July 2026-075 (cropped).jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Cristiano_Ronaldo_Croatia_v_Portugal_2_July_2026-075_(cropped).jpg | CC BY-SA 4.0 |
+| people/diego-maradona | Argentina celebrando copa (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Argentina_celebrando_copa_(cropped).jpg | Public domain |
+| people/babe-ruth | Babe Ruth2.jpg | Irwin, La Broad, &amp; Pudlin. | https://commons.wikimedia.org/wiki/File:Babe_Ruth2.jpg | Public domain |
+| people/wayne-gretzky | Andrew Scheer with Wayne Gretzky (48055697168) (cropped).jpg | Andre Forget - Andrew Scheer | https://commons.wikimedia.org/wiki/File:Andrew_Scheer_with_Wayne_Gretzky_(48055697168)_(cropped).jpg | CC0 |
+| people/michael-phelps | Michael Phelps Rio Olympics 2016.jpg | Agência Brasil Fotografias | https://commons.wikimedia.org/wiki/File:Michael_Phelps_Rio_Olympics_2016.jpg | CC BY 2.0 |
+| people/simone-biles | Simone Biles National Team 2024.jpg | Ocoudis | https://commons.wikimedia.org/wiki/File:Simone_Biles_National_Team_2024.jpg | CC BY-SA 4.0 |
+| people/lebron-james | LeBron James (51959977144) (cropped2).jpg | Erik Drost | https://commons.wikimedia.org/wiki/File:LeBron_James_(51959977144)_(cropped2).jpg | CC BY 2.0 |
+| people/kobe-bryant | KBryant8.jpg | Kobe_Bryant_8.jpg: *Kobe_Bryant_7144.jpg: Sgt. Joseph A. Lee
+derivative work: JoeJohnson2 (talk)
+derivative work: JoeJohnson2 (talk) | https://commons.wikimedia.org/wiki/File:KBryant8.jpg | Public domain |
+| people/tom-brady | 25th Laureus World Sports Awards - Red Carpet - Tom Brady - 240422 191334 (cropped) (cropped).jpg | Barcex | https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Tom_Brady_-_240422_191334_(cropped)_(cropped).jpg | CC BY-SA 4.0 |
+| people/rafael-nadal | Rafael Nadal en 2024 (cropped).jpg | Barcex | https://commons.wikimedia.org/wiki/File:Rafael_Nadal_en_2024_(cropped).jpg | CC BY-SA 4.0 |
+| people/novak-djokovic | Novak Djokovic Paris 2024 Olympic Games (cropped).jpg | Andymiah | https://commons.wikimedia.org/wiki/File:Novak_Djokovic_Paris_2024_Olympic_Games_(cropped).jpg | CC BY-SA 4.0 |
+| people/billie-jean-king | Billie Jean King at the 2026 Sundance Film Festival 02 (crop 2).jpg | Claire Fridkin | https://commons.wikimedia.org/wiki/File:Billie_Jean_King_at_the_2026_Sundance_Film_Festival_02_(crop_2).jpg | CC BY-SA 4.0 |
+| people/michael-schumacher | Michael Schumacher, September 2005.jpg | Original:  Aécio Neves – Wellington Pedro/Imprensa MG / Derivative work:  F1fans, FMSky | https://commons.wikimedia.org/wiki/File:Michael_Schumacher,_September_2005.jpg | CC BY 2.0 |
+| people/ayrton-senna | Ayrton Senna Pesawat RC Cropped.jpg | File:Ayrton Senna 2.jpg: Instituto Ayrton Senna
+derivative work: F1fans | https://commons.wikimedia.org/wiki/File:Ayrton_Senna_Pesawat_RC_Cropped.jpg | CC BY 2.0 |
+| people/lewis-hamilton | Prime Minister Keir Starmer meets Sir Lewis Hamilton (54566928382) (cropped).jpg | Picture by Lauren Hurley / No 10 Downing Street | https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_meets_Sir_Lewis_Hamilton_(54566928382)_(cropped).jpg | OGL 3 |
+| people/martina-navratilova | 25th Laureus World Sports Awards - Red Carpet - Martina Navratilova - 240422 183713 (cropped).jpg | Barcex | https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Martina_Navratilova_-_240422_183713_(cropped).jpg | CC BY-SA 4.0 |
+| people/johan-cruyff | Johan Cruijff (1974).jpg | Rob Mieremet / Anefo | https://commons.wikimedia.org/wiki/File:Johan_Cruijff_(1974).jpg | CC0 |
+| people/garry-kasparov | Garri Kasparow (18776605665) (cropped) 2.jpg | Fryta 73 from Strzegom | https://commons.wikimedia.org/wiki/File:Garri_Kasparow_(18776605665)_(cropped)_2.jpg | CC BY-SA 2.0 |
+| people/bobby-fischer | Bobby Fischer 1972.jpg | Bert Verhoeff for Anefo | https://commons.wikimedia.org/wiki/File:Bobby_Fischer_1972.jpg | CC0 |
+| people/eliud-kipchoge | Eliud Kipchoge in Berlin - 2015 (cropped).jpg | Denis Barthel | https://commons.wikimedia.org/wiki/File:Eliud_Kipchoge_in_Berlin_-_2015_(cropped).jpg | CC BY-SA 4.0 |
+| people/sachin-tendulkar | The cricket legend Sachin Tendulkar at the Oval Maidan in Mumbai During the Duke and Duchess of Cambridge Visit(26271019082).jpg | British High Commission, New Delhi | https://commons.wikimedia.org/wiki/File:The_cricket_legend_Sachin_Tendulkar_at_the_Oval_Maidan_in_Mumbai_During_the_Duke_and_Duchess_of_Cambridge_Visit(26271019082).jpg | CC BY-SA 2.0 |
+| people/donald-bradman | Don Bradman 1930.jpg | State Library of South Australia from Australia | https://commons.wikimedia.org/wiki/File:Don_Bradman_1930.jpg | CC BY 2.0 |
+| people/bill-russell | Bill russell dribbling (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Bill_russell_dribbling_(cropped).jpg | Public domain |
+| people/alex-ferguson | Alex Ferguson.jpg | Austin Osuide | https://commons.wikimedia.org/wiki/File:Alex_Ferguson.jpg | CC BY 2.0 |
+| people/pat-summitt | Pat-Summitt-Walter-Reed-Center-06-24-08-2.jpg | Staff Sgt. Christina M. O'Connell. Cropped by User:Blueag9. | https://commons.wikimedia.org/wiki/File:Pat-Summitt-Walter-Reed-Center-06-24-08-2.jpg | Public domain |
+| people/jim-thorpe | Jim Thorpe 1913b-cr.jpg | Underwood &amp; Underwood | https://commons.wikimedia.org/wiki/File:Jim_Thorpe_1913b-cr.jpg | Public domain |
+| people/magic-johnson | Magic Johnson at SXSW 2022 (51958828669) (cropped).jpg | Daniel Benavides from Austin, TX | https://commons.wikimedia.org/wiki/File:Magic_Johnson_at_SXSW_2022_(51958828669)_(cropped).jpg | CC BY 2.0 |
+| people/stephen-curry | Stephen Curry, Olympic Games 2024 (cropped).jpg | Clément Bardot | https://commons.wikimedia.org/wiki/File:Stephen_Curry,_Olympic_Games_2024_(cropped).jpg | CC BY-SA 4.0 |
+| people/mike-tyson | Mike Tyson Photo Op GalaxyCon Austin 2023.jpg | Super Festivals | https://commons.wikimedia.org/wiki/File:Mike_Tyson_Photo_Op_GalaxyCon_Austin_2023.jpg | CC BY 2.0 |
+| people/jack-nicklaus | Panther National Jack and Justin-8452 (3x4 cropped).jpg | PantherNational | https://commons.wikimedia.org/wiki/File:Panther_National_Jack_and_Justin-8452_(3x4_cropped).jpg | CC BY-SA 4.0 |
+| people/yao-ming | Yao Ming in 2014 (cropped).jpg | World Travel &amp; Tourism Council | https://commons.wikimedia.org/wiki/File:Yao_Ming_in_2014_(cropped).jpg | CC BY 2.0 |
+| people/abebe-bikila | Abebe Bikila 1968 (b retouched).jpg | Anefo
+
+Derivative work MagentaGreen | https://commons.wikimedia.org/wiki/File:Abebe_Bikila_1968_(b_retouched).jpg | CC BY-SA 3.0 nl |
+| people/emil-zatopek | Fotothek df roe-neg 0006305 003 Emil Zátopek-2.jpg | Fotothek_df_roe-neg_0006305_003_Emil_Zátopek.jpg: Roger Rössing
+derivative work: MachoCarioca | https://commons.wikimedia.org/wiki/File:Fotothek_df_roe-neg_0006305_003_Emil_Z%C3%A1topek-2.jpg | CC BY-SA 3.0 de |
+| people/mia-hamm | Mia Hamm corner (cropped).jpg | Johnmaxmena (talk)John Mena | https://commons.wikimedia.org/wiki/File:Mia_Hamm_corner_(cropped).jpg | Public domain |
+| people/carl-lewis | Carl Lewis (cropped).jpg | Bertolinephotos | https://commons.wikimedia.org/wiki/File:Carl_Lewis_(cropped).jpg | CC BY-SA 4.0 |
+| people/wilma-rudolph | Wilma Rudolph 1960.jpg | Lindeboom, Henk / Anefo | https://commons.wikimedia.org/wiki/File:Wilma_Rudolph_1960.jpg | CC BY-SA 3.0 nl |
+| people/haile-gebrselassie | Olympic great Haile Gebrselassie speaking at the Olympic hunger summit in Downing Street, 12 August 2012 (cropped).jpg | Foreign and Commonwealth Office | https://commons.wikimedia.org/wiki/File:Olympic_great_Haile_Gebrselassie_speaking_at_the_Olympic_hunger_summit_in_Downing_Street,_12_August_2012_(cropped).jpg | OGL v1.0 |
+| people/kareem-abdul-jabbar | Kareem Abdul-Jabbar May 2014.jpg | Yahoo from Sunnyvale, California, USA | https://commons.wikimedia.org/wiki/File:Kareem_Abdul-Jabbar_May_2014.jpg | CC BY 2.0 |
+| people/christopher-columbus | Portrait of a Man, Said to be Christopher Columbus.jpg | Sebastiano del Piombo | https://commons.wikimedia.org/wiki/File:Portrait_of_a_Man,_Said_to_be_Christopher_Columbus.jpg | Public domain |
+| people/ferdinand-magellan | Ferdinand Magellan.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Ferdinand_Magellan.jpg | Public domain |
+| people/neil-armstrong | Neil Armstrong pose.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Neil_Armstrong_pose.jpg | Public domain |
+| people/yuri-gagarin | Yuri Gagarin with awards (cropped) 2.jpg | Александр Моклецов / СовИнформБюро | https://commons.wikimedia.org/wiki/File:Yuri_Gagarin_with_awards_(cropped)_2.jpg | CC BY 4.0 |
+| people/edmund-hillary | Edmund Hillary, c. 1953, autograph removed.jpg | Photographer unidentified. Retouched by TimofKingsland. | https://commons.wikimedia.org/wiki/File:Edmund_Hillary,_c._1953,_autograph_removed.jpg | Public domain |
+| people/zheng-he | 2016 Malakka, Stadhuys (09).jpg | Marcin Konsek | https://commons.wikimedia.org/wiki/File:2016_Malakka,_Stadhuys_(09).jpg | CC BY-SA 4.0 |
+| people/sacagawea | Detail Lewis & Clark at Three Forks.jpg | Edgar Samuel Paxson | https://commons.wikimedia.org/wiki/File:Detail_Lewis_%26_Clark_at_Three_Forks.jpg | Public domain |
+| people/horatio-nelson | HoratioNelson1.jpg | Lemuel Francis Abbott | https://commons.wikimedia.org/wiki/File:HoratioNelson1.jpg | Public domain |
+| people/george-s-patton | General George Patton by Robert F. Cranston, Lee Elkins, and Harry Warnecke, 1945, color carbro print, from the National Portrait Gallery - NPG-NPG 95 404Patton-000002.jpg | Robert F. Cranston / Harry Warnecke | https://commons.wikimedia.org/wiki/File:General_George_Patton_by_Robert_F._Cranston,_Lee_Elkins,_and_Harry_Warnecke,_1945,_color_carbro_print,_from_the_National_Portrait_Gallery_-_NPG-NPG_95_404Patton-000002.jpg | CC0 |
+| people/sun-tzu | 吴司马孙武.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:%E5%90%B4%E5%8F%B8%E9%A9%AC%E5%AD%99%E6%AD%A6.jpg | Public domain |
+| people/ernest-shackleton | Ernest Shackleton before 1909.jpg | George Charles Beresford / Adam Cuerden | https://commons.wikimedia.org/wiki/File:Ernest_Shackleton_before_1909.jpg | Public domain |
+| people/roald-amundsen | Amundsen in fur skins.jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Amundsen_in_fur_skins.jpg | Public domain |
+| people/robert-falcon-scott | Scott of the Antarctic (bw) (cropped).jpg | Henry Maull (1829–1914) and John Fox (1832–1907) | https://commons.wikimedia.org/wiki/File:Scott_of_the_Antarctic_(bw)_(cropped).jpg | Public domain |
+| people/vasco-da-gama | Ignoto portoghese, ritratto di un cavaliere dell'ordine di cristo, 1525-50 ca. 02.jpg | Sailko | https://commons.wikimedia.org/wiki/File:Ignoto_portoghese,_ritratto_di_un_cavaliere_dell%27ordine_di_cristo,_1525-50_ca._02.jpg | CC BY 3.0 |
+| people/james-cook | Captainjamescookportrait.jpg | Nathaniel Dance-Holland | https://commons.wikimedia.org/wiki/File:Captainjamescookportrait.jpg | Public domain |
+| people/marco-polo | Frontispice édition de Nuremberg 1477 (cropped).png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Frontispice_%C3%A9dition_de_Nuremberg_1477_(cropped).png | Public domain |
+| people/buzz-aldrin | Buzz Aldrin.jpg | NASA | https://commons.wikimedia.org/wiki/File:Buzz_Aldrin.jpg | Public domain |
+| people/valentina-tereshkova | Valentina Tereshkova (2024-02-29) crop.jpg | This file comes from the website of the President of the Russian Federation and is licensed under the Creative Commons Attribution 4.0 License. In short: you are free to distribute and modify the file as long as you attribute www.kremlin.ru. Note: Works published on site before April 8, 2015 are also licensed under Creative Commons Attribution 3.0 License. 
+The permission letter from the Press Secretary for the President of the Russian Federation is available here. | https://commons.wikimedia.org/wiki/File:Valentina_Tereshkova_(2024-02-29)_crop.jpg | CC BY 4.0 |
+| people/sally-ride | Sally Ride (1984).jpg | NASA; retouched by Coffeeandcrumbs | https://commons.wikimedia.org/wiki/File:Sally_Ride_(1984).jpg | Public domain |
+| people/tenzing-norgay | Tenzing Norgay (cropped).jpg | SAS Scandinavian Airlines | https://commons.wikimedia.org/wiki/File:Tenzing_Norgay_(cropped).jpg | Public domain |
+| people/reinhold-messner | 2024-02-26-Reinhold Messner-Hart aber fair-2539.jpg | Superbass | https://commons.wikimedia.org/wiki/File:2024-02-26-Reinhold_Messner-Hart_aber_fair-2539.jpg | CC BY-SA 4.0 |
+| people/meriwether-lewis | Meriwether Lewis-Charles Willson Peale.jpg | Charles Willson Peale | https://commons.wikimedia.org/wiki/File:Meriwether_Lewis-Charles_Willson_Peale.jpg | Public domain |
+| people/ibn-battuta | Handmade oil painting reproduction of Ibn Battuta in Egypt, a painting by Hippolyte Leon Benett..jpg | Léon Benett | https://commons.wikimedia.org/wiki/File:Handmade_oil_painting_reproduction_of_Ibn_Battuta_in_Egypt,_a_painting_by_Hippolyte_Leon_Benett..jpg | Public domain |
+| people/leif-erikson | Leif Erikson Statue, Duluth (15290644106).jpg | Sculptor Daniels, John K. 1875-1978 Photo: Sharon Mollerus | https://commons.wikimedia.org/wiki/File:Leif_Erikson_Statue,_Duluth_(15290644106).jpg | CC BY 2.0 |
+| people/erwin-rommel | Erwin-Rommel-1941 (2).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Erwin-Rommel-1941_(2).jpg | Public domain |
+| people/douglas-macarthur | MacArthur Manila (cropped2)(b).jpg | Photographer not credited. | https://commons.wikimedia.org/wiki/File:MacArthur_Manila_(cropped2)(b).jpg | Public domain |
+| people/duke-of-wellington | Sir Arthur Wellesley, 1st Duke of Wellington.jpg | Thomas Lawrence | https://commons.wikimedia.org/wiki/File:Sir_Arthur_Wellesley,_1st_Duke_of_Wellington.jpg | Public domain |
+| people/chuck-yeager | ChuckYeager.jpg | United States Air Force | https://commons.wikimedia.org/wiki/File:ChuckYeager.jpg | Public domain |
+| people/thor-heyerdahl | ThorHeyerdahl.jpg | uncredited | https://commons.wikimedia.org/wiki/File:ThorHeyerdahl.jpg | Public domain |
+| people/mata-hari | MataHari15.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:MataHari15.jpg | Public domain |
+| people/virginia-hall | Virginia Hall with Gen. William Donovan (1945).jpg | Unknown photographer who worked for the CIA. | https://commons.wikimedia.org/wiki/File:Virginia_Hall_with_Gen._William_Donovan_(1945).jpg | Public domain |
+| people/kim-philby | Kim Philby 1955.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Kim_Philby_1955.jpg | Public domain |
+| people/richard-e-byrd | Richard E. Byrd cph.3b17378.jpg | Underwood &amp; Underwood | https://commons.wikimedia.org/wiki/File:Richard_E._Byrd_cph.3b17378.jpg | Public domain |
+| people/matthew-henson | Matthew Henson 1910.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Matthew_Henson_1910.jpg | Public domain |
+| people/john-glenn | John Glenn Low Res.jpg | U.S. Senate Historical Office | https://commons.wikimedia.org/wiki/File:John_Glenn_Low_Res.jpg | Public domain |
+| people/alan-shepard | Business suit portrait of Al Shepard.jpg | NASA | https://commons.wikimedia.org/wiki/File:Business_suit_portrait_of_Al_Shepard.jpg | Public domain |
+| people/mae-jemison | Mae Carol Jemison.jpg | NASA | https://commons.wikimedia.org/wiki/File:Mae_Carol_Jemison.jpg | Public domain |
+| people/chris-hadfield | Chris Hadfield 2011.jpg | Robert Markowitz | https://commons.wikimedia.org/wiki/File:Chris_Hadfield_2011.jpg | Public domain |
+| people/jim-lovell | James Lovell.jpg | NASA | https://commons.wikimedia.org/wiki/File:James_Lovell.jpg | Public domain |
+| people/alexei-leonov | Alexei Leonov.jpg | This image or video was catalogued by Lyndon B. Johnson Space Center of the United States National Aeronautics and Space Administration (NASA) under Photo ID: S74-20824. | https://commons.wikimedia.org/wiki/File:Alexei_Leonov.jpg | Public domain |
+| people/bessie-coleman | Bessie Coleman in 1923.jpg | Unknown | https://commons.wikimedia.org/wiki/File:Bessie_Coleman_in_1923.jpg | Public domain |
+| people/chester-nimitz | Chester Nimitz as CNO (cropped).jpg | US Navy | https://commons.wikimedia.org/wiki/File:Chester_Nimitz_as_CNO_(cropped).jpg | Public domain |
+| people/francis-drake | Gheeraerts Francis Drake 1591.jpg | Marcus Gheeraerts the Younger | https://commons.wikimedia.org/wiki/File:Gheeraerts_Francis_Drake_1591.jpg | Public domain |
+| people/george-mallory | George Mallory 1915.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:George_Mallory_1915.jpg | Public domain |
+| people/t-e-lawrence | Te lawrence.jpg | Harris &amp; Ewing | https://commons.wikimedia.org/wiki/File:Te_lawrence.jpg | Public domain |
+| people/manfred-von-richthofen | Manfred von Richthofen.jpg | C. J. von Dühren | https://commons.wikimedia.org/wiki/File:Manfred_von_Richthofen.jpg | Public domain |
+| people/gene-cernan | Cernan s71-51308.jpg | NASA | https://commons.wikimedia.org/wiki/File:Cernan_s71-51308.jpg | Public domain |
+| people/isoroku-yamamoto | Portrait of Yamamoto Isoroku (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Portrait_of_Yamamoto_Isoroku_(cropped).jpg | Public domain |
+| people/bernard-montgomery | General Sir Bernard Montgomery in England, 1943 TR1036 (cropped).jpg | Possibly Edward George William Malindine | https://commons.wikimedia.org/wiki/File:General_Sir_Bernard_Montgomery_in_England,_1943_TR1036_(cropped).jpg | Public domain |
+| people/wally-schirra | Schirra walter 3.jpg | NASA | https://commons.wikimedia.org/wiki/File:Schirra_walter_3.jpg | Public domain |
+| people/mao-zedong | Mao Zedong 1950 Portrait (3x4 cropped)(2).jpg | Chen Zhengqing (1917–1966) | https://commons.wikimedia.org/wiki/File:Mao_Zedong_1950_Portrait_(3x4_cropped)(2).jpg | Public domain |
+| people/sun-yat-sen | 孙中山肖像.jpg | 上海波尔照相馆 | https://commons.wikimedia.org/wiki/File:%E5%AD%99%E4%B8%AD%E5%B1%B1%E8%82%96%E5%83%8F.jpg | Public domain |
+| people/lee-kuan-yew | Prime Minister Lee Kuan Yew of Singapore Making a Toast at a State Dinner Held in His Honor, 1975.jpg | White House Photographic Office. 1974-1977 | https://commons.wikimedia.org/wiki/File:Prime_Minister_Lee_Kuan_Yew_of_Singapore_Making_a_Toast_at_a_State_Dinner_Held_in_His_Honor,_1975.jpg | Public domain |
+| people/simon-bolivar | Simón Bolívar. Toro Moreno, Luis. 1922, Legislative Palace, La Paz.png | Luis Enrique Toro Moreno (1897-1933) | https://commons.wikimedia.org/wiki/File:Sim%C3%B3n_Bol%C3%ADvar._Toro_Moreno,_Luis._1922,_Legislative_Palace,_La_Paz.png | Public domain |
+| people/che-guevara | Che Guevara - Guerrillero Heroico by Alberto Korda.jpg | Alberto Korda, restored by Adam Cuerden | https://commons.wikimedia.org/wiki/File:Che_Guevara_-_Guerrillero_Heroico_by_Alberto_Korda.jpg | Public domain |
+| people/gamal-abdel-nasser | Stevan Kragujevic, Gamal Abdel Naser u Beogradu, 1962 (cropped).jpg | Stevan Kragujević | https://commons.wikimedia.org/wiki/File:Stevan_Kragujevic,_Gamal_Abdel_Naser_u_Beogradu,_1962_(cropped).jpg | CC BY-SA 3.0 |
+| people/park-chung-hee | Park Chung Hee (박정희) Presidential Portrait (cropped).jpg | Korea.net / Korean Culture and Information Service | https://commons.wikimedia.org/wiki/File:Park_Chung_Hee_(%EB%B0%95%EC%A0%95%ED%9D%AC)_Presidential_Portrait_(cropped).jpg | CC BY-SA 2.0 |
+| people/ho-chi-minh | Ho Chi Minh - 1946 Portrait (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Ho_Chi_Minh_-_1946_Portrait_(cropped).jpg | Public domain |
+| people/haile-selassie | Haile Selassie in full dress (3x4 cropped).jpg | unknown; according to [1] and [2] an official portrait of which b/w copies were distributed by the Ethiopian government | https://commons.wikimedia.org/wiki/File:Haile_Selassie_in_full_dress_(3x4_cropped).jpg | Public domain |
+| people/deng-xiaoping | Deng Xiaoping at the arrival ceremony for the Vice Premier of China (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Deng_Xiaoping_at_the_arrival_ceremony_for_the_Vice_Premier_of_China_(cropped).jpg | Public domain |
+| people/dhirubhai-ambani | Dhirubhai Ambani 2002 stamp of India.jpg | India Post, Government of India | https://commons.wikimedia.org/wiki/File:Dhirubhai_Ambani_2002_stamp_of_India.jpg | GODL-India |
+| people/rabindranath-tagore | 1926 Rabindrath Tagore.jpg | Georges Chevalier | https://commons.wikimedia.org/wiki/File:1926_Rabindrath_Tagore.jpg | CC BY 4.0 |
+| people/jose-rizal | Jose Rizal full.jpg | unknown author | https://commons.wikimedia.org/wiki/File:Jose_Rizal_full.jpg | Public domain |
+| people/mustafa-kemal-ataturk | Ataturk1930s.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Ataturk1930s.jpg | Public domain |
+| people/kwame-nkrumah | Kwame Nkrumah Portrait in Colour, The National Archives UK.jpg | The National Archives UK - Flickr account | https://commons.wikimedia.org/wiki/File:Kwame_Nkrumah_Portrait_in_Colour,_The_National_Archives_UK.jpg | OGL v1.0 |
+| people/eva-peron | Evita (cropped).JPG | Pinélides Fusco | https://commons.wikimedia.org/wiki/File:Evita_(cropped).JPG | Public domain |
+| people/fidel-castro | Fidel Castro Montreal 1959 1.jpg | Photographie prise pour le journal La Presse par le photographe René Bénard (1925-2003). See also this discussion about corporate authorship of pre-1962 Canadian photographs. | https://commons.wikimedia.org/wiki/File:Fidel_Castro_Montreal_1959_1.jpg | Public domain |
+| people/satyajit-ray | Satyajit Ray in New York (cropped).jpg | Dinu Alam Newyork | https://commons.wikimedia.org/wiki/File:Satyajit_Ray_in_New_York_(cropped).jpg | CC BY-SA 4.0 |
+| people/azim-premji | Azim H. Premji World Economic Forum 2013.jpg | World Economic Forum | https://commons.wikimedia.org/wiki/File:Azim_H._Premji_World_Economic_Forum_2013.jpg | CC BY-SA 2.0 |
+| people/n-r-narayana-murthy | Narayana Murthy CIF (cropped).JPG | ps482207 | https://commons.wikimedia.org/wiki/File:Narayana_Murthy_CIF_(cropped).JPG | CC BY-SA 4.0 |
+| people/ren-zhengfei | Ren Zhengfei (2016).jpg | Georges Boulougouris | https://commons.wikimedia.org/wiki/File:Ren_Zhengfei_(2016).jpg | CC BY 4.0 |
+| people/zhang-yiming | The CEO Magazine Cover.jpg | CEO Magazine | https://commons.wikimedia.org/wiki/File:The_CEO_Magazine_Cover.jpg | CC BY-SA 4.0 |
+| people/benazir-bhutto | Oliver Mark - Benazir Bhutto, Dubai 2006 (cropped).jpg | ? | https://commons.wikimedia.org/wiki/File:Oliver_Mark_-_Benazir_Bhutto,_Dubai_2006_(cropped).jpg | CC BY-SA 4.0 |
+| people/aung-san-suu-kyi | Aung San Suu Kyi at the Enthronement of Naruhito (1).jpg | Cabinet Public Relations Office of the Cabinet Secretariat | https://commons.wikimedia.org/wiki/File:Aung_San_Suu_Kyi_at_the_Enthronement_of_Naruhito_(1).jpg | CC BY 4.0 |
+| people/muhammad-yunus | Muhammad Yunus speaking at Jamuna State Guesthouse, Dhaka 2026-02-16 (cropped).jpg | Press Information Department | https://commons.wikimedia.org/wiki/File:Muhammad_Yunus_speaking_at_Jamuna_State_Guesthouse,_Dhaka_2026-02-16_(cropped).jpg | Public domain |
+| people/sukarno | Presiden Sukarno (3x4 cropped).jpg | Onbekend/Anonymous | https://commons.wikimedia.org/wiki/File:Presiden_Sukarno_(3x4_cropped).jpg | Public domain |
+| people/naguib-mahfouz | Naguib Mahfouz HR.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Naguib_Mahfouz_HR.jpg | Public domain |
+| people/orhan-pamuk | Orhan Pamuk 2009 Shankbone.jpg | David Shankbone | https://commons.wikimedia.org/wiki/File:Orhan_Pamuk_2009_Shankbone.jpg | CC BY 3.0 |
+| people/osamu-tezuka | Osamu Tezuka 1951 Scan10008-2.JPG | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Osamu_Tezuka_1951_Scan10008-2.JPG | Public domain |
+| people/apj-abdul-kalam | A. P. J. Abdul Kalam.jpg | Government of India | https://commons.wikimedia.org/wiki/File:A._P._J._Abdul_Kalam.jpg | GODL-India |
+| people/mahathir-mohamad | Mahathir Mohamad 13112018 (cropped).jpg | kremlin.ru | https://commons.wikimedia.org/wiki/File:Mahathir_Mohamad_13112018_(cropped).jpg | CC BY 4.0 |
+| people/jose-marti | José Martí retrato hecho en México 1875.jpg | Cuba. Secretaría de Instrucción Pública y Bellas Artes. | https://commons.wikimedia.org/wiki/File:Jos%C3%A9_Mart%C3%AD_retrato_hecho_en_M%C3%A9xico_1875.jpg | CC0 |
+| people/octavio-paz | Octavio Paz - 1988 Malmö.jpg | Foto: Jonn Leffmann | https://commons.wikimedia.org/wiki/File:Octavio_Paz_-_1988_Malm%C3%B6.jpg | CC BY 3.0 |
+| people/isabel-allende | Isabel Allende Frankfurter Buchmesse 2015 (cropped).JPG | Lesekreis | https://commons.wikimedia.org/wiki/File:Isabel_Allende_Frankfurter_Buchmesse_2015_(cropped).JPG | CC BY-SA 4.0 |
+| people/diego-rivera | Diego Rivera - Google Art Project (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Diego_Rivera_-_Google_Art_Project_(cropped).jpg | Public domain |
+| people/oscar-niemeyer | Oscar Niemeyer 1968b.jpg | Unknown (Mondadori Publishers) | https://commons.wikimedia.org/wiki/File:Oscar_Niemeyer_1968b.jpg | Public domain |
+| people/salvador-allende | Salvador Allende Gossens-.jpg | Biblioteca del Congreso Nacional de Chile | https://commons.wikimedia.org/wiki/File:Salvador_Allende_Gossens-.jpg | CC BY 3.0 cl |
+| people/anwar-sadat | Anwar Sadat cropped (cropped)(2).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Anwar_Sadat_cropped_(cropped)(2).jpg | Public domain |
+| people/mohammad-mosaddegh | Dr Mohammad Mosaddeq.jpg | International News Photos | https://commons.wikimedia.org/wiki/File:Dr_Mohammad_Mosaddeq.jpg | Public domain |
+| people/zhou-enlai | Premier Chou En-Lai in the Great Hall of the People's Banquet Hall - DPLA - a40021a8100507bc7a244420481bf488.jpg | President (1969-1974 : Nixon). White House Photo Office. 1969-1974; General Services Administration. National Archives and Records Service. Office of Presidential Libraries. Office of Presidential Papers. 1/20/1969-ca. 12/1974 | https://commons.wikimedia.org/wiki/File:Premier_Chou_En-Lai_in_the_Great_Hall_of_the_People%27s_Banquet_Hall_-_DPLA_-_a40021a8100507bc7a244420481bf488.jpg | Public domain |
+| people/lu-xun | LuXun1930.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:LuXun1930.jpg | Public domain |
+| people/wole-soyinka | Wole Soyinka in 2018 (3x4 cropped).jpg | Frankie Fouganthin | https://commons.wikimedia.org/wiki/File:Wole_Soyinka_in_2018_(3x4_cropped).jpg | CC BY-SA 4.0 |
+| people/patrice-lumumba | PatriceLumumba1960.jpg | Harry Pot for Anefo ) | https://commons.wikimedia.org/wiki/File:PatriceLumumba1960.jpg | CC BY 4.0 |
+| people/jomo-kenyatta | Jomo Kenyatta (cropped) in June 15th, 1966.jpg | Pridan Moshe | https://commons.wikimedia.org/wiki/File:Jomo_Kenyatta_(cropped)_in_June_15th,_1966.jpg | Public domain |
+| people/kofi-annan | Kofi Annan (2018).jpg | Hecker / MSC | https://commons.wikimedia.org/wiki/File:Kofi_Annan_(2018).jpg | CC BY 3.0 |
+| people/shigeru-miyamoto | Shigeru Miyamoto 20230526.jpg | 文部科学省 | https://commons.wikimedia.org/wiki/File:Shigeru_Miyamoto_20230526.jpg | CC BY 4.0 |
+| people/umm-kulthum | Umm Kulthum as Fatimah.jpg | Production company | https://commons.wikimedia.org/wiki/File:Umm_Kulthum_as_Fatimah.jpg | Public domain |
+| people/david-ben-gurion | David Ben-Gurion (D597-087).jpg | Fritz Cohen | https://commons.wikimedia.org/wiki/File:David_Ben-Gurion_(D597-087).jpg | Public domain |
+| people/fela-kuti | Fela Kuti circa 1986.jpg | Distributed by Celluloid Records | https://commons.wikimedia.org/wiki/File:Fela_Kuti_circa_1986.jpg | Public domain |
+| people/mario-vargas-llosa | Mario Vargas Llosa LCCN2020733847 (cropped).png | Bernard Gotfryd | https://commons.wikimedia.org/wiki/File:Mario_Vargas_Llosa_LCCN2020733847_(cropped).png | Public domain |
+| people/joseph-pulitzer | Profile portrait of Joseph Pulitzer.jpg | Benjamin Joseph Falk | https://commons.wikimedia.org/wiki/File:Profile_portrait_of_Joseph_Pulitzer.jpg | Public domain |
+| people/walter-cronkite | Walter Cronkite November 1983 gtfy.00866 (cropped).jpg | Bernard Gotfryd | https://commons.wikimedia.org/wiki/File:Walter_Cronkite_November_1983_gtfy.00866_(cropped).jpg | Public domain |
+| people/mrbeast | MrBeast in 2026 (cropped 4).png | Tyren Redd | https://commons.wikimedia.org/wiki/File:MrBeast_in_2026_(cropped_4).png | CC BY 4.0 |
+| people/julia-child | Julia Child portrait by ©Lynn Gilbert, 1978.jpg | Lynn Gilbert | https://commons.wikimedia.org/wiki/File:Julia_Child_portrait_by_%C2%A9Lynn_Gilbert,_1978.jpg | CC BY-SA 4.0 |
+| people/anthony-bourdain | Anthony Bourdain Peabody 2014b.jpg | Peabody Awards | https://commons.wikimedia.org/wiki/File:Anthony_Bourdain_Peabody_2014b.jpg | CC BY 2.0 |
+| people/tony-robbins | Tony Robbins 2019.jpg | Gustavo.medina.neto | https://commons.wikimedia.org/wiki/File:Tony_Robbins_2019.jpg | CC BY-SA 4.0 |
+| people/dale-carnegie | Dale Carnegie (1937).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Dale_Carnegie_(1937).jpg | Public domain |
+| people/stan-lee | Hualian 10312015 084 (cropped).jpg | Xiaorenliu565623 | https://commons.wikimedia.org/wiki/File:Hualian_10312015_084_(cropped).jpg | CC BY-SA 4.0 |
+| people/hugh-hefner | Hugh hefner promo image cropped.png | Playboy Enterprises | https://commons.wikimedia.org/wiki/File:Hugh_hefner_promo_image_cropped.png | Public domain |
+| people/joe-rogan | 2026 Joe Rogan at the White House (cropped).jpg | The White House | https://commons.wikimedia.org/wiki/File:2026_Joe_Rogan_at_the_White_House_(cropped).jpg | Public domain |
+| people/gordon-ramsay | Gordon Ramsay (3x4 cropped).jpg | Dave Pullig | https://commons.wikimedia.org/wiki/File:Gordon_Ramsay_(3x4_cropped).jpg | CC BY 2.0 |
+| people/william-randolph-hearst | HearstAbout1910.jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:HearstAbout1910.jpg | Public domain |
+| people/edward-r-murrow | Edward R. Murrow.jpg | US Information Agency | https://commons.wikimedia.org/wiki/File:Edward_R._Murrow.jpg | Public domain |
+| people/barbara-walters | Barbara Walters Lynn Gilbert.jpg | Lynn Gilbert | https://commons.wikimedia.org/wiki/File:Barbara_Walters_Lynn_Gilbert.jpg | CC BY-SA 3.0 |
+| people/henry-luce | Henry Luce 1954 (cropped).jpg | New York World-Telegram and the Sun staff photographer: Stanziola, Phil, photographer. | https://commons.wikimedia.org/wiki/File:Henry_Luce_1954_(cropped).jpg | Public domain |
+| people/katharine-graham | Katharine Graham 927-9432 (cropped retouched).jpg | File:Katharine Graham 927-9432 (cropped).jpg: Unknown / Anefo
+derivative work: Der Angemeldete | https://commons.wikimedia.org/wiki/File:Katharine_Graham_927-9432_(cropped_retouched).jpg | CC0 |
+| people/jamie-oliver | Jamie Oliver (cropped).jpg | Karl Gabor | https://commons.wikimedia.org/wiki/File:Jamie_Oliver_(cropped).jpg | CC BY 3.0 |
+| people/wolfgang-puck | Wolfgang Puck 2012.jpg | Toglenn | https://commons.wikimedia.org/wiki/File:Wolfgang_Puck_2012.jpg | CC BY-SA 3.0 |
+| people/george-carlin | George Carlin 1975 (Little David Records) Publicity (cropped).jpg | Little David Records | https://commons.wikimedia.org/wiki/File:George_Carlin_1975_(Little_David_Records)_Publicity_(cropped).jpg | Public domain |
+| people/howard-stern | Howard Stern in 2012 (3x4 cropped).jpg | Bill Norton | https://commons.wikimedia.org/wiki/File:Howard_Stern_in_2012_(3x4_cropped).jpg | CC BY 2.0 |
+| people/larry-king | Larry King in 2006 (cropped).jpg | PO1 Chad J. Mcneeley, USN | https://commons.wikimedia.org/wiki/File:Larry_King_in_2006_(cropped).jpg | Public domain |
+| people/pewdiepie | Pewdiepie head shot (3x4 cropped).jpg | Cold Ones Clips | https://commons.wikimedia.org/wiki/File:Pewdiepie_head_shot_(3x4_cropped).jpg | CC BY 3.0 |
+| people/dave-ramsey | Dave Ramsey by Gage Skidmore.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Dave_Ramsey_by_Gage_Skidmore.jpg | CC BY-SA 3.0 |
+| people/napoleon-hill | Napoleon Hill headshot.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Napoleon_Hill_headshot.jpg | Public domain |
+| people/stephen-covey | Stephen Covey 174-CD-L05-03-02A-002 (cropped).jpg | Neshan H. Naltchayan | https://commons.wikimedia.org/wiki/File:Stephen_Covey_174-CD-L05-03-02A-002_(cropped).jpg | Public domain |
+| people/zig-ziglar | Zig Ziglar at Get Motivated Seminar, Cow Palace 2009-3-24 3.JPG | BrokenSphere | https://commons.wikimedia.org/wiki/File:Zig_Ziglar_at_Get_Motivated_Seminar,_Cow_Palace_2009-3-24_3.JPG | CC BY-SA 3.0 |
+| people/tim-ferriss | Tim Ferriss.jpg | Todd White | https://commons.wikimedia.org/wiki/File:Tim_Ferriss.jpg | CC BY-SA 4.0 |
+| people/brene-brown | Brené Brown and Malcolm Gladwell at SXSW 2025 06 (cropped).jpg | Bea Phi | https://commons.wikimedia.org/wiki/File:Bren%C3%A9_Brown_and_Malcolm_Gladwell_at_SXSW_2025_06_(cropped).jpg | CC BY-SA 4.0 |
+| people/robert-kiyosaki | Robert Kiyosaki (53864555330) (cropped).jpg | Gage Skidmore from Surprise, AZ, United States of America | https://commons.wikimedia.org/wiki/File:Robert_Kiyosaki_(53864555330)_(cropped).jpg | CC BY-SA 2.0 |
+| people/arianna-huffington | Arianna Huffington 2011 Shankbone 2.JPG | David Shankbone | https://commons.wikimedia.org/wiki/File:Arianna_Huffington_2011_Shankbone_2.JPG | CC BY 3.0 |
+| people/jon-stewart | Jon-stewart-9-11-nyc-mayor-office (cropped to face).jpg | NYC Mayor's Office | https://commons.wikimedia.org/wiki/File:Jon-stewart-9-11-nyc-mayor-office_(cropped_to_face).jpg | CC BY 4.0 |
+| people/dave-chappelle | Dave Chappelle at Preamiere of "Dave Chappelle In Real Life" (2) (cropped 2).jpg | Kolby Ari | https://commons.wikimedia.org/wiki/File:Dave_Chappelle_at_Preamiere_of_%22Dave_Chappelle_In_Real_Life%22_(2)_(cropped_2).jpg | CC BY-SA 4.0 |
+| people/bob-ross | Bob Ross publicity photo (c. 1982) (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Bob_Ross_publicity_photo_(c._1982)_(cropped).jpg | Public domain |
+| people/fred-rogers | Fred-Rogers 1988 (full) (cropped).jpg | Family Communications, Inc. | https://commons.wikimedia.org/wiki/File:Fred-Rogers_1988_(full)_(cropped).jpg | Public domain |
+| people/dan-rather | Dan Rather 2017.jpg | Moody College of Communication from Austin, USA | https://commons.wikimedia.org/wiki/File:Dan_Rather_2017.jpg | CC BY-SA 2.0 |
+| people/auguste-escoffier | Auguste Escoffier 01.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Auguste_Escoffier_01.jpg | Public domain |
+| people/marie-kondo | Marie Kondō, 2016 (cropped).jpg | RISE | https://commons.wikimedia.org/wiki/File:Marie_Kond%C5%8D,_2016_(cropped).jpg | CC BY 2.0 |
+| people/ina-garten | MFF24 Ina Garten Grabowsky TTL 3492 (54135420705) (cropped).jpg | Montclair Film | https://commons.wikimedia.org/wiki/File:MFF24_Ina_Garten_Grabowsky_TTL_3492_(54135420705)_(cropped).jpg | CC BY 2.0 |
+| people/trevor-noah | Trevor Noah (53554114243) (portrait crop).jpg | Web Summit Qatar | https://commons.wikimedia.org/wiki/File:Trevor_Noah_(53554114243)_(portrait_crop).jpg | CC BY 2.0 |
+| people/kevin-hart | Kevin Hart 2014 (cropped 2).jpg | Eva Rinaldi | https://commons.wikimedia.org/wiki/File:Kevin_Hart_2014_(cropped_2).jpg | CC BY-SA 2.0 |
+| people/conan-o-brien | Conan O'Brien 2025.jpg | Montclair Film | https://commons.wikimedia.org/wiki/File:Conan_O%27Brien_2025.jpg | CC BY 4.0 |
+| people/gary-vaynerchuk | Gary Vaynerchuk public domain.jpg | Vaynermedia | https://commons.wikimedia.org/wiki/File:Gary_Vaynerchuk_public_domain.jpg | CC0 |
+| people/ellen-degeneres | Ellen DeGeneres 2011.jpg | Toglenn | https://commons.wikimedia.org/wiki/File:Ellen_DeGeneres_2011.jpg | CC BY-SA 4.0 |
+| people/emeril-lagasse | Emeril Lagasse book signing.jpg | Spc. Leah R. Burton | https://commons.wikimedia.org/wiki/File:Emeril_Lagasse_book_signing.jpg | Public domain |
+| people/rachael-ray | Rachael Ray, Red Dress Collection 2007.jpg | The Heart Truth | https://commons.wikimedia.org/wiki/File:Rachael_Ray,_Red_Dress_Collection_2007.jpg | CC BY-SA 2.0 |
+| people/alex-trebek | Alex Trebek at the 71st Annual Peabody Awards (cropped).jpg | The Peabody Awards | https://commons.wikimedia.org/wiki/File:Alex_Trebek_at_the_71st_Annual_Peabody_Awards_(cropped).jpg | CC BY 2.0 |
+| people/dr-phil | Phil McGraw, 2025.jpg | The White House | https://commons.wikimedia.org/wiki/File:Phil_McGraw,_2025.jpg | Public domain |
+| people/deepak-chopra | Deepak Chopra by Gage Skidmore.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Deepak_Chopra_by_Gage_Skidmore.jpg | CC BY-SA 3.0 |
+| people/eckhart-tolle | Eckhart Tolle front.jpg | Kyle Hoobin (twitter.com/kylehoobin) | https://commons.wikimedia.org/wiki/File:Eckhart_Tolle_front.jpg | CC BY-SA 3.0 |
+| people/mike-wallace | Mike Wallace National Press Club.jpg | John Mathew Smith | https://commons.wikimedia.org/wiki/File:Mike_Wallace_National_Press_Club.jpg | CC BY-SA 2.0 |
+| people/katalin-kariko | Katalin Karikó by Christopher Michel in 2024 02.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Katalin_Karik%C3%B3_by_Christopher_Michel_in_2024_02.jpg | CC BY-SA 4.0 |
+| people/jennifer-doudna | Jennifer Doudna by Christopher Michel in 2023 01.jpg | Christopher Michel | https://commons.wikimedia.org/wiki/File:Jennifer_Doudna_by_Christopher_Michel_in_2023_01.jpg | CC BY-SA 4.0 |
+| people/geoffrey-hinton | Geoffrey Hinton in 2026.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Geoffrey_Hinton_in_2026.jpg | CC BY-SA 4.0 |
+| people/lisa-su | SXSW-2024-alih-OB7A0861-Lisa Su (cropped 2).jpg | Fuzheado | https://commons.wikimedia.org/wiki/File:SXSW-2024-alih-OB7A0861-Lisa_Su_(cropped_2).jpg | CC BY 4.0 |
+| people/fei-fei-li | Fei-Fei Li at AI for Good 2017.jpg | ITU Pictures | https://commons.wikimedia.org/wiki/File:Fei-Fei_Li_at_AI_for_Good_2017.jpg | CC BY 2.0 |
+| people/yann-lecun | Laura Chaubard & Yann Le Cun - 2024 (53814052697) (cropped).jpg | Jérémy Barande | https://commons.wikimedia.org/wiki/File:Laura_Chaubard_%26_Yann_Le_Cun_-_2024_(53814052697)_(cropped).jpg | CC BY-SA 2.0 |
+| people/emmanuelle-charpentier | Emmanuelle Charpentier.jpg | Bianca Fioretti, Hallbauer &amp; Fioretti | https://commons.wikimedia.org/wiki/File:Emmanuelle_Charpentier.jpg | CC BY-SA 4.0 |
+| people/drew-weissman | Drew Weissman, 2023 Nobel Laureate in Medicine (cropped).jpg | John Sears | https://commons.wikimedia.org/wiki/File:Drew_Weissman,_2023_Nobel_Laureate_in_Medicine_(cropped).jpg | CC BY-SA 4.0 |
+| people/shinya-yamanaka | Shinya Yamanaka 20141226.jpg | 日本学士院 | https://commons.wikimedia.org/wiki/File:Shinya_Yamanaka_20141226.jpg | CC BY 4.0 |
+| people/volodymyr-zelensky | Volodymyr Zelensky 2022 official portrait (cropped).jpg | Press Service of the President of Ukraine | https://commons.wikimedia.org/wiki/File:Volodymyr_Zelensky_2022_official_portrait_(cropped).jpg | CC BY 4.0 |
+| people/narendra-modi | Narendra Modi Portrait 2026.jpg | Prime Minister's Office | https://commons.wikimedia.org/wiki/File:Narendra_Modi_Portrait_2026.jpg | GODL-India |
+| people/jacinda-ardern | New Zealand Prime Minister Jacinda Ardern in 2018.jpg | Newzild | https://commons.wikimedia.org/wiki/File:New_Zealand_Prime_Minister_Jacinda_Ardern_in_2018.jpg | CC BY-SA 4.0 |
+| people/lula-da-silva | Foto oficial de Luiz Inácio Lula da Silva (mais estreita).jpg | Palácio do Planalto from Brasilia, Brasil | https://commons.wikimedia.org/wiki/File:Foto_oficial_de_Luiz_In%C3%A1cio_Lula_da_Silva_(mais_estreita).jpg | CC BY 2.0 |
+| people/pope-francis | Pope Francis Korea Haemi Castle 19 (4x5 cropped).jpg | Korea.net / Korean Culture and Information Service (Jeon Han) | https://commons.wikimedia.org/wiki/File:Pope_Francis_Korea_Haemi_Castle_19_(4x5_cropped).jpg | CC BY-SA 2.0 |
+| people/brian-cox | Professor Brian Cox OBE FRS (cropped).jpg | Duncan.Hull | https://commons.wikimedia.org/wiki/File:Professor_Brian_Cox_OBE_FRS_(cropped).jpg | CC BY-SA 4.0 |
+| people/mackenzie-scott | William Gibbes Mackenzie - Portrait of Miss Mary McKean (later Mrs Scott) of Lisamelly, Omagh, County Tyrone signed upper right.jpg | William Gibbes Mackenzie | https://commons.wikimedia.org/wiki/File:William_Gibbes_Mackenzie_-_Portrait_of_Miss_Mary_McKean_(later_Mrs_Scott)_of_Lisamelly,_Omagh,_County_Tyrone_signed_upper_right.jpg | Public domain |
+| people/melinda-french-gates | Melinda Gates 2014.jpg | Ministry of Women and Child Development | https://commons.wikimedia.org/wiki/File:Melinda_Gates_2014.jpg | GODL-India |
+| people/peter-higgs | Nobel Prize 24 2013 (cropped).jpg | Bengt Nyman | https://commons.wikimedia.org/wiki/File:Nobel_Prize_24_2013_(cropped).jpg | CC BY 2.0 |
+| people/anthony-fauci | Anthony Fauci in 2023 (3x4 cropped).jpg | Christopher Michel | https://commons.wikimedia.org/wiki/File:Anthony_Fauci_in_2023_(3x4_cropped).jpg | CC BY-SA 4.0 |
+| people/ugur-sahin | Ugur Sahin v1.jpg | BioNTech | https://commons.wikimedia.org/wiki/File:Ugur_Sahin_v1.jpg | CC BY-SA 4.0 |
+| people/andrew-ng | Andrew Ng at TechCrunch Disrupt SF 2017.jpg | TechCrunch | https://commons.wikimedia.org/wiki/File:Andrew_Ng_at_TechCrunch_Disrupt_SF_2017.jpg | CC BY 2.0 |
+| people/ilya-sutskever | Ilya Sutskever and Sam Altman in TAU (cropped).jpg | Eladkarmel | https://commons.wikimedia.org/wiki/File:Ilya_Sutskever_and_Sam_Altman_in_TAU_(cropped).jpg | CC BY-SA 4.0 |
+| people/maria-ressa | Serica Trailblazers 2025 - Maria Ressa 01 cropped.jpg | Xuthoria | https://commons.wikimedia.org/wiki/File:Serica_Trailblazers_2025_-_Maria_Ressa_01_cropped.jpg | CC BY-SA 4.0 |
+| people/kip-thorne | Kip Thorne in 2022 by Christopher Michel.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Kip_Thorne_in_2022_by_Christopher_Michel.jpg | CC BY-SA 4.0 |
+| people/svante-paabo | Professor Svante Paabo ForMemRS (cropped) (cropped).jpg | Duncan.Hull | https://commons.wikimedia.org/wiki/File:Professor_Svante_Paabo_ForMemRS_(cropped)_(cropped).jpg | CC BY-SA 4.0 |
+| people/esther-duflo | Esther Duflo en Abhijit Banerjee (cropped).jpg | M.s.klop | https://commons.wikimedia.org/wiki/File:Esther_Duflo_en_Abhijit_Banerjee_(cropped).jpg | CC BY-SA 4.0 |
+| people/dario-amodei | Dario Amodei at TechCrunch Disrupt 2023 01 (cropped).jpg | TechCrunch | https://commons.wikimedia.org/wiki/File:Dario_Amodei_at_TechCrunch_Disrupt_2023_01_(cropped).jpg | CC BY 2.0 |
+| people/bill-nye | BillNye-byPhilipRomano.jpg | PhilipRomano | https://commons.wikimedia.org/wiki/File:BillNye-byPhilipRomano.jpg | CC BY-SA 4.0 |
+| people/tu-youyou | D810 4987 Tu Youyou, medicine (22945001843) (cropped).jpg | Bengt Nyman from Vaxholm, Sweden | https://commons.wikimedia.org/wiki/File:D810_4987_Tu_Youyou,_medicine_(22945001843)_(cropped).jpg | CC BY 2.0 |
+| people/kailash-satyarthi | Kailash Satyarthi, August 2023.jpg | Lula Oficial | https://commons.wikimedia.org/wiki/File:Kailash_Satyarthi,_August_2023.jpg | CC BY-SA 4.0 |
+| people/alexei-navalny | Alexey Navalny 2018 (cropped).png | Navalny's Team | https://commons.wikimedia.org/wiki/File:Alexey_Navalny_2018_(cropped).png | CC BY 3.0 |
+| people/ngozi-okonjo-iweala | Ngozi Okonjo-Iweala takes over as new WTO Director-General, 1 March 2021 (50993534756) (cropped).jpg | World Trade Organization | https://commons.wikimedia.org/wiki/File:Ngozi_Okonjo-Iweala_takes_over_as_new_WTO_Director-General,_1_March_2021_(50993534756)_(cropped).jpg | CC BY-SA 2.0 |
+| people/mia-mottley | Foreign Secretary Yvette Cooper meets with Barbados Prime Minister - 5535661749 (cropped).jpg | Foreign, Commonwealth &amp; Development Office | https://commons.wikimedia.org/wiki/File:Foreign_Secretary_Yvette_Cooper_meets_with_Barbados_Prime_Minister_-_5535661749_(cropped).jpg | CC BY 4.0 |
+| people/giorgia-meloni | Giorgia Meloni Official 2024 (cropped).jpg | Governo Italiano | https://commons.wikimedia.org/wiki/File:Giorgia_Meloni_Official_2024_(cropped).jpg | CC BY 3.0 it |
+| people/mustafa-suleyman | Mustafa Suleyman photo (cropped).jpg | Christopher Wilson | https://commons.wikimedia.org/wiki/File:Mustafa_Suleyman_photo_(cropped).jpg | CC BY-SA 4.0 |
+| people/claudia-goldin | Claudia Goldin (3x4 cropped).jpg | Editing1088 | https://commons.wikimedia.org/wiki/File:Claudia_Goldin_(3x4_cropped).jpg | CC BY-SA 4.0 |
+| people/shinzo-abe | Shinzō Abe 20120501.jpg | Prime Minister of Japan Official | https://commons.wikimedia.org/wiki/File:Shinz%C5%8D_Abe_20120501.jpg | CC BY 4.0 |
+| people/justin-trudeau | Prime Minister Trudeau's message on Christmas 2023 (0m29s) (cropped).jpg | Justin Trudeau – Prime Minister of Canada | https://commons.wikimedia.org/wiki/File:Prime_Minister_Trudeau%27s_message_on_Christmas_2023_(0m29s)_(cropped).jpg | CC BY 3.0 |
+| people/kamala-harris | Kamala Harris Vice Presidential Portrait.jpg | Lawrence Jackson | https://commons.wikimedia.org/wiki/File:Kamala_Harris_Vice_Presidential_Portrait.jpg | Public domain |
+| people/david-baker | David Baker at UW in 2026 03.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:David_Baker_at_UW_in_2026_03.jpg | CC BY-SA 4.0 |
+| people/john-jumper | John Jumper Nobel Week 2026 (cropped).jpg | Marlene Landu | https://commons.wikimedia.org/wiki/File:John_Jumper_Nobel_Week_2026_(cropped).jpg | CC BY-SA 4.0 |
+| people/mark-carney | Mark Carney Argentina v Spain 19 July 2026-303 (3x4 close up cropped).jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Mark_Carney_Argentina_v_Spain_19_July_2026-303_(3x4_close_up_cropped).jpg | CC BY-SA 4.0 |
+| people/rishi-sunak | Portrait of Prime Minister Rishi Sunak (cropped).jpg | Prime Minister's Office | https://commons.wikimedia.org/wiki/File:Portrait_of_Prime_Minister_Rishi_Sunak_(cropped).jpg | OGL 3 |
+| people/ellen-johnson-sirleaf | Ellen Johnson-Sirleaf (2022) (cropped).jpg | PMO Barbados | https://commons.wikimedia.org/wiki/File:Ellen_Johnson-Sirleaf_(2022)_(cropped).jpg | Public domain |
+| people/pope-leo-xiv | Pope Leo XIV 3 (3x4 cropped).png | Edgar Beltrán, The Pillar | https://commons.wikimedia.org/wiki/File:Pope_Leo_XIV_3_(3x4_cropped).png | CC BY-SA 4.0 |
+| people/keir-starmer | Prime Minister Keir Starmer Portrait (cropped).jpg | Prime Minister's Office | https://commons.wikimedia.org/wiki/File:Prime_Minister_Keir_Starmer_Portrait_(cropped).jpg | OGL 3 |
+| people/claudia-sheinbaum | Claudia Sheinbaum (2025) (cropped).jpg | Eneas | https://commons.wikimedia.org/wiki/File:Claudia_Sheinbaum_(2025)_(cropped).jpg | CC BY 4.0 |
+| people/ursula-von-der-leyen | Ursula von der Leyen 2024.jpg | European People's Party | https://commons.wikimedia.org/wiki/File:Ursula_von_der_Leyen_2024.jpg | CC BY 2.0 |
+| people/abhijit-banerjee | Abhijit Banerjee at the 2025 Jaipur Literature Festival.jpg | Sriya Sarkar | https://commons.wikimedia.org/wiki/File:Abhijit_Banerjee_at_the_2025_Jaipur_Literature_Festival.jpg | CC BY 4.0 |
+| people/yuval-noah-harari | MKr364751 Yuval Noah Harari (Frankfurter Buchmesse 2024).jpg | Martin Kraft | https://commons.wikimedia.org/wiki/File:MKr364751_Yuval_Noah_Harari_(Frankfurter_Buchmesse_2024).jpg | CC BY-SA 4.0 |
+| people/gabe-newell | The International 2018 (43263984845) (cropped 2).jpg | Dota 2 The International | https://commons.wikimedia.org/wiki/File:The_International_2018_(43263984845)_(cropped_2).jpg | CC BY 2.0 |
+| people/hideo-kojima | Hideo Kojima 2025 SXSW (cropped).jpg | Kolby Ari | https://commons.wikimedia.org/wiki/File:Hideo_Kojima_2025_SXSW_(cropped).jpg | CC BY-SA 4.0 |
+| people/satoru-iwata | Satoru Iwata GDC 2011 (cropped).jpg | Official GDC | https://commons.wikimedia.org/wiki/File:Satoru_Iwata_GDC_2011_(cropped).jpg | CC BY 2.0 |
+| people/markus-persson | GDC 2016 awards 16-20 42 56-01-7D2 0739 (cropped).jpg | Official GDC | https://commons.wikimedia.org/wiki/File:GDC_2016_awards_16-20_42_56-01-7D2_0739_(cropped).jpg | CC BY 2.0 |
+| people/john-carmack | John Carmack 2025.jpg | RoboSabs | https://commons.wikimedia.org/wiki/File:John_Carmack_2025.jpg | CC0 |
+| people/sid-meier | Sid Meier - Game Developers Conference 2017 - 01 (cropped).jpg | Official GDC | https://commons.wikimedia.org/wiki/File:Sid_Meier_-_Game_Developers_Conference_2017_-_01_(cropped).jpg | CC BY 2.0 |
+| people/tim-sweeney | Tim Sweeney, GDCA 2017 (portrait crop).jpg | Official GDC | https://commons.wikimedia.org/wiki/File:Tim_Sweeney,_GDCA_2017_(portrait_crop).jpg | CC BY 2.0 |
+| people/david-packard | David Packard circa 1962.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:David_Packard_circa_1962.jpg | Public domain |
+| people/ken-kutaragi | Ken Kutaragi - Game Developers Choice Awards 2014 (cropped).jpg | Official GDC | https://commons.wikimedia.org/wiki/File:Ken_Kutaragi_-_Game_Developers_Choice_Awards_2014_(cropped).jpg | CC BY 2.0 |
+| people/hironobu-sakaguchi | Hironobu Sakaguchi in 2015 (16102150083) (cropped).jpg | Official GDC | https://commons.wikimedia.org/wiki/File:Hironobu_Sakaguchi_in_2015_(16102150083)_(cropped).jpg | CC BY 2.0 |
+| people/jack-tramiel | Jack Tramiel retuschiert.jpg | Jack_Tramiel.jpg: Alex Handy from Oakland, Nmibia, derivative work Lämpel | https://commons.wikimedia.org/wiki/File:Jack_Tramiel_retuschiert.jpg | CC BY-SA 2.0 |
+| people/clive-sinclair | Sinclair.600pix.crop.jpg | ? | https://commons.wikimedia.org/wiki/File:Sinclair.600pix.crop.jpg | Public domain |
+| people/pavel-durov | Pavel Durov sitting portrait (cropped 2).jpg | NickLubushko | https://commons.wikimedia.org/wiki/File:Pavel_Durov_sitting_portrait_(cropped_2).jpg | CC BY-SA 4.0 |
+| people/craig-newmark | Craig Newmark headshot 1 (with hat) (cropped).jpg | Ian Gittler | https://commons.wikimedia.org/wiki/File:Craig_Newmark_headshot_1_(with_hat)_(cropped).jpg | CC BY-SA 4.0 |
+| people/palmer-luckey | CES 2026 - Palmer Luckey 01 (cropped).jpg | Xuthoria | https://commons.wikimedia.org/wiki/File:CES_2026_-_Palmer_Luckey_01_(cropped).jpg | CC BY-SA 4.0 |
+| people/tobi-lutke | NYC-Commerce-Tobi-Lütki-561.jpg | Benjamin Forrest | https://commons.wikimedia.org/wiki/File:NYC-Commerce-Tobi-L%C3%BCtki-561.jpg | CC BY-SA 4.0 |
+| people/evan-williams | Ev Williams (15527604887).jpg | Christopher Michel | https://commons.wikimedia.org/wiki/File:Ev_Williams_(15527604887).jpg | CC BY 2.0 |
+| people/sean-parker | Sean Parker 2011.jpg | Amager at English Wikipedia | https://commons.wikimedia.org/wiki/File:Sean_Parker_2011.jpg | CC BY-SA 2.0 |
+| people/paul-graham | Paulgraham 240x320.jpg | Crédit photo: Sarah Harlin | https://commons.wikimedia.org/wiki/File:Paulgraham_240x320.jpg | Public domain |
+| people/bjarne-stroustrup | Bjarne Stroustrup (2013).jpg | ICPCNews | https://commons.wikimedia.org/wiki/File:Bjarne_Stroustrup_(2013).jpg | CC BY 2.0 |
+| people/james-gosling | James Gosling 2008.jpg | Peter Campbell | https://commons.wikimedia.org/wiki/File:James_Gosling_2008.jpg | CC BY-SA 4.0 |
+| people/brian-kernighan | Brian Kernighan at VCF East 2.jpg | Jw12321 | https://commons.wikimedia.org/wiki/File:Brian_Kernighan_at_VCF_East_2.jpg | CC0 |
+| people/bill-joy | Bill Joy at World Economic Forum (Davos), 2003-01 (cropped).jpg | The original uploader was SqueakBox at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Bill_Joy_at_World_Economic_Forum_(Davos),_2003-01_(cropped).jpg | CC BY 2.0 |
+| people/scott-mcnealy | Scott McNealy 2005 (45227110).jpg | Eddie Awad from Portland, USA | https://commons.wikimedia.org/wiki/File:Scott_McNealy_2005_(45227110).jpg | CC BY 2.0 |
+| people/ken-olsen | Kenneth Olsen, RIT NandE Vol18Num4 1986 Oct23 Complete (cropped).jpg | Rochester Institute of Technology | https://commons.wikimedia.org/wiki/File:Kenneth_Olsen,_RIT_NandE_Vol18Num4_1986_Oct23_Complete_(cropped).jpg | Public domain |
+| people/seymour-cray | Seymour R. Cray.JPG | unknown | https://commons.wikimedia.org/wiki/File:Seymour_R._Cray.JPG | Public domain |
+| people/ralph-baer | Ralph-Baer.jpg | Michael Schilling | https://commons.wikimedia.org/wiki/File:Ralph-Baer.jpg | CC BY-SA 3.0 |
+| people/alexey-pajitnov | Alexey Pajitnov GDC 2024 (cropped).jpg | Official GDC | https://commons.wikimedia.org/wiki/File:Alexey_Pajitnov_GDC_2024_(cropped).jpg | CC BY 2.0 |
+| people/richard-garriott | Richard Garriott Dragon Con September 3 2026 823.jpg | John Manard | https://commons.wikimedia.org/wiki/File:Richard_Garriott_Dragon_Con_September_3_2026_823.jpg | CC BY-SA 4.0 |
+| people/andy-bechtolsheim | Andreas bechtolsheim (cropped).jpg | Norbert Stuhrmann | https://commons.wikimedia.org/wiki/File:Andreas_bechtolsheim_(cropped).jpg | CC BY-SA 3.0 |
+| people/gary-kildall | Kildall 801lighthouse.jpg | Piotr J. Flatau | https://commons.wikimedia.org/wiki/File:Kildall_801lighthouse.jpg | Public domain |
+| people/bill-hewlett | Review of reviews and world's work (1890) (14782980262).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Review_of_reviews_and_world%27s_work_(1890)_(14782980262).jpg | No restrictions |
+| people/toru-iwatani | Toru Iwatani, creator of Pac-Man, at GDC 2011.jpg | Official GDC | https://commons.wikimedia.org/wiki/File:Toru_Iwatani,_creator_of_Pac-Man,_at_GDC_2011.jpg | CC BY 2.0 |
+| people/tomohiro-nishikado | Tomohiro-nishikado.jpg | Jordan | https://commons.wikimedia.org/wiki/File:Tomohiro-nishikado.jpg | CC BY-SA 4.0 |
+| people/john-romero | John Romero - GDC 2022 (cropped).jpg | Official GDC | https://commons.wikimedia.org/wiki/File:John_Romero_-_GDC_2022_(cropped).jpg | CC BY 2.0 |
+| people/will-wright | Orville Wright 1905-crop.jpg | Orville Wright and Wilbur Wright (credited as photographers) [1], [2] | https://commons.wikimedia.org/wiki/File:Orville_Wright_1905-crop.jpg | Public domain |
+| people/dan-houser | Dan Houser at Rockstar Games.png | Anthony Parello | https://commons.wikimedia.org/wiki/File:Dan_Houser_at_Rockstar_Games.png | CC BY-SA 4.0 |
+| people/drew-houston | Drew Houston at Web Summit (cropped).jpg | Web Summit | https://commons.wikimedia.org/wiki/File:Drew_Houston_at_Web_Summit_(cropped).jpg | CC BY 2.0 |
+| people/dan-bricklin | Dan Bricklin (2010) (cropped).jpg | Paul Downey | https://commons.wikimedia.org/wiki/File:Dan_Bricklin_(2010)_(cropped).jpg | CC BY 2.0 |
+| people/steve-huffman | Web Summit 2017 - Centre Stage Day 2 CG1 7885 (38232183112) (cropped).jpg | Photo by Cody Glenn/Web Summit via Sportsfile©SPORTSFILE | https://commons.wikimedia.org/wiki/File:Web_Summit_2017_-_Centre_Stage_Day_2_CG1_7885_(38232183112)_(cropped).jpg | CC BY 2.0 |
+| people/john-warnock | John Warnock 2008.jpg | Marvalous | https://commons.wikimedia.org/wiki/File:John_Warnock_2008.jpg | CC BY-SA 3.0 |
+| people/bob-metcalfe | With Bob Metcalfe (cropped).jpg | Andreu Veà, WiWiW.org | https://commons.wikimedia.org/wiki/File:With_Bob_Metcalfe_(cropped).jpg | CC BY-SA 3.0 |
+| people/yuji-naka | Yuji Naka - Magic - Monaco - 2015-03-21- P1030036 (cropped 2).jpg | Yves Tennevin | https://commons.wikimedia.org/wiki/File:Yuji_Naka_-_Magic_-_Monaco_-_2015-03-21-_P1030036_(cropped_2).jpg | CC BY-SA 3.0 |
+| people/masahiro-sakurai | Masahiro Sakurai 2021.jpg | Katsuhiro Harada | https://commons.wikimedia.org/wiki/File:Masahiro_Sakurai_2021.jpg | CC BY 3.0 |
+| people/stewart-butterfield | Web Summit 2017 - Day 1 CG1 6591 (38187890026).jpg | Web Summit | https://commons.wikimedia.org/wiki/File:Web_Summit_2017_-_Day_1_CG1_6591_(38187890026).jpg | CC BY 2.0 |
+| people/tony-fadell | Tony Fadell at Web Summit 2022 (cropped).jpg | Web Summit | https://commons.wikimedia.org/wiki/File:Tony_Fadell_at_Web_Summit_2022_(cropped).jpg | CC BY 2.0 |
+| people/anders-hejlsberg | Anders Hejlsberg.jpg | DBegley | https://commons.wikimedia.org/wiki/File:Anders_Hejlsberg.jpg | CC BY 2.0 |
+| people/ross-perot | Ross Perot in his office Allan Warren (cropped).jpg | Allan warren | https://commons.wikimedia.org/wiki/File:Ross_Perot_in_his_office_Allan_Warren_(cropped).jpg | CC BY 3.0 |
+| people/aristotle-onassis | Aristotle Onassis 1967cr.jpg | Pieter Jongerhuis | https://commons.wikimedia.org/wiki/File:Aristotle_Onassis_1967cr.jpg | CC BY-SA 3.0 nl |
+| people/fred-smith | DHS Secretary Kristi Noem Meets with FedEx (54427415512) (cropped).jpg | DHSgov | https://commons.wikimedia.org/wiki/File:DHS_Secretary_Kristi_Noem_Meets_with_FedEx_(54427415512)_(cropped).jpg | Public domain |
+| people/charles-schwab | Charles Schwab in the Oval Office with President Trump.jpg | The White House | https://commons.wikimedia.org/wiki/File:Charles_Schwab_in_the_Oval_Office_with_President_Trump.jpg | Public domain |
+| people/j-paul-getty | JP Getty 1944 (cropped) (2).jpg | Los Angeles Daily News | https://commons.wikimedia.org/wiki/File:JP_Getty_1944_(cropped)_(2).jpg | CC BY 4.0 |
+| people/tony-hsieh | Tony hsieh.jpg | Delivering Happiness Book | https://commons.wikimedia.org/wiki/File:Tony_hsieh.jpg | CC BY-SA 2.0 |
+| people/isaac-singer | Edward Harrison May - Isaac Merrit Singer - Google Art Project.jpg | Edward Harrison May | https://commons.wikimedia.org/wiki/File:Edward_Harrison_May_-_Isaac_Merrit_Singer_-_Google_Art_Project.jpg | Public domain |
+| people/e-h-harriman | Edward H. Harriman portrait (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Edward_H._Harriman_portrait_(cropped).jpg | Public domain |
+| people/hans-wilsdorf | Hans Wilsdorf.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Hans_Wilsdorf.jpg | Public domain |
+| people/silvio-berlusconi | Silvio Berlusconi (2010) cropped.jpg | Silvio_Berlusconi_(2010).jpg: www.la-moncloa.es
+derivative work: Off2riorob (talk) | https://commons.wikimedia.org/wiki/File:Silvio_Berlusconi_(2010)_cropped.jpg | Public domain |
+| people/leonardo-del-vecchio | Leonardo Del Vecchio giovane.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Leonardo_Del_Vecchio_giovane.jpg | Public domain |
+| people/jamsetji-tata | Sir J. N. Tata (cropped).jpg | Unknown Publisher | https://commons.wikimedia.org/wiki/File:Sir_J._N._Tata_(cropped).jpg | CC BY 4.0 |
+| people/sheldon-adelson | Sheldon Adelson crop.jpg | User:Bectrigger | https://commons.wikimedia.org/wiki/File:Sheldon_Adelson_crop.jpg | CC BY-SA 3.0 |
+| people/henry-flagler | Portrait of Henry Morrison Flagler (cropped).jpg | J. J. Cade | https://commons.wikimedia.org/wiki/File:Portrait_of_Henry_Morrison_Flagler_(cropped).jpg | Public domain |
+| people/frank-woolworth | Portrait photo of Frank Winfield Woolworth.jpg | J. J. Oade | https://commons.wikimedia.org/wiki/File:Portrait_photo_of_Frank_Winfield_Woolworth.jpg | Public domain |
+| people/adolphus-busch | Adolphus busch2.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Adolphus_busch2.jpg | Public domain |
+| people/gianni-agnelli | Gianni Agnelli 01 (cropped).jpg | Gorupdebesanez | https://commons.wikimedia.org/wiki/File:Gianni_Agnelli_01_(cropped).jpg | CC BY-SA 3.0 |
+| people/t-boone-pickens | T. Boone Pickens discusses the impact of shale natural gas on the American economy at the Hudson Institute on 6 April 2016 - 25 (cropped).jpg | Hudson Institute | https://commons.wikimedia.org/wiki/File:T._Boone_Pickens_discusses_the_impact_of_shale_natural_gas_on_the_American_economy_at_the_Hudson_Institute_on_6_April_2016_-_25_(cropped).jpg | CC BY 2.0 |
+| people/karl-albrecht | Albrecht Karl Ivanovich.jpg | unknown painter | https://commons.wikimedia.org/wiki/File:Albrecht_Karl_Ivanovich.jpg | Public domain |
+| people/dietmar-hopp | Dietmar Hopp - 2019103002739 2019-04-12 Radio Regenbogen Award 2019 - Sven - 1D X MK II - 0891 - B70I7089 b.jpg | File:Dietmar Hopp - 2019103002739 2019-04-12 Radio Regenbogen Award 2019 - Sven - 1D X MK II - 0891 - B70I7089.jpg: Sven Mandel
+derivative work: Georgfotoart | https://commons.wikimedia.org/wiki/File:Dietmar_Hopp_-_2019103002739_2019-04-12_Radio_Regenbogen_Award_2019_-_Sven_-_1D_X_MK_II_-_0891_-_B70I7089_b.jpg | CC BY-SA 4.0 |
+| people/frank-lowy | FrankLowyOct2011.jpg | Eva Rinaldi | https://commons.wikimedia.org/wiki/File:FrankLowyOct2011.jpg | CC BY-SA 2.0 |
+| people/sam-zell | Zell face (cropped).jpg | TheStreet | https://commons.wikimedia.org/wiki/File:Zell_face_(cropped).jpg | CC BY 3.0 |
+| people/roman-abramovich | Roman Abramovich (cropped).png | Marina Lystseva | https://commons.wikimedia.org/wiki/File:Roman_Abramovich_(cropped).png | GFDL 1.2 |
+| people/john-mackey | John Mackey (53859179447) (cropped).jpg | Gage Skidmore from Surprise, AZ, United States of America | https://commons.wikimedia.org/wiki/File:John_Mackey_(53859179447)_(cropped).jpg | CC BY-SA 2.0 |
+| people/walter-annenberg | Walter Annenberg 1981.jpg | Mary Anne Fackelman | https://commons.wikimedia.org/wiki/File:Walter_Annenberg_1981.jpg | Public domain |
+| people/collis-huntington | Portrait of Collis P. Huntington.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Portrait_of_Collis_P._Huntington.png | Public domain |
+| people/george-pullman | George Pullman2.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:George_Pullman2.jpg | Public domain |
+| people/henry-j-kaiser | Hkaiser.jpg | ? | https://commons.wikimedia.org/wiki/File:Hkaiser.jpg | Public domain |
+| people/ernest-oppenheimer | Oppenheimer1945 (cropped).jpg | Koos Raucamp (ANEFO) | https://commons.wikimedia.org/wiki/File:Oppenheimer1945_(cropped).jpg | CC0 |
+| people/harry-selfridge | Harry Gordon Selfridge circa 1910.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Harry_Gordon_Selfridge_circa_1910.jpg | Public domain |
+| people/josiah-wedgwood | Josiah Wedgwood by George Stubbs, 1780, enamel on a Wedgwood ceramic tablet - Wedgwood Museum - Barlaston, Stoke-on-Trent, England - DSC09537.jpg | Daderot | https://commons.wikimedia.org/wiki/File:Josiah_Wedgwood_by_George_Stubbs,_1780,_enamel_on_a_Wedgwood_ceramic_tablet_-_Wedgwood_Museum_-_Barlaston,_Stoke-on-Trent,_England_-_DSC09537.jpg | Public domain |
+| people/thomas-lipton | Thomas Johnstone Lipton.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Thomas_Johnstone_Lipton.jpg | Public domain |
+| people/william-lever | William Lever, 1st Viscount Leverhume, in 1922.jpg | Bassano Ltd | https://commons.wikimedia.org/wiki/File:William_Lever,_1st_Viscount_Leverhume,_in_1922.jpg | Public domain |
+| people/montgomery-ward | A. Montgomery Ward.jpg | Engraved by Campbell, N. Y. | https://commons.wikimedia.org/wiki/File:A._Montgomery_Ward.jpg | Public domain |
+| people/gustavus-swift | Gustavus Swift enlarged.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Gustavus_Swift_enlarged.jpg | Public domain |
+| people/c-w-post | C.W. Post LCCN2014696048 (cropped).jpg | Bain News Service, publisher | https://commons.wikimedia.org/wiki/File:C.W._Post_LCCN2014696048_(cropped).jpg | Public domain |
+| people/ransom-olds | Olds2.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Olds2.jpg | Public domain |
+| people/samuel-slater | Samuel Slater industrialist.jpg | National Biographical Publishing Company | https://commons.wikimedia.org/wiki/File:Samuel_Slater_industrialist.jpg | Public domain |
+| people/john-h-patterson | John Haynes-Williams (1836-1908) - Sir Robert Lloyd Patterson (1836–1906), DL, JP, FLS - BELUM.U1953 - Ulster Museum.jpg | John Haynes-Williams | https://commons.wikimedia.org/wiki/File:John_Haynes-Williams_(1836-1908)_-_Sir_Robert_Lloyd_Patterson_(1836%E2%80%931906),_DL,_JP,_FLS_-_BELUM.U1953_-_Ulster_Museum.jpg | Public domain |
+| people/philip-armour | Philip Danforth Armour.jpg | Elbert Hubbard - no picture credit | https://commons.wikimedia.org/wiki/File:Philip_Danforth_Armour.jpg | Public domain |
+| people/samuel-insull | Samuel-Insull-Portrait.jpg | William L. Koehne Studio, Chicago | https://commons.wikimedia.org/wiki/File:Samuel-Insull-Portrait.jpg | Public domain |
+| people/stephen-girard | Stephen Girard by JR Lambdin.jpg | JR Lambdin, from a posthumous portrait by B. Otis | https://commons.wikimedia.org/wiki/File:Stephen_Girard_by_JR_Lambdin.jpg | Public domain |
+| people/peter-cooper | Peter Cooper Photograph.jpg | Brown Brothers | https://commons.wikimedia.org/wiki/File:Peter_Cooper_Photograph.jpg | Public domain |
+| people/meyer-guggenheim | Meyer Guggenheim.jpg | ? | https://commons.wikimedia.org/wiki/File:Meyer_Guggenheim.jpg | Public domain |
+| people/james-buchanan-duke | BuckDuke.jpg | N/A | https://commons.wikimedia.org/wiki/File:BuckDuke.jpg | Public domain |
+| people/juan-trippe | Juan Trippe with Stratocruiser (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Juan_Trippe_with_Stratocruiser_(cropped).jpg | Public domain |
+| people/jeffrey-katzenberg | Jeffrey Katzenberg (52166167548) (cropped).jpg | Collision Conf | https://commons.wikimedia.org/wiki/File:Jeffrey_Katzenberg_(52166167548)_(cropped).jpg | CC BY 2.0 |
+| people/louis-b-mayer | Louis B Mayer cropped.jpg | Louis_B_Mayer_and_Joan_Crawford.jpg: Los Angeles Times
+derivative work: Sherool (talk) | https://commons.wikimedia.org/wiki/File:Louis_B_Mayer_cropped.jpg | CC BY 4.0 |
+| people/samuel-goldwyn | Samuel Goldwyn (SAYRE 2218).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Samuel_Goldwyn_(SAYRE_2218).jpg | Public domain |
+| people/adolph-zukor | Adolph Zukor by Apeda 1922.jpg | Adolph Zukor, Paramount Pictures, Skydance | https://commons.wikimedia.org/wiki/File:Adolph_Zukor_by_Apeda_1922.jpg | Public domain |
+| people/vince-mcmahon | Vince McMahon 2.jpg | Airman 1st Class Nicholas Pilch | https://commons.wikimedia.org/wiki/File:Vince_McMahon_2.jpg | Public domain |
+| people/j-willard-marriott | J Willard Marriott.jpg | USGov-DOL | https://commons.wikimedia.org/wiki/File:J_Willard_Marriott.jpg | Public domain |
+| people/russell-simmons | Russell Simmons 2012 Shankbone.JPG | David Shankbone | https://commons.wikimedia.org/wiki/File:Russell_Simmons_2012_Shankbone.JPG | CC BY 3.0 |
+| people/fred-deluca | Fred De Luca 2011-03-09 001.jpg | Subway | https://commons.wikimedia.org/wiki/File:Fred_De_Luca_2011-03-09_001.jpg | CC BY 3.0 |
+| people/michael-eisner | MichaelEisnerOct10.jpg | Ed Schipul | https://commons.wikimedia.org/wiki/File:MichaelEisnerOct10.jpg | CC BY-SA 2.0 |
+| people/sumner-redstone | Sumner Redstone (cropped)(b).jpg | Kingkongphoto &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:Sumner_Redstone_(cropped)(b).jpg | CC BY-SA 2.0 |
+| people/bill-bowerman | Bill Bowerman.jpg | University of Oregon | https://commons.wikimedia.org/wiki/File:Bill_Bowerman.jpg | Public domain |
+| people/pierre-cardin | Pierre Cardin 1978 (cropped).JPG | News service | https://commons.wikimedia.org/wiki/File:Pierre_Cardin_1978_(cropped).JPG | Public domain |
+| people/guy-laliberte | Guy Laliberte WPT.jpg | Photos by flipchip / LasVegasVegas.com | https://commons.wikimedia.org/wiki/File:Guy_Laliberte_WPT.jpg | CC BY-SA 3.0 |
+| people/steve-wynn | Huntley-Wynn-CROP.jpg | User1964; Cropped by User:Bobak | https://commons.wikimedia.org/wiki/File:Huntley-Wynn-CROP.jpg | CC BY-SA 3.0 |
+| people/s-s-kresge | Sebastian S. Kresge.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:Sebastian_S._Kresge.jpg | Public domain |
+| people/john-wanamaker | John Wanamaker.jpg | Bain News Service, publisher. | https://commons.wikimedia.org/wiki/File:John_Wanamaker.jpg | Public domain |
+| people/frank-perdue | Secretary Perdue tour and round table at Jane Addams Resource Corporation (20200305-FNS-LSC-0843).jpg | USDAgov | https://commons.wikimedia.org/wiki/File:Secretary_Perdue_tour_and_round_table_at_Jane_Addams_Resource_Corporation_(20200305-FNS-LSC-0843).jpg | Public domain |
+| people/robert-mondavi | Robert Mondavi (1971) (cropped).jpg | San Fernando Valley Pub. Co. | https://commons.wikimedia.org/wiki/File:Robert_Mondavi_(1971)_(cropped).jpg | Public domain |
+| people/masaru-ibuka | Ibuka Masaru at Sony.png | Graham1250 | https://commons.wikimedia.org/wiki/File:Ibuka_Masaru_at_Sony.png | CC0 |
+| people/tom-ford | Tom Ford cropped 2009.jpg | nicolas genin from Paris, France | https://commons.wikimedia.org/wiki/File:Tom_Ford_cropped_2009.jpg | CC BY-SA 2.0 |
+| people/john-delorean | John DeLorean.jpg | Bernard Gotfryd | https://commons.wikimedia.org/wiki/File:John_DeLorean.jpg | Public domain |
+| people/roy-o-disney | Roy O. Disney with Company at Press Conference.jpg | Florida Development Commission | https://commons.wikimedia.org/wiki/File:Roy_O._Disney_with_Company_at_Press_Conference.jpg | Public domain |
+| people/ahmet-ertegun | Ahmet Ertegun (cropped).jpg | William P. Gottlieb | https://commons.wikimedia.org/wiki/File:Ahmet_Ertegun_(cropped).jpg | Public domain |
+| people/carl-laemmle | Carl Laemmle holding an Oscar trophy, 1930 Retouched.jpg | Los Angeles Times | https://commons.wikimedia.org/wiki/File:Carl_Laemmle_holding_an_Oscar_trophy,_1930_Retouched.jpg | Public domain |
+| people/darryl-f-zanuck | Darryl F. Zanuck 1964.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Darryl_F._Zanuck_1964.jpg | Public domain |
+| people/david-o-selznick | DavidSelznick.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:DavidSelznick.jpg | Public domain |
+| people/dana-white | Ilham Aliyev received Dana White, June 2025 (3x4 cropped and rotated on White).jpg | Press Service of the President of the Republic of Azerbaijan | https://commons.wikimedia.org/wiki/File:Ilham_Aliyev_received_Dana_White,_June_2025_(3x4_cropped_and_rotated_on_White).jpg | CC BY 4.0 |
+| people/valentino-garavani | Valentino (cropped).jpg | Georges Biard | https://commons.wikimedia.org/wiki/File:Valentino_(cropped).jpg | CC BY-SA 3.0 |
+| people/jack-daniel | Jasper "Jack" Daniel.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Jasper_%22Jack%22_Daniel.jpg | Public domain |
+| people/horace-dodge | Horace Elgin Dodge.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Horace_Elgin_Dodge.jpg | Public domain |
+| people/william-fox | William Fox 1921.jpg | 20th Century Studios | https://commons.wikimedia.org/wiki/File:William_Fox_1921.jpg | Public domain |
+| people/ernest-gallo | Old English libraries; the making, collection and use of books during the middle ages (1912) (14784556095).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Old_English_libraries;_the_making,_collection_and_use_of_books_during_the_middle_ages_(1912)_(14784556095).jpg | No restrictions |
+| people/don-king | Don King by Gage Skidmore.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Don_King_by_Gage_Skidmore.jpg | CC BY-SA 3.0 |
+| people/jim-sinegal | James Sinegal (cropped).jpg | US Department of Labor | https://commons.wikimedia.org/wiki/File:James_Sinegal_(cropped).jpg | Public domain |
+| people/walter-knott | RonaldReaganWalterCorinaKnott1971 (cropped).jpg | Author unknown; Photo courtesy Orange County Archives | https://commons.wikimedia.org/wiki/File:RonaldReaganWalterCorinaKnott1971_(cropped).jpg | CC BY-SA 4.0 |
+| people/henry-leland | Henry Leland.jpg | ? | https://commons.wikimedia.org/wiki/File:Henry_Leland.jpg | Public domain |
+| people/jerry-bruckheimer | Jerry Bruckheimer 2022.jpg | U.S. Navy photo by Mass Communication Specialist 2nd Class Olympia O. McCoy | https://commons.wikimedia.org/wiki/File:Jerry_Bruckheimer_2022.jpg | Public domain |
+| people/norman-lear | Norman Lear Jeanne Wolf 1977.jpg | PBS Television | https://commons.wikimedia.org/wiki/File:Norman_Lear_Jeanne_Wolf_1977.jpg | Public domain |
+| people/arthur-blank | Arthur Blank 2016.jpg | Thomson200 | https://commons.wikimedia.org/wiki/File:Arthur_Blank_2016.jpg | CC0 |
+| people/clarence-birdseye | Clarence Birdseye 1930.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Clarence_Birdseye_1930.jpg | Public domain |
+| people/les-wexner | Les Wexner deposition (cropped).png | Oversight Committee | https://commons.wikimedia.org/wiki/File:Les_Wexner_deposition_(cropped).png | Public domain |
+| people/hal-roach | WP Hal Roach 1920 (cropped).jpg | Anonymous photographer, not identified anywhere | https://commons.wikimedia.org/wiki/File:WP_Hal_Roach_1920_(cropped).jpg | Public domain |
+| people/jesse-lasky | Jesse-lasky-1915.jpg | J.A. Aberdeen | https://commons.wikimedia.org/wiki/File:Jesse-lasky-1915.jpg | Public domain |
+| people/pierre-simon-laplace | Laplace, Pierre-Simon, marquis de.jpg | James Posselwhite | https://commons.wikimedia.org/wiki/File:Laplace,_Pierre-Simon,_marquis_de.jpg | Public domain |
+| people/pierre-de-fermat | Pierre de Fermat.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Pierre_de_Fermat.jpg | Public domain |
+| people/christiaan-huygens | Caspar Netscher - Christiaan Huygens, the astronomer, 1671.jpg | Caspar Netscher | https://commons.wikimedia.org/wiki/File:Caspar_Netscher_-_Christiaan_Huygens,_the_astronomer,_1671.jpg | Public domain |
+| people/william-herschel | William Herschel01.jpg | Lemuel Francis Abbott | https://commons.wikimedia.org/wiki/File:William_Herschel01.jpg | Public domain |
+| people/robert-boyle | Robert Boyle by Johann Kerseboom.jpg | Johann Kerseboom (died 1708) | https://commons.wikimedia.org/wiki/File:Robert_Boyle_by_Johann_Kerseboom.jpg | Public domain |
+| people/john-dalton | John Dalton by Thomas Phillips, 1835.jpg | Thomas Phillips | https://commons.wikimedia.org/wiki/File:John_Dalton_by_Thomas_Phillips,_1835.jpg | Public domain |
+| people/humphry-davy | Sir Humphry Davy, Bt by Thomas Phillips.jpg | Thomas Phillips | https://commons.wikimedia.org/wiki/File:Sir_Humphry_Davy,_Bt_by_Thomas_Phillips.jpg | Public domain |
+| people/james-prescott-joule | Joule James sitting.jpg | Henry Roscoe | https://commons.wikimedia.org/wiki/File:Joule_James_sitting.jpg | Public domain |
+| people/lord-kelvin | Sir William Thomson, Baron Kelvin by T. & R. Annan & Sons.jpg | T. &amp; R. Annan &amp; Sons; restored by Adam Cuerden[1] | https://commons.wikimedia.org/wiki/File:Sir_William_Thomson,_Baron_Kelvin_by_T._%26_R._Annan_%26_Sons.jpg | Public domain |
+| people/heinrich-hertz | HEINRICH HERTZ.JPG | Robert Krewaldt, Kaiserplatz 16, Bonn | https://commons.wikimedia.org/wiki/File:HEINRICH_HERTZ.JPG | Public domain |
+| people/andre-marie-ampere | Ampere Andre 1825.jpg | Ambroise Tardieu | https://commons.wikimedia.org/wiki/File:Ampere_Andre_1825.jpg | Public domain |
+| people/georg-ohm | Georg Simon Ohm (1789-1854).jpg | Original:  unknown | https://commons.wikimedia.org/wiki/File:Georg_Simon_Ohm_(1789-1854).jpg | Public domain |
+| people/ludwig-boltzmann | Boltzmann2 (signature cropped out).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Boltzmann2_(signature_cropped_out).jpg | Public domain |
+| people/max-born | Max Born.jpg | ? | https://commons.wikimedia.org/wiki/File:Max_Born.jpg | Public domain |
+| people/bernhard-riemann | Georg Friedrich Bernhard Riemann.jpeg | ? | https://commons.wikimedia.org/wiki/File:Georg_Friedrich_Bernhard_Riemann.jpeg | Public domain |
+| people/georg-cantor | Georg Cantor (Porträt).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Georg_Cantor_(Portr%C3%A4t).jpg | Public domain |
+| people/henri-poincare | PSM V82 D416 Henri Poincare.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:PSM_V82_D416_Henri_Poincare.png | Public domain |
+| people/john-nash | John Forbes Nash, Jr. by Peter Badge.jpg | Peter Badge / Typos1 | https://commons.wikimedia.org/wiki/File:John_Forbes_Nash,_Jr._by_Peter_Badge.jpg | CC BY-SA 3.0 |
+| people/paul-erdos | Erdos budapest fall 1992 (cropped).jpg | Kmhkmh | https://commons.wikimedia.org/wiki/File:Erdos_budapest_fall_1992_(cropped).jpg | CC BY 3.0 |
+| people/george-boole | Portrait of George Boole.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Portrait_of_George_Boole.png | Public domain |
+| people/joseph-fourier | Fourier2 - restoration1.jpg | Julien-Léopold Boilly | https://commons.wikimedia.org/wiki/File:Fourier2_-_restoration1.jpg | Public domain |
+| people/alfred-wegener | Alfred Wegener ca.1924-30.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Alfred_Wegener_ca.1924-30.jpg | Public domain |
+| people/murray-gell-mann | Murray Gell-Mann - World Economic Forum Annual Meeting 2012 (cropped).jpg | World Economic Forum | https://commons.wikimedia.org/wiki/File:Murray_Gell-Mann_-_World_Economic_Forum_Annual_Meeting_2012_(cropped).jpg | CC BY-SA 2.0 |
+| people/edward-teller | EdwardTeller1958 fewer smudges (cropped).jpg | Lawrence Livermore National Laboratory, restored by w:User:Greg L, Papa Lima Whiskey | https://commons.wikimedia.org/wiki/File:EdwardTeller1958_fewer_smudges_(cropped).jpg | CC BY-SA 3.0 |
+| people/hans-bethe | Hans Bethe.jpg | Los Alamos National Laboratory | https://commons.wikimedia.org/wiki/File:Hans_Bethe.jpg | Attribution |
+| people/otto-hahn | Otto Hahn 1970.jpg | Basch, [...] / Opdracht Anefo | https://commons.wikimedia.org/wiki/File:Otto_Hahn_1970.jpg | CC BY-SA 3.0 nl |
+| people/henri-becquerel | Paul Nadar - Henri Becquerel.jpg | Paul Nadar / Adam Cuerden | https://commons.wikimedia.org/wiki/File:Paul_Nadar_-_Henri_Becquerel.jpg | Public domain |
+| people/joseph-priestley | Joseph Priestley (NPG).jpg | James Sharples | https://commons.wikimedia.org/wiki/File:Joseph_Priestley_(NPG).jpg | Public domain |
+| people/robert-bunsen | Robert Wilhelm Bunsen (HeidICON 53016) (cropped).jpg | UnknownUnknown | https://commons.wikimedia.org/wiki/File:Robert_Wilhelm_Bunsen_(HeidICON_53016)_(cropped).jpg | CC BY-SA 4.0 |
+| people/fred-hoyle | Fred Hoyle 1967.jpg | AIP Emilio Segrè Visual Archives, Clayton Collection | https://commons.wikimedia.org/wiki/File:Fred_Hoyle_1967.jpg | ? |
+| people/arthur-eddington | Arthur Stanley Eddington.jpg | George Grantham Bain Collection, Library of Congress Prints and Photographs Division Washington, D.C. | https://commons.wikimedia.org/wiki/File:Arthur_Stanley_Eddington.jpg | Public domain |
+| people/ptolemy | Ptolemy 1476 with armillary sphere model.jpg | Justus van Gent / Pedro Berruguete | https://commons.wikimedia.org/wiki/File:Ptolemy_1476_with_armillary_sphere_model.jpg | Public domain |
+| people/fritz-haber | Portret van Professor Fritz Haber, een chemicus uit Duitsland (foto 1918- 1934), SFA002023057.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Portret_van_Professor_Fritz_Haber,_een_chemicus_uit_Duitsland_(foto_1918-_1934),_SFA002023057.jpg | Public domain |
+| people/stephen-wolfram | Stephen Wolfram PR (cropped).jpg | Stephen Wolfram's PR team/Stephen Faust | https://commons.wikimedia.org/wiki/File:Stephen_Wolfram_PR_(cropped).jpg | CC BY-SA 3.0 |
+| people/satyendra-nath-bose | SatyenBose1925.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:SatyenBose1925.jpg | Public domain |
+| people/demis-hassabis | Demis Hassabis, 2024 Nobel Prize Laureate in Chemistry 7 (cropped).jpg | John Sears | https://commons.wikimedia.org/wiki/File:Demis_Hassabis,_2024_Nobel_Prize_Laureate_in_Chemistry_7_(cropped).jpg | CC BY-SA 4.0 |
+| people/john-backus | John Backus 2.jpg | PIerre.Lescanne | https://commons.wikimedia.org/wiki/File:John_Backus_2.jpg | CC BY-SA 4.0 |
+| people/joseph-louis-lagrange | Lagrange crop.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Lagrange_crop.jpg | CC0 |
+| people/eratosthenes | Portrait of Eratosthenes.png | ? | https://commons.wikimedia.org/wiki/File:Portrait_of_Eratosthenes.png | Public domain |
+| people/amedeo-avogadro | Amadeo Avogadro.png | The original uploader was Anton at German Wikipedia. | https://commons.wikimedia.org/wiki/File:Amadeo_Avogadro.png | Public domain |
+| people/henry-cavendish | Henry Cavendish NPG cropped.png | Christian Rosenberg, John Weale | https://commons.wikimedia.org/wiki/File:Henry_Cavendish_NPG_cropped.png | Public domain |
+| people/charles-lyell | Charles Lyell00.jpg | George J. Stodart | https://commons.wikimedia.org/wiki/File:Charles_Lyell00.jpg | Public domain |
+| people/leo-szilard | Leo Szilard-cropped.png | unknown photographer Furfur | https://commons.wikimedia.org/wiki/File:Leo_Szilard-cropped.png | Public domain |
+| people/john-bardeen | Bardeen.jpg | Nobel foundation | https://commons.wikimedia.org/wiki/File:Bardeen.jpg | Public domain |
+| people/clyde-tombaugh | Clyde W. Tombaugh.jpeg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Clyde_W._Tombaugh.jpeg | Public domain |
+| people/christian-doppler | Christian Doppler.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Christian_Doppler.jpg | Public domain |
+| people/robert-millikan | Millikan.jpg | Nobel foundation | https://commons.wikimedia.org/wiki/File:Millikan.jpg | Public domain |
+| people/benoit-mandelbrot | Benoit Mandelbrot, TED 2010 (3x4 cropped).jpg | Steve Jurvetson | https://commons.wikimedia.org/wiki/File:Benoit_Mandelbrot,_TED_2010_(3x4_cropped).jpg | CC BY 2.0 |
+| people/hendrik-lorentz | Nobelprijswinnaars. H.A. Lorentz (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Nobelprijswinnaars._H.A._Lorentz_(cropped).jpg | PDM-owner |
+| people/karl-landsteiner | Karl Landsteiner nobel.jpg | Bachrach Studios | https://commons.wikimedia.org/wiki/File:Karl_Landsteiner_nobel.jpg | Public domain |
+| people/walter-reed | WalterReed.jpeg | Unidentified photographer | https://commons.wikimedia.org/wiki/File:WalterReed.jpeg | Public domain |
+| people/william-osler | William Osler c1912.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:William_Osler_c1912.jpg | CC BY 4.0 |
+| people/harvey-cushing | Harvey Williams Cushing 1938b.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Harvey_Williams_Cushing_1938b.jpg | CC BY 4.0 |
+| people/alexis-carrel | Alexis Carrel 02.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Alexis_Carrel_02.jpg | Public domain |
+| people/rudolf-virchow | Rudolf Virchow NLM3.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Rudolf_Virchow_NLM3.jpg | Public domain |
+| people/hans-selye | Portrait Hans Selye.jpg | Jean-Paul Rioux | https://commons.wikimedia.org/wiki/File:Portrait_Hans_Selye.jpg | CC BY-SA 4.0 |
+| people/sanjay-gupta | Sanjay Gupta (cropped).jpg | Asealy77 | https://commons.wikimedia.org/wiki/File:Sanjay_Gupta_(cropped).jpg | CC BY-SA 4.0 |
+| people/mehmet-oz | CMS Admin Dr Mehmet Oz.png | United States Centers for Medicare and Medicaid | https://commons.wikimedia.org/wiki/File:CMS_Admin_Dr_Mehmet_Oz.png | Public domain |
+| people/atul-gawande | Atul Gawande, USAID Assistant Administrator.jpg | United States Agency for International Development | https://commons.wikimedia.org/wiki/File:Atul_Gawande,_USAID_Assistant_Administrator.jpg | Public domain |
+| people/francis-collins | Francis Collins in 2026 A.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Francis_Collins_in_2026_A.jpg | CC BY-SA 4.0 |
+| people/craig-venter | Craigventer2.jpg | Article by Liza Gross, but no photo credit given | https://commons.wikimedia.org/wiki/File:Craigventer2.jpg | CC BY 2.5 |
+| people/alfred-kinsey | Alfred Kinsey 1955.jpg | Unknown (Mondadori Publishers) | https://commons.wikimedia.org/wiki/File:Alfred_Kinsey_1955.jpg | Public domain |
+| people/erik-erikson | Erik Erikson.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Erik_Erikson.jpg | Public domain |
+| people/john-bowlby | Group Portrait, Council of the Royal College of Surgeons Wellcome M0017796.jpg | ? | https://commons.wikimedia.org/wiki/File:Group_Portrait,_Council_of_the_Royal_College_of_Surgeons_Wellcome_M0017796.jpg | CC BY 4.0 |
+| people/philip-zimbardo | 51 Professor Zimbardo in Wrocław 2019 (cropped).jpg | Celina Strzelecka | https://commons.wikimedia.org/wiki/File:51_Professor_Zimbardo_in_Wroc%C5%82aw_2019_(cropped).jpg | CC BY-SA 4.0 |
+| people/martin-seligman | Martin Seligman Philadelphia 2009.jpg | U.S. Department of Defense photo by D. Myles Cullen, U.S. Army/Released. | https://commons.wikimedia.org/wiki/File:Martin_Seligman_Philadelphia_2009.jpg | Public domain |
+| people/gerald-durrell | Gerald Durrell, Askania Nova (cropped).jpg | Byron Patchett | https://commons.wikimedia.org/wiki/File:Gerald_Durrell,_Askania_Nova_(cropped).jpg | CC BY-SA 3.0 |
+| people/aaron-beck | Liber Brunensis 1942, Aaron T. Beck.jpg | Uncredited photographer | https://commons.wikimedia.org/wiki/File:Liber_Brunensis_1942,_Aaron_T._Beck.jpg | Public domain |
+| people/jean-martin-charcot | Jean-Martin Charcot.jpg | Unidentified photographer | https://commons.wikimedia.org/wiki/File:Jean-Martin_Charcot.jpg | Public domain |
+| people/thomas-henry-huxley | Thomas Henry Huxley. Photograph by Lock & Whitfield. Wellcome V0026596.jpg | ? | https://commons.wikimedia.org/wiki/File:Thomas_Henry_Huxley._Photograph_by_Lock_%26_Whitfield._Wellcome_V0026596.jpg | CC BY 4.0 |
+| people/john-james-audubon | John James Audubon 1826.jpg | John Syme | https://commons.wikimedia.org/wiki/File:John_James_Audubon_1826.jpg | Public domain |
+| people/frederick-sanger | Frederick Sanger2.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Frederick_Sanger2.jpg | Public domain |
+| people/ronald-ross | Ronald Ross.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Ronald_Ross.jpg | Public domain |
+| people/wilder-penfield | Wilder Graves Penfield.jpg | United States National Library of Medicine | https://commons.wikimedia.org/wiki/File:Wilder_Graves_Penfield.jpg | Public domain |
+| people/paul-ekman | Paul Ekman (cropped).jpg | Paul Ekman Group, LLC | https://commons.wikimedia.org/wiki/File:Paul_Ekman_(cropped).jpg | CC BY-SA 3.0 |
+| people/godfrey-hounsfield | Godfrey Hounsfield.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Godfrey_Hounsfield.jpg | Public domain |
+| people/howard-florey | Sir Howard Florey.jpg | Julian Smith | https://commons.wikimedia.org/wiki/File:Sir_Howard_Florey.jpg | Public domain |
+| people/kary-mullis | Kary Mullis.jpg | Dona Mapston | https://commons.wikimedia.org/wiki/File:Kary_Mullis.jpg | CC BY-SA 3.0 |
+| people/john-snow | John Snow.jpg | ? | https://commons.wikimedia.org/wiki/File:John_Snow.jpg | Public domain |
+| people/eric-kandel | Eric Kandel 01.JPG | Bengt Oberger | https://commons.wikimedia.org/wiki/File:Eric_Kandel_01.JPG | CC BY-SA 4.0 |
+| people/ben-carson | Ben Carson USDA.jpg | U.S. Department of Agriculture | https://commons.wikimedia.org/wiki/File:Ben_Carson_USDA.jpg | Public domain |
+| people/john-hunter | John Hunter by John Jackson.jpg | anonymous | https://commons.wikimedia.org/wiki/File:John_Hunter_by_John_Jackson.jpg | Public domain |
+| people/william-halsted | William Stewart Halsted.jpg | John H. Stocksdale | https://commons.wikimedia.org/wiki/File:William_Stewart_Halsted.jpg | Public domain |
+| people/robert-sapolsky | Robert Sapolsky in 2023.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Robert_Sapolsky_in_2023.jpg | CC BY-SA 4.0 |
+| people/louis-agassiz | Louis Agassiz H6.jpg | William Shaw Warren | https://commons.wikimedia.org/wiki/File:Louis_Agassiz_H6.jpg | Public domain |
+| people/joseph-murray | Portrait of Joseph Count of Murray de Melgum.jpg | Antoine-Alexandre-Joseph Cardon | https://commons.wikimedia.org/wiki/File:Portrait_of_Joseph_Count_of_Murray_de_Melgum.jpg | CC0 |
+| people/ernst-haeckel | Ernst Haeckel 5.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Ernst_Haeckel_5.jpg | Public domain |
+| people/william-t-g-morton | WTG Morton.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:WTG_Morton.jpg | Public domain |
+| people/emil-kraepelin | Emil Kraepelin 1926.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Emil_Kraepelin_1926.jpg | Public domain |
+| people/peter-scott | Peter scott in 1954 arp.jpg | Arpingstone | https://commons.wikimedia.org/wiki/File:Peter_scott_in_1954_arp.jpg | Public domain |
+| people/wilhelm-wundt | Wilhelm Wundt.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Wilhelm_Wundt.jpg | Public domain |
+| people/gene-kranz | Gene Kranz portrait.jpg | NASA | https://commons.wikimedia.org/wiki/File:Gene_Kranz_portrait.jpg | Public domain |
+| people/otto-lilienthal | Otto-lilienthal.jpg | Photographer: A. Regis | https://commons.wikimedia.org/wiki/File:Otto-lilienthal.jpg | Public domain |
+| people/george-cayley | George Cayley.jpg | Henry Perronet Briggs | https://commons.wikimedia.org/wiki/File:George_Cayley.jpg | Public domain |
+| people/anthony-fokker | Anthony Fokker 1912.jpg | Fritz Heuschkel the Elder | https://commons.wikimedia.org/wiki/File:Anthony_Fokker_1912.jpg | Public domain |
+| people/donald-douglas | Donald W. Douglas speaks at City Hall.jpg | Los Angeles Times | https://commons.wikimedia.org/wiki/File:Donald_W._Douglas_speaks_at_City_Hall.jpg | CC BY 4.0 |
+| people/jack-northrop | Jack Northrop.jpg | United States Air Force | https://commons.wikimedia.org/wiki/File:Jack_Northrop.jpg | Public domain |
+| people/hugo-junkers | Hugo Junkers 1920.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Hugo_Junkers_1920.jpg | Public domain |
+| people/samuel-colt | Samuel Colt engraving by John Chester Buttre, c1855.jpg | John Chester Buttre (1821-1893)[1] | https://commons.wikimedia.org/wiki/File:Samuel_Colt_engraving_by_John_Chester_Buttre,_c1855.jpg | Public domain |
+| people/ferdinand-porsche | Bundesarchiv Bild 183-2005-1017-525, Dr. Ferdinand Porsche.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-2005-1017-525,_Dr._Ferdinand_Porsche.jpg | CC BY-SA 3.0 de |
+| people/taiichi-ohno | Ohno-Taiichi-1.jpg | トヨタ自動車工業株式会社社史編集委員会 | https://commons.wikimedia.org/wiki/File:Ohno-Taiichi-1.jpg | Public domain |
+| people/buckminster-fuller | BuckminsterFuller1.jpg | en:User:Edgy01 (Dan Lindsay) | https://commons.wikimedia.org/wiki/File:BuckminsterFuller1.jpg | CC BY 3.0 |
+| people/william-shockley | Shockley.jpg | Nobel foundation | https://commons.wikimedia.org/wiki/File:Shockley.jpg | Public domain |
+| people/dean-kamen | Dean Kamen at MAGNET in Cleveland - 2025 (cropped).jpg | US Department of Education | https://commons.wikimedia.org/wiki/File:Dean_Kamen_at_MAGNET_in_Cleveland_-_2025_(cropped).jpg | CC BY 4.0 |
+| people/thomas-telford | Henry Raeburn (1756-1823) - Thomas Telford (1757–1834) - LL 3147 - Lady Lever Art Gallery.jpg | Henry Raeburn | https://commons.wikimedia.org/wiki/File:Henry_Raeburn_(1756-1823)_-_Thomas_Telford_(1757%E2%80%931834)_-_LL_3147_-_Lady_Lever_Art_Gallery.jpg | Public domain |
+| people/konrad-zuse | Konrad Zuse (1992).jpg | Wolfgang Hunscher, Dortmund | https://commons.wikimedia.org/wiki/File:Konrad_Zuse_(1992).jpg | CC BY-SA 3.0 |
+| people/vannevar-bush | Vannevar Bush, 1938, Harris & Ewing (cropped).jpg | Harris &amp; Ewing | https://commons.wikimedia.org/wiki/File:Vannevar_Bush,_1938,_Harris_%26_Ewing_(cropped).jpg | Public domain |
+| people/herman-hollerith | Hollerith.jpg | Charles Milton Bell | https://commons.wikimedia.org/wiki/File:Hollerith.jpg | Public domain |
+| people/john-harrison | John Harrison (Gemälde).jpg | Thomas King († circa 1796date QS:P,+1796-00-00T00:00:00Z/9,P1480,Q5727902) | https://commons.wikimedia.org/wiki/File:John_Harrison_(Gem%C3%A4lde).jpg | Public domain |
+| people/thomas-newcomen | Newcomen atmospheric engine animation.gif | Emoscopes | https://commons.wikimedia.org/wiki/File:Newcomen_atmospheric_engine_animation.gif | CC BY 2.5 |
+| people/tommy-flowers | Tommy Flowers.jpg | UnknownUnknown | https://commons.wikimedia.org/wiki/File:Tommy_Flowers.jpg | Public domain |
+| people/chris-kraft | Director at the Johnson Space Center Christopher Columbus Kraft Jr.jpg | NASA | https://commons.wikimedia.org/wiki/File:Director_at_the_Johnson_Space_Center_Christopher_Columbus_Kraft_Jr.jpg | Public domain |
+| people/auguste-piccard | Auguste Piccard.jpg | Planet News (Agence de presse). Agence photographique (commanditaire) | https://commons.wikimedia.org/wiki/File:Auguste_Piccard.jpg | Public domain |
+| people/barnes-wallis | Barnes Wallis (RNV).jpg | Unknown author. | https://commons.wikimedia.org/wiki/File:Barnes_Wallis_(RNV).jpg | Public domain |
+| people/henry-royce | Henry Royce.jpg | ? | https://commons.wikimedia.org/wiki/File:Henry_Royce.jpg | Public domain |
+| people/deke-slayton | Slayton.jpg | NASA | https://commons.wikimedia.org/wiki/File:Slayton.jpg | Public domain |
+| people/joseph-strauss | Admiral Joseph Strauss, three-quarter length portrait, seated, facing left, in uniform LCCN93511289.jpg | Miscellaneous Items in High Demand, PPOC, Library of Congress | https://commons.wikimedia.org/wiki/File:Admiral_Joseph_Strauss,_three-quarter_length_portrait,_seated,_facing_left,_in_uniform_LCCN93511289.jpg | Public domain |
+| people/eero-saarinen | Eero-Saarinen (cropped).jpg | Balthazar Korab | https://commons.wikimedia.org/wiki/File:Eero-Saarinen_(cropped).jpg | Public domain |
+| people/raymond-loewy | Raymond Loewy circa 1956.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Raymond_Loewy_circa_1956.jpg | Public domain |
+| people/joseph-bazalgette | Joseph Bazalgette by Lock & Whitfield.jpg | Lock &amp; Whitfield / Adam Cuerden | https://commons.wikimedia.org/wiki/File:Joseph_Bazalgette_by_Lock_%26_Whitfield.jpg | Public domain |
+| people/john-ericsson | John Ericsson 2.jpg | ? | https://commons.wikimedia.org/wiki/File:John_Ericsson_2.jpg | Public domain |
+| people/gordon-cooper | Gordon Cooper 2.jpg | NASA | https://commons.wikimedia.org/wiki/File:Gordon_Cooper_2.jpg | Public domain |
+| people/glenn-l-martin | Glenn L. Martin in pusher-biplane.jpg | SDASM Archives | https://commons.wikimedia.org/wiki/File:Glenn_L._Martin_in_pusher-biplane.jpg | Public domain |
+| people/frederick-winslow-taylor | Fredrick Winslow Taylor c1907 retouched.png | Gessford (New York) [1] | https://commons.wikimedia.org/wiki/File:Fredrick_Winslow_Taylor_c1907_retouched.png | Public domain |
+| people/robert-bosch | Robert Bosch, 1925.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Robert_Bosch,_1925.jpg | Public domain |
+| people/nikolaus-otto | Nikolaus August Otto.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Nikolaus_August_Otto.png | Public domain |
+| people/santiago-calatrava | Santiago Calatrava (cropped).jpg | Wilson Center | https://commons.wikimedia.org/wiki/File:Santiago_Calatrava_(cropped).jpg | CC BY-SA 3.0 |
+| people/alec-issigonis | Thinktank Birmingham - Issigonis A.jpg | Birmingham Museums Trust | https://commons.wikimedia.org/wiki/File:Thinktank_Birmingham_-_Issigonis_A.jpg | CC BY-SA 4.0 |
+| people/bruce-mclaren | McLarenBruce.jpg | Lothar Spurzem | https://commons.wikimedia.org/wiki/File:McLarenBruce.jpg | CC BY-SA 2.0 de |
+| people/andrei-tupolev | А.Н. Туполев 1944.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:%D0%90.%D0%9D._%D0%A2%D1%83%D0%BF%D0%BE%D0%BB%D0%B5%D0%B2_1944.jpg | Public domain |
+| people/frederick-douglass | Frederick Douglass (circa 1879) (cropped).jpg | George Kendall Warren | https://commons.wikimedia.org/wiki/File:Frederick_Douglass_(circa_1879)_(cropped).jpg | Public domain |
+| people/barack-obama | President Barack Obama.jpg | Official White House Photo by Pete Souza | https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg | Public domain |
+| people/donald-trump | Official Presidential Portrait of President Donald J. Trump (2025).jpg | Daniel Torok | https://commons.wikimedia.org/wiki/File:Official_Presidential_Portrait_of_President_Donald_J._Trump_(2025).jpg | Public domain |
+| people/bernie-sanders | Bernie Sanders February 2026 (cropped).jpg | Anderseidesvik | https://commons.wikimedia.org/wiki/File:Bernie_Sanders_February_2026_(cropped).jpg | CC BY-SA 4.0 |
+| people/james-k-polk | James K. Polk restored (3x4 cropped).jpg | James_Polk.jpg: Brady, Mathew B., 1823 (ca.)-1896, photographer.
+derivative work: Superwikifan (talk) | https://commons.wikimedia.org/wiki/File:James_K._Polk_restored_(3x4_cropped).jpg | Public domain |
+| people/woodrow-wilson | President Woodrow Wilson Harris & Ewing (3x4 cropped b).jpg | Harris &amp; Ewing, photographer | https://commons.wikimedia.org/wiki/File:President_Woodrow_Wilson_Harris_%26_Ewing_(3x4_cropped_b).jpg | Public domain |
+| people/thurgood-marshall | Thurgood-marshall-2.jpg | Robert S. Oakes | https://commons.wikimedia.org/wiki/File:Thurgood-marshall-2.jpg | Public domain |
+| people/robert-e-lee | Robert Edward Lee (3x4 cropped).jpg | Julian Vannerson | https://commons.wikimedia.org/wiki/File:Robert_Edward_Lee_(3x4_cropped).jpg | Public domain |
+| people/william-tecumseh-sherman | Gen. William T. Sherman - NARA - 525970.jpg | Mathew Benjamin Brady | https://commons.wikimedia.org/wiki/File:Gen._William_T._Sherman_-_NARA_-_525970.jpg | Public domain |
+| people/omar-bradley | General of the Army Omar Bradley.jpg | United States Army | https://commons.wikimedia.org/wiki/File:General_of_the_Army_Omar_Bradley.jpg | Public domain |
+| people/norman-schwarzkopf | NormanSchwarzkopf.jpg | Russell Roederer | https://commons.wikimedia.org/wiki/File:NormanSchwarzkopf.jpg | Public domain |
+| people/aaron-burr | Aaron Burr Portrait (cropped).jpg | John Vanderlyn | https://commons.wikimedia.org/wiki/File:Aaron_Burr_Portrait_(cropped).jpg | Public domain |
+| people/john-hancock | John Hancock 1770.jpg | John Singleton Copley | https://commons.wikimedia.org/wiki/File:John_Hancock_1770.jpg | Public domain |
+| people/jesse-jackson | Jesse Jackson, half-length portrait of Jackson seated at a table, July 1, 1983 edit.jpg | Jesse_Jackson,_half-length_portrait_of_Jackson_seated_at_a_table,_July_1,_1983.jpg: Leffler, Warren K.
+derivative work: Fletcher6 (talk) | https://commons.wikimedia.org/wiki/File:Jesse_Jackson,_half-length_portrait_of_Jackson_seated_at_a_table,_July_1,_1983_edit.jpg | Public domain |
+| people/marcus-garvey | Marcus Garvey, "Provisional President of Africa", by the Keystone View Company.jpg | Keystone View Company, restored by Creator:Adam Cuerden | https://commons.wikimedia.org/wiki/File:Marcus_Garvey,_%22Provisional_President_of_Africa%22,_by_the_Keystone_View_Company.jpg | Public domain |
+| people/ted-kennedy | Ted Kennedy, official photo portrait crop.jpg | Ted_Kennedy,_official_photo_portrait.jpg: United States Senate
+derivative work: Tktru (talk) | https://commons.wikimedia.org/wiki/File:Ted_Kennedy,_official_photo_portrait_crop.jpg | Public domain |
+| people/barry-goldwater | Senator Goldwater 1960.jpg | United States Senate | https://commons.wikimedia.org/wiki/File:Senator_Goldwater_1960.jpg | Public domain |
+| people/ralph-bunche | Ralph Bunche 1955.jpg | Bettmann Archive | https://commons.wikimedia.org/wiki/File:Ralph_Bunche_1955.jpg | Public domain |
+| people/earl-warren | Earl Warren.jpg | Harris &amp; Ewing photography firm | https://commons.wikimedia.org/wiki/File:Earl_Warren.jpg | Public domain |
+| people/oliver-wendell-holmes-jr | HOLMES, OLIVER W. JUSTICE (cropped).jpg | Harris &amp; Ewing Collection | https://commons.wikimedia.org/wiki/File:HOLMES,_OLIVER_W._JUSTICE_(cropped).jpg | Public domain |
+| people/louis-brandeis | Brandeisl.jpg | Harris &amp; Ewing | https://commons.wikimedia.org/wiki/File:Brandeisl.jpg | Public domain |
+| people/antonin-scalia | Antonin Scalia Official SCOTUS Portrait.jpg | Collection of the Supreme Court of the United States | https://commons.wikimedia.org/wiki/File:Antonin_Scalia_Official_SCOTUS_Portrait.jpg | Public domain |
+| people/j-edgar-hoover | Hoover-JEdgar-LOC.jpg | Marion S. Trikosko | https://commons.wikimedia.org/wiki/File:Hoover-JEdgar-LOC.jpg | Public domain |
+| people/dick-cheney | 46 Dick Cheney 3x4.jpg | Image from the U.S. Air Force website, but likely made by office of the President. | https://commons.wikimedia.org/wiki/File:46_Dick_Cheney_3x4.jpg | Public domain |
+| people/donald-rumsfeld | Rumsfeld1 (cropped)(b).jpg | Scott Davis, U.S. Army | https://commons.wikimedia.org/wiki/File:Rumsfeld1_(cropped)(b).jpg | Public domain |
+| people/al-sharpton | Al Sharpton speaking at Global Black Economic Forum 2025 (3x4 cropped).jpg | Kolby Ari | https://commons.wikimedia.org/wiki/File:Al_Sharpton_speaking_at_Global_Black_Economic_Forum_2025_(3x4_cropped).jpg | CC BY-SA 4.0 |
+| people/newt-gingrich | Newt Gingrich (52586543166) (cropped).jpg | Gage Skidmore from Surprise, AZ, United States of America | https://commons.wikimedia.org/wiki/File:Newt_Gingrich_(52586543166)_(cropped).jpg | CC BY-SA 2.0 |
+| people/mitt-romney | Mitt Romney official US Senate portrait.jpg | United States Congress | https://commons.wikimedia.org/wiki/File:Mitt_Romney_official_US_Senate_portrait.jpg | Public domain |
+| people/william-jennings-bryan | Portrait of Secretary William Jennings Bryan of Nebraska, 1913.jpeg | Harris &amp; Ewing, photographer | https://commons.wikimedia.org/wiki/File:Portrait_of_Secretary_William_Jennings_Bryan_of_Nebraska,_1913.jpeg | Public domain |
+| people/grover-cleveland | StephenGroverCleveland.jpg | Napoleon Sarony | https://commons.wikimedia.org/wiki/File:StephenGroverCleveland.jpg | Public domain |
+| people/james-garfield | James Abram Garfield, photo portrait seated.jpg | Unknown; part of Brady-Handy Photograph Collection. | https://commons.wikimedia.org/wiki/File:James_Abram_Garfield,_photo_portrait_seated.jpg | Public domain |
+| people/william-mckinley | McKinley (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:McKinley_(cropped).jpg | Public domain |
+| people/martin-van-buren | Martin Van Buren by Mathew Brady c1855-58-(4).jpg | Mathew Benjamin Brady | https://commons.wikimedia.org/wiki/File:Martin_Van_Buren_by_Mathew_Brady_c1855-58-(4).jpg | Public domain |
+| people/zachary-taylor | Zachary Taylor restored and cropped (3.5x4.5 cropped) (2).jpg | Zachary_Taylor_half_plate_daguerreotype_c1843-45.png: unknown, possibly Maguire of New Orleans
+derivative work: Beao | https://commons.wikimedia.org/wiki/File:Zachary_Taylor_restored_and_cropped_(3.5x4.5_cropped)_(2).jpg | Public domain |
+| people/eugene-v-debs | Eugene Debs portrait.jpeg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Eugene_Debs_portrait.jpeg | Public domain |
+| people/huey-long | HueyPLongGesture.jpg | Uncredited news photographer. | https://commons.wikimedia.org/wiki/File:HueyPLongGesture.jpg | Public domain |
+| people/john-brown | 1846-47 John Brown by Augustus Washington (without frame) (Restoration).png | Augustus Washington | https://commons.wikimedia.org/wiki/File:1846-47_John_Brown_by_Augustus_Washington_(without_frame)_(Restoration).png | Public domain |
+| people/jefferson-davis | President-Jefferson-Davis.jpg | Mathew Benjamin Brady | https://commons.wikimedia.org/wiki/File:President-Jefferson-Davis.jpg | Public domain |
+| people/john-c-calhoun | George Peter Alexander Healy - Portrait of John C. Calhoun (ca. 1845) - Google Art Project (cropped).jpg | George Peter Alexander Healy | https://commons.wikimedia.org/wiki/File:George_Peter_Alexander_Healy_-_Portrait_of_John_C._Calhoun_(ca._1845)_-_Google_Art_Project_(cropped).jpg | Public domain |
+| people/robert-mcnamara | Robert McNamara official portrait.jpg | DoD photo by Oscar Porter, U.S. Army. | https://commons.wikimedia.org/wiki/File:Robert_McNamara_official_portrait.jpg | Public domain |
+| people/stokely-carmichael | Kwame Ture at a 1966 Mississippi press conference (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Kwame_Ture_at_a_1966_Mississippi_press_conference_(cropped).jpg | Public domain |
+| people/andrew-young | Andrew Young 1984 (932-9363).jpg | Rob Croes for Anefo | https://commons.wikimedia.org/wiki/File:Andrew_Young_1984_(932-9363).jpg | CC0 |
+| people/a-philip-randolph | A. Philip Randolph 1963 NYWTS.jpg | John Bottega, NYWTS staff photographer | https://commons.wikimedia.org/wiki/File:A._Philip_Randolph_1963_NYWTS.jpg | Public domain |
+| people/stonewall-jackson | Jackson-Stonewall-LOC.jpg | ? | https://commons.wikimedia.org/wiki/File:Jackson-Stonewall-LOC.jpg | Public domain |
+| people/sam-houston | SHouston 2.jpg | Oldag07 (talk) | https://commons.wikimedia.org/wiki/File:SHouston_2.jpg | Public domain |
+| people/joseph-mccarthy | Joseph McCarthy adjusted.jpg | United Press | https://commons.wikimedia.org/wiki/File:Joseph_McCarthy_adjusted.jpg | Public domain |
+| people/huey-newton | Huey Newton, Black Panther Minister of Defense - Black Panther poster.jpg | Adam Cuerden | https://commons.wikimedia.org/wiki/File:Huey_Newton,_Black_Panther_Minister_of_Defense_-_Black_Panther_poster.jpg | Public domain |
+| people/clarence-darrow | Clarence Darrow cph.3b31130.jpg | Underwood &amp; Underwood | https://commons.wikimedia.org/wiki/File:Clarence_Darrow_cph.3b31130.jpg | Public domain |
+| people/george-wallace | George Wallace (D-AL) (cropped).jpg | Louis Fabian Bachrach Jr. | https://commons.wikimedia.org/wiki/File:George_Wallace_(D-AL)_(cropped).jpg | Public domain |
+| people/joseph-stalin | StalinCropped1943.jpg | Franklin D. Roosevelt Library Public Domain Photographs | https://commons.wikimedia.org/wiki/File:StalinCropped1943.jpg | Public domain |
+| people/philip-ii-of-spain | Portrait of Philip II of Spain by Sofonisba Anguissola - 002b.jpg | Sofonisba Anguissola | https://commons.wikimedia.org/wiki/File:Portrait_of_Philip_II_of_Spain_by_Sofonisba_Anguissola_-_002b.jpg | Public domain |
+| people/lorenzo-de-medici | Lorenzo de Medici.jpg | Workshop of Bronzino | https://commons.wikimedia.org/wiki/File:Lorenzo_de_Medici.jpg | Public domain |
+| people/william-pitt-the-younger | OlderPittThe Younger.jpg | John Hoppner | https://commons.wikimedia.org/wiki/File:OlderPittThe_Younger.jpg | Public domain |
+| people/robert-walpole | Robert-Walpole-1st-Earl-of-Orford.jpg | Studio of Jean-Baptiste van Loo | https://commons.wikimedia.org/wiki/File:Robert-Walpole-1st-Earl-of-Orford.jpg | Public domain |
+| people/walter-raleigh | Sir Walter Ralegh by 'H' monogrammist.jpg | anonymous | https://commons.wikimedia.org/wiki/File:Sir_Walter_Ralegh_by_%27H%27_monogrammist.jpg | Public domain |
+| people/georges-clemenceau | Georges Clemenceau par Nadar.jpg | Paul Nadar | https://commons.wikimedia.org/wiki/File:Georges_Clemenceau_par_Nadar.jpg | Public domain |
+| people/leonid-brezhnev | Leonid Brezhnev, Staatshoofden, portretten, Bestanddeelnr 925-6564 (cropped)(2).jpg | Vladimir Musaelyan | https://commons.wikimedia.org/wiki/File:Leonid_Brezhnev,_Staatshoofden,_portretten,_Bestanddeelnr_925-6564_(cropped)(2).jpg | CC0 |
+| people/georges-danton | Anonyme - Portrait de Georges Danton (1759-1794), orateur et homme politique - P712 - musée Carnavalet.jpg | anonymous | https://commons.wikimedia.org/wiki/File:Anonyme_-_Portrait_de_Georges_Danton_(1759-1794),_orateur_et_homme_politique_-_P712_-_mus%C3%A9e_Carnavalet.jpg | CC0 |
+| people/nicholas-ii | Nicholas II, Russian Emperor (cropped 2).jpg | Unknown author (originally uploaded to Wikimedia Commons on 22 August 2012 by Peruanec) | https://commons.wikimedia.org/wiki/File:Nicholas_II,_Russian_Emperor_(cropped_2).jpg | Public domain |
+| people/alexander-kerensky | Alexander Kerensky 1917 Crop.jpg | Karl Bulla | https://commons.wikimedia.org/wiki/File:Alexander_Kerensky_1917_Crop.jpg | Public domain |
+| people/richard-iii | Richard III portrait.jpg | Barthel ii | https://commons.wikimedia.org/wiki/File:Richard_III_portrait.jpg | Public domain |
+| people/louis-xvi | Antoine-François Callet - Louis XVI, roi de France et de Navarre (1754-1793), revêtu du grand costume royal en 1779 - Google Art Project.jpg | Antoine-François Callet | https://commons.wikimedia.org/wiki/File:Antoine-Fran%C3%A7ois_Callet_-_Louis_XVI,_roi_de_France_et_de_Navarre_(1754-1793),_rev%C3%AAtu_du_grand_costume_royal_en_1779_-_Google_Art_Project.jpg | Public domain |
+| people/frederick-barbarossa | Friedrich I. Barbarossa.jpg | Montecappio | https://commons.wikimedia.org/wiki/File:Friedrich_I._Barbarossa.jpg | Public domain |
+| people/harold-godwinson | Bayeux tapestry stitches detail..jpg | ~ | https://commons.wikimedia.org/wiki/File:Bayeux_tapestry_stitches_detail..jpg | Public domain |
+| people/robert-peel | Sir Robert Peel, 2nd Bt by Henry William Pickersgill-detail.jpg | Henry William Pickersgill | https://commons.wikimedia.org/wiki/File:Sir_Robert_Peel,_2nd_Bt_by_Henry_William_Pickersgill-detail.jpg | Public domain |
+| people/neville-chamberlain | Neville-Chamberlain.jpg | Bassano Ltd | https://commons.wikimedia.org/wiki/File:Neville-Chamberlain.jpg | Public domain |
+| people/harold-macmillan | Harold Macmillan.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:Harold_Macmillan.jpg | Public domain |
+| people/grigori-rasputin | Rasputin PA.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Rasputin_PA.jpg | Public domain |
+| people/alexander-nevsky | AlexanderNevskyTitul.jpg | Collective of Kremlin Armory artists | https://commons.wikimedia.org/wiki/File:AlexanderNevskyTitul.jpg | Public domain |
+| people/mikhail-kutuzov | Kutuzov by Volkov.jpg | R.M. Volkov (1776-1831) | https://commons.wikimedia.org/wiki/File:Kutuzov_by_Volkov.jpg | Public domain |
+| people/jan-iii-sobieski | Schultz John III Sobieski.jpg | Attributed to Daniel Schultz / Possibly Andreas Stech | https://commons.wikimedia.org/wiki/File:Schultz_John_III_Sobieski.jpg | Public domain |
+| people/skanderbeg | Portrait of Skanderbeg (1466).png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Portrait_of_Skanderbeg_(1466).png | Public domain |
+| people/matthias-corvinus | Andrea Mantegna - King Matthias Corvinus of Hungary.jpg | Andrea Mantegna | https://commons.wikimedia.org/wiki/File:Andrea_Mantegna_-_King_Matthias_Corvinus_of_Hungary.jpg | Public domain |
+| people/marquis-de-lafayette | Gilbert du Motier Marquis de Lafayette.PNG | Joseph-Désiré Court | https://commons.wikimedia.org/wiki/File:Gilbert_du_Motier_Marquis_de_Lafayette.PNG | Public domain |
+| people/talleyrand | Charles Maurice de Talleyrand Périgord (1754–1838), Prince de Talleyrand MET DP148275.jpg | Pierre-Paul Prud'hon | https://commons.wikimedia.org/wiki/File:Charles_Maurice_de_Talleyrand_P%C3%A9rigord_(1754%E2%80%931838),_Prince_de_Talleyrand_MET_DP148275.jpg | CC0 |
+| people/jean-paul-marat | Jean-Paul Marat portre.jpg | Joseph Boze | https://commons.wikimedia.org/wiki/File:Jean-Paul_Marat_portre.jpg | Public domain |
+| people/pyotr-stolypin | Pyotr Stolypin LOC 07327 (cropped).jpg | ? | https://commons.wikimedia.org/wiki/File:Pyotr_Stolypin_LOC_07327_(cropped).jpg | Public domain |
+| people/boris-godunov | Boris Godunov.jpg | ? | https://commons.wikimedia.org/wiki/File:Boris_Godunov.jpg | Public domain |
+| people/guy-fawkes | The Gunpowder Plot Conspirators, 1605 from NPG (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:The_Gunpowder_Plot_Conspirators,_1605_from_NPG_(cropped).jpg | Public domain |
+| people/thomas-becket | London. British Library, Cotton MS Claudius B II. f.341r (cropped).jpg | Unknown Miniaturist, English (active 1170s in Cirenchester) | https://commons.wikimedia.org/wiki/File:London._British_Library,_Cotton_MS_Claudius_B_II._f.341r_(cropped).jpg | Public domain |
+| people/jan-hus | Stimmer Jan Hus.jpg | Christoph Murer 1587 | https://commons.wikimedia.org/wiki/File:Stimmer_Jan_Hus.jpg | Public domain |
+| people/robert-schuman | Robert Schuman 1958.jpg | European Commission | https://commons.wikimedia.org/wiki/File:Robert_Schuman_1958.jpg | CC BY 4.0 |
+| people/henry-v-of-england | Henry V Corpus Christi MS 213.png | Jean Galopes | https://commons.wikimedia.org/wiki/File:Henry_V_Corpus_Christi_MS_213.png | Public domain |
+| people/henry-vii-of-england | Enrique VII de Inglaterra, por un artista anónimo.jpg | anonymous | https://commons.wikimedia.org/wiki/File:Enrique_VII_de_Inglaterra,_por_un_artista_an%C3%B3nimo.jpg | Public domain |
+| people/charles-i-of-england | King Charles I after original by van Dyck.jpg | Workshop of Anthony van Dyck | https://commons.wikimedia.org/wiki/File:King_Charles_I_after_original_by_van_Dyck.jpg | Public domain |
+| people/edward-i-of-england | Edward I - Westminster Abbey Sedilia.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Edward_I_-_Westminster_Abbey_Sedilia.jpg | Public domain |
+| people/henry-ii-of-england | Henry II Illumination.jpg | Gerald of Wales | https://commons.wikimedia.org/wiki/File:Henry_II_Illumination.jpg | Public domain |
+| people/henry-iv-of-france | Frans Pourbus the Younger (Antwerp 1569 - Paris 1622) - Henri IV, King of France (1553-1610) - RCIN 402972 - Royal Collection.jpg | Frans Pourbus the Younger | https://commons.wikimedia.org/wiki/File:Frans_Pourbus_the_Younger_(Antwerp_1569_-_Paris_1622)_-_Henri_IV,_King_of_France_(1553-1610)_-_RCIN_402972_-_Royal_Collection.jpg | Public domain |
+| people/francis-i-of-france | François Ier Louvre.jpg | Jean Clouet | https://commons.wikimedia.org/wiki/File:Fran%C3%A7ois_Ier_Louvre.jpg | Public domain |
+| people/charles-xii-of-sweden | Copy Charles XII - Nationalmuseum - 17886.png | Workshop of Hyacinthe Rigaud | https://commons.wikimedia.org/wiki/File:Copy_Charles_XII_-_Nationalmuseum_-_17886.png | Public domain |
+| people/wilhelm-ii | Kaiser Wilhelm II of Germany - 1902 (3x4 cropped).jpg | Studio of Thomas Heinrich Voigt | https://commons.wikimedia.org/wiki/File:Kaiser_Wilhelm_II_of_Germany_-_1902_(3x4_cropped).jpg | Public domain |
+| people/thomas-more | Hans Holbein, the Younger - Sir Thomas More - Google Art Project.jpg | Hans Holbein the Younger | https://commons.wikimedia.org/wiki/File:Hans_Holbein,_the_Younger_-_Sir_Thomas_More_-_Google_Art_Project.jpg | Public domain |
+| people/vlad-the-impaler | Vlad Ţepeş, the Impaler, Prince of Wallachia (1456-1462) (died 1477).jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Vlad_%C5%A2epe%C5%9F,_the_Impaler,_Prince_of_Wallachia_(1456-1462)_(died_1477).jpg | Public domain |
+| people/thomas-cromwell | Cromwell,Thomas(1EEssex)01.jpg | Hans Holbein the Younger | https://commons.wikimedia.org/wiki/File:Cromwell,Thomas(1EEssex)01.jpg | Public domain |
+| people/edward-iii-of-england | Edward III of England (Order of the Garter).jpg | William Bruges | https://commons.wikimedia.org/wiki/File:Edward_III_of_England_(Order_of_the_Garter).jpg | Public domain |
+| people/alexander-suvorov | Joseph Kreutzinger - Portrait of Count Alexander Suvorov - WGA12281.jpg | Joseph Kreutzinger | https://commons.wikimedia.org/wiki/File:Joseph_Kreutzinger_-_Portrait_of_Count_Alexander_Suvorov_-_WGA12281.jpg | Public domain |
+| people/jrd-tata | J.R.D. Tata (1955).jpg | http://photodivision.gov.in/IntroPhotodetails.asp?thisPage=953 | https://commons.wikimedia.org/wiki/File:J.R.D._Tata_(1955).jpg | Public domain |
+| people/lee-byung-chul | Lee Byung-chul (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Lee_Byung-chul_(cropped).jpg | Public domain |
+| people/chung-ju-yung | Chung Ju-yung (Cropped).jpg | TSGT Renee` Sitler | https://commons.wikimedia.org/wiki/File:Chung_Ju-yung_(Cropped).jpg | Public domain |
+| people/juan-peron | Juan Domingo Perón 1973.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Juan_Domingo_Per%C3%B3n_1973.jpg | Public domain |
+| people/hugo-chavez | Hugo Chávez in Brasília 2011 (3x4 cropped) (2).jpg | Roberto Stuckert Filho | https://commons.wikimedia.org/wiki/File:Hugo_Ch%C3%A1vez_in_Bras%C3%ADlia_2011_(3x4_cropped)_(2).jpg | CC BY-SA 2.0 |
+| people/yitzhak-rabin | Yitzhak Rabin 1994 Portrait (3x4 cropped).jpg | Yaakov Saar | https://commons.wikimedia.org/wiki/File:Yitzhak_Rabin_1994_Portrait_(3x4_cropped).jpg | CC BY-SA 3.0 |
+| people/strive-masiyiwa | Strive Masiyawa, Africa Leadership Academy, Nairobi, Kenya, 2019 (cropped).jpg | Kathi Walther Bouma | https://commons.wikimedia.org/wiki/File:Strive_Masiyawa,_Africa_Leadership_Academy,_Nairobi,_Kenya,_2019_(cropped).jpg | Public domain |
+| people/rafic-hariri | Visit of Rafic Hariri, Lebanese Prime Minister, to the EC P010848002H (cropped).jpg | European Commission - Christian Lambiotte | https://commons.wikimedia.org/wiki/File:Visit_of_Rafic_Hariri,_Lebanese_Prime_Minister,_to_the_EC_P010848002H_(cropped).jpg | CC BY 4.0 |
+| people/chiang-kai-shek | 蔣中正總統玉照.png | Unknown photographer | https://commons.wikimedia.org/wiki/File:%E8%94%A3%E4%B8%AD%E6%AD%A3%E7%B8%BD%E7%B5%B1%E7%8E%89%E7%85%A7.png | Attribution |
+| people/kazuo-inamori | Kazuo Inamori 2011 Heritage Day HD2011-71.JPG | Conrad Erb | https://commons.wikimedia.org/wiki/File:Kazuo_Inamori_2011_Heritage_Day_HD2011-71.JPG | CC BY-SA 3.0 |
+| people/thomas-sankara | Thomas Sankara in Harlem (1984).png | The Militant/ Ernest Harsch | https://commons.wikimedia.org/wiki/File:Thomas_Sankara_in_Harlem_(1984).png | Public domain |
+| people/hamdi-ulukaya | Hamdi Ulukaya, official portrait, Homeland Security Council.jpg | Benjamin Applebaum | https://commons.wikimedia.org/wiki/File:Hamdi_Ulukaya,_official_portrait,_Homeland_Security_Council.jpg | Public domain |
+| people/emiliano-zapata | Emiliano Zapata4.jpg | Agustín Casasola | https://commons.wikimedia.org/wiki/File:Emiliano_Zapata4.jpg | Public domain |
+| people/benito-juarez | Photograph of Benito Juarez.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:Photograph_of_Benito_Juarez.jpg | Public domain |
+| people/pancho-villa | General Francisco Villa (cropped).jpg | D.W. Hoffman, an El Paso photographer | https://commons.wikimedia.org/wiki/File:General_Francisco_Villa_(cropped).jpg | Public domain |
+| people/jose-de-san-martin | José de San Martín (retrato, c.1828).jpg | The exact author is disputed. Some sources attribute it to Jean Baptiste Madou, others to the art teacher of San Martin's daughter, and others suspect it to be the work of many different people. | https://commons.wikimedia.org/wiki/File:Jos%C3%A9_de_San_Mart%C3%ADn_(retrato,_c.1828).jpg | Public domain |
+| people/eric-yuan | Eric Yuan 2025 (cropped).jpg | TechCrunch | https://commons.wikimedia.org/wiki/File:Eric_Yuan_2025_(cropped).jpg | CC BY 4.0 |
+| people/alwaleed-bin-talal | Al Waleed bin Talal 2015.jpg | Hamit erik | https://commons.wikimedia.org/wiki/File:Al_Waleed_bin_Talal_2015.jpg | CC BY-SA 4.0 |
+| people/zayed-bin-sultan | Sheikh Zayed with King Faisal, 1974 (cropped).jpg | National Archives of the United Arab Emirates, Ministry of Presidential Affairs | https://commons.wikimedia.org/wiki/File:Sheikh_Zayed_with_King_Faisal,_1974_(cropped).jpg | Public domain |
+| people/muhammad-ali-of-egypt | ModernEgypt, Muhammad Ali by Auguste Couder, BAP 17996.jpg | Auguste Couder | https://commons.wikimedia.org/wiki/File:ModernEgypt,_Muhammad_Ali_by_Auguste_Couder,_BAP_17996.jpg | Public domain |
+| people/lee-kun-hee | Lee Kun-Hee.jpg | Republic of  Korea | https://commons.wikimedia.org/wiki/File:Lee_Kun-Hee.jpg | CC BY-SA 2.0 |
+| people/kim-dae-jung | Kim Dae-jung presidential portrait.jpg | 대한민국 국가기록원 | https://commons.wikimedia.org/wiki/File:Kim_Dae-jung_presidential_portrait.jpg | KOGL Type 1 |
+| people/shimon-peres | Shimon Peres 2010 (cropped 2).jpg | Avi Ohayon | https://commons.wikimedia.org/wiki/File:Shimon_Peres_2010_(cropped_2).jpg | CC BY-SA 3.0 |
+| people/ariel-sharon | Ariel Sharon official portrait 2001.webp | Avi Ohayon | https://commons.wikimedia.org/wiki/File:Ariel_Sharon_official_portrait_2001.webp | CC BY-SA 3.0 |
+| people/king-hussein | HusseinJordanien.jpg | Helene C. Stikkel - First uploader was Wikifreund at de.wikipedia | https://commons.wikimedia.org/wiki/File:HusseinJordanien.jpg | Public domain |
+| people/hosni-mubarak | Hosni Mubarak - Official Photo (cropped).JPG | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Hosni_Mubarak_-_Official_Photo_(cropped).JPG | Public domain |
+| people/suharto | Official portrait of Soeharto (1980s).jpg | Government of Indonesia (uncredited) | https://commons.wikimedia.org/wiki/File:Official_portrait_of_Soeharto_(1980s).jpg | Public domain |
+| people/zhu-rongji | Zhu Rongji in 2000.jpg | 대한민국 국가기록원 (Korea’s National Archives) | https://commons.wikimedia.org/wiki/File:Zhu_Rongji_in_2000.jpg | KOGL Type 1 |
+| people/sheikh-mujibur-rahman | Official Portrait of Bangabandhu Sheikh Mujibur Rahman.jpg | Press Information Department | https://commons.wikimedia.org/wiki/File:Official_Portrait_of_Bangabandhu_Sheikh_Mujibur_Rahman.jpg | Public domain |
+| people/subhas-chandra-bose | Subhas Chandra Bose NRB.jpg | Unknown (Netaji Research Bureau, Calcutta) | https://commons.wikimedia.org/wiki/File:Subhas_Chandra_Bose_NRB.jpg | Public domain |
+| people/vallabhbhai-patel | Sardar patel (cropped).jpg | Government of India work | https://commons.wikimedia.org/wiki/File:Sardar_patel_(cropped).jpg | Public domain |
+| people/getulio-vargas | Getulio Vargas (1930).jpg | Governo do Brasil | https://commons.wikimedia.org/wiki/File:Getulio_Vargas_(1930).jpg | Public domain |
+| people/recep-tayyip-erdogan | Turkish President Recep Tayyip Erdoğan in January 2024 (cropped).jpg | Rory Arnold | https://commons.wikimedia.org/wiki/File:Turkish_President_Recep_Tayyip_Erdo%C4%9Fan_in_January_2024_(cropped).jpg | CC BY 2.0 |
+| people/shiv-nadar | Shiv Nadar.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Shiv_Nadar.png | CC BY-SA 4.0 |
+| people/sunil-mittal | Sunil Mittal.jpg | Prime Minister's Office | https://commons.wikimedia.org/wiki/File:Sunil_Mittal.jpg | GODL-India |
+| people/tadashi-yanai | Tadashi Yanai, in Japan on May 23, 2022 (1) (cropped).jpg | Prime Minister's Office | https://commons.wikimedia.org/wiki/File:Tadashi_Yanai,_in_Japan_on_May_23,_2022_(1)_(cropped).jpg | GODL-India |
+| people/hiroshi-mikitani | 鄭市長歡迎Rakuten Monkeys樂天桃猿隊加入中華職棒，盼提升整體表現(三木谷浩史)(cropped).jpg | 桃園市政府新聞處 | https://commons.wikimedia.org/wiki/File:%E9%84%AD%E5%B8%82%E9%95%B7%E6%AD%A1%E8%BF%8ERakuten_Monkeys%E6%A8%82%E5%A4%A9%E6%A1%83%E7%8C%BF%E9%9A%8A%E5%8A%A0%E5%85%A5%E4%B8%AD%E8%8F%AF%E8%81%B7%E6%A3%92%EF%BC%8C%E7%9B%BC%E6%8F%90%E5%8D%87%E6%95%B4%E9%AB%94%E8%A1%A8%E7%8F%BE(%E4%B8%89%E6%9C%A8%E8%B0%B7%E6%B5%A9%E5%8F%B2)(cropped).jpg | Attribution |
+| people/richard-liu | Liu Qiangdong.jpg | World Economic Forum | https://commons.wikimedia.org/wiki/File:Liu_Qiangdong.jpg | CC BY 3.0 |
+| people/wang-chuanfu | Wang Chuanfu IAA 2023 1X7A0154 (cropped).jpg | Alexander-93 | https://commons.wikimedia.org/wiki/File:Wang_Chuanfu_IAA_2023_1X7A0154_(cropped).jpg | CC BY-SA 4.0 |
+| people/run-run-shaw | Run Run Shaw 1955.jpg | Uncredited | https://commons.wikimedia.org/wiki/File:Run_Run_Shaw_1955.jpg | Public domain |
+| people/ibn-saud | Official Portrait of King Abdulaziz.jpg | Saudi Press Agency | https://commons.wikimedia.org/wiki/File:Official_Portrait_of_King_Abdulaziz.jpg | Public domain |
+| people/zulfikar-ali-bhutto | Z A Bhutto (President of Pakistan).jpg | Unknown photographer. Office of President Zulfikar Ali Bhutto. | https://commons.wikimedia.org/wiki/File:Z_A_Bhutto_(President_of_Pakistan).jpg | Public domain |
+| people/eduardo-saverin | Eduardo Saverin CHINICT.JPG | Gravesv38 | https://commons.wikimedia.org/wiki/File:Eduardo_Saverin_CHINICT.JPG | CC BY-SA 3.0 |
+| people/marcos-galperin | GalperinandMilei (cropped).jpg | [argentina.gob.ar Gobierno argentino] | https://commons.wikimedia.org/wiki/File:GalperinandMilei_(cropped).jpg | CC BY 4.0 |
+| people/mohammed-bin-rashid | Mohammed bin Rashid Al Maktoum (15-02-2021).jpg | http://www.president.gov.ua/ | https://commons.wikimedia.org/wiki/File:Mohammed_bin_Rashid_Al_Maktoum_(15-02-2021).jpg | CC BY 4.0 |
+| people/scipio-africanus | Bust of Sulla (loan from Ny Carlsberg Glyptotek) - Glyptothek - Munich - Germany 2017.jpg | José Luiz | https://commons.wikimedia.org/wiki/File:Bust_of_Sulla_(loan_from_Ny_Carlsberg_Glyptotek)_-_Glyptothek_-_Munich_-_Germany_2017.jpg | Public domain |
+| people/nero | Nero Glyptothek Munich 321.jpg | ? | https://commons.wikimedia.org/wiki/File:Nero_Glyptothek_Munich_321.jpg | Public domain |
+| people/vespasian | Vespasian, from Naples, c. AD 70, Ny Carlsberg Glyptotek, Copenhagen (13646730625).jpg | Carole Raddato from FRANKFURT, Germany | https://commons.wikimedia.org/wiki/File:Vespasian,_from_Naples,_c._AD_70,_Ny_Carlsberg_Glyptotek,_Copenhagen_(13646730625).jpg | CC BY-SA 2.0 |
+| people/diocletian | Istanbul Archaeology Museum Bust of Diocletian, from Nikomedia, Izmit, end 3rd century AD 1536.jpg | Dosseman | https://commons.wikimedia.org/wiki/File:Istanbul_Archaeology_Museum_Bust_of_Diocletian,_from_Nikomedia,_Izmit,_end_3rd_century_AD_1536.jpg | CC BY-SA 4.0 |
+| people/mark-antony | Marble bust of Mark Antony (Vatican Museums).jpg | Bust: unknown ancient Roman artist of the 1st century AD; photo: unknown photographer. | https://commons.wikimedia.org/wiki/File:Marble_bust_of_Mark_Antony_(Vatican_Museums).jpg | CC BY-SA 4.0 |
+| people/pompey | (Venice) Pompey the Great, Museo Archeologico Nazionale.jpg | Didier Descouens | https://commons.wikimedia.org/wiki/File:(Venice)_Pompey_the_Great,_Museo_Archeologico_Nazionale.jpg | Public domain |
+| people/philip-ii-of-macedon | Phillip II, king of Macedonia, Roman copy of Greek original, Ny Carlsberg Glyptotek, Copenhagen (36420294055).jpg | Richard Mortel from Riyadh, Saudi Arabia | https://commons.wikimedia.org/wiki/File:Phillip_II,_king_of_Macedonia,_Roman_copy_of_Greek_original,_Ny_Carlsberg_Glyptotek,_Copenhagen_(36420294055).jpg | CC BY 2.0 |
+| people/akbar | Govardhan. Akbar With Lion and Calf ca. 1630, Metmuseum (cropped).jpg | Govardhan / Mir Ali Heravi | https://commons.wikimedia.org/wiki/File:Govardhan._Akbar_With_Lion_and_Calf_ca._1630,_Metmuseum_(cropped).jpg | Public domain |
+| people/babur | Humayun and Babur (Late Shah Jahan Album) Babur detail.jpg | c.1650 | https://commons.wikimedia.org/wiki/File:Humayun_and_Babur_(Late_Shah_Jahan_Album)_Babur_detail.jpg | Public domain |
+| people/shivaji | Shivaji British Museum.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Shivaji_British_Museum.jpg | Public domain |
+| people/tipu-sultan | TipuSultan1790.jpg | Anonymous artist from Mysore, India. | https://commons.wikimedia.org/wiki/File:TipuSultan1790.jpg | Public domain |
+| people/ranjit-singh | Maharaj Ranjit Singh.jpg | Colonel James Skinner (1778-1841) | https://commons.wikimedia.org/wiki/File:Maharaj_Ranjit_Singh.jpg | Public domain |
+| people/oda-nobunaga | Odanobunaga.jpg | 狩野宗秀 (Kanō Sōshū, 1551 - 1601) | https://commons.wikimedia.org/wiki/File:Odanobunaga.jpg | Public domain |
+| people/toyotomi-hideyoshi | Toyotomi Hideyoshi c1598 Kodai-ji Temple.png | Kanō Mitsunobu (狩野 光信, 1565–1608) | https://commons.wikimedia.org/wiki/File:Toyotomi_Hideyoshi_c1598_Kodai-ji_Temple.png | Public domain |
+| people/tokugawa-ieyasu | Tokugawa Ieyasu2.JPG | Kanō Tan'yū | https://commons.wikimedia.org/wiki/File:Tokugawa_Ieyasu2.JPG | Public domain |
+| people/yi-sun-sin | Bust of Yi Sun-sin 01.jpg | Unknown, War Memorial of Korea | https://commons.wikimedia.org/wiki/File:Bust_of_Yi_Sun-sin_01.jpg | KOGL Type 1 |
+| people/sejong-the-great | 020250905 Statue of King Sejong the Great.jpg | Marsilar | https://commons.wikimedia.org/wiki/File:020250905_Statue_of_King_Sejong_the_Great.jpg | CC BY-SA 4.0 |
+| people/kangxi-emperor | 清圣祖康熙皇帝朝服像.jpg | AnonymousUnknown author Qing Dynasty Court Painter | https://commons.wikimedia.org/wiki/File:%E6%B8%85%E5%9C%A3%E7%A5%96%E5%BA%B7%E7%86%99%E7%9A%87%E5%B8%9D%E6%9C%9D%E6%9C%8D%E5%83%8F.jpg | Public domain |
+| people/yongle-emperor | Portrait assis de l'empereur Ming Chengzu.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Portrait_assis_de_l%27empereur_Ming_Chengzu.jpg | Public domain |
+| people/cao-cao | Cao Cao scth.jpg | Wang Qi | https://commons.wikimedia.org/wiki/File:Cao_Cao_scth.jpg | Public domain |
+| people/zhuge-liang | 明人绘 《诸葛亮像》（南薰殿本）.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:%E6%98%8E%E4%BA%BA%E7%BB%98_%E3%80%8A%E8%AF%B8%E8%91%9B%E4%BA%AE%E5%83%8F%E3%80%8B%EF%BC%88%E5%8D%97%E8%96%B0%E6%AE%BF%E6%9C%AC%EF%BC%89.jpg | Public domain |
+| people/sargon-of-akkad | Sargon of Akkad on his victory stele.jpg | ALFGRN | https://commons.wikimedia.org/wiki/File:Sargon_of_Akkad_on_his_victory_stele.jpg | CC BY-SA 2.0 |
+| people/moctezuma-ii | Moctezuma Mendoza.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Moctezuma_Mendoza.jpg | Public domain |
+| people/atahualpa | Atahuallpa, Inca XIIII From Berlin Ethnologisches Museum, Staatliche Museen, Berlin, Germany.png | anonymous | https://commons.wikimedia.org/wiki/File:Atahuallpa,_Inca_XIIII_From_Berlin_Ethnologisches_Museum,_Staatliche_Museen,_Berlin,_Germany.png | Public domain |
+| people/kamehameha-i | Louis Choris (1795-1828) - Kamehameha, King of the Sandwich Islands by Louis Choris, (Russian), pen and watercolor.jpg | Louis Choris | https://commons.wikimedia.org/wiki/File:Louis_Choris_(1795-1828)_-_Kamehameha,_King_of_the_Sandwich_Islands_by_Louis_Choris,_(Russian),_pen_and_watercolor.jpg | Public domain |
+| people/harald-hardrada | Harold-III-Coin.png | Zeichner: C. I. Schive, Lithograf Bucher in Bergen | https://commons.wikimedia.org/wiki/File:Harold-III-Coin.png | Public domain |
+| people/charles-martel | Charles Martel divise le royaume entre Pépin et Carloman.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Charles_Martel_divise_le_royaume_entre_P%C3%A9pin_et_Carloman.jpg | Public domain |
+| people/clovis-i | Saint Remy baptise Clovis détail.jpg | Pethrus (talk) | https://commons.wikimedia.org/wiki/File:Saint_Remy_baptise_Clovis_d%C3%A9tail.jpg | Public domain |
+| people/belisarius | Belisarius mosaic.jpg | Petar Milošević | https://commons.wikimedia.org/wiki/File:Belisarius_mosaic.jpg | CC BY-SA 4.0 |
+| people/alp-arslan | Alp Arslan on throne Majma al-Tawarikh by Hafiz Abru (cropped).png | Hafiz-i Abru | https://commons.wikimedia.org/wiki/File:Alp_Arslan_on_throne_Majma_al-Tawarikh_by_Hafiz_Abru_(cropped).png | Public domain |
+| people/selim-i | Nakkaş Selim.jpg | Naḳḳāş ʿOs̠mān | https://commons.wikimedia.org/wiki/File:Nakka%C5%9F_Selim.jpg | Public domain |
+| people/rajaraja-chola-i | Raraja detail.png | No machine-readable author provided. Venu62~commonswiki assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Raraja_detail.png | Public domain |
+| people/krishnadevaraya | Chinnadevi, Krishnadevaraya, Tirumaladevi statues at Chandragiri Museum.jpg | Ravitheja Kumar Reddy C | https://commons.wikimedia.org/wiki/File:Chinnadevi,_Krishnadevaraya,_Tirumaladevi_statues_at_Chandragiri_Museum.jpg | CC BY-SA 4.0 |
+| people/liu-bei | Liu Bei Tang.jpg | Yan Liben (閻立本) | https://commons.wikimedia.org/wiki/File:Liu_Bei_Tang.jpg | Public domain |
+| people/pyrrhus-of-epirus | Pyrrhus MAN Napoli Inv6150 n03.jpg | Marie-Lan Nguyen | https://commons.wikimedia.org/wiki/File:Pyrrhus_MAN_Napoli_Inv6150_n03.jpg | Public domain |
+| people/ivan-iii-of-russia | Ivan III of Russia 3.jpg | ? | https://commons.wikimedia.org/wiki/File:Ivan_III_of_Russia_3.jpg | Public domain |
+| people/tutankhamun | CairoEgMuseumTaaMaskMostlyPhotographed.jpg | Roland Unger | https://commons.wikimedia.org/wiki/File:CairoEgMuseumTaaMaskMostlyPhotographed.jpg | Public domain |
+| people/akhenaten | GD-EG-Caire-Musée061.JPG | ? | https://commons.wikimedia.org/wiki/File:GD-EG-Caire-Mus%C3%A9e061.JPG | CC BY-SA 2.5 |
+| people/thutmose-iii | Luxor Museum, Egypt 49 (trim).jpg | ولاء | https://commons.wikimedia.org/wiki/File:Luxor_Museum,_Egypt_49_(trim).jpg | Public domain |
+| people/yue-fei | 明人《岳飞像》轴.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:%E6%98%8E%E4%BA%BA%E3%80%8A%E5%B2%B3%E9%A3%9E%E5%83%8F%E3%80%8B%E8%BD%B4.jpg | Public domain |
+| people/alcibiades | Detail of Alcibiades from Alcibiades Being Taught by Socrates (1776) by François-André Vincent.jpg | François-André Vincent | https://commons.wikimedia.org/wiki/File:Detail_of_Alcibiades_from_Alcibiades_Being_Taught_by_Socrates_(1776)_by_Fran%C3%A7ois-Andr%C3%A9_Vincent.jpg | CC BY-SA 4.0 |
+| people/mahmud-of-ghazni | Mahmud of Ghazni, Ghaznavid ruler, conquering Qasdar (modern Khuzdar) in India, miniature from the Jamiʿ al-Tawarikh of Rashid al-Din Il-Khanid Tabriz Ms Or 20 f.108v.jpg | 1314-15 | https://commons.wikimedia.org/wiki/File:Mahmud_of_Ghazni,_Ghaznavid_ruler,_conquering_Qasdar_(modern_Khuzdar)_in_India,_miniature_from_the_Jami%CA%BF_al-Tawarikh_of_Rashid_al-Din_Il-Khanid_Tabriz_Ms_Or_20_f.108v.jpg | Public domain |
+| people/tiberius | 8095 - Roma - Ara Pacis - Tiberio - Foto Giovanni Dall'Orto - 28-Mar-2008.jpg | Giovanni Dall'Orto | https://commons.wikimedia.org/wiki/File:8095_-_Roma_-_Ara_Pacis_-_Tiberio_-_Foto_Giovanni_Dall%27Orto_-_28-Mar-2008.jpg | Attribution |
+| people/vercingetorix | Vercingétorix statère Gallica avers.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Vercing%C3%A9torix_stat%C3%A8re_Gallica_avers.jpg | Public domain |
+| people/arminius | Hermannsdenkmal statue.jpg | Daniel Schwen | https://commons.wikimedia.org/wiki/File:Hermannsdenkmal_statue.jpg | Public domain |
+| people/spartacus | Σπάρτακος Spartacus,Espartaco marble statue in Louvre "Μαιδοι clan -Meadow" slave macedon-greek.jpg | Carole Raddato from FRANKFURT, Germany | https://commons.wikimedia.org/wiki/File:%CE%A3%CF%80%CE%AC%CF%81%CF%84%CE%B1%CE%BA%CE%BF%CF%82_Spartacus,Espartaco_marble_statue_in_Louvre_%22%CE%9C%CE%B1%CE%B9%CE%B4%CE%BF%CE%B9_clan_-Meadow%22_slave_macedon-greek.jpg | CC BY-SA 2.0 |
+| people/alaric-i | Alaric entering Athens.jpg | Allan Stewart | https://commons.wikimedia.org/wiki/File:Alaric_entering_Athens.jpg | Public domain |
+| people/sun-quan | Sun Quan Tang.jpg | Yan Liben | https://commons.wikimedia.org/wiki/File:Sun_Quan_Tang.jpg | Public domain |
+| people/epictetus | Epicteti Enchiridion Latinis versibus adumbratum (Oxford 1715) frontispiece (cropped).jpg | William Sonmans / Michael Burghers | https://commons.wikimedia.org/wiki/File:Epicteti_Enchiridion_Latinis_versibus_adumbratum_(Oxford_1715)_frontispiece_(cropped).jpg | Public domain |
+| people/noam-chomsky | Noam Chomsky portrait 2017 retouched.jpg | Σ, retouched by Wugapodes and Jonnmann | https://commons.wikimedia.org/wiki/File:Noam_Chomsky_portrait_2017_retouched.jpg | CC BY-SA 4.0 |
+| people/paul-samuelson | Paul A. Samuelson, economist, edited.jpg | Gotfryd, Bernard, photographer | https://commons.wikimedia.org/wiki/File:Paul_A._Samuelson,_economist,_edited.jpg | Public domain |
+| people/edmund-burke | Sir Joshua Reynolds - Edmund Burke, 1729 - 1797. Statesman, orator and author - PG 2362 - National Galleries of Scotland (cropped).jpg | ? | https://commons.wikimedia.org/wiki/File:Sir_Joshua_Reynolds_-_Edmund_Burke,_1729_-_1797._Statesman,_orator_and_author_-_PG_2362_-_National_Galleries_of_Scotland_(cropped).jpg | Public domain |
+| people/ralph-waldo-emerson | Ralph Waldo Emerson by Josiah Johnson Hawes 1857.jpg | Josiah Johnson Hawes | https://commons.wikimedia.org/wiki/File:Ralph_Waldo_Emerson_by_Josiah_Johnson_Hawes_1857.jpg | Public domain |
+| people/aldous-huxley | ALDOUS LEONARD HUXLEY 1894 - 1963 NOVELISTA ENSAYISTA Y POETA INGLES (13451350533).jpg | sinaloaarchivohistorico | https://commons.wikimedia.org/wiki/File:ALDOUS_LEONARD_HUXLEY_1894_-_1963_NOVELISTA_ENSAYISTA_Y_POETA_INGLES_(13451350533).jpg | No restrictions |
+| people/peter-drucker | Drucker5789.jpg | Jeff McNeill | https://commons.wikimedia.org/wiki/File:Drucker5789.jpg | CC BY-SA 2.0 |
+| people/edward-bernays | Edward Bernays cropped.png | Bain News Service | https://commons.wikimedia.org/wiki/File:Edward_Bernays_cropped.png | Public domain |
+| people/marshall-mcluhan | Marshall McLuhan.jpg | Josephine Smith | https://commons.wikimedia.org/wiki/File:Marshall_McLuhan.jpg | Public domain |
+| people/alan-watts | Alan Watts UVM 15 June 1958 Hon. D.D.jpg | The University of Vermont Alumni Magazine vol. 39 no. 01, p. 22. | https://commons.wikimedia.org/wiki/File:Alan_Watts_UVM_15_June_1958_Hon._D.D.jpg | Public domain |
+| people/ram-dass | Ram Dass.jpg | Joan Halifax (Santa Fe, New Mexico) | https://commons.wikimedia.org/wiki/File:Ram_Dass.jpg | CC BY 2.0 |
+| people/william-james | William James b1842c.jpg | Notman Studios (photographer) | https://commons.wikimedia.org/wiki/File:William_James_b1842c.jpg | Public domain |
+| people/john-dewey | John Dewey cph.3a51565.jpg | Underwood &amp; Underwood | https://commons.wikimedia.org/wiki/File:John_Dewey_cph.3a51565.jpg | Public domain |
+| people/thomas-sowell | Thomas Sowell Portrait (3x4 cropped).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Thomas_Sowell_Portrait_(3x4_cropped).jpg | Public domain |
+| people/jim-collins | Jim Collins - with guitar.jpg | Lib-trans-free | https://commons.wikimedia.org/wiki/File:Jim_Collins_-_with_guitar.jpg | CC BY-SA 4.0 |
+| people/norman-vincent-peale | Norman Vincent Peale NYWTS.jpg | Roger Higgins, World Telegram staff photographer | https://commons.wikimedia.org/wiki/File:Norman_Vincent_Peale_NYWTS.jpg | Public domain |
+| people/maimonides | Portrait of Moses Maimonides in Thesaurus antiquitatum sacrarum.tif | Blaisio Ugolino | https://commons.wikimedia.org/wiki/File:Portrait_of_Moses_Maimonides_in_Thesaurus_antiquitatum_sacrarum.tif | Public domain |
+| people/francis-of-assisi | StFrancis part.jpg | Parzi | https://commons.wikimedia.org/wiki/File:StFrancis_part.jpg | Public domain |
+| people/ludwig-von-mises | Ludwig von Mises (3x4 cropped).jpg | Ludwig von Mises Institute | https://commons.wikimedia.org/wiki/File:Ludwig_von_Mises_(3x4_cropped).jpg | CC BY-SA 3.0 |
+| people/thomas-piketty | Thomas Piketty, 2015 (cropped).jpg | Gobierno de Chile | https://commons.wikimedia.org/wiki/File:Thomas_Piketty,_2015_(cropped).jpg | CC BY 2.0 |
+| people/michael-porter | Michael Porter.jpg | World Economic Forum from Cologny, Switzerland | https://commons.wikimedia.org/wiki/File:Michael_Porter.jpg | CC BY-SA 2.0 |
+| people/clayton-christensen | Clayton Christensen World Economic Forum 2013.jpg | World Economic Forum from Cologny, Switzerland | https://commons.wikimedia.org/wiki/File:Clayton_Christensen_World_Economic_Forum_2013.jpg | CC BY-SA 2.0 |
+| people/w-edwards-deming | W. Edwards Deming.jpg | FDA | https://commons.wikimedia.org/wiki/File:W._Edwards_Deming.jpg | Public domain |
+| people/henry-george | Henry George c1885 retouched.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Henry_George_c1885_retouched.jpg | Public domain |
+| people/robert-cialdini | Robert Cialdini.jpg | Viktorbuehler | https://commons.wikimedia.org/wiki/File:Robert_Cialdini.jpg | CC BY-SA 3.0 |
+| people/jeffrey-sachs | FMSTAN & SPIDER Global meeting in Austrian Foreign Ministries in Vienna (49120446508) (cropped).jpg | Bundesministerium für Europa, Integration und Äußeres | https://commons.wikimedia.org/wiki/File:FMSTAN_%26_SPIDER_Global_meeting_in_Austrian_Foreign_Ministries_in_Vienna_(49120446508)_(cropped).jpg | CC BY 2.0 |
+| people/jeremy-bentham | Jeremy Bentham by Henry William Pickersgill.jpg | Henry William Pickersgill | https://commons.wikimedia.org/wiki/File:Jeremy_Bentham_by_Henry_William_Pickersgill.jpg | Public domain |
+| people/thomas-kuhn | Thomas Kuhn (1977) (cropped).jpg | Bob Bielk | https://commons.wikimedia.org/wiki/File:Thomas_Kuhn_(1977)_(cropped).jpg | Public domain |
+| people/christopher-hitchens | Christopher Hitchens crop 2.jpg | ensceptico | https://commons.wikimedia.org/wiki/File:Christopher_Hitchens_crop_2.jpg | CC BY 2.0 |
+| people/sam-harris | Sam Harris 2016 (cropped).jpg | Cmichel67 (Christopher Michel) | https://commons.wikimedia.org/wiki/File:Sam_Harris_2016_(cropped).jpg | CC BY-SA 4.0 |
+| people/daniel-dennett | Daniel Dennett 2.jpg | Dmitry Rozhkov | https://commons.wikimedia.org/wiki/File:Daniel_Dennett_2.jpg | CC BY-SA 3.0 |
+| people/peter-singer | Peter Singer 2017 (cropped).jpg | Ula Zarosa | https://commons.wikimedia.org/wiki/File:Peter_Singer_2017_(cropped).jpg | CC BY 2.0 |
+| people/richard-thaler | Richard Thaler Chatham.jpg | Chatham House | https://commons.wikimedia.org/wiki/File:Richard_Thaler_Chatham.jpg | CC BY 2.0 |
+| people/jiddu-krishnamurti | Jiddu Krishnamurti 01.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Jiddu_Krishnamurti_01.jpg | Public domain |
+| people/samuel-huntington | Samuel P. Huntington (2004 World Economic Forum).jpg | Copyright World Economic Forum (www.weforum.org), swiss-image.ch/Photo by Photo by Peter Lauth | https://commons.wikimedia.org/wiki/File:Samuel_P._Huntington_(2004_World_Economic_Forum).jpg | CC BY-SA 2.0 |
+| people/leon-festinger | Leon Festinger (Contemporary Psychology, 1958).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Leon_Festinger_(Contemporary_Psychology,_1958).jpg | Public domain |
+| people/erich-fromm | Erich Fromm 1974.jpg | Müller-May | https://commons.wikimedia.org/wiki/File:Erich_Fromm_1974.jpg | CC BY-SA 3.0 de |
+| people/joel-osteen | Joel Osteen Preaching (cropped).jpg | RobertMWorsham | https://commons.wikimedia.org/wiki/File:Joel_Osteen_Preaching_(cropped).jpg | CC BY-SA 4.0 |
+| people/rick-warren | Rick Warren (2016).jpg | Pulso Cristiano | https://commons.wikimedia.org/wiki/File:Rick_Warren_(2016).jpg | CC BY-SA 2.0 |
+| people/howard-zinn | Howard Zinn, 2009 (cropped).jpg | Jim from Stevens Point, WI, USA | https://commons.wikimedia.org/wiki/File:Howard_Zinn,_2009_(cropped).jpg | CC BY-SA 2.0 |
+| people/will-durant | Will Durant 1.jpg | Bill Murphy, Los Angeles Times | https://commons.wikimedia.org/wiki/File:Will_Durant_1.jpg | CC BY 4.0 |
+| people/brian-tracy | Brian Tracy (4005302419) (cropped).jpg | Daniel Wikberg | https://commons.wikimedia.org/wiki/File:Brian_Tracy_(4005302419)_(cropped).jpg | CC BY 2.0 |
+| people/eric-hoffer | Eric Hoffer in LBJ Oval Office.jpg | White House of the President of the United States; uploaded to YouTube by TheLBJLibrary | https://commons.wikimedia.org/wiki/File:Eric_Hoffer_in_LBJ_Oval_Office.jpg | Public domain |
+| people/walter-mischel | Walter Mischel Stanford Psychologist.png | RishitaSharma2106 | https://commons.wikimedia.org/wiki/File:Walter_Mischel_Stanford_Psychologist.png | CC BY-SA 4.0 |
+| people/thomas-merton | Thomas Lawrence (1769-1830) - Shute Barrington (1734–1826) - MCPo-43 - Merton College.jpg | Thomas Lawrence | https://commons.wikimedia.org/wiki/File:Thomas_Lawrence_(1769-1830)_-_Shute_Barrington_(1734%E2%80%931826)_-_MCPo-43_-_Merton_College.jpg | Public domain |
+| people/murray-rothbard | Murray Rothbard Portrait.jpg | Ludwig von Mises Institute | https://commons.wikimedia.org/wiki/File:Murray_Rothbard_Portrait.jpg | CC BY 3.0 |
+| people/gary-becker | GaryBecker-May24-2008.jpg | MAR | https://commons.wikimedia.org/wiki/File:GaryBecker-May24-2008.jpg | Public domain |
+| people/niall-ferguson | Niall Ferguson addresses delegates at the ARC Forum, 30 October 2023.jpg | ARC Forum | https://commons.wikimedia.org/wiki/File:Niall_Ferguson_addresses_delegates_at_the_ARC_Forum,_30_October_2023.jpg | CC0 |
+| people/h-p-lovecraft | H. P. Lovecraft, June 1934.jpg | Lucius B. Truesdell | https://commons.wikimedia.org/wiki/File:H._P._Lovecraft,_June_1934.jpg | Public domain |
+| people/arthur-c-clarke | Arthur C. Clarke 1965 (cropped).jpg | ITU Pictures | https://commons.wikimedia.org/wiki/File:Arthur_C._Clarke_1965_(cropped).jpg | CC BY 2.0 |
+| people/philip-k-dick | Philip K Dick in early 1960s Arthur Knight (3x4 cropped).jpg | Arthur Knight (photographer) | https://commons.wikimedia.org/wiki/File:Philip_K_Dick_in_early_1960s_Arthur_Knight_(3x4_cropped).jpg | Public domain |
+| people/frank-herbert | Frank Herbert 1984 (square).jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:Frank_Herbert_1984_(square).jpg | Public domain |
+| people/kurt-vonnegut | Kurt Vonnegut by Bernard Gotfryd (1965).jpg | Bernard Gotfryd / Adam Cuerden | https://commons.wikimedia.org/wiki/File:Kurt_Vonnegut_by_Bernard_Gotfryd_(1965).jpg | Public domain |
+| people/jack-kerouac | Kerouac by Palumbo 2 (cropped).png | Kerouac_by_Palumbo.jpg: Tom Palumbo from New York, NY, USA
+derivative work: Sir Richardson at en.wikipedia | https://commons.wikimedia.org/wiki/File:Kerouac_by_Palumbo_2_(cropped).png | CC BY-SA 2.0 |
+| people/j-d-salinger | J. D. Salinger (Catcher in the Rye portrait).jpg | Lotte Jacobi | https://commons.wikimedia.org/wiki/File:J._D._Salinger_(Catcher_in_the_Rye_portrait).jpg | Public domain |
+| people/william-faulkner | Carl Van Vechten - William Faulkner (greyscale and cropped).jpg | Carl Van Vechten | https://commons.wikimedia.org/wiki/File:Carl_Van_Vechten_-_William_Faulkner_(greyscale_and_cropped).jpg | Public domain |
+| people/alexandre-dumas | Nadar - Alexander Dumas père (1802-1870) - Google Art Project 2.jpg | Nadar | https://commons.wikimedia.org/wiki/File:Nadar_-_Alexander_Dumas_p%C3%A8re_(1802-1870)_-_Google_Art_Project_2.jpg | Public domain |
+| people/honore-de-balzac | 奥·巴尔扎克.png | Louis-Auguste Bisson | https://commons.wikimedia.org/wiki/File:%E5%A5%A5%C2%B7%E5%B7%B4%E5%B0%94%E6%89%8E%E5%85%8B.png | Public domain |
+| people/gustave-flaubert | Gustave Flaubert.jpg | Nadar | https://commons.wikimedia.org/wiki/File:Gustave_Flaubert.jpg | Public domain |
+| people/marcel-proust | Otto Wegener Proust vers 1895 bis.jpg | Otto Wegener | https://commons.wikimedia.org/wiki/File:Otto_Wegener_Proust_vers_1895_bis.jpg | Public domain |
+| people/alexander-pushkin | Orest Kiprensky - Портрет поэта А.С.Пушкина - Google Art Project.jpg | Orest Kiprensky | https://commons.wikimedia.org/wiki/File:Orest_Kiprensky_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BF%D0%BE%D1%8D%D1%82%D0%B0_%D0%90.%D0%A1.%D0%9F%D1%83%D1%88%D0%BA%D0%B8%D0%BD%D0%B0_-_Google_Art_Project.jpg | Public domain |
+| people/nikolai-gogol | NV Gogol.png | Sergey Lvovich Levitsky | https://commons.wikimedia.org/wiki/File:NV_Gogol.png | Public domain |
+| people/vladimir-nabokov | Vladimir Nabokov 1973.jpg | Walter Mori (Mondadori Publishers) | https://commons.wikimedia.org/wiki/File:Vladimir_Nabokov_1973.jpg | Public domain |
+| people/henrik-ibsen | Ibsen by Olrik.jpg | Henrik Olrik | https://commons.wikimedia.org/wiki/File:Ibsen_by_Olrik.jpg | Public domain |
+| people/bertolt-brecht | Bertolt-Brecht.jpg | Kolbe, Jörg | https://commons.wikimedia.org/wiki/File:Bertolt-Brecht.jpg | CC BY-SA 3.0 de |
+| people/arthur-miller | Arthur Miller 1966.jpg | Eric Koch for Anefo | https://commons.wikimedia.org/wiki/File:Arthur_Miller_1966.jpg | CC0 |
+| people/tennessee-williams | Tennessee Williams NYWTS.jpg | Orlando Fernandez, World Telegram staff photographer | https://commons.wikimedia.org/wiki/File:Tennessee_Williams_NYWTS.jpg | Public domain |
+| people/neil-gaiman | Kyle-cassidy-neil-gaiman-April-2013.jpg | Kyle Cassidy | https://commons.wikimedia.org/wiki/File:Kyle-cassidy-neil-gaiman-April-2013.jpg | CC BY-SA 3.0 |
+| people/alan-moore | Alan Moore (2).jpg | Fimb | https://commons.wikimedia.org/wiki/File:Alan_Moore_(2).jpg | CC BY 2.0 |
+| people/jack-kirby | Jack-Kirby art-of-jack-kirby wyman-skaar.jpg | Susan Skaar | https://commons.wikimedia.org/wiki/File:Jack-Kirby_art-of-jack-kirby_wyman-skaar.jpg | CC BY-SA 3.0 |
+| people/steve-ditko | Steve Ditko 1959 (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Steve_Ditko_1959_(cropped).jpg | Public domain |
+| people/aaron-sorkin | AaronSorkin-byPhilipRomano.jpg | PhilipRomano | https://commons.wikimedia.org/wiki/File:AaronSorkin-byPhilipRomano.jpg | CC BY-SA 4.0 |
+| people/j-m-barrie | James Matthew Barrie00.jpg | Herbert Rose Barraud | https://commons.wikimedia.org/wiki/File:James_Matthew_Barrie00.jpg | Public domain |
+| people/rudyard-kipling | Rudyard Kipling (portrait).jpg | Elliott &amp; Fry | https://commons.wikimedia.org/wiki/File:Rudyard_Kipling_(portrait).jpg | Public domain |
+| people/h-g-wells | H.G. Wells by Beresford.jpg | George Charles Beresford | https://commons.wikimedia.org/wiki/File:H.G._Wells_by_Beresford.jpg | Public domain |
+| people/allen-ginsberg | Allen Ginsberg 1979 - cropped.jpg | Hans van Dijk for Anefo | https://commons.wikimedia.org/wiki/File:Allen_Ginsberg_1979_-_cropped.jpg | CC0 |
+| people/dante-alighieri | Bargello - Kapelle Fresko 2a.jpg | Wolfgang Sauber | https://commons.wikimedia.org/wiki/File:Bargello_-_Kapelle_Fresko_2a.jpg | CC BY-SA 3.0 |
+| people/johann-wolfgang-von-goethe | Goethe (Stieler 1828).jpg | Joseph Karl Stieler | https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg | Public domain |
+| people/lord-byron | Byron 1813 by Phillips.jpg | Thomas Phillips | https://commons.wikimedia.org/wiki/File:Byron_1813_by_Phillips.jpg | Public domain |
+| people/john-keats | John Keats by William Hilton circa 1822 02.jpg | William Hilton | https://commons.wikimedia.org/wiki/File:John_Keats_by_William_Hilton_circa_1822_02.jpg | Public domain |
+| people/w-b-yeats | William Butler Yeats by George Charles Beresford.jpg | George Charles Beresford | https://commons.wikimedia.org/wiki/File:William_Butler_Yeats_by_George_Charles_Beresford.jpg | Public domain |
+| people/t-s-eliot | Thomas Stearns Eliot by Lady Ottoline Morrell (1934).jpg | Thomas Stearns Eliot with his sister and his cousin by Lady Ottoline Morrell.jpg: Lady Ottoline Morrell (1873–1938)
+derivative work: Octave.H | https://commons.wikimedia.org/wiki/File:Thomas_Stearns_Eliot_by_Lady_Ottoline_Morrell_(1934).jpg | Public domain |
+| people/ian-fleming | Ian Fleming c. 1958 (cropped).jpg | Erich Hartmann | https://commons.wikimedia.org/wiki/File:Ian_Fleming_c._1958_(cropped).jpg | Public domain |
+| people/john-grisham | JohnGrisham-byPhilipRomano.jpg | PhilipRomano | https://commons.wikimedia.org/wiki/File:JohnGrisham-byPhilipRomano.jpg | CC BY-SA 4.0 |
+| people/salman-rushdie | Salman Rushdie, 2024.jpg | Elena Ternovaja | https://commons.wikimedia.org/wiki/File:Salman_Rushdie,_2024.jpg | CC BY-SA 3.0 |
+| people/jack-london | Jack London young.jpg | published by L C Page and Company Boston 1903 | https://commons.wikimedia.org/wiki/File:Jack_London_young.jpg | Public domain |
+| people/truman-capote | Truman Capote by Jack Mitchell.jpg | Jack Mitchell | https://commons.wikimedia.org/wiki/File:Truman_Capote_by_Jack_Mitchell.jpg | CC BY-SA 4.0 |
+| people/james-baldwin | James Baldwin 37 Allan Warren (cropped).jpg | Allan warren | https://commons.wikimedia.org/wiki/File:James_Baldwin_37_Allan_Warren_(cropped).jpg | CC BY-SA 3.0 |
+| people/terry-pratchett | 10.12.12TerryPratchettByLuigiNovi1.jpg | Luigi Novi | https://commons.wikimedia.org/wiki/File:10.12.12TerryPratchettByLuigiNovi1.jpg | CC BY 3.0 |
+| people/douglas-adams | Douglas adams portrait cropped.jpg | Michael Hughes | https://commons.wikimedia.org/wiki/File:Douglas_adams_portrait_cropped.jpg | CC BY-SA 2.0 |
+| people/michael-crichton | MichaelCrichton 2.jpg | Jon Chase photo/Harvard News Office | https://commons.wikimedia.org/wiki/File:MichaelCrichton_2.jpg | CC BY-SA 3.0 |
+| people/raymond-chandler | Raymond Chandler (Lady in the Lake portrait, 1943).jpg | Photographer uncredited. Published by Alfred A. Knopf. | https://commons.wikimedia.org/wiki/File:Raymond_Chandler_(Lady_in_the_Lake_portrait,_1943).jpg | Public domain |
+| people/hunter-s-thompson | Hunter S. Thompson, Las Vegas 1971.jpg | Photograph credited to "Cashman Photo Enterprises, Inc." Published by Random House. | https://commons.wikimedia.org/wiki/File:Hunter_S._Thompson,_Las_Vegas_1971.jpg | Public domain |
+| people/herman-melville | Herman Melville by Joseph O Eaton.jpg | Joseph Oriel Eaton | https://commons.wikimedia.org/wiki/File:Herman_Melville_by_Joseph_O_Eaton.jpg | Public domain |
+| people/miguel-de-cervantes | Cervantes Jáuregui.jpg | Attributed to Juan de Jáuregui | https://commons.wikimedia.org/wiki/File:Cervantes_J%C3%A1uregui.jpg | Public domain |
+| people/mario-puzo | Mario Puzo 1972 (cropped).jpg | Bernard Gotfryd | https://commons.wikimedia.org/wiki/File:Mario_Puzo_1972_(cropped).jpg | Public domain |
+| people/paul-gauguin | Paul Gauguin 1891.png | Louis-Maurice Boutet de Monvel | https://commons.wikimedia.org/wiki/File:Paul_Gauguin_1891.png | Public domain |
+| people/edgar-degas | Self-portrait by Edgar Degas.jpg | Edgar Degas | https://commons.wikimedia.org/wiki/File:Self-portrait_by_Edgar_Degas.jpg | Public domain |
+| people/pierre-auguste-renoir | Pierre Auguste Renoir, uncropped image.jpg | UnknownUnknown  Musée d'Orsay, Dist. RMN-Grand Palais / Patrice Schmidt | https://commons.wikimedia.org/wiki/File:Pierre_Auguste_Renoir,_uncropped_image.jpg | Public domain |
+| people/edouard-manet | Édouard Manet, en buste, de face - Nadar.jpg | Nadar / Adam Cuerden | https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet,_en_buste,_de_face_-_Nadar.jpg | Public domain |
+| people/mark-rothko | Consuelo Kanaga, Mark Rothko, Yorktown Heights, ca. 1949.jpg | Consuelo Kanaga | https://commons.wikimedia.org/wiki/File:Consuelo_Kanaga,_Mark_Rothko,_Yorktown_Heights,_ca._1949.jpg | No restrictions |
+| people/rene-magritte | Portrait en buste du peintre surréaliste René Magritte (1898-1967) le 18 octobre 1961 devant une de ses toiles, PH19994.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Portrait_en_buste_du_peintre_surr%C3%A9aliste_Ren%C3%A9_Magritte_(1898-1967)_le_18_octobre_1961_devant_une_de_ses_toiles,_PH19994.jpg | CC0 |
+| people/david-hockney | David Hockney in Washington Square Park (1977).jpg | United Press International | https://commons.wikimedia.org/wiki/File:David_Hockney_in_Washington_Square_Park_(1977).jpg | Public domain |
+| people/sandro-botticelli | Sandro Botticelli 083.jpg | Sandro Botticelli | https://commons.wikimedia.org/wiki/File:Sandro_Botticelli_083.jpg | Public domain |
+| people/titian | Titian - Self-portrait (Museo del Prado).jpg | Titian | https://commons.wikimedia.org/wiki/File:Titian_-_Self-portrait_(Museo_del_Prado).jpg | Public domain |
+| people/francisco-goya | Vicente López Portaña - el pintor Francisco de Goya.jpg | Vicente López Portaña | https://commons.wikimedia.org/wiki/File:Vicente_L%C3%B3pez_Porta%C3%B1a_-_el_pintor_Francisco_de_Goya.jpg | Public domain |
+| people/diego-velazquez | Diego Velázquez Autorretrato 45 x 38 cm - Colección Real Academia de Bellas Artes de San Carlos - Museo de Bellas Artes de Valencia.jpg | Diego Velázquez | https://commons.wikimedia.org/wiki/File:Diego_Vel%C3%A1zquez_Autorretrato_45_x_38_cm_-_Colecci%C3%B3n_Real_Academia_de_Bellas_Artes_de_San_Carlos_-_Museo_de_Bellas_Artes_de_Valencia.jpg | Public domain |
+| people/joan-miro | Portrait of Joan Miro, Barcelona 1935 June 13.jpg | Carl Van Vechten | https://commons.wikimedia.org/wiki/File:Portrait_of_Joan_Miro,_Barcelona_1935_June_13.jpg | Public domain |
+| people/peter-paul-rubens | Peter Paul Rubens - Self-portrait - RH.S.180 - Rubenshuis (after restoration).jpg | Peter Paul Rubens | https://commons.wikimedia.org/wiki/File:Peter_Paul_Rubens_-_Self-portrait_-_RH.S.180_-_Rubenshuis_(after_restoration).jpg | Public domain |
+| people/piet-mondrian | Piet Mondriaan.jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Piet_Mondriaan.jpg | Public domain |
+| people/j-m-w-turner | Turner selfportrait (cropped).jpg | J. M. W. Turner | https://commons.wikimedia.org/wiki/File:Turner_selfportrait_(cropped).jpg | Public domain |
+| people/katsushika-hokusai | Hokusai as an old man.jpg | missing name | https://commons.wikimedia.org/wiki/File:Hokusai_as_an_old_man.jpg | CC0 |
+| people/henri-de-toulouse-lautrec | Photolautrec.jpg | Paul Sescau | https://commons.wikimedia.org/wiki/File:Photolautrec.jpg | Public domain |
+| people/albrecht-durer | Dürer Alte Pinakothek.jpg | Albrecht Dürer | https://commons.wikimedia.org/wiki/File:D%C3%BCrer_Alte_Pinakothek.jpg | Public domain |
+| people/gian-lorenzo-bernini | Gian Lorenzo Bernini, self-portrait, c1623.jpg | Gian Lorenzo Bernini | https://commons.wikimedia.org/wiki/File:Gian_Lorenzo_Bernini,_self-portrait,_c1623.jpg | Public domain |
+| people/donatello | Donatello, miracolo della mula, 1446-49 ca. (pd, museo antoniano) 37 uomo che si allontana, forse autoritratto (cropped).jpg | Francesco Bini | https://commons.wikimedia.org/wiki/File:Donatello,_miracolo_della_mula,_1446-49_ca._(pd,_museo_antoniano)_37_uomo_che_si_allontana,_forse_autoritratto_(cropped).jpg | CC BY-SA 4.0 |
+| people/henry-moore | Henry Moore in workshop Allan Warren (cropped).jpg | Allan warren | https://commons.wikimedia.org/wiki/File:Henry_Moore_in_workshop_Allan_Warren_(cropped).jpg | CC BY 3.0 |
+| people/alberto-giacometti | Emmy Andriesse - Alberto Giacometti (Ende 1940er PK-F-A.06801).jpg | Emmy Andriesse | https://commons.wikimedia.org/wiki/File:Emmy_Andriesse_-_Alberto_Giacometti_(Ende_1940er_PK-F-A.06801).jpg | Public domain |
+| people/constantin-brancusi | Edward Steichen - Brancusi.jpg | Edward Steichen | https://commons.wikimedia.org/wiki/File:Edward_Steichen_-_Brancusi.jpg | Public domain |
+| people/walter-gropius | WalterGropius-1919.jpg | ? | https://commons.wikimedia.org/wiki/File:WalterGropius-1919.jpg | Public domain |
+| people/filippo-brunelleschi | Masaccio, cappella brancacci, san pietro in cattedra. ritratto di filippo brunelleschi-184.jpg | scan uploaded by Sailko, cropped by MenkinAlRire | https://commons.wikimedia.org/wiki/File:Masaccio,_cappella_brancacci,_san_pietro_in_cattedra._ritratto_di_filippo_brunelleschi-184.jpg | Public domain |
+| people/christopher-wren | Christopher Wren by Godfrey Kneller 1711.jpg | Godfrey Kneller | https://commons.wikimedia.org/wiki/File:Christopher_Wren_by_Godfrey_Kneller_1711.jpg | Public domain |
+| people/robert-capa | RobertCapabyGerdaTaro.jpg | Gerda Taro | https://commons.wikimedia.org/wiki/File:RobertCapabyGerdaTaro.jpg | Public domain |
+| people/richard-avedon | Richard Avedon 2004.jpg | blaze6t9 | https://commons.wikimedia.org/wiki/File:Richard_Avedon_2004.jpg | CC BY 2.0 |
+| people/man-ray | Man Ray Paris 1934.jpg | Carl Van Vechten | https://commons.wikimedia.org/wiki/File:Man_Ray_Paris_1934.jpg | Public domain |
+| people/alfred-stieglitz | Stieglitz 1907c autochrome self-portrait.jpg | Alfred Stieglitz | https://commons.wikimedia.org/wiki/File:Stieglitz_1907c_autochrome_self-portrait.jpg | Public domain |
+| people/sebastiao-salgado | Sebastião Salgado (cropped).jpg | Fernando Frazão/Agência Brasil | https://commons.wikimedia.org/wiki/File:Sebasti%C3%A3o_Salgado_(cropped).jpg | CC BY 3.0 br |
+| people/paul-rand | Paul rand loc.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Paul_rand_loc.jpg | Public domain |
+| people/saul-bass | Saul Bass gesturing, RIT NandE Vol11Num19 1979 May10 Complete.jpg | Rochester Institute of Technology | https://commons.wikimedia.org/wiki/File:Saul_Bass_gesturing,_RIT_NandE_Vol11Num19_1979_May10_Complete.jpg | Public domain |
+| people/milton-glaser | Milton Glaser at Cooper Hewitt, Smithsonian Design Museum.jpg | Cooper Hewitt | https://commons.wikimedia.org/wiki/File:Milton_Glaser_at_Cooper_Hewitt,_Smithsonian_Design_Museum.jpg | CC BY 3.0 |
+| people/chuck-jones | Chuck Jones2 (cropped).jpg | Photo is done by Alan Light | https://commons.wikimedia.org/wiki/File:Chuck_Jones2_(cropped).jpg | CC BY 2.0 |
+| people/matt-groening | MattGroening-byPhilipRomano.jpg | PhilipRomanoPhoto | https://commons.wikimedia.org/wiki/File:MattGroening-byPhilipRomano.jpg | CC BY 4.0 |
+| people/charles-schulz | Charles Schulz NYWTS.jpg | Roger Higgins, World Telegram staff photographer | https://commons.wikimedia.org/wiki/File:Charles_Schulz_NYWTS.jpg | Public domain |
+| people/herge | Herge-Italie-1965-Linus.png | Anonyme, revue italienne Linus, publiée en 1965. | https://commons.wikimedia.org/wiki/File:Herge-Italie-1965-Linus.png | Public domain |
+| people/bill-watterson | Bill Watterson at Kenyon.jpg | Kenyon College | https://commons.wikimedia.org/wiki/File:Bill_Watterson_at_Kenyon.jpg | Public domain |
+| people/akira-toriyama | Signature of Akira Toriyama.svg | A. Toriyama, vectorization by Rachmat04 | https://commons.wikimedia.org/wiki/File:Signature_of_Akira_Toriyama.svg | Public domain |
+| people/john-lasseter | JohnLasseterOct2011.jpg | Vanessa Lua | https://commons.wikimedia.org/wiki/File:JohnLasseterOct2011.jpg | CC BY 2.0 |
+| people/ub-iwerks | Ub Iwerks.jpg | Official Disney publicity photograph, © The Walt Disney Company according to Disney's Art of Animation | https://commons.wikimedia.org/wiki/File:Ub_Iwerks.jpg | Public domain |
+| people/roy-lichtenstein | Roy Lichtenstein, painter 1969 (cropped).jpg | Gotfryd, Bernard, photographer | https://commons.wikimedia.org/wiki/File:Roy_Lichtenstein,_painter_1969_(cropped).jpg | Public domain |
+| people/gerhard-richter | Gerhard Richter, Prague (2017).jpg | Jindřich Nosek (NoJin) | https://commons.wikimedia.org/wiki/File:Gerhard_Richter,_Prague_(2017).jpg | CC BY-SA 4.0 |
+| people/alvar-aalto | Alvar Aalto1.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Alvar_Aalto1.jpg | Public domain |
+| people/rem-koolhaas | Rem Koolhaas 2013.jpg | Strelka Institute for Media, Architecture and Design from Moscow, Russia | https://commons.wikimedia.org/wiki/File:Rem_Koolhaas_2013.jpg | CC BY 2.0 |
+| people/steve-mccurry | Steve McCurry in 2024 03.jpg | Christopher Michel | https://commons.wikimedia.org/wiki/File:Steve_McCurry_in_2024_03.jpg | CC BY-SA 4.0 |
+| people/eadweard-muybridge | Optic Projection fig 411.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Optic_Projection_fig_411.jpg | Public domain |
+| people/max-fleischer | Max Fleischer - Jun 1919 MPW.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:Max_Fleischer_-_Jun_1919_MPW.jpg | Public domain |
+| people/tex-avery | Tex Avery (1941) (cropped).jpg | Jay Emanuel Publications, Inc. | https://commons.wikimedia.org/wiki/File:Tex_Avery_(1941)_(cropped).jpg | Public domain |
+| people/bruno-mars | BrunoMars24KMagicWorldTourLive (cropped).jpg | slgckgc | https://commons.wikimedia.org/wiki/File:BrunoMars24KMagicWorldTourLive_(cropped).jpg | CC BY 4.0 |
+| people/justin-bieber | P20260719DT-1213 President Donald J. Trump and First Lady Melania Trump attend the FIFA World Cup Final (cropped 2).jpg | Daniel Torok | https://commons.wikimedia.org/wiki/File:P20260719DT-1213_President_Donald_J._Trump_and_First_Lady_Melania_Trump_attend_the_FIFA_World_Cup_Final_(cropped_2).jpg | Public domain |
+| people/rick-rubin | RickRubinSept09.jpg | jasontheexploder at https://www.flickr.com/photos/26251139@N00/ | https://commons.wikimedia.org/wiki/File:RickRubinSept09.jpg | CC BY 3.0 |
+| people/max-martin | MaxMartin.jpg | Philip Romano | https://commons.wikimedia.org/wiki/File:MaxMartin.jpg | CC BY-SA 4.0 |
+| people/brian-wilson | Brian Wilson of the Beach Boys in West Los Angeles 1990 photographed by Ithaka Darin Pappas.jpg | IthakaDarinPappas | https://commons.wikimedia.org/wiki/File:Brian_Wilson_of_the_Beach_Boys_in_West_Los_Angeles_1990_photographed_by_Ithaka_Darin_Pappas.jpg | CC BY-SA 4.0 |
+| people/billy-joel | BillyJoelHydeP070723 (57 of 112) (53031688782) (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:BillyJoelHydeP070723_(57_of_112)_(53031688782)_(cropped).jpg | CC BY 2.0 |
+| people/paul-simon | Paul Simon at the 9-30 Club (b).jpg | Matthew Straubmuller (imatty35) | https://commons.wikimedia.org/wiki/File:Paul_Simon_at_the_9-30_Club_(b).jpg | CC BY 2.0 |
+| people/neil-young | Neil Young for Fairy Creek.jpg | Billyshiverstick | https://commons.wikimedia.org/wiki/File:Neil_Young_for_Fairy_Creek.jpg | CC0 |
+| people/tom-petty | Tom Petty Live in Horsens (cropped2).jpg | Ирина Лепнёва | https://commons.wikimedia.org/wiki/File:Tom_Petty_Live_in_Horsens_(cropped2).jpg | CC BY-SA 3.0 |
+| people/willie-nelson | Willie Nelson, Fort Wayne, Indiana (June 27, 2018) - Pamela Smith 19.jpg | Pamela Smith | https://commons.wikimedia.org/wiki/File:Willie_Nelson,_Fort_Wayne,_Indiana_(June_27,_2018)_-_Pamela_Smith_19.jpg | CC BY 2.0 |
+| people/garth-brooks | Garth Brooks KCHD 2022.jpg | U.S. Department of State from United States | https://commons.wikimedia.org/wiki/File:Garth_Brooks_KCHD_2022.jpg | Public domain |
+| people/hank-williams | Hank Williams Promotional Photo.jpg | WSM radio | https://commons.wikimedia.org/wiki/File:Hank_Williams_Promotional_Photo.jpg | Public domain |
+| people/merle-haggard | Merle Haggard in 1971.jpg | Country Music Association | https://commons.wikimedia.org/wiki/File:Merle_Haggard_in_1971.jpg | Public domain |
+| people/snoop-dogg | Snoop Dogg, WrestleMania XL (cropped) (cropped).jpg | Diego Serrano | https://commons.wikimedia.org/wiki/File:Snoop_Dogg,_WrestleMania_XL_(cropped)_(cropped).jpg | CC BY 2.0 |
+| people/the-notorious-big | Ally Sheedy "Chicago Story" (1982 NBC press photo).jpg | NBC Television | https://commons.wikimedia.org/wiki/File:Ally_Sheedy_%22Chicago_Story%22_(1982_NBC_press_photo).jpg | Public domain |
+| people/nas | Nas (52380600682) (cropped).jpg | All-Pro Reels | https://commons.wikimedia.org/wiki/File:Nas_(52380600682)_(cropped).jpg | CC BY-SA 2.0 |
+| people/lil-wayne | Lil Wayne (23513397583).jpg | Megan Elice Meadows | https://commons.wikimedia.org/wiki/File:Lil_Wayne_(23513397583).jpg | CC BY-SA 2.0 |
+| people/pharrell-williams | Pharrell Williams 2024 (54133384149).jpg | Web Summit/Ramsey Cardy/Sportsfile | https://commons.wikimedia.org/wiki/File:Pharrell_Williams_2024_(54133384149).jpg | CC BY 2.0 |
+| people/rod-stewart | Rod Stewart at Coca-Cola Amphitheater, Birmingham, Alabama 2025.jpg | Michael Cohn Photo | https://commons.wikimedia.org/wiki/File:Rod_Stewart_at_Coca-Cola_Amphitheater,_Birmingham,_Alabama_2025.jpg | CC BY-SA 4.0 |
+| people/ice-cube | Ice Cube September 2025.png | MILLION DOLLAZ WORTH OF GAME | https://commons.wikimedia.org/wiki/File:Ice_Cube_September_2025.png | CC BY 3.0 |
+| people/eric-clapton | ClaptonGingerEventim170220-38 (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:ClaptonGingerEventim170220-38_(cropped).jpg | CC BY 2.0 |
+| people/jerry-lee-lewis | Jerry Lee Lewis 1950s publicity photo cropped retouched.jpg | photographer:Maurice Seymour, Chicago | https://commons.wikimedia.org/wiki/File:Jerry_Lee_Lewis_1950s_publicity_photo_cropped_retouched.jpg | Public domain |
+| people/little-richard | Little Richard 1984 (cropped).jpg | Ian Dryden, Los Angeles Times | https://commons.wikimedia.org/wiki/File:Little_Richard_1984_(cropped).jpg | CC BY 4.0 |
+| people/buddy-holly | Buddy Holly Brunswick Records.jpg | Brunswick Records (photographer: James J. Kriegsmann); scan by Hulton Archive; restored by Hohum. | https://commons.wikimedia.org/wiki/File:Buddy_Holly_Brunswick_Records.jpg | Public domain |
+| people/roy-orbison | Roy Orbison in 1965.jpg | Jack de Nijs for Anefo | https://commons.wikimedia.org/wiki/File:Roy_Orbison_in_1965.jpg | CC0 |
+| people/duke-ellington | Duke Ellington - publicity.JPG | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Duke_Ellington_-_publicity.JPG | Public domain |
+| people/charlie-parker | Portrait of Charlie Parker in 1947.jpg | William P. Gottlieb | https://commons.wikimedia.org/wiki/File:Portrait_of_Charlie_Parker_in_1947.jpg | Public domain |
+| people/john-coltrane | John Coltrane 1963 cropped ver2.jpg | Gelderen, Hugo van / Anefo | https://commons.wikimedia.org/wiki/File:John_Coltrane_1963_cropped_ver2.jpg | CC0 |
+| people/tony-bennett | Tony Bennett 2002.jpg | John Mathew Smith &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:Tony_Bennett_2002.jpg | CC BY-SA 2.0 |
+| people/bing-crosby | Bing Crosby Paramount Pictures.jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Bing_Crosby_Paramount_Pictures.jpg | Public domain |
+| people/nat-king-cole | Nat King Cole 1947.jpg | General Artists Corporation (management) | https://commons.wikimedia.org/wiki/File:Nat_King_Cole_1947.jpg | Public domain |
+| people/sam-cooke | Sam Cooke 2.jpg | RCA Victor Records | https://commons.wikimedia.org/wiki/File:Sam_Cooke_2.jpg | Public domain |
+| people/marvin-gaye | Marvin Gaye in 1973.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Marvin_Gaye_in_1973.jpg | Public domain |
+| people/james-brown | James Brown 1996 (HQ).jpg | John Mathew Smith &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:James_Brown_1996_(HQ).jpg | CC BY-SA 2.0 |
+| people/kenny-rogers | KennyRogers.jpg | John Mathew Smith &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:KennyRogers.jpg | CC BY-SA 2.0 |
+| people/sting | Sting at 2026 Montreux Jazz Festival-12-CA (cropped).jpg | CamilaAlves.raf | https://commons.wikimedia.org/wiki/File:Sting_at_2026_Montreux_Jazz_Festival-12-CA_(cropped).jpg | CC BY-SA 4.0 |
+| people/phil-collins | Phil Collins, 2025 for "Eras" (cropped).jpg | Will Ireland, Courtesy of Concord | https://commons.wikimedia.org/wiki/File:Phil_Collins,_2025_for_%22Eras%22_(cropped).jpg | CC BY-SA 4.0 |
+| people/ozzy-osbourne | Ozzy Osbourne in 1970 (medium-sized crop).jpg | Warner Bros. Records | https://commons.wikimedia.org/wiki/File:Ozzy_Osbourne_in_1970_(medium-sized_crop).jpg | Public domain |
+| people/kurt-cobain | Nirvana around 1992 (cropped).jpg | P.B. Rage from USA | https://commons.wikimedia.org/wiki/File:Nirvana_around_1992_(cropped).jpg | CC BY-SA 2.0 |
+| people/dave-grohl | FoosDublin210819-6 (48620330261) (cropped).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:FoosDublin210819-6_(48620330261)_(cropped).jpg | CC BY 2.0 |
+| people/eddie-van-halen | Eddie Van Halen at the New Haven Coliseum.jpg | Carl Lender | https://commons.wikimedia.org/wiki/File:Eddie_Van_Halen_at_the_New_Haven_Coliseum.jpg | CC BY 2.0 |
+| people/carlos-santana | Santana Acer Arena (5558151833) (cropped).jpg | Eva Rinaldi | https://commons.wikimedia.org/wiki/File:Santana_Acer_Arena_(5558151833)_(cropped).jpg | CC BY-SA 2.0 |
+| people/luciano-pavarotti | Luciano Pavarotti 2004.jpg | Kingkongphoto &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:Luciano_Pavarotti_2004.jpg | CC BY-SA 2.0 |
+| people/john-williams | John Williams 2024.jpg | Lindseysharpe | https://commons.wikimedia.org/wiki/File:John_Williams_2024.jpg | CC BY-SA 4.0 |
+| people/hans-zimmer | Hans-Zimmer-profile.jpg | ColliderVideo. Uploader cropped. | https://commons.wikimedia.org/wiki/File:Hans-Zimmer-profile.jpg | CC BY 3.0 |
+| people/george-gershwin | Portrait of George Gershwin LCCN2004662906.jpg | Carl Van Vechten | https://commons.wikimedia.org/wiki/File:Portrait_of_George_Gershwin_LCCN2004662906.jpg | Public domain |
+| people/leonard-bernstein | Leonard Bernstein by Jack Mitchell (high quality).jpg | Jack Mitchell | https://commons.wikimedia.org/wiki/File:Leonard_Bernstein_by_Jack_Mitchell_(high_quality).jpg | CC BY-SA 4.0 |
+| people/giuseppe-verdi | Giuseppe Verdi by Ferdinand Mulnier BW.jpg | Ferdinand Mulnier | https://commons.wikimedia.org/wiki/File:Giuseppe_Verdi_by_Ferdinand_Mulnier_BW.jpg | Public domain |
+| people/richard-wagner | RichardWagner.jpg | Franz Hanfstaengl | https://commons.wikimedia.org/wiki/File:RichardWagner.jpg | Public domain |
+| people/frederic-chopin | Frederic Chopin photo.jpeg | Louis-Auguste Bisson | https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg | Public domain |
+| people/tom-cruise | Tom Cruise at 53rd Saturn Awards 2026-01.jpg | Kevin Paul | https://commons.wikimedia.org/wiki/File:Tom_Cruise_at_53rd_Saturn_Awards_2026-01.jpg | CC BY 4.0 |
+| people/brad-pitt | Brad Pitt-69858.jpg | Harald Krichel | https://commons.wikimedia.org/wiki/File:Brad_Pitt-69858.jpg | CC BY-SA 4.0 |
+| people/jack-nicholson | Jack Nicholson 2002.jpg | Georges Biard | https://commons.wikimedia.org/wiki/File:Jack_Nicholson_2002.jpg | CC BY-SA 3.0 |
+| people/al-pacino | Al Pacino - Killing Castro - Q&A - Tribeca 2026 - by @JJxFile-23 (cropped).jpg | Jorge Jaramillo | https://commons.wikimedia.org/wiki/File:Al_Pacino_-_Killing_Castro_-_Q%26A_-_Tribeca_2026_-_by_@JJxFile-23_(cropped).jpg | CC BY-SA 4.0 |
+| people/dustin-hoffman | Dustin Hoffman at the 2025 Toronto International Film Festival. 02 (cropped).jpg | Sara Komatsu | https://commons.wikimedia.org/wiki/File:Dustin_Hoffman_at_the_2025_Toronto_International_Film_Festival._02_(cropped).jpg | CC BY-SA 4.0 |
+| people/paul-newman | Paul Newman - 1958.jpg | Unknown authorUnknown author, dedicated to Bettmann Archive | https://commons.wikimedia.org/wiki/File:Paul_Newman_-_1958.jpg | Public domain |
+| people/humphrey-bogart | Humphrey Bogart by Elmer Fryer (cropped).jpg | Elmer Fryer | https://commons.wikimedia.org/wiki/File:Humphrey_Bogart_by_Elmer_Fryer_(cropped).jpg | Public domain |
+| people/john-wayne | John Wayne - still portrait.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:John_Wayne_-_still_portrait.jpg | Public domain |
+| people/james-stewart | Annex - Stewart, James (Call Northside 777) 01.jpg | Studio publicity still | https://commons.wikimedia.org/wiki/File:Annex_-_Stewart,_James_(Call_Northside_777)_01.jpg | Public domain |
+| people/fred-astaire | Astaire, Fred - Never Get Rich.jpg | Studio publicity still | https://commons.wikimedia.org/wiki/File:Astaire,_Fred_-_Never_Get_Rich.jpg | Public domain |
+| people/sylvester-stallone | P20251206DT-0472 (3x4 cropped on Stallone with moderate headroom).jpg | The White House | https://commons.wikimedia.org/wiki/File:P20251206DT-0472_(3x4_cropped_on_Stallone_with_moderate_headroom).jpg | Public domain |
+| people/samuel-l-jackson | SamuelLJackson.jpg | Philip Romano | https://commons.wikimedia.org/wiki/File:SamuelLJackson.jpg | CC BY-SA 4.0 |
+| people/michael-caine | Michael Caine 1967 further crop.tif | ? | https://commons.wikimedia.org/wiki/File:Michael_Caine_1967_further_crop.tif | CC BY 4.0 |
+| people/anthony-hopkins | Anthony Hopkins Red Sea Festival 2025 Portrait (cropped).jpg | Omar David Sandoval Sida | https://commons.wikimedia.org/wiki/File:Anthony_Hopkins_Red_Sea_Festival_2025_Portrait_(cropped).jpg | CC BY-SA 4.0 |
+| people/daniel-day-lewis | Daniel Day-Lewis Anemone-15 (cropped).jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Daniel_Day-Lewis_Anemone-15_(cropped).jpg | CC BY-SA 4.0 |
+| people/hugh-jackman | Hugh Jackman Is This Thing On-68 (cropped).jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Hugh_Jackman_Is_This_Thing_On-68_(cropped).jpg | CC BY-SA 4.0 |
+| people/robert-downey-jr | RobertDowneyJr-byPhilipRomano7 (cropped).jpg | PhilipRomano | https://commons.wikimedia.org/wiki/File:RobertDowneyJr-byPhilipRomano7_(cropped).jpg | CC BY-SA 4.0 |
+| people/george-clooney | George Clooney Jay Kelly-19 (cropped).jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:George_Clooney_Jay_Kelly-19_(cropped).jpg | CC BY-SA 4.0 |
+| people/matt-damon | MattDamon-byPhilipRomano2.jpg | PhilipRomano | https://commons.wikimedia.org/wiki/File:MattDamon-byPhilipRomano2.jpg | CC BY-SA 4.0 |
+| people/bruce-willis | Bruce Willis by Gage Skidmore 3.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Bruce_Willis_by_Gage_Skidmore_3.jpg | CC BY-SA 3.0 |
+| people/kevin-costner | Kevin Costner at 81st Venice Film Festival (cropped).jpg | Ariela Ortiz-Barrantes | https://commons.wikimedia.org/wiki/File:Kevin_Costner_at_81st_Venice_Film_Festival_(cropped).jpg | CC BY-SA 4.0 |
+| people/mel-gibson | Mel Gibson Cannes 2016 2.jpg | Georges Biard | https://commons.wikimedia.org/wiki/File:Mel_Gibson_Cannes_2016_2.jpg | CC BY-SA 3.0 |
+| people/steve-martin | Steve Martin, 2017-08-11 (cropped).jpg | Davidwbaker | https://commons.wikimedia.org/wiki/File:Steve_Martin,_2017-08-11_(cropped).jpg | CC BY-SA 4.0 |
+| people/bill-murray | Bill Murray at the 2025 Sundance Film Festival 2 (cropped).jpg | Timelessblue | https://commons.wikimedia.org/wiki/File:Bill_Murray_at_the_2025_Sundance_Film_Festival_2_(cropped).jpg | CC BY-SA 4.0 |
+| people/chris-rock | Chris Rock.jpg | Colleen Sturtevant | https://commons.wikimedia.org/wiki/File:Chris_Rock.jpg | CC BY-SA 4.0 |
+| people/stephen-colbert | Stephen Colbert 2025.jpg | Montclair Film | https://commons.wikimedia.org/wiki/File:Stephen_Colbert_2025.jpg | CC BY 4.0 |
+| people/rowan-atkinson | Rowan Atkinson, 2011.jpg | Eva Rinaldi | https://commons.wikimedia.org/wiki/File:Rowan_Atkinson,_2011.jpg | CC BY-SA 2.0 |
+| people/akira-kurosawa | Akirakurosawa-onthesetof7samurai-1953-page88.jpg | 映画の友 (Eiga no tomo) | https://commons.wikimedia.org/wiki/File:Akirakurosawa-onthesetof7samurai-1953-page88.jpg | Public domain |
+| people/federico-fellini | Federico Fellini 010.jpg | Italiamia | https://commons.wikimedia.org/wiki/File:Federico_Fellini_010.jpg | Public domain |
+| people/ingmar-bergman | Ingmar Bergman (1966).jpg | Joost Evers / Anefo | https://commons.wikimedia.org/wiki/File:Ingmar_Bergman_(1966).jpg | CC BY-SA 3.0 |
+| people/david-fincher | TheKillerBFILFF051023 (8 of 22) (53255176376) (cropped2).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:TheKillerBFILFF051023_(8_of_22)_(53255176376)_(cropped2).jpg | CC BY 2.0 |
+| people/ron-howard | Ron Howard at the 2024 Toronto International Film Festival 05 (cropped).jpg | Jay Dixit | https://commons.wikimedia.org/wiki/File:Ron_Howard_at_the_2024_Toronto_International_Film_Festival_05_(cropped).jpg | CC BY-SA 4.0 |
+| people/wes-anderson | Wes Anderson-7541 (cropped).jpg | Harald Krichel | https://commons.wikimedia.org/wiki/File:Wes_Anderson-7541_(cropped).jpg | CC BY-SA 4.0 |
+| people/gene-roddenberry | Gene roddenberry 1976.jpg | Larry D. Moore | https://commons.wikimedia.org/wiki/File:Gene_roddenberry_1976.jpg | CC BY 4.0 |
+| people/kirk-douglas | Studio publicity Kirk Douglas.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Studio_publicity_Kirk_Douglas.jpg | Public domain |
+| people/adam-sandler | Jackie Sandler Adam Sandler Jay Kelly-36 (3x4).jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Jackie_Sandler_Adam_Sandler_Jay_Kelly-36_(3x4).jpg | CC BY-SA 4.0 |
+| people/groucho-marx | Groucho Marx - portrait.jpg | ABC Photo | https://commons.wikimedia.org/wiki/File:Groucho_Marx_-_portrait.jpg | Public domain |
+| people/bong-joon-ho | Bong Joon Ho at Busan Film Festival, smaller (cropped).jpg | Jay Dixit | https://commons.wikimedia.org/wiki/File:Bong_Joon_Ho_at_Busan_Film_Festival,_smaller_(cropped).jpg | CC BY-SA 4.0 |
+| people/christian-bale | Christian Bale-7837.jpg | Harald Krichel | https://commons.wikimedia.org/wiki/File:Christian_Bale-7837.jpg | CC BY-SA 4.0 |
+| people/harold-lloyd | Harold Lloyd - A Pictorial History of the Silent Screen.jpg | Daniel Blum | https://commons.wikimedia.org/wiki/File:Harold_Lloyd_-_A_Pictorial_History_of_the_Silent_Screen.jpg | Public domain |
+| people/steve-mcqueen | Steve-McQueen-1968.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Steve-McQueen-1968.jpg | Public domain |
+| people/robert-redford | Tell Them Willie Boy Is Here – Robert Redford photo.jpg | NBC Television | https://commons.wikimedia.org/wiki/File:Tell_Them_Willie_Boy_Is_Here_%E2%80%93_Robert_Redford_photo.jpg | Public domain |
+| people/billy-wilder | Billy Wilder photo.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Billy_Wilder_photo.jpg | Public domain |
+| people/frank-capra | Frank Capra.jpg | Columbia Pictures | https://commons.wikimedia.org/wiki/File:Frank_Capra.jpg | Public domain |
+| people/gregory-peck | Gregory Peck 1948.jpg | Studio | https://commons.wikimedia.org/wiki/File:Gregory_Peck_1948.jpg | Public domain |
+| people/charlton-heston | CharltonHestonCivilRightsMarch1963Retouched.jpg | Rowland Scherman | https://commons.wikimedia.org/wiki/File:CharltonHestonCivilRightsMarch1963Retouched.jpg | Public domain |
+| people/spencer-tracy | Spencer tracy state of the union.jpg | Metro-Goldwyn-Mayer (work for hire) | https://commons.wikimedia.org/wiki/File:Spencer_tracy_state_of_the_union.jpg | Public domain |
+| people/david-lean | Aankomst filmster Ann Todd en haar echtgenoot filmregisseur David Lean op Schiph, Bestanddeelnr 905-4605 (2).jpg | Harry Pot for Anefo | https://commons.wikimedia.org/wiki/File:Aankomst_filmster_Ann_Todd_en_haar_echtgenoot_filmregisseur_David_Lean_op_Schiph,_Bestanddeelnr_905-4605_(2).jpg | CC0 |
+| people/sergio-leone | Sergio Leone 1975.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Sergio_Leone_1975.jpg | Public domain |
+| people/jerry-lewis | Jerry Lewis (Paramount photo by Bud Fraker).jpg | According to Bonhams, the reverse side was stamped with "Paramount Photo by Bud Fraker". According to mptvimages.com, Fraker was born in 1916, died in 2002, and worked as Director of Still Photography at Columbia and later Paramount. | https://commons.wikimedia.org/wiki/File:Jerry_Lewis_(Paramount_photo_by_Bud_Fraker).jpg | Public domain |
+| people/zinedine-zidane | Zinedine Zidane by Tasnim 03.jpg | Hadi Abyar | https://commons.wikimedia.org/wiki/File:Zinedine_Zidane_by_Tasnim_03.jpg | CC BY 4.0 |
+| people/jerry-rice | Super Bowl 44 Miami Florida NFL Network South Beach Set Deon Sanders interviews Jerry Rice (4331549867) (cropped) - Jerry Rice.jpg | Anthony Quintano from Honolulu, HI, United States | https://commons.wikimedia.org/wiki/File:Super_Bowl_44_Miami_Florida_NFL_Network_South_Beach_Set_Deon_Sanders_interviews_Jerry_Rice_(4331549867)_(cropped)_-_Jerry_Rice.jpg | CC BY 2.0 |
+| people/joe-montana | Joe Montana ESPN cropped2.jpg | photo taken by flcikr user Phil Hull | https://commons.wikimedia.org/wiki/File:Joe_Montana_ESPN_cropped2.jpg | CC BY-SA 2.0 |
+| people/shaquille-oneal | TechCrunch Disrupt 2023 - Day 1 (cropped).jpg | TechCrunch | https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_2023_-_Day_1_(cropped).jpg | CC BY 2.0 |
+| people/larry-bird | Larrybird.jpg | Kurt Shimala | https://commons.wikimedia.org/wiki/File:Larrybird.jpg | CC BY-SA 2.0 |
+| people/wilt-chamberlain | Wilt Chamberlain 1960 (cropped) (cropped).jpg | Bill Allen | https://commons.wikimedia.org/wiki/File:Wilt_Chamberlain_1960_(cropped)_(cropped).jpg | Public domain |
+| people/joe-dimaggio | Joe DiMaggio.jpg | Tom Sande | https://commons.wikimedia.org/wiki/File:Joe_DiMaggio.jpg | Public domain |
+| people/mickey-mantle | Mickey Mantle 1957 (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Mickey_Mantle_1957_(cropped).jpg | Public domain |
+| people/hank-aaron | Hank Aaron 1974.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Hank_Aaron_1974.jpg | Public domain |
+| people/derek-jeter | Derek Jeter during MLB on Fox pre-game show, October 16, 2024 - 001 (cropped).jpg | D. Benjamin Miller | https://commons.wikimedia.org/wiki/File:Derek_Jeter_during_MLB_on_Fox_pre-game_show,_October_16,_2024_-_001_(cropped).jpg | CC0 |
+| people/shane-warne | Shane Warne February 2015.jpg | Tourism Victoria from Australia | https://commons.wikimedia.org/wiki/File:Shane_Warne_February_2015.jpg | CC BY 2.0 |
+| people/brian-lara | Brian Lara at 2012 Mumbai Marathon pre bash.jpg | Bollywood Hungama | https://commons.wikimedia.org/wiki/File:Brian_Lara_at_2012_Mumbai_Marathon_pre_bash.jpg | CC BY 3.0 |
+| people/imran-khan | Prime Minister Imran Khan Adresses the Forum 01.jpg | Imran Khan | https://commons.wikimedia.org/wiki/File:Prime_Minister_Imran_Khan_Adresses_the_Forum_01.jpg | CC BY 3.0 |
+| people/rocky-marciano | Rocky Marciano (cropped).jpg | Associated Press | https://commons.wikimedia.org/wiki/File:Rocky_Marciano_(cropped).jpg | Public domain |
+| people/floyd-mayweather | Floyd Mayweather Jr 2011.jpg | DEWALT POWER TOOLS FIGHT NIGHT CLUB 2010 | https://commons.wikimedia.org/wiki/File:Floyd_Mayweather_Jr_2011.jpg | CC BY-SA 2.0 |
+| people/joe-louis | Joe Louis by van Vechten.jpg | Carl Van Vechten | https://commons.wikimedia.org/wiki/File:Joe_Louis_by_van_Vechten.jpg | Public domain |
+| people/andre-agassi | Andre Agassi (2011).jpg | Shinya Suzuki from New York, U.S.A. | https://commons.wikimedia.org/wiki/File:Andre_Agassi_(2011).jpg | CC BY 2.0 |
+| people/pete-sampras | Pete Sampras Champions Shootout 2.jpg | Shinya Suzuki | https://commons.wikimedia.org/wiki/File:Pete_Sampras_Champions_Shootout_2.jpg | CC BY 2.0 |
+| people/bjorn-borg | Bjorn Borg en 2014.jpg | Michaël Bemelmans | https://commons.wikimedia.org/wiki/File:Bjorn_Borg_en_2014.jpg | CC BY-SA 4.0 |
+| people/arnold-palmer | YN3ArnoldPalmer.jpg | U.S. Coast Guard | https://commons.wikimedia.org/wiki/File:YN3ArnoldPalmer.jpg | Public domain |
+| people/ben-hogan | Ben Hogan NYWTS.jpg | Dick DeMarsico | https://commons.wikimedia.org/wiki/File:Ben_Hogan_NYWTS.jpg | Public domain |
+| people/john-mcenroe | John McEnroe 005.png | Eurosport | https://commons.wikimedia.org/wiki/File:John_McEnroe_005.png | CC BY 3.0 |
+| people/niki-lauda | Lauda at 1982 Dutch Grand Prix.jpg | Hans van Dijk for Anefo 
+
+/ neg. stroken, 1945-1989, 2.24.01.05, item number 932-2315 | https://commons.wikimedia.org/wiki/File:Lauda_at_1982_Dutch_Grand_Prix.jpg | CC0 |
+| people/juan-manuel-fangio | Fangio in 1955 (cropped).jpg | Bjørn Fjørtoft | https://commons.wikimedia.org/wiki/File:Fangio_in_1955_(cropped).jpg | CC BY 4.0 |
+| people/sebastian-vettel | Sebastian Vettel at the 2026 Italian Grand Prix (cropped).jpg | Andrea Diodato | https://commons.wikimedia.org/wiki/File:Sebastian_Vettel_at_the_2026_Italian_Grand_Prix_(cropped).jpg | CC BY 4.0 |
+| people/alain-prost | Festival automobile international 2015 - Photocall - 065 (cropped3).jpg | Thesupermat | https://commons.wikimedia.org/wiki/File:Festival_automobile_international_2015_-_Photocall_-_065_(cropped3).jpg | CC BY-SA 4.0 |
+| people/roger-bannister | Roger Bannister 2.jpg | User:Pruneau | https://commons.wikimedia.org/wiki/File:Roger_Bannister_2.jpg | CC BY-SA 3.0 |
+| people/mark-spitz | Mark Spitz.jpg | Doha Stadium Plus Qatar
+
+Photograph:  Vinod Divakaran (www.dohastadiumplusqatar.com) | https://commons.wikimedia.org/wiki/File:Mark_Spitz.jpg | CC BY 2.0 |
+| people/khabib-nurmagomedov | Khabib nurmagomedov.jpg | Airotcivss | https://commons.wikimedia.org/wiki/File:Khabib_nurmagomedov.jpg | CC BY-SA 4.0 |
+| people/conor-mcgregor | Conor McGregor 2025.jpeg | U.S. Secretary of Defense | https://commons.wikimedia.org/wiki/File:Conor_McGregor_2025.jpeg | Public domain |
+| people/vince-lombardi | Vince Lombardi (1913-1970) in 1964 Crop.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Vince_Lombardi_(1913-1970)_in_1964_Crop.jpg | Public domain |
+| people/phil-jackson | Phil Jackson 3 cropped.jpg | Phil_Jackson_3.jpg: Keith Allison from Baltimore, USA
+derivative work: Chris! my talk | https://commons.wikimedia.org/wiki/File:Phil_Jackson_3_cropped.jpg | CC BY-SA 2.0 |
+| people/franz-beckenbauer | Franz Beckenbauer (1975).jpg | Panini Group | https://commons.wikimedia.org/wiki/File:Franz_Beckenbauer_(1975).jpg | Public domain |
+| people/thierry-henry | Thierry Henry (51649035951) (cropped).jpg | Web Summit | https://commons.wikimedia.org/wiki/File:Thierry_Henry_(51649035951)_(cropped).jpg | CC BY 2.0 |
+| people/peyton-manning | Peyton Manning (51665689271).jpg | All-Pro Reels | https://commons.wikimedia.org/wiki/File:Peyton_Manning_(51665689271).jpg | CC BY-SA 2.0 |
+| people/walter-payton | 1986 Jeno's Pizza - 12 - Walter Payton (Walter Payton crop) (cropped).jpg | Jeno's | https://commons.wikimedia.org/wiki/File:1986_Jeno%27s_Pizza_-_12_-_Walter_Payton_(Walter_Payton_crop)_(cropped).jpg | Public domain |
+| people/bobby-orr | Bobby Orr 2010 WinterCl (3x4a).jpg | Aaron Frutman | https://commons.wikimedia.org/wiki/File:Bobby_Orr_2010_WinterCl_(3x4a).jpg | CC BY 2.0 |
+| people/valentino-rossi | Valentino Rossi 2024 WEC Fuji 6.jpg | Morio | https://commons.wikimedia.org/wiki/File:Valentino_Rossi_2024_WEC_Fuji_6.jpg | CC BY-SA 4.0 |
+| people/eddy-merckx | Eddy Merckx en 1971.jpg | Panini | https://commons.wikimedia.org/wiki/File:Eddy_Merckx_en_1971.jpg | Public domain |
+| people/tim-duncan | Tim Duncan.jpg | Keith Allison from Owings Mills, USA | https://commons.wikimedia.org/wiki/File:Tim_Duncan.jpg | CC BY-SA 2.0 |
+| people/dennis-rodman | Dennis Rodman 02 (34649289162) (cropped).jpg | GabboT | https://commons.wikimedia.org/wiki/File:Dennis_Rodman_02_(34649289162)_(cropped).jpg | CC BY-SA 2.0 |
+| people/anatoly-karpov | Anatoly Karpov 2017 april.jpg | Veni Markovski / Вени Марковски | https://commons.wikimedia.org/wiki/File:Anatoly_Karpov_2017_april.jpg | CC BY-SA 4.0 |
+| people/dirk-nowitzki | Dirk Nowitzki 2 (cropped).jpg | Keith Allison from Baltimore, USA | https://commons.wikimedia.org/wiki/File:Dirk_Nowitzki_2_(cropped).jpg | CC BY-SA 2.0 |
+| people/jonah-lomu | Jonah Lomu (cropped).jpg | Bjorn Bednarek from Brisbane, Australia | https://commons.wikimedia.org/wiki/File:Jonah_Lomu_(cropped).jpg | CC BY-SA 2.0 |
+| people/mario-lemieux | Mario Lemieux 2012-03-07 cropped.JPG | Michael Miller | https://commons.wikimedia.org/wiki/File:Mario_Lemieux_2012-03-07_cropped.JPG | CC BY-SA 3.0 |
+| people/jim-brown | Jim Brown 1959 Topps cropped and recoloured.jpg | Topps | https://commons.wikimedia.org/wiki/File:Jim_Brown_1959_Topps_cropped_and_recoloured.jpg | Public domain |
+| people/gordie-howe | Gordie Howe Chex card.jpg | Ralston-Purina Company, makers of Chex cereals | https://commons.wikimedia.org/wiki/File:Gordie_Howe_Chex_card.jpg | Public domain |
+| people/michael-johnson | AB1 5187 (55648935398) (cropped).jpg | Web Summit | https://commons.wikimedia.org/wiki/File:AB1_5187_(55648935398)_(cropped).jpg | CC BY 4.0 |
+| people/rod-laver | Tennis 'great', Rod Laver (cropped).jpg | Brisbane City Council | https://commons.wikimedia.org/wiki/File:Tennis_%27great%27,_Rod_Laver_(cropped).jpg | CC BY 2.0 |
+| people/greg-lemond | Greg LeMond by Gage Skidmore.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Greg_LeMond_by_Gage_Skidmore.jpg | CC BY-SA 3.0 |
+| people/jimmy-doolittle | Lt. General James Doolittle, head and shoulders.jpg | ? | https://commons.wikimedia.org/wiki/File:Lt._General_James_Doolittle,_head_and_shoulders.jpg | Public domain |
+| people/eddie-rickenbacker | RickenbackerUSAF.jpg | US Army Air Force, now USAF | https://commons.wikimedia.org/wiki/File:RickenbackerUSAF.jpg | Public domain |
+| people/orville-wright | Orville Wright 1905-crop.jpg | Orville Wright and Wilbur Wright (credited as photographers) [1], [2] | https://commons.wikimedia.org/wiki/File:Orville_Wright_1905-crop.jpg | Public domain |
+| people/francis-chichester | Portrait of the Hon. Arthur Barry (1723-1770) (Circle of Francis Cotes).jpg | Circle of Francis Cotes | https://commons.wikimedia.org/wiki/File:Portrait_of_the_Hon._Arthur_Barry_(1723-1770)_(Circle_of_Francis_Cotes).jpg | Public domain |
+| people/john-franklin | Sir John Franklin by Thomas Phillips.jpg | Thomas Phillips | https://commons.wikimedia.org/wiki/File:Sir_John_Franklin_by_Thomas_Phillips.jpg | Public domain |
+| people/hiram-bingham-iii | Senator Hiram Bingham of Conn., (1-9-25) LCCN2016839105 (3x4a).jpg | National Photo Company Collection | https://commons.wikimedia.org/wiki/File:Senator_Hiram_Bingham_of_Conn.,_(1-9-25)_LCCN2016839105_(3x4a).jpg | Public domain |
+| people/matthew-perry | Commodore Matthew Calbraith Perry.png | Mathew Benjamin Brady | https://commons.wikimedia.org/wiki/File:Commodore_Matthew_Calbraith_Perry.png | Public domain |
+| people/vitus-bering | Vitus Bering reconstruction.jpg | Институт Археологии РАН (Institute of Archaeology in Russian Academy of Sciences) | https://commons.wikimedia.org/wiki/File:Vitus_Bering_reconstruction.jpg | CC BY-SA 4.0 |
+| people/robert-peary | Robert Peary self-portrait, 1909.jpg | Robert Peary | https://commons.wikimedia.org/wiki/File:Robert_Peary_self-portrait,_1909.jpg | Public domain |
+| people/william-clark | Portrait of William Clark (cropped).jpg | Jarvis, John Wesley, 1780-1840 | https://commons.wikimedia.org/wiki/File:Portrait_of_William_Clark_(cropped).jpg | Public domain |
+| people/daniel-boone | Chester Harding - Daniel Boone - NPG.2015.102 - National Portrait Gallery (cropped).jpg | Chester Harding | https://commons.wikimedia.org/wiki/File:Chester_Harding_-_Daniel_Boone_-_NPG.2015.102_-_National_Portrait_Gallery_(cropped).jpg | Public domain |
+| people/amerigo-vespucci | Amerigo Vespucci (with turban) - cropped.jpg | Crispijn van de Passe the Elder | https://commons.wikimedia.org/wiki/File:Amerigo_Vespucci_(with_turban)_-_cropped.jpg | Public domain |
+| people/jacques-cartier | Jacques Cartier 1851-1852.jpg | Théophile Hamel / After François Nicholas Riss | https://commons.wikimedia.org/wiki/File:Jacques_Cartier_1851-1852.jpg | CC BY-SA 4.0 |
+| people/samuel-de-champlain | Samchamprifle.jpg | Samuel de Champlain | https://commons.wikimedia.org/wiki/File:Samchamprifle.jpg | Public domain |
+| people/ranulph-fiennes | Ranulph Fiennes 2014.jpg | David Ward | https://commons.wikimedia.org/wiki/File:Ranulph_Fiennes_2014.jpg | CC BY-SA 3.0 |
+| people/chris-bonington | Sir Chris Bonington.jpg | thecreativegrid | https://commons.wikimedia.org/wiki/File:Sir_Chris_Bonington.jpg | CC BY 3.0 |
+| people/edward-whymper | Edward Whymper.jpg | User Primetime on en.wikipedia | https://commons.wikimedia.org/wiki/File:Edward_Whymper.jpg | Public domain |
+| people/maurice-herzog | Maurice Quentin de La Tour - Portrait de Charles-Louis-Auguste Fouquet, duc de Belle-Isle (1684-1761), maréchal de France - P211 - Musée Carnavalet.jpg | Maurice Quentin de La Tour | https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_de_Charles-Louis-Auguste_Fouquet,_duc_de_Belle-Isle_(1684-1761),_mar%C3%A9chal_de_France_-_P211_-_Mus%C3%A9e_Carnavalet.jpg | Public domain |
+| people/david-farragut | Admiral Farragut2.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Admiral_Farragut2.jpg | Public domain |
+| people/john-paul-jones | Cpt John Paul Jones.jpg | After Charles Willson Peale | https://commons.wikimedia.org/wiki/File:Cpt_John_Paul_Jones.jpg | Public domain |
+| people/william-halsey | W Halsey.jpg | Official U.S. Navy photograph #80-G-K-15137, now in the National Archives collection | https://commons.wikimedia.org/wiki/File:W_Halsey.jpg | Public domain |
+| people/william-t-sherman | Gen. William T. Sherman - NARA - 525970.jpg | Mathew Benjamin Brady | https://commons.wikimedia.org/wiki/File:Gen._William_T._Sherman_-_NARA_-_525970.jpg | Public domain |
+| people/georgy-zhukov | Георгий Константинович Жуков в военной форме (cropped).jpg | не указан | https://commons.wikimedia.org/wiki/File:%D0%93%D0%B5%D0%BE%D1%80%D0%B3%D0%B8%D0%B9_%D0%9A%D0%BE%D0%BD%D1%81%D1%82%D0%B0%D0%BD%D1%82%D0%B8%D0%BD%D0%BE%D0%B2%D0%B8%D1%87_%D0%96%D1%83%D0%BA%D0%BE%D0%B2_%D0%B2_%D0%B2%D0%BE%D0%B5%D0%BD%D0%BD%D0%BE%D0%B9_%D1%84%D0%BE%D1%80%D0%BC%D0%B5_(cropped).jpg | CC BY 4.0 |
+| people/vo-nguyen-giap | Mr. Vo Nguyen Giap (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Mr._Vo_Nguyen_Giap_(cropped).jpg | Public domain |
+| people/gebhard-von-blucher | Field Marshal Prince von Blucher.jpg | George Dawe | https://commons.wikimedia.org/wiki/File:Field_Marshal_Prince_von_Blucher.jpg | Public domain |
+| people/heinz-guderian | Heinz Guderian portrait (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Heinz_Guderian_portrait_(cropped).jpg | Public domain |
+| people/curtis-lemay | Curtis LeMay (USAF) (cropped).jpg | ? | https://commons.wikimedia.org/wiki/File:Curtis_LeMay_(USAF)_(cropped).jpg | Public domain |
+| people/mungo-park | Mungo Park portrait bw.jpg | Mungo_Park_portrait.jpg: Unknown
+derivative work: Materialscientist | https://commons.wikimedia.org/wiki/File:Mungo_Park_portrait_bw.jpg | Public domain |
+| people/richard-francis-burton | Richard Francis Burton by Rischgitz, 1864.jpg | Rischgitz/Stringer | https://commons.wikimedia.org/wiki/File:Richard_Francis_Burton_by_Rischgitz,_1864.jpg | Public domain |
+| people/douglas-bader | Douglas Bader 1955.jpg | Ragge Strand | https://commons.wikimedia.org/wiki/File:Douglas_Bader_1955.jpg | CC BY 4.0 |
+| people/george-custer | Custer Bvt MG Geo A 1865 LC-BH831-365-crop.jpg | Photographer is Mathew Brady (died 1896) and his field staff | https://commons.wikimedia.org/wiki/File:Custer_Bvt_MG_Geo_A_1865_LC-BH831-365-crop.jpg | Public domain |
+| people/joshua-chamberlain | Joshua Chamberlain - Brady-Handy.jpg | Mathew Benjamin Brady | https://commons.wikimedia.org/wiki/File:Joshua_Chamberlain_-_Brady-Handy.jpg | Public domain |
+| people/benedict-arnold | Benedict Arnold 1color.jpg | Thomas Hart | https://commons.wikimedia.org/wiki/File:Benedict_Arnold_1color.jpg | Public domain |
+| people/john-j-pershing | General John Joseph Pershing head on shoulders.jpg | Bain News Service, publisher | https://commons.wikimedia.org/wiki/File:General_John_Joseph_Pershing_head_on_shoulders.jpg | Public domain |
+| people/billy-mitchell | Billy Mitchell.jpg | USAF file photo | https://commons.wikimedia.org/wiki/File:Billy_Mitchell.jpg | Public domain |
+| people/togo-heihachiro | Tōgō Heihachirō.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:T%C5%8Dg%C5%8D_Heihachir%C5%8D.jpg | Public domain |
+| people/lord-kitchener | Lord Kitchener AWM A03547.jpg | Elliott &amp; Fry | https://commons.wikimedia.org/wiki/File:Lord_Kitchener_AWM_A03547.jpg | Public domain |
+| people/thomas-cochrane | Lord Cochrane, by James Ramsay.jpg | James Ramsay (1789–1854) | https://commons.wikimedia.org/wiki/File:Lord_Cochrane,_by_James_Ramsay.jpg | Public domain |
+| people/henry-hudson | HenryHudson.jpg | ? | https://commons.wikimedia.org/wiki/File:HenryHudson.jpg | Public domain |
+| people/juan-ponce-de-leon | Juan Ponce de León.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Juan_Ponce_de_Le%C3%B3n.jpg | Public domain |
+| people/hernando-de-soto | De Soto by Telfer & Sartain.jpg | John Sartain | https://commons.wikimedia.org/wiki/File:De_Soto_by_Telfer_%26_Sartain.jpg | Public domain |
+| people/vasco-nunez-de-balboa | Retrato de Vasco Nuñez de Balboa (1475-1517) - Anónimo.jpg | Anonymous (Spain)Unknown author after a 18th-century engraving | https://commons.wikimedia.org/wiki/File:Retrato_de_Vasco_Nu%C3%B1ez_de_Balboa_(1475-1517)_-_An%C3%B3nimo.jpg | Public domain |
+| people/kit-carson | Kit Carson photograph restored.jpg | Mathew Brady or Levin C. Handy | https://commons.wikimedia.org/wiki/File:Kit_Carson_photograph_restored.jpg | Public domain |
+| people/john-c-fremont | John Charles Fremont Oval.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:John_Charles_Fremont_Oval.png | Public domain |
+| people/douglas-mawson | Douglas Mawson 1914 1.jpeg | Thompson, J. | https://commons.wikimedia.org/wiki/File:Douglas_Mawson_1914_1.jpeg | Public domain |
+| people/tom-crean | Tom Crean2b.JPG | Frank Hurley | https://commons.wikimedia.org/wiki/File:Tom_Crean2b.JPG | Public domain |
+| people/steve-fossett | Steve Fossett 1.jpg | John Mathew Smith &amp; www.celebrity-photos.com from Laurel  Maryland, USA | https://commons.wikimedia.org/wiki/File:Steve_Fossett_1.jpg | CC BY-SA 2.0 |
+| people/john-young-astronaut | John Watts Young.jpg | NASA | https://commons.wikimedia.org/wiki/File:John_Watts_Young.jpg | Public domain |
+| people/pappy-boyington | Pappy Boyington.jpg | ? | https://commons.wikimedia.org/wiki/File:Pappy_Boyington.jpg | Public domain |
+| people/gherman-titov | German Titov (1995) (cropped).jpg | Пресс-служба Государственной Думы Российской Федерации | https://commons.wikimedia.org/wiki/File:German_Titov_(1995)_(cropped).jpg | CC BY 4.0 |
+| people/lech-walesa | 03.17 總統接見「波蘭前總統華勒沙乙行」 - 55151702432 (cropped).jpg | Taiwan Presidential Office | https://commons.wikimedia.org/wiki/File:03.17_%E7%B8%BD%E7%B5%B1%E6%8E%A5%E8%A6%8B%E3%80%8C%E6%B3%A2%E8%98%AD%E5%89%8D%E7%B8%BD%E7%B5%B1%E8%8F%AF%E5%8B%92%E6%B2%99%E4%B9%99%E8%A1%8C%E3%80%8D_-_55151702432_(cropped).jpg | CC BY 4.0 |
+| people/john-muir | John Muir Watkins Portrait circa 1875 Edit.png | Carleton Watkins | https://commons.wikimedia.org/wiki/File:John_Muir_Watkins_Portrait_circa_1875_Edit.png | Public domain |
+| people/bono | Bono singing in Indianapolis on Joshua Tree Tour 2017 9-10-17.jpg | Daniel Hazard | https://commons.wikimedia.org/wiki/File:Bono_singing_in_Indianapolis_on_Joshua_Tree_Tour_2017_9-10-17.jpg | CC BY-SA 4.0 |
+| people/joseph-smith | Joseph Smith, Jr. portrait owned by Joseph Smith III.jpg | Likely William Warner Major see https://web.archive.org/web/20230122022915/http://silverepicent.com/photofound/photofound/Photograph_Found/Appendix_C.html | https://commons.wikimedia.org/wiki/File:Joseph_Smith,_Jr._portrait_owned_by_Joseph_Smith_III.jpg | Public domain |
+| people/brigham-young | Charles William Carter - Brigham Young - Google Art Project (3x4 cropped).jpg | Charles William Carter (1832 - 1918) Details on Google Art Project | https://commons.wikimedia.org/wiki/File:Charles_William_Carter_-_Brigham_Young_-_Google_Art_Project_(3x4_cropped).jpg | Public domain |
+| people/john-wesley | John Wesley by George Romney.jpg | After George Romney | https://commons.wikimedia.org/wiki/File:John_Wesley_by_George_Romney.jpg | Public domain |
+| people/ignatius-of-loyola | Ignatius Loyola.jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Ignatius_Loyola.jpg | Public domain |
+| people/b-r-ambedkar | Dr. Bhimrao Ambedkar (lighting).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Dr._Bhimrao_Ambedkar_(lighting).jpg | Public domain |
+| people/swami-vivekananda | Swami Vivekananda-1893-09-signed.jpg | The original uploader was Dziewa at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Swami_Vivekananda-1893-09-signed.jpg | Public domain |
+| people/william-booth | William Booth.jpg | Bain News Service, publisher | https://commons.wikimedia.org/wiki/File:William_Booth.jpg | Public domain |
+| people/oskar-schindler | Schindler, Oskar (3x4 cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Schindler,_Oskar_(3x4_cropped).jpg | Public domain |
+| people/raoul-wallenberg | Raoul Wallenberg.jpg | ? | https://commons.wikimedia.org/wiki/File:Raoul_Wallenberg.jpg | Public domain |
+| people/julius-rosenwald | J. Rosenwald LCCN2014706781 (cropped) (b).tif | Bain News Service, publisher | https://commons.wikimedia.org/wiki/File:J._Rosenwald_LCCN2014706781_(cropped)_(b).tif | Public domain |
+| people/leon-trotsky | Leon Trotsky 1918 (3x4 rotated cropped b).jpg | Rijksmuseum | https://commons.wikimedia.org/wiki/File:Leon_Trotsky_1918_(3x4_rotated_cropped_b).jpg | CC0 |
+| people/giuseppe-mazzini | Giuseppe Mazzini.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Giuseppe_Mazzini.jpg | Public domain |
+| people/theodor-herzl | Theodor Herzl (3x4 cropped).jpg | Carl Pietzner | https://commons.wikimedia.org/wiki/File:Theodor_Herzl_(3x4_cropped).jpg | Public domain |
+| people/john-knox | Knoxbezaicones.jpg | Theodore Beza, Icones (1580) | https://commons.wikimedia.org/wiki/File:Knoxbezaicones.jpg | Public domain |
+| people/friedrich-engels | Friedrich Engels portrait (cropped).jpg | William Hall (1826–ca. 1898) (cropped and sepia tone removed) | https://commons.wikimedia.org/wiki/File:Friedrich_Engels_portrait_(cropped).jpg | Public domain |
+| people/tecumseh | Tecumseh02 (cropped).jpg | attributed to Owen Staples (1866–1949), based on the engraving published by Benson John Lossing[1] | https://commons.wikimedia.org/wiki/File:Tecumseh02_(cropped).jpg | Public domain |
+| people/sitting-bull | Sitting Bull by D F Barry ca 1883 Dakota Territory.jpg | David F. Barry, Photographer, Bismarck, Dakota Territory | https://commons.wikimedia.org/wiki/File:Sitting_Bull_by_D_F_Barry_ca_1883_Dakota_Territory.jpg | Public domain |
+| people/geronimo | Geronimo (Goyathlay), a Chiricahua Apache, full-length, kneeling with rifle, 1887 - NARA - 530880.jpg | Ben Wittick | https://commons.wikimedia.org/wiki/File:Geronimo_(Goyathlay),_a_Chiricahua_Apache,_full-length,_kneeling_with_rifle,_1887_-_NARA_-_530880.jpg | Public domain |
+| people/ramakrishna | Ramakrishna.jpg | Abinash Chandra Dna | https://commons.wikimedia.org/wiki/File:Ramakrishna.jpg | Public domain |
+| people/andrei-sakharov | RIAN archive 25981 Academician Sakharov.jpg | Vladimir Fedorenko / Владимир Федоренко | https://commons.wikimedia.org/wiki/File:RIAN_archive_25981_Academician_Sakharov.jpg | CC BY-SA 3.0 |
+| people/dag-hammarskjold | Dag Hammarskjöld.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Dag_Hammarskj%C3%B6ld.jpg | Public domain |
+| people/fridtjof-nansen | Fridtjof Nansen LOC 03377u-3.jpg | Henry Van der Weyde | https://commons.wikimedia.org/wiki/File:Fridtjof_Nansen_LOC_03377u-3.jpg | Public domain |
+| people/menachem-begin | Menachem Begin and Cyrus R. Vance (cropped) (2).JPEG | MSGT DENHAM | https://commons.wikimedia.org/wiki/File:Menachem_Begin_and_Cyrus_R._Vance_(cropped)_(2).JPEG | Public domain |
+| people/william-lloyd-garrison | William Lloyd Garrison, abolitionist, journalist, and editor of The Liberator LCCN2017660623 (cropped).jpg | Liljenquist Family Collection of Civil War Photographs | https://commons.wikimedia.org/wiki/File:William_Lloyd_Garrison,_abolitionist,_journalist,_and_editor_of_The_Liberator_LCCN2017660623_(cropped).jpg | Public domain |
+| people/samuel-gompers | Gompers, Samuel LOC hec.14760 Trim.jpg | Harris &amp; Ewing Collection | https://commons.wikimedia.org/wiki/File:Gompers,_Samuel_LOC_hec.14760_Trim.jpg | Public domain |
+| people/girolamo-savonarola | Savonarola (cropped).jpg | Fra Bartolomeo | https://commons.wikimedia.org/wiki/File:Savonarola_(cropped).jpg | Public domain |
+| people/john-wycliffe | Wycliffe by Kirby.jpg | Thomas Kirkby | https://commons.wikimedia.org/wiki/File:Wycliffe_by_Kirby.jpg | Public domain |
+| people/william-tyndale | Beza's Icones, contemporary portraits of reformers of religion and letters - William Tindale on Page 58.jpg | McCrie, Charles Greig, 1836-1910
+Bèze, Théodore de, 1519-1605 | https://commons.wikimedia.org/wiki/File:Beza%27s_Icones,_contemporary_portraits_of_reformers_of_religion_and_letters_-_William_Tindale_on_Page_58.jpg | Public domain |
+| people/huldrych-zwingli | Ulrich-Zwingli-1.jpg | Hans Asper | https://commons.wikimedia.org/wiki/File:Ulrich-Zwingli-1.jpg | Public domain |
+| people/dwight-l-moody | Dwight Lyman Moody c.1900.jpg | Copyright by Barron Fredricks, NYC.D11791  U.S. Copyright Office. | https://commons.wikimedia.org/wiki/File:Dwight_Lyman_Moody_c.1900.jpg | Public domain |
+| people/mikhail-bakunin | Mikhail Bakunin Nader (3x4 cropped).jpg | Nadar | https://commons.wikimedia.org/wiki/File:Mikhail_Bakunin_Nader_(3x4_cropped).jpg | Public domain |
+| people/peter-kropotkin | Peter Kropotkin circa 1900.jpg | Nadar | https://commons.wikimedia.org/wiki/File:Peter_Kropotkin_circa_1900.jpg | Public domain |
+| people/charles-spurgeon | Charles Haddon Spurgeon by Alexander Melville.jpg | Alexander Melville | https://commons.wikimedia.org/wiki/File:Charles_Haddon_Spurgeon_by_Alexander_Melville.jpg | Public domain |
+| people/robert-owen | Robert Owen by William Henry Brooke.jpg | William Henry Brooke | https://commons.wikimedia.org/wiki/File:Robert_Owen_by_William_Henry_Brooke.jpg | Public domain |
+| people/oliver-tambo | Oliver Tambo (1981).jpg | Rob Croes for Anefo | https://commons.wikimedia.org/wiki/File:Oliver_Tambo_(1981).jpg | CC BY-SA 3.0 nl |
+| people/walter-sisulu | Walter Sisulu 1991 (cropped).jpg | Commonwealth of Learning (COL) | https://commons.wikimedia.org/wiki/File:Walter_Sisulu_1991_(cropped).jpg | CC BY-SA 4.0 |
+| people/bill-wilson | Bill W. of Alcoholics Anonymous.png | A. A. World Services Inc. | https://commons.wikimedia.org/wiki/File:Bill_W._of_Alcoholics_Anonymous.png | Public domain |
+| people/albert-luthuli | Albert Lutuli Anefo.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Albert_Lutuli_Anefo.jpg | CC0 |
+| people/paul-robeson | Paul Robeson 1942 crop.jpg | Gordon Parks, Office of War Information; cropped by Beyond My Ken (talk) 07:13, 3 February 2011 (UTC) | https://commons.wikimedia.org/wiki/File:Paul_Robeson_1942_crop.jpg | Public domain |
+| people/olaudah-equiano | Olaudah Equiano - Project Gutenberg eText 15399 (cropped).png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Olaudah_Equiano_-_Project_Gutenberg_eText_15399_(cropped).png | Public domain |
+| people/thomas-clarkson | Thomas Clarkson by Carl Frederik von Breda.jpg | Carl Frederik von Breda | https://commons.wikimedia.org/wiki/File:Thomas_Clarkson_by_Carl_Frederik_von_Breda.jpg | Public domain |
+| people/william-penn | William Penn.png | Unknown artistUnknown artist | https://commons.wikimedia.org/wiki/File:William_Penn.png | Public domain |
+| people/david-livingstone | David Livingstone by Thomas Annan.jpg | Thomas Annan / Adam Cuerden | https://commons.wikimedia.org/wiki/File:David_Livingstone_by_Thomas_Annan.jpg | Public domain |
+| people/william-carey | William Carey.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:William_Carey.jpg | Public domain |
+| people/george-whitefield | Robert Hunter (c.1715-1720-c.1803) (possibly) - Reverend George Whitefield (1714–1770), MA - 72 - Mansfield College.jpg | Robert Hunter | https://commons.wikimedia.org/wiki/File:Robert_Hunter_(c.1715-1720-c.1803)_(possibly)_-_Reverend_George_Whitefield_(1714%E2%80%931770),_MA_-_72_-_Mansfield_College.jpg | Public domain |
+| people/lajos-kossuth | Portrait of Lajos Kossuth, 1852.jpg | Southworth &amp; Hawes | https://commons.wikimedia.org/wiki/File:Portrait_of_Lajos_Kossuth,_1852.jpg | Public domain |
+| people/bob-woodward | Bob Woodward Oct23 (53297480588).jpg | Maryland GovPics | https://commons.wikimedia.org/wiki/File:Bob_Woodward_Oct23_(53297480588).jpg | CC BY 2.0 |
+| people/seth-godin | Seth Godin in 2009.jpg | Joi Ito | https://commons.wikimedia.org/wiki/File:Seth_Godin_in_2009.jpg | CC BY 2.0 |
+| people/david-letterman | Celebration of Service 160505-F-HS721-010 (cropped) (cropped).jpg | Staff Sgt. Kat Justen | https://commons.wikimedia.org/wiki/File:Celebration_of_Service_160505-F-HS721-010_(cropped)_(cropped).jpg | Public domain |
+| people/jimmy-fallon | Jimmy Fallon-TTL 4575 (11046141004) (5x7 cropped and rotated).jpg | Montclair Film | https://commons.wikimedia.org/wiki/File:Jimmy_Fallon-TTL_4575_(11046141004)_(5x7_cropped_and_rotated).jpg | CC BY 2.0 |
+| people/jimmy-kimmel | Jimmy Kimmel June 2022.jpg | Erin Scott | https://commons.wikimedia.org/wiki/File:Jimmy_Kimmel_June_2022.jpg | Public domain |
+| people/ricky-gervais | GervaisPall230921 (15 of 17) (51527411486) (cropped 2).jpg | Raph_PH | https://commons.wikimedia.org/wiki/File:GervaisPall230921_(15_of_17)_(51527411486)_(cropped_2).jpg | CC BY 2.0 |
+| people/john-cleese | John Cleese (55268018069).jpg | Miguel Discart &amp; Kiri Karma | https://commons.wikimedia.org/wiki/File:John_Cleese_(55268018069).jpg | CC BY-SA 4.0 |
+| people/bob-hope | Bob Hope 1969 Publicity Photo.jpg | NBC Television | https://commons.wikimedia.org/wiki/File:Bob_Hope_1969_Publicity_Photo.jpg | Public domain |
+| people/anderson-cooper | Anderson Cooper (44675408934) (cropped).jpg | Gage Skidmore from Peoria, AZ, United States of America | https://commons.wikimedia.org/wiki/File:Anderson_Cooper_(44675408934)_(cropped).jpg | CC BY-SA 2.0 |
+| people/casey-neistat | Casey Neistat.jpg | Tessa Bury | https://commons.wikimedia.org/wiki/File:Casey_Neistat.jpg | CC BY 4.0 |
+| people/marques-brownlee | Marques Brownlee cropped.jpg | Marques Brownlee | https://commons.wikimedia.org/wiki/File:Marques_Brownlee_cropped.jpg | CC BY-SA 4.0 |
+| people/ninja-streamer | Krystalogy, Jess, Ninja, and Typical Gamer relaxing in the State Farm Gamerhood (52899874282) (3x4 cropped on Ninja and rotated).jpg | State Farm | https://commons.wikimedia.org/wiki/File:Krystalogy,_Jess,_Ninja,_and_Typical_Gamer_relaxing_in_the_State_Farm_Gamerhood_(52899874282)_(3x4_cropped_on_Ninja_and_rotated).jpg | CC BY 2.0 |
+| people/mark-rober | Mark Rober- Close.png | Newhcrossaint | https://commons.wikimedia.org/wiki/File:Mark_Rober-_Close.png | CC BY-SA 4.0 |
+| people/guy-fieri | Guy Fieri June 2023.png | Big Red Liquors | https://commons.wikimedia.org/wiki/File:Guy_Fieri_June_2023.png | CC BY 3.0 |
+| people/thomas-keller | Thomas Keller.jpg | Brett Wilson: brettw AT gmail DOT com | https://commons.wikimedia.org/wiki/File:Thomas_Keller.jpg | CC BY-SA 4.0 |
+| people/alain-ducasse | Alain Ducasse.jpg | Bruno Cordioli for CIBVS | https://commons.wikimedia.org/wiki/File:Alain_Ducasse.jpg | CC BY 2.0 |
+| people/nobu-matsuhisa | Nobu Matsuhisa with sushi.png | https://www.youtube.com/@Sethluifoodtravel | https://commons.wikimedia.org/wiki/File:Nobu_Matsuhisa_with_sushi.png | CC BY 3.0 |
+| people/michael-pollan | Michael Pollan in 2025.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Michael_Pollan_in_2025.jpg | CC BY-SA 4.0 |
+| people/james-clear | James Clear in 2010.jpg | James Clear | https://commons.wikimedia.org/wiki/File:James_Clear_in_2010.jpg | CC BY-SA 4.0 |
+| people/ryan-holiday | RyanHoliday (cropped).jpg | Luiz Berengue | https://commons.wikimedia.org/wiki/File:RyanHoliday_(cropped).jpg | CC BY-SA 2.0 |
+| people/neil-degrasse-tyson | NeildeGrasseTyson-byPhilipRomano.jpg | PhilipRomano | https://commons.wikimedia.org/wiki/File:NeildeGrasseTyson-byPhilipRomano.jpg | CC BY-SA 4.0 |
+| people/tom-clancy | Tom Clancy at Burns Library cropped.jpg | Gary Wayne Gilbert | https://commons.wikimedia.org/wiki/File:Tom_Clancy_at_Burns_Library_cropped.jpg | CC BY-SA 2.0 |
+| people/james-patterson | James Patterson at the Library of Congress National Book Festival on August 24, 2024 (cropped).jpg | Library of Congress Life | https://commons.wikimedia.org/wiki/File:James_Patterson_at_the_Library_of_Congress_National_Book_Festival_on_August_24,_2024_(cropped).jpg | CC0 |
+| people/tom-wolfe | TomWolfe02 (cropped).jpg | MoSchle | https://commons.wikimedia.org/wiki/File:TomWolfe02_(cropped).jpg | CC BY 3.0 |
+| people/lorne-michaels | Lorne Michaels 2021 Kennedy Center Honors (cropped).jpg | Library of Congress Life | https://commons.wikimedia.org/wiki/File:Lorne_Michaels_2021_Kennedy_Center_Honors_(cropped).jpg | CC0 |
+| people/jann-wenner | 0623 WSJ JannMontauk04.jpg | ValleySounds | https://commons.wikimedia.org/wiki/File:0623_WSJ_JannMontauk04.jpg | CC BY-SA 4.0 |
+| people/michael-moore | Michael Moore 66ème Festival de Venise (3x4 cropped).jpg | nicolas genin from Paris, France | https://commons.wikimedia.org/wiki/File:Michael_Moore_66%C3%A8me_Festival_de_Venise_(3x4_cropped).jpg | CC BY-SA 2.0 |
+| people/ken-burns | Ken Burns 2026 (cropped).jpg | UKinUSA | https://commons.wikimedia.org/wiki/File:Ken_Burns_2026_(cropped).jpg | CC BY-SA 4.0 |
+| people/bill-simmons | Connor Schell. Bill Simmons, John Dahl and Raúl Garza, May 2011 (3) (cropped).jpg | Peabody Awards | https://commons.wikimedia.org/wiki/File:Connor_Schell._Bill_Simmons,_John_Dahl_and_Ra%C3%BAl_Garza,_May_2011_(3)_(cropped).jpg | CC BY 2.0 |
+| people/rick-steves | Rick Steves cropped.jpg | CarlosManzanoPHOTOs | https://commons.wikimedia.org/wiki/File:Rick_Steves_cropped.jpg | CC BY-SA 3.0 |
+| people/tyler-perry | TylerPerry-byPhilipRomano.jpg | PhilipRomanoPhoto | https://commons.wikimedia.org/wiki/File:TylerPerry-byPhilipRomano.jpg | CC BY-SA 4.0 |
+| people/steve-harvey | SteveHarveyHWOFMay2013 (cropped).jpg | Angela George | https://commons.wikimedia.org/wiki/File:SteveHarveyHWOFMay2013_(cropped).jpg | CC BY-SA 3.0 |
+| people/seth-macfarlane | Seth MacFarlane - NBTVF 2026-3 (cropped).jpg | Kevin Paul | https://commons.wikimedia.org/wiki/File:Seth_MacFarlane_-_NBTVF_2026-3_(cropped).jpg | CC BY 4.0 |
+| people/trey-parker | Trey Parker by Gage Skidmore 2025 (3x4 cropped).jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Trey_Parker_by_Gage_Skidmore_2025_(3x4_cropped).jpg | CC BY-SA 3.0 |
+| people/john-oliver | John Oliver November 2016.jpg | Neil Grabowsky / Montclair Film Festival | https://commons.wikimedia.org/wiki/File:John_Oliver_November_2016.jpg | CC BY 2.0 |
+| people/mike-rowe | Mike Rowe by Gage Skidmore 2.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Mike_Rowe_by_Gage_Skidmore_2.jpg | CC BY-SA 3.0 |
+| people/bill-bryson | Neil MacGregor, Bill Bryson, Claire Walker, Huw Edwards (28449155987) (Bryson cropped).jpg | The National Churches Trust from London | https://commons.wikimedia.org/wiki/File:Neil_MacGregor,_Bill_Bryson,_Claire_Walker,_Huw_Edwards_(28449155987)_(Bryson_cropped).jpg | CC BY 2.0 |
+| people/tom-brokaw | Tom Brokaw 2015.JPG | fourandsixty | https://commons.wikimedia.org/wiki/File:Tom_Brokaw_2015.JPG | CC BY-SA 4.0 |
+| people/ira-glass | IraGlass-byPhilipRomano2.jpg | PhilipRomano | https://commons.wikimedia.org/wiki/File:IraGlass-byPhilipRomano2.jpg | CC BY-SA 4.0 |
+| people/bill-maher | BillMaherSept10.jpg | Angela George at https://www.flickr.com/photos/sharongraphics/ | https://commons.wikimedia.org/wiki/File:BillMaherSept10.jpg | CC BY 3.0 |
+| people/will-ferrell | Will Ferrell at the 2024 Toronto International Film Festival 5 (cropped).jpg | Adam Chitayat | https://commons.wikimedia.org/wiki/File:Will_Ferrell_at_the_2024_Toronto_International_Film_Festival_5_(cropped).jpg | CC BY-SA 4.0 |
+| people/mark-manson | Mark-manson-headshot-2018-1.jpg | Maria Midoes | https://commons.wikimedia.org/wiki/File:Mark-manson-headshot-2018-1.jpg | CC BY 4.0 |
+| people/dave-portnoy | Dave portnoy (48571713636) (cropped).jpg | Zach Catanzareti Photo | https://commons.wikimedia.org/wiki/File:Dave_portnoy_(48571713636)_(cropped).jpg | CC BY 2.0 |
+| people/david-chang | David Chang David Shankbone 2010 (3x4 cropped).jpg | David Shankbone | https://commons.wikimedia.org/wiki/File:David_Chang_David_Shankbone_2010_(3x4_cropped).jpg | CC BY 3.0 |
+| people/paul-bocuse | Paul Bocuse2.jpg | Jarvin | https://commons.wikimedia.org/wiki/File:Paul_Bocuse2.jpg | CC BY-SA 3.0 |
+| people/ferran-adria | Ferran Adrià en la presentación de 'Un proyecte per compartir'.jpg | Generalitat de Catalunya | https://commons.wikimedia.org/wiki/File:Ferran_Adri%C3%A0_en_la_presentaci%C3%B3n_de_%27Un_proyecte_per_compartir%27.jpg | Attribution |
+| people/ted-koppel | Ted Koppel.jpg | U.S. National Archives | https://commons.wikimedia.org/wiki/File:Ted_Koppel.jpg | Public domain |
+| people/pat-sajak | National Memorial Day Parade, Grand Marshall, Pat Sajak, Mon 30 May 2011 (11).jpg | smata2 | https://commons.wikimedia.org/wiki/File:National_Memorial_Day_Parade,_Grand_Marshall,_Pat_Sajak,_Mon_30_May_2011_(11).jpg | CC BY-SA 2.0 |
+| people/regis-philbin | Regis Philbin at the 2009 Tribeca Film Festival.jpg | David Shankbone | https://commons.wikimedia.org/wiki/File:Regis_Philbin_at_the_2009_Tribeca_Film_Festival.jpg | CC BY 3.0 |
+| people/andrej-karpathy | Andrej Karpathy, OpenAI.png | Gladwin Analytics | https://commons.wikimedia.org/wiki/File:Andrej_Karpathy,_OpenAI.png | CC BY 3.0 |
+| people/alex-honnold | Alex Honnold in 2023 in Antarctica (cropped).jpg | Christopher Michel | https://commons.wikimedia.org/wiki/File:Alex_Honnold_in_2023_in_Antarctica_(cropped).jpg | CC BY-SA 4.0 |
+| people/nick-bostrom | Prof Nick Bostrom 324-1.jpg | Future of Humanity Institute | https://commons.wikimedia.org/wiki/File:Prof_Nick_Bostrom_324-1.jpg | CC BY 4.0 |
+| people/howard-marks | Dennis Howard Marks (2000).PNG | Дмитрий Александрович Гайдук | https://commons.wikimedia.org/wiki/File:Dennis_Howard_Marks_(2000).PNG | Copyrighted free use |
+| people/michio-kaku | Michio Kaku at Miami University in 2020 (cropped).jpg | Jay Murdock | https://commons.wikimedia.org/wiki/File:Michio_Kaku_at_Miami_University_in_2020_(cropped).jpg | CC BY-SA 4.0 |
+| people/bear-grylls | Coventry Scouts groups have a visit from Bear Grylls.jpg | Jamie Gray from England
+
+www.jamiegrayphotography.co.uk | https://commons.wikimedia.org/wiki/File:Coventry_Scouts_groups_have_a_visit_from_Bear_Grylls.jpg | CC BY 2.0 |
+| people/carlos-alcaraz | 25th Laureus World Sports Awards - Red Carpet - Carlos Alcaraz - 240422 192324 (cropped).jpg | Barcex | https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Carlos_Alcaraz_-_240422_192324_(cropped).jpg | CC BY-SA 4.0 |
+| people/joey-chestnut | Joey Chesnut eating Pierogies (52590933630) (cropped).jpg | Erik Drost | https://commons.wikimedia.org/wiki/File:Joey_Chesnut_eating_Pierogies_(52590933630)_(cropped).jpg | CC BY 2.0 |
+| people/patrick-collison | Patrick Collison (cropped).jpg | JD Lasica | https://commons.wikimedia.org/wiki/File:Patrick_Collison_(cropped).jpg | CC BY 2.0 |
+| people/michael-saylor | Michael Saylor 2022.png | ReasonTV | https://commons.wikimedia.org/wiki/File:Michael_Saylor_2022.png | CC BY 3.0 |
+| people/tony-hawk | Tony Hawk 2026.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Tony_Hawk_2026.jpg | CC BY-SA 4.0 |
+| people/kylian-mbappe | Kylian Mbappe France v Senegal 16 June 2026-391 (cropped).jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Kylian_Mbappe_France_v_Senegal_16_June_2026-391_(cropped).jpg | CC BY-SA 4.0 |
+| people/erling-haaland | Erling Braut Haaland Norway.jpg | Jahrenvisuals | https://commons.wikimedia.org/wiki/File:Erling_Braut_Haaland_Norway.jpg | CC BY 4.0 |
+| people/max-verstappen | 2024-08-25 Motorsport, Formel 1, Großer Preis der Niederlande 2024 STP 3973 by Stepro (medium crop).jpg | Steffen Prößdorf | https://commons.wikimedia.org/wiki/File:2024-08-25_Motorsport,_Formel_1,_Gro%C3%9Fer_Preis_der_Niederlande_2024_STP_3973_by_Stepro_(medium_crop).jpg | CC BY-SA 4.0 |
+| people/javier-milei | Javier Milei in pull-aside meeting at the United Nations Headquarters (3x4 cropped).jpg | The White House | https://commons.wikimedia.org/wiki/File:Javier_Milei_in_pull-aside_meeting_at_the_United_Nations_Headquarters_(3x4_cropped).jpg | Public domain |
+| people/gavin-newsom | Governor of California Gavin Newsom (cropped 3x4).jpg | Charles Ommanney – Office of the Governor of California | https://commons.wikimedia.org/wiki/File:Governor_of_California_Gavin_Newsom_(cropped_3x4).jpg | Public domain |
+| people/mario-draghi | Mario Draghi in 2021 crop.jpg | Fattili | https://commons.wikimedia.org/wiki/File:Mario_Draghi_in_2021_crop.jpg | CC BY-SA 4.0 |
+| people/ashton-kutcher | Ashton Kutcher - 2023 - P060603-362041 (cropped).jpg | Photographer: Jennifer Jacquemart | https://commons.wikimedia.org/wiki/File:Ashton_Kutcher_-_2023_-_P060603-362041_(cropped).jpg | CC BY 4.0 |
+| people/zlatan-ibrahimovic | Zlatan Ibrahimović nyc.jpg | Colleen Sturtevant | https://commons.wikimedia.org/wiki/File:Zlatan_Ibrahimovi%C4%87_nyc.jpg | CC BY-SA 4.0 |
+| people/felix-baumgartner | Felix Baumgartner Internationale Sportnacht Davos 2014 (3x4 cropped).jpg | 12. Internationale Sportnacht Davos from Davos, Schweiz | https://commons.wikimedia.org/wiki/File:Felix_Baumgartner_Internationale_Sportnacht_Davos_2014_(3x4_cropped).jpg | CC BY-SA 2.0 |
+| people/neymar | Neymar Junior Brazil V Morocco 13 June 2026-40.jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Neymar_Junior_Brazil_V_Morocco_13_June_2026-40.jpg | CC BY-SA 4.0 |
+| people/jeff-dean | Jeff Dean in 2025 x.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Jeff_Dean_in_2025_x.jpg | CC BY-SA 4.0 |
+| people/keanu-reeves | Keanu Reeves at TIFF 2025 02 (Cropped).jpg | Gabriel Hutchinson | https://commons.wikimedia.org/wiki/File:Keanu_Reeves_at_TIFF_2025_02_(Cropped).jpg | CC BY-SA 4.0 |
+| people/arsene-wenger | 25th Laureus World Sports Awards - Red Carpet - Arsène Wenger - 240422 192850 (cropped).jpg | Barcex | https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Ars%C3%A8ne_Wenger_-_240422_192850_(cropped).jpg | CC BY-SA 4.0 |
+| people/jurgen-klopp | 2022-07-21 Fußball, Männer,Freundschaftsspiel, RB Leipzig - FC Liverpool 1DX 2243 by Stepro (cropped) (cropped).jpg | Derivative work:  EndzoneEnthusiast | https://commons.wikimedia.org/wiki/File:2022-07-21_Fu%C3%9Fball,_M%C3%A4nner,Freundschaftsspiel,_RB_Leipzig_-_FC_Liverpool_1DX_2243_by_Stepro_(cropped)_(cropped).jpg | CC BY-SA 4.0 |
+| people/carlo-ancelotti | Carlo Ancelotti Brazil V Morocco 13 June 2026-47.jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Carlo_Ancelotti_Brazil_V_Morocco_13_June_2026-47.jpg | CC BY-SA 4.0 |
+| people/virat-kohli | Virat Kohli during the India vs Aus 4th Test match at Narendra Modi Stadium on 09 March 2023.jpg | Prime Minister's Office | https://commons.wikimedia.org/wiki/File:Virat_Kohli_during_the_India_vs_Aus_4th_Test_match_at_Narendra_Modi_Stadium_on_09_March_2023.jpg | GODL-India |
+| people/shohei-ohtani | Dodgers at Nationals (53677192000) (cropped).jpg | All-Pro Reels from District of Columbia, USA | https://commons.wikimedia.org/wiki/File:Dodgers_at_Nationals_(53677192000)_(cropped).jpg | CC BY-SA 2.0 |
+| people/nikola-jokic | Nikola Jokic free throw (cropped).jpg | All-Pro Reels | https://commons.wikimedia.org/wiki/File:Nikola_Jokic_free_throw_(cropped).jpg | CC BY-SA 2.0 |
+| people/giannis-antetokounmpo | Giannis Antetokounmpo (51915153421) (cropped).jpg | Erik Drost | https://commons.wikimedia.org/wiki/File:Giannis_Antetokounmpo_(51915153421)_(cropped).jpg | CC BY 2.0 |
+| people/luka-doncic | Luka Dončić and Marines, 2026 (cropped).jpg | U.S. Embassy Ljubljana | https://commons.wikimedia.org/wiki/File:Luka_Don%C4%8Di%C4%87_and_Marines,_2026_(cropped).jpg | Public domain |
+| people/mo-farah | 2023 London Marathon - Sir Mo Farah (2) (cropped).jpg | Katie Chan | https://commons.wikimedia.org/wiki/File:2023_London_Marathon_-_Sir_Mo_Farah_(2)_(cropped).jpg | CC BY-SA 4.0 |
+| people/ronaldinho | 2019 - Press conferences - Day 1 ENX 6950 (49019873887) (cropped).jpg | Web Summit | https://commons.wikimedia.org/wiki/File:2019_-_Press_conferences_-_Day_1_ENX_6950_(49019873887)_(cropped).jpg | CC BY 2.0 |
+| people/mohamed-salah | Mohamed Salah Argentina v Egypt 7 July 2026-163 (cropped).jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Mohamed_Salah_Argentina_v_Egypt_7_July_2026-163_(cropped).jpg | CC BY-SA 4.0 |
+| people/harry-kane | Harry Kane England v Ghana 23 June 2026-219 (cropped).jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Harry_Kane_England_v_Ghana_23_June_2026-219_(cropped).jpg | CC BY-SA 4.0 |
+| people/luka-modric | Luka Modric Croatia v Portugal 2 July 2026-055.jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Luka_Modric_Croatia_v_Portugal_2_July_2026-055.jpg | CC BY-SA 4.0 |
+| people/robert-lewandowski | Robert Lewandowski NYCFC v Chicago 25 July 2026-383.jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Robert_Lewandowski_NYCFC_v_Chicago_25_July_2026-383.jpg | CC BY-SA 4.0 |
+| people/gianluigi-buffon | Norway Italy - June 2025 A 44 (Gianluigi Buffon).jpg | MichaelEmilio | https://commons.wikimedia.org/wiki/File:Norway_Italy_-_June_2025_A_44_(Gianluigi_Buffon).jpg | CC BY 4.0 |
+| people/andres-iniesta | Andrés Iniesta Argentina v Spain 19 July 2026-034 (cropped).jpg | Bryan Berlin | https://commons.wikimedia.org/wiki/File:Andr%C3%A9s_Iniesta_Argentina_v_Spain_19_July_2026-034_(cropped).jpg | CC BY-SA 4.0 |
+| people/steve-ballmer | Steve ballmer 2007 outdoors2-2.jpg | Steve_ballmer_2007_outdoors2.jpg: Martin Olsson (username 'mnemo' on en/sv wikipedia and commons, martin@minimum.se).
+derivative work: Off2riorob (talk) | https://commons.wikimedia.org/wiki/File:Steve_ballmer_2007_outdoors2-2.jpg | CC BY-SA 3.0 |
+| people/howard-schultz | Howard Schultz by Gage Skidmore.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Howard_Schultz_by_Gage_Skidmore.jpg | CC BY-SA 3.0 |
+| people/kapil-dev | Kapil Dev at Equation sports auction (3x4 cropped).jpg | Bollywood Hungama | https://commons.wikimedia.org/wiki/File:Kapil_Dev_at_Equation_sports_auction_(3x4_cropped).jpg | CC BY 3.0 |
+| people/neeraj-chopra | Neeraj Chopra Olympic gold medalist.jpg | DD News (Ministry of Information &amp; Broadcasting, Government of India) | https://commons.wikimedia.org/wiki/File:Neeraj_Chopra_Olympic_gold_medalist.jpg | CC BY 4.0 |
+| people/rahul-dravid | Rahul Dravid in 2024.jpg | Prime Minister's Office | https://commons.wikimedia.org/wiki/File:Rahul_Dravid_in_2024.jpg | GODL-India |
+| people/diego-simeone | 25th Laureus World Sports Awards - Red Carpet - Diego Simeone - 240422 192621-2 (cropped).jpg | Barcex | https://commons.wikimedia.org/wiki/File:25th_Laureus_World_Sports_Awards_-_Red_Carpet_-_Diego_Simeone_-_240422_192621-2_(cropped).jpg | CC BY-SA 4.0 |
+| people/ryan-reynolds | Deadpool 2 Japan Premiere Red Carpet Ryan Reynolds (cropped).jpg | Dick Thomas Johnson from Tokyo, Japan | https://commons.wikimedia.org/wiki/File:Deadpool_2_Japan_Premiere_Red_Carpet_Ryan_Reynolds_(cropped).jpg | CC BY 2.0 |
+| people/nate-silver | Nate silver poker (cropped).jpg | Nikita Sokolsky | https://commons.wikimedia.org/wiki/File:Nate_silver_poker_(cropped).jpg | CC BY-SA 4.0 |
+| people/fernando-alonso | Alonso-68 (24710447098).jpg | United Autosports | https://commons.wikimedia.org/wiki/File:Alonso-68_(24710447098).jpg | CC BY-SA 2.0 |
+| people/tyson-fury | Tyson Fury at Place Bell, Laval Quebec, Canada - Dec 16 2017 (cropped).jpg | Mike DiDomizio | https://commons.wikimedia.org/wiki/File:Tyson_Fury_at_Place_Bell,_Laval_Quebec,_Canada_-_Dec_16_2017_(cropped).jpg | CC BY-SA 4.0 |
+| people/frederick-weyerhaeuser | Frederick Weyerhauser.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Frederick_Weyerhauser.jpg | Public domain |
+| people/marcus-samuel | Marcus Samuel mw179354 (cropped).jpg | London Stereoscopic and Photographic Company | https://commons.wikimedia.org/wiki/File:Marcus_Samuel_mw179354_(cropped).jpg | Public domain |
+| people/daniel-drew | Daniel Drew 1872.jpg | Illustrator not indicated | https://commons.wikimedia.org/wiki/File:Daniel_Drew_1872.jpg | Public domain |
+| people/jack-warner | Jack Warner portrait copy.jpg | Jack L. Warner, Warner Bros. Pictures, Skydance | https://commons.wikimedia.org/wiki/File:Jack_Warner_portrait_copy.jpg | Public domain |
+| people/marshall-field | Marshall Field circa 1915 (cropped).jpg | Bain | https://commons.wikimedia.org/wiki/File:Marshall_Field_circa_1915_(cropped).jpg | Public domain |
+| people/cecil-b-demille | Demille - c1920 (3x4 cropped).JPG | Albert Witzel | https://commons.wikimedia.org/wiki/File:Demille_-_c1920_(3x4_cropped).JPG | Public domain |
+| people/harry-cohn | Harry Cohn Oscar 1938 cropped (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Harry_Cohn_Oscar_1938_cropped_(cropped).jpg | Public domain |
+| people/salvatore-ferragamo | Salvatore Ferragamo.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Salvatore_Ferragamo.jpg | Public domain |
+| people/michael-oleary | Michael O'Leary (2025) (cropped) 01.jpg | Kyriakos Samartzidis  / European Commission, 2025 / EC - Audiovisual Service | https://commons.wikimedia.org/wiki/File:Michael_O%27Leary_(2025)_(cropped)_01.jpg | CC BY 4.0 |
+| people/norbert-wiener | Norbert Wiener.png | Garry Olsh | https://commons.wikimedia.org/wiki/File:Norbert_Wiener.png | CC0 |
+| people/ambroise-pare | Portrait of Ambroise Paré.jpg | Otis Historical Archives Nat'l Museum of Health &amp; Medicine | https://commons.wikimedia.org/wiki/File:Portrait_of_Ambroise_Par%C3%A9.jpg | CC BY 2.0 |
+| people/bob-barker | Bob Barker 1975.jpg | ? | https://commons.wikimedia.org/wiki/File:Bob_Barker_1975.jpg | Public domain |
+| concepts/2-minute-rule | Stopwatch, 1810201155, ako.jpg | Ansgar Koreng | https://commons.wikimedia.org/wiki/File:Stopwatch,_1810201155,_ako.jpg | CC BY-SA 4.0 |
+| concepts/pomodoro-technique | Il pomodoro.jpg | The original uploader was Erato at Italian Wikinews. | https://commons.wikimedia.org/wiki/File:Il_pomodoro.jpg | CC BY-SA 3.0 |
+| concepts/parkinsons-law | Cyril Northcote Parkinson 1961.jpg | Wim van Rossem for Anefo | https://commons.wikimedia.org/wiki/File:Cyril_Northcote_Parkinson_1961.jpg | CC BY-SA 3.0 nl |
+| concepts/pareto-principle | Pareto principle diagram.svg | Belbury | https://commons.wikimedia.org/wiki/File:Pareto_principle_diagram.svg | CC BY 4.0 |
+| concepts/eisenhower-matrix | Dwight D. Eisenhower, official photo portrait, May 29, 1959.jpg | White House | https://commons.wikimedia.org/wiki/File:Dwight_D._Eisenhower,_official_photo_portrait,_May_29,_1959.jpg | Public domain |
+| concepts/time-blocking | Calendar (part of a set) MET DP-13486-011.jpg | Asprey | https://commons.wikimedia.org/wiki/File:Calendar_(part_of_a_set)_MET_DP-13486-011.jpg | CC0 |
+| concepts/zeigarnik-effect | Bluma Zeigarnik, April 3, 1921.jpg | Andrey Zeigarnik | https://commons.wikimedia.org/wiki/File:Bluma_Zeigarnik,_April_3,_1921.jpg | Public domain |
+| concepts/task-batching | Chicken Francese Meal Prep.jpg | MattLanzaWiki | https://commons.wikimedia.org/wiki/File:Chicken_Francese_Meal_Prep.jpg | CC BY-SA 4.0 |
+| concepts/5-minute-rule | Procrastination - do it.jpg | Vic | https://commons.wikimedia.org/wiki/File:Procrastination_-_do_it.jpg | CC BY 2.0 |
+| concepts/getting-things-done-gtd | Notebook with pen, August, 2019.jpg | Phil Slattery | https://commons.wikimedia.org/wiki/File:Notebook_with_pen,_August,_2019.jpg | CC BY-SA 4.0 |
+| concepts/moscow-method | Delicious Birthday Cake (14346969741).jpg | Jonathan Rolande from Worthing, England | https://commons.wikimedia.org/wiki/File:Delicious_Birthday_Cake_(14346969741).jpg | CC BY 2.0 |
+| concepts/rule-of-3 | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/kanban-board | Kanban principles.svg | Kanban_principles.jpg: Jean-Baptiste Waldner
+derivative work: Jbarta | https://commons.wikimedia.org/wiki/File:Kanban_principles.svg | CC BY-SA 2.5 |
+| concepts/context-switching-penalty | 膝にPC 右手にガラケー 2011 (5861970938).jpg | Takamorry from Fukui, Japan | https://commons.wikimedia.org/wiki/File:%E8%86%9D%E3%81%ABPC_%E5%8F%B3%E6%89%8B%E3%81%AB%E3%82%AC%E3%83%A9%E3%82%B1%E3%83%BC_2011_(5861970938).jpg | CC BY-SA 2.0 |
+| concepts/makers-schedule-vs-managers-schedule | Paulgraham 240x320.jpg | Crédit photo: Sarah Harlin | https://commons.wikimedia.org/wiki/File:Paulgraham_240x320.jpg | Public domain |
+| concepts/ultradian-rhythms | Leptin circadian cycle (24 hours).png | Jorge Guerra Pires | https://commons.wikimedia.org/wiki/File:Leptin_circadian_cycle_(24_hours).png | CC BY-SA 4.0 |
+| concepts/52-17-rule | NoonDayRestWomenAlfredTPalmer.jpg | Alfred T. Palmer | https://commons.wikimedia.org/wiki/File:NoonDayRestWomenAlfredTPalmer.jpg | Public domain |
+| concepts/touch-it-once-ohio-principle | James Campbell - News from My Lad - Google Art Project.jpg | James Campbell (1828 - 1893)  (British) Born in Liverpool, England. Died in Birkenhead, England. Details on Google Art Project | https://commons.wikimedia.org/wiki/File:James_Campbell_-_News_from_My_Lad_-_Google_Art_Project.jpg | Public domain |
+| concepts/domino-effect | Dominoes falling.jpg | Kurt:S | https://commons.wikimedia.org/wiki/File:Dominoes_falling.jpg | CC BY 2.0 |
+| concepts/warren-buffetts-5-25-rule | Warren Buffett at the 2015 SelectUSA Investment Summit (cropped).jpg | USA International Trade Administration | https://commons.wikimedia.org/wiki/File:Warren_Buffett_at_the_2015_SelectUSA_Investment_Summit_(cropped).jpg | Public domain |
+| concepts/not-to-do-list | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/shutdown-ritual | Laptop collage.jpg | Top left: PremeditatedTop right: Tom PageBottom left and right: Maurizio Pesce | https://commons.wikimedia.org/wiki/File:Laptop_collage.jpg | CC BY 2.0 |
+| concepts/energy-management-vs-time-management | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/biological-prime-time | Biological clock human.svg | NoNameGYassineMrabetTalk✉ fixed by Addicted04 | https://commons.wikimedia.org/wiki/File:Biological_clock_human.svg | CC BY-SA 3.0 |
+| concepts/seinfeld-strategy-dont-break-the-chain | Jerry Seinfeld 2023.jpg | Zafrir Keren - צפריר קרן | https://commons.wikimedia.org/wiki/File:Jerry_Seinfeld_2023.jpg | CC BY-SA 3.0 |
+| concepts/hofstadters-law | Douglas Hofstadter, Stanford 2006 (crop).jpg | "null0" | https://commons.wikimedia.org/wiki/File:Douglas_Hofstadter,_Stanford_2006_(crop).jpg | CC BY-SA 2.0 |
+| concepts/first-principles-thinking | USA - Texas - Boca Chica - Starbase (51285307187).jpg | Alexander Hatley from Spring, Texas, USA | https://commons.wikimedia.org/wiki/File:USA_-_Texas_-_Boca_Chica_-_Starbase_(51285307187).jpg | CC BY 2.0 |
+| concepts/second-order-thinking | Rabbit-erosion.jpg | Own work by Tannin | https://commons.wikimedia.org/wiki/File:Rabbit-erosion.jpg | CC BY-SA 3.0 |
+| concepts/inversion | Charlie Munger (cropped).jpg | Nick | https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg | CC BY 2.0 |
+| concepts/occams-razor | William of Ockham.png | self-created (Moscarlop) | https://commons.wikimedia.org/wiki/File:William_of_Ockham.png | CC BY-SA 3.0 |
+| concepts/hanlons-razor | SMS composition on feature phone.png | Miss Puzzle | https://commons.wikimedia.org/wiki/File:SMS_composition_on_feature_phone.png | CC BY-SA 4.0 |
+| concepts/regret-minimization-framework | 260202-D-PM193-2205 SECWAR Arsenal of Freedom Tour - Florida (3x4 cropped on Bezos and rotated).jpg | SECWAR | https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg | Public domain |
+| concepts/pre-mortem | 2.8.14 Tag and Bake Sale (42) (12504811094).jpg | Isles Yacht Club | https://commons.wikimedia.org/wiki/File:2.8.14_Tag_and_Bake_Sale_(42)_(12504811094).jpg | CC BY 2.0 |
+| concepts/circle-of-competence | Venn diagram gr la ru.svg | WatchduckYou can name the author as "T. Piesk", "Tilman Piesk" or "Watchduck". | https://commons.wikimedia.org/wiki/File:Venn_diagram_gr_la_ru.svg | Public domain |
+| concepts/reversible-vs-irreversible-decisions-two-way-doors | L-door.png | ? | https://commons.wikimedia.org/wiki/File:L-door.png | Public domain |
+| concepts/ooda-loop | OODA.Boyd.svg | Patrick Edwin Moran | https://commons.wikimedia.org/wiki/File:OODA.Boyd.svg | CC BY 3.0 |
+| concepts/swot-analysis | SWOT en.svg | Xhienne | https://commons.wikimedia.org/wiki/File:SWOT_en.svg | CC BY-SA 2.5 |
+| concepts/cost-benefit-analysis | Moka Express sideview.png | photograph by Hans Chr. R., derivative work by Saibo | https://commons.wikimedia.org/wiki/File:Moka_Express_sideview.png | CC BY-SA 3.0 |
+| concepts/decision-matrix | 2019.07.10 metro California-housing Blog-post related.webp | TheSanFranRacer | https://commons.wikimedia.org/wiki/File:2019.07.10_metro_California-housing_Blog-post_related.webp | CC BY-SA 4.0 |
+| concepts/asymmetric-risk-barbell-strategy | Taleb mug.JPG | Sarah Josephine Taleb | https://commons.wikimedia.org/wiki/File:Taleb_mug.JPG | Attribution |
+| concepts/chestertons-fence | Gilbert Chesterton.jpg | Ernest Herbert Mills | https://commons.wikimedia.org/wiki/File:Gilbert_Chesterton.jpg | Public domain |
+| concepts/map-vs-territory | Tissot world from space.png | Stefan Kühn | https://commons.wikimedia.org/wiki/File:Tissot_world_from_space.png | CC BY-SA 3.0 |
+| concepts/devils-advocate | Canonization of the Martyrs of Katyn by the Polish Orthodox Church (25).jpg | Radosław Botev | https://commons.wikimedia.org/wiki/File:Canonization_of_the_Martyrs_of_Katyn_by_the_Polish_Orthodox_Church_(25).jpg | CC BY 3.0 pl |
+| concepts/steelmanning | McKinley Destroys Imperialism Straw Man.jpg | William Allen Rogers; scanned by Bob Burkhardt | https://commons.wikimedia.org/wiki/File:McKinley_Destroys_Imperialism_Straw_Man.jpg | Public domain |
+| concepts/satisficing-vs-maximizing | Herbert Simon, RIT NandE Vol13Num11 1981 Mar19 Complete.jpg | Rochester Institute of Technology | https://commons.wikimedia.org/wiki/File:Herbert_Simon,_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg | Public domain |
+| concepts/hicks-law | Menu board of the Boom&Brass restaurant, Vigadó utca 4, Budapest.jpg | Wilfredo Rodríguez (Wilfredor) | https://commons.wikimedia.org/wiki/File:Menu_board_of_the_Boom%26Brass_restaurant,_Vigad%C3%B3_utca_4,_Budapest.jpg | CC BY-SA 3.0 |
+| concepts/conways-law | Industrial Organization Chart, 1921.jpg | Lichtner, William O. (William Otto), b. 1883 | https://commons.wikimedia.org/wiki/File:Industrial_Organization_Chart,_1921.jpg | Public domain |
+| concepts/peter-principle | Laurence J. Peter, 1975.jpg | Larry Bessel | https://commons.wikimedia.org/wiki/File:Laurence_J._Peter,_1975.jpg | CC BY 4.0 |
+| concepts/shirky-principle | Etech05 Clay2 (cropped).jpg | James Duncan Davidson from Portland, USA | https://commons.wikimedia.org/wiki/File:Etech05_Clay2_(cropped).jpg | CC BY 2.0 |
+| concepts/lindy-effect | Taleb mug.JPG | Sarah Josephine Taleb | https://commons.wikimedia.org/wiki/File:Taleb_mug.JPG | Attribution |
+| concepts/black-swan-theory | Black swan (Cygnus atratus) Scottsdale.jpg | Charles J. Sharp | https://commons.wikimedia.org/wiki/File:Black_swan_(Cygnus_atratus)_Scottsdale.jpg | CC BY-SA 4.0 |
+| concepts/gray-rhino | Michele Wucker - 2019 (cropped).png | Richter Frank-Jurgen | https://commons.wikimedia.org/wiki/File:Michele_Wucker_-_2019_(cropped).png | CC BY 2.0 |
+| concepts/antifragility | Taleb mug.JPG | Sarah Josephine Taleb | https://commons.wikimedia.org/wiki/File:Taleb_mug.JPG | Attribution |
+| concepts/minimum-viable-product | Eric Ries2.jpg | Margot Duane 2012 | https://commons.wikimedia.org/wiki/File:Eric_Ries2.jpg | CC BY-SA 2.0 |
+| concepts/kaizen | 001 Car factory assembly line - Opel factory in Gliwice, Poland.jpg | Marek Ślusarczyk (Tupungato) Photo portfolio | https://commons.wikimedia.org/wiki/File:001_Car_factory_assembly_line_-_Opel_factory_in_Gliwice,_Poland.jpg | CC BY 3.0 |
+| concepts/sunk-cost-fallacy | Fotografía de taller.jpg | Madridsocialhub | https://commons.wikimedia.org/wiki/File:Fotograf%C3%ADa_de_taller.jpg | CC BY-SA 4.0 |
+| concepts/confirmation-bias | Grave of Peter Cathcart Wason in Highgate Cemetery.jpg | Simon Edwards Esq | https://commons.wikimedia.org/wiki/File:Grave_of_Peter_Cathcart_Wason_in_Highgate_Cemetery.jpg | CC BY-SA 4.0 |
+| concepts/dunning-kruger-effect | Dunning–Kruger Effect2.svg | https://commons.wikimedia.org/w/index.php?title=User:Diego_Moya | https://commons.wikimedia.org/wiki/File:Dunning%E2%80%93Kruger_Effect2.svg | CC BY-SA 4.0 |
+| concepts/loss-aversion | Loss Aversion.png | Laurenrosenberger | https://commons.wikimedia.org/wiki/File:Loss_Aversion.png | CC BY-SA 4.0 |
+| concepts/survivorship-bias | Survivorship-bias.svg | Martin Grandjean (vector), McGeddon (picture), US Air Force (hit plot concept) | https://commons.wikimedia.org/wiki/File:Survivorship-bias.svg | CC BY-SA 4.0 |
+| concepts/spotlight-effect | A woman experiences the Spotlight Effect while enjoying music at a Fleetwood Mac concert.png | Agregory | https://commons.wikimedia.org/wiki/File:A_woman_experiences_the_Spotlight_Effect_while_enjoying_music_at_a_Fleetwood_Mac_concert.png | CC BY 4.0 |
+| concepts/fundamental-attribution-error | Fundamental attribution error.svg | Belbury | https://commons.wikimedia.org/wiki/File:Fundamental_attribution_error.svg | CC BY-SA 4.0 |
+| concepts/anchoring-bias | Colorful clothing for sale in a store in Maryland.JPG | Tomwsulcer | https://commons.wikimedia.org/wiki/File:Colorful_clothing_for_sale_in_a_store_in_Maryland.JPG | CC0 |
+| concepts/status-quo-bias | Mobile phone PHS Japan 1997-2003.jpg | Marus | https://commons.wikimedia.org/wiki/File:Mobile_phone_PHS_Japan_1997-2003.jpg | Public domain |
+| concepts/halo-effect | Edward Thorndike 2 (cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Edward_Thorndike_2_(cropped).jpg | Public domain |
+| concepts/framing-effect | Framing effect illustration.jpg | Mushki Brichta | https://commons.wikimedia.org/wiki/File:Framing_effect_illustration.jpg | CC BY-SA 4.0 |
+| concepts/bandwagon-effect | Queue in Xinxin Restaurant (20150517135521).JPG | N509FZ | https://commons.wikimedia.org/wiki/File:Queue_in_Xinxin_Restaurant_(20150517135521).JPG | CC BY-SA 4.0 |
+| concepts/bystander-effect | Site of the murder of Kitty Genovese in alleyway from Kew Gardens LIRR station to Lefferts Boulevard.jpg | Union Turnpike | https://commons.wikimedia.org/wiki/File:Site_of_the_murder_of_Kitty_Genovese_in_alleyway_from_Kew_Gardens_LIRR_station_to_Lefferts_Boulevard.jpg | CC BY 2.0 |
+| concepts/ikea-effect | Assembling an Ikea poäng chair (9055631329).jpg | Cheon Fong Liew | https://commons.wikimedia.org/wiki/File:Assembling_an_Ikea_po%C3%A4ng_chair_(9055631329).jpg | CC BY-SA 2.0 |
+| concepts/endowment-effect | Richard Thaler Chatham.jpg | Chatham House | https://commons.wikimedia.org/wiki/File:Richard_Thaler_Chatham.jpg | CC BY 2.0 |
+| concepts/negativity-bias | Woman writing on a notebook with a pen.jpg | Kristin Hardwick | https://commons.wikimedia.org/wiki/File:Woman_writing_on_a_notebook_with_a_pen.jpg | CC0 |
+| concepts/pessimism-bias | Оптимист и пессимист.jpg | Vladimir Makovsky | https://commons.wikimedia.org/wiki/File:%D0%9E%D0%BF%D1%82%D0%B8%D0%BC%D0%B8%D1%81%D1%82_%D0%B8_%D0%BF%D0%B5%D1%81%D1%81%D0%B8%D0%BC%D0%B8%D1%81%D1%82.jpg | Public domain |
+| concepts/gamblers-fallacy | The Casino, Monte Carlo - panoramio cropped.jpg | Steve Hedin | https://commons.wikimedia.org/wiki/File:The_Casino,_Monte_Carlo_-_panoramio_cropped.jpg | CC BY-SA 4.0 |
+| concepts/curse-of-knowledge | Teacher from Netherlands police academy writing on whiteboard.jpg | Politieacademie (Joris van Bennekom) | https://commons.wikimedia.org/wiki/File:Teacher_from_Netherlands_police_academy_writing_on_whiteboard.jpg | CC BY 3.0 |
+| concepts/illusion-of-control | Ellen Langer headshot.jpg | PopTech | https://commons.wikimedia.org/wiki/File:Ellen_Langer_headshot.jpg | CC BY-SA 2.0 |
+| concepts/illusion-of-transparency | Gilovich (fr Feist).jpg | Jerry Feist; copyright holder: Thomas Gilovich | https://commons.wikimedia.org/wiki/File:Gilovich_(fr_Feist).jpg | CC BY-SA 3.0 |
+| concepts/planning-fallacy | Sydney opera house side view.jpg | Mfield, Matthew Field, http://www.photography.mattfield.com | https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg | CC BY-SA 3.0 |
+| concepts/projection-bias | George Loewenstein (2012).jpg | MeJudice | https://commons.wikimedia.org/wiki/File:George_Loewenstein_(2012).jpg | CC BY 3.0 |
+| concepts/just-world-hypothesis | Balance - Scales of Justice (PSF).png | Pearson Scott Foresman | https://commons.wikimedia.org/wiki/File:Balance_-_Scales_of_Justice_(PSF).png | Public domain |
+| concepts/barnum-forer-effect | P. T. Barnum - 02176a (cropped).jpg | Brady-Handy Photograph Collection (Library of Congress) | https://commons.wikimedia.org/wiki/File:P._T._Barnum_-_02176a_(cropped).jpg | Public domain |
+| concepts/baader-meinhof-phenomenon | Un homme travaillant.jpg | Moussa Kalapo | https://commons.wikimedia.org/wiki/File:Un_homme_travaillant.jpg | CC BY-SA 4.0 |
+| concepts/groupthink | (Map of the complete island of Cuba). LOC 2003623399.jpg | Vinckeboons, Joan | https://commons.wikimedia.org/wiki/File:(Map_of_the_complete_island_of_Cuba)._LOC_2003623399.jpg | Public domain |
+| concepts/naive-realism | Referee hockey ahl 2004.jpg | Rick Dikeman | https://commons.wikimedia.org/wiki/File:Referee_hockey_ahl_2004.jpg | CC BY-SA 3.0 |
+| concepts/hyperbolic-discounting | Sparschwein Haspa02.jpg | GeorgHH | https://commons.wikimedia.org/wiki/File:Sparschwein_Haspa02.jpg | Public domain |
+| concepts/present-bias | 2010-07-20 Black windup alarm clock face.jpg | Sun Ladder | https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg | CC BY-SA 3.0 |
+| concepts/zero-risk-bias | Mobile Phone Evolution 1992 - 2014.jpg | Jojhnjoy | https://commons.wikimedia.org/wiki/File:Mobile_Phone_Evolution_1992_-_2014.jpg | Public domain |
+| concepts/cobra-effect | Indiancobra.jpg | Kamalnv | https://commons.wikimedia.org/wiki/File:Indiancobra.jpg | CC BY 3.0 |
+| concepts/strawman-fallacy | McKinley Destroys Imperialism Straw Man.jpg | William Allen Rogers; scanned by Bob Burkhardt | https://commons.wikimedia.org/wiki/File:McKinley_Destroys_Imperialism_Straw_Man.jpg | Public domain |
+| concepts/ad-hominem | SpeedBump.JPG | Vitaly Barsov | https://commons.wikimedia.org/wiki/File:SpeedBump.JPG | CC BY-SA 3.0 |
+| concepts/slippery-slope | Standard18950427int08-large.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Standard18950427int08-large.jpg | Public domain |
+| concepts/appeal-to-authority | Sports stars smoke camels.jpg | Camel cigarettes | https://commons.wikimedia.org/wiki/File:Sports_stars_smoke_camels.jpg | Public domain |
+| concepts/appeal-to-popularity | Air Jordan 1 Banned.jpg | HI 622 | https://commons.wikimedia.org/wiki/File:Air_Jordan_1_Banned.jpg | CC BY-SA 4.0 |
+| concepts/appeal-to-nature | Amanita phalloides 1.JPG | Archenzo | https://commons.wikimedia.org/wiki/File:Amanita_phalloides_1.JPG | CC BY-SA 3.0 |
+| concepts/circular-reasoning | Circular reasoning.svg | Michel Bakni | https://commons.wikimedia.org/wiki/File:Circular_reasoning.svg | CC BY-SA 4.0 |
+| concepts/tu-quoque | Smoke (34942422652).jpg | Susanne Nilsson | https://commons.wikimedia.org/wiki/File:Smoke_(34942422652).jpg | CC BY-SA 2.0 |
+| concepts/red-herring | A Study in Scarlet Friston 01.jpg | David Henry Friston | https://commons.wikimedia.org/wiki/File:A_Study_in_Scarlet_Friston_01.jpg | Public domain |
+| concepts/texas-sharpshooter-fallacy | GlowShot 10" Heavy Card Reactive Splatter Paper Target.jpg | Tonydanzacutsinline | https://commons.wikimedia.org/wiki/File:GlowShot_10%22_Heavy_Card_Reactive_Splatter_Paper_Target.jpg | CC BY-SA 4.0 |
+| concepts/no-true-scotsman | Scotland Independence March, 28 March 2026 (32).jpg | Lucas Kendall | https://commons.wikimedia.org/wiki/File:Scotland_Independence_March,_28_March_2026_(32).jpg | CC BY-SA 4.0 |
+| concepts/correlation-vs-causation | Illiterate Dinos.jpg | Smallbones | https://commons.wikimedia.org/wiki/File:Illiterate_Dinos.jpg | CC0 |
+| concepts/base-rate-fallacy | Base rate fallacy with vaccines.svg | Marc Rumilly
+Vectorization:  Mrmw | https://commons.wikimedia.org/wiki/File:Base_rate_fallacy_with_vaccines.svg | CC BY 4.0 |
+| concepts/simpsons-paradox | Simpson's paradox continuous.svg | Schutz | https://commons.wikimedia.org/wiki/File:Simpson%27s_paradox_continuous.svg | Public domain |
+| concepts/regression-to-the-mean | Quincunx (Galton Box) - Galton 1889 diagram.png | w: Francis Galton | https://commons.wikimedia.org/wiki/File:Quincunx_(Galton_Box)_-_Galton_1889_diagram.png | Public domain |
+| concepts/law-of-large-numbers | Lawoflargenumbers.svg | Pred | https://commons.wikimedia.org/wiki/File:Lawoflargenumbers.svg | CC0 |
+| concepts/law-of-small-numbers | Barbieri - ViaSophia25668.jpg | Mcg2132 | https://commons.wikimedia.org/wiki/File:Barbieri_-_ViaSophia25668.jpg | CC BY-SA 4.0 |
+| concepts/hitchens-razor | Christopher Hitchens crop 2.jpg | ensceptico | https://commons.wikimedia.org/wiki/File:Christopher_Hitchens_crop_2.jpg | CC BY 2.0 |
+| concepts/newtons-flaming-laser-sword | Portrait of Sir Isaac Newton, 1689 (brightened).jpg | Godfrey Kneller | https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg | Public domain |
+| concepts/brandolinis-law | Social media addiction.jpg | Doctorxgc | https://commons.wikimedia.org/wiki/File:Social_media_addiction.jpg | CC BY-SA 4.0 |
+| concepts/poes-law | Orlando-Ferguson-flat-earth-map edit.jpg | Orlando Ferguson | https://commons.wikimedia.org/wiki/File:Orlando-Ferguson-flat-earth-map_edit.jpg | Public domain |
+| concepts/sturgeons-law | Venture Science Fiction Magazine Volume 1 Issue 5 September 1957.jpg | Ed Emshwiller | https://commons.wikimedia.org/wiki/File:Venture_Science_Fiction_Magazine_Volume_1_Issue_5_September_1957.jpg | Public domain |
+| concepts/50-30-20-budget-rule | Elizabeth Warren (49375200863) (cropped).jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Elizabeth_Warren_(49375200863)_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/rule-of-72 | Compound interest (English).gif | Kazov | https://commons.wikimedia.org/wiki/File:Compound_interest_(English).gif | CC BY-SA 4.0 |
+| concepts/48-hour-rule | Frau mit Einkaufswagen (37939692236).jpg | Tim Reckmann from Hamm, Deutschland | https://commons.wikimedia.org/wiki/File:Frau_mit_Einkaufswagen_(37939692236).jpg | CC BY 2.0 |
+| concepts/opportunity-cost | MontreGousset001.jpg | Isabelle Grosjean ZA | https://commons.wikimedia.org/wiki/File:MontreGousset001.jpg | CC BY-SA 3.0 |
+| concepts/lifestyle-creep | Life style of the wealthy (23173133911).jpg | Prayitno / Thank you for (12 millions +) view from Los Angeles, USA | https://commons.wikimedia.org/wiki/File:Life_style_of_the_wealthy_(23173133911).jpg | CC BY 2.0 |
+| concepts/4-percent-rule | LEAVING THEIR "TRAVEL-TRAILER" ON THE SIDE OF THE ROAD, THIS RETIRED COUPLE FROM CALIFORNIA STOPS TO FISH OFF THE... - NARA - 548746.jpg | Flip Schulke | https://commons.wikimedia.org/wiki/File:LEAVING_THEIR_%22TRAVEL-TRAILER%22_ON_THE_SIDE_OF_THE_ROAD,_THIS_RETIRED_COUPLE_FROM_CALIFORNIA_STOPS_TO_FISH_OFF_THE..._-_NARA_-_548746.jpg | Public domain |
+| concepts/margin-of-safety | Benjamin Graham (1894-1976) portrait on 23 March 1950.jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Benjamin_Graham_(1894-1976)_portrait_on_23_March_1950.jpg | Public domain |
+| concepts/compound-interest | Compound interest (English).gif | Kazov | https://commons.wikimedia.org/wiki/File:Compound_interest_(English).gif | CC BY-SA 4.0 |
+| concepts/dollar-cost-averaging | WikiGraphic.PNG | ? | https://commons.wikimedia.org/wiki/File:WikiGraphic.PNG | CC BY-SA 4.0 |
+| concepts/rule-of-114-and-144 | Compound interest (English).gif | Kazov | https://commons.wikimedia.org/wiki/File:Compound_interest_(English).gif | CC BY-SA 4.0 |
+| concepts/20-4-10-car-buying-rule | Interest rates.webp | FRED | https://commons.wikimedia.org/wiki/File:Interest_rates.webp | Public domain |
+| concepts/28-36-housing-rule | 30 year mortgage calculator.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:30_year_mortgage_calculator.webp | CC0 |
+| concepts/debt-snowball-method | Payday loan shop window.jpg | Gregory F. Maxwell &lt;gmaxwell@gmail.com&gt; PGP:0xB0413BFA | https://commons.wikimedia.org/wiki/File:Payday_loan_shop_window.jpg | GFDL 1.2 |
+| concepts/debt-avalanche-method | Payday loan shop window.jpg | Gregory F. Maxwell &lt;gmaxwell@gmail.com&gt; PGP:0xB0413BFA | https://commons.wikimedia.org/wiki/File:Payday_loan_shop_window.jpg | GFDL 1.2 |
+| concepts/zero-based-budgeting | Brooklyn Museum - Comme Sisyphe - Honoré Daumier.jpg | Honoré Daumier | https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Comme_Sisyphe_-_Honor%C3%A9_Daumier.jpg | Public domain |
+| concepts/envelope-system | Bank book & budget book, N.Y. Office LCCN2016877267.jpg | Harris &amp; Ewing, photographer | https://commons.wikimedia.org/wiki/File:Bank_book_%26_budget_book,_N.Y._Office_LCCN2016877267.jpg | Public domain |
+| concepts/prices-law | DerekdeSollaPrice.jpg | Artistsmarket at English Wikipedia | https://commons.wikimedia.org/wiki/File:DerekdeSollaPrice.jpg | Public domain |
+| concepts/jevons-paradox | CottonopolisCropped.jpg | Cottonopolis1.jpg: Original uploader was Mapmark at en.wikipedia
+derivative work: LK (talk) | https://commons.wikimedia.org/wiki/File:CottonopolisCropped.jpg | Public domain |
+| concepts/moral-hazard | Coast review (1910) (14760820941).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Coast_review_(1910)_(14760820941).jpg | No restrictions |
+| concepts/principal-agent-problem | Principal–agent problem variantion 1.svg | Zirguezi | https://commons.wikimedia.org/wiki/File:Principal%E2%80%93agent_problem_variantion_1.svg | CC0 |
+| concepts/comparative-advantage | Portrait of David Ricardo by Thomas Phillips.jpg | Thomas Phillips | https://commons.wikimedia.org/wiki/File:Portrait_of_David_Ricardo_by_Thomas_Phillips.jpg | Public domain |
+| concepts/law-of-supply-and-demand | Supply-demand-equilibrium.svg | SilverStar at English Wikipedia | https://commons.wikimedia.org/wiki/File:Supply-demand-equilibrium.svg | Public domain |
+| concepts/veblen-goods | SC06 2006 Rolls-Royce Phantom.jpg | Brett Weinstein (Wikipedia User: Nrbelex) | https://commons.wikimedia.org/wiki/File:SC06_2006_Rolls-Royce_Phantom.jpg | CC BY-SA 2.5 |
+| concepts/spaced-repetition | Leitner system alternative.svg | Zirguezi | https://commons.wikimedia.org/wiki/File:Leitner_system_alternative.svg | CC0 |
+| concepts/habit-stacking | Good Habits (Abby the Pup).jpg | AbbythePup | https://commons.wikimedia.org/wiki/File:Good_Habits_(Abby_the_Pup).jpg | CC BY-SA 4.0 |
+| concepts/one-percent-rule | David Brailsford.jpg | Extracted by Rambo's Revenge (talk) 18:01, 18 December 2008 (UTC) | https://commons.wikimedia.org/wiki/File:David_Brailsford.jpg | Public domain |
+| concepts/goodharts-law | Charles Goodhart delives the 2012 Long Finance conference keynote speech.JPG | Jamesfranklingresham | https://commons.wikimedia.org/wiki/File:Charles_Goodhart_delives_the_2012_Long_Finance_conference_keynote_speech.JPG | CC BY-SA 3.0 |
+| concepts/impostor-syndrome | Person looking in mirror Wellcome L0042694.jpg | ? | https://commons.wikimedia.org/wiki/File:Person_looking_in_mirror_Wellcome_L0042694.jpg | CC BY 4.0 |
+| concepts/flow-state | Scout Girl in Concentration.jpg | Randy | https://commons.wikimedia.org/wiki/File:Scout_Girl_in_Concentration.jpg | CC BY 2.0 |
+| concepts/analysis-paralysis | Empty shelves because no masks left in some supermarket in Tokyo Japan 20200206 180045.jpg | LERK | https://commons.wikimedia.org/wiki/File:Empty_shelves_because_no_masks_left_in_some_supermarket_in_Tokyo_Japan_20200206_180045.jpg | CC BY-SA 4.0 |
+| concepts/dunbars-number | Robin Dunbar (6293027302).jpg | Festival della Scienza from Genova | https://commons.wikimedia.org/wiki/File:Robin_Dunbar_(6293027302).jpg | CC BY-SA 2.0 |
+| concepts/pygmalion-effect | Teacher Helping students to use Kiwix.jpg | Abdulai Ibrahim | https://commons.wikimedia.org/wiki/File:Teacher_Helping_students_to_use_Kiwix.jpg | CC BY-SA 4.0 |
+| concepts/golem-effect | Clay-golem.jpg | Michal Maňas | https://commons.wikimedia.org/wiki/File:Clay-golem.jpg | CC BY 4.0 |
+| concepts/hawthorne-effect | Hawthorne Works aerial view ca 1920 pg 2.jpg | Western Electric Company | https://commons.wikimedia.org/wiki/File:Hawthorne_Works_aerial_view_ca_1920_pg_2.jpg | Public domain |
+| concepts/mere-exposure-effect | Billboard advertising Swift's Premium Vancouver circa 1926.jpg | Thomson, Stuart (Photographer) | https://commons.wikimedia.org/wiki/File:Billboard_advertising_Swift%27s_Premium_Vancouver_circa_1926.jpg | Public domain |
+| concepts/ben-franklin-effect | Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg | Joseph-Siffred Duplessis | https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg | Public domain |
+| concepts/pratfall-effect | Elliot Aronson 1972.jpg | Vera Aronson | https://commons.wikimedia.org/wiki/File:Elliot_Aronson_1972.jpg | CC BY-SA 3.0 |
+| concepts/foot-in-the-door-technique | Robert Cialdini.jpg | Viktorbuehler | https://commons.wikimedia.org/wiki/File:Robert_Cialdini.jpg | CC BY-SA 3.0 |
+| concepts/door-in-the-face-technique | Robert Cialdini.jpg | Viktorbuehler | https://commons.wikimedia.org/wiki/File:Robert_Cialdini.jpg | CC BY-SA 3.0 |
+| concepts/reciprocity-principle | Robert Cialdini.jpg | Viktorbuehler | https://commons.wikimedia.org/wiki/File:Robert_Cialdini.jpg | CC BY-SA 3.0 |
+| concepts/scarcity-principle | Robert Cialdini.jpg | Viktorbuehler | https://commons.wikimedia.org/wiki/File:Robert_Cialdini.jpg | CC BY-SA 3.0 |
+| concepts/social-proof | Robert Cialdini.jpg | Viktorbuehler | https://commons.wikimedia.org/wiki/File:Robert_Cialdini.jpg | CC BY-SA 3.0 |
+| concepts/mimetic-theory | Albrecht Dürer - Man of Sorrows with Hands Bound - WGA7346.jpg | Albrecht Dürer | https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Man_of_Sorrows_with_Hands_Bound_-_WGA7346.jpg | Public domain |
+| concepts/overton-window | Overton Window diagram.svg | Hydrargyrum | https://commons.wikimedia.org/wiki/File:Overton_Window_diagram.svg | CC BY-SA 2.0 |
+| concepts/broken-windows-theory | Stelhi Silk Mill Lanco broken windows.JPG | Smallbones | https://commons.wikimedia.org/wiki/File:Stelhi_Silk_Mill_Lanco_broken_windows.JPG | CC0 |
+| concepts/maslows-hierarchy-of-needs | Maslow's Hierarchy of Needs Diagram.png | Hamish.croker | https://commons.wikimedia.org/wiki/File:Maslow%27s_Hierarchy_of_Needs_Diagram.png | CC BY-SA 4.0 |
+| concepts/yerkes-dodson-law | OriginalYerkesDodsonData.svg | Yerkes and Dodson 1908 | https://commons.wikimedia.org/wiki/File:OriginalYerkesDodsonData.svg | CC0 |
+| concepts/hebbs-law | Lobes of the brain NL.svg | Henry Vandyke Carter | https://commons.wikimedia.org/wiki/File:Lobes_of_the_brain_NL.svg | Public domain |
+| concepts/nash-equilibrium | John Forbes Nash, Jr. by Peter Badge.jpg | Peter Badge / Typos1 | https://commons.wikimedia.org/wiki/File:John_Forbes_Nash,_Jr._by_Peter_Badge.jpg | CC BY-SA 3.0 |
+| concepts/prisoners-dilemma | Police interrogation room.jpg | Sandstein | https://commons.wikimedia.org/wiki/File:Police_interrogation_room.jpg | CC BY 3.0 |
+| concepts/okrs | Intel Inside (3607903903) (cropped).jpg | Steve Jurvetson from Los Altos, USA | https://commons.wikimedia.org/wiki/File:Intel_Inside_(3607903903)_(cropped).jpg | CC BY 2.0 |
+| concepts/smart-goals | Smart criteria.svg | TealComet | https://commons.wikimedia.org/wiki/File:Smart_criteria.svg | CC0 |
+| concepts/situational-leadership | Ken headshot 2013.jpg | EditorMCL | https://commons.wikimedia.org/wiki/File:Ken_headshot_2013.jpg | CC BY-SA 4.0 |
+| concepts/servant-leadership | Nurses of 2 2nd Australian General Hospital in an operating theatre.png | Australian Army | https://commons.wikimedia.org/wiki/File:Nurses_of_2_2nd_Australian_General_Hospital_in_an_operating_theatre.png | Public domain |
+| concepts/level-5-leadership | Włocławek-Rolls factory.JPG | Mariochom | https://commons.wikimedia.org/wiki/File:W%C5%82oc%C5%82awek-Rolls_factory.JPG | CC BY-SA 4.0 |
+| concepts/management-by-objectives | Drucker5789.jpg | Jeff McNeill | https://commons.wikimedia.org/wiki/File:Drucker5789.jpg | CC BY-SA 2.0 |
+| concepts/management-by-walking-around | HP Headquarters Palo Alto.jpg | LPS.1 | https://commons.wikimedia.org/wiki/File:HP_Headquarters_Palo_Alto.jpg | CC0 |
+| concepts/delegation-poker | Bicycle playing cards advertisement with poker odds 2.jpg | Pip Nosher | https://commons.wikimedia.org/wiki/File:Bicycle_playing_cards_advertisement_with_poker_odds_2.jpg | CC BY 4.0 |
+| concepts/theory-x-and-theory-y | McgregorXY-languages (cropped).svg | User:ZellmerLP SVG | https://commons.wikimedia.org/wiki/File:McgregorXY-languages_(cropped).svg | CC BY-SA 3.0 |
+| concepts/self-determination-theory | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/expectancy-theory | World Cup Podium.png | Mabiib1 | https://commons.wikimedia.org/wiki/File:World_Cup_Podium.png | CC BY-SA 4.0 |
+| concepts/goal-setting-theory | Edwin Loocke.jpg | Yaron Brook | https://commons.wikimedia.org/wiki/File:Edwin_Loocke.jpg | CC BY 3.0 |
+| concepts/feedback-sandwich | General Feedback Loop.svg | GliderMaven | https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg | CC0 |
+| concepts/lewin-change-model | Ice melting in Pahalgam, Kashmir.jpg | Zeeeexists | https://commons.wikimedia.org/wiki/File:Ice_melting_in_Pahalgam,_Kashmir.jpg | CC BY-SA 4.0 |
+| concepts/adkar-model | StateLibQld 1 150475 Bank staff of the South Brisbane branch of the Bank of New South Wales, 1906.jpg | ? | https://commons.wikimedia.org/wiki/File:StateLibQld_1_150475_Bank_staff_of_the_South_Brisbane_branch_of_the_Bank_of_New_South_Wales,_1906.jpg | Public domain |
+| concepts/tuckman-stages | Group photograph of Student participants for Kids in Sign Spaces project.jpg | Sayvhior | https://commons.wikimedia.org/wiki/File:Group_photograph_of_Student_participants_for_Kids_in_Sign_Spaces_project.jpg | CC BY-SA 4.0 |
+| concepts/five-dysfunctions-of-a-team | Steve Wozniak meeting Alexander Marten.JPG | G4mb1t | https://commons.wikimedia.org/wiki/File:Steve_Wozniak_meeting_Alexander_Marten.JPG | CC BY-SA 4.0 |
+| concepts/span-of-control | Departments in advertising agencies.jpg | S.s.kulkarni9090 | https://commons.wikimedia.org/wiki/File:Departments_in_advertising_agencies.jpg | CC BY-SA 3.0 |
+| concepts/leader-member-exchange | 1937 All-Star managers.jpg | Harris-Ewing (Gift to the Library of Congress) | https://commons.wikimedia.org/wiki/File:1937_All-Star_managers.jpg | Public domain |
+| concepts/hoshin-kanri | Headquarter of Toyota Motor Corporation 3.JPG | Tokumeigakarinoaoshima | https://commons.wikimedia.org/wiki/File:Headquarter_of_Toyota_Motor_Corporation_3.JPG | CC0 |
+| concepts/leading-vs-lagging-indicators | KPI boards Scanfil Sieradz.jpg | Adrian Grycuk | https://commons.wikimedia.org/wiki/File:KPI_boards_Scanfil_Sieradz.jpg | CC BY-SA 3.0 pl |
+| concepts/four-disciplines-of-execution | The Great Hospital - Eagle Ward (communal corridor) - geograph.org.uk - 6364864.jpg | Evelyn Simak | https://commons.wikimedia.org/wiki/File:The_Great_Hospital_-_Eagle_Ward_(communal_corridor)_-_geograph.org.uk_-_6364864.jpg | CC BY-SA 2.0 |
+| concepts/gemba-walk | StateLibQld 2 207897 Tasmin Boyd and her fellow workers on the production line at a food packing factory, Brisbane, 1942.jpg | Contributor(s): Queensland Newspapers Pty Ltd | https://commons.wikimedia.org/wiki/File:StateLibQld_2_207897_Tasmin_Boyd_and_her_fellow_workers_on_the_production_line_at_a_food_packing_factory,_Brisbane,_1942.jpg | Public domain |
+| concepts/schein-culture-levels | The Wolf of Wall Street (1929) three-sheet poster.jpg | Paramount Pictures | https://commons.wikimedia.org/wiki/File:The_Wolf_of_Wall_Street_(1929)_three-sheet_poster.jpg | Public domain |
+| concepts/fiedler-contingency-model | Captain Armband (soccer).png | Kevin McDon-ELL | https://commons.wikimedia.org/wiki/File:Captain_Armband_(soccer).png | CC BY 3.0 |
+| concepts/path-goal-theory | Free depiction of the Fallout New Vegas Xbox 360 box art (cropped).png | Xbox México | https://commons.wikimedia.org/wiki/File:Free_depiction_of_the_Fallout_New_Vegas_Xbox_360_box_art_(cropped).png | CC BY 3.0 |
+| concepts/leadership-pipeline | Louis C. Menetrey DA-SC-83-08758.JPG | Robert D. Ward | https://commons.wikimedia.org/wiki/File:Louis_C._Menetrey_DA-SC-83-08758.JPG | Public domain |
+| concepts/start-stop-continue | Sticky Notes on a Whiteboard at a Climate Change Training for Joshua Tree Interpretive Rangers (16520442071).jpg | Joshua Tree National Park | https://commons.wikimedia.org/wiki/File:Sticky_Notes_on_a_Whiteboard_at_a_Climate_Change_Training_for_Joshua_Tree_Interpretive_Rangers_(16520442071).jpg | Public domain |
+| concepts/raci-matrix | RACI.png | Markgunn at English Wikipedia | https://commons.wikimedia.org/wiki/File:RACI.png | CC BY-SA 3.0 |
+| concepts/appreciative-inquiry | David Cooperrider with Harvard Business School Dean Emeritus John McArthur.png | Whoisjohngalt | https://commons.wikimedia.org/wiki/File:David_Cooperrider_with_Harvard_Business_School_Dean_Emeritus_John_McArthur.png | CC BY-SA 4.0 |
+| concepts/management-by-exception | DFC 2489 A brightly lit convenience store at night with shelves of bottled drinks and snacks a stack of water bottles and a Home for Sale sign near the entrance and a person behind the counter.jpg | PattayaPatrol | https://commons.wikimedia.org/wiki/File:DFC_2489_A_brightly_lit_convenience_store_at_night_with_shelves_of_bottled_drinks_and_snacks_a_stack_of_water_bottles_and_a_Home_for_Sale_sign_near_the_entrance_and_a_person_behind_the_counter.jpg | CC BY-SA 4.0 |
+| concepts/one-minute-manager | Ken headshot 2013.jpg | EditorMCL | https://commons.wikimedia.org/wiki/File:Ken_headshot_2013.jpg | CC BY-SA 4.0 |
+| concepts/flat-vs-tall-organization | Industrial Organization Chart, 1921.jpg | Lichtner, William O. (William Otto), b. 1883 | https://commons.wikimedia.org/wiki/File:Industrial_Organization_Chart,_1921.jpg | Public domain |
+| concepts/feedback-loop | General Feedback Loop.svg | GliderMaven | https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg | CC0 |
+| concepts/reinforcing-feedback-loop | Stampede loop.png | Trevithj | https://commons.wikimedia.org/wiki/File:Stampede_loop.png | CC BY-SA 3.0 |
+| concepts/leverage-points | Barre a mine 535.jpg | Christian Lassure | https://commons.wikimedia.org/wiki/File:Barre_a_mine_535.jpg | CC BY 2.5 |
+| concepts/tipping-point | Social Network Diagram (segment).svg | Original: DarwinPeacock
+SVG-Conversation: Maklaan | https://commons.wikimedia.org/wiki/File:Social_Network_Diagram_(segment).svg | CC BY 3.0 |
+| concepts/resilience | Home designed to resist flood waters.jpg | FEMA/Joselyne Augustino) | https://commons.wikimedia.org/wiki/File:Home_designed_to_resist_flood_waters.jpg | Public domain |
+| concepts/network-effect | Metcalfe-Network-Effect.svg | Woody993 at English Wikipedia | https://commons.wikimedia.org/wiki/File:Metcalfe-Network-Effect.svg | CC0 |
+| concepts/law-of-unintended-consequences | Rabbit-erosion.jpg | Own work by Tannin | https://commons.wikimedia.org/wiki/File:Rabbit-erosion.jpg | CC BY-SA 3.0 |
+| concepts/butterfly-effect | Double pendulum simultaneous realisations.ogv | Wrzlprmft | https://commons.wikimedia.org/wiki/File:Double_pendulum_simultaneous_realisations.ogv | CC BY-SA 4.0 |
+| concepts/hysteresis | HysteresisSVG.svg | Ndthe | https://commons.wikimedia.org/wiki/File:HysteresisSVG.svg | CC BY-SA 3.0 |
+| concepts/shifting-the-burden | Peter Senge at Quest to Learn.jpg | Beyond My Ken | https://commons.wikimedia.org/wiki/File:Peter_Senge_at_Quest_to_Learn.jpg | CC BY-SA 4.0 |
+| concepts/fixes-that-fail | Peter Senge at Quest to Learn.jpg | Beyond My Ken | https://commons.wikimedia.org/wiki/File:Peter_Senge_at_Quest_to_Learn.jpg | CC BY-SA 4.0 |
+| concepts/limits-to-growth | Diagram of natural resource flows-en.svg | Д.Ильин: vectorization, translation | https://commons.wikimedia.org/wiki/File:Diagram_of_natural_resource_flows-en.svg | CC0 |
+| concepts/eroding-goals | Peter Senge at Quest to Learn.jpg | Beyond My Ken | https://commons.wikimedia.org/wiki/File:Peter_Senge_at_Quest_to_Learn.jpg | CC BY-SA 4.0 |
+| concepts/escalation-archetype | Top arms exporters by country.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:Top_arms_exporters_by_country.webp | CC0 |
+| concepts/path-dependence | QWERTY keyboard.jpg | MichaelMaggs | https://commons.wikimedia.org/wiki/File:QWERTY_keyboard.jpg | CC BY-SA 3.0 |
+| concepts/self-organization | Nb3O7(OH) self-organization2.jpg | Sophia B. Betzler et al. | https://commons.wikimedia.org/wiki/File:Nb3O7(OH)_self-organization2.jpg | CC BY 3.0 |
+| concepts/complicated-vs-complex | Washing machine repairs.jpg | Silwimba Felix | https://commons.wikimedia.org/wiki/File:Washing_machine_repairs.jpg | CC BY-SA 4.0 |
+| concepts/cynefin-framework | Cynefin framework 2022.jpg | Tom@thomasbcox.com | https://commons.wikimedia.org/wiki/File:Cynefin_framework_2022.jpg | CC BY-SA 4.0 |
+| concepts/cascading-failure | Networkfailure.gif | Stickulator | https://commons.wikimedia.org/wiki/File:Networkfailure.gif | CC BY-SA 3.0 |
+| concepts/normal-accidents | Three Mile Island (color)-2.jpg | United States Department of Energy | https://commons.wikimedia.org/wiki/File:Three_Mile_Island_(color)-2.jpg | Public domain |
+| concepts/law-of-requisite-variety | W. Ross Ashby (1948).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:W._Ross_Ashby_(1948).jpg | Public domain |
+| concepts/iceberg-model | Iceberg in the Arctic with its underside exposed.jpg | AWeith | https://commons.wikimedia.org/wiki/File:Iceberg_in_the_Arctic_with_its_underside_exposed.jpg | CC BY-SA 4.0 |
+| concepts/causal-loop-diagram | CLD positive ANI.gif | Patrhoue | https://commons.wikimedia.org/wiki/File:CLD_positive_ANI.gif | CC BY-SA 3.0 |
+| concepts/littles-law | ServidorParalelo.jpg | Daniellimahp | https://commons.wikimedia.org/wiki/File:ServidorParalelo.jpg | CC BY-SA 3.0 |
+| concepts/preferential-attachment | Graph with Preferential attachment.png | Renepick | https://commons.wikimedia.org/wiki/File:Graph_with_Preferential_attachment.png | CC BY-SA 3.0 |
+| concepts/tight-vs-loose-coupling | CouplingVsCohesion.svg | Евгений Мирошниченко | https://commons.wikimedia.org/wiki/File:CouplingVsCohesion.svg | CC0 |
+| concepts/cybernetics | Cybernetics.jpg | Baango | https://commons.wikimedia.org/wiki/File:Cybernetics.jpg | CC BY-SA 4.0 |
+| concepts/local-maximum | Extrema example original.svg | KSmrq | https://commons.wikimedia.org/wiki/File:Extrema_example_original.svg | Public domain |
+| concepts/exponential-growth | Exponential.svg | Exponential.png: Lunkwill / derivative work: McSush | https://commons.wikimedia.org/wiki/File:Exponential.svg | Public domain |
+| concepts/critical-path | Pert chart colored.svg | Pert_chart_colored.gif: Original uploader was Jeremykemp at en.wikipedia
+derivative work: Rehua (talk) | https://commons.wikimedia.org/wiki/File:Pert_chart_colored.svg | Public domain |
+| concepts/system-boundaries | Supply and demand-stacked4.png | FlippyFlink | https://commons.wikimedia.org/wiki/File:Supply_and_demand-stacked4.png | CC BY-SA 4.0 |
+| concepts/adaptive-cycle | Burnout ops on Mangum Fire McCall Smokejumpers.jpg | Mike McMillan/USFS | https://commons.wikimedia.org/wiki/File:Burnout_ops_on_Mangum_Fire_McCall_Smokejumpers.jpg | Public domain |
+| concepts/efficiency-vs-resilience | Lean manufactory house.png | Laurensvanlieshout at Dutch Wikipedia | https://commons.wikimedia.org/wiki/File:Lean_manufactory_house.png | CC BY-SA 3.0 |
+| concepts/modularity | Compartments and watertight subdivision of a ship's hull (Seaman's Pocket-Book, 1943) (cropped).jpg | Andy Dingley (scanner) | https://commons.wikimedia.org/wiki/File:Compartments_and_watertight_subdivision_of_a_ship%27s_hull_(Seaman%27s_Pocket-Book,_1943)_(cropped).jpg | Public domain |
+| concepts/success-to-the-successful | Systems thinking about the society.svg | Marcel Douwe Dekker | https://commons.wikimedia.org/wiki/File:Systems_thinking_about_the_society.svg | CC BY 3.0 |
+| concepts/strange-attractor | Poisson saturne revisited.jpg | Bvsydow | https://commons.wikimedia.org/wiki/File:Poisson_saturne_revisited.jpg | CC BY-SA 4.0 |
+| concepts/zopa | Zone of Possible Agreement.jpg | Calebsam | https://commons.wikimedia.org/wiki/File:Zone_of_Possible_Agreement.jpg | CC BY-SA 3.0 |
+| concepts/anchoring-in-negotiation | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/active-listening | Active listening.png | U3213549 | https://commons.wikimedia.org/wiki/File:Active_listening.png | CC BY-SA 4.0 |
+| concepts/framing-a-request | Gnome-network-wireless.svg | GNOME Project | https://commons.wikimedia.org/wiki/File:Gnome-network-wireless.svg | CC BY-SA 3.0 us |
+| concepts/nonviolent-communication | Marshall B. Rosenberg 11-05-2005.jpg | John Wiley User:Jw4nvc - Santa Barbara, California | https://commons.wikimedia.org/wiki/File:Marshall_B._Rosenberg_11-05-2005.jpg | CC BY 3.0 |
+| concepts/ethos-pathos-logos | Cicero Denounces Catiline in the Roman Senate by Cesare Maccari.png | Cesare Maccari | https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png | Public domain |
+| concepts/principled-negotiation | Muller-Ury - William McKinley.jpg | Adolfo Müller-Ury | https://commons.wikimedia.org/wiki/File:Muller-Ury_-_William_McKinley.jpg | Public domain |
+| concepts/interests-vs-positions | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/tactical-empathy | Christopher Voss CEO of The Black Swan Group.jpg | 80Phoenix | https://commons.wikimedia.org/wiki/File:Christopher_Voss_CEO_of_The_Black_Swan_Group.jpg | CC BY-SA 3.0 |
+| concepts/mirroring-voss | Christopher Voss CEO of The Black Swan Group.jpg | 80Phoenix | https://commons.wikimedia.org/wiki/File:Christopher_Voss_CEO_of_The_Black_Swan_Group.jpg | CC BY-SA 3.0 |
+| concepts/labeling-emotions | Sixteen faces expressing the human passions. Wellcome L0068375 (cropped).jpg | ? | https://commons.wikimedia.org/wiki/File:Sixteen_faces_expressing_the_human_passions._Wellcome_L0068375_(cropped).jpg | CC BY 4.0 |
+| concepts/calibrated-questions | Christopher Voss CEO of The Black Swan Group.jpg | 80Phoenix | https://commons.wikimedia.org/wiki/File:Christopher_Voss_CEO_of_The_Black_Swan_Group.jpg | CC BY-SA 3.0 |
+| concepts/accusation-audit | Christopher Voss CEO of The Black Swan Group.jpg | 80Phoenix | https://commons.wikimedia.org/wiki/File:Christopher_Voss_CEO_of_The_Black_Swan_Group.jpg | CC BY-SA 3.0 |
+| concepts/the-nibble | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/kairos | Kairos-Relief von Lysippos, Kopie in Trogir.jpg | Agnostizi | https://commons.wikimedia.org/wiki/File:Kairos-Relief_von_Lysippos,_Kopie_in_Trogir.jpg | Public domain |
+| concepts/socratic-questioning | UWASocrates gobeirne cropped.jpg | Photograph by Greg O'Beirne. Cropped by User:Tomisti | https://commons.wikimedia.org/wiki/File:UWASocrates_gobeirne_cropped.jpg | CC BY-SA 3.0 |
+| concepts/yes-ladder | Gnome-network-wireless.svg | GNOME Project | https://commons.wikimedia.org/wiki/File:Gnome-network-wireless.svg | CC BY-SA 3.0 us |
+| concepts/power-of-the-pause | Faras Saint Anne (detail).jpg | Anonymous (Faras)Unknown author | https://commons.wikimedia.org/wiki/File:Faras_Saint_Anne_(detail).jpg | Public domain |
+| concepts/logrolling | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/fixed-pie-bias | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/thomas-kilmann-conflict-modes | Two pair of portraits - James Gillray.jpg | James Gillray | https://commons.wikimedia.org/wiki/File:Two_pair_of_portraits_-_James_Gillray.jpg | Public domain |
+| concepts/broken-record-technique | 12in-Vinyl-LP-Record-Angle.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:12in-Vinyl-LP-Record-Angle.jpg | Public domain |
+| concepts/desc-script | Elaine Colgan and her roommate, Alice8d18610v.jpg | Marjory Collins | https://commons.wikimedia.org/wiki/File:Elaine_Colgan_and_her_roommate,_Alice8d18610v.jpg | Public domain |
+| concepts/fogging | A foggy winter morning.jpg | Abdul Momin | https://commons.wikimedia.org/wiki/File:A_foggy_winter_morning.jpg | CC BY-SA 4.0 |
+| concepts/mehrabian-7-38-55 | Understanding in Xian 0546.jpg | S. Krupp, Germany | https://commons.wikimedia.org/wiki/File:Understanding_in_Xian_0546.jpg | CC BY-SA 3.0 de |
+| concepts/elaboration-likelihood-model | JTCacioppo.jpg | John T. Cacioppo | https://commons.wikimedia.org/wiki/File:JTCacioppo.jpg | CC BY 3.0 |
+| concepts/inoculation-theory | Smallpox vaccine.jpg | Photo Credit: James Gathany
+Content Providers(s): CDC | https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg | Public domain |
+| concepts/sleeper-effect | Gnome-network-wireless.svg | GNOME Project | https://commons.wikimedia.org/wiki/File:Gnome-network-wireless.svg | CC BY-SA 3.0 us |
+| concepts/motivational-interviewing | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/rogerian-argument | Checking in and checking up at the clinic DVIDS125911.jpg | U.S. Navy photo by Mass Communication Specialist Seaman Apprentice Joshua Adam Nuzzo/Released | https://commons.wikimedia.org/wiki/File:Checking_in_and_checking_up_at_the_clinic_DVIDS125911.jpg | Public domain |
+| concepts/toulmin-model | A sample argument using objections.png | Sujai Thomman | https://commons.wikimedia.org/wiki/File:A_sample_argument_using_objections.png | CC BY-SA 4.0 |
+| concepts/gish-gallop | Mughal43.jpg | Dhanu | https://commons.wikimedia.org/wiki/File:Mughal43.jpg | Public domain |
+| concepts/build-a-golden-bridge | Bamboo book - unfolded - UCR.jpg | vlasta2, bluefootedbooby on flickr.com | https://commons.wikimedia.org/wiki/File:Bamboo_book_-_unfolded_-_UCR.jpg | CC BY 2.0 |
+| concepts/pacing-and-leading | Nurse checks blood pressure.jpg | Linda Bartlett (Photographer) | https://commons.wikimedia.org/wiki/File:Nurse_checks_blood_pressure.jpg | Public domain |
+| concepts/saving-face | Erving Goffman circa 1940.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Erving_Goffman_circa_1940.jpg | Public domain |
+| concepts/bridging-technique | FEMA - 42468 - Participants at Joint Field Office News Media Conference.jpg | Richard O'Reilly | https://commons.wikimedia.org/wiki/File:FEMA_-_42468_-_Participants_at_Joint_Field_Office_News_Media_Conference.jpg | Public domain |
+| concepts/product-market-fit | Marc Andreessen-9 (cropped).jpg | JD Lasica | https://commons.wikimedia.org/wiki/File:Marc_Andreessen-9_(cropped).jpg | CC BY 2.0 |
+| concepts/jobs-to-be-done | Clayton Christensen World Economic Forum 2013.jpg | World Economic Forum from Cologny, Switzerland | https://commons.wikimedia.org/wiki/File:Clayton_Christensen_World_Economic_Forum_2013.jpg | CC BY-SA 2.0 |
+| concepts/network-effects | Metcalfe-Network-Effect.svg | Woody993 at English Wikipedia | https://commons.wikimedia.org/wiki/File:Metcalfe-Network-Effect.svg | CC0 |
+| concepts/disruptive-innovation | L-Hochrad.png | ? | https://commons.wikimedia.org/wiki/File:L-Hochrad.png | Public domain |
+| concepts/unit-economics | EFTA00003028-Beach-House - Cluttered desk with papers sticky notes a calculator and a mouse suggesting busy work.jpg | Federal Bureau of Investigation | https://commons.wikimedia.org/wiki/File:EFTA00003028-Beach-House_-_Cluttered_desk_with_papers_sticky_notes_a_calculator_and_a_mouse_suggesting_busy_work.jpg | Public domain |
+| concepts/positioning | 7up 1.jpg | Connor J Williams | https://commons.wikimedia.org/wiki/File:7up_1.jpg | CC BY 2.0 |
+| concepts/penetration-pricing | Disney+ 2024.svg | Disney Enterprises, Inc. | https://commons.wikimedia.org/wiki/File:Disney%2B_2024.svg | Public domain |
+| concepts/porters-five-forces | MIT 15.902 Strategic Management I, Fall 2005 - Porter's Five Forces Model.jpg | mitopencourseware | https://commons.wikimedia.org/wiki/File:MIT_15.902_Strategic_Management_I,_Fall_2005_-_Porter%27s_Five_Forces_Model.jpg | CC BY-SA 4.0 |
+| concepts/pivot | Web Summit 2017 - Day 1 CG1 6591 (38187890026).jpg | Web Summit | https://commons.wikimedia.org/wiki/File:Web_Summit_2017_-_Day_1_CG1_6591_(38187890026).jpg | CC BY 2.0 |
+| concepts/product-led-growth | Zoomheadquarters.jpg | Coolcaesar | https://commons.wikimedia.org/wiki/File:Zoomheadquarters.jpg | CC BY-SA 4.0 |
+| concepts/viral-coefficient | Dominoes falling.jpg | Kurt:S | https://commons.wikimedia.org/wiki/File:Dominoes_falling.jpg | CC BY 2.0 |
+| concepts/churn | Queen Mary ship with water dripping and leaking after a heavy downpour.jpg | Lovemedead | https://commons.wikimedia.org/wiki/File:Queen_Mary_ship_with_water_dripping_and_leaking_after_a_heavy_downpour.jpg | CC BY-SA 4.0 |
+| concepts/switching-costs | HVAC Techs Bring Lasting Impact to rural Panamanian Clinic (9328745).jpg | U.S. Air Force photo by Andrea Jenkins | https://commons.wikimedia.org/wiki/File:HVAC_Techs_Bring_Lasting_Impact_to_rural_Panamanian_Clinic_(9328745).jpg | Public domain |
+| concepts/cold-start-problem | Metcalfe-Network-Effect.svg | Woody993 at English Wikipedia | https://commons.wikimedia.org/wiki/File:Metcalfe-Network-Effect.svg | CC0 |
+| concepts/crossing-the-chasm | Tesla Model 3 (2023) Autofrühling Ulm IMG 9282.jpg | Alexander-93 | https://commons.wikimedia.org/wiki/File:Tesla_Model_3_(2023)_Autofr%C3%BChling_Ulm_IMG_9282.jpg | CC BY-SA 4.0 |
+| concepts/aggregation-theory | Uber offices, Mission Bay (July 2020) -2.jpg | HaeB | https://commons.wikimedia.org/wiki/File:Uber_offices,_Mission_Bay_(July_2020)_-2.jpg | CC BY-SA 4.0 |
+| concepts/experience-curve | 1975 – Price of solar panels as a function of cumulative installed capacity.svg | RCraig09 | https://commons.wikimedia.org/wiki/File:1975_%E2%80%93_Price_of_solar_panels_as_a_function_of_cumulative_installed_capacity.svg | CC BY-SA 4.0 |
+| concepts/first-mover-advantage | Altavista logo.png | AltaVista Webseite | https://commons.wikimedia.org/wiki/File:Altavista_logo.png | Public domain |
+| concepts/bundling-and-unbundling | Underground television cable warning sign.jpg | UnifiedFunctionality | https://commons.wikimedia.org/wiki/File:Underground_television_cable_warning_sign.jpg | CC BY-SA 3.0 |
+| concepts/kano-model | Noriaki Kano.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Noriaki_Kano.jpg | CC BY-SA 4.0 |
+| concepts/north-star-metric | 888 Brannan, San Francisco, 2016.jpg | Dllu | https://commons.wikimedia.org/wiki/File:888_Brannan,_San_Francisco,_2016.jpg | CC BY-SA 4.0 |
+| concepts/runway | Quibi logo purple.svg | Quibi Holdings LLC | https://commons.wikimedia.org/wiki/File:Quibi_logo_purple.svg | Public domain |
+| concepts/default-alive-or-default-dead | Paulgraham 240x320.jpg | Crédit photo: Sarah Harlin | https://commons.wikimedia.org/wiki/File:Paulgraham_240x320.jpg | Public domain |
+| concepts/ramen-profitability | Mama instant noodle block.jpg | Takeaway | https://commons.wikimedia.org/wiki/File:Mama_instant_noodle_block.jpg | CC BY-SA 3.0 |
+| concepts/do-things-that-dont-scale | 888 Brannan, San Francisco, 2016.jpg | Dllu | https://commons.wikimedia.org/wiki/File:888_Brannan,_San_Francisco,_2016.jpg | CC BY-SA 4.0 |
+| concepts/blitzscaling | 2022 Reid Hoffman (cropped).jpg | U.S. Secretary of Defense | https://commons.wikimedia.org/wiki/File:2022_Reid_Hoffman_(cropped).jpg | CC BY 2.0 |
+| concepts/growth-share-matrix | BCG Matrix Stylised.png | Slechner2520 | https://commons.wikimedia.org/wiki/File:BCG_Matrix_Stylised.png | CC BY-SA 4.0 |
+| concepts/ansoff-matrix | Ansoff matrix (English).png | Sahara Conseurodes | https://commons.wikimedia.org/wiki/File:Ansoff_matrix_(English).png | CC0 |
+| concepts/value-chain | Zara Storefront (48155639387).jpg | Ajay Suresh from New York, NY, USA | https://commons.wikimedia.org/wiki/File:Zara_Storefront_(48155639387).jpg | CC BY 2.0 |
+| concepts/commoditize-your-complement | Joel Spolsky 2014-06-18 (cropped).jpg | Katie Chan | https://commons.wikimedia.org/wiki/File:Joel_Spolsky_2014-06-18_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/business-model-canvas | Business Model Canvas.png | Business Model Alchemist and pharma industry | https://commons.wikimedia.org/wiki/File:Business_Model_Canvas.png | CC BY-SA 1.0 |
+| concepts/beachhead-market | Harvard University coat of arms.svg | Harvard University | https://commons.wikimedia.org/wiki/File:Harvard_University_coat_of_arms.svg | Public domain |
+| concepts/freemium | Free-tier in freemium business pattern.png | Zabolzadeh | https://commons.wikimedia.org/wiki/File:Free-tier_in_freemium_business_pattern.png | Public domain |
+| concepts/rule-of-40 | Cricket scoreboard numbers.jpg | No machine-readable author provided. Ed g2s assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Cricket_scoreboard_numbers.jpg | CC BY-SA 3.0 |
+| concepts/generic-strategies | Walmart spark (2025).svg | Walmart | https://commons.wikimedia.org/wiki/File:Walmart_spark_(2025).svg | Public domain |
+| concepts/pirate-metrics | Dave McClure 2007.jpg | randy stewart from Seattle, WA, USA | https://commons.wikimedia.org/wiki/File:Dave_McClure_2007.jpg | CC BY-SA 2.0 |
+| concepts/aida-model | Generalised hierarcy of effects sequence.jpg | BronHiggs | https://commons.wikimedia.org/wiki/File:Generalised_hierarcy_of_effects_sequence.jpg | CC BY-SA 4.0 |
+| concepts/nudge-theory | Richard Thaler Chatham.jpg | Chatham House | https://commons.wikimedia.org/wiki/File:Richard_Thaler_Chatham.jpg | CC BY 2.0 |
+| concepts/charm-pricing | Thrifty Gas Prices in San Pedro 2008-06-04.jpg | Marshall Astor from San Pedro, United States | https://commons.wikimedia.org/wiki/File:Thrifty_Gas_Prices_in_San_Pedro_2008-06-04.jpg | CC BY-SA 2.0 |
+| concepts/loss-leader | Stop&Shop.jpg | NYC Guru | https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg | CC BY-SA 4.0 |
+| concepts/purple-cow | Seth Godin in 2009.jpg | Joi Ito | https://commons.wikimedia.org/wiki/File:Seth_Godin_in_2009.jpg | CC BY 2.0 |
+| concepts/zero-price-effect | Dan Ariely January 2019 (cropped).jpg | Yael Zur, for Tel Aviv University Alumni Organization | https://commons.wikimedia.org/wiki/File:Dan_Ariely_January_2019_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/rule-of-seven | Pelican hot tubs sale billboard reading “Pelican beat the tariffs!”.jpg | Magpieturtle | https://commons.wikimedia.org/wiki/File:Pelican_hot_tubs_sale_billboard_reading_%E2%80%9CPelican_beat_the_tariffs!%E2%80%9D.jpg | CC BY 4.0 |
+| concepts/customer-lifetime-value | Kundenkarten.JPG | User:Mattes | https://commons.wikimedia.org/wiki/File:Kundenkarten.JPG | Public domain |
+| concepts/product-bundling | Value menu hamburgers.jpg | TheDapperDan | https://commons.wikimedia.org/wiki/File:Value_menu_hamburgers.jpg | Public domain |
+| concepts/von-restorff-effect | Apple tree with red-green fruit above the valley near Merano - 2026-09-24 - DSC00214.jpg | Norbert Nagel | https://commons.wikimedia.org/wiki/File:Apple_tree_with_red-green_fruit_above_the_valley_near_Merano_-_2026-09-24_-_DSC00214.jpg | CC BY-SA 4.0 |
+| concepts/fear-of-missing-out | A Mobile Couple.jpg | FidlerJan | https://commons.wikimedia.org/wiki/File:A_Mobile_Couple.jpg | CC0 |
+| concepts/unique-selling-proposition | Rosser Reeves.jpg | Matvey99 | https://commons.wikimedia.org/wiki/File:Rosser_Reeves.jpg | CC BY-SA 4.0 |
+| concepts/features-vs-benefits | Fredmeyer edit 1.jpg | Original:  lyzadanger
+
+Derivative work:  Diliff | https://commons.wikimedia.org/wiki/File:Fredmeyer_edit_1.jpg | CC BY-SA 2.0 |
+| concepts/brand-equity | Nike Campus, Beaverton - DPLA - ffa63f1bbaf5cd21aeada3d3978db2b0.jpg | Gary Halvorson, Oregon State Archives | https://commons.wikimedia.org/wiki/File:Nike_Campus,_Beaverton_-_DPLA_-_ffa63f1bbaf5cd21aeada3d3978db2b0.jpg | CC BY 4.0 |
+| concepts/brand-archetypes | ETH-BIB-Jung, Carl Gustav (1875-1961)-Portrait-Portr 14163 (cropped).tif | Unbekannt | https://commons.wikimedia.org/wiki/File:ETH-BIB-Jung,_Carl_Gustav_(1875-1961)-Portrait-Portr_14163_(cropped).tif | PDM-owner |
+| concepts/price-skimming | IPhone 18 Pro Vector.svg | Rafael Fernandez | https://commons.wikimedia.org/wiki/File:IPhone_18_Pro_Vector.svg | CC BY-SA 4.0 |
+| concepts/good-better-best-pricing | Library Table MET DT6677.jpg | William Lightfoot Price | https://commons.wikimedia.org/wiki/File:Library_Table_MET_DT6677.jpg | CC0 |
+| concepts/dynamic-pricing | Menu du jour d'un restaurant asiatique lyonnais en 2017.jpg | Benoît Prieur | https://commons.wikimedia.org/wiki/File:Menu_du_jour_d%27un_restaurant_asiatique_lyonnais_en_2017.jpg | CC0 |
+| concepts/spin-selling | Informal Meeting of Ministers Responsible for Competitiveness (Industry) Handshake (39119244335).jpg | EU2018BG Bulgarian Presidency | https://commons.wikimedia.org/wiki/File:Informal_Meeting_of_Ministers_Responsible_for_Competitiveness_(Industry)_Handshake_(39119244335).jpg | CC BY 2.0 |
+| concepts/challenger-sale | Hollister, Trinity Leeds (12th April 2014).JPG | Mtaylor848 | https://commons.wikimedia.org/wiki/File:Hollister,_Trinity_Leeds_(12th_April_2014).JPG | CC BY-SA 3.0 |
+| concepts/buyers-remorse | 2009-05-16 Main office lobby at Hampton Forest Apartments.jpg | Ildar Sagdejev (Specious) | https://commons.wikimedia.org/wiki/File:2009-05-16_Main_office_lobby_at_Hampton_Forest_Apartments.jpg | CC BY-SA 4.0 |
+| concepts/gruen-transfer | Ikea Hubhult.jpg | News Oresund | https://commons.wikimedia.org/wiki/File:Ikea_Hubhult.jpg | CC BY 2.0 |
+| concepts/customer-journey-map | Customer experience.jpg | Volga2018 | https://commons.wikimedia.org/wiki/File:Customer_experience.jpg | CC BY-SA 4.0 |
+| concepts/first-moment-of-truth | Procter & Gamble logo.svg | Procter &amp; Gamble.
+The original uploader was KarimKoueider at English Wikipedia..
+
+Later version(s) were uploaded by Cristianocampo93, JJMC89, Ridwan97 at en.wikipedia. | https://commons.wikimedia.org/wiki/File:Procter_%26_Gamble_logo.svg | Public domain |
+| concepts/brand-extension | Virgin downtown disney.jpg | M.Minderhoud | https://commons.wikimedia.org/wiki/File:Virgin_downtown_disney.jpg | CC BY-SA 3.0 |
+| concepts/guerrilla-marketing | Advertisement for fitness studio in Germany.jpeg | Pittigrilli | https://commons.wikimedia.org/wiki/File:Advertisement_for_fitness_studio_in_Germany.jpeg | CC BY-SA 4.0 |
+| concepts/content-marketing | Content Marketing.jpg | Altimeter Group | https://commons.wikimedia.org/wiki/File:Content_Marketing.jpg | CC BY-SA 2.0 |
+| concepts/default-effect | 2016-06 Naarden donor 02.jpg | Ziko van Dijk | https://commons.wikimedia.org/wiki/File:2016-06_Naarden_donor_02.jpg | CC BY-SA 4.0 |
+| concepts/mental-accounting | Paying with a Credit Card (28886645201).jpg | Hloom Templates | https://commons.wikimedia.org/wiki/File:Paying_with_a_Credit_Card_(28886645201).jpg | CC BY 2.0 |
+| concepts/pester-power | Candy in Stockholm.jpg | Frankie Fouganthin | https://commons.wikimedia.org/wiki/File:Candy_in_Stockholm.jpg | CC BY-SA 4.0 |
+| concepts/diffusion-of-innovations | Diffusion of ideas.svg | Rogers Everett | https://commons.wikimedia.org/wiki/File:Diffusion_of_ideas.svg | Public domain |
+| concepts/cause-marketing | 탐스 로고.jpg | TOMSKorea | https://commons.wikimedia.org/wiki/File:%ED%83%90%EC%8A%A4_%EB%A1%9C%EA%B3%A0.jpg | Public domain |
+| concepts/career-capital | Gustav stickley per craftsman workshop, credenza, eastwood NT 1901.jpg | Sailko | https://commons.wikimedia.org/wiki/File:Gustav_stickley_per_craftsman_workshop,_credenza,_eastwood_NT_1901.jpg | CC BY 3.0 |
+| concepts/t-shaped-skills | Letter ‘T’ in Nigerian Sign Language.jpg | Monday Amos7 | https://commons.wikimedia.org/wiki/File:Letter_%E2%80%98T%E2%80%99_in_Nigerian_Sign_Language.jpg | CC BY-SA 4.0 |
+| concepts/strength-of-weak-ties | Hedonism II Nude Beach Swinger Social Network (cropped).jpg | JohannVanbeek | https://commons.wikimedia.org/wiki/File:Hedonism_II_Nude_Beach_Swinger_Social_Network_(cropped).jpg | CC BY-SA 3.0 |
+| concepts/abilene-paradox | Texas & Pacific Freight Station, Abilene, Texas (21837822128).jpg | SMU Central University Libraries | https://commons.wikimedia.org/wiki/File:Texas_%26_Pacific_Freight_Station,_Abilene,_Texas_(21837822128).jpg | No restrictions |
+| concepts/presenteeism | Finding resources for healthy heart programs at work (IA findingresources00nati).pdf | National Heart, Lung, and Blood Institute | https://commons.wikimedia.org/wiki/File:Finding_resources_for_healthy_heart_programs_at_work_(IA_findingresources00nati).pdf | Public domain |
+| concepts/job-crafting | Air filter cleaner Fatran in exposition History of making of drugs in Kuks Hospital in Kuks, Trutnov District.jpg | Jiří Sedláček | https://commons.wikimedia.org/wiki/File:Air_filter_cleaner_Fatran_in_exposition_History_of_making_of_drugs_in_Kuks_Hospital_in_Kuks,_Trutnov_District.jpg | CC BY-SA 4.0 |
+| concepts/iron-law-of-bureaucracy | Jerry Pournelle in a tuxedo (2005).jpg | FlashSheridan at English Wikipedia | https://commons.wikimedia.org/wiki/File:Jerry_Pournelle_in_a_tuxedo_(2005).jpg | Public domain |
+| concepts/putts-law | Meeting room in the Institution of Civil Engineers 2025-10-03.jpg | Matt From London | https://commons.wikimedia.org/wiki/File:Meeting_room_in_the_Institution_of_Civil_Engineers_2025-10-03.jpg | CC BY 4.0 |
+| concepts/blameless-postmortem | Network cables in server room.jpg | ProjectManhattan | https://commons.wikimedia.org/wiki/File:Network_cables_in_server_room.jpg | CC BY-SA 3.0 |
+| concepts/crab-mentality | Shore crabs in a bucket.jpg | W.carter | https://commons.wikimedia.org/wiki/File:Shore_crabs_in_a_bucket.jpg | CC0 |
+| concepts/glass-cliff | Michelle Kim Ryan (born 1973) in the discussion 'International Women's Day – Women in the era of Covid-19'.png | Lowy Institute | https://commons.wikimedia.org/wiki/File:Michelle_Kim_Ryan_(born_1973)_in_the_discussion_%27International_Women%27s_Day_%E2%80%93_Women_in_the_era_of_Covid-19%27.png | CC BY 3.0 |
+| concepts/tokenism | Holidays, Celebrating Team Shaw's diverse religions 161130-F-KH895-047.jpg | Airman BrieAnna Stillman | https://commons.wikimedia.org/wiki/File:Holidays,_Celebrating_Team_Shaw%27s_diverse_religions_161130-F-KH895-047.jpg | Public domain |
+| concepts/silo-mentality | Information silo.png | Theodoxxi | https://commons.wikimedia.org/wiki/File:Information_silo.png | CC BY-SA 4.0 |
+| concepts/retrospective | Scrum Agile events.png | Stefan Morcov | https://commons.wikimedia.org/wiki/File:Scrum_Agile_events.png | CC BY-SA 4.0 |
+| concepts/structured-interview | Wikimania interview dlf3.jpg | Elya | https://commons.wikimedia.org/wiki/File:Wikimania_interview_dlf3.jpg | CC BY-SA 3.0 |
+| concepts/stack-ranking | JackWelchApril2012.jpg | Hamilton83 | https://commons.wikimedia.org/wiki/File:JackWelchApril2012.jpg | CC BY-SA 3.0 |
+| concepts/golden-handcuffs | Leicestershire Police Head Police Cadet Epaulettes on Jumper with Handcuffs.jpg | Stoneh18 | https://commons.wikimedia.org/wiki/File:Leicestershire_Police_Head_Police_Cadet_Epaulettes_on_Jumper_with_Handcuffs.jpg | CC BY-SA 4.0 |
+| concepts/learning-zone-model | Comfort zone.jpg | Vkjzh45ls325dkf321vgl | https://commons.wikimedia.org/wiki/File:Comfort_zone.jpg | CC BY-SA 4.0 |
+| concepts/managing-up | TF Personnel help desk (6168897).jpg | U.S. Army photo by Bryan Gatchell | https://commons.wikimedia.org/wiki/File:TF_Personnel_help_desk_(6168897).jpg | Public domain |
+| concepts/informational-interview | Mellower Coffee.jpg | 6t84gh5tfy124 | https://commons.wikimedia.org/wiki/File:Mellower_Coffee.jpg | CC BY-SA 4.0 |
+| concepts/organizational-citizenship-behavior | 200501-N-XT693-0006 (49854507298).jpg | Navy Medicine from Washington, DC, USA | https://commons.wikimedia.org/wiki/File:200501-N-XT693-0006_(49854507298).jpg | Public domain |
+| concepts/transactive-memory | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/boundary-theory | Annual working time in OECD.svg | Yuasan | https://commons.wikimedia.org/wiki/File:Annual_working_time_in_OECD.svg | CC0 |
+| concepts/seagull-management | Herring Gull (Larus argentatus), Brighton, England.JPG | Beata May | https://commons.wikimedia.org/wiki/File:Herring_Gull_(Larus_argentatus),_Brighton,_England.JPG | CC BY-SA 3.0 |
+| concepts/burnout | Man Stressed At Work.jpg | CIPHR Connect | https://commons.wikimedia.org/wiki/File:Man_Stressed_At_Work.jpg | CC BY 2.0 |
+| concepts/bullshit-jobs | David Graeber Fire Island headshot cropped.jpg | David Graeber
+
+Edited by czar | https://commons.wikimedia.org/wiki/File:David_Graeber_Fire_Island_headshot_cropped.jpg | CC BY-SA 4.0 |
+| concepts/career-lattice | Reproduction of print showing Designs for lattice work LCCN2007686387.jpg | Johnston, Frances Benjamin, 1864-1952, lecturer | https://commons.wikimedia.org/wiki/File:Reproduction_of_print_showing_Designs_for_lattice_work_LCCN2007686387.jpg | Public domain |
+| concepts/portfolio-career | Charles Handy in conversation.jpg | einalem | https://commons.wikimedia.org/wiki/File:Charles_Handy_in_conversation.jpg | CC BY-SA 2.0 |
+| concepts/mushroom-management | Mushroom management.png | Zelena zaba | https://commons.wikimedia.org/wiki/File:Mushroom_management.png | CC BY-SA 4.0 |
+| concepts/work-to-rule | Paul Lafargue, Le Droit à la paresse (Maitrier).jpg | L Maitrier | https://commons.wikimedia.org/wiki/File:Paul_Lafargue,_Le_Droit_%C3%A0_la_paresse_(Maitrier).jpg | CC BY-SA 4.0 |
+| concepts/pay-transparency | Gender wage gap oecd, World, 2016 (cropped).svg | OECD (2017) – processed by Our World in Data | https://commons.wikimedia.org/wiki/File:Gender_wage_gap_oecd,_World,_2016_(cropped).svg | CC BY 4.0 |
+| concepts/360-degree-feedback | West park, is located in marine park in brooklyn, new york- A few colleagues living from east 31st-stuart st and from Fillmore ave- ave p, thought that marine park was a low class name, since they live west fr 2014-07-02 00-45.jpg | User:Unknown1298 | https://commons.wikimedia.org/wiki/File:West_park,_is_located_in_marine_park_in_brooklyn,_new_york-_A_few_colleagues_living_from_east_31st-stuart_st_and_from_Fillmore_ave-_ave_p,_thought_that_marine_park_was_a_low_class_name,_since_they_live_west_fr_2014-07-02_00-45.jpg | CC BY-SA 3.0 |
+| concepts/job-hopping | Entrance in Torp shopping mall, Uddevalla.jpg | W.carter | https://commons.wikimedia.org/wiki/File:Entrance_in_Torp_shopping_mall,_Uddevalla.jpg | CC BY-SA 4.0 |
+| concepts/open-door-policy | The Open Door With a Vengeance - DPLA - 9530674dd7727b8885e960ef33aa546d.jpg | Bartholomew, Charles Lewis 'Bart', 1869-1949 | https://commons.wikimedia.org/wiki/File:The_Open_Door_With_a_Vengeance_-_DPLA_-_9530674dd7727b8885e960ef33aa546d.jpg | Public domain |
+| concepts/workplace-gossip | Pieter Brueghel the Younger - Proverbs (detail) - WGA03627.jpg | Pieter Brueghel the Younger | https://commons.wikimedia.org/wiki/File:Pieter_Brueghel_the_Younger_-_Proverbs_(detail)_-_WGA03627.jpg | Public domain |
+| concepts/attachment-theory | Eskimo Family NGM-v31-p564-2.jpg | George R. King. | https://commons.wikimedia.org/wiki/File:Eskimo_Family_NGM-v31-p564-2.jpg | Public domain |
+| concepts/secure-attachment | Adult couple holding hands.jpg | Alice Donovan Rouse (@alicekat) | https://commons.wikimedia.org/wiki/File:Adult_couple_holding_hands.jpg | CC0 |
+| concepts/strange-situation-experiment | Toddler playing with a toy lamb on a verandah (3197460525).jpg | State Library of Queensland, Australia | https://commons.wikimedia.org/wiki/File:Toddler_playing_with_a_toy_lamb_on_a_verandah_(3197460525).jpg | No restrictions |
+| concepts/four-horsemen-gottman | Apocalypse vasnetsov.jpg | Viktor Vasnetsov | https://commons.wikimedia.org/wiki/File:Apocalypse_vasnetsov.jpg | Public domain |
+| concepts/magic-ratio-gottman | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/repair-attempts | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/bids-for-connection | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/emotional-flooding | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/softened-startup | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/affect-labeling | Amyg.png | User Washington irving on en.wikipedia | https://commons.wikimedia.org/wiki/File:Amyg.png | CC BY-SA 3.0 |
+| concepts/emotional-intelligence | Daniel Goleman - World Economic Forum Annual Meeting 2011.jpg | World Economic Forum | https://commons.wikimedia.org/wiki/File:Daniel_Goleman_-_World_Economic_Forum_Annual_Meeting_2011.jpg | CC BY-SA 2.0 |
+| concepts/emotion-coaching | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/authoritative-parenting | Mother's Love.jpg | Mark Colomb | https://commons.wikimedia.org/wiki/File:Mother%27s_Love.jpg | CC BY 2.0 |
+| concepts/personal-boundaries | Fence Gate Inn - geograph.org.uk - 67332.jpg | Charles Rawding | https://commons.wikimedia.org/wiki/File:Fence_Gate_Inn_-_geograph.org.uk_-_67332.jpg | CC BY-SA 2.0 |
+| concepts/emotional-contagion | Raabe gets a laugh from the crowd. (7657894030).jpg | University of the Fraser Valley | https://commons.wikimedia.org/wiki/File:Raabe_gets_a_laugh_from_the_crowd._(7657894030).jpg | CC BY 2.0 |
+| concepts/empathy-vs-sympathy | There's no crying in baseball! (4549295140) 2.jpg | Jax House | https://commons.wikimedia.org/wiki/File:There%27s_no_crying_in_baseball!_(4549295140)_2.jpg | CC BY-SA 2.0 |
+| concepts/cognitive-empathy | There's no crying in baseball! (4549295140) 2.jpg | Jax House | https://commons.wikimedia.org/wiki/File:There%27s_no_crying_in_baseball!_(4549295140)_2.jpg | CC BY-SA 2.0 |
+| concepts/five-love-languages | Hand holding pear in the shape of a heart.jpg | OboeBlanket | https://commons.wikimedia.org/wiki/File:Hand_holding_pear_in_the_shape_of_a_heart.jpg | CC0 |
+| concepts/triangular-theory-of-love | RobertJSternberg2011.jpg | Wesley Fryer | https://commons.wikimedia.org/wiki/File:RobertJSternberg2011.jpg | CC BY 2.0 |
+| concepts/social-penetration-theory | Mixed onions.jpg | Colin | https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg | CC BY-SA 3.0 |
+| concepts/self-expansion-model | Pottery at the Chokhi Dhani Resort Panchkula 25.jpg | Kritzolina | https://commons.wikimedia.org/wiki/File:Pottery_at_the_Chokhi_Dhani_Resort_Panchkula_25.jpg | CC BY-SA 4.0 |
+| concepts/investment-model | Kee monastery Spiti Valley (edited).jpg | Original:  Kulbhushan Singh Suryawanshi (website)
+Derivative work:  Aristeas | https://commons.wikimedia.org/wiki/File:Kee_monastery_Spiti_Valley_(edited).jpg | CC BY-SA 4.0 |
+| concepts/demand-withdraw-pattern | Noun Family Counseling 967309.svg | Daniel Golden | https://commons.wikimedia.org/wiki/File:Noun_Family_Counseling_967309.svg | CC BY 4.0 |
+| concepts/differentiation-of-self | Schwerin and Freudenberg family at the dinner table circa 1920.jpg | Hans Bernhard Schwerin | https://commons.wikimedia.org/wiki/File:Schwerin_and_Freudenberg_family_at_the_dinner_table_circa_1920.jpg | Public domain |
+| concepts/emotional-labor | Waitress2k7.jpg | Chris Bradley | https://commons.wikimedia.org/wiki/File:Waitress2k7.jpg | CC BY-SA 3.0 |
+| concepts/good-enough-mother | Christian Krohg - Mother and Child - Google Art Project.jpg | Christian Krohg | https://commons.wikimedia.org/wiki/File:Christian_Krohg_-_Mother_and_Child_-_Google_Art_Project.jpg | Public domain |
+| concepts/helicopter-parenting | Helicopter WikiWorld (cropped).png | User:Greg Williams | https://commons.wikimedia.org/wiki/File:Helicopter_WikiWorld_(cropped).png | CC BY-SA 3.0 |
+| concepts/co-regulation | HeavenlyBundlePouch.jpg | Dynam0tv | https://commons.wikimedia.org/wiki/File:HeavenlyBundlePouch.jpg | Public domain |
+| concepts/still-face-experiment | Close-up photograph of a male baby (4584204357).jpg | Milan Nykodym from Kutna Hora, Czech Republic | https://commons.wikimedia.org/wiki/File:Close-up_photograph_of_a_male_baby_(4584204357).jpg | CC BY-SA 2.0 |
+| concepts/emotional-bank-account | Stephen Covey 174-CD-L05-03-02A-002 (cropped).jpg | Neshan H. Naltchayan | https://commons.wikimedia.org/wiki/File:Stephen_Covey_174-CD-L05-03-02A-002_(cropped).jpg | Public domain |
+| concepts/theory-of-mind | The Joy of Playing Together by Rasheedhrasheed.jpg | Rasheedhrasheed | https://commons.wikimedia.org/wiki/File:The_Joy_of_Playing_Together_by_Rasheedhrasheed.jpg | CC BY-SA 4.0 |
+| concepts/rejection-sensitivity | Admonitions Scroll Scene 10.jpg | Gu Kaizhi (c.345-c.406) | https://commons.wikimedia.org/wiki/File:Admonitions_Scroll_Scene_10.jpg | Public domain |
+| concepts/hedgehogs-dilemma | Igelfamilie (4).jpg | Fiver, der Hellseher | https://commons.wikimedia.org/wiki/File:Igelfamilie_(4).jpg | CC BY-SA 4.0 |
+| concepts/michelangelo-phenomenon | Michelangelophenomenon.jpg | Pepperdom | https://commons.wikimedia.org/wiki/File:Michelangelophenomenon.jpg | CC BY-SA 4.0 |
+| concepts/sliding-vs-deciding | Okahumpka Service Plaza; Kenworth Car Moving Van(Sleeper Cab).JPG | DanTD | https://commons.wikimedia.org/wiki/File:Okahumpka_Service_Plaza;_Kenworth_Car_Moving_Van(Sleeper_Cab).JPG | CC BY-SA 3.0 |
+| concepts/sentiment-override | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/emotional-validation | Marsha M. Linehan (The Loyolan, 1968).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Marsha_M._Linehan_(The_Loyolan,_1968).jpg | Public domain |
+| concepts/perpetual-problems-gottman | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/serve-and-return | Baby.jpg | Carin Araujo, http://www.prtc.net/~carin | https://commons.wikimedia.org/wiki/File:Baby.jpg | Copyrighted free use |
+| concepts/parentification | Child watches adult in kitchen while helping with cooking tasks.jpg | Shixart1985 | https://commons.wikimedia.org/wiki/File:Child_watches_adult_in_kitchen_while_helping_with_cooking_tasks.jpg | CC BY 2.0 |
+| concepts/time-in-parenting | Ett hem (26 akvareller) (Carl Larsson) - Nationalmuseum - 24208.tif | Carl Larsson | https://commons.wikimedia.org/wiki/File:Ett_hem_(26_akvareller)_(Carl_Larsson)_-_Nationalmuseum_-_24208.tif | Public domain |
+| concepts/dichotomy-of-control | Epicteti Enchiridion Latinis versibus adumbratum (Oxford 1715) frontispiece (cropped).jpg | William Sonmans / Michael Burghers | https://commons.wikimedia.org/wiki/File:Epicteti_Enchiridion_Latinis_versibus_adumbratum_(Oxford_1715)_frontispiece_(cropped).jpg | Public domain |
+| concepts/memento-mori | Braque Family Triptych closed WGA.jpg | ? | https://commons.wikimedia.org/wiki/File:Braque_Family_Triptych_closed_WGA.jpg | Public domain |
+| concepts/hedonic-adaptation | Hedonic treadmill.svg | Phlsph7 | https://commons.wikimedia.org/wiki/File:Hedonic_treadmill.svg | CC0 |
+| concepts/catastrophizing | Tippies-of-1796-caricature.jpg | Richard Newton, Published by W. Holland, Oxford St. | https://commons.wikimedia.org/wiki/File:Tippies-of-1796-caricature.jpg | Public domain |
+| concepts/rumination | Dattatreya nadahalli.jpg | Dattatreya nadahalli | https://commons.wikimedia.org/wiki/File:Dattatreya_nadahalli.jpg | CC BY-SA 4.0 |
+| concepts/amor-fati | Nietzsche187a.jpg | Friedrich Hermann Hartmann | https://commons.wikimedia.org/wiki/File:Nietzsche187a.jpg | Public domain |
+| concepts/premeditatio-malorum | Duble herma of Socrates and Seneca Antikensammlung Berlin 07.jpg | Calidius | https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg | CC BY-SA 3.0 |
+| concepts/view-from-above | MSR-ra-61-b-1-DM.jpg | Daniel Martin | https://commons.wikimedia.org/wiki/File:MSR-ra-61-b-1-DM.jpg | CC BY-SA 4.0 |
+| concepts/mind-reading | David Burns 1.jpg | Muboshgu | https://commons.wikimedia.org/wiki/File:David_Burns_1.jpg | CC BY-SA 4.0 |
+| concepts/should-statements | Karen Horney 1938.jpg | Courtesy of Renate Horney Patterson, who holds the copyright. | https://commons.wikimedia.org/wiki/File:Karen_Horney_1938.jpg | CC BY-SA 3.0 |
+| concepts/overgeneralization | A paper boat made my dream.jpg | Erik Pevernagie | https://commons.wikimedia.org/wiki/File:A_paper_boat_made_my_dream.jpg | CC BY-SA 3.0 |
+| concepts/mental-filter | Coffee Filter 2006 09 09.JPG | —Estormiz 06:57, 10 September 2006 (UTC) | https://commons.wikimedia.org/wiki/File:Coffee_Filter_2006_09_09.JPG | Public domain |
+| concepts/personalization | Milwaukee vs. Marquette women's soccer 2026 01 (both teams in huddles).jpg | Michael Barera | https://commons.wikimedia.org/wiki/File:Milwaukee_vs._Marquette_women%27s_soccer_2026_01_(both_teams_in_huddles).jpg | CC BY-SA 4.0 |
+| concepts/labeling-distortion | Labeling Theory Diagram.png | Mickmack5801 | https://commons.wikimedia.org/wiki/File:Labeling_Theory_Diagram.png | CC BY-SA 4.0 |
+| concepts/disqualifying-the-positive | Shelf of sports trophies (panoramio (1841)).jpg | Bin Al Stroker | https://commons.wikimedia.org/wiki/File:Shelf_of_sports_trophies_(panoramio_(1841)).jpg | CC BY 3.0 |
+| concepts/cognitive-reappraisal | Picture window frame at Glasgow Airport - geograph.org.uk - 7733832.jpg | Thomas Nugent | https://commons.wikimedia.org/wiki/File:Picture_window_frame_at_Glasgow_Airport_-_geograph.org.uk_-_7733832.jpg | CC BY-SA 2.0 |
+| concepts/cognitive-defusion | Cirrus uncinus clouds in the morning sky.jpg | ADARSHluck | https://commons.wikimedia.org/wiki/File:Cirrus_uncinus_clouds_in_the_morning_sky.jpg | CC BY-SA 4.0 |
+| concepts/psychological-flexibility | Palampore (India), mid–late 18th century (CH 18390323-2).jpg | Unknown artistUnknown artist | https://commons.wikimedia.org/wiki/File:Palampore_(India),_mid%E2%80%93late_18th_century_(CH_18390323-2).jpg | Public domain |
+| concepts/shoshin | Shunryu Suzuki at Zen Mountain Center (cropped).png | Tim Buckley, Lynn Good, or Robert Boni | https://commons.wikimedia.org/wiki/File:Shunryu_Suzuki_at_Zen_Mountain_Center_(cropped).png | Public domain |
+| concepts/body-scan | Jon Kabat-Zinn (2018).png | ExperienceLifeMag | https://commons.wikimedia.org/wiki/File:Jon_Kabat-Zinn_(2018).png | CC BY 3.0 |
+| concepts/rain-technique | Four versions of a floodlight through rain on a window.jpg | W.carter | https://commons.wikimedia.org/wiki/File:Four_versions_of_a_floodlight_through_rain_on_a_window.jpg | CC BY-SA 4.0 |
+| concepts/radical-acceptance | Dbt therapy cycle en.svg | Original: MargaritaJP Vector:  Bait30 | https://commons.wikimedia.org/wiki/File:Dbt_therapy_cycle_en.svg | Public domain |
+| concepts/three-good-things | Martin Seligman Philadelphia 2009.jpg | U.S. Department of Defense photo by D. Myles Cullen, U.S. Army/Released. | https://commons.wikimedia.org/wiki/File:Martin_Seligman_Philadelphia_2009.jpg | Public domain |
+| concepts/savoring | Homemade Cinnamon rolls 03.jpg | Pannet | https://commons.wikimedia.org/wiki/File:Homemade_Cinnamon_rolls_03.jpg | CC BY 4.0 |
+| concepts/learned-helplessness | Martin Seligman Philadelphia 2009.jpg | U.S. Department of Defense photo by D. Myles Cullen, U.S. Army/Released. | https://commons.wikimedia.org/wiki/File:Martin_Seligman_Philadelphia_2009.jpg | Public domain |
+| concepts/locus-of-control | External academic locus of control.png | U3142852 | https://commons.wikimedia.org/wiki/File:External_academic_locus_of_control.png | CC BY-SA 4.0 |
+| concepts/self-efficacy | Albert Bandura Psychologist.jpg | bandura@stanford.edu | https://commons.wikimedia.org/wiki/File:Albert_Bandura_Psychologist.jpg | CC BY-SA 4.0 |
+| concepts/behavioral-activation | Cognitive behavioral therapy - basic tenets.svg | Urstadt
+
+translator: Manlleus (ca,es) | https://commons.wikimedia.org/wiki/File:Cognitive_behavioral_therapy_-_basic_tenets.svg | CC BY-SA 3.0 |
+| concepts/ironic-process-theory | Polar bear (Ursus maritimus) with its prey.jpg | AWeith | https://commons.wikimedia.org/wiki/File:Polar_bear_(Ursus_maritimus)_with_its_prey.jpg | CC BY-SA 4.0 |
+| concepts/two-arrows | Kamakura Budda Daibutsu front 1885.jpg | Dirk Beyer | https://commons.wikimedia.org/wiki/File:Kamakura_Budda_Daibutsu_front_1885.jpg | CC BY-SA 3.0 |
+| concepts/perma-model | Martin Seligman Philadelphia 2009.jpg | U.S. Department of Defense photo by D. Myles Cullen, U.S. Army/Released. | https://commons.wikimedia.org/wiki/File:Martin_Seligman_Philadelphia_2009.jpg | Public domain |
+| concepts/broaden-and-build | Barbara Fredrickson 2019.jpg | Gabriella Clare Marino | https://commons.wikimedia.org/wiki/File:Barbara_Fredrickson_2019.jpg | CC BY-SA 4.0 |
+| concepts/post-traumatic-growth | Yew tree growing from a rock outcrop - geograph.org.uk - 803697.jpg | Philip Halling | https://commons.wikimedia.org/wiki/File:Yew_tree_growing_from_a_rock_outcrop_-_geograph.org.uk_-_803697.jpg | CC BY-SA 2.0 |
+| concepts/window-of-tolerance | Daniel J. Siegel by Gage Skidmore.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Daniel_J._Siegel_by_Gage_Skidmore.jpg | CC BY-SA 3.0 |
+| concepts/reserve-clause | Paolo Monti - Servizio fotografico (Napoli, 1969) - BEIC 6353768.jpg | Paolo Monti | https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Napoli,_1969)_-_BEIC_6353768.jpg | CC BY-SA 4.0 |
+| concepts/urge-surfing | A surfer at the wave edit.jpg | Brocken Inaglory edit by user:Kallerna | https://commons.wikimedia.org/wiki/File:A_surfer_at_the_wave_edit.jpg | CC BY-SA 3.0 |
+| concepts/wise-mind | Dbt therapy cycle en.svg | Original: MargaritaJP Vector:  Bait30 | https://commons.wikimedia.org/wiki/File:Dbt_therapy_cycle_en.svg | Public domain |
+| concepts/fear-setting | Tim Ferriss.jpg | Todd White | https://commons.wikimedia.org/wiki/File:Tim_Ferriss.jpg | CC BY-SA 4.0 |
+| concepts/obstacle-is-the-way | MSR-ra-61-b-1-DM.jpg | Daniel Martin | https://commons.wikimedia.org/wiki/File:MSR-ra-61-b-1-DM.jpg | CC BY-SA 4.0 |
+| concepts/five-senses-grounding | The Story Book LACMA 40.12.40.jpg | William-Adolphe Bouguereau | https://commons.wikimedia.org/wiki/File:The_Story_Book_LACMA_40.12.40.jpg | Public domain |
+| concepts/progressive-overload | Small group fitness sessions bundall.jpg | Getmotivatedfitnes | https://commons.wikimedia.org/wiki/File:Small_group_fitness_sessions_bundall.jpg | CC BY-SA 4.0 |
+| concepts/circadian-rhythm | Biological clock human.svg | NoNameGYassineMrabetTalk✉ fixed by Addicted04 | https://commons.wikimedia.org/wiki/File:Biological_clock_human.svg | CC BY-SA 3.0 |
+| concepts/sleep-debt | Effects of sleep deprivation.svg | Mikael Häggström.
+When using this image in external works, it may be cited as:
+
+Häggström, Mikael (2014). "Medical gallery of Mikael Häggström 2014". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.008. ISSN 2002-4436. Public Domain.
+or
+
+By Mikael Häggström, used with permission. | https://commons.wikimedia.org/wiki/File:Effects_of_sleep_deprivation.svg | CC0 |
+| concepts/neat-non-exercise-activity-thermogenesis | Women walking in Hyderabad street.jpg | IgorZed | https://commons.wikimedia.org/wiki/File:Women_walking_in_Hyderabad_street.jpg | CC BY-SA 2.0 |
+| concepts/zone-2-training | Bicycles at Frederiksberg - Flickr - Kristoffer Trolle.jpg | Kristoffer Trolle | https://commons.wikimedia.org/wiki/File:Bicycles_at_Frederiksberg_-_Flickr_-_Kristoffer_Trolle.jpg | CC BY 2.0 |
+| concepts/energy-balance | FDA Nutrition Facts Label 2016.png | U.S. Food and Drug Administration | https://commons.wikimedia.org/wiki/File:FDA_Nutrition_Facts_Label_2016.png | Public domain |
+| concepts/sleep-pressure-adenosine | Adenosin.svg | NEUROtiker | https://commons.wikimedia.org/wiki/File:Adenosin.svg | Public domain |
+| concepts/sleep-hygiene | 2023 CDC recommendations for amount of sleep needed, by age.svg | RCraig09 | https://commons.wikimedia.org/wiki/File:2023_CDC_recommendations_for_amount_of_sleep_needed,_by_age.svg | CC BY-SA 4.0 |
+| concepts/chronotype | Bubo bubo sibiricus - 01.JPG | Carlos Delgado | https://commons.wikimedia.org/wiki/File:Bubo_bubo_sibiricus_-_01.JPG | CC BY-SA 4.0 |
+| concepts/social-jetlag | Reloxos no Parque do Pasatempo, Betanzos edit.jpg | Óscar  (xindilo/fotosderianxo) | https://commons.wikimedia.org/wiki/File:Reloxos_no_Parque_do_Pasatempo,_Betanzos_edit.jpg | CC BY-SA 2.0 |
+| concepts/specificity-principle-said | Cycliste à place d'Italie-Paris crop.jpg | This photo was taken by Roman Bonnefoy (  Romanceor [parlons-en]). Feel free to use my pictures, but please credit me as the author (as required by the license).
+An   email or a message would be welcome.
+More free-licensed pictures on my french Wikipedia account. 
+My website : www.romanceor.net. 
+
+; cropped by Beyond My Ken (talk) 01:26, 8 January 2016 (UTC) | https://commons.wikimedia.org/wiki/File:Cycliste_%C3%A0_place_d%27Italie-Paris_crop.jpg | CC BY-SA 4.0 |
+| concepts/supercompensation | Heterochronism of adaptation.svg | ScotXW
+
+
+
+
+iThe source code of this  SVG is invalid due to an error.
+ This W3C-invalid vector image was created with Inkscape…important . | https://commons.wikimedia.org/wiki/File:Heterochronism_of_adaptation.svg | CC BY-SA 3.0 |
+| concepts/overtraining-syndrome | BSK CSOB MARATON046 (33791445325).jpg | Bratislavská župa from Bratislava, Slovakia | https://commons.wikimedia.org/wiki/File:BSK_CSOB_MARATON046_(33791445325).jpg | CC BY 2.0 |
+| concepts/deload-week | Small group fitness sessions bundall.jpg | Getmotivatedfitnes | https://commons.wikimedia.org/wiki/File:Small_group_fitness_sessions_bundall.jpg | CC BY-SA 4.0 |
+| concepts/rate-of-perceived-exertion | Exercise Treadmill Convey Motion.jpg | Larry D. Moore | https://commons.wikimedia.org/wiki/File:Exercise_Treadmill_Convey_Motion.jpg | CC BY 4.0 |
+| concepts/thermic-effect-of-food | Chickens in market.jpg | Tomás Castelazo | https://commons.wikimedia.org/wiki/File:Chickens_in_market.jpg | CC BY-SA 3.0 |
+| concepts/energy-density | Asparagus soup (spargelsuppe).jpg | Petar Milošević | https://commons.wikimedia.org/wiki/File:Asparagus_soup_(spargelsuppe).jpg | CC BY-SA 4.0 |
+| concepts/ghrelin-and-leptin | Ideogram human chromosome 3.svg | National Center for Biotechnology Information, U.S. National Library of Medicine | https://commons.wikimedia.org/wiki/File:Ideogram_human_chromosome_3.svg | Public domain |
+| concepts/adaptive-thermogenesis | Before and after comparison of weight loss 2015-06-25.png | Asanagi | https://commons.wikimedia.org/wiki/File:Before_and_after_comparison_of_weight_loss_2015-06-25.png | CC0 |
+| concepts/zeitgeber | Biological clock human.svg | NoNameGYassineMrabetTalk✉ fixed by Addicted04 | https://commons.wikimedia.org/wiki/File:Biological_clock_human.svg | CC BY-SA 3.0 |
+| concepts/sleep-cycles | Domenico Fetti - Sleeping Girl - WGA7863.jpg | Domenico Fetti | https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_Sleeping_Girl_-_WGA7863.jpg | Public domain |
+| concepts/sleep-inertia | Die Gartenlaube (1889) b 321.jpg | various | https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1889)_b_321.jpg | Public domain |
+| concepts/power-nap | Hammock nap on patio.jpg | Michael Nutt from New York, US | https://commons.wikimedia.org/wiki/File:Hammock_nap_on_patio.jpg | CC BY-SA 2.0 |
+| concepts/caffeine-half-life | Caffeine structure.svg | Vaccinationist | https://commons.wikimedia.org/wiki/File:Caffeine_structure.svg | Public domain |
+| concepts/exercise-snacks | At Victoria and Albert Museum 2025 018.jpg | Photograph by Mike Peel (www.mikepeel.net). | https://commons.wikimedia.org/wiki/File:At_Victoria_and_Albert_Museum_2025_018.jpg | CC BY-SA 4.0 |
+| concepts/detraining | Girls jog along Morro Strand State Beach.jpg | Mike Baird from Morro Bay, USA | https://commons.wikimedia.org/wiki/File:Girls_jog_along_Morro_Strand_State_Beach.jpg | CC BY 2.0 |
+| concepts/muscle-protein-synthesis | Hairy chest - Foto Giovanni Dall'Orto, 25 luglio 2010a.jpg | G.dallorto | https://commons.wikimedia.org/wiki/File:Hairy_chest_-_Foto_Giovanni_Dall%27Orto,_25_luglio_2010a.jpg | Attribution |
+| concepts/mediterranean-diet | DIETA MEDITERRANEA ITALIA.JPG | G.steph.rocket | https://commons.wikimedia.org/wiki/File:DIETA_MEDITERRANEA_ITALIA.JPG | CC BY-SA 4.0 |
+| concepts/ultra-processed-food | Froot-Loops-Cereal-Bowl.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Froot-Loops-Cereal-Bowl.jpg | CC0 |
+| concepts/satiety-lag | Swedish buffet-Smörgåsbord-01.jpg | by bigmick | https://commons.wikimedia.org/wiki/File:Swedish_buffet-Sm%C3%B6rg%C3%A5sbord-01.jpg | CC BY-SA 2.0 |
+| concepts/allostatic-load | Allostatic Load Model.png | Ranamourtada | https://commons.wikimedia.org/wiki/File:Allostatic_Load_Model.png | CC BY-SA 4.0 |
+| concepts/heart-rate-variability | Heart rate variability ECG.jpg | George Billman | https://commons.wikimedia.org/wiki/File:Heart_rate_variability_ECG.jpg | Attribution |
+| concepts/body-recomposition | Arnold Schwarzenegger 1974.jpg | Madison Square Garden Center | https://commons.wikimedia.org/wiki/File:Arnold_Schwarzenegger_1974.jpg | Public domain |
+| concepts/stimulus-control-insomnia | 53-aspetti di vita quotidiana, insonnia, Taccuino Sanitatis,.jpg | unknown master | https://commons.wikimedia.org/wiki/File:53-aspetti_di_vita_quotidiana,_insonnia,_Taccuino_Sanitatis,.jpg | Public domain |
+| concepts/warm-up-principle | Training of Seattle Mist Lingerie Football 0154.jpg | hot choco studio | https://commons.wikimedia.org/wiki/File:Training_of_Seattle_Mist_Lingerie_Football_0154.jpg | CC BY 2.0 |
+| concepts/light-at-night-melatonin | Melatonin.svg | Lukáš Mižoch | https://commons.wikimedia.org/wiki/File:Melatonin.svg | Public domain |
+| concepts/150-minute-activity-guideline | TaipeiMetro-Cleaner.JPG | mailer_diablo | https://commons.wikimedia.org/wiki/File:TaipeiMetro-Cleaner.JPG | CC BY-SA 3.0 |
+| concepts/muscle-memory-myonuclei | Electronic access control (BSL3 Lab) using personal identification number (PIN).jpg | Ca.garcia.s | https://commons.wikimedia.org/wiki/File:Electronic_access_control_(BSL3_Lab)_using_personal_identification_number_(PIN).jpg | CC BY-SA 4.0 |
+| concepts/exercise-compensation | Cycling in Amsterdam (893).jpg | Marc van Woudenberg | https://commons.wikimedia.org/wiki/File:Cycling_in_Amsterdam_(893).jpg | CC BY-SA 2.0 |
+| concepts/plate-method | USDA MyPlate green.svg | United States Department of Agriculture | https://commons.wikimedia.org/wiki/File:USDA_MyPlate_green.svg | Public domain |
+| concepts/dietary-fibre | Fruit, Vegetables and Grain NCI Visuals Online.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Fruit,_Vegetables_and_Grain_NCI_Visuals_Online.jpg | Public domain |
+| concepts/bayes-theorem | Thomas Bayes.gif | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Thomas_Bayes.gif | Public domain |
+| concepts/p-hacking | Spurious correlations - spelling bee spiders.svg | Tyler Vigen | https://commons.wikimedia.org/wiki/File:Spurious_correlations_-_spelling_bee_spiders.svg | CC BY 4.0 |
+| concepts/confounding-variable | Comparison confounder mediator.svg | Cmglee | https://commons.wikimedia.org/wiki/File:Comparison_confounder_mediator.svg | CC BY-SA 4.0 |
+| concepts/selection-bias | Amsterdam - Gymnasium - 0591.jpg | Jorge Royan | https://commons.wikimedia.org/wiki/File:Amsterdam_-_Gymnasium_-_0591.jpg | CC BY-SA 3.0 |
+| concepts/sampling-bias | Survey-survey.svg | SilviaASH | https://commons.wikimedia.org/wiki/File:Survey-survey.svg | CC0 |
+| concepts/placebo-effect | Cebocap.jpg | NIH, objects donated by Elaine and Arthur Shapiro | https://commons.wikimedia.org/wiki/File:Cebocap.jpg | Public domain |
+| concepts/double-blind-study | Smallpox vaccine.jpg | Photo Credit: James Gathany
+Content Providers(s): CDC | https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg | Public domain |
+| concepts/statistical-significance | Youngronaldfisher2.JPG | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Youngronaldfisher2.JPG | Public domain |
+| concepts/normal-distribution | Normal Distribution PDF.svg | Inductiveload | https://commons.wikimedia.org/wiki/File:Normal_Distribution_PDF.svg | Public domain |
+| concepts/type-i-and-type-ii-errors | Smoke detector.JPG | Tumi-1983 | https://commons.wikimedia.org/wiki/File:Smoke_detector.JPG | CC BY-SA 3.0 |
+| concepts/confidence-interval | Normal distribution 50% CI illustration.svg | FRuDIxAFLG | https://commons.wikimedia.org/wiki/File:Normal_distribution_50%25_CI_illustration.svg | CC BY-SA 4.0 |
+| concepts/anecdotal-evidence | Rhinovirus isosurface.png | Thomas Splettstoesser (www.scistyle.com) | https://commons.wikimedia.org/wiki/File:Rhinovirus_isosurface.png | CC BY-SA 4.0 |
+| concepts/extraordinary-claims-require-extraordinary-evidence | Carl Sagan Planetary Society.JPG | NASA/JPL | https://commons.wikimedia.org/wiki/File:Carl_Sagan_Planetary_Society.JPG | Public domain |
+| concepts/scientific-method | Somer Francis Bacon.jpg | Paul van Somer I / Formerly attributed to Frans Pourbus the Younger | https://commons.wikimedia.org/wiki/File:Somer_Francis_Bacon.jpg | Public domain |
+| concepts/cherry-picking | Global warming hiatus.gif | Physikinger | https://commons.wikimedia.org/wiki/File:Global_warming_hiatus.gif | CC0 |
+| concepts/ecological-fallacy | 2016 Presidential Election ballot.jpg | Corey Taratuta | https://commons.wikimedia.org/wiki/File:2016_Presidential_Election_ballot.jpg | Public domain |
+| concepts/pre-registration | Virtual clinical trials (34046847150).jpg | Oak Ridge National Laboratory | https://commons.wikimedia.org/wiki/File:Virtual_clinical_trials_(34046847150).jpg | CC BY 2.0 |
+| concepts/meta-analysis | Stacked stones at Cerro Pachon (noirlab-stacked-stones).jpg | International Gemini Observatory/NOIRLab/NSF/AURA/J. Fuentes | https://commons.wikimedia.org/wiki/File:Stacked_stones_at_Cerro_Pachon_(noirlab-stacked-stones).jpg | CC BY 4.0 |
+| concepts/natural-experiment | DraftcardRenJuan.jpg | en:User:Lycurgus | https://commons.wikimedia.org/wiki/File:DraftcardRenJuan.jpg | Public domain |
+| concepts/anscombes-quartet | Anscombe's quartet 3.svg | Anscombe.svg: Schutz
+(label using subscripts): Avenue | https://commons.wikimedia.org/wiki/File:Anscombe%27s_quartet_3.svg | CC BY-SA 3.0 |
+| concepts/absolute-vs-relative-risk | Illustration of risk reduction.svg | Psarka | https://commons.wikimedia.org/wiki/File:Illustration_of_risk_reduction.svg | CC BY-SA 4.0 |
+| concepts/fermi-estimation | Enrico Fermi 1943-49.jpg | Department of Energy-Office of Public Affairs, restored by Yann | https://commons.wikimedia.org/wiki/File:Enrico_Fermi_1943-49.jpg | Public domain |
+| concepts/mean-vs-median | Finding the median.png | Blythwood | https://commons.wikimedia.org/wiki/File:Finding_the_median.png | CC BY-SA 4.0 |
+| concepts/law-of-truly-large-numbers | Total solar eclipse 2017 at Orin Junction, Wyoming - 03.jpg | O'Dea | https://commons.wikimedia.org/wiki/File:Total_solar_eclipse_2017_at_Orin_Junction,_Wyoming_-_03.jpg | CC BY-SA 4.0 |
+| concepts/birthday-paradox | Birthday Paradox.svg | Rajkiran g | https://commons.wikimedia.org/wiki/File:Birthday_Paradox.svg | CC BY-SA 3.0 |
+| concepts/monty-hall-problem | Monty open door.svg | Cepheus | https://commons.wikimedia.org/wiki/File:Monty_open_door.svg | ? |
+| concepts/null-hypothesis | Youngronaldfisher2.JPG | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Youngronaldfisher2.JPG | Public domain |
+| concepts/clever-hans-effect | CleverHans.jpg | Karl Krall | https://commons.wikimedia.org/wiki/File:CleverHans.jpg | Public domain |
+| concepts/lead-time-bias | US Navy 080922-N-2688M-004 Lead Mammography Technologist Carmen Waters assists a patient.jpg | U.S. Navy photo by Mass Communication Specialist 2nd Class Joseph Moon | https://commons.wikimedia.org/wiki/File:US_Navy_080922-N-2688M-004_Lead_Mammography_Technologist_Carmen_Waters_assists_a_patient.jpg | Public domain |
+| concepts/thought-experiment | Schrodingers cat.svg | Dhatfield | https://commons.wikimedia.org/wiki/File:Schrodingers_cat.svg | CC BY-SA 3.0 |
+| concepts/problem-of-induction | Buck Creek IN - sunrise.jpg | John Schanlaub from Lafayette,IN, USA | https://commons.wikimedia.org/wiki/File:Buck_Creek_IN_-_sunrise.jpg | CC BY 2.0 |
+| concepts/ad-hoc-hypothesis | PsychicBoston.jpg | Boston (talk) | https://commons.wikimedia.org/wiki/File:PsychicBoston.jpg | CC BY-SA 3.0 |
+| concepts/nocebo-effect | Film still from 1909 thriller "The Medicine Bottle" with Adele DeGarde.jpg | Unidentified still photographer for Biograph Studios, Manhattan, New York, 1909 | https://commons.wikimedia.org/wiki/File:Film_still_from_1909_thriller_%22The_Medicine_Bottle%22_with_Adele_DeGarde.jpg | Public domain |
+| concepts/entropy | Carnot heat engine 2.svg | Eric Gaba (Sting - fr:Sting) | https://commons.wikimedia.org/wiki/File:Carnot_heat_engine_2.svg | Public domain |
+| concepts/activation-energy | Incandescence.jpg | Debivort | https://commons.wikimedia.org/wiki/File:Incandescence.jpg | CC BY-SA 3.0 |
+| concepts/le-chateliers-principle | Lechatelier.jpg | ? | https://commons.wikimedia.org/wiki/File:Lechatelier.jpg | Public domain |
+| concepts/natural-selection | Mutation and selection diagram (2).svg | Elembis | https://commons.wikimedia.org/wiki/File:Mutation_and_selection_diagram_(2).svg | CC BY-SA 3.0 |
+| concepts/keystone-species | Junior-Jaguar-Belize-Zoo.jpg | Bjørn Christian Tørrissen | https://commons.wikimedia.org/wiki/File:Junior-Jaguar-Belize-Zoo.jpg | CC BY-SA 3.0 |
+| concepts/carrying-capacity | Reinbukken på frisk grønt beite. - panoramio.jpg | Are G Nilsen | https://commons.wikimedia.org/wiki/File:Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg | CC BY-SA 3.0 |
+| concepts/inertia | Portrait of Sir Isaac Newton, 1689 (brightened).jpg | Godfrey Kneller | https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg | Public domain |
+| concepts/phase-transition | Phase change - en.svg | F l a n k e r, penubag | https://commons.wikimedia.org/wiki/File:Phase_change_-_en.svg | Public domain |
+| concepts/convergent-evolution | E obesa symmetrica ies.jpg | Frank Vincentz | https://commons.wikimedia.org/wiki/File:E_obesa_symmetrica_ies.jpg | CC BY-SA 3.0 |
+| concepts/invasive-species | Beaver dam in Tierra del Fuego.jpg | User:IlyaHaykinson | https://commons.wikimedia.org/wiki/File:Beaver_dam_in_Tierra_del_Fuego.jpg | CC BY-SA 1.0 |
+| concepts/mutualism | Hummingbird hawkmoth a.jpg | No machine-readable author provided. Yummifruitbat assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Hummingbird_hawkmoth_a.jpg | CC BY-SA 4.0 |
+| concepts/trophic-cascade | Trophic Cascade (Top-Down).svg | A-tinypancake | https://commons.wikimedia.org/wiki/File:Trophic_Cascade_(Top-Down).svg | CC BY-SA 4.0 |
+| concepts/ecological-succession | Boreal pine forest after fire.JPG | Hannu | https://commons.wikimedia.org/wiki/File:Boreal_pine_forest_after_fire.JPG | Public domain |
+| concepts/founder-effect | Founder effect.svg | Founder_effect.png: User:Qz10
+derivative work: Zerodamage | https://commons.wikimedia.org/wiki/File:Founder_effect.svg | Public domain |
+| concepts/allee-effect | Meerkat (Suricata suricatta) Tswalu.jpg | Charles J. Sharp | https://commons.wikimedia.org/wiki/File:Meerkat_(Suricata_suricatta)_Tswalu.jpg | CC BY-SA 4.0 |
+| concepts/newtons-third-law | Portrait of Sir Isaac Newton, 1689 (brightened).jpg | Godfrey Kneller | https://commons.wikimedia.org/wiki/File:Portrait_of_Sir_Isaac_Newton,_1689_(brightened).jpg | Public domain |
+| concepts/conservation-of-energy | Luna Park Melbourne scenic railway.jpg | Stevage | https://commons.wikimedia.org/wiki/File:Luna_Park_Melbourne_scenic_railway.jpg | CC BY-SA 2.5 |
+| concepts/terminal-velocity | Terminal velocity.svg | Neurolysis (talk) | https://commons.wikimedia.org/wiki/File:Terminal_velocity.svg | CC BY-SA 4.0 |
+| concepts/resonance | Resonance.PNG | "MasterHD" / MasterHD at English Wikipedia | https://commons.wikimedia.org/wiki/File:Resonance.PNG | Public domain |
+| concepts/escape-velocity | Apollo 11 Launch - GPN-2000-000630.jpg | NASA | https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg | Public domain |
+| concepts/friction | Friction Animation 2 Blocks.gif | Casint | https://commons.wikimedia.org/wiki/File:Friction_Animation_2_Blocks.gif | CC BY-SA 4.0 |
+| concepts/square-cube-law | Galileo Galilei, Discorsi e Dimostrazioni Matematiche Intorno a Due Nuove Scienze, 1638 (1400x1400).png | ? | https://commons.wikimedia.org/wiki/File:Galileo_Galilei,_Discorsi_e_Dimostrazioni_Matematiche_Intorno_a_Due_Nuove_Scienze,_1638_(1400x1400).png | Public domain |
+| concepts/adaptive-radiation | Darwin's finches.jpeg | John Gould (14.Sep.1804 - 3.Feb.1881) | https://commons.wikimedia.org/wiki/File:Darwin%27s_finches.jpeg | Public domain |
+| concepts/punctuated-equilibrium | PunctuatedEquilibrium.png | Miguel Chavez | https://commons.wikimedia.org/wiki/File:PunctuatedEquilibrium.png | CC BY-SA 4.0 |
+| concepts/handicap-principle | Peacock Flying.jpg | Servophbabu | https://commons.wikimedia.org/wiki/File:Peacock_Flying.jpg | CC BY-SA 3.0 |
+| concepts/predator-prey-cycles | Canada lynx by Michael Zahra (cropped).jpg | Michael Zahra | https://commons.wikimedia.org/wiki/File:Canada_lynx_by_Michael_Zahra_(cropped).jpg | CC BY-SA 3.0 |
+| concepts/genetic-bottleneck | Population bottleneck.svg | Mysid at English Wikipedia | https://commons.wikimedia.org/wiki/File:Population_bottleneck.svg | CC BY-SA 3.0 |
+| concepts/ecosystem-engineer | Beaver.jpg | United States Fish and Wildlife Service | https://commons.wikimedia.org/wiki/File:Beaver.jpg | Public domain |
+| concepts/overshoot-and-collapse | Reinbukken på frisk grønt beite. - panoramio.jpg | Are G Nilsen | https://commons.wikimedia.org/wiki/File:Reinbukken_p%C3%A5_frisk_gr%C3%B8nt_beite._-_panoramio.jpg | CC BY-SA 3.0 |
+| concepts/biomagnification | Biomagnification.svg | Sballesteros15 | https://commons.wikimedia.org/wiki/File:Biomagnification.svg | CC BY-SA 3.0 |
+| concepts/s-curve-logistic-growth | Logistic-curve.svg | Qef (talk) | https://commons.wikimedia.org/wiki/File:Logistic-curve.svg | Public domain |
+| concepts/concentration-gradient | Diffusion.svg | JrPol | https://commons.wikimedia.org/wiki/File:Diffusion.svg | CC BY 3.0 |
+| concepts/herd-immunity | Herd immunity.svg | Tkarcher | https://commons.wikimedia.org/wiki/File:Herd_immunity.svg | CC BY-SA 4.0 |
+| concepts/quorum-sensing | Euprymna scolopes, South shore of Oahu, Hawaii.tiff | Jamie Foster | https://commons.wikimedia.org/wiki/File:Euprymna_scolopes,_South_shore_of_Oahu,_Hawaii.tiff | CC BY-SA 3.0 |
+| concepts/edge-effect | Edge Effect.jpg | Nicholas | https://commons.wikimedia.org/wiki/File:Edge_Effect.jpg | CC BY 2.0 |
+| concepts/exaptation | Types de plumes. - Larousse pour tous, -1907-1910-.jpg | Adolphe Millot (1857-1921) (ill.); Gothance 14:26, 3 December 2007 (UTC) (scanné par) | https://commons.wikimedia.org/wiki/File:Types_de_plumes._-_Larousse_pour_tous,_-1907-1910-.jpg | Public domain |
+| concepts/parallax | Parallax Example.png | JustinWick at English Wikipedia | https://commons.wikimedia.org/wiki/File:Parallax_Example.png | CC BY-SA 3.0 |
+| concepts/torque | Torque animation.gif | Yawe | https://commons.wikimedia.org/wiki/File:Torque_animation.gif | Public domain |
+| concepts/schelling-point | Thomas C. Schelling (cropped).jpg | New America | https://commons.wikimedia.org/wiki/File:Thomas_C._Schelling_(cropped).jpg | CC BY 2.0 |
+| concepts/zero-sum-game | JohnvonNeumann-LosAlamos.gif | LANL | https://commons.wikimedia.org/wiki/File:JohnvonNeumann-LosAlamos.gif | Attribution |
+| concepts/stag-hunt | Maurice Quentin de La Tour - Portrait of Jean-Jacques Rousseau - adjusted.jpg | Maurice Quentin de La Tour
+
+(Life time: 1788) | https://commons.wikimedia.org/wiki/File:Maurice_Quentin_de_La_Tour_-_Portrait_of_Jean-Jacques_Rousseau_-_adjusted.jpg | Public domain |
+| concepts/ultimatum-game | Ultimatum Game Extensive Form.svg | Kevin Zollman --Kzollman | https://commons.wikimedia.org/wiki/File:Ultimatum_Game_Extensive_Form.svg | CC BY-SA 3.0 |
+| concepts/race-to-the-bottom | Sweatshop-1890.jpg | Unknown | https://commons.wikimedia.org/wiki/File:Sweatshop-1890.jpg | Public domain |
+| concepts/price-ceiling | Apartment buildings on the bank of East River, Manhattan, New York City, 20231001 1104 1010.jpg | Jakub Hałun | https://commons.wikimedia.org/wiki/File:Apartment_buildings_on_the_bank_of_East_River,_Manhattan,_New_York_City,_20231001_1104_1010.jpg | CC BY 4.0 |
+| concepts/arbitrage | Moscow Exhacnge main building.jpg | Fitiss | https://commons.wikimedia.org/wiki/File:Moscow_Exhacnge_main_building.jpg | CC BY-SA 3.0 |
+| concepts/rent-seeking | Qantas Boeing 787-9 Dreamliner VH-ZNJ (100th Anniversary livery) landing at JFK Airport.jpg | Adam Moreira (AEMoreira042281) | https://commons.wikimedia.org/wiki/File:Qantas_Boeing_787-9_Dreamliner_VH-ZNJ_(100th_Anniversary_livery)_landing_at_JFK_Airport.jpg | CC BY-SA 4.0 |
+| concepts/creative-destruction | A very orange Bryan Jordan makes a call on his cell phone next to an empty phone booth, Melrose Avenue, Los Angeles, California LCCN2013632493.tif | Carol M. Highsmith | https://commons.wikimedia.org/wiki/File:A_very_orange_Bryan_Jordan_makes_a_call_on_his_cell_phone_next_to_an_empty_phone_booth,_Melrose_Avenue,_Los_Angeles,_California_LCCN2013632493.tif | Public domain |
+| concepts/broken-window-fallacy | Broken window large.jpg | Tomas Castelazo | https://commons.wikimedia.org/wiki/File:Broken_window_large.jpg | CC BY-SA 3.0 |
+| concepts/hold-up-problem | Comet Interceptor contract signing ESA24643784.jpg | European Space Agency | https://commons.wikimedia.org/wiki/File:Comet_Interceptor_contract_signing_ESA24643784.jpg | CC BY-SA 3.0 igo |
+| concepts/bank-run | Bank Run on American Union Bank.jpeg | Wikideas1 Wikideas1 (talk) (Uploads) | https://commons.wikimedia.org/wiki/File:Bank_Run_on_American_Union_Bank.jpeg | Public domain |
+| concepts/arrows-impossibility-theorem | Kenneth Arrow, Stanford University.jpg | Linda A. Cicero / Stanford News Service | https://commons.wikimedia.org/wiki/File:Kenneth_Arrow,_Stanford_University.jpg | CC BY 3.0 |
+| concepts/paradox-of-thrift | Unemployed men queued outside a depression soup kitchen opened in Chicago by Al Capone, 02-1931 - NARA - 541927.jpg | Unknown authorUnknown author or not provided | https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927.jpg | Public domain |
+| concepts/giffen-good | Giffenen.svg | Rossheth | https://commons.wikimedia.org/wiki/File:Giffenen.svg | Public domain |
+| concepts/rational-ignorance | 15-07-30-Rohloff-Speedhub-FocusStacking-RalfR-N3S 0102 3 4 5.jpg | Ralf Roletschek | https://commons.wikimedia.org/wiki/File:15-07-30-Rohloff-Speedhub-FocusStacking-RalfR-N3S_0102_3_4_5.jpg | GFDL 1.2 |
+| concepts/mixed-strategy | FIFA Women's World Cup Canada 2015 - Edmonton (18821505113).jpg | IQRemix from Canada | https://commons.wikimedia.org/wiki/File:FIFA_Women%27s_World_Cup_Canada_2015_-_Edmonton_(18821505113).jpg | CC BY-SA 2.0 |
+| concepts/shadow-of-the-future | Hard Rock Cafe bar counter (2011-08-25 17.41.49 - Hippopx.com).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Hard_Rock_Cafe_bar_counter_(2011-08-25_17.41.49_-_Hippopx.com).jpg | CC0 |
+| concepts/cheap-talk | Laptops for sale in Parkmall (03-07-2021).jpg | PaulGorduiz106 | https://commons.wikimedia.org/wiki/File:Laptops_for_sale_in_Parkmall_(03-07-2021).jpg | CC BY-SA 4.0 |
+| concepts/braess-paradox | Dietrich Braess.jpg | Renate Schmid, Copyright is with MFO | https://commons.wikimedia.org/wiki/File:Dietrich_Braess.jpg | CC BY-SA 2.0 de |
+| concepts/money-illusion | Irvingfisher.jpg | Bain News Service | https://commons.wikimedia.org/wiki/File:Irvingfisher.jpg | Public domain |
+| concepts/invisible-hand | Adam Smith The Muir portrait.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Adam_Smith_The_Muir_portrait.jpg | Public domain |
+| concepts/common-knowledge | Emperor Clothes 01.jpg | Vilhelm Pedersen (1820 - 1859) | https://commons.wikimedia.org/wiki/File:Emperor_Clothes_01.jpg | Public domain |
+| concepts/countersignaling | Viet Thanh Nguyen BHS 22.jpg | Cabin Events | https://commons.wikimedia.org/wiki/File:Viet_Thanh_Nguyen_BHS_22.jpg | CC BY 2.0 |
+| concepts/division-of-labour | Manufacture of needles Wellcome V0023631.jpg | ? | https://commons.wikimedia.org/wiki/File:Manufacture_of_needles_Wellcome_V0023631.jpg | CC BY 4.0 |
+| concepts/natural-monopoly | NIGU transmision line near Te Kauwhata.JPG | Kent Murrell | https://commons.wikimedia.org/wiki/File:NIGU_transmision_line_near_Te_Kauwhata.JPG | CC BY-SA 3.0 |
+| concepts/diminishing-returns | Corrected diminishing returns graph.svg | Original:  Happyavocado
+Vectorization:  Alhadis
+
+New version:  Belbury | https://commons.wikimedia.org/wiki/File:Corrected_diminishing_returns_graph.svg | CC BY-SA 4.0 |
+| concepts/complementary-goods | Gas Station - Fueling Up.jpg | Tony Webster | https://commons.wikimedia.org/wiki/File:Gas_Station_-_Fueling_Up.jpg | CC BY 2.0 |
+| concepts/iron-law-of-oligarchy | Robert-michels.jpg | Ssociólogos | https://commons.wikimedia.org/wiki/File:Robert-michels.jpg | CC BY 3.0 |
+| concepts/security-dilemma | Bataille de Verdun 1916.jpg | Collection DocAnciens/docpix.fr | https://commons.wikimedia.org/wiki/File:Bataille_de_Verdun_1916.jpg | Public domain |
+| concepts/divide-and-rule | Philip-ii-of-macedon.jpg | Fotogeniss | https://commons.wikimedia.org/wiki/File:Philip-ii-of-macedon.jpg | Public domain |
+| concepts/pyrrhic-victory | The pyrrhic victory of the Mulligan guards in Maine LCCN2011661828 (cropped).jpg | Joseph Keppler | https://commons.wikimedia.org/wiki/File:The_pyrrhic_victory_of_the_Mulligan_guards_in_Maine_LCCN2011661828_(cropped).jpg | Public domain |
+| concepts/cassandra-problem | Attic red-figure cup with Ajax and Cassandra Louvre G 458.jpg | Kodros Painter | https://commons.wikimedia.org/wiki/File:Attic_red-figure_cup_with_Ajax_and_Cassandra_Louvre_G_458.jpg | Public domain |
+| concepts/machiavelli-fear-vs-love | Nicolo Machiavelli, Il Principe, 1550, title page.jpg | Niccolò Machiavelli | https://commons.wikimedia.org/wiki/File:Nicolo_Machiavelli,_Il_Principe,_1550,_title_page.jpg | Public domain |
+| concepts/balance-of-power | L'Equilibre Européen.jpg | Honoré Daumier | https://commons.wikimedia.org/wiki/File:L%27Equilibre_Europ%C3%A9en.jpg | Public domain |
+| concepts/power-vacuum | Alexander Mosaic detail of Alexander the Great (3x4 cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Alexander_Mosaic_detail_of_Alexander_the_Great_(3x4_cropped).jpg | Public domain |
+| concepts/mandate-of-heaven | Dynastic Cycle.svg | Peenwald | https://commons.wikimedia.org/wiki/File:Dynastic_Cycle.svg | CC0 |
+| concepts/scapegoating | Albrecht Dürer - Man of Sorrows with Hands Bound - WGA7346.jpg | Albrecht Dürer | https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Man_of_Sorrows_with_Hands_Bound_-_WGA7346.jpg | Public domain |
+| concepts/rally-round-the-flag | George W Bush approval ratings with events.svg | User atropos235 on en.wikipedia | https://commons.wikimedia.org/wiki/File:George_W_Bush_approval_ratings_with_events.svg | CC BY-SA 3.0 |
+| concepts/imperial-overreach | The Papal Belvedere.jpg | Lucas Cranach the Elder | https://commons.wikimedia.org/wiki/File:The_Papal_Belvedere.jpg | Public domain |
+| concepts/duvergers-law | Duverger's Law Hypothetical.png | Catboy69 | https://commons.wikimedia.org/wiki/File:Duverger%27s_Law_Hypothetical.png | CC0 |
+| concepts/gerrymandering | DifferingApportionment.svg | M.boli | https://commons.wikimedia.org/wiki/File:DifferingApportionment.svg | CC BY-SA 4.0 |
+| concepts/circulation-of-elites | Vilfredo Pareto 1870s2.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Vilfredo_Pareto_1870s2.jpg | Public domain |
+| concepts/soft-power | Portrait of Dr. Joseph S. Nye, Jr., Assistant Secretary of Defense, International Security Affairs.jpg | Scott Davis | https://commons.wikimedia.org/wiki/File:Portrait_of_Dr._Joseph_S._Nye,_Jr.,_Assistant_Secretary_of_Defense,_International_Security_Affairs.jpg | Public domain |
+| concepts/appeasement | Bundesarchiv Bild 146-1976-063-32, Bad Godesberg, Münchener Abkommen, Vorbereitung.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_146-1976-063-32,_Bad_Godesberg,_M%C3%BCnchener_Abkommen,_Vorbereitung.jpg | CC BY-SA 3.0 de |
+| concepts/scorched-earth | F.O.C. Darley and Alexander Hay Ritchie - Sherman's March to the Sea.jpg | F. O. C. Darley / Alexander Hay Ritchie / Adam Cuerden | https://commons.wikimedia.org/wiki/File:F.O.C._Darley_and_Alexander_Hay_Ritchie_-_Sherman%27s_March_to_the_Sea.jpg | Public domain |
+| concepts/fifth-column | "Appreciate America Stop the Fifth Column" - NARA - 513873.jpg | Unknown authorUnknown author or not provided | https://commons.wikimedia.org/wiki/File:%22Appreciate_America_Stop_the_Fifth_Column%22_-_NARA_-_513873.jpg | Public domain |
+| concepts/casus-belli | DC-1914-27-d-Sarajevo-cropped.jpg | Achille Beltrame | https://commons.wikimedia.org/wiki/File:DC-1914-27-d-Sarajevo-cropped.jpg | Public domain |
+| concepts/panopticon | Panopticon.jpg | Jeremy Bentham | https://commons.wikimedia.org/wiki/File:Panopticon.jpg | Public domain |
+| concepts/hegelian-dialectic | Jakob Schlesinger - Hegel 1831.jpg | Jakob Schlesinger | https://commons.wikimedia.org/wiki/File:Jakob_Schlesinger_-_Hegel_1831.jpg | Public domain |
+| concepts/social-contract | Leviathan frontispiece cropped British Library.jpg | Abraham Bosse | https://commons.wikimedia.org/wiki/File:Leviathan_frontispiece_cropped_British_Library.jpg | CC0 |
+| concepts/monopoly-on-violence | A Guatemalan police officer, who is part of the Guatemalan Inter-Agency Border Unit, points his weapon at a simulated suspect to contain him during a vehicle checkpoint exercise at the Guatemalan military 130521-A-CL600-120.jpg | Kaye Richey | https://commons.wikimedia.org/wiki/File:A_Guatemalan_police_officer,_who_is_part_of_the_Guatemalan_Inter-Agency_Border_Unit,_points_his_weapon_at_a_simulated_suspect_to_contain_him_during_a_vehicle_checkpoint_exercise_at_the_Guatemalan_military_130521-A-CL600-120.jpg | Public domain |
+| concepts/weber-three-types-of-authority | Max Weber, 1918.jpg | Ernst Gottmann | https://commons.wikimedia.org/wiki/File:Max_Weber,_1918.jpg | Public domain |
+| concepts/cincinnatus-moment | K39 Cincinnaticus.jpg | Schurl50 | https://commons.wikimedia.org/wiki/File:K39_Cincinnaticus.jpg | CC BY-SA 4.0 |
+| concepts/gunboat-diplomacy | Épisode de l'expédition du Mexique en 1838 (cropped).jpg | Horace Vernet | https://commons.wikimedia.org/wiki/File:%C3%89pisode_de_l%27exp%C3%A9dition_du_Mexique_en_1838_(cropped).jpg | Public domain |
+| concepts/brinkmanship | Eisenhower002.JPG | Entomolo | https://commons.wikimedia.org/wiki/File:Eisenhower002.JPG | CC BY-SA 4.0 |
+| concepts/checks-and-balances | Charles Montesquieu.jpg | After Jacques-Antoine Dassier | https://commons.wikimedia.org/wiki/File:Charles_Montesquieu.jpg | Public domain |
+| concepts/mission-creep | Black Hawk Down Super64 over Mogadishu coast.jpg | ? | https://commons.wikimedia.org/wiki/File:Black_Hawk_Down_Super64_over_Mogadishu_coast.jpg | Public domain |
+| concepts/containment | Is this tomorrow.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Is_this_tomorrow.jpg | Public domain |
+| concepts/proxy-war | Soviet advisers planning military operations Angola.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Soviet_advisers_planning_military_operations_Angola.jpg | Public domain |
+| concepts/lame-duck | Male mallard duck 2.jpg | Acarpentier | https://commons.wikimedia.org/wiki/File:Male_mallard_duck_2.jpg | CC BY 3.0 |
+| concepts/scamper | Pencils hb.jpg | Original uploader was Dmgerman at en.wikipedia | https://commons.wikimedia.org/wiki/File:Pencils_hb.jpg | CC BY 3.0 |
+| concepts/lateral-thinking | Edward de Bono - The Hub Kings Cross 2009 15.jpg | Impact Hub | https://commons.wikimedia.org/wiki/File:Edward_de_Bono_-_The_Hub_Kings_Cross_2009_15.jpg | CC BY-SA 2.0 |
+| concepts/six-thinking-hats | Edward de Bono - The Hub Kings Cross 2009 13.jpg | Impact Hub | https://commons.wikimedia.org/wiki/File:Edward_de_Bono_-_The_Hub_Kings_Cross_2009_13.jpg | CC BY-SA 2.0 |
+| concepts/adjacent-possible | Stuart Kauffman.jpg | Teemu Rajala | https://commons.wikimedia.org/wiki/File:Stuart_Kauffman.jpg | CC BY 3.0 |
+| concepts/rubber-duck-debugging | Rubber duck assisting with debugging.jpg | Tom Morris | https://commons.wikimedia.org/wiki/File:Rubber_duck_assisting_with_debugging.jpg | CC BY-SA 3.0 |
+| concepts/constraints-breed-creativity | Theodor Seuss Geisel (01037v).jpg | Al Ravenna | https://commons.wikimedia.org/wiki/File:Theodor_Seuss_Geisel_(01037v).jpg | Public domain |
+| concepts/brainstorming | Brainstorming Customer Needs (2).jpg | Steveonmz | https://commons.wikimedia.org/wiki/File:Brainstorming_Customer_Needs_(2).jpg | CC BY-SA 4.0 |
+| concepts/design-thinking | Drawing, Stage Design- Curtain, The Workshop of Apollo, 1800–1805 (CH 18121681).jpg | Unknown artistUnknown artist | https://commons.wikimedia.org/wiki/File:Drawing,_Stage_Design-_Curtain,_The_Workshop_of_Apollo,_1800%E2%80%931805_(CH_18121681).jpg | Public domain |
+| concepts/mind-mapping | Cubital Fossa2.png | Maen K. Househ | https://commons.wikimedia.org/wiki/File:Cubital_Fossa2.png | CC BY-SA 3.0 |
+| concepts/functional-fixedness | Matches, a candle, a clock, and The Book - Flickr - kla4067.jpg | Ron Reiring from Inland Empire of Southern California, USA | https://commons.wikimedia.org/wiki/File:Matches,_a_candle,_a_clock,_and_The_Book_-_Flickr_-_kla4067.jpg | CC BY-SA 2.0 |
+| concepts/incubation-effect | Eurêka - Archimède.jpg | Giammaria Mazzucchelli / Pietro Scalvini / Carlo Orsolini | https://commons.wikimedia.org/wiki/File:Eur%C3%AAka_-_Archim%C3%A8de.jpg | Public domain |
+| concepts/einstellung-effect | British-soldiers-drinking-water-from-water-jars-in-Africa-142461474460.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:British-soldiers-drinking-water-from-water-jars-in-Africa-142461474460.jpg | Public domain |
+| concepts/triz | Foldable Smartphones.jpg | Ka Kit Pang | https://commons.wikimedia.org/wiki/File:Foldable_Smartphones.jpg | CC BY 3.0 |
+| concepts/biomimicry | Bur Macro BlackBg.jpg | Zephyris | https://commons.wikimedia.org/wiki/File:Bur_Macro_BlackBg.jpg | CC BY-SA 3.0 |
+| concepts/yes-and | 69-04-culture-comedy-improv-AngelicaSchwartz2 1000 667 90.jpg | Emshap | https://commons.wikimedia.org/wiki/File:69-04-culture-comedy-improv-AngelicaSchwartz2_1000_667_90.jpg | CC BY 4.0 |
+| concepts/analogical-thinking | Bohr atom model (mul).svg | Brighterorange | https://commons.wikimedia.org/wiki/File:Bohr_atom_model_(mul).svg | CC BY-SA 3.0 |
+| concepts/combinatorial-creativity | Mainz Gutenbergdenkmal 2016 (cropped).jpg | Kenneth C. Zirkel | https://commons.wikimedia.org/wiki/File:Mainz_Gutenbergdenkmal_2016_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/bisociation | Arthur Koestler (1969).jpg | Eric Koch for Anefo | https://commons.wikimedia.org/wiki/File:Arthur_Koestler_(1969).jpg | CC BY-SA 3.0 |
+| concepts/serendipity | Horace Walpole.jpg | Joshua Reynolds | https://commons.wikimedia.org/wiki/File:Horace_Walpole.jpg | Public domain |
+| concepts/reframing | Spalding Building, Portland, Oregon (2012) - 15.JPG | Another Believer | https://commons.wikimedia.org/wiki/File:Spalding_Building,_Portland,_Oregon_(2012)_-_15.JPG | CC BY-SA 3.0 |
+| concepts/how-might-we | Team Process Brainstorm Whiteboard in Blue Green Modern Professional Style.png | Sitorakamalova | https://commons.wikimedia.org/wiki/File:Team_Process_Brainstorm_Whiteboard_in_Blue_Green_Modern_Professional_Style.png | CC0 |
+| concepts/rapid-prototyping | 3dprinter.jpg | Rsabbatini at English Wikipedia | https://commons.wikimedia.org/wiki/File:3dprinter.jpg | CC BY-SA 3.0 |
+| concepts/crazy-eights | Design Sprints.png | Kadoictin | https://commons.wikimedia.org/wiki/File:Design_Sprints.png | CC BY-SA 4.0 |
+| concepts/quantity-over-quality | Traditional pottery in Nigeria (Ikpu ite) 19.jpg | Chukwukajustice | https://commons.wikimedia.org/wiki/File:Traditional_pottery_in_Nigeria_(Ikpu_ite)_19.jpg | CC BY-SA 4.0 |
+| concepts/insight-problem-solving | Domenico-Fetti Archimedes 1620.jpg | Domenico Fetti | https://commons.wikimedia.org/wiki/File:Domenico-Fetti_Archimedes_1620.jpg | Public domain |
+| concepts/means-ends-analysis | Herbert Simon, RIT NandE Vol13Num11 1981 Mar19 Complete.jpg | Rochester Institute of Technology | https://commons.wikimedia.org/wiki/File:Herbert_Simon,_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg | Public domain |
+| concepts/polya-problem-solving | ETH-BIB-Polya, Georg (1887-1985)-Portrait-Portr 13887-19-AL.tif | Unbekannt | https://commons.wikimedia.org/wiki/File:ETH-BIB-Polya,_Georg_(1887-1985)-Portrait-Portr_13887-19-AL.tif | Public domain |
+| concepts/pdca-cycle | PDCA Cycle.svg | Karn-b - Karn Bulsuk (http://www.bulsuk.com). Originally published at http://www.bulsuk.com/2009/02/taking-first-step-with-pdca.html | https://commons.wikimedia.org/wiki/File:PDCA_Cycle.svg | CC BY 4.0 |
+| concepts/design-sprint | Design Sprints.png | Kadoictin | https://commons.wikimedia.org/wiki/File:Design_Sprints.png | CC BY-SA 4.0 |
+| concepts/divide-and-conquer | Retrato de Julio César (26724093101) (cropped).jpg | Ángel M. Felicísimo from Mérida, España | https://commons.wikimedia.org/wiki/File:Retrato_de_Julio_C%C3%A9sar_(26724093101)_(cropped).jpg | Public domain |
+| concepts/user-personas | New Readers User persona - Femi - Nigeria.png | Reboot and the Wikimedia Foundation | https://commons.wikimedia.org/wiki/File:New_Readers_User_persona_-_Femi_-_Nigeria.png | CC BY-SA 3.0 |
+| concepts/storyboarding | Storyboard for The Radio Adventures of Dr. Floyd.jpg | https://www.flickr.com/photos/tmray02/ | https://commons.wikimedia.org/wiki/File:Storyboard_for_The_Radio_Adventures_of_Dr._Floyd.jpg | CC BY-SA 2.0 |
+| concepts/dry-principle | Xerox AltaLink C8045 photocopier.jpg | Baron Maddock | https://commons.wikimedia.org/wiki/File:Xerox_AltaLink_C8045_photocopier.jpg | CC BY 4.0 |
+| concepts/yagni-principle | Heiligengrabe, Kloster Stift zum Heiligengrabe, Abtei, Speiseraum -- 2017 -- 7082-8.jpg | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:Heiligengrabe,_Kloster_Stift_zum_Heiligengrabe,_Abtei,_Speiseraum_--_2017_--_7082-8.jpg | CC BY-SA 4.0 |
+| concepts/kiss-principle | Kiss - Keep it simple stupid.jpg | Jantusla | https://commons.wikimedia.org/wiki/File:Kiss_-_Keep_it_simple_stupid.jpg | CC BY-SA 3.0 |
+| concepts/moores-law | Moore's Law Transistor Count 1970-2020.png | Max Roser, Hannah Ritchie | https://commons.wikimedia.org/wiki/File:Moore%27s_Law_Transistor_Count_1970-2020.png | CC BY 4.0 |
+| concepts/murphys-law | LA LEY DE MURPHY.jpg | EgoVolo | https://commons.wikimedia.org/wiki/File:LA_LEY_DE_MURPHY.jpg | CC BY-SA 3.0 |
+| concepts/postels-law | Jon Postel sitting in office (cropped).jpg | Carl Malamud | https://commons.wikimedia.org/wiki/File:Jon_Postel_sitting_in_office_(cropped).jpg | CC BY 2.0 |
+| concepts/metcalfes-law | Metcalfe-Network-Effect.svg | Woody993 at English Wikipedia | https://commons.wikimedia.org/wiki/File:Metcalfe-Network-Effect.svg | CC0 |
+| concepts/technical-debt | Ward Cunningham - Commons-1 (cropped).jpg | Carrigg Photography for the Wikimedia Foundation | https://commons.wikimedia.org/wiki/File:Ward_Cunningham_-_Commons-1_(cropped).jpg | CC BY-SA 3.0 |
+| concepts/single-point-of-failure | Single Point of Failure.png | Charles Féval | https://commons.wikimedia.org/wiki/File:Single_Point_of_Failure.png | CC BY-SA 2.5 |
+| concepts/redundancy-engineering | PC-Netzteil (redundant).jpg | User Smial on de.wikipedia | https://commons.wikimedia.org/wiki/File:PC-Netzteil_(redundant).jpg | CC BY-SA 2.0 de |
+| concepts/separation-of-concerns | Centro de Formación Profesional (8001298786).jpg | Gobierno de la Ciudad de Buenos Aires from Ciudad Autónoma de Buenos Aires, Argentina | https://commons.wikimedia.org/wiki/File:Centro_de_Formaci%C3%B3n_Profesional_(8001298786).jpg | CC BY 2.0 |
+| concepts/fail-fast | Smoke detector.JPG | Tumi-1983 | https://commons.wikimedia.org/wiki/File:Smoke_detector.JPG | CC BY-SA 3.0 |
+| concepts/graceful-degradation | Flat tire edited size.jpg | Frenkieb from Netherlands | https://commons.wikimedia.org/wiki/File:Flat_tire_edited_size.jpg | CC BY 2.0 |
+| concepts/security-through-obscurity | Security through obscurity hiding a key on a car tyre.jpg | Sgroey | https://commons.wikimedia.org/wiki/File:Security_through_obscurity_hiding_a_key_on_a_car_tyre.jpg | CC BY-SA 4.0 |
+| concepts/bit-rot | Floppy disk 2009 G1.jpg | George Chernilevsky | https://commons.wikimedia.org/wiki/File:Floppy_disk_2009_G1.jpg | Public domain |
+| concepts/wirths-law | Niklaus Wirth, UrGU.jpg | Tyomitch | https://commons.wikimedia.org/wiki/File:Niklaus_Wirth,_UrGU.jpg | Copyrighted free use |
+| concepts/dogfooding | Belgium 2013 (11620905224).jpg | Bryan Ledgard | https://commons.wikimedia.org/wiki/File:Belgium_2013_(11620905224).jpg | CC BY 2.0 |
+| concepts/boy-scout-rule | Tent camping along the Sulayr trail in La Taha, Sierra Nevada National Park (DSCF5147).jpg | Trougnouf (Benoit Brummer) | https://commons.wikimedia.org/wiki/File:Tent_camping_along_the_Sulayr_trail_in_La_Taha,_Sierra_Nevada_National_Park_(DSCF5147).jpg | CC BY 4.0 |
+| concepts/yak-shaving | Sarlyk Yak2.jpg | Alexandr frolov | https://commons.wikimedia.org/wiki/File:Sarlyk_Yak2.jpg | CC BY-SA 4.0 |
+| concepts/principle-of-least-astonishment | Spalding Building, Portland, Oregon (2012) - 15.JPG | Another Believer | https://commons.wikimedia.org/wiki/File:Spalding_Building,_Portland,_Oregon_(2012)_-_15.JPG | CC BY-SA 3.0 |
+| concepts/linuss-law | LinuxCon Europe Linus Torvalds 03 (cropped).jpg | Krd (photo)Von Sprat (crop/extraction) | https://commons.wikimedia.org/wiki/File:LinuxCon_Europe_Linus_Torvalds_03_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/law-of-leaky-abstractions | Joel Spolsky 2014-06-18 (cropped).jpg | Katie Chan | https://commons.wikimedia.org/wiki/File:Joel_Spolsky_2014-06-18_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/race-condition | Race condition.svg | The original uploader was Sakurambo at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Race_condition.svg | CC BY-SA 3.0 |
+| concepts/caching | Cache,basic.svg | Traced by Stannered | https://commons.wikimedia.org/wiki/File:Cache,basic.svg | CC BY-SA 3.0 |
+| concepts/chaos-engineering | Quick Fire Drill 2.jpg | LadyPinayForever | https://commons.wikimedia.org/wiki/File:Quick_Fire_Drill_2.jpg | CC0 |
+| concepts/canary-release | GelbA.JPG | NEWSchr | https://commons.wikimedia.org/wiki/File:GelbA.JPG | CC BY-SA 4.0 |
+| concepts/feature-creep | Nuon-N2000-Remote-Control.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Nuon-N2000-Remote-Control.jpg | Public domain |
+| concepts/ninety-ninety-rule | Front doors in a home improvement store in the US 2.jpg | Stilfehler | https://commons.wikimedia.org/wiki/File:Front_doors_in_a_home_improvement_store_in_the_US_2.jpg | CC BY-SA 4.0 |
+| concepts/zero-trust | VTBS-luggage screening.JPG | User:Mattes | https://commons.wikimedia.org/wiki/File:VTBS-luggage_screening.JPG | Public domain |
+| concepts/vendor-lock-in | Cloud computing.svg | Sam Johnston | https://commons.wikimedia.org/wiki/File:Cloud_computing.svg | CC BY-SA 3.0 |
+| concepts/3-2-1-backup-rule | ST3320620AS.jpg | User5515 | https://commons.wikimedia.org/wiki/File:ST3320620AS.jpg | CC0 |
+| concepts/cunninghams-law | Ward Cunningham - Commons-1 (cropped).jpg | Carrigg Photography for the Wikimedia Foundation | https://commons.wikimedia.org/wiki/File:Ward_Cunningham_-_Commons-1_(cropped).jpg | CC BY-SA 3.0 |
+| concepts/hype-cycle | Gartner Hype Cycle.svg | Jeremy Kemp. | https://commons.wikimedia.org/wiki/File:Gartner_Hype_Cycle.svg | CC BY-SA 3.0 |
+| concepts/amaras-law | Roy Amara, RIT NandE Vol12Num31 1980 Sep25 Complete.jpg | Rochester Institute of Technology | https://commons.wikimedia.org/wiki/File:Roy_Amara,_RIT_NandE_Vol12Num31_1980_Sep25_Complete.jpg | Public domain |
+| concepts/clarkes-third-law | Arthur C. Clarke 1965 (cropped).jpg | ITU Pictures | https://commons.wikimedia.org/wiki/File:Arthur_C._Clarke_1965_(cropped).jpg | CC BY 2.0 |
+| concepts/latency-vs-bandwidth | Aerial photograph of a cargo ship.jpg | Wilfredo Rodríguez (Wilfredor) | https://commons.wikimedia.org/wiki/File:Aerial_photograph_of_a_cargo_ship.jpg | CC BY-SA 3.0 |
+| concepts/heisenbug | Werner Heisenberg Portrait (3x4 cropped).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Werner_Heisenberg_Portrait_(3x4_cropped).jpg | CC BY-SA 3.0 de |
+| concepts/spaghetti-code | 1816Filipino spaghetti 03.jpg | Judgefloro | https://commons.wikimedia.org/wiki/File:1816Filipino_spaghetti_03.jpg | CC0 |
+| concepts/interleaving | 2013 Australian Open - Guillaume Rufin.jpg | Brendan Dennis | https://commons.wikimedia.org/wiki/File:2013_Australian_Open_-_Guillaume_Rufin.jpg | CC BY-SA 3.0 |
+| concepts/chunking | Chess game Staunton No. 6 perfil view 8.jpg | Wilfredo Rodríguez (Wilfredor) | https://commons.wikimedia.org/wiki/File:Chess_game_Staunton_No._6_perfil_view_8.jpg | CC0 |
+| concepts/dual-coding-theory | Visual-Storytelling.jpg | Stellapark025 | https://commons.wikimedia.org/wiki/File:Visual-Storytelling.jpg | CC BY-SA 4.0 |
+| concepts/blooms-taxonomy | Baker woman's hands kneading bread dough.jpg | Shixart1985 | https://commons.wikimedia.org/wiki/File:Baker_woman%27s_hands_kneading_bread_dough.jpg | CC BY 2.0 |
+| concepts/pyramid-principle | Giza Pyramids during "Forever is Now" exhibition.jpg | Mona Hassan Abo-Abda | https://commons.wikimedia.org/wiki/File:Giza_Pyramids_during_%22Forever_is_Now%22_exhibition.jpg | CC BY-SA 4.0 |
+| concepts/golden-circle | Simon Sinek speaks to I MIG Marines (2) (cropped).jpg | Lance Cpl. Brendan Mullin | https://commons.wikimedia.org/wiki/File:Simon_Sinek_speaks_to_I_MIG_Marines_(2)_(cropped).jpg | Public domain |
+| concepts/star-method | Interviewees queueing for social worker interview at Xibeiwang Town (20220914080525).jpg | N509FZ | https://commons.wikimedia.org/wiki/File:Interviewees_queueing_for_social_worker_interview_at_Xibeiwang_Town_(20220914080525).jpg | CC BY-SA 4.0 |
+| concepts/heros-journey | Heroesjourney.svg | scan from an Unknown authorUnknown author
+
+publication by an / anonymous poster, in a thread, gave permission to use it. Re- Vectorization:  Slashme | https://commons.wikimedia.org/wiki/File:Heroesjourney.svg | Public domain |
+| concepts/three-act-structure | Jaws movie poster.jpg | Roger Kastel | https://commons.wikimedia.org/wiki/File:Jaws_movie_poster.jpg | Public domain |
+| concepts/show-dont-tell | Anton Chekhov 1889.jpg | V. Chekhovskii, Moscow | https://commons.wikimedia.org/wiki/File:Anton_Chekhov_1889.jpg | Public domain |
+| concepts/forgetting-curve | Forgetting curve decline.svg | The original uploader was Icez at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Forgetting_curve_decline.svg | CC0 |
+| concepts/levels-of-processing | Figure 38 01 05.jpg | CNX OpenStax | https://commons.wikimedia.org/wiki/File:Figure_38_01_05.jpg | CC BY 4.0 |
+| concepts/generation-effect | Student matching cloze terms on smartboard.jpg | Laurie Sullivan | https://commons.wikimedia.org/wiki/File:Student_matching_cloze_terms_on_smartboard.jpg | CC BY 2.0 |
+| concepts/peg-system | Month - Knuckles (en).svg | Tijmen Stam / IIVQ | https://commons.wikimedia.org/wiki/File:Month_-_Knuckles_(en).svg | CC BY-SA 3.0 |
+| concepts/cognitive-load-theory | Wikidata Lab VIII 2018 051.jpg | (CC-BY-SA-4.0) | https://commons.wikimedia.org/wiki/File:Wikidata_Lab_VIII_2018_051.jpg | CC BY-SA 4.0 |
+| concepts/zone-of-proximal-development | Zone of proximal development.svg | Dcoetzee | https://commons.wikimedia.org/wiki/File:Zone_of_proximal_development.svg | CC0 |
+| concepts/sapir-whorf-hypothesis | Edward Sapir.jpg | unnkown | https://commons.wikimedia.org/wiki/File:Edward_Sapir.jpg | Public domain |
+| concepts/encoding-specificity-principle | Scuba diver SCTLD antibiotic paste.png | Joe Snyder/NOAA | https://commons.wikimedia.org/wiki/File:Scuba_diver_SCTLD_antibiotic_paste.png | Public domain |
+| concepts/tip-of-the-tongue-phenomenon | Memory.gif | Bernhard Wenzl | https://commons.wikimedia.org/wiki/File:Memory.gif | CC BY-SA 3.0 |
+| concepts/misinformation-effect | Elizabeth Loftus-TAM 9-July 2011.JPG | BDEngler | https://commons.wikimedia.org/wiki/File:Elizabeth_Loftus-TAM_9-July_2011.JPG | CC BY-SA 3.0 |
+| concepts/flashbulb-memory | WTC smoking on 9-11.jpeg | Flickr user Michael Foran | https://commons.wikimedia.org/wiki/File:WTC_smoking_on_9-11.jpeg | CC BY 2.0 |
+| concepts/cocktail-party-effect | Patrón cocktail bar (5807919992).jpg | Financial Times | https://commons.wikimedia.org/wiki/File:Patr%C3%B3n_cocktail_bar_(5807919992).jpg | CC BY 2.0 |
+| concepts/save-the-cat | Beauty and Beast script Cocteau.jpg | SiefkinDR | https://commons.wikimedia.org/wiki/File:Beauty_and_Beast_script_Cocteau.jpg | CC BY-SA 4.0 |
+| concepts/freytags-pyramid | Die Gartenlaube (1886) b 501.jpg | various | https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1886)_b_501.jpg | Public domain |
+| concepts/in-medias-res | Fragment Odyssee 2245 2.jpg | Zunkir | https://commons.wikimedia.org/wiki/File:Fragment_Odyssee_2245_2.jpg | CC BY-SA 4.0 |
+| concepts/inverted-pyramid-journalism | Inverted pyramid 2.svg | Inverted pyramid.jpg: The Air Force Departmental Publishing Office (AFDPO) / derivative work: Makeemlighter | https://commons.wikimedia.org/wiki/File:Inverted_pyramid_2.svg | Public domain |
+| concepts/orwells-six-rules | George Orwell press photo.jpg | Branch of the National Union of Journalists (BNUJ). | https://commons.wikimedia.org/wiki/File:George_Orwell_press_photo.jpg | Public domain |
+| concepts/kill-your-darlings | Carl Van Vechten - William Faulkner (greyscale and cropped).jpg | Carl Van Vechten | https://commons.wikimedia.org/wiki/File:Carl_Van_Vechten_-_William_Faulkner_(greyscale_and_cropped).jpg | Public domain |
+| concepts/cornell-note-taking | Cornell note system.jpg | WikiLinuz | https://commons.wikimedia.org/wiki/File:Cornell_note_system.jpg | CC0 |
+| concepts/zettelkasten | Zettelkasten (514941699).jpg | Kai Schreiber from Münster, Germany | https://commons.wikimedia.org/wiki/File:Zettelkasten_(514941699).jpg | CC BY-SA 2.0 |
+| concepts/sq3r-method | Cornell syllabuses for Physics 112 and Physics 213 and Halliday and Resnick textbook used by both.jpg | Jonathan Schilling | https://commons.wikimedia.org/wiki/File:Cornell_syllabuses_for_Physics_112_and_Physics_213_and_Halliday_and_Resnick_textbook_used_by_both.jpg | CC BY-SA 4.0 |
+| concepts/socratic-method | Marcello Bacciarelli - Alcibiades Being Taught by Socrates, 1776-77 crop.jpg | Marcello Bacciarelli | https://commons.wikimedia.org/wiki/File:Marcello_Bacciarelli_-_Alcibiades_Being_Taught_by_Socrates,_1776-77_crop.jpg | CC BY-SA 4.0 |
+| concepts/comprehensible-input | Comprehensible input hypothesis.png | Shrebadegge | https://commons.wikimedia.org/wiki/File:Comprehensible_input_hypothesis.png | CC0 |
+| concepts/shu-ha-ri | Shuhari.svg | Jim McKeeth | https://commons.wikimedia.org/wiki/File:Shuhari.svg | CC BY-SA 4.0 |
+| concepts/hemingway-bridge | ErnestHemingway.jpg | Lloyd Arnold | https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg | Public domain |
+| concepts/fixed-schedule-productivity | Husainabad Clock Tower on a clear evening (May 2017).jpg | Prabhat1729 | https://commons.wikimedia.org/wiki/File:Husainabad_Clock_Tower_on_a_clear_evening_(May_2017).jpg | CC BY-SA 4.0 |
+| concepts/single-tasking | 膝にPC 右手にガラケー 2011 (5861970938).jpg | Takamorry from Fukui, Japan | https://commons.wikimedia.org/wiki/File:%E8%86%9D%E3%81%ABPC_%E5%8F%B3%E6%89%8B%E3%81%AB%E3%82%AC%E3%83%A9%E3%82%B1%E3%83%BC_2011_(5861970938).jpg | CC BY-SA 2.0 |
+| concepts/buffer-time | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/quick-wins | FikFap.jpg | Joseph Ron | https://commons.wikimedia.org/wiki/File:FikFap.jpg | Public domain |
+| concepts/backward-planning | Backward Design Model.svg | Original: w:User:S thibeau  SVG: w:User:Kiril kovachev | https://commons.wikimedia.org/wiki/File:Backward_Design_Model.svg | Public domain |
+| concepts/self-imposed-deadlines | Dan Ariely January 2019 (cropped).jpg | Yael Zur, for Tel Aviv University Alumni Organization | https://commons.wikimedia.org/wiki/File:Dan_Ariely_January_2019_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/weekly-review | Working on a planning session with stationery items, notebook, and colorful pencils on a wooden desk.jpg | Shixart1985 | https://commons.wikimedia.org/wiki/File:Working_on_a_planning_session_with_stationery_items,_notebook,_and_colorful_pencils_on_a_wooden_desk.jpg | CC BY 2.0 |
+| concepts/mind-sweep | Notebooks.jpg | L.Marie | https://commons.wikimedia.org/wiki/File:Notebooks.jpg | CC BY 2.0 |
+| concepts/next-action | Homework checklist and pen (21117770619).jpg | Personal Creations | https://commons.wikimedia.org/wiki/File:Homework_checklist_and_pen_(21117770619).jpg | CC BY 2.0 |
+| concepts/someday-maybe-list | Traditional pottery in Nigeria (Ikpu ite) 19.jpg | Chukwukajustice | https://commons.wikimedia.org/wiki/File:Traditional_pottery_in_Nigeria_(Ikpu_ite)_19.jpg | CC BY-SA 4.0 |
+| concepts/four-ds-do-delegate-defer-delete | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/big-rocks-first | Stephen Covey 174-CD-L05-03-02A-002 (cropped).jpg | Neshan H. Naltchayan | https://commons.wikimedia.org/wiki/File:Stephen_Covey_174-CD-L05-03-02A-002_(cropped).jpg | Public domain |
+| concepts/abcde-method | Brian Tracy (4005302419) (cropped).jpg | Daniel Wikberg | https://commons.wikimedia.org/wiki/File:Brian_Tracy_(4005302419)_(cropped).jpg | CC BY 2.0 |
+| concepts/day-theming | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/flowtime-technique | Il pomodoro.jpg | The original uploader was Erato at Italian Wikinews. | https://commons.wikimedia.org/wiki/File:Il_pomodoro.jpg | CC BY-SA 3.0 |
+| concepts/time-audit | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/bullet-journal-method | Bullet-Journal-by-Matt-Ragland.jpg | Matt Ragland | https://commons.wikimedia.org/wiki/File:Bullet-Journal-by-Matt-Ragland.jpg | Copyrighted free use |
+| concepts/para-method | Dir command in Windows Command Prompt.png | Loadmaster (David R. Tribble)
+
+
+
+
+
+
+This image was made by Loadmaster (David R. Tribble).
+Email the author:  David R. Tribble
+Also see my personal gallery at Google Photos | https://commons.wikimedia.org/wiki/File:Dir_command_in_Windows_Command_Prompt.png | Public domain |
+| concepts/woop-method | Nike Running Shoes.jpg | GautamSudhanshu | https://commons.wikimedia.org/wiki/File:Nike_Running_Shoes.jpg | CC BY-SA 4.0 |
+| concepts/the-one-thing-focusing-question | The ruined abbeys of Yorkshire (1883) (14776838364).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:The_ruined_abbeys_of_Yorkshire_(1883)_(14776838364).jpg | No restrictions |
+| concepts/daily-highlight | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/1-3-5-rule | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/horizons-of-focus | View from New Horizon Trail in Quartz Mountain Nature Park.jpg | Andrewdubs1 | https://commons.wikimedia.org/wiki/File:View_from_New_Horizon_Trail_in_Quartz_Mountain_Nature_Park.jpg | CC BY-SA 4.0 |
+| concepts/tickler-file | 43foldersexample.jpg | Vlauria at English Wikipedia | https://commons.wikimedia.org/wiki/File:43foldersexample.jpg | Public domain |
+| concepts/waiting-for-list | Ceiling Clock, Amtrak Waiting Room (Gentlemen's Lounge), Cincinnati Union Terminal, Queensgate, Cincinnati, OH (33654647318).jpg | Warren LeMay from Cincinnati, OH, United States | https://commons.wikimedia.org/wiki/File:Ceiling_Clock,_Amtrak_Waiting_Room_(Gentlemen%27s_Lounge),_Cincinnati_Union_Terminal,_Queensgate,_Cincinnati,_OH_(33654647318).jpg | CC0 |
+| concepts/gantt-chart | GanttChartAnatomy.svg | GanttChartAnatomy.png: Original uploader was Garrybooker at en.wikipedia
+Later versions were uploaded by Abdull at en.wikipedia.
+
+derivative work: Malyszkz (talk) | https://commons.wikimedia.org/wiki/File:GanttChartAnatomy.svg | Public domain |
+| concepts/meeting-free-days | Sitzung von Wiki Loves Broadcast im Kontor Hamburg.jpg | Wikiolo | https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg | CC BY-SA 4.0 |
+| concepts/wip-limits | Kanban principles.svg | Kanban_principles.jpg: Jean-Baptiste Waldner
+derivative work: Jbarta | https://commons.wikimedia.org/wiki/File:Kanban_principles.svg | CC BY-SA 2.5 |
+| concepts/pseudo-productivity | EFTA00002465 - Cluttered desk with a closed Toshiba laptop papers books and office supplies.jpg | Federal Bureau of Investigation | https://commons.wikimedia.org/wiki/File:EFTA00002465_-_Cluttered_desk_with_a_closed_Toshiba_laptop_papers_books_and_office_supplies.jpg | Public domain |
+| concepts/zen-to-done | Leo Babauta (5085836254).jpg | Bill Rice from Flat Rock, MI, USA | https://commons.wikimedia.org/wiki/File:Leo_Babauta_(5085836254).jpg | CC BY 2.0 |
+| concepts/buy-back-your-time | Outsourcing.png | Catboy69 | https://commons.wikimedia.org/wiki/File:Outsourcing.png | CC0 |
+| concepts/next-action-contexts | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/done-list | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/task-triage | Mölndals sjukhus provtagningstält 2020.jpg | Vogler | https://commons.wikimedia.org/wiki/File:M%C3%B6lndals_sjukhus_provtagningst%C3%A4lt_2020.jpg | CC BY-SA 4.0 |
+| concepts/miracle-morning | Morning, just after sunrise, Namibia.jpg | Olga Ernst | https://commons.wikimedia.org/wiki/File:Morning,_just_after_sunrise,_Namibia.jpg | CC BY-SA 4.0 |
+| concepts/three-point-estimation | Pert chart colored.svg | Pert_chart_colored.gif: Original uploader was Jeremykemp at en.wikipedia
+derivative work: Rehua (talk) | https://commons.wikimedia.org/wiki/File:Pert_chart_colored.svg | Public domain |
+| concepts/definition-of-done | Scrum Agile events.png | Stefan Morcov | https://commons.wikimedia.org/wiki/File:Scrum_Agile_events.png | CC BY-SA 4.0 |
+| concepts/12-week-year | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/annual-review | Woman writes in a notebook while sitting on a chair.jpg | Shixart1985 | https://commons.wikimedia.org/wiki/File:Woman_writes_in_a_notebook_while_sitting_on_a_chair.jpg | CC BY 2.0 |
+| concepts/ideal-week | Calendar (part of a set) MET DP-13486-011.jpg | Asprey | https://commons.wikimedia.org/wiki/File:Calendar_(part_of_a_set)_MET_DP-13486-011.jpg | CC0 |
+| concepts/law-of-triviality | Cyril Northcote Parkinson 1961.jpg | Wim van Rossem for Anefo | https://commons.wikimedia.org/wiki/File:Cyril_Northcote_Parkinson_1961.jpg | CC BY-SA 3.0 nl |
+| concepts/triple-constraint | Project-triangle-en.svg | Mapto | https://commons.wikimedia.org/wiki/File:Project-triangle-en.svg | Public domain |
+| concepts/paired-comparison-analysis | Stick figure - choice.jpg | Obsidian Soul | https://commons.wikimedia.org/wiki/File:Stick_figure_-_choice.jpg | CC BY-SA 3.0 |
+| concepts/contingency-planning | ISS impact risk.jpg | National Aeronautics and Space Administration (NASA):
+
+NASA Johnson Space Center
+Orbital Debris Program Office | https://commons.wikimedia.org/wiki/File:ISS_impact_risk.jpg | Public domain |
+| concepts/distraction-list | Il pomodoro.jpg | The original uploader was Erato at Italian Wikinews. | https://commons.wikimedia.org/wiki/File:Il_pomodoro.jpg | CC BY-SA 3.0 |
+| concepts/weekly-sprint | Scrum Agile events.png | Stefan Morcov | https://commons.wikimedia.org/wiki/File:Scrum_Agile_events.png | CC BY-SA 4.0 |
+| concepts/deep-work-philosophies | DFC 6355 Inside a converted aircraft fuselage in Map Ta Phut Rayong Thailand now repurposed as a quiet workspace with purple carpeting rows of airline seats and a central reception desk.jpg | PattayaPatrol | https://commons.wikimedia.org/wiki/File:DFC_6355_Inside_a_converted_aircraft_fuselage_in_Map_Ta_Phut_Rayong_Thailand_now_repurposed_as_a_quiet_workspace_with_purple_carpeting_rows_of_airline_seats_and_a_central_reception_desk.jpg | CC BY-SA 4.0 |
+| concepts/deal-framework | Tim Ferriss.jpg | Todd White | https://commons.wikimedia.org/wiki/File:Tim_Ferriss.jpg | CC BY-SA 4.0 |
+| concepts/habit-loop | Good Habits (Abby the Pup).jpg | AbbythePup | https://commons.wikimedia.org/wiki/File:Good_Habits_(Abby_the_Pup).jpg | CC BY-SA 4.0 |
+| concepts/identity-based-habits | James Clear in 2010.jpg | James Clear | https://commons.wikimedia.org/wiki/File:James_Clear_in_2010.jpg | CC BY-SA 4.0 |
+| concepts/two-minute-rule | Good Habits (Abby the Pup).jpg | AbbythePup | https://commons.wikimedia.org/wiki/File:Good_Habits_(Abby_the_Pup).jpg | CC BY-SA 4.0 |
+| concepts/ego-depletion | Roy Baumeister.jpg | ZURICH.MINDS | https://commons.wikimedia.org/wiki/File:Roy_Baumeister.jpg | CC BY-SA 3.0 |
+| concepts/premack-principle | Childs' rare flowers, vegetables, and fruits (1904) (20613887911).jpg | John Lewis Childs (Firm);
+
+Henry G. Gilbert Nursery and Seed Trade Catalog Collection | https://commons.wikimedia.org/wiki/File:Childs%27_rare_flowers,_vegetables,_and_fruits_(1904)_(20613887911).jpg | No restrictions |
+| concepts/fresh-start-effect | Postcards2CardsNewYearsResolution1915.jpg | not known; one on left is published by "Chatauqua Press", as stated near the bottom of the card in tiny type | https://commons.wikimedia.org/wiki/File:Postcards2CardsNewYearsResolution1915.jpg | Public domain |
+| concepts/four-laws-of-behavior-change | Good Habits (Abby the Pup).jpg | AbbythePup | https://commons.wikimedia.org/wiki/File:Good_Habits_(Abby_the_Pup).jpg | CC BY-SA 4.0 |
+| concepts/tiny-habits | 2017 portrait BJ Fogg.jpg | Wikiwisesw | https://commons.wikimedia.org/wiki/File:2017_portrait_BJ_Fogg.jpg | CC BY-SA 4.0 |
+| concepts/stages-of-change | Transtheoretical Model - Stages of change.jpg | A8younan | https://commons.wikimedia.org/wiki/File:Transtheoretical_Model_-_Stages_of_change.jpg | CC BY-SA 3.0 |
+| concepts/abstinence-violation-effect | Pretty First Birthday Cupcake (4996225486).jpg | Clever Cupcakes from Montreal, Canada | https://commons.wikimedia.org/wiki/File:Pretty_First_Birthday_Cupcake_(4996225486).jpg | CC BY 2.0 |
+| concepts/never-miss-twice | Good Habits (Abby the Pup).jpg | AbbythePup | https://commons.wikimedia.org/wiki/File:Good_Habits_(Abby_the_Pup).jpg | CC BY-SA 4.0 |
+| concepts/goldilocks-rule | Scout Girl in Concentration.jpg | Randy | https://commons.wikimedia.org/wiki/File:Scout_Girl_in_Concentration.jpg | CC BY 2.0 |
+| concepts/environment-design | Fruit bowl paityns kitchen.jpg | Psnc6 | https://commons.wikimedia.org/wiki/File:Fruit_bowl_paityns_kitchen.jpg | CC BY-SA 4.0 |
+| concepts/keystone-habits | Alcoa logo (2016).svg | Alcoa | https://commons.wikimedia.org/wiki/File:Alcoa_logo_(2016).svg | Public domain |
+| concepts/habit-discontinuity-hypothesis | Julien Demenagement 1876.jpg | Henri Julien (1852-1908) | https://commons.wikimedia.org/wiki/File:Julien_Demenagement_1876.jpg | Public domain |
+| concepts/extinction-burst | ExtinctionCurve.jpg | LieSpotter | https://commons.wikimedia.org/wiki/File:ExtinctionCurve.jpg | CC0 |
+| concepts/delayed-gratification | Marshmallows.JPG | Smith609 | https://commons.wikimedia.org/wiki/File:Marshmallows.JPG | CC BY-SA 3.0 |
+| concepts/golden-rule-of-habit-change | CandiesVendingMachine1952.jpg | Minnesota Historical Society | https://commons.wikimedia.org/wiki/File:CandiesVendingMachine1952.jpg | CC BY-SA 2.0 |
+| concepts/self-monitoring | Omron HJ112.jpg | Arthbkins at English Wikipedia | https://commons.wikimedia.org/wiki/File:Omron_HJ112.jpg | Public domain |
+| concepts/intention-behavior-gap | Amsterdam - Gymnasium - 0591.jpg | Jorge Royan | https://commons.wikimedia.org/wiki/File:Amsterdam_-_Gymnasium_-_0591.jpg | CC BY-SA 3.0 |
+| concepts/wanting-vs-liking | Dopamine 3D ball.png | Jynto (talk) | https://commons.wikimedia.org/wiki/File:Dopamine_3D_ball.png | CC0 |
+| concepts/systems-vs-goals | BSK CSOB MARATON046 (33791445325).jpg | Bratislavská župa from Bratislava, Slovakia | https://commons.wikimedia.org/wiki/File:BSK_CSOB_MARATON046_(33791445325).jpg | CC BY 2.0 |
+| concepts/66-days-habit-formation | Good Habits (Abby the Pup).jpg | AbbythePup | https://commons.wikimedia.org/wiki/File:Good_Habits_(Abby_the_Pup).jpg | CC BY-SA 4.0 |
+| concepts/four-tendencies | 9.21.14GretchenRubinByLuigiNovi1.jpg | Luigi Novi | https://commons.wikimedia.org/wiki/File:9.21.14GretchenRubinByLuigiNovi1.jpg | CC BY 3.0 |
+| concepts/bright-lines | 9.21.14GretchenRubinByLuigiNovi1.jpg | Luigi Novi | https://commons.wikimedia.org/wiki/File:9.21.14GretchenRubinByLuigiNovi1.jpg | CC BY 3.0 |
+| concepts/shaping | B.F. Skinner at Harvard circa 1950 (cropped).jpg | Silly rabbit | https://commons.wikimedia.org/wiki/File:B.F._Skinner_at_Harvard_circa_1950_(cropped).jpg | CC BY 3.0 |
+| concepts/i-will-i-wont-i-want | Ulysses and the Sirens by H.J. Draper.jpg | Herbert James Draper | https://commons.wikimedia.org/wiki/File:Ulysses_and_the_Sirens_by_H.J._Draper.jpg | Public domain |
+| concepts/reward-prediction-error | Woman drinking water.jpg | Kristiaan from Haarlem, The Netherlands | https://commons.wikimedia.org/wiki/File:Woman_drinking_water.jpg | CC BY 2.0 |
+| concepts/classical-conditioning | Dog clicker training.jpg | Elf (Ellen Levy Finch) at en.wikipedia | https://commons.wikimedia.org/wiki/File:Dog_clicker_training.jpg | CC BY-SA 3.0 |
+| concepts/willpower-beliefs | Carol Dweck for Innovation documentary.jpg | Satheesh Gopalan | https://commons.wikimedia.org/wiki/File:Carol_Dweck_for_Innovation_documentary.jpg | CC BY-SA 3.0 |
+| concepts/habit-scorecard | Good Habits (Abby the Pup).jpg | AbbythePup | https://commons.wikimedia.org/wiki/File:Good_Habits_(Abby_the_Pup).jpg | CC BY-SA 4.0 |
+| concepts/habit-reversal-training | Nailbitebad.jpg | Avexdevil at English Wikipedia | https://commons.wikimedia.org/wiki/File:Nailbitebad.jpg | Public domain |
+| concepts/five-people-rule | Jim rohn.jpg | Tajul Islam Apurbo | https://commons.wikimedia.org/wiki/File:Jim_rohn.jpg | CC BY-SA 4.0 |
+| concepts/celebration-shine | 2017 portrait BJ Fogg.jpg | Wikiwisesw | https://commons.wikimedia.org/wiki/File:2017_portrait_BJ_Fogg.jpg | CC BY-SA 4.0 |
+| concepts/process-simulation | Donboscocambodia0001.JPG | Albeiro Rodas - albeiror24@gmail.com | https://commons.wikimedia.org/wiki/File:Donboscocambodia0001.JPG | Public domain |
+| concepts/contingency-management | Army Voucher.jpg | ? | https://commons.wikimedia.org/wiki/File:Army_Voucher.jpg | Public domain |
+| concepts/gamification | AdEO Adult Educator Online - Five steps to get a badge.png | Nordplus project Open Badges for Adult Educators. | https://commons.wikimedia.org/wiki/File:AdEO_Adult_Educator_Online_-_Five_steps_to_get_a_badge.png | CC BY-SA 4.0 |
+| concepts/accountability-partner | US Army 52782 Mentoring the next generation.jpg | Courtesy photo | https://commons.wikimedia.org/wiki/File:US_Army_52782_Mentoring_the_next_generation.jpg | Public domain |
+| concepts/action-precedes-motivation | Schoolgirls in Bamozai.JPG | Capt. John Severns, U.S. Air Force | https://commons.wikimedia.org/wiki/File:Schoolgirls_in_Bamozai.JPG | Public domain |
+| concepts/emotional-eating | Chicken Noodle Soup US.jpg | Nichijyou123 | https://commons.wikimedia.org/wiki/File:Chicken_Noodle_Soup_US.jpg | CC BY-SA 4.0 |
+| concepts/positive-reinforcement | B.F. Skinner at Harvard circa 1950 (cropped).jpg | Silly rabbit | https://commons.wikimedia.org/wiki/File:B.F._Skinner_at_Harvard_circa_1950_(cropped).jpg | CC BY 3.0 |
+| concepts/relapse-prevention-plan | Wedding Glasses (4005789482).jpg | Rennett Stowe from USA | https://commons.wikimedia.org/wiki/File:Wedding_Glasses_(4005789482).jpg | CC BY 2.0 |
+| concepts/guilt-vs-shame | Glasgow Botanic Gardens. Kibble Palace. Edwin Roscoe Mullins - 'Cain' (c. 1899).jpg | Daniel Naczk | https://commons.wikimedia.org/wiki/File:Glasgow_Botanic_Gardens._Kibble_Palace._Edwin_Roscoe_Mullins_-_%27Cain%27_(c._1899).jpg | CC BY-SA 4.0 |
+| concepts/small-wins | StepStones4956.jpg | The original uploader was Leonard G. at English Wikipedia. | https://commons.wikimedia.org/wiki/File:StepStones4956.jpg | CC SA 1.0 |
+| concepts/twenty-second-rule | Shawn Achor by Gage Skidmore.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Shawn_Achor_by_Gage_Skidmore.jpg | CC BY-SA 3.0 |
+| concepts/cognitive-load-and-self-control | Chocolate fudge cake.jpg | Tracy Hunter from Kabul,, Afghanistan | https://commons.wikimedia.org/wiki/File:Chocolate_fudge_cake.jpg | CC BY 2.0 |
+| concepts/abc-model-of-behavior | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/choice-bracketing | George Loewenstein (2012).jpg | MeJudice | https://commons.wikimedia.org/wiki/File:George_Loewenstein_(2012).jpg | CC BY 3.0 |
+| concepts/question-behavior-effect | Papeletareferendum2006.jpg | Electoral Tribunal, Panama | https://commons.wikimedia.org/wiki/File:Papeletareferendum2006.jpg | Public domain |
+| concepts/social-contagion-of-habits | Social Network Analysis Visualization.png | Martin Grandjean | https://commons.wikimedia.org/wiki/File:Social_Network_Analysis_Visualization.png | CC BY-SA 3.0 |
+| concepts/attention-residue | Scout Girl in Concentration.jpg | Randy | https://commons.wikimedia.org/wiki/File:Scout_Girl_in_Concentration.jpg | CC BY 2.0 |
+| concepts/inattentional-blindness | Gorilla suit (Cut out) Kopie.jpg | internets dairy
+derivative work: MagentaGreen | https://commons.wikimedia.org/wiki/File:Gorilla_suit_(Cut_out)_Kopie.jpg | CC BY 2.0 |
+| concepts/attention-restoration-theory | Noun Brain Nithinan 2452319.svg | Nithinan Tatah, TH | https://commons.wikimedia.org/wiki/File:Noun_Brain_Nithinan_2452319.svg | CC BY 4.0 |
+| concepts/five-second-rule | 2010-07-20 Black windup alarm clock face.jpg | Sun Ladder | https://commons.wikimedia.org/wiki/File:2010-07-20_Black_windup_alarm_clock_face.jpg | CC BY-SA 3.0 |
+| concepts/procrastination-equation | Procrastination - do it.jpg | Vic | https://commons.wikimedia.org/wiki/File:Procrastination_-_do_it.jpg | CC BY 2.0 |
+| concepts/structured-procrastination | John Perry.jpg | keaswaran | https://commons.wikimedia.org/wiki/File:John_Perry.jpg | CC BY-SA 2.0 |
+| concepts/ugh-field | Procrastination - do it.jpg | Vic | https://commons.wikimedia.org/wiki/File:Procrastination_-_do_it.jpg | CC BY 2.0 |
+| concepts/attention-economy | Herbert Simon, RIT NandE Vol13Num11 1981 Mar19 Complete.jpg | Rochester Institute of Technology | https://commons.wikimedia.org/wiki/File:Herbert_Simon,_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg | Public domain |
+| concepts/variable-rewards | B.F. Skinner at Harvard circa 1950 (cropped).jpg | Silly rabbit | https://commons.wikimedia.org/wiki/File:B.F._Skinner_at_Harvard_circa_1950_(cropped).jpg | CC BY 3.0 |
+| concepts/digital-minimalism | Wikipedia homepage on a large Android phone, 2015-04-16.jpg | Sage Ross | https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg | CC BY-SA 4.0 |
+| concepts/brain-drain-effect | Wikipedia homepage on a large Android phone, 2015-04-16.jpg | Sage Ross | https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg | CC BY-SA 4.0 |
+| concepts/decision-fatigue | REMA 1000 Supermarket interior grocery store Tønsberg, Norway 2017-11-03 cashier checkout e.jpg | Wolfmann | https://commons.wikimedia.org/wiki/File:REMA_1000_Supermarket_interior_grocery_store_T%C3%B8nsberg,_Norway_2017-11-03_cashier_checkout_e.jpg | CC BY-SA 4.0 |
+| concepts/mind-wandering | Daydreaming Gentleman.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Daydreaming_Gentleman.jpg | Public domain |
+| concepts/inbox-zero | Merlinmannwwdc2007.jpg | en:User:Grahamballantyne | https://commons.wikimedia.org/wiki/File:Merlinmannwwdc2007.jpg | CC BY-SA 3.0 |
+| concepts/mere-urgency-effect | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/digital-sabbath | Emoji u1f4f5.svg | Google | https://commons.wikimedia.org/wiki/File:Emoji_u1f4f5.svg | Apache License 2.0 |
+| concepts/four-energy-dimensions | Fuel gauge (Toyota Corolla).jpg | Petar Milošević | https://commons.wikimedia.org/wiki/File:Fuel_gauge_(Toyota_Corolla).jpg | CC BY-SA 4.0 |
+| concepts/peak-trough-rebound | Daniel H. Pink (cropped).jpg | Dhpmccullought | https://commons.wikimedia.org/wiki/File:Daniel_H._Pink_(cropped).jpg | CC BY-SA 3.0 |
+| concepts/time-famine | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/slow-productivity | British School - Writer in Eighteenth-Century Dress Seated at a Desk - WAG 2405 - Walker Art Gallery.jpg | anonymous | https://commons.wikimedia.org/wiki/File:British_School_-_Writer_in_Eighteenth-Century_Dress_Seated_at_a_Desk_-_WAG_2405_-_Walker_Art_Gallery.jpg | Public domain |
+| concepts/doomscrolling | Scrolling on phone (cropped again).jpg | Japanexperterna.se | https://commons.wikimedia.org/wiki/File:Scrolling_on_phone_(cropped_again).jpg | CC BY-SA 2.0 |
+| concepts/monotasking | 膝にPC 右手にガラケー 2011 (5861970938).jpg | Takamorry from Fukui, Japan | https://commons.wikimedia.org/wiki/File:%E8%86%9D%E3%81%ABPC_%E5%8F%B3%E6%89%8B%E3%81%AB%E3%82%AC%E3%83%A9%E3%82%B1%E3%83%BC_2011_(5861970938).jpg | CC BY-SA 2.0 |
+| concepts/productive-boredom | Souvenir Seller - Moscow - Russia cropped.JPG | Adam Jones Adam63, cropped/retouched by User:Dcoetzee | https://commons.wikimedia.org/wiki/File:Souvenir_Seller_-_Moscow_-_Russia_cropped.JPG | CC BY-SA 3.0 |
+| concepts/student-syndrome | Procrastination - do it.jpg | Vic | https://commons.wikimedia.org/wiki/File:Procrastination_-_do_it.jpg | CC BY 2.0 |
+| concepts/phubbing | Text hug (16232940323).jpg | Matt Brown from London, England | https://commons.wikimedia.org/wiki/File:Text_hug_(16232940323).jpg | CC BY 2.0 |
+| concepts/shiny-object-syndrome | Brouette Vespa.jpg | A1AA1A | https://commons.wikimedia.org/wiki/File:Brouette_Vespa.jpg | CC BY-SA 4.0 |
+| concepts/cognitive-offloading | Notebooks.jpg | L.Marie | https://commons.wikimedia.org/wiki/File:Notebooks.jpg | CC BY 2.0 |
+| concepts/instant-gratification-monkey | Procrastination - do it.jpg | Vic | https://commons.wikimedia.org/wiki/File:Procrastination_-_do_it.jpg | CC BY 2.0 |
+| concepts/panic-monster | Procrastination - do it.jpg | Vic | https://commons.wikimedia.org/wiki/File:Procrastination_-_do_it.jpg | CC BY 2.0 |
+| concepts/abstainers-vs-moderators | 9.21.14GretchenRubinByLuigiNovi1.jpg | Luigi Novi | https://commons.wikimedia.org/wiki/File:9.21.14GretchenRubinByLuigiNovi1.jpg | CC BY 3.0 |
+| concepts/information-diet | NYTimes-Page1-11-11-1918.jpg | Charles Ransom Miller | https://commons.wikimedia.org/wiki/File:NYTimes-Page1-11-11-1918.jpg | Public domain |
+| concepts/microbreaks | NoonDayRestWomenAlfredTPalmer.jpg | Alfred T. Palmer | https://commons.wikimedia.org/wiki/File:NoonDayRestWomenAlfredTPalmer.jpg | Public domain |
+| concepts/self-interruption | Scout Girl in Concentration.jpg | Randy | https://commons.wikimedia.org/wiki/File:Scout_Girl_in_Concentration.jpg | CC BY 2.0 |
+| concepts/change-blindness | Globe and high court (Spot the difference).jpg | Globe_and_high_court.jpg: created by jjron
+Globe_and_high_court_fix.jpg: created by jjron, edited by Fir0002
+derivative work: WikiCantona (talk) | https://commons.wikimedia.org/wiki/File:Globe_and_high_court_(Spot_the_difference).jpg | CC BY-SA 3.0 |
+| concepts/hyperfocus | Monotropic and polytropic learning - fixed.png | User:RIT RAJARSHI | https://commons.wikimedia.org/wiki/File:Monotropic_and_polytropic_learning_-_fixed.png | CC BY-SA 4.0 |
+| concepts/ambient-noise-effect | Noise Research Program on Hangar Apron - GPN-2000-001457.jpg | NASA/GRC/Paul Riedel | https://commons.wikimedia.org/wiki/File:Noise_Research_Program_on_Hangar_Apron_-_GPN-2000-001457.jpg | Public domain |
+| concepts/nomophobia | Mobile Phone Evolution 1992 - 2014.jpg | Jojhnjoy | https://commons.wikimedia.org/wiki/File:Mobile_Phone_Evolution_1992_-_2014.jpg | Public domain |
+| concepts/stopping-cues | Scrolling on phone.jpg | Japanexperterna.se | https://commons.wikimedia.org/wiki/File:Scrolling_on_phone.jpg | CC BY-SA 2.0 |
+| concepts/nature-dose | Startrails above Gunung Bromo - Indonesia.jpg | Thomas Fuhrmann | https://commons.wikimedia.org/wiki/File:Startrails_above_Gunung_Bromo_-_Indonesia.jpg | CC BY-SA 4.0 |
+| concepts/traction-vs-distraction | Nir Eyal.jpg | theresa olesen portraits | https://commons.wikimedia.org/wiki/File:Nir_Eyal.jpg | CC BY-SA 4.0 |
+| concepts/cognitive-surplus | Etech05 Clay2 (cropped).jpg | James Duncan Davidson from Portland, USA | https://commons.wikimedia.org/wiki/File:Etech05_Clay2_(cropped).jpg | CC BY 2.0 |
+| concepts/time-blindness | Pendulum clock by Jacob Kock, antique furniture photography, IMG 0931 edit.jpg | Christoph Braun | https://commons.wikimedia.org/wiki/File:Pendulum_clock_by_Jacob_Kock,_antique_furniture_photography,_IMG_0931_edit.jpg | CC0 |
+| concepts/visual-clutter-effect | Bureau table MET DP108643.jpg | John Townsend | https://commons.wikimedia.org/wiki/File:Bureau_table_MET_DP108643.jpg | CC0 |
+| concepts/zoom-fatigue | French Hill hosting video conference with the National Journalism Center.png | Office of Greg Stanton, United States Congress | https://commons.wikimedia.org/wiki/File:French_Hill_hosting_video_conference_with_the_National_Journalism_Center.png | Public domain |
+| concepts/information-overload | Information overload1.jpg | Jorge Franganillo | https://commons.wikimedia.org/wiki/File:Information_overload1.jpg | CC BY 2.0 |
+| concepts/magical-number-seven | Telephone Keypad (46385516364).jpg | Tony Webster from Minneapolis, Minnesota, United States | https://commons.wikimedia.org/wiki/File:Telephone_Keypad_(46385516364).jpg | CC BY-SA 2.0 |
+| concepts/media-multitasking | Senado Notícias no Twitter Moments (26721094992).jpg | Senado Federal | https://commons.wikimedia.org/wiki/File:Senado_Not%C3%ADcias_no_Twitter_Moments_(26721094992).jpg | CC BY 2.0 |
+| concepts/flow-triggers | Scout Girl in Concentration.jpg | Randy | https://commons.wikimedia.org/wiki/File:Scout_Girl_in_Concentration.jpg | CC BY 2.0 |
+| concepts/hyperactive-hive-mind | Gossip-chat.png | Yesenia Estrella | https://commons.wikimedia.org/wiki/File:Gossip-chat.png | GPL |
+| concepts/banner-blindness | Account management that causes banner blindness.png | FaviFake | https://commons.wikimedia.org/wiki/File:Account_management_that_causes_banner_blindness.png | CC0 |
+| concepts/actor-observer-asymmetry | Golden Gate bridge 3.jpg | Sebring12Hrs | https://commons.wikimedia.org/wiki/File:Golden_Gate_bridge_3.jpg | CC BY-SA 4.0 |
+| concepts/belief-perseverance | S. Richards - A man riding a stubborn mule (1869).jpg | S. Richards (19th centurydate QS:P,+1850-00-00T00:00:00Z/7) | https://commons.wikimedia.org/wiki/File:S._Richards_-_A_man_riding_a_stubborn_mule_(1869).jpg | Public domain |
+| concepts/choice-supportive-bias | Wikipedia homepage on a large Android phone, 2015-04-16.jpg | Sage Ross | https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg | CC BY-SA 4.0 |
+| concepts/rosy-retrospection | SaturdayEveningPost30Aug1924.jpg | Saturday Evening Post
+Painting: Norman Rockwell
+Source: https://www.saturdayeveningpost.com/issues/1924-08-30/
+
+Archive thereof: https://web.archive.org/web/20210415054350/https://www.saturdayeveningpost.com/issues/1924-08-30/ | https://commons.wikimedia.org/wiki/File:SaturdayEveningPost30Aug1924.jpg | Public domain |
+| concepts/illusion-of-validity | Daniel Kahneman (3283955327) (cropped).jpg | nrkbeta | https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/affect-heuristic | Paul300dpi.jpg | Paul Slovic | https://commons.wikimedia.org/wiki/File:Paul300dpi.jpg | CC BY-SA 3.0 |
+| concepts/representativeness-heuristic | Giuseppe Maria Crespi - Bookshelves - WGA05755.jpg | Giuseppe Maria Crespi | https://commons.wikimedia.org/wiki/File:Giuseppe_Maria_Crespi_-_Bookshelves_-_WGA05755.jpg | Public domain |
+| concepts/conjunction-fallacy | Daniel Kahneman (3283955327) (cropped).jpg | nrkbeta | https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/denominator-neglect | Marmo z17.JPG | Zyance | https://commons.wikimedia.org/wiki/File:Marmo_z17.JPG | CC BY-SA 2.5 |
+| concepts/scope-insensitivity | Oiled Bird - Black Sea Oil Spill 111207.jpg | Marine Photobank | https://commons.wikimedia.org/wiki/File:Oiled_Bird_-_Black_Sea_Oil_Spill_111207.jpg | CC BY 2.0 |
+| concepts/identifiable-victim-effect | Charity to Street Arab.jpg | ? | https://commons.wikimedia.org/wiki/File:Charity_to_Street_Arab.jpg | Public domain |
+| concepts/moral-licensing | Glazed-Donut.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Glazed-Donut.jpg | Public domain |
+| concepts/bias-blind-spot | Car side mirror sunset.jpg | J RAWLS | https://commons.wikimedia.org/wiki/File:Car_side_mirror_sunset.jpg | CC BY 2.0 |
+| concepts/hostile-media-effect | Stoppage in an AFL game.jpg | Tom Reynolds from Melbourne, Australia | https://commons.wikimedia.org/wiki/File:Stoppage_in_an_AFL_game.jpg | CC BY 2.0 |
+| concepts/illusory-superiority | Convertible Mercedes Car Driving On A Highway.jpg | DWS MontagZen | https://commons.wikimedia.org/wiki/File:Convertible_Mercedes_Car_Driving_On_A_Highway.jpg | CC BY-SA 4.0 |
+| concepts/cryptomnesia | George-wa-portrait.jpg | John Kelly | https://commons.wikimedia.org/wiki/File:George-wa-portrait.jpg | Public domain |
+| concepts/cheerleader-effect | Brown University Cheerleaders at Brown Stadium football game.jpg | Kenneth C. Zirkel | https://commons.wikimedia.org/wiki/File:Brown_University_Cheerleaders_at_Brown_Stadium_football_game.jpg | CC BY-SA 4.0 |
+| concepts/normalcy-bias | Katrina 2005-08-28 1700Z.jpg | NASA | https://commons.wikimedia.org/wiki/File:Katrina_2005-08-28_1700Z.jpg | Public domain |
+| concepts/semmelweis-reflex | Borsos & Doctor Semmelweis Ignác cropped.jpg | József Borsos / Albert Doctor | https://commons.wikimedia.org/wiki/File:Borsos_%26_Doctor_Semmelweis_Ign%C3%A1c_cropped.jpg | Public domain |
+| concepts/salience-bias | Spotlight stage August Wilson Center.jpg | daveynin from United States | https://commons.wikimedia.org/wiki/File:Spotlight_stage_August_Wilson_Center.jpg | CC BY 2.0 |
+| concepts/ambiguity-aversion | Daniel Ellsberg at 1972 press conference (cropped 3).jpg | Gotfryd, Bernard, photographer | https://commons.wikimedia.org/wiki/File:Daniel_Ellsberg_at_1972_press_conference_(cropped_3).jpg | Public domain |
+| concepts/restraint-bias | Ulysses and the Sirens by H.J. Draper.jpg | Herbert James Draper | https://commons.wikimedia.org/wiki/File:Ulysses_and_the_Sirens_by_H.J._Draper.jpg | Public domain |
+| concepts/empathy-gap | George Loewenstein (2012).jpg | MeJudice | https://commons.wikimedia.org/wiki/File:George_Loewenstein_(2012).jpg | CC BY 3.0 |
+| concepts/telescoping-effect | Calendar (part of a set) MET DP-13486-011.jpg | Asprey | https://commons.wikimedia.org/wiki/File:Calendar_(part_of_a_set)_MET_DP-13486-011.jpg | CC0 |
+| concepts/google-effect | Google searches svg bar chart.svg | Claude Sonnet 4.6 | https://commons.wikimedia.org/wiki/File:Google_searches_svg_bar_chart.svg | Public domain |
+| concepts/fading-affect-bias | Memory.gif | Bernhard Wenzl | https://commons.wikimedia.org/wiki/File:Memory.gif | CC BY-SA 3.0 |
+| concepts/system-justification | Figure 4 Estimated Effect of Department of Labor's 2016 Overtime Rule on Workers in Puerto Rico (29283394548).jpg | U.S. Government Accountability Office from Washington, DC, United States | https://commons.wikimedia.org/wiki/File:Figure_4_Estimated_Effect_of_Department_of_Labor%27s_2016_Overtime_Rule_on_Workers_in_Puerto_Rico_(29283394548).jpg | Public domain |
+| concepts/out-group-homogeneity-effect | Völkertafel.jpg | ? | https://commons.wikimedia.org/wiki/File:V%C3%B6lkertafel.jpg | Public domain |
+| concepts/ultimate-attribution-error | Ultimate attribution error.svg | Belbury | https://commons.wikimedia.org/wiki/File:Ultimate_attribution_error.svg | CC BY-SA 4.0 |
+| concepts/effort-justification | Elliot Aronson 1972.jpg | Vera Aronson | https://commons.wikimedia.org/wiki/File:Elliot_Aronson_1972.jpg | CC BY-SA 3.0 |
+| concepts/pareidolia | Felsengesicht von Dwejra (Gozo, Malta).jpg | Merlingenial | https://commons.wikimedia.org/wiki/File:Felsengesicht_von_Dwejra_(Gozo,_Malta).jpg | CC BY-SA 4.0 |
+| concepts/clustering-illusion | Plot of random points.gif | CaitlinJo | https://commons.wikimedia.org/wiki/File:Plot_of_random_points.gif | CC BY 3.0 |
+| concepts/illusion-of-asymmetric-insight | Hans Andersen Brendekilde - Ind under aften. Hvad taler de to gamle mon om?.png | H. A. Brendekilde | https://commons.wikimedia.org/wiki/File:Hans_Andersen_Brendekilde_-_Ind_under_aften._Hvad_taler_de_to_gamle_mon_om%3F.png | Public domain |
+| concepts/self-reference-effect | Memory.gif | Bernhard Wenzl | https://commons.wikimedia.org/wiki/File:Memory.gif | CC BY-SA 3.0 |
+| concepts/time-saving-bias | Toyota Corolla 2016 speedometer.jpg | Kskhh | https://commons.wikimedia.org/wiki/File:Toyota_Corolla_2016_speedometer.jpg | CC BY-SA 4.0 |
+| concepts/attribute-substitution | Fourbats.jpg | The original uploader was Anetode at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Fourbats.jpg | CC BY 2.0 |
+| concepts/availability-cascade | Cass Sunstein in 2008 (3x4 cropped).jpg | Matthew W. Hutchins, Harvard Law Record | https://commons.wikimedia.org/wiki/File:Cass_Sunstein_in_2008_(3x4_cropped).jpg | CC BY 3.0 |
+| concepts/attentional-bias | Araneus diadematus (Clerck, 1757).JPG | Michael Gäbler | https://commons.wikimedia.org/wiki/File:Araneus_diadematus_(Clerck,_1757).JPG | CC BY-SA 3.0 |
+| concepts/distinction-bias | Museum für Kommunikation - Depot Heusenstamm - Technik 12 - Flickr - KlausNahr.jpg | Klaus Nahr from Germany | https://commons.wikimedia.org/wiki/File:Museum_f%C3%BCr_Kommunikation_-_Depot_Heusenstamm_-_Technik_12_-_Flickr_-_KlausNahr.jpg | CC BY-SA 2.0 |
+| concepts/shared-information-bias | Sitzung von Wiki Loves Broadcast im Kontor Hamburg.jpg | Wikiolo | https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg | CC BY-SA 4.0 |
+| concepts/mood-congruent-memory | Noun Brain Nithinan 2452319.svg | Nithinan Tatah, TH | https://commons.wikimedia.org/wiki/File:Noun_Brain_Nithinan_2452319.svg | CC BY 4.0 |
+| concepts/hard-easy-effect | Exam paper 1.jpg | Ajia4ty | https://commons.wikimedia.org/wiki/File:Exam_paper_1.jpg | CC BY-SA 4.0 |
+| concepts/trait-ascription-bias | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/declinism | NYTimes-Page1-11-11-1918.jpg | Charles Ransom Miller | https://commons.wikimedia.org/wiki/File:NYTimes-Page1-11-11-1918.jpg | Public domain |
+| concepts/pro-innovation-bias | Edison and phonograph edit2.jpg | Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326) | https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit2.jpg | Public domain |
+| concepts/probability-neglect | Cass Sunstein in 2008 (3x4 cropped).jpg | Matthew W. Hutchins, Harvard Law Record | https://commons.wikimedia.org/wiki/File:Cass_Sunstein_in_2008_(3x4_cropped).jpg | CC BY 3.0 |
+| concepts/rhyme-as-reason-effect | Johnnie cochran 2001 cropped retouched.jpg | Mark Winograd (Personal photo) [Public domain], via Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Johnnie_cochran_2001_cropped_retouched.jpg | CC0 |
+| concepts/cognitive-miser | Brain illustration. Wellcome L0000818.jpg | ? | https://commons.wikimedia.org/wiki/File:Brain_illustration._Wellcome_L0000818.jpg | CC BY 4.0 |
+| concepts/choice-blindness | Iceberg in the Arctic with its underside exposed.jpg | AWeith | https://commons.wikimedia.org/wiki/File:Iceberg_in_the_Arctic_with_its_underside_exposed.jpg | CC BY-SA 4.0 |
+| concepts/confabulation | Memory.gif | Bernhard Wenzl | https://commons.wikimedia.org/wiki/File:Memory.gif | CC BY-SA 3.0 |
+| concepts/russells-teapot | Teapot in space.jpg | User:ولاء, User:Remember the dot, and an anonymous pxhere.com user | https://commons.wikimedia.org/wiki/File:Teapot_in_space.jpg | CC BY-SA 4.0 |
+| concepts/argument-from-ignorance | John Locke by John Greenhill.jpg | John Greenhill | https://commons.wikimedia.org/wiki/File:John_Locke_by_John_Greenhill.jpg | Public domain |
+| concepts/equivocation | Sandwich on a cutting board.jpg | Revital Salomon | https://commons.wikimedia.org/wiki/File:Sandwich_on_a_cutting_board.jpg | CC BY-SA 4.0 |
+| concepts/moving-the-goalposts | Peter Bondra scoring.jpg | Brooke Novak | https://commons.wikimedia.org/wiki/File:Peter_Bondra_scoring.jpg | CC BY-SA 2.5 |
+| concepts/motte-and-bailey | Motte & Bailey.svg | Lordoftheloch | https://commons.wikimedia.org/wiki/File:Motte_%26_Bailey.svg | CC0 |
+| concepts/whataboutism | NATO vs. Warsaw Pact (1949-1990).svg | Discombobulates | https://commons.wikimedia.org/wiki/File:NATO_vs._Warsaw_Pact_(1949-1990).svg | CC BY-SA 4.0 |
+| concepts/loaded-question | Police interrogation room.jpg | Sandstein | https://commons.wikimedia.org/wiki/File:Police_interrogation_room.jpg | CC BY 3.0 |
+| concepts/argument-from-incredulity | Great Pyramid of Giza - Pyramid of Khufu.jpg | Douwe C. van der Zee | https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg | CC BY-SA 4.0 |
+| concepts/appeal-to-emotion | Letnie vol'ery.jpg | (Yuri Triboy) Юрий Трибой | https://commons.wikimedia.org/wiki/File:Letnie_vol%27ery.jpg | CC BY-SA 3.0 |
+| concepts/appeal-to-tradition | LibreOffice Writer 6.3.png | Hatas | https://commons.wikimedia.org/wiki/File:LibreOffice_Writer_6.3.png | CC BY-SA 4.0 |
+| concepts/appeal-to-novelty | Wikipedia homepage on a large Android phone, 2015-04-16.jpg | Sage Ross | https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg | CC BY-SA 4.0 |
+| concepts/fallacy-of-composition | ACL2009SBH.jpg | SteveHopson at English Wikipedia | https://commons.wikimedia.org/wiki/File:ACL2009SBH.jpg | CC BY 3.0 |
+| concepts/fallacy-of-division | Football in Bloomington, Indiana, 1995.jpg | Rick Dikeman | https://commons.wikimedia.org/wiki/File:Football_in_Bloomington,_Indiana,_1995.jpg | CC BY-SA 3.0 |
+| concepts/middle-ground-fallacy | Pound layer cake.jpg | Scheinwerfermann | https://commons.wikimedia.org/wiki/File:Pound_layer_cake.jpg | Public domain |
+| concepts/nirvana-fallacy | Buddha in parinirvana.jpg | Alessandra Imbellone | https://commons.wikimedia.org/wiki/File:Buddha_in_parinirvana.jpg | CC BY-SA 4.0 |
+| concepts/genetic-fallacy | Cicero Denounces Catiline in the Roman Senate by Cesare Maccari.png | Cesare Maccari | https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png | Public domain |
+| concepts/poisoning-the-well | John Henry Newman Reading Book (3x4 cropped).jpg | Henry J. Whitlock | https://commons.wikimedia.org/wiki/File:John_Henry_Newman_Reading_Book_(3x4_cropped).jpg | Public domain |
+| concepts/illusory-truth-effect | Brain autopsy lateral view.jpg | Jensflorian | https://commons.wikimedia.org/wiki/File:Brain_autopsy_lateral_view.jpg | CC BY-SA 4.0 |
+| concepts/firehose-of-falsehood | 30a Sammlung Eybl Großbritannien. Alfred Leete (1882–1933) Britons (Kitchener) wants you (Briten Kitchener braucht Euch). 1914 (Nachdruck), 74 x 50 cm. (Slg.Nr. 552).jpg | A. Erhardt | https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg | Public domain |
+| concepts/dog-whistle | Hundepfeife01.JPG | Sebastian Hartlaub | https://commons.wikimedia.org/wiki/File:Hundepfeife01.JPG | CC BY-SA 3.0 |
+| concepts/weasel-words | Weasel words.svg | Tkgd2007 | https://commons.wikimedia.org/wiki/File:Weasel_words.svg | Public domain |
+| concepts/sealioning | Steller sea lions (Eumetopias jubatus monteriensis) females Tofino.jpg | Charles J. Sharp | https://commons.wikimedia.org/wiki/File:Steller_sea_lions_(Eumetopias_jubatus_monteriensis)_females_Tofino.jpg | CC BY-SA 4.0 |
+| concepts/lateral-reading | Min (web browser) 1.5.1 in blank tab page screenshot.png | Jayvee Enaguas (HarvettFox96) | https://commons.wikimedia.org/wiki/File:Min_(web_browser)_1.5.1_in_blank_tab_page_screenshot.png | MIT |
+| concepts/sift-method | Information literacy word cloud.png | WordArt.com | https://commons.wikimedia.org/wiki/File:Information_literacy_word_cloud.png | Public domain |
+| concepts/sagans-baloney-detection-kit | Carl Sagan Planetary Society.JPG | NASA/JPL | https://commons.wikimedia.org/wiki/File:Carl_Sagan_Planetary_Society.JPG | Public domain |
+| concepts/cui-bono | Bust of Cicero (1st-cent. BC) - Palazzo Nuovo - Musei Capitolini - Rome 2016.jpg | José Luiz | https://commons.wikimedia.org/wiki/File:Bust_of_Cicero_(1st-cent._BC)_-_Palazzo_Nuovo_-_Musei_Capitolini_-_Rome_2016.jpg | CC BY-SA 4.0 |
+| concepts/fallacy-fallacy | De Pletterij Haarlem.jpg | Melvinvk | https://commons.wikimedia.org/wiki/File:De_Pletterij_Haarlem.jpg | CC BY 4.0 |
+| concepts/affirming-the-consequent | Hard rain on a roof.jpg | W.carter | https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof.jpg | CC0 |
+| concepts/paltering | Lono Avenue Value Center Used Car Lot.JPG | 293.xx.xxx.xx | https://commons.wikimedia.org/wiki/File:Lono_Avenue_Value_Center_Used_Car_Lot.JPG | CC BY-SA 3.0 |
+| concepts/false-balance | False balance in climate science.png | Lord Belbury | https://commons.wikimedia.org/wiki/File:False_balance_in_climate_science.png | CC BY-SA 4.0 |
+| concepts/darvo | Two pair of portraits - James Gillray.jpg | James Gillray | https://commons.wikimedia.org/wiki/File:Two_pair_of_portraits_-_James_Gillray.jpg | Public domain |
+| concepts/clickbait | Example clickbait adverts.jpg | Lord Belbury | https://commons.wikimedia.org/wiki/File:Example_clickbait_adverts.jpg | CC BY-SA 4.0 |
+| concepts/loaded-language | Cicero Denounces Catiline in the Roman Senate by Cesare Maccari.png | Cesare Maccari | https://commons.wikimedia.org/wiki/File:Cicero_Denounces_Catiline_in_the_Roman_Senate_by_Cesare_Maccari.png | Public domain |
+| concepts/glittering-generalities | 30a Sammlung Eybl Großbritannien. Alfred Leete (1882–1933) Britons (Kitchener) wants you (Briten Kitchener braucht Euch). 1914 (Nachdruck), 74 x 50 cm. (Slg.Nr. 552).jpg | A. Erhardt | https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg | Public domain |
+| concepts/special-pleading | West side of Manhattan from Hudson Commons (95103p).jpg | Rhododendrites | https://commons.wikimedia.org/wiki/File:West_side_of_Manhattan_from_Hudson_Commons_(95103p).jpg | CC BY-SA 4.0 |
+| concepts/proof-by-assertion | Mughal43.jpg | Dhanu | https://commons.wikimedia.org/wiki/File:Mughal43.jpg | Public domain |
+| concepts/thought-terminating-cliche | 2000 03 17 Robert Jay Lifton.jpg | Mark Bunker of XENU TV | https://commons.wikimedia.org/wiki/File:2000_03_17_Robert_Jay_Lifton.jpg | CC BY-SA 3.0 |
+| concepts/two-wrongs-make-a-right | Modern British LED Traffic Light.jpg | Unisouth | https://commons.wikimedia.org/wiki/File:Modern_British_LED_Traffic_Light.jpg | CC BY 3.0 |
+| concepts/hasty-generalization | La Tour Eiffel vue de la Tour Saint-Jacques, Paris août 2014 (2).jpg | Yann Caradec from Paris, France | https://commons.wikimedia.org/wiki/File:La_Tour_Eiffel_vue_de_la_Tour_Saint-Jacques,_Paris_ao%C3%BBt_2014_(2).jpg | CC BY-SA 2.0 |
+| concepts/false-equivalence | Apple and Orange - they do not compare.jpg | Michael Johnson | https://commons.wikimedia.org/wiki/File:Apple_and_Orange_-_they_do_not_compare.jpg | CC BY 2.0 |
+| concepts/misleading-graphs | Misusestatistics 0001 (cropped).png | Joxemai | https://commons.wikimedia.org/wiki/File:Misusestatistics_0001_(cropped).png | CC BY-SA 3.0 |
+| concepts/astroturfing | Kunstgress.JPG | Drguttorm | https://commons.wikimedia.org/wiki/File:Kunstgress.JPG | CC BY 2.5 |
+| concepts/quote-mining | This Gun for Hire (1942) poster.jpg | Paramount Pictures | https://commons.wikimedia.org/wiki/File:This_Gun_for_Hire_(1942)_poster.jpg | Public domain |
+| concepts/pseudo-profound-bullshit | On Bullshit cover.jpeg | Harry Frankfurt / Princeton University Press | https://commons.wikimedia.org/wiki/File:On_Bullshit_cover.jpeg | Public domain |
+| concepts/false-analogy | Bohr atom model (mul).svg | Brighterorange | https://commons.wikimedia.org/wiki/File:Bohr_atom_model_(mul).svg | CC BY-SA 3.0 |
+| concepts/appeal-to-fear | Verisure Moonshot 2022 alarm system - 2023-01-03.jpg | SalariéVerisure | https://commons.wikimedia.org/wiki/File:Verisure_Moonshot_2022_alarm_system_-_2023-01-03.jpg | CC BY-SA 4.0 |
+| concepts/doublespeak | George Orwell press photo.jpg | Branch of the National Union of Journalists (BNUJ). | https://commons.wikimedia.org/wiki/File:George_Orwell_press_photo.jpg | Public domain |
+| concepts/echo-chamber | Echo chamber.svg | Evbestie, Dabmasterars, Belbury | https://commons.wikimedia.org/wiki/File:Echo_chamber.svg | CC BY-SA 4.0 |
+| concepts/motivated-reasoning | Referee hockey ahl 2004.jpg | Rick Dikeman | https://commons.wikimedia.org/wiki/File:Referee_hockey_ahl_2004.jpg | CC BY-SA 3.0 |
+| concepts/reductio-ad-absurdum | John Pettie - Reductio Ad Absurdum.jpg | John Pettie | https://commons.wikimedia.org/wiki/File:John_Pettie_-_Reductio_Ad_Absurdum.jpg | Public domain |
+| concepts/decision-journal | Stick figure - choice.jpg | Obsidian Soul | https://commons.wikimedia.org/wiki/File:Stick_figure_-_choice.jpg | CC BY-SA 3.0 |
+| concepts/outcome-bias | Poker-Texas-Holdem-multiplayer.jpg | Nyks at German Wikipedia | https://commons.wikimedia.org/wiki/File:Poker-Texas-Holdem-multiplayer.jpg | CC BY-SA 3.0 |
+| concepts/wrap-process | Fork in the road - geograph.org.uk - 318628.jpg | Brian Ironside | https://commons.wikimedia.org/wiki/File:Fork_in_the_road_-_geograph.org.uk_-_318628.jpg | CC BY-SA 2.0 |
+| concepts/ooching | Farmers and Artisans Market at Farmington - Michigan.jpg | No machine-readable author provided. Sstevenson24 assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Farmers_and_Artisans_Market_at_Farmington_-_Michigan.jpg | CC BY-SA 2.5 |
+| concepts/kill-criteria | Annie Duke jgphoto 002.jpg | Annie Duke | https://commons.wikimedia.org/wiki/File:Annie_Duke_jgphoto_002.jpg | CC BY-SA 4.0 |
+| concepts/tenth-man-rule | Yom Kippur War map.svg | Raul654 | https://commons.wikimedia.org/wiki/File:Yom_Kippur_War_map.svg | CC BY-SA 2.5 |
+| concepts/reference-class-forecasting | Sydney opera house side view.jpg | Mfield, Matthew Field, http://www.photography.mattfield.com | https://commons.wikimedia.org/wiki/File:Sydney_opera_house_side_view.jpg | CC BY-SA 3.0 |
+| concepts/minimax-regret | Wedding gests 20261025 152923.jpg | Ka23 13 | https://commons.wikimedia.org/wiki/File:Wedding_gests_20261025_152923.jpg | CC BY-SA 4.0 |
+| concepts/decision-tree | Manual decision tree.jpg | User:Gokul Jadhav | https://commons.wikimedia.org/wiki/File:Manual_decision_tree.jpg | Public domain |
+| concepts/franklins-moral-algebra | Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg | Joseph-Siffred Duplessis | https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg | Public domain |
+| concepts/disagree-and-commit | 260202-D-PM193-2205 SECWAR Arsenal of Freedom Tour - Florida (3x4 cropped on Bezos and rotated).jpg | SECWAR | https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg | Public domain |
+| concepts/70-percent-information-rule | 260202-D-PM193-2205 SECWAR Arsenal of Freedom Tour - Florida (3x4 cropped on Bezos and rotated).jpg | SECWAR | https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg | Public domain |
+| concepts/consider-the-opposite | Mughal43.jpg | Dhanu | https://commons.wikimedia.org/wiki/File:Mughal43.jpg | Public domain |
+| concepts/take-the-best-heuristic | Gerd Gigerenzer (26970147768) (cropped).jpg | Heinrich-Böll-Stiftung from Berlin, Deutschland | https://commons.wikimedia.org/wiki/File:Gerd_Gigerenzer_(26970147768)_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/recognition-primed-decision | FiremenFightBurningBarn.jpg | DallasPenner | https://commons.wikimedia.org/wiki/File:FiremenFightBurningBarn.jpg | CC BY-SA 4.0 |
+| concepts/overconfidence-effect | Convertible Mercedes Car Driving On A Highway.jpg | DWS MontagZen | https://commons.wikimedia.org/wiki/File:Convertible_Mercedes_Car_Driving_On_A_Highway.jpg | CC BY-SA 4.0 |
+| concepts/coin-flip-test | Coin Toss (3635981474).jpg | ICMA Photos | https://commons.wikimedia.org/wiki/File:Coin_Toss_(3635981474).jpg | CC BY-SA 2.0 |
+| concepts/hell-yeah-or-no | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/halt-check | Alcoholics Anonymous (logo).svg | Anamix | https://commons.wikimedia.org/wiki/File:Alcoholics_Anonymous_(logo).svg | CC BY-SA 4.0 |
+| concepts/affective-forecasting | GILBERT 2020.jpg | DTG23 | https://commons.wikimedia.org/wiki/File:GILBERT_2020.jpg | CC BY-SA 4.0 |
+| concepts/precommitment | Head Odysseus MAR Sperlonga.jpg | Jastrow | https://commons.wikimedia.org/wiki/File:Head_Odysseus_MAR_Sperlonga.jpg | Public domain |
+| concepts/noise-in-judgment | Daniel Kahneman (3283955327) (cropped).jpg | nrkbeta | https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/action-bias | FIFA Women's World Cup Canada 2015 - Edmonton (18821505113).jpg | IQRemix from Canada | https://commons.wikimedia.org/wiki/File:FIFA_Women%27s_World_Cup_Canada_2015_-_Edmonton_(18821505113).jpg | CC BY-SA 2.0 |
+| concepts/cost-of-delay | Wasserhahn.jpg | Matthew Bowden www.digitallyrefreshing.com | https://commons.wikimedia.org/wiki/File:Wasserhahn.jpg | Attribution |
+| concepts/wisdom-of-crowds | Francis Galton 1850s.jpg | not stated | https://commons.wikimedia.org/wiki/File:Francis_Galton_1850s.jpg | Public domain |
+| concepts/explore-exploit-tradeoff | Las Vegas slot machines.jpg | User:Yamaguchi先生 | https://commons.wikimedia.org/wiki/File:Las_Vegas_slot_machines.jpg | CC BY-SA 3.0 |
+| concepts/optimal-stopping-37-rule | Secretary problem.svg | cmglee | https://commons.wikimedia.org/wiki/File:Secretary_problem.svg | CC BY-SA 4.0 |
+| concepts/information-bias | Laptop collage.jpg | Top left: PremeditatedTop right: Tom PageBottom left and right: Maurizio Pesce | https://commons.wikimedia.org/wiki/File:Laptop_collage.jpg | CC BY 2.0 |
+| concepts/certainty-effect | 100 Red Cash Coins - Singkiang Provincial Banknote (1932) Bisco5 02.jpg | The provincial government of Xinjiang, Republic of China. | https://commons.wikimedia.org/wiki/File:100_Red_Cash_Coins_-_Singkiang_Provincial_Banknote_(1932)_Bisco5_02.jpg | Public domain |
+| concepts/checklist-method | The checklist for the composting (6881977059).jpg | SuSanA Secretariat | https://commons.wikimedia.org/wiki/File:The_checklist_for_the_composting_(6881977059).jpg | CC BY 2.0 |
+| concepts/stop-loss-rule | Michael Ligon Stock Market Conference 2023.png | Mikecligon | https://commons.wikimedia.org/wiki/File:Michael_Ligon_Stock_Market_Conference_2023.png | CC0 |
+| concepts/little-bets | Jesus is coming.. Look Busy (George Carlin).jpg | Bonnie from Kendall Park, NJ, USA | https://commons.wikimedia.org/wiki/File:Jesus_is_coming.._Look_Busy_(George_Carlin).jpg | CC BY-SA 2.0 |
+| concepts/what-would-have-to-be-true | A.G. Lafley Company Photo.jpg | Procter &amp; Gamble | https://commons.wikimedia.org/wiki/File:A.G._Lafley_Company_Photo.jpg | CC BY 3.0 |
+| concepts/bounded-rationality | Herbert Simon, RIT NandE Vol13Num11 1981 Mar19 Complete.jpg | Rochester Institute of Technology | https://commons.wikimedia.org/wiki/File:Herbert_Simon,_RIT_NandE_Vol13Num11_1981_Mar19_Complete.jpg | Public domain |
+| concepts/scenario-planning | The Shell Centre (8709496019).jpg | Reading Tom from Reading, UK | https://commons.wikimedia.org/wiki/File:The_Shell_Centre_(8709496019).jpg | CC BY 2.0 |
+| concepts/system-1-system-2 | Daniel Kahneman (3283955327) (cropped).jpg | nrkbeta | https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/zero-based-thinking | Brian Tracy (4005302419) (cropped).jpg | Daniel Wikberg | https://commons.wikimedia.org/wiki/File:Brian_Tracy_(4005302419)_(cropped).jpg | CC BY 2.0 |
+| concepts/implementation-intentions | Kappabashi-dori streetcorner (Kitchen town - southern end) a sunny morning in Tokyo Japan.jpg | Basile Morin | https://commons.wikimedia.org/wiki/File:Kappabashi-dori_streetcorner_(Kitchen_town_-_southern_end)_a_sunny_morning_in_Tokyo_Japan.jpg | CC BY-SA 4.0 |
+| concepts/prospect-theory | Daniel Kahneman (3283955327) (cropped).jpg | nrkbeta | https://commons.wikimedia.org/wiki/File:Daniel_Kahneman_(3283955327)_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/simple-rules | Brooklyn Museum - Comme Sisyphe - Honoré Daumier.jpg | Honoré Daumier | https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Comme_Sisyphe_-_Honor%C3%A9_Daumier.jpg | Public domain |
+| concepts/cognitive-reflection-test | Diesel assembly hallin the Láng Machine Factory 1911.jpg | Vasárnapi Újság | https://commons.wikimedia.org/wiki/File:Diesel_assembly_hallin_the_L%C3%A1ng_Machine_Factory_1911.jpg | Public domain |
+| concepts/value-of-information | Lono Avenue Value Center Used Car Lot.JPG | 293.xx.xxx.xx | https://commons.wikimedia.org/wiki/File:Lono_Avenue_Value_Center_Used_Car_Lot.JPG | CC BY-SA 3.0 |
+| concepts/elimination-by-aspects | Palm Beach Holiday Park - geograph.org.uk - 5579475.jpg | JThomas | https://commons.wikimedia.org/wiki/File:Palm_Beach_Holiday_Park_-_geograph.org.uk_-_5579475.jpg | CC BY-SA 2.0 |
+| concepts/foxes-and-hedgehogs | Philip Tetlock at World Economic Forum.jpg | World Economic Forum | https://commons.wikimedia.org/wiki/File:Philip_Tetlock_at_World_Economic_Forum.jpg | CC BY 3.0 |
+| concepts/probabilistic-thinking | Standard deviation diagram micro.svg | Ainali | https://commons.wikimedia.org/wiki/File:Standard_deviation_diagram_micro.svg | CC BY-SA 3.0 |
+| concepts/triage-method | Mölndals sjukhus provtagningstält 2020.jpg | Vogler | https://commons.wikimedia.org/wiki/File:M%C3%B6lndals_sjukhus_provtagningst%C3%A4lt_2020.jpg | CC BY-SA 4.0 |
+| concepts/veil-of-ignorance | Veil of Ignorance.svg | Belbury | https://commons.wikimedia.org/wiki/File:Veil_of_Ignorance.svg | CC BY 4.0 |
+| concepts/calibration-training | Health Quiz, RAMC; 651-3 Wellcome L0024826 (cropped).jpg | ? | https://commons.wikimedia.org/wiki/File:Health_Quiz,_RAMC;_651-3_Wellcome_L0024826_(cropped).jpg | CC BY 4.0 |
+| concepts/choice-architecture | Richard Thaler Chatham.jpg | Chatham House | https://commons.wikimedia.org/wiki/File:Richard_Thaler_Chatham.jpg | CC BY 2.0 |
+| concepts/sensitivity-analysis | Falafel truck in NYC blizzard.jpg | Sashimi-b | https://commons.wikimedia.org/wiki/File:Falafel_truck_in_NYC_blizzard.jpg | CC BY-SA 4.0 |
+| concepts/major-system | Muzeum MHD, tramvaje T3 8084 a 6149, zepředu.jpg | ŠJů (cs:ŠJů) | https://commons.wikimedia.org/wiki/File:Muzeum_MHD,_tramvaje_T3_8084_a_6149,_zep%C5%99edu.jpg | CC BY-SA 3.0 |
+| concepts/mnemonic-acronyms-acrostics | NASA logo.svg | National Aeronautics and Space Administration | https://commons.wikimedia.org/wiki/File:NASA_logo.svg | Public domain |
+| concepts/keyword-method | Anas platyrhynchos male female quadrat.jpg | This picture was realized by Richard Bartz by using a Canon EF 70-300mm f/4-5.6 IS USM Lens | https://commons.wikimedia.org/wiki/File:Anas_platyrhynchos_male_female_quadrat.jpg | CC BY-SA 2.5 |
+| concepts/leitner-system | Leitner system alternative.svg | Zirguezi | https://commons.wikimedia.org/wiki/File:Leitner_system_alternative.svg | CC0 |
+| concepts/blurting-method | Anki flashcard question and answer math.gif | Damien Elmes | https://commons.wikimedia.org/wiki/File:Anki_flashcard_question_and_answer_math.gif | GPL |
+| concepts/pretesting-effect | Beautiful nature along Nile River 01.jpg | Fiktube | https://commons.wikimedia.org/wiki/File:Beautiful_nature_along_Nile_River_01.jpg | CC BY-SA 4.0 |
+| concepts/context-dependent-memory | Underwater photograph of a recreational scuba diver in Playa del Carmen 2006.jpg | Soljaguar | https://commons.wikimedia.org/wiki/File:Underwater_photograph_of_a_recreational_scuba_diver_in_Playa_del_Carmen_2006.jpg | CC BY-SA 3.0 |
+| concepts/learning-pyramid-myth | 01 khafre north.jpg | Jon Bodsworth | https://commons.wikimedia.org/wiki/File:01_khafre_north.jpg | Copyrighted free use |
+| concepts/learning-styles-myth | Professor and students in a university classroom in Tennessee.jpg | Harrison Keely | https://commons.wikimedia.org/wiki/File:Professor_and_students_in_a_university_classroom_in_Tennessee.jpg | CC BY 4.0 |
+| concepts/two-sigma-problem | Katusa-volunteers-provide-tutoring-for-childrens-home-8ea9b9-1024.jpg | Pfc. Sung-jun Lim | https://commons.wikimedia.org/wiki/File:Katusa-volunteers-provide-tutoring-for-childrens-home-8ea9b9-1024.jpg | Public domain |
+| concepts/mastery-learning | Moscow Hotel National stairway asv2018-09.jpg | A.Savin | https://commons.wikimedia.org/wiki/File:Moscow_Hotel_National_stairway_asv2018-09.jpg | FAL |
+| concepts/focused-and-diffuse-modes | Barb Oakley jpg.jpg | John Meiu | https://commons.wikimedia.org/wiki/File:Barb_Oakley_jpg.jpg | CC BY-SA 4.0 |
+| concepts/dreyfus-model-skill-acquisition | Hubert Dreyfus (cropped).jpg | Jörg Noller | https://commons.wikimedia.org/wiki/File:Hubert_Dreyfus_(cropped).jpg | CC BY-SA 3.0 de |
+| concepts/ten-thousand-hour-rule | Malcolm Gladwell, author, at SXSW 2025 02 (cropped).jpg | Bea Phi | https://commons.wikimedia.org/wiki/File:Malcolm_Gladwell,_author,_at_SXSW_2025_02_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/plateau-of-latent-potential | James Clear in 2010.jpg | James Clear | https://commons.wikimedia.org/wiki/File:James_Clear_in_2010.jpg | CC BY-SA 4.0 |
+| concepts/overlearning | NBA 2021 - Wizards vs. Hawks, Oct 29 2021 133 (51637533444).jpg | All-Pro Reels from District of Columbia, USA | https://commons.wikimedia.org/wiki/File:NBA_2021_-_Wizards_vs._Hawks,_Oct_29_2021_133_(51637533444).jpg | CC BY-SA 2.0 |
+| concepts/directness-principle | Giovanni Boldini - Conversation at the Cafe.jpg | Giovanni Boldini | https://commons.wikimedia.org/wiki/File:Giovanni_Boldini_-_Conversation_at_the_Cafe.jpg | Public domain |
+| concepts/four-levels-of-reading | Mortimer Adler.jpg | Center for the Study of The Great Ideas | https://commons.wikimedia.org/wiki/File:Mortimer_Adler.jpg | CC BY-SA 3.0 |
+| concepts/subvocalization | Sagittalmouth.png | Henry Vandyke Carter | https://commons.wikimedia.org/wiki/File:Sagittalmouth.png | Public domain |
+| concepts/speed-reading-myth | Muse reading Louvre CA2220 (cropped).jpg | Klügmann Painter | https://commons.wikimedia.org/wiki/File:Muse_reading_Louvre_CA2220_(cropped).jpg | Public domain |
+| concepts/antilibrary | Taleb mug.JPG | Sarah Josephine Taleb | https://commons.wikimedia.org/wiki/File:Taleb_mug.JPG | Attribution |
+| concepts/three-pass-reading | Scientific-publications-per-million-2020.png | Our World In Data | https://commons.wikimedia.org/wiki/File:Scientific-publications-per-million-2020.png | CC BY 4.0 |
+| concepts/sketchnotes | Hand-drawn map of Deshima 1720.jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Hand-drawn_map_of_Deshima_1720.jpg | Public domain |
+| concepts/progressive-summarization | Carter-notes-pope-mtg-xl.jpg | Jimmy Carter | https://commons.wikimedia.org/wiki/File:Carter-notes-pope-mtg-xl.jpg | Public domain |
+| concepts/evergreen-notes | Carter-notes-pope-mtg-xl.jpg | Jimmy Carter | https://commons.wikimedia.org/wiki/File:Carter-notes-pope-mtg-xl.jpg | Public domain |
+| concepts/longhand-note-taking-effect | Carter-notes-pope-mtg-xl.jpg | Jimmy Carter | https://commons.wikimedia.org/wiki/File:Carter-notes-pope-mtg-xl.jpg | Public domain |
+| concepts/worked-example-effect | Canadian homework example.jpg | Ericamack1986 | https://commons.wikimedia.org/wiki/File:Canadian_homework_example.jpg | CC0 |
+| concepts/expertise-reversal-effect | GPS Block IIIA.jpg | U.S. Air Force | https://commons.wikimedia.org/wiki/File:GPS_Block_IIIA.jpg | Public domain |
+| concepts/split-attention-effect | Dura-Europos archival photograph, YUAG negative number 1938.5999.4648'37 -object-id-30.jpg | anonymous | https://commons.wikimedia.org/wiki/File:Dura-Europos_archival_photograph,_YUAG_negative_number_1938.5999.4648%2737_-object-id-30.jpg | CC0 |
+| concepts/think-pair-share | Students discussing Economics.jpg | Hustle champion | https://commons.wikimedia.org/wiki/File:Students_discussing_Economics.jpg | CC BY-SA 4.0 |
+| concepts/productive-failure | Older man holds a crumpled paper while reviewing documents at a desk.jpg | Shixart1985 | https://commons.wikimedia.org/wiki/File:Older_man_holds_a_crumpled_paper_while_reviewing_documents_at_a_desk.jpg | CC BY 2.0 |
+| concepts/link-method | Month - Knuckles (en).svg | Tijmen Stam / IIVQ | https://commons.wikimedia.org/wiki/File:Month_-_Knuckles_(en).svg | CC BY-SA 3.0 |
+| concepts/illusion-of-explanatory-depth | Coil plastic and metal zippers.jpg | Woodbine9 | https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg | CC BY-SA 4.0 |
+| concepts/hypercorrection-effect | Canberra panorama from Mount Ainslie.jpg | The 3B's | https://commons.wikimedia.org/wiki/File:Canberra_panorama_from_Mount_Ainslie.jpg | CC BY 2.0 |
+| concepts/self-explanation-effect | Ziteboard tutoring physics on whiteboard.png | Skalkaz | https://commons.wikimedia.org/wiki/File:Ziteboard_tutoring_physics_on_whiteboard.png | CC BY-SA 4.0 |
+| concepts/mental-practice | Diving at the 2016 Summer Olympics – Men's synchronized 10 metre platform 3.jpg | Javid Nikpour / Tasnimnews | https://commons.wikimedia.org/wiki/File:Diving_at_the_2016_Summer_Olympics_%E2%80%93_Men%27s_synchronized_10_metre_platform_3.jpg | CC BY 4.0 |
+| concepts/proactive-retroactive-interference | Waehlscheibe-kurzwahlnummern.jpg | Gestumblindi | https://commons.wikimedia.org/wiki/File:Waehlscheibe-kurzwahlnummern.jpg | Public domain |
+| concepts/see-one-do-one-teach-one | Medical student at the laboratories of ITESM CCM.jpg | Hillary411K | https://commons.wikimedia.org/wiki/File:Medical_student_at_the_laboratories_of_ITESM_CCM.jpg | CC BY-SA 3.0 |
+| concepts/observational-learning | Hen Leads Her Chick to Food in Barashalghar, Debidwar, Comilla, 18 Feb 2016.jpg | TawsifSalam | https://commons.wikimedia.org/wiki/File:Hen_Leads_Her_Chick_to_Food_in_Barashalghar,_Debidwar,_Comilla,_18_Feb_2016.jpg | CC BY-SA 4.0 |
+| concepts/elaborative-interrogation | Harvest moon.jpg | The original uploader was Roadcrusher at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Harvest_moon.jpg | CC BY-SA 3.0 |
+| concepts/learn-in-public | Internet map 1024 - transparent, inverted.png | The Opte Project | https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png | CC BY 2.5 |
+| concepts/sleep-memory-consolidation | Homeless sleeping on Paulista Avenue, São Paulo city, Brazil.jpg | Wilfredo Rodríguez (Wilfredor) | https://commons.wikimedia.org/wiki/File:Homeless_sleeping_on_Paulista_Avenue,_S%C3%A3o_Paulo_city,_Brazil.jpg | CC0 |
+| concepts/highlighting-trap | Truckee Meadows Community College (10075995964).jpg | Truckee Meadows Community College | https://commons.wikimedia.org/wiki/File:Truckee_Meadows_Community_College_(10075995964).jpg | CC BY 2.0 |
+| concepts/shadowing-technique | Shadow of woman wearing headphones, listening to As You Are by Abel Selacoe on Leeds Bridge.jpg | Lajmmoore | https://commons.wikimedia.org/wiki/File:Shadow_of_woman_wearing_headphones,_listening_to_As_You_Are_by_Abel_Selacoe_on_Leeds_Bridge.jpg | CC BY-SA 4.0 |
+| concepts/teach-back-method | NIHR-infographic-health-literacy2.png | National Institute for Health and Care Research | https://commons.wikimedia.org/wiki/File:NIHR-infographic-health-literacy2.png | CC BY 4.0 |
+| concepts/first-20-hours | Kumalae ukulele of c. 1910.webm | St Cecilia's Hall: all things musical instruments | https://commons.wikimedia.org/wiki/File:Kumalae_ukulele_of_c._1910.webm | CC BY 3.0 |
+| concepts/learning-vs-performance-goals | Carol Dweck for Innovation documentary.jpg | Satheesh Gopalan | https://commons.wikimedia.org/wiki/File:Carol_Dweck_for_Innovation_documentary.jpg | CC BY-SA 3.0 |
+| concepts/microlearning | Winter Haven Transit Terminal; Greyhound Bus Supplemental Signs.jpg | DanTD | https://commons.wikimedia.org/wiki/File:Winter_Haven_Transit_Terminal;_Greyhound_Bus_Supplemental_Signs.jpg | CC BY-SA 4.0 |
+| concepts/cloze-deletion | Student matching cloze terms on smartboard.jpg | Laurie Sullivan | https://commons.wikimedia.org/wiki/File:Student_matching_cloze_terms_on_smartboard.jpg | CC BY 2.0 |
+| concepts/advance-organizer | 1927 Iowa primary road system map.jpg | Iowa State Highway Commission | https://commons.wikimedia.org/wiki/File:1927_Iowa_primary_road_system_map.jpg | Public domain |
+| concepts/sbi-model | General Feedback Loop.svg | GliderMaven | https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg | CC0 |
+| concepts/feedforward | General Feedback Loop.svg | GliderMaven | https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg | CC0 |
+| concepts/crucial-conversations | Two young people demonstrating a lively conversation.jpg | Ananian | https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg | CC BY-SA 3.0 |
+| concepts/three-conversations | Two young people demonstrating a lively conversation.jpg | Ananian | https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg | CC BY-SA 3.0 |
+| concepts/thanks-for-the-feedback-triggers | General Feedback Loop.svg | GliderMaven | https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg | CC0 |
+| concepts/praise-in-public-criticize-in-private | Barbieri - ViaSophia25668.jpg | Mcg2132 | https://commons.wikimedia.org/wiki/File:Barbieri_-_ViaSophia25668.jpg | CC BY-SA 4.0 |
+| concepts/ask-tell-ask | Nurse checks blood pressure.jpg | Linda Bartlett (Photographer) | https://commons.wikimedia.org/wiki/File:Nurse_checks_blood_pressure.jpg | Public domain |
+| concepts/humble-inquiry | Kométa C-2020 F3 (NEOWISE).jpg | Palonitor | https://commons.wikimedia.org/wiki/File:Kom%C3%A9ta_C-2020_F3_(NEOWISE).jpg | CC BY-SA 4.0 |
+| concepts/covey-five-levels-of-listening | Stephen Covey 174-CD-L05-03-02A-002 (cropped).jpg | Neshan H. Naltchayan | https://commons.wikimedia.org/wiki/File:Stephen_Covey_174-CD-L05-03-02A-002_(cropped).jpg | Public domain |
+| concepts/follow-up-question-effect | Simon Glücklich Paar im Gespräch.jpg | Simon Glücklich | https://commons.wikimedia.org/wiki/File:Simon_Gl%C3%BCcklich_Paar_im_Gespr%C3%A4ch.jpg | Public domain |
+| concepts/wait-time-three-seconds | Elementary classroom in Alaska.jpg | Liz | https://commons.wikimedia.org/wiki/File:Elementary_classroom_in_Alaska.jpg | CC BY 2.0 |
+| concepts/email-tone-egocentrism | Evolution 36 mail.png | AlexanderVanLoon | https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png | CC BY-SA 3.0 |
+| concepts/24-hour-rule-angry-emails | Abraham Lincoln O-77 matte collodion print.jpg | Alexander Gardner | https://commons.wikimedia.org/wiki/File:Abraham_Lincoln_O-77_matte_collodion_print.jpg | Public domain |
+| concepts/one-email-one-ask | Evolution 36 mail.png | AlexanderVanLoon | https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png | CC BY-SA 3.0 |
+| concepts/email-subject-line-headline | Airfleet ordered to West Virginia Battlefield during the Blair Mountain fight 1921.png | The Washington Times | https://commons.wikimedia.org/wiki/File:Airfleet_ordered_to_West_Virginia_Battlefield_during_the_Blair_Mountain_fight_1921.png | Public domain |
+| concepts/no-hello-rule | Gossip-chat.png | Yesenia Estrella | https://commons.wikimedia.org/wiki/File:Gossip-chat.png | GPL |
+| concepts/async-first-communication | Home-based worker percentage 2019.svg | Amitchell125 | https://commons.wikimedia.org/wiki/File:Home-based_worker_percentage_2019.svg | CC BY-SA 4.0 |
+| concepts/meeting-agenda-rule | Sitzung von Wiki Loves Broadcast im Kontor Hamburg.jpg | Wikiolo | https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg | CC BY-SA 4.0 |
+| concepts/six-page-memo | 260202-D-PM193-2205 SECWAR Arsenal of Freedom Tour - Florida (3x4 cropped on Bezos and rotated).jpg | SECWAR | https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg | Public domain |
+| concepts/action-items-who-what-when | 1931 Hawkes Bay Earthquake - Minutes of First Meeting of the Hawkes Bay Earthquake Relief Fund Committee (24631618026).jpg | Archives New Zealand from New Zealand | https://commons.wikimedia.org/wiki/File:1931_Hawkes_Bay_Earthquake_-_Minutes_of_First_Meeting_of_the_Hawkes_Bay_Earthquake_Relief_Fund_Committee_(24631618026).jpg | CC BY-SA 2.0 |
+| concepts/meeting-pre-read | Sitzung von Wiki Loves Broadcast im Kontor Hamburg.jpg | Wikiolo | https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg | CC BY-SA 4.0 |
+| concepts/kawasaki-10-20-30-rule | Guy Kawasaki at Wikimania 2015 - 2 (cropped).jpg | VGrigas (WMF) | https://commons.wikimedia.org/wiki/File:Guy_Kawasaki_at_Wikimania_2015_-_2_(cropped).jpg | CC BY-SA 3.0 |
+| concepts/assertion-evidence-slides | Elvis Presley, Modern Screen, June 1958.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Elvis_Presley,_Modern_Screen,_June_1958.jpg | Public domain |
+| concepts/pecha-kucha | PechaKucha-Night-Cluj-Editia-2-11.jpg | Emil | https://commons.wikimedia.org/wiki/File:PechaKucha-Night-Cluj-Editia-2-11.jpg | CC BY 3.0 |
+| concepts/get-excited-reframe-nerves | View of a performance on stage from the wings.jpg | Paul Goyette from Chicago, USA | https://commons.wikimedia.org/wiki/File:View_of_a_performance_on_stage_from_the_wings.jpg | CC BY-SA 2.0 |
+| concepts/talk-throughline | Chris Anderson 2007.jpg | Pierre Omidyar | https://commons.wikimedia.org/wiki/File:Chris_Anderson_2007.jpg | CC BY 2.0 |
+| concepts/signposting-speeches | Reijiro Wakatsuki giving a speech at the London Naval Conference.jpg | 毎日新聞社 | https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_giving_a_speech_at_the_London_Naval_Conference.jpg | Public domain |
+| concepts/prep-method | Reijiro Wakatsuki giving a speech at the London Naval Conference.jpg | 毎日新聞社 | https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_giving_a_speech_at_the_London_Naval_Conference.jpg | Public domain |
+| concepts/plain-language | Great Seal of the United States (obverse).svg | U.S. Government | https://commons.wikimedia.org/wiki/File:Great_Seal_of_the_United_States_(obverse).svg | Public domain |
+| concepts/active-voice | Woman writing on a notebook with a pen.jpg | Kristin Hardwick | https://commons.wikimedia.org/wiki/File:Woman_writing_on_a_notebook_with_a_pen.jpg | CC0 |
+| concepts/brevity-takes-time | Blaise Pascal Versailles, circa 1690.JPG | unknown; a copy of the painting of François II Quesnel, which was made for Gérard Edelinck en 1691[réf. nécessaire]. | https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles,_circa_1690.JPG | Public domain |
+| concepts/bad-news-early | ISS impact risk.jpg | National Aeronautics and Space Administration (NASA):
+
+NASA Johnson Space Center
+Orbital Debris Program Office | https://commons.wikimedia.org/wiki/File:ISS_impact_risk.jpg | Public domain |
+| concepts/closed-loop-communication | Pan Am Boeing 747-121 N732PA Bidini.jpg | Aldo Bidini | https://commons.wikimedia.org/wiki/File:Pan_Am_Boeing_747-121_N732PA_Bidini.jpg | GFDL 1.2 |
+| concepts/pendletons-rules | Cardiac surgery operating room.jpg | Pfree2014 | https://commons.wikimedia.org/wiki/File:Cardiac_surgery_operating_room.jpg | CC BY-SA 4.0 |
+| concepts/ask-for-specific-feedback | General Feedback Loop.svg | GliderMaven | https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg | CC0 |
+| concepts/calling-in | Loretta Ross The Laura Flanders Show 2017.jpg | The Laura Flanders Show | https://commons.wikimedia.org/wiki/File:Loretta_Ross_The_Laura_Flanders_Show_2017.jpg | CC BY 3.0 |
+| concepts/six-parts-of-an-apology | Apology to Australia's Indigenous Peoples.jpg | Bill H. Gong | https://commons.wikimedia.org/wiki/File:Apology_to_Australia%27s_Indigenous_Peoples.jpg | CC BY-SA 4.0 |
+| concepts/omit-needless-words | Pen y Fan and Cribbyn Brecon Beacons ^Wales ^ dailyshoot - Flickr - Leshaines123.jpg | Les Haines from Hereford , UK | https://commons.wikimedia.org/wiki/File:Pen_y_Fan_and_Cribbyn_Brecon_Beacons_%5EWales_%5E_dailyshoot_-_Flickr_-_Leshaines123.jpg | CC BY 2.0 |
+| concepts/end-with-a-call-to-action | Hand holding a red fundraising box.jpg | Samuli Lintula | https://commons.wikimedia.org/wiki/File:Hand_holding_a_red_fundraising_box.jpg | CC BY 3.0 |
+| concepts/speak-to-one-person | La Diseuse de bonne aventure, Caravaggio (Louvre INV 55) 02.jpg | Coyau | https://commons.wikimedia.org/wiki/File:La_Diseuse_de_bonne_aventure,_Caravaggio_(Louvre_INV_55)_02.jpg | Public domain |
+| concepts/reverse-outline | Seattle Daily Times news editor quarters - 1900.jpg | Book edited and compiled by Alfred D. Bowen. The photos are uncredited. | https://commons.wikimedia.org/wiki/File:Seattle_Daily_Times_news_editor_quarters_-_1900.jpg | Public domain |
+| concepts/let-me-get-back-to-you | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/tldr-summary-first | Hanging scroll and Ikebana 1.jpg | Chris 73 | https://commons.wikimedia.org/wiki/File:Hanging_scroll_and_Ikebana_1.jpg | CC BY-SA 3.0 |
+| concepts/think-before-reply-all | Evolution 36 mail.png | AlexanderVanLoon | https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png | CC BY-SA 3.0 |
+| concepts/hedge-words | Princes street garden hedges in Edinburgh.jpg | Cbuske46 | https://commons.wikimedia.org/wiki/File:Princes_street_garden_hedges_in_Edinburgh.jpg | CC BY-SA 4.0 |
+| concepts/replace-filler-words | Reijiro Wakatsuki giving a speech at the London Naval Conference.jpg | 毎日新聞社 | https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_giving_a_speech_at_the_London_Naval_Conference.jpg | Public domain |
+| concepts/follow-up-recap-email | 1931 Hawkes Bay Earthquake - Minutes of First Meeting of the Hawkes Bay Earthquake Relief Fund Committee (24631618026).jpg | Archives New Zealand from New Zealand | https://commons.wikimedia.org/wiki/File:1931_Hawkes_Bay_Earthquake_-_Minutes_of_First_Meeting_of_the_Hawkes_Bay_Earthquake_Relief_Fund_Committee_(24631618026).jpg | CC BY-SA 2.0 |
+| concepts/response-time-expectations | Gossip-chat.png | Yesenia Estrella | https://commons.wikimedia.org/wiki/File:Gossip-chat.png | GPL |
+| concepts/repeat-the-question | West Hartford, Connecticut health care reform town hall meeting, 2009-09-02.jpg | Sage Ross | https://commons.wikimedia.org/wiki/File:West_Hartford,_Connecticut_health_care_reform_town_hall_meeting,_2009-09-02.jpg | CC BY-SA 3.0 |
+| concepts/let-them-finish | Two young people demonstrating a lively conversation.jpg | Ananian | https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg | CC BY-SA 3.0 |
+| concepts/liking-principle | Robert Cialdini.jpg | Viktorbuehler | https://commons.wikimedia.org/wiki/File:Robert_Cialdini.jpg | CC BY-SA 3.0 |
+| concepts/commitment-and-consistency | Robert Cialdini.jpg | Viktorbuehler | https://commons.wikimedia.org/wiki/File:Robert_Cialdini.jpg | CC BY-SA 3.0 |
+| concepts/thats-not-all-technique | Ronco logo.svg | Ronco | https://commons.wikimedia.org/wiki/File:Ronco_logo.svg | Public domain |
+| concepts/even-a-penny-helps | Hand holding a red fundraising box.jpg | Samuli Lintula | https://commons.wikimedia.org/wiki/File:Hand_holding_a_red_fundraising_box.jpg | CC BY 3.0 |
+| concepts/the-flinch | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/thats-right-moment | Christopher Voss CEO of The Black Swan Group.jpg | 80Phoenix | https://commons.wikimedia.org/wiki/File:Christopher_Voss_CEO_of_The_Black_Swan_Group.jpg | CC BY-SA 3.0 |
+| concepts/bracketing-technique | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/mesos-multiple-offers | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/takeaway-close | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/nemawashi | Headquarter of Toyota Motor Corporation 3.JPG | Tokumeigakarinoaoshima | https://commons.wikimedia.org/wiki/File:Headquarter_of_Toyota_Motor_Corporation_3.JPG | CC0 |
+| concepts/because-principle | Ellen Langer headshot.jpg | PopTech | https://commons.wikimedia.org/wiki/File:Ellen_Langer_headshot.jpg | CC BY-SA 2.0 |
+| concepts/win-win-thinking | Stephen Covey 174-CD-L05-03-02A-002 (cropped).jpg | Neshan H. Naltchayan | https://commons.wikimedia.org/wiki/File:Stephen_Covey_174-CD-L05-03-02A-002_(cropped).jpg | Public domain |
+| concepts/principle-of-least-interest | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/rapoports-rules | Anatol Rapoport (1960).jpg | Submitted by Rapoport or his agent | https://commons.wikimedia.org/wiki/File:Anatol_Rapoport_(1960).jpg | Public domain |
+| concepts/exploding-offer | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/click-whirr-response | Robert Cialdini.jpg | Viktorbuehler | https://commons.wikimedia.org/wiki/File:Robert_Cialdini.jpg | CC BY-SA 3.0 |
+| concepts/precise-number-anchoring | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/contingent-agreements | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/split-the-difference-trap | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/late-night-fm-dj-voice | Christopher Voss CEO of The Black Swan Group.jpg | 80Phoenix | https://commons.wikimedia.org/wiki/File:Christopher_Voss_CEO_of_The_Black_Swan_Group.jpg | CC BY-SA 3.0 |
+| concepts/behavioral-change-stairway-model | 'Watchdogs' conduct all hazards training exercise, certify 71st Chem 140227-A-XE780-004.jpg | Staff Sgt. Richard Sherba | https://commons.wikimedia.org/wiki/File:%27Watchdogs%27_conduct_all_hazards_training_exercise,_certify_71st_Chem_140227-A-XE780-004.jpg | Public domain |
+| concepts/deadline-effect | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/wiifm-what-is-in-it-for-me | Gnome-network-wireless.svg | GNOME Project | https://commons.wikimedia.org/wiki/File:Gnome-network-wireless.svg | CC BY-SA 3.0 us |
+| concepts/cognitive-dissonance | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/descriptive-vs-injunctive-norms | Robert Cialdini.jpg | Viktorbuehler | https://commons.wikimedia.org/wiki/File:Robert_Cialdini.jpg | CC BY-SA 3.0 |
+| concepts/priming-effect | Red and white wine in glass.jpg | André Karwath | https://commons.wikimedia.org/wiki/File:Red_and_white_wine_in_glass.jpg | CC BY-SA 2.5 |
+| concepts/asch-conformity | Group of people lined up in front of an 'Eating Saloon.', from Robert N. Dennis collection of stereoscopic views.png | Unknown artistUnknown artist | https://commons.wikimedia.org/wiki/File:Group_of_people_lined_up_in_front_of_an_%27Eating_Saloon.%27,_from_Robert_N._Dennis_collection_of_stereoscopic_views.png | Public domain |
+| concepts/milgram-obedience | Milgram experiment v2.svg | Fred the Oyster | https://commons.wikimedia.org/wiki/File:Milgram_experiment_v2.svg | CC BY-SA 4.0 |
+| concepts/narrative-transportation | John Everett Millais (1829-1896) - The Boyhood of Raleigh - N01691 - National Gallery.jpg | John Everett Millais | https://commons.wikimedia.org/wiki/File:John_Everett_Millais_(1829-1896)_-_The_Boyhood_of_Raleigh_-_N01691_-_National_Gallery.jpg | Public domain |
+| concepts/elevator-pitch | Elevator panel with Braille (cropped).jpg | No machine-readable author provided. Downtowngal assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Elevator_panel_with_Braille_(cropped).jpg | CC BY 3.0 |
+| concepts/negotiating-against-yourself | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/reactive-devaluation | Lee Ross, 2014.jpg | UQx Think101 | https://commons.wikimedia.org/wiki/File:Lee_Ross,_2014.jpg | CC BY 3.0 |
+| concepts/pique-technique | Gnome-network-wireless.svg | GNOME Project | https://commons.wikimedia.org/wiki/File:Gnome-network-wireless.svg | CC BY-SA 3.0 us |
+| concepts/disrupt-then-reframe | GroenLinks members going door-to-door, Groningen (2018).jpg | Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons.(Want to use this image?) | https://commons.wikimedia.org/wiki/File:GroenLinks_members_going_door-to-door,_Groningen_(2018).jpg | CC BY-SA 4.0 |
+| concepts/perspective-taking | Adam Galinsky.png | Brian Limus | https://commons.wikimedia.org/wiki/File:Adam_Galinsky.png | CC BY-SA 4.0 |
+| concepts/vividness-effect | United Airlines Boeing 777-200 Meulemans.jpg | Jules Meulemans | https://commons.wikimedia.org/wiki/File:United_Airlines_Boeing_777-200_Meulemans.jpg | GFDL |
+| concepts/pluralistic-ignorance | ADFA Lecture Theatres.jpg | Kurt Barnett | https://commons.wikimedia.org/wiki/File:ADFA_Lecture_Theatres.jpg | CC BY-SA 3.0 |
+| concepts/social-desirability-bias | Questionaire in Thai.png | Chainwit. | https://commons.wikimedia.org/wiki/File:Questionaire_in_Thai.png | CC BY-SA 4.0 |
+| concepts/total-compensation-thinking | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/two-sided-arguments | Gnome-network-wireless.svg | GNOME Project | https://commons.wikimedia.org/wiki/File:Gnome-network-wireless.svg | CC BY-SA 3.0 us |
+| concepts/persuasion-knowledge-model | Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg | Photo: Bernard Gotfryd - Edited from tif by Cart | https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer,_January_1984,_by_Bernard_Gotfryd_-_edited.jpg | Public domain |
+| concepts/counter-anchoring | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/ingratiation | Brooklyn Museum - Yes It Is My Deceased Wife...Only You Have Flattered Her Too Much - Honoré Daumier.jpg | Honoré Daumier | https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Yes_It_Is_My_Deceased_Wife...Only_You_Have_Flattered_Her_Too_Much_-_Honor%C3%A9_Daumier.jpg | Public domain |
+| concepts/advice-seeking-effect | Gnome-network-wireless.svg | GNOME Project | https://commons.wikimedia.org/wiki/File:Gnome-network-wireless.svg | CC BY-SA 3.0 us |
+| concepts/dont-accept-the-first-offer | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/powerless-speech | Reijiro Wakatsuki giving a speech at the London Naval Conference.jpg | 毎日新聞社 | https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_giving_a_speech_at_the_London_Naval_Conference.jpg | Public domain |
+| concepts/normative-vs-informational-influence | Morton Deutsch Photo 2.jpg | Morton Deutsch | https://commons.wikimedia.org/wiki/File:Morton_Deutsch_Photo_2.jpg | CC BY-SA 3.0 |
+| concepts/underestimating-compliance | New york times square-terabass.jpg | Terabass | https://commons.wikimedia.org/wiki/File:New_york_times_square-terabass.jpg | CC BY-SA 3.0 |
+| concepts/source-credibility | Cyril Ponnamperuma analyzing a moon sample.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Cyril_Ponnamperuma_analyzing_a_moon_sample.jpg | Public domain |
+| concepts/agenda-setting-in-negotiation | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/anxious-attachment | Eskimo Family NGM-v31-p564-2.jpg | George R. King. | https://commons.wikimedia.org/wiki/File:Eskimo_Family_NGM-v31-p564-2.jpg | Public domain |
+| concepts/avoidant-attachment | Eskimo Family NGM-v31-p564-2.jpg | George R. King. | https://commons.wikimedia.org/wiki/File:Eskimo_Family_NGM-v31-p564-2.jpg | Public domain |
+| concepts/disorganized-attachment | A treatise on Marks' patent artificial limbs with rubber hands and feet (1888) (14742973166).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:A_treatise_on_Marks%27_patent_artificial_limbs_with_rubber_hands_and_feet_(1888)_(14742973166).jpg | No restrictions |
+| concepts/pursuer-distancer-dynamic | Breaking them apart (5452654571).jpg | Logan Campbell | https://commons.wikimedia.org/wiki/File:Breaking_them_apart_(5452654571).jpg | CC BY-SA 2.0 |
+| concepts/karpman-drama-triangle | Karpman Triangle.png | 1000Faces | https://commons.wikimedia.org/wiki/File:Karpman_Triangle.png | CC BY-SA 4.0 |
+| concepts/gray-rock-method | Michelangelo Caravaggio 065.jpg | Caravaggio | https://commons.wikimedia.org/wiki/File:Michelangelo_Caravaggio_065.jpg | Public domain |
+| concepts/love-bombing | Love-bombing.svg | corpus delicti | https://commons.wikimedia.org/wiki/File:Love-bombing.svg | CC BY 1.0 |
+| concepts/perception-checking | More courtesy LCCN98518549.tif | Work Projects Administration Poster Collection | https://commons.wikimedia.org/wiki/File:More_courtesy_LCCN98518549.tif | Public domain |
+| concepts/fawn-response | Cat and dog standoff (3926784260).jpg | Peretz Partensky from San Francisco, USA | https://commons.wikimedia.org/wiki/File:Cat_and_dog_standoff_(3926784260).jpg | CC BY-SA 2.0 |
+| concepts/trust-equation | Trust in others in Europe, OWID.svg | Our World In Data | https://commons.wikimedia.org/wiki/File:Trust_in_others_in_Europe,_OWID.svg | CC BY 3.0 |
+| concepts/braving-trust | Brené Brown and Malcolm Gladwell at SXSW 2025 06 (cropped).jpg | Bea Phi | https://commons.wikimedia.org/wiki/File:Bren%C3%A9_Brown_and_Malcolm_Gladwell_at_SXSW_2025_06_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/vulnerability-loop | Igbo Student's Digital Circle team 02.jpg | Chiziqa | https://commons.wikimedia.org/wiki/File:Igbo_Student%27s_Digital_Circle_team_02.jpg | CC BY-SA 4.0 |
+| concepts/ford-method | Simon Glücklich Paar im Gespräch.jpg | Simon Glücklich | https://commons.wikimedia.org/wiki/File:Simon_Gl%C3%BCcklich_Paar_im_Gespr%C3%A4ch.jpg | Public domain |
+| concepts/charisma-presence-power-warmth | Speaker on stage at CSD Berlin 2024-07-27 26.jpg | Leonhard Lenz | https://commons.wikimedia.org/wiki/File:Speaker_on_stage_at_CSD_Berlin_2024-07-27_26.jpg | CC0 |
+| concepts/thin-slicing | Rosie (22030770346).jpg | Lies Thru a Lens | https://commons.wikimedia.org/wiki/File:Rosie_(22030770346).jpg | CC BY 2.0 |
+| concepts/dormant-ties | Barabasi Albert model.gif | Horváth Árpád | https://commons.wikimedia.org/wiki/File:Barabasi_Albert_model.gif | CC BY-SA 3.0 |
+| concepts/law-of-the-few | Malcolm Gladwell, author, at SXSW 2025 02 (cropped).jpg | Bea Phi | https://commons.wikimedia.org/wiki/File:Malcolm_Gladwell,_author,_at_SXSW_2025_02_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/double-opt-in-introduction | Speed networking (29832614276).jpg | US Embassy from New Zealand | https://commons.wikimedia.org/wiki/File:Speed_networking_(29832614276).jpg | CC BY 2.0 |
+| concepts/free-range-parenting | Children riding a horse to school, Glass House Mountains (3219069891).jpg | State Library of Queensland, Australia | https://commons.wikimedia.org/wiki/File:Children_riding_a_horse_to_school,_Glass_House_Mountains_(3219069891).jpg | No restrictions |
+| concepts/gentle-parenting | Mother's Love.jpg | Mark Colomb | https://commons.wikimedia.org/wiki/File:Mother%27s_Love.jpg | CC BY 2.0 |
+| concepts/connect-and-redirect | Daniel J. Siegel by Gage Skidmore.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Daniel_J._Siegel_by_Gage_Skidmore.jpg | CC BY-SA 3.0 |
+| concepts/liking-gap | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/enmeshment | Tangled Threads (1919) - Ad 1.jpg | Bessie Barriscale Productions / Exhibitors Mutual / Robertson-Cole | https://commons.wikimedia.org/wiki/File:Tangled_Threads_(1919)_-_Ad_1.jpg | Public domain |
+| concepts/codependency | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/positive-no | Letterboxes Ocotillo Wells 2013.jpg | Tuxyso | https://commons.wikimedia.org/wiki/File:Letterboxes_Ocotillo_Wells_2013.jpg | CC BY-SA 3.0 |
+| concepts/friendship-hours | Best friends (1934), by Romualdo Locatelli.jpg | Romualdo Locatelli | https://commons.wikimedia.org/wiki/File:Best_friends_(1934),_by_Romualdo_Locatelli.jpg | Public domain |
+| concepts/four-agreements | Don Miguel Ruiz.jpg | Tetrospectiva | https://commons.wikimedia.org/wiki/File:Don_Miguel_Ruiz.jpg | CC BY-SA 4.0 |
+| concepts/similarity-attraction-effect | Vice Chief of Staff of the U.S. Army Gen. John F. Campbell wades through the crowd at the "Fox and Friends" Concert Plaza while the band Foreigner performs in commemoration of the Army's 238th birthday in New 130614-A-EL344-328.jpg | Sgt. Christopher Tobey | https://commons.wikimedia.org/wiki/File:Vice_Chief_of_Staff_of_the_U.S._Army_Gen._John_F._Campbell_wades_through_the_crowd_at_the_%22Fox_and_Friends%22_Concert_Plaza_while_the_band_Foreigner_performs_in_commemoration_of_the_Army%27s_238th_birthday_in_New_130614-A-EL344-328.jpg | Public domain |
+| concepts/authoritarian-parenting | Mother's Love.jpg | Mark Colomb | https://commons.wikimedia.org/wiki/File:Mother%27s_Love.jpg | CC BY 2.0 |
+| concepts/permissive-parenting | Mother's Love.jpg | Mark Colomb | https://commons.wikimedia.org/wiki/File:Mother%27s_Love.jpg | CC BY 2.0 |
+| concepts/one-two-three-magic | Ett hem (26 akvareller) (Carl Larsson) - Nationalmuseum - 24208.tif | Carl Larsson | https://commons.wikimedia.org/wiki/File:Ett_hem_(26_akvareller)_(Carl_Larsson)_-_Nationalmuseum_-_24208.tif | Public domain |
+| concepts/sound-relationship-house | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/social-exchange-theory | Social Network Diagram (segment).svg | Original: DarwinPeacock
+SVG-Conversation: Maklaan | https://commons.wikimedia.org/wiki/File:Social_Network_Diagram_(segment).svg | CC BY 3.0 |
+| concepts/duchenne-smile | Little kid smiling..jpg | מכוניתטלר123 | https://commons.wikimedia.org/wiki/File:Little_kid_smiling..jpg | CC BY-SA 4.0 |
+| concepts/third-place | Barbearia.jpg | Fabio Pozzebom/ABr | https://commons.wikimedia.org/wiki/File:Barbearia.jpg | CC BY 3.0 br |
+| concepts/reciprocal-liking | Couple smiling at each other by Dainis Graveris on www.sexualalpha.com (51102791244).jpg | Dainis Graveris | https://commons.wikimedia.org/wiki/File:Couple_smiling_at_each_other_by_Dainis_Graveris_on_www.sexualalpha.com_(51102791244).jpg | CC BY 2.0 |
+| concepts/five-languages-of-apology | Arena magazine - Volume 35 (1906) (14741677226).jpg | B.O. Flower (ed.) | https://commons.wikimedia.org/wiki/File:Arena_magazine_-_Volume_35_(1906)_(14741677226).jpg | No restrictions |
+| concepts/complaint-vs-criticism | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/ghosting | Smartphone dating app illustration.jpg | Santeri Viinamäki | https://commons.wikimedia.org/wiki/File:Smartphone_dating_app_illustration.jpg | CC BY-SA 4.0 |
+| concepts/collaborative-problem-solving | Child receiving care at home while parent talks on phone for medical advice.jpg | Shixart1985 | https://commons.wikimedia.org/wiki/File:Child_receiving_care_at_home_while_parent_talks_on_phone_for_medical_advice.jpg | CC BY 2.0 |
+| concepts/ring-theory-of-kvetching | Ring theory.svg | Valereee | https://commons.wikimedia.org/wiki/File:Ring_theory.svg | CC BY-SA 4.0 |
+| concepts/limerence | Antonio Canova - Psyché ranimée par le baiser de l'Amour, Marbre, 1793.jpg | Antonio Canova | https://commons.wikimedia.org/wiki/File:Antonio_Canova_-_Psych%C3%A9_ranim%C3%A9e_par_le_baiser_de_l%27Amour,_Marbre,_1793.jpg | Public domain |
+| concepts/state-of-the-union-meeting | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/positive-discipline | Alfred Adler1.png | ? | https://commons.wikimedia.org/wiki/File:Alfred_Adler1.png | Public domain |
+| concepts/breadcrumbing | Smartphone dating app illustration.jpg | Santeri Viinamäki | https://commons.wikimedia.org/wiki/File:Smartphone_dating_app_illustration.jpg | CC BY-SA 4.0 |
+| concepts/family-meeting | Sauk Indian family by Frank Rinehart 1899.jpg | Frank Rinehart | https://commons.wikimedia.org/wiki/File:Sauk_Indian_family_by_Frank_Rinehart_1899.jpg | Public domain |
+| concepts/earned-secure-attachment | Eskimo Family NGM-v31-p564-2.jpg | George R. King. | https://commons.wikimedia.org/wiki/File:Eskimo_Family_NGM-v31-p564-2.jpg | Public domain |
+| concepts/triadic-closure | Internet map 1024.jpg | The Opte Project | https://commons.wikimedia.org/wiki/File:Internet_map_1024.jpg | CC BY 2.5 |
+| concepts/reflective-listening | Carl R. Rogers (Becoming partners marriage and its alternatives, 1972).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Carl_R._Rogers_(Becoming_partners_marriage_and_its_alternatives,_1972).jpg | Public domain |
+| concepts/growth-mindset | Fixed versus growth mindset.png | U3170151 | https://commons.wikimedia.org/wiki/File:Fixed_versus_growth_mindset.png | CC BY-SA 4.0 |
+| concepts/4-7-8-breathing | Andrew Weil 01.jpg | MU'ammar makkulawue | https://commons.wikimedia.org/wiki/File:Andrew_Weil_01.jpg | CC BY 3.0 |
+| concepts/progressive-muscle-relaxation | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/self-distancing | Philly Thinker.JPG | Smallbones | https://commons.wikimedia.org/wiki/File:Philly_Thinker.JPG | CC0 |
+| concepts/challenge-vs-threat-response | Classes of stresses that plants are exposed to.jpg | Zandalinas, Sara I.; Fritschi, Felix B.; Mittler, Ron (2021) | https://commons.wikimedia.org/wiki/File:Classes_of_stresses_that_plants_are_exposed_to.jpg | CC BY 4.0 |
+| concepts/stress-mindset | Alia Crum in 2025 at Stanford 01.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Alia_Crum_in_2025_at_Stanford_01.jpg | CC BY-SA 4.0 |
+| concepts/fight-or-flight-response | Cat and dog standoff (3926784260).jpg | Peretz Partensky from San Francisco, USA | https://commons.wikimedia.org/wiki/File:Cat_and_dog_standoff_(3926784260).jpg | CC BY-SA 2.0 |
+| concepts/general-adaptation-syndrome | Classes of stresses that plants are exposed to.jpg | Zandalinas, Sara I.; Fritschi, Felix B.; Mittler, Ron (2021) | https://commons.wikimedia.org/wiki/File:Classes_of_stresses_that_plants_are_exposed_to.jpg | CC BY 4.0 |
+| concepts/psychological-detachment | NIOSH Working with Stress Part 1 of 2.webm | National Institute for Occupational Safety and Health, U.S. Centers for Disease Control and Prevention | https://commons.wikimedia.org/wiki/File:NIOSH_Working_with_Stress_Part_1_of_2.webm | Public domain |
+| concepts/compassion-fatigue | Charles Figley.jpg | Copyright held by Yani Gellman | https://commons.wikimedia.org/wiki/File:Charles_Figley.jpg | CC BY-SA 3.0 |
+| concepts/contingent-self-worth | Aaberg - Alvarado(...) - NARA - 108589679 (page 715).jpg | Unknown authorUnknown author or not provided | https://commons.wikimedia.org/wiki/File:Aaberg_-_Alvarado(...)_-_NARA_-_108589679_(page_715).jpg | Public domain |
+| concepts/self-fulfilling-prophecy | Robert K. Merton (1965).jpg | Eric Koch for Anefo | https://commons.wikimedia.org/wiki/File:Robert_K._Merton_(1965).jpg | CC0 |
+| concepts/progress-principle | Schoolgirls in Bamozai.JPG | Capt. John Severns, U.S. Air Force | https://commons.wikimedia.org/wiki/File:Schoolgirls_in_Bamozai.JPG | Public domain |
+| concepts/self-handicapping | Cyclical depiction of reinforcement in self-handicapping.jpg | blerg26 | https://commons.wikimedia.org/wiki/File:Cyclical_depiction_of_reinforcement_in_self-handicapping.jpg | CC BY-SA 3.0 |
+| concepts/grit | Angela Duckworth, 2017 (cropped).jpg | GRuban | https://commons.wikimedia.org/wiki/File:Angela_Duckworth,_2017_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/worry-tree | Cognitive behavioral therapy - basic tenets.svg | Urstadt
+
+translator: Manlleus (ca,es) | https://commons.wikimedia.org/wiki/File:Cognitive_behavioral_therapy_-_basic_tenets.svg | CC BY-SA 3.0 |
+| concepts/downward-arrow-technique | Cognitive behavioral therapy - basic tenets.svg | Urstadt
+
+translator: Manlleus (ca,es) | https://commons.wikimedia.org/wiki/File:Cognitive_behavioral_therapy_-_basic_tenets.svg | CC BY-SA 3.0 |
+| concepts/toxic-positivity | Zwierciadła.jpg | Anula Grzesiak | https://commons.wikimedia.org/wiki/File:Zwierciad%C5%82a.jpg | CC BY-SA 3.0 |
+| concepts/choking-under-pressure | Sian Beilock - Dartmouth College - 10 January 2024 - 21 (cropped).jpg | US Department of Education | https://commons.wikimedia.org/wiki/File:Sian_Beilock_-_Dartmouth_College_-_10_January_2024_-_21_(cropped).jpg | CC BY 2.0 |
+| concepts/mental-rehearsal | Swiss gymnast competing on the Balance Beam at the 2026 Swiss Artistic Gymnastics Championships in Winterthur Switzerland 09.jpg | Quejaytee | https://commons.wikimedia.org/wiki/File:Swiss_gymnast_competing_on_the_Balance_Beam_at_the_2026_Swiss_Artistic_Gymnastics_Championships_in_Winterthur_Switzerland_09.jpg | CC BY-SA 4.0 |
+| concepts/character-strengths-via | Martin Seligman Philadelphia 2009.jpg | U.S. Department of Defense photo by D. Myles Cullen, U.S. Army/Released. | https://commons.wikimedia.org/wiki/File:Martin_Seligman_Philadelphia_2009.jpg | Public domain |
+| concepts/graded-exposure | Exposure therapy by hariadhi.svg | Hariadhi | https://commons.wikimedia.org/wiki/File:Exposure_therapy_by_hariadhi.svg | CC BY-SA 4.0 |
+| concepts/safety-behaviors | Edvard Munch - Anxiety - Google Art Project.jpg | Edvard Munch | https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_Anxiety_-_Google_Art_Project.jpg | Public domain |
+| concepts/amygdala-hijack | EQbrain optical stim en.jpg | ManosHacker | https://commons.wikimedia.org/wiki/File:EQbrain_optical_stim_en.jpg | CC BY-SA 3.0 |
+| concepts/behavioral-experiments | Cognitive behavioral therapy - basic tenets.svg | Urstadt
+
+translator: Manlleus (ca,es) | https://commons.wikimedia.org/wiki/File:Cognitive_behavioral_therapy_-_basic_tenets.svg | CC BY-SA 3.0 |
+| concepts/defensive-pessimism | JRShibuya-Station-Hachikoexit-koban-rainyday-aug17-2015.jpg | Nesnad
+
+ This photo was taken with Panasonic Lumix DMC-TZ35 | https://commons.wikimedia.org/wiki/File:JRShibuya-Station-Hachikoexit-koban-rainyday-aug17-2015.jpg | CC BY-SA 4.0 |
+| concepts/mental-subtraction | It's a Wonderful Life (1946 poster).jpeg | "Copyright 1946 RKO Radio Pictures Inc." | https://commons.wikimedia.org/wiki/File:It%27s_a_Wonderful_Life_(1946_poster).jpeg | Public domain |
+| concepts/job-demands-resources-model | Man Stressed At Work.jpg | CIPHR Connect | https://commons.wikimedia.org/wiki/File:Man_Stressed_At_Work.jpg | CC BY 2.0 |
+| concepts/effort-reward-imbalance | NIOSH Working with Stress Part 1 of 2.webm | National Institute for Occupational Safety and Health, U.S. Centers for Disease Control and Prevention | https://commons.wikimedia.org/wiki/File:NIOSH_Working_with_Stress_Part_1_of_2.webm | Public domain |
+| concepts/primary-and-secondary-emotions | Sixteen faces expressing the human passions. Wellcome L0068375 (cropped).jpg | ? | https://commons.wikimedia.org/wiki/File:Sixteen_faces_expressing_the_human_passions._Wellcome_L0068375_(cropped).jpg | CC BY 4.0 |
+| concepts/perfectionism | Stanley Kubrick in Dr. Strangelove Trailer (4) Cropped.jpg | Columbia Pictures | https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_in_Dr._Strangelove_Trailer_(4)_Cropped.jpg | Public domain |
+| concepts/stress-buffering-hypothesis | Nursing home.JPG | Thomas Bjørkan | https://commons.wikimedia.org/wiki/File:Nursing_home.JPG | CC BY-SA 3.0 |
+| concepts/anxiety-reappraisal | Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg | Edvard Munch | https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg | Public domain |
+| concepts/mindfulness-based-stress-reduction | Jon Kabat-Zinn (2018).png | ExperienceLifeMag | https://commons.wikimedia.org/wiki/File:Jon_Kabat-Zinn_(2018).png | CC BY 3.0 |
+| concepts/six-areas-of-worklife | Christina Maslach portrait2.jpg | Philip Zimbardo | https://commons.wikimedia.org/wiki/File:Christina_Maslach_portrait2.jpg | CC BY-SA 4.0 |
+| concepts/margin-in-life | CPMScheduleFloat.jpg | ? | https://commons.wikimedia.org/wiki/File:CPMScheduleFloat.jpg | Public domain |
+| concepts/spoon-theory | Teaspoons (51360806274).jpg | Auckland Museum  Collections from Auckland, Aotearoa New Zealand | https://commons.wikimedia.org/wiki/File:Teaspoons_(51360806274).jpg | CC BY 2.0 |
+| concepts/psychological-hardiness | Storm-felled oak tree - geograph.org.uk - 3752205.jpg | John Baker | https://commons.wikimedia.org/wiki/File:Storm-felled_oak_tree_-_geograph.org.uk_-_3752205.jpg | CC BY-SA 2.0 |
+| concepts/stress-bucket-model | Diathesisstressdualriskmodel.JPG | Mpluess | https://commons.wikimedia.org/wiki/File:Diathesisstressdualriskmodel.JPG | Public domain |
+| concepts/tend-and-befriend | Little Food Pantry - Neighbors Helping Neighbors.jpg | Rick Obst | https://commons.wikimedia.org/wiki/File:Little_Food_Pantry_-_Neighbors_Helping_Neighbors.jpg | CC BY 4.0 |
+| concepts/catharsis-myth | Angry man with clenched fist, photo.jpg | ACWells | https://commons.wikimedia.org/wiki/File:Angry_man_with_clenched_fist,_photo.jpg | CC0 |
+| concepts/shame-vs-guilt | 75 - Musée Rodin - Ève au rocher, grand modèle – Auguste Rodin.jpg | Didier Descouens | https://commons.wikimedia.org/wiki/File:75_-_Mus%C3%A9e_Rodin_-_%C3%88ve_au_rocher,_grand_mod%C3%A8le_%E2%80%93_Auguste_Rodin.jpg | Public domain |
+| concepts/situation-selection | Withers Family Park quiet bench 02.jpg | David Palmer | https://commons.wikimedia.org/wiki/File:Withers_Family_Park_quiet_bench_02.jpg | CC BY-SA 4.0 |
+| concepts/benign-vs-malicious-envy | The mad woman-Theodore Gericault-MBA Lyon B825-IMG 0477.jpg | Théodore Géricault | https://commons.wikimedia.org/wiki/File:The_mad_woman-Theodore_Gericault-MBA_Lyon_B825-IMG_0477.jpg | Public domain |
+| concepts/instructional-self-talk | Philly Thinker.JPG | Smallbones | https://commons.wikimedia.org/wiki/File:Philly_Thinker.JPG | CC0 |
+| concepts/anticipatory-anxiety | Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg | Edvard Munch | https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg | Public domain |
+| concepts/vulnerability-and-courage | Brené Brown and Malcolm Gladwell at SXSW 2025 06 (cropped).jpg | Bea Phi | https://commons.wikimedia.org/wiki/File:Bren%C3%A9_Brown_and_Malcolm_Gladwell_at_SXSW_2025_06_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/stress-spillover | Garden and house at Lytes Cary Manor - geograph.org.uk - 1137431.jpg | David Martin | https://commons.wikimedia.org/wiki/File:Garden_and_house_at_Lytes_Cary_Manor_-_geograph.org.uk_-_1137431.jpg | CC BY-SA 2.0 |
+| concepts/stimulus-response-gap | Viktor Frankl2.jpg | Prof. Dr. Franz Vesely | https://commons.wikimedia.org/wiki/File:Viktor_Frankl2.jpg | CC BY-SA 3.0 de |
+| concepts/self-affirmation-theory | Claude Steele - TeachAIDS Interview (19719334549).jpg | TeachAIDS from Stanford, California, USA | https://commons.wikimedia.org/wiki/File:Claude_Steele_-_TeachAIDS_Interview_(19719334549).jpg | CC BY-SA 2.0 |
+| concepts/ikigai | Naha Okinawa Japan Shuri-Castle-01.jpg | CEphoto, Uwe Aranas | https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_Shuri-Castle-01.jpg | CC BY-SA 3.0 |
+| concepts/wabi-sabi | 250201 Ryoan-ji Kyoto Japan06s3.jpg | 663highland | https://commons.wikimedia.org/wiki/File:250201_Ryoan-ji_Kyoto_Japan06s3.jpg | CC BY-SA 4.0 |
+| concepts/gratitude-visit | Martin Seligman Philadelphia 2009.jpg | U.S. Department of Defense photo by D. Myles Cullen, U.S. Army/Released. | https://commons.wikimedia.org/wiki/File:Martin_Seligman_Philadelphia_2009.jpg | Public domain |
+| concepts/logotherapy | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/eudaimonia | Aristotle Altemps Inv8575.jpg | After Lysippos | https://commons.wikimedia.org/wiki/File:Aristotle_Altemps_Inv8575.jpg | Public domain |
+| concepts/ichigo-ichie | TAIAN in MyokiAN Kyoto.jpg | Culture Relics Foundation 文化財協会 | https://commons.wikimedia.org/wiki/File:TAIAN_in_MyokiAN_Kyoto.jpg | Public domain |
+| concepts/kintsugi | Tea bowl, Korea, Joseon dynasty, 16th century AD, Mishima-hakeme type, buncheong ware, stoneware with white engobe and translucent, greenish-gray glaze, gold lacquer - Ethnological Museum, Berlin - DSC02061.JPG | Daderot | https://commons.wikimedia.org/wiki/File:Tea_bowl,_Korea,_Joseon_dynasty,_16th_century_AD,_Mishima-hakeme_type,_buncheong_ware,_stoneware_with_white_engobe_and_translucent,_greenish-gray_glaze,_gold_lacquer_-_Ethnological_Museum,_Berlin_-_DSC02061.JPG | CC0 |
+| concepts/hygge | A Hygge moment.jpg | Bob Jenkin | https://commons.wikimedia.org/wiki/File:A_Hygge_moment.jpg | CC BY 2.0 |
+| concepts/lagom | Swedish Conservatism Flags Symbol.svg | Hstoops | https://commons.wikimedia.org/wiki/File:Swedish_Conservatism_Flags_Symbol.svg | CC0 |
+| concepts/ubuntu | Archbishop-Tutu-medium.jpg | Benny Gool | https://commons.wikimedia.org/wiki/File:Archbishop-Tutu-medium.jpg | Public domain |
+| concepts/wu-wei | River Dove flowing over the stepping stones - geograph.org.uk - 765276.jpg | Row17 | https://commons.wikimedia.org/wiki/File:River_Dove_flowing_over_the_stepping_stones_-_geograph.org.uk_-_765276.jpg | CC BY-SA 2.0 |
+| concepts/mono-no-aware | Men Dancing To Samisen.jpg | Totoya Hokkei | https://commons.wikimedia.org/wiki/File:Men_Dancing_To_Samisen.jpg | Public domain |
+| concepts/gaman | SH-60B helicopter flies over Sendai.jpg | U.S. Navy photo | https://commons.wikimedia.org/wiki/File:SH-60B_helicopter_flies_over_Sendai.jpg | Public domain |
+| concepts/second-arrow | Kamakura Budda Daibutsu front 1885.jpg | Dirk Beyer | https://commons.wikimedia.org/wiki/File:Kamakura_Budda_Daibutsu_front_1885.jpg | CC BY-SA 3.0 |
+| concepts/middle-way | Buddha in Sarnath Museum (Dhammajak Mutra).jpg | พระมหาเทวประภาส วชิรญาณเมธี (ผู้ถ่าย-ปล่อยสัญญาอนุญาตภาพให้นำไปใช้ได้เพื่อการศึกษาโดยอยู่ภา่ยใต้ cc-by-sa-3.0)  ผู้สร้างสรรค์ผลงาน/ส่งข้อมูลเก็บในคลังข้อมูลเสรีวิกิมีเดียคอมมอนส์ - เทวประภาส มากคล้าย | https://commons.wikimedia.org/wiki/File:Buddha_in_Sarnath_Museum_(Dhammajak_Mutra).jpg | CC BY-SA 3.0 |
+| concepts/stoic-evening-review | Duble herma of Socrates and Seneca Antikensammlung Berlin 07.jpg | Calidius | https://commons.wikimedia.org/wiki/File:Duble_herma_of_Socrates_and_Seneca_Antikensammlung_Berlin_07.jpg | CC BY-SA 3.0 |
+| concepts/voluntary-discomfort | Paolo Monti - Servizio fotografico (Napoli, 1969) - BEIC 6353768.jpg | Paolo Monti | https://commons.wikimedia.org/wiki/File:Paolo_Monti_-_Servizio_fotografico_(Napoli,_1969)_-_BEIC_6353768.jpg | CC BY-SA 4.0 |
+| concepts/top-five-regrets-of-the-dying | Propane Explosion in North Toronto (2749374462).jpg | Michael from Calgary, AB, Canada | https://commons.wikimedia.org/wiki/File:Propane_Explosion_in_North_Toronto_(2749374462).jpg | CC BY 2.0 |
+| concepts/action-vs-inaction-regret | Gilovich (fr Feist).jpg | Jerry Feist; copyright holder: Thomas Gilovich | https://commons.wikimedia.org/wiki/File:Gilovich_(fr_Feist).jpg | CC BY-SA 3.0 |
+| concepts/konmari-spark-joy | Marie Kondō, 2016 (cropped).jpg | RISE | https://commons.wikimedia.org/wiki/File:Marie_Kond%C5%8D,_2016_(cropped).jpg | CC BY 2.0 |
+| concepts/essentialism | 2014 Greg McKeown.jpg | Bibbines77 (talk) (Uploads) | https://commons.wikimedia.org/wiki/File:2014_Greg_McKeown.jpg | CC BY 3.0 |
+| concepts/one-in-one-out | DonaldֹJudd IMJ.JPG | Talmoryair | https://commons.wikimedia.org/wiki/File:Donald%D6%B9Judd_IMJ.JPG | CC BY-SA 4.0 |
+| concepts/experiential-purchases | Gilovich (fr Feist).jpg | Jerry Feist; copyright holder: Thomas Gilovich | https://commons.wikimedia.org/wiki/File:Gilovich_(fr_Feist).jpg | CC BY-SA 3.0 |
+| concepts/prosocial-spending | Elizabeth Dunn PopTech 2011.jpg | PopTech | https://commons.wikimedia.org/wiki/File:Elizabeth_Dunn_PopTech_2011.jpg | CC BY-SA 2.0 |
+| concepts/time-affluence | Time Poverty Flow Chart.png | Catboy69 | https://commons.wikimedia.org/wiki/File:Time_Poverty_Flow_Chart.png | CC0 |
+| concepts/learned-optimism | Martin Seligman Philadelphia 2009.jpg | U.S. Department of Defense photo by D. Myles Cullen, U.S. Army/Released. | https://commons.wikimedia.org/wiki/File:Martin_Seligman_Philadelphia_2009.jpg | Public domain |
+| concepts/arrival-fallacy | Tal Ben Shahar.tif | Ben-Shahar Tal | https://commons.wikimedia.org/wiki/File:Tal_Ben_Shahar.tif | CC0 |
+| concepts/impact-bias | Daniel Todd Gilbert.jpg | Daniel Gilbert | https://commons.wikimedia.org/wiki/File:Daniel_Todd_Gilbert.jpg | CC BY-SA 4.0 |
+| concepts/stockdale-paradox | James Stockdale Formal Portrait.jpg | U.S. Navy File Photo | https://commons.wikimedia.org/wiki/File:James_Stockdale_Formal_Portrait.jpg | Public domain |
+| concepts/eulogy-virtues | David-Brooks-2022 (cropped).jpg | Jay Godwin | https://commons.wikimedia.org/wiki/File:David-Brooks-2022_(cropped).jpg | Public domain |
+| concepts/die-with-zero | Balloon over Luxor - Egypt denoised.jpg | Balloon_over_Luxor_-_Egypt.jpg: Marcosleal
+derivative work: Pro2 (talk) | https://commons.wikimedia.org/wiki/File:Balloon_over_Luxor_-_Egypt_denoised.jpg | CC BY-SA 3.0 |
+| concepts/four-thousand-weeks | Brainwash Festival 2015 - Oliver Burkeman (4).jpg | Vera de Kok | https://commons.wikimedia.org/wiki/File:Brainwash_Festival_2015_-_Oliver_Burkeman_(4).jpg | CC BY-SA 4.0 |
+| concepts/jomo | A Mobile Couple.jpg | FidlerJan | https://commons.wikimedia.org/wiki/File:A_Mobile_Couple.jpg | CC0 |
+| concepts/easterlin-paradox | Income-vs-Happiness-over-time.png | Esteban Ortiz-Ospina and Max Roser | https://commons.wikimedia.org/wiki/File:Income-vs-Happiness-over-time.png | CC BY 4.0 |
+| concepts/wheel-of-life | Sera Monastery Lhasa Tibet China 西藏 拉萨 色拉寺 - panoramio (3).jpg | Hiroki Ogawa | https://commons.wikimedia.org/wiki/File:Sera_Monastery_Lhasa_Tibet_China_%E8%A5%BF%E8%97%8F_%E6%8B%89%E8%90%A8_%E8%89%B2%E6%8B%89%E5%AF%BA_-_panoramio_(3).jpg | CC BY 3.0 |
+| concepts/awe | John Martin - Destruction of Tyre - Google Art Project.jpg | John Martin | https://commons.wikimedia.org/wiki/File:John_Martin_-_Destruction_of_Tyre_-_Google_Art_Project.jpg | Public domain |
+| concepts/helpers-high | Vilnius Marathon 2015 volunteers by Augustas Didzgalvis.jpg | Augustas Didžgalvis | https://commons.wikimedia.org/wiki/File:Vilnius_Marathon_2015_volunteers_by_Augustas_Didzgalvis.jpg | CC BY-SA 4.0 |
+| concepts/mottainai | もったいない (5305643094).jpg | Hajime Nagahata | https://commons.wikimedia.org/wiki/File:%E3%82%82%E3%81%A3%E3%81%9F%E3%81%84%E3%81%AA%E3%81%84_(5305643094).jpg | CC BY 2.0 |
+| concepts/kakeibo | Bank book & budget book, N.Y. Office LCCN2016877267.jpg | Harris &amp; Ewing, photographer | https://commons.wikimedia.org/wiki/File:Bank_book_%26_budget_book,_N.Y._Office_LCCN2016877267.jpg | Public domain |
+| concepts/hansei | Fez (video game) cover art.png | Bryan Lee O'Malley | https://commons.wikimedia.org/wiki/File:Fez_(video_game)_cover_art.png | CC BY-SA 3.0 |
+| concepts/chop-wood-carry-water | Ashtamangala Lotus.svg | Christopher J. Fynn | https://commons.wikimedia.org/wiki/File:Ashtamangala_Lotus.svg | CC BY-SA 4.0 |
+| concepts/sabbath-rest | Shabbat Candles.jpg | Olaf.herfurth | https://commons.wikimedia.org/wiki/File:Shabbat_Candles.jpg | CC BY-SA 3.0 |
+| concepts/forest-bathing | Sunlight path in the New Forest - geograph.org.uk - 856935.jpg | Trish Steel | https://commons.wikimedia.org/wiki/File:Sunlight_path_in_the_New_Forest_-_geograph.org.uk_-_856935.jpg | CC BY-SA 2.0 |
+| concepts/mattering | Nursing home.JPG | Thomas Bjørkan | https://commons.wikimedia.org/wiki/File:Nursing_home.JPG | CC BY-SA 3.0 |
+| concepts/mushin | Mushin calligrahy by cathexis-life.jpg | cathexis-life | https://commons.wikimedia.org/wiki/File:Mushin_calligrahy_by_cathexis-life.jpg | CC BY 3.0 |
+| concepts/gratitude-journaling | Gratitude journal.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Gratitude_journal.jpg | Public domain |
+| concepts/non-attachment | Kamakura Budda Daibutsu front 1885.jpg | Dirk Beyer | https://commons.wikimedia.org/wiki/File:Kamakura_Budda_Daibutsu_front_1885.jpg | CC BY-SA 3.0 |
+| concepts/ataraxia | Epikouros Met 11.90.jpg | ? | https://commons.wikimedia.org/wiki/File:Epikouros_Met_11.90.jpg | CC BY 2.5 |
+| concepts/shikata-ga-nai | Shikata Ga Nai.jpg | ShakataGaNai | https://commons.wikimedia.org/wiki/File:Shikata_Ga_Nai.jpg | CC BY-SA 3.0 |
+| concepts/anicca-impermanence | 056 Teaching Impermanence (9014223736).jpg | Photo Dharma from Sadao, Thailand | https://commons.wikimedia.org/wiki/File:056_Teaching_Impermanence_(9014223736).jpg | CC BY 2.0 |
+| concepts/emergency-fund | SampleBankbook.png | Sergio Ortega | https://commons.wikimedia.org/wiki/File:SampleBankbook.png | CC BY-SA 3.0 |
+| concepts/index-fund-investing | Photo of a John C. Bogle By Bill Cramer.jpg | BillCramer | https://commons.wikimedia.org/wiki/File:Photo_of_a_John_C._Bogle_By_Bill_Cramer.jpg | CC BY-SA 4.0 |
+| concepts/time-in-the-market | London Stock Exchange 78gf221.jpg | Gillfoto | https://commons.wikimedia.org/wiki/File:London_Stock_Exchange_78gf221.jpg | CC BY-SA 4.0 |
+| concepts/expense-ratio-fee-drag | EFTA00003028-Beach-House - Cluttered desk with papers sticky notes a calculator and a mouse suggesting busy work.jpg | Federal Bureau of Investigation | https://commons.wikimedia.org/wiki/File:EFTA00003028-Beach-House_-_Cluttered_desk_with_papers_sticky_notes_a_calculator_and_a_mouse_suggesting_busy_work.jpg | Public domain |
+| concepts/asset-allocation | Asset Allocation.pdf | Keithbob (talk) (Uploads) | https://commons.wikimedia.org/wiki/File:Asset_Allocation.pdf | CC0 |
+| concepts/diversification | Logo of Enron Corporation (1997).svg | Paul Rand | https://commons.wikimedia.org/wiki/File:Logo_of_Enron_Corporation_(1997).svg | Public domain |
+| concepts/rebalancing | Model Balancing.jpg | Ye Rose Studio, Providence, R.I. | https://commons.wikimedia.org/wiki/File:Model_Balancing.jpg | Public domain |
+| concepts/three-fund-portfolio | Stacks of Canadian Coins (16269886909).jpg | KMR Photography from Toronto, Canada | https://commons.wikimedia.org/wiki/File:Stacks_of_Canadian_Coins_(16269886909).jpg | CC BY 2.0 |
+| concepts/employer-match | Business man and woman handshake in work office.jpg | perzon seo | https://commons.wikimedia.org/wiki/File:Business_man_and_woman_handshake_in_work_office.jpg | CC BY 2.0 |
+| concepts/savings-rate | Personal savings.webp | FRED | https://commons.wikimedia.org/wiki/File:Personal_savings.webp | Public domain |
+| concepts/financial-independence-fire | Fiji-295 (16523739521).jpg | Jason Baker from Surrey, BC, Canada | https://commons.wikimedia.org/wiki/File:Fiji-295_(16523739521).jpg | CC BY 2.0 |
+| concepts/coast-fire | Compound interest (English).gif | Kazov | https://commons.wikimedia.org/wiki/File:Compound_interest_(English).gif | CC BY-SA 4.0 |
+| concepts/sequence-of-returns-risk | Line of Lounge Chairs At Jost Van Dyke.jpg | Ken Teegardin | https://commons.wikimedia.org/wiki/File:Line_of_Lounge_Chairs_At_Jost_Van_Dyke.jpg | CC BY-SA 2.0 |
+| concepts/debt-to-income-ratio | 30 year mortgage calculator.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:30_year_mortgage_calculator.webp | CC0 |
+| concepts/good-debt-vs-bad-debt | Payday loan shop window.jpg | Gregory F. Maxwell &lt;gmaxwell@gmail.com&gt; PGP:0xB0413BFA | https://commons.wikimedia.org/wiki/File:Payday_loan_shop_window.jpg | GFDL 1.2 |
+| concepts/credit-utilization | Credit-cards.jpg | Lotus Head from Johannesburg, Gauteng, South Africa | https://commons.wikimedia.org/wiki/File:Credit-cards.jpg | CC BY-SA 2.5 |
+| concepts/minimum-payment-trap | Credit Card Debt in the US.png | Tiffany Farrant | https://commons.wikimedia.org/wiki/File:Credit_Card_Debt_in_the_US.png | CC BY 2.0 |
+| concepts/24-hour-rule | Frau mit Einkaufswagen (37939692236).jpg | Tim Reckmann from Hamm, Deutschland | https://commons.wikimedia.org/wiki/File:Frau_mit_Einkaufswagen_(37939692236).jpg | CC BY 2.0 |
+| concepts/cost-per-wear | Clothes.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Clothes.jpg | Public domain |
+| concepts/sinking-fund | City of Milan 1927.jpg | Unbekannte Autoren und Grafiker; Scan vom EDHAC e.V. | https://commons.wikimedia.org/wiki/File:City_of_Milan_1927.jpg | Public domain |
+| concepts/save-more-tomorrow | Richard Thaler Chatham.jpg | Chatham House | https://commons.wikimedia.org/wiki/File:Richard_Thaler_Chatham.jpg | CC BY 2.0 |
+| concepts/keeping-up-with-the-joneses | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/diderot-effect | Denis Diderot by Louis-Michel van Loo.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Denis_Diderot_by_Louis-Michel_van_Loo.jpg | Public domain |
+| concepts/money-scripts | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/buy-experiences-not-things | Gilovich (fr Feist).jpg | Jerry Feist; copyright holder: Thomas Gilovich | https://commons.wikimedia.org/wiki/File:Gilovich_(fr_Feist).jpg | CC BY-SA 3.0 |
+| concepts/buying-time | Elizabeth Dunn PopTech 2011.jpg | PopTech | https://commons.wikimedia.org/wiki/File:Elizabeth_Dunn_PopTech_2011.jpg | CC BY-SA 2.0 |
+| concepts/boots-theory | 10.12.12TerryPratchettByLuigiNovi1.jpg | Luigi Novi | https://commons.wikimedia.org/wiki/File:10.12.12TerryPratchettByLuigiNovi1.jpg | CC BY 3.0 |
+| concepts/conscious-spending-plan | Brooklyn Museum - Comme Sisyphe - Honoré Daumier.jpg | Honoré Daumier | https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Comme_Sisyphe_-_Honor%C3%A9_Daumier.jpg | Public domain |
+| concepts/the-millionaire-next-door | Old Metairie Library pickup truck, Louisiana May 2026.jpg | Infrogmation | https://commons.wikimedia.org/wiki/File:Old_Metairie_Library_pickup_truck,_Louisiana_May_2026.jpg | CC BY-SA 4.0 |
+| concepts/income-vs-wealth | World map of median wealth per adult by country. Credit Suisse. 2021 publication.png | Rouen DS | https://commons.wikimedia.org/wiki/File:World_map_of_median_wealth_per_adult_by_country._Credit_Suisse._2021_publication.png | CC BY-SA 4.0 |
+| concepts/getting-rich-vs-staying-rich | Chess piece - White king.jpg | MichaelMaggs | https://commons.wikimedia.org/wiki/File:Chess_piece_-_White_king.jpg | CC BY-SA 2.5 |
+| concepts/real-hourly-wage | Commuter GO Train departing Toronto Union Station 0116.jpg | ImagePerson | https://commons.wikimedia.org/wiki/File:Commuter_GO_Train_departing_Toronto_Union_Station_0116.jpg | CC BY 4.0 |
+| concepts/myopic-loss-aversion | Loss Aversion.png | Laurenrosenberger | https://commons.wikimedia.org/wiki/File:Loss_Aversion.png | CC BY-SA 4.0 |
+| concepts/chasing-performance | Crowd on stock exchange floor, London LCCN2014683111.jpg | Bain News Service, publisher | https://commons.wikimedia.org/wiki/File:Crowd_on_stock_exchange_floor,_London_LCCN2014683111.jpg | Public domain |
+| concepts/risk-tolerance-vs-risk-capacity | Rollercoaster expedition geforce holiday park germany.jpg | Boris23 | https://commons.wikimedia.org/wiki/File:Rollercoaster_expedition_geforce_holiday_park_germany.jpg | Public domain |
+| concepts/28-36-mortgage-rule | 30 year mortgage calculator.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:30_year_mortgage_calculator.webp | CC0 |
+| concepts/110-minus-your-age | Asset Allocation.pdf | Keithbob (talk) (Uploads) | https://commons.wikimedia.org/wiki/File:Asset_Allocation.pdf | CC0 |
+| concepts/insure-big-risks | Coast review (1910) (14760820941).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Coast_review_(1910)_(14760820941).jpg | No restrictions |
+| concepts/net-worth-tracking | DesignEthnographyStudioLifeAnalysis5.jpg | Kalsau | https://commons.wikimedia.org/wiki/File:DesignEthnographyStudioLifeAnalysis5.jpg | CC BY 2.0 |
+| concepts/unit-pricing | Stop&Shop.jpg | NYC Guru | https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg | CC BY-SA 4.0 |
+| concepts/subscription-trap | NASA Spacesuit Development.webm | NASA Johnson | https://commons.wikimedia.org/wiki/File:NASA_Spacesuit_Development.webm | Public domain |
+| concepts/debt-payoff-guaranteed-return | Credit Card Debt in the US.png | Tiffany Farrant | https://commons.wikimedia.org/wiki/File:Credit_Card_Debt_in_the_US.png | CC BY 2.0 |
+| concepts/tax-advantaged-accounts | US Corporation Income Tax Return 2011 form 1120.jpg | Internal Revenue Service | https://commons.wikimedia.org/wiki/File:US_Corporation_Income_Tax_Return_2011_form_1120.jpg | Public domain |
+| concepts/cost-of-waiting-to-invest | Compound interest (English).gif | Kazov | https://commons.wikimedia.org/wiki/File:Compound_interest_(English).gif | CC BY-SA 4.0 |
+| concepts/house-money-effect | Paying with a Credit Card (28886645201).jpg | Hloom Templates | https://commons.wikimedia.org/wiki/File:Paying_with_a_Credit_Card_(28886645201).jpg | CC BY 2.0 |
+| concepts/needs-vs-wants | Mall culture jakarta89.jpg | Jonathan McIntosh | https://commons.wikimedia.org/wiki/File:Mall_culture_jakarta89.jpg | CC BY 2.0 |
+| concepts/greater-fool-theory | Beanie Babies Logo.jpg | Ty Inc. | https://commons.wikimedia.org/wiki/File:Beanie_Babies_Logo.jpg | Public domain |
+| concepts/scarcity-mindset | Sendhil Mullainathan - Behavioral Economics of Extreme Poverty - 2014 (13927918920) (cropped).jpg | Kaveh Sardari - Center for Global Development (CGD) | https://commons.wikimedia.org/wiki/File:Sendhil_Mullainathan_-_Behavioral_Economics_of_Extreme_Poverty_-_2014_(13927918920)_(cropped).jpg | CC BY 2.0 |
+| concepts/depreciation-new-car-drop | Depreciation car.svg | João Pimentel Ferreira | https://commons.wikimedia.org/wiki/File:Depreciation_car.svg | CC BY-SA 3.0 |
+| concepts/brag-document | Notebooks.jpg | L.Marie | https://commons.wikimedia.org/wiki/File:Notebooks.jpg | CC BY 2.0 |
+| concepts/personal-branding | WMW business card.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:WMW_business_card.png | Public domain |
+| concepts/learning-in-public | Debian 13 with FOSS software open.png | The Debian Project (Debian), Linux Mint team (Cinnamon desktop &amp; the Nemo file manager), The Document Foundation (LibreOffice), Bram Moolenaar (Vim (text editor)), VideoLAN (VLC media player), and Mozilla Foundation/Corp. (Firefox) | https://commons.wikimedia.org/wiki/File:Debian_13_with_FOSS_software_open.png | GPL |
+| concepts/working-out-loud | Media Viewer Launch Retrospective Whiteboard - April 11 2014 03.jpg | Fabrice Florin, Aaron Arcos | https://commons.wikimedia.org/wiki/File:Media_Viewer_Launch_Retrospective_Whiteboard_-_April_11_2014_03.jpg | CC BY-SA 3.0 |
+| concepts/google-xyz-formula | Resume.pdf | User:JEETAN PAL GUPTA | https://commons.wikimedia.org/wiki/File:Resume.pdf | Public domain |
+| concepts/glue-work | Ada Lovelace portrait.jpg | Alfred Edward Chalon | https://commons.wikimedia.org/wiki/File:Ada_Lovelace_portrait.jpg | Public domain |
+| concepts/proximity-bias | Home-based worker percentage 2019.svg | Amitchell125 | https://commons.wikimedia.org/wiki/File:Home-based_worker_percentage_2019.svg | CC BY-SA 4.0 |
+| concepts/power-interest-grid | Sticky Notes on a Whiteboard at a Climate Change Training for Joshua Tree Interpretive Rangers (16520442071).jpg | Joshua Tree National Park | https://commons.wikimedia.org/wiki/File:Sticky_Notes_on_a_Whiteboard_at_a_Climate_Change_Training_for_Joshua_Tree_Interpretive_Rangers_(16520442071).jpg | Public domain |
+| concepts/sbi-feedback-model | General Feedback Loop.svg | GliderMaven | https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg | CC0 |
+| concepts/mum-effect | Stephen Avenue 3.jpg | https://commons.wikimedia.org/wiki/User:Thivierr | https://commons.wikimedia.org/wiki/File:Stephen_Avenue_3.jpg | CC BY-SA 3.0 |
+| concepts/career-cushioning | Wooden Sofa with Red Cushions.jpg | Zohasheikh | https://commons.wikimedia.org/wiki/File:Wooden_Sofa_with_Red_Cushions.jpg | CC BY-SA 4.0 |
+| concepts/odyssey-plan | Road in Valley of Fire.jpg | Gzzz | https://commons.wikimedia.org/wiki/File:Road_in_Valley_of_Fire.jpg | CC BY 4.0 |
+| concepts/executive-presence | Reijiro Wakatsuki giving a speech at the London Naval Conference.jpg | 毎日新聞社 | https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_giving_a_speech_at_the_London_Naval_Conference.jpg | Public domain |
+| concepts/failure-resume | Failure is not a crime. Sign on Leh-Nubra road.2010.jpg | John Hill | https://commons.wikimedia.org/wiki/File:Failure_is_not_a_crime._Sign_on_Leh-Nubra_road.2010.jpg | CC BY-SA 4.0 |
+| concepts/career-anchors | Anchor of the Rio Tagus (ship, 1979), Sète cf01.jpg | Christian Ferrer | https://commons.wikimedia.org/wiki/File:Anchor_of_the_Rio_Tagus_(ship,_1979),_S%C3%A8te_cf01.jpg | CC BY-SA 4.0 |
+| concepts/holland-codes-riasec | Holland Codes hexagon.gif | Pgm8693 ... created file and artwork | https://commons.wikimedia.org/wiki/File:Holland_Codes_hexagon.gif | CC BY-SA 3.0 |
+| concepts/tour-of-duty | Dormitory, boots, soldier, Hungarian soldier Fortepan 3293.jpg | FOTO:Fortepan — ID 3293: Adományozó/Donor: Unknown. archive copy at the Wayback Machine | https://commons.wikimedia.org/wiki/File:Dormitory,_boots,_soldier,_Hungarian_soldier_Fortepan_3293.jpg | Public domain |
+| concepts/present-past-future-answer | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/range-generalist-advantage | Toolbox-vintage-werkzeugkiste-alt-01.jpg | Ctsu | https://commons.wikimedia.org/wiki/File:Toolbox-vintage-werkzeugkiste-alt-01.jpg | CC BY-SA 4.0 |
+| concepts/zone-of-genius | Scout Girl in Concentration.jpg | Randy | https://commons.wikimedia.org/wiki/File:Scout_Girl_in_Concentration.jpg | CC BY 2.0 |
+| concepts/cliftonstrengths | Gallup DC Office.jpg | Gallup, Inc. | https://commons.wikimedia.org/wiki/File:Gallup_DC_Office.jpg | CC BY 4.0 |
+| concepts/stop-doing-list | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/personal-board-of-directors | Center for Interfaith Relations Board of Directors meeting April 25, 2013.jpg | Festival of Faiths | https://commons.wikimedia.org/wiki/File:Center_for_Interfaith_Relations_Board_of_Directors_meeting_April_25,_2013.jpg | CC BY 2.0 |
+| concepts/70-20-10-model | Part of a workshop.jpg | Rayan Abdelfatah | https://commons.wikimedia.org/wiki/File:Part_of_a_workshop.jpg | CC BY-SA 4.0 |
+| concepts/amplification-strategy | President Barack Obama.jpg | Official White House Photo by Pete Souza | https://commons.wikimedia.org/wiki/File:President_Barack_Obama.jpg | Public domain |
+| concepts/no-surprises-rule | Stephen Avenue 3.jpg | https://commons.wikimedia.org/wiki/User:Thivierr | https://commons.wikimedia.org/wiki/File:Stephen_Avenue_3.jpg | CC BY-SA 3.0 |
+| concepts/scratch-your-own-itch | LinuxCon Europe Linus Torvalds 03 (cropped).jpg | Krd (photo)Von Sprat (crop/extraction) | https://commons.wikimedia.org/wiki/File:LinuxCon_Europe_Linus_Torvalds_03_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/interview-illusion | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/working-identity | Havoc of War - Refugees - Italy - Trying on Clothes Provided by American Red Cross for refugee children in Italy - NARA - 31483618.jpg | Unknown authorUnknown author or not provided | https://commons.wikimedia.org/wiki/File:Havoc_of_War_-_Refugees_-_Italy_-_Trying_on_Clothes_Provided_by_American_Red_Cross_for_refugee_children_in_Italy_-_NARA_-_31483618.jpg | Public domain |
+| concepts/skills-gap-analysis | Checklist Noun project 5166.png | Aaron Dodson from The Noun Project | https://commons.wikimedia.org/wiki/File:Checklist_Noun_project_5166.png | CC BY 3.0 |
+| concepts/transferable-skills | Suitcase BW 2025-08-17 14-54-11.jpg | Berthold Werner | https://commons.wikimedia.org/wiki/File:Suitcase_BW_2025-08-17_14-54-11.jpg | CC BY-SA 4.0 |
+| concepts/mastermind-group | Napoleon Hill headshot.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Napoleon_Hill_headshot.jpg | Public domain |
+| concepts/political-skill | Communication.gif | ? | https://commons.wikimedia.org/wiki/File:Communication.gif | Public domain |
+| concepts/impression-management | Erving Goffman circa 1940.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Erving_Goffman_circa_1940.jpg | Public domain |
+| concepts/social-capital | Professor RobertDPutnam.png | Ford School | https://commons.wikimedia.org/wiki/File:Professor_RobertDPutnam.png | CC BY 3.0 |
+| concepts/counteroffer-trap | Lt. Col. Jean Bernard Nguema-Bilong.jpg | US Army Africa | https://commons.wikimedia.org/wiki/File:Lt._Col._Jean_Bernard_Nguema-Bilong.jpg | CC BY 2.0 |
+| concepts/hidden-job-market | EFTA00000570 - White door is slightly ajar revealing a dimly lit room with dark blue walls and a ceiling light fixture above A paper form with AA printed on it hangs on the door.jpg | Federal Bureau of Investigation | https://commons.wikimedia.org/wiki/File:EFTA00000570_-_White_door_is_slightly_ajar_revealing_a_dimly_lit_room_with_dark_blue_walls_and_a_ceiling_light_fixture_above_A_paper_form_with_AA_printed_on_it_hangs_on_the_door.jpg | Public domain |
+| concepts/pain-letter | Handwritten Letter of Resignation.jpg | CIPHR Connect | https://commons.wikimedia.org/wiki/File:Handwritten_Letter_of_Resignation.jpg | CC BY 2.0 |
+| concepts/career-plateau | Post office works to keep customers happy DVIDS107587.jpg | Spc. Allison Churchill | https://commons.wikimedia.org/wiki/File:Post_office_works_to_keep_customers_happy_DVIDS107587.jpg | Public domain |
+| concepts/s-curve-of-learning | Learning curve example from WWII production in the US airframe industry.jpg | US Army Air Forces, Air Force Materiel Command, Wright Field. | https://commons.wikimedia.org/wiki/File:Learning_curve_example_from_WWII_production_in_the_US_airframe_industry.jpg | Public domain |
+| concepts/informal-organization | Departments in advertising agencies.jpg | S.s.kulkarni9090 | https://commons.wikimedia.org/wiki/File:Departments_in_advertising_agencies.jpg | CC BY-SA 3.0 |
+| concepts/sabbatical | Hiking family trail subalpine backpack BBaccus NPS photo (23061004332).jpg | Olympic National Park | https://commons.wikimedia.org/wiki/File:Hiking_family_trail_subalpine_backpack_BBaccus_NPS_photo_(23061004332).jpg | Public domain |
+| concepts/thought-leadership | Internet map 1024 - transparent, inverted.png | The Opte Project | https://commons.wikimedia.org/wiki/File:Internet_map_1024_-_transparent,_inverted.png | CC BY 2.5 |
+| concepts/six-second-resume-skim | Resume.pdf | User:JEETAN PAL GUPTA | https://commons.wikimedia.org/wiki/File:Resume.pdf | Public domain |
+| concepts/salary-benchmarking | Magnetkarten.jpg | Ralf Pfeifer | https://commons.wikimedia.org/wiki/File:Magnetkarten.jpg | CC BY-SA 3.0 |
+| concepts/career-narrative | Narrative Books on Library Shelf.JPG | ParentingPatch | https://commons.wikimedia.org/wiki/File:Narrative_Books_on_Library_Shelf.JPG | CC BY-SA 3.0 |
+| concepts/bridge-job | Stepping Stones, River Rothay - geograph.org.uk - 515515.jpg | wfmillar | https://commons.wikimedia.org/wiki/File:Stepping_Stones,_River_Rothay_-_geograph.org.uk_-_515515.jpg | CC BY-SA 2.0 |
+| concepts/half-life-of-skills | Exponential-decay.png | Svjo | https://commons.wikimedia.org/wiki/File:Exponential-decay.png | CC BY-SA 4.0 |
+| concepts/internal-transfer | Work Corner of radio editorail.jpg | Mojmir Churavy | https://commons.wikimedia.org/wiki/File:Work_Corner_of_radio_editorail.jpg | CC0 |
+| concepts/job-shadowing | USMC-05317.jpg | ? | https://commons.wikimedia.org/wiki/File:USMC-05317.jpg | Public domain |
+| concepts/bar-raiser | Amazon Tower I topped out, June 2015.jpg | SounderBruce | https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg | CC BY-SA 2.0 |
+| concepts/hire-slow-fire-fast | 1909 Tyee - Faculty Foot.jpg | Olaf E. Caskin | https://commons.wikimedia.org/wiki/File:1909_Tyee_-_Faculty_Foot.jpg | Public domain |
+| concepts/just-culture | Both Cabinet Respirator in WWII.jpg | Arthur John Faithful | https://commons.wikimedia.org/wiki/File:Both_Cabinet_Respirator_in_WWII.jpg | Public domain |
+| concepts/autonomy-mastery-purpose | Daniel H. Pink (cropped).jpg | Dhpmccullought | https://commons.wikimedia.org/wiki/File:Daniel_H._Pink_(cropped).jpg | CC BY-SA 3.0 |
+| concepts/single-threaded-leader | Amazon Tower I topped out, June 2015.jpg | SounderBruce | https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg | CC BY-SA 2.0 |
+| concepts/six-page-narrative-memo | Amazon Tower I topped out, June 2015.jpg | SounderBruce | https://commons.wikimedia.org/wiki/File:Amazon_Tower_I_topped_out,_June_2015.jpg | CC BY-SA 2.0 |
+| concepts/consent-based-decision-making | Occupy Wall Street Washington Square Park 2011 Shankbone.JPG | David Shankbone | https://commons.wikimedia.org/wiki/File:Occupy_Wall_Street_Washington_Square_Park_2011_Shankbone.JPG | CC BY 3.0 |
+| concepts/gradient-of-agreement | Occupy Wall Street Washington Square Park 2011 Shankbone.JPG | David Shankbone | https://commons.wikimedia.org/wiki/File:Occupy_Wall_Street_Washington_Square_Park_2011_Shankbone.JPG | CC BY 3.0 |
+| concepts/fist-of-five | Occupy Wall Street Washington Square Park 2011 Shankbone.JPG | David Shankbone | https://commons.wikimedia.org/wiki/File:Occupy_Wall_Street_Washington_Square_Park_2011_Shankbone.JPG | CC BY 3.0 |
+| concepts/one-two-four-all | Brainstorming Customer Needs (2).jpg | Steveonmz | https://commons.wikimedia.org/wiki/File:Brainstorming_Customer_Needs_(2).jpg | CC BY-SA 4.0 |
+| concepts/and-what-else-question | Fous d'café.jpg | Grandmotherfrompeoria | https://commons.wikimedia.org/wiki/File:Fous_d%27caf%C3%A9.jpg | CC BY-SA 4.0 |
+| concepts/work-sample-test | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/culture-add-vs-culture-fit | NASA’s UAP Independent Study Team Meeting (NHQ202305310021).jpg | NASA Headquarters / NASA/Joel Kowsky | https://commons.wikimedia.org/wiki/File:NASA%E2%80%99s_UAP_Independent_Study_Team_Meeting_(NHQ202305310021).jpg | Public domain |
+| concepts/nine-box-talent-grid | General Electric logo.svg | General Electric Company | https://commons.wikimedia.org/wiki/File:General_Electric_logo.svg | Public domain |
+| concepts/equity-theory | Balance scale IMGP9755.jpg | Nikodem Nijaki | https://commons.wikimedia.org/wiki/File:Balance_scale_IMGP9755.jpg | CC BY-SA 3.0 |
+| concepts/belbin-team-roles | Harvard Rowing Crew at Henley 2004 -2.JPG | ? | https://commons.wikimedia.org/wiki/File:Harvard_Rowing_Crew_at_Henley_2004_-2.JPG | Public domain |
+| concepts/circle-of-safety | Simon Sinek speaks to I MIG Marines (2) (cropped).jpg | Lance Cpl. Brendan Mullin | https://commons.wikimedia.org/wiki/File:Simon_Sinek_speaks_to_I_MIG_Marines_(2)_(cropped).jpg | Public domain |
+| concepts/team-charter | Team work.jpg | Japuraalwis | https://commons.wikimedia.org/wiki/File:Team_work.jpg | CC BY-SA 3.0 |
+| concepts/wildly-important-goals | Stephen Covey 174-CD-L05-03-02A-002 (cropped).jpg | Neshan H. Naltchayan | https://commons.wikimedia.org/wiki/File:Stephen_Covey_174-CD-L05-03-02A-002_(cropped).jpg | Public domain |
+| concepts/after-action-review | After Action Review during CSTX 86-17-03.jpg | Unknown Department of the Army Civilian (DAC) Photographer | https://commons.wikimedia.org/wiki/File:After_Action_Review_during_CSTX_86-17-03.jpg | Public domain |
+| concepts/peacetime-wartime-ceo | TechCrunch Disrupt San Francisco 2018 - day 2 (42713740520) (cropped).jpg | TechCrunch | https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_2_(42713740520)_(cropped).jpg | CC BY 2.0 |
+| concepts/rapid-decision-framework | 350 Boylston Street - Boston MA.jpg | KG131D | https://commons.wikimedia.org/wiki/File:350_Boylston_Street_-_Boston_MA.jpg | CC0 |
+| concepts/strong-opinions-weakly-held | Paul Saffo in 2026.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Paul_Saffo_in_2026.jpg | CC BY-SA 4.0 |
+| concepts/adaptive-leadership | Ronald A. Heifetz in seminar 2010.jpg | ΠΑΣΟΚ | https://commons.wikimedia.org/wiki/File:Ronald_A._Heifetz_in_seminar_2010.jpg | CC BY-SA 2.0 |
+| concepts/micromanagement | Francesco Bartolozzi - Monkey Climbing up the Back of a Man, and Looking over his Shoulder (ref Tuer 252) - B1977.14.19803 - Yale Center for British Art.jpg | Francesco Bartolozzi | https://commons.wikimedia.org/wiki/File:Francesco_Bartolozzi_-_Monkey_Climbing_up_the_Back_of_a_Man,_and_Looking_over_his_Shoulder_(ref_Tuer_252)_-_B1977.14.19803_-_Yale_Center_for_British_Art.jpg | CC0 |
+| concepts/managerial-grid | Management Grid.PNG | ? | https://commons.wikimedia.org/wiki/File:Management_Grid.PNG | CC BY-SA 3.0 |
+| concepts/exit-interview | Rex Shoe Factory, New Orleans 1917 - Workers packing ladies' shoes.jpg | Mr. Covert | https://commons.wikimedia.org/wiki/File:Rex_Shoe_Factory,_New_Orleans_1917_-_Workers_packing_ladies%27_shoes.jpg | Public domain |
+| concepts/hire-for-attitude-train-for-skill | Southwest Boeing 737-8 MAX N8971L BWI MD1.jpg | Acroterion | https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-8_MAX_N8971L_BWI_MD1.jpg | CC BY-SA 4.0 |
+| concepts/hiring-scorecard | Checklist Noun project 5166.png | Aaron Dodson from The Noun Project | https://commons.wikimedia.org/wiki/File:Checklist_Noun_project_5166.png | CC BY 3.0 |
+| concepts/stretch-assignments | US Army 52782 Mentoring the next generation.jpg | Courtesy photo | https://commons.wikimedia.org/wiki/File:US_Army_52782_Mentoring_the_next_generation.jpg | Public domain |
+| concepts/succession-planning | Apple logo black.svg | Original:  Rob Janoff | https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg | Public domain |
+| concepts/keeper-test | Re publica 2015 - Tag 1 (17381870955) (cropped).jpg | re:publica from Germany | https://commons.wikimedia.org/wiki/File:Re_publica_2015_-_Tag_1_(17381870955)_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/hot-stove-rule | Light Label Electric tabletop burner KCK-L103.jpg | photo: Qurren (talk) | https://commons.wikimedia.org/wiki/File:Light_Label_Electric_tabletop_burner_KCK-L103.jpg | CC BY-SA 3.0 |
+| concepts/pulse-survey | AS15-88-11866 - Apollo 15 flag, rover, LM, Irwin - restoration1.jpg | NASA Johnson Space Center Restored by Bammesk | https://commons.wikimedia.org/wiki/File:AS15-88-11866_-_Apollo_15_flag,_rover,_LM,_Irwin_-_restoration1.jpg | Public domain |
+| concepts/working-agreements | Scrum Agile events.png | Stefan Morcov | https://commons.wikimedia.org/wiki/File:Scrum_Agile_events.png | CC BY-SA 4.0 |
+| concepts/gallup-q12 | Gallup DC Office.jpg | Gallup, Inc. | https://commons.wikimedia.org/wiki/File:Gallup_DC_Office.jpg | CC BY 4.0 |
+| concepts/exit-voice-loyalty | Albert O. Hirschman, 1945 (cropped).jpg | Sgt. Charles James | https://commons.wikimedia.org/wiki/File:Albert_O._Hirschman,_1945_(cropped).jpg | Public domain |
+| concepts/onboarding-buddy | Organizationalsocializationmodel.jpg | Brianrangell | https://commons.wikimedia.org/wiki/File:Organizationalsocializationmodel.jpg | CC BY-SA 3.0 |
+| concepts/dual-career-ladder | Climbing the Devil's Staircase - geograph.org.uk - 4958542.jpg | Chris Heaton | https://commons.wikimedia.org/wiki/File:Climbing_the_Devil%27s_Staircase_-_geograph.org.uk_-_4958542.jpg | CC BY-SA 2.0 |
+| concepts/team-health-check | Spotify HK Stockholm.jpg | Goombah | https://commons.wikimedia.org/wiki/File:Spotify_HK_Stockholm.jpg | CC0 |
+| concepts/meeting-roles | Sitzung von Wiki Loves Broadcast im Kontor Hamburg.jpg | Wikiolo | https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg | CC BY-SA 4.0 |
+| concepts/holacracy | B-Ho'hausen - Grünanlage um den Barther Pfuhl mit Kunst 2014-05-27 ama fec.jpeg | Angela M. Arnold, Berlin (=44Pinguine) | https://commons.wikimedia.org/wiki/File:B-Ho%27hausen_-_Gr%C3%BCnanlage_um_den_Barther_Pfuhl_mit_Kunst_2014-05-27_ama_fec.jpeg | CC BY-SA 4.0 |
+| concepts/command-and-control | CIC-USS-CarlVinson-2001.jpg | U.S. Navy Photo by Photographer's Mate Airman Inez Lawson. (RELEASED) | https://commons.wikimedia.org/wiki/File:CIC-USS-CarlVinson-2001.jpg | Public domain |
+| concepts/six-leadership-styles | Daniel Goleman - World Economic Forum Annual Meeting 2011.jpg | World Economic Forum | https://commons.wikimedia.org/wiki/File:Daniel_Goleman_-_World_Economic_Forum_Annual_Meeting_2011.jpg | CC BY-SA 2.0 |
+| concepts/task-relevant-maturity | Intel Inside (3607903903) (cropped).jpg | Steve Jurvetson from Los Altos, USA | https://commons.wikimedia.org/wiki/File:Intel_Inside_(3607903903)_(cropped).jpg | CC BY 2.0 |
+| concepts/managerial-leverage | Intel Inside (3607903903) (cropped).jpg | Steve Jurvetson from Los Altos, USA | https://commons.wikimedia.org/wiki/File:Intel_Inside_(3607903903)_(cropped).jpg | CC BY 2.0 |
+| concepts/peer-recognition | Arabic arts festival applause.jpg | Indigo Goat from Liverpool | https://commons.wikimedia.org/wiki/File:Arabic_arts_festival_applause.jpg | CC BY 2.0 |
+| concepts/line-of-sight | Dr. Nancy Roman - GPN-2002-000212 edited.jpg | NASA, edited by SMasonGarrison | https://commons.wikimedia.org/wiki/File:Dr._Nancy_Roman_-_GPN-2002-000212_edited.jpg | Public domain |
+| concepts/lean-startup | Eric Ries2.jpg | Margot Duane 2012 | https://commons.wikimedia.org/wiki/File:Eric_Ries2.jpg | CC BY-SA 2.0 |
+| concepts/value-proposition-canvas | Alexander Osterwalder, October 2011 (cropped).jpg | Betsy Weber | https://commons.wikimedia.org/wiki/File:Alexander_Osterwalder,_October_2011_(cropped).jpg | CC BY 2.0 |
+| concepts/lean-canvas | Business Model Canvas.png | Business Model Alchemist and pharma industry | https://commons.wikimedia.org/wiki/File:Business_Model_Canvas.png | CC BY-SA 1.0 |
+| concepts/cohort-analysis | ExplainingCaseControlSJW-en.svg | Jmarchn | https://commons.wikimedia.org/wiki/File:ExplainingCaseControlSJW-en.svg | CC BY-SA 3.0 |
+| concepts/rice-scoring | WHEN THE MAJOR HOME OIL DEALER RAN OUT OF FUEL A SPECIAL BOARD WAS ACTIVATED FOR EMERGENCY DELIVERIES. MORE THAN 250... - NARA - 555392.jpg | David Falconer | https://commons.wikimedia.org/wiki/File:WHEN_THE_MAJOR_HOME_OIL_DEALER_RAN_OUT_OF_FUEL_A_SPECIAL_BOARD_WAS_ACTIVATED_FOR_EMERGENCY_DELIVERIES._MORE_THAN_250..._-_NARA_-_555392.jpg | Public domain |
+| concepts/impact-effort-matrix | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/pestle-analysis | Central Business District skyline, Singapore, at night.jpg | Andrew McMillan. | https://commons.wikimedia.org/wiki/File:Central_Business_District_skyline,_Singapore,_at_night.jpg | Public domain |
+| concepts/vrio-framework | Southwest Boeing 737-8 MAX N8971L BWI MD1.jpg | Acroterion | https://commons.wikimedia.org/wiki/File:Southwest_Boeing_737-8_MAX_N8971L_BWI_MD1.jpg | CC BY-SA 4.0 |
+| concepts/customer-discovery | Steve Blank.jpg | Eric Millette | https://commons.wikimedia.org/wiki/File:Steve_Blank.jpg | CC BY-SA 3.0 |
+| concepts/wizard-of-oz-mvp | General Shoe Company.jpg | 105th Observation Squadron | https://commons.wikimedia.org/wiki/File:General_Shoe_Company.jpg | Public domain |
+| concepts/smoke-test-fake-door | Drew Houston at Web Summit (cropped).jpg | Web Summit | https://commons.wikimedia.org/wiki/File:Drew_Houston_at_Web_Summit_(cropped).jpg | CC BY 2.0 |
+| concepts/price-elasticity-of-demand | Gasoline in mason jar.jpg | Burger | https://commons.wikimedia.org/wiki/File:Gasoline_in_mason_jar.jpg | Public domain |
+| concepts/minimum-lovable-product | Instagram screenshot for Wikipedia taken 27 October 2026.png | Instagram / Wikimedia Foundation | https://commons.wikimedia.org/wiki/File:Instagram_screenshot_for_Wikipedia_taken_27_October_2026.png | Public domain |
+| concepts/founder-market-fit | TechCrunch Disrupt San Francisco 2018 - day 2 (30647055838).jpg | TechCrunch | https://commons.wikimedia.org/wiki/File:TechCrunch_Disrupt_San_Francisco_2018_-_day_2_(30647055838).jpg | CC BY 2.0 |
+| concepts/platform-vs-pipeline | 888 Brannan, San Francisco, 2016.jpg | Dllu | https://commons.wikimedia.org/wiki/File:888_Brannan,_San_Francisco,_2016.jpg | CC BY-SA 4.0 |
+| concepts/day-1-mentality | 260202-D-PM193-2205 SECWAR Arsenal of Freedom Tour - Florida (3x4 cropped on Bezos and rotated).jpg | SECWAR | https://commons.wikimedia.org/wiki/File:260202-D-PM193-2205_SECWAR_Arsenal_of_Freedom_Tour_-_Florida_(3x4_cropped_on_Bezos_and_rotated).jpg | Public domain |
+| concepts/operating-leverage | CVP-TC-FC-VC.svg | Nils R. Barth | https://commons.wikimedia.org/wiki/File:CVP-TC-FC-VC.svg | Public domain |
+| concepts/barriers-to-entry | Frankfurt Airport United Airlines Boeing 777-224ER N77006 (DSC02815).jpg | MarcelX42 | https://commons.wikimedia.org/wiki/File:Frankfurt_Airport_United_Airlines_Boeing_777-224ER_N77006_(DSC02815).jpg | CC BY-SA 4.0 |
+| concepts/good-strategy-kernel | Richard Rumelt 2011.jpg | Financial Times | https://commons.wikimedia.org/wiki/File:Richard_Rumelt_2011.jpg | CC BY 2.0 |
+| concepts/seven-powers | Coca Cola - Mexican death sentence.jpg | Tomascastelazo | https://commons.wikimedia.org/wiki/File:Coca_Cola_-_Mexican_death_sentence.jpg | CC BY-SA 4.0 |
+| concepts/van-westendorp-price-meter | VanWestendorp1.svg | Levasha | https://commons.wikimedia.org/wiki/File:VanWestendorp1.svg | CC BY-SA 4.0 |
+| concepts/contribution-margin | CVP-Sales-Contrib-VC.svg | Nils R. Barth | https://commons.wikimedia.org/wiki/File:CVP-Sales-Contrib-VC.svg | Public domain |
+| concepts/cash-flow-vs-profit | Music box (AM 714225).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Music_box_(AM_714225).jpg | CC BY 4.0 |
+| concepts/dilution-cap-table | EarthPieSlice-ar.png | Michel Bakni | https://commons.wikimedia.org/wiki/File:EarthPieSlice-ar.png | Public domain |
+| concepts/perceptual-map | Mazda Roadster (MX-5) by Negawa Bridge (cropped).jpg | 根川大橋 (Negawa Ohashi) | https://commons.wikimedia.org/wiki/File:Mazda_Roadster_(MX-5)_by_Negawa_Bridge_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/product-life-cycle | Product’s lifecycle.jpg | National Institute of Standards and Technology’s Manufacturing Engineering | https://commons.wikimedia.org/wiki/File:Product%E2%80%99s_lifecycle.jpg | Public domain |
+| concepts/net-revenue-retention | Kundenkarten.JPG | User:Mattes | https://commons.wikimedia.org/wiki/File:Kundenkarten.JPG | Public domain |
+| concepts/now-next-later-roadmap | Abstract Kanban Board.svg | Jennifer Falco | https://commons.wikimedia.org/wiki/File:Abstract_Kanban_Board.svg | CC BY 4.0 |
+| concepts/strategic-trade-offs | InNOut 2021 logo.svg | The original uploader was Fryboy Editor at English Wikipedia. | https://commons.wikimedia.org/wiki/File:InNOut_2021_logo.svg | Public domain |
+| concepts/opportunity-solution-tree | Manual decision tree.jpg | User:Gokul Jadhav | https://commons.wikimedia.org/wiki/File:Manual_decision_tree.jpg | Public domain |
+| concepts/time-to-value | Smartphone screen with Land Rover apps.jpg | Land Rover MENA | https://commons.wikimedia.org/wiki/File:Smartphone_screen_with_Land_Rover_apps.jpg | CC BY 2.0 |
+| concepts/riskiest-assumption-test | Dog walker with Great Dane dogs..jpg | Les Golding | https://commons.wikimedia.org/wiki/File:Dog_walker_with_Great_Dane_dogs..jpg | CC BY-SA 4.0 |
+| concepts/ab-testing | A-B testing example.png | Maxime Lorant | https://commons.wikimedia.org/wiki/File:A-B_testing_example.png | CC BY-SA 4.0 |
+| concepts/willingness-to-pay | Water Bottle (51308317077).jpg | Alabama Extension | https://commons.wikimedia.org/wiki/File:Water_Bottle_(51308317077).jpg | CC0 |
+| concepts/tam-sam-som | TAM-SAM-Market.jpg | ? | https://commons.wikimedia.org/wiki/File:TAM-SAM-Market.jpg | Public domain |
+| concepts/build-vs-buy | Software Developer at Work.jpg | Tsinkala | https://commons.wikimedia.org/wiki/File:Software_Developer_at_Work.jpg | CC BY-SA 4.0 |
+| concepts/premature-scaling | Webvan.jpg | Mark Coggins from San Francisco | https://commons.wikimedia.org/wiki/File:Webvan.jpg | CC BY 2.0 |
+| concepts/subscription-model | Adobe Creative Cloud rainbow icon.svg | Adobe Inc. | https://commons.wikimedia.org/wiki/File:Adobe_Creative_Cloud_rainbow_icon.svg | Public domain |
+| concepts/painkiller-vs-vitamin | Opium pod cut to demonstrate fluid extraction1.jpg | KGM007 | https://commons.wikimedia.org/wiki/File:Opium_pod_cut_to_demonstrate_fluid_extraction1.jpg | Public domain |
+| concepts/10x-better-rule | Peter Thiel on March 5 2026.jpg | Kantei (The Prime Minister Office of Japan) | https://commons.wikimedia.org/wiki/File:Peter_Thiel_on_March_5_2026.jpg | CC BY 4.0 |
+| concepts/founder-mode | Brian Chesky 2025.jpg | Celeste Sloman | https://commons.wikimedia.org/wiki/File:Brian_Chesky_2025.jpg | CC BY-SA 4.0 |
+| concepts/pricing-power | See's Candies logo.svg | See's Candies | https://commons.wikimedia.org/wiki/File:See%27s_Candies_logo.svg | Public domain |
+| concepts/gross-margin | Woman in a V-Neck T-Shirt.jpg | Spreadshirt | https://commons.wikimedia.org/wiki/File:Woman_in_a_V-Neck_T-Shirt.jpg | CC BY 2.0 |
+| concepts/strategic-inflection-point | Intel Inside (3607903903) (cropped).jpg | Steve Jurvetson from Los Altos, USA | https://commons.wikimedia.org/wiki/File:Intel_Inside_(3607903903)_(cropped).jpg | CC BY 2.0 |
+| concepts/customer-concentration-risk | Born 1950, Cheshire; son of Gordon Pollock, traditional clay-pipe manufacturer. Sat at the next desk to me at Manchester Polytechnic, 1970-73. He has been freelancing for the last quarter century. (2073247447).jpg | Bryan Ledgard | https://commons.wikimedia.org/wiki/File:Born_1950,_Cheshire;_son_of_Gordon_Pollock,_traditional_clay-pipe_manufacturer._Sat_at_the_next_desk_to_me_at_Manchester_Polytechnic,_1970-73._He_has_been_freelancing_for_the_last_quarter_century._(2073247447).jpg | CC BY 2.0 |
+| concepts/pretotyping | Jeff Hawkins by Jeff Kubina.jpeg | Jeff Kubina from the milky way galaxy | https://commons.wikimedia.org/wiki/File:Jeff_Hawkins_by_Jeff_Kubina.jpeg | CC BY-SA 2.0 |
+| concepts/cac-payback-period | Mann mit ausgeprägten Muskeln am Arm.jpg | Berni1992 | https://commons.wikimedia.org/wiki/File:Mann_mit_ausgepr%C3%A4gten_Muskeln_am_Arm.jpg | CC BY-SA 3.0 |
+| concepts/cash-conversion-cycle | Boyes and Herd clothing store interior showing shelves n.d. (3200481108).jpg | Snyder, Frank R. 
+
+Flickr: Miami U. Libraries - Digital Collections | https://commons.wikimedia.org/wiki/File:Boyes_and_Herd_clothing_store_interior_showing_shelves_n.d._(3200481108).jpg | No restrictions |
+| concepts/design-partners | Physical Therapists at work.jpg | _US_Navy_100723-N-7214P-020_Machinist's_Mate_Fireman_George_F._Avinger_practices_cone_drills_during_physical_therapy_in_the_Comprehensive_Combat_and_Complex_Casualty_Care_facility_at_Naval_Medical_Center_San_Diego.jpg: U.S. Navy photo by Mass Communication Specialist 1st Class Anastasia Puscian
+_US_Navy_090508-F-7885G-021_Staff_Sgt._Hugo_Reiner,_a_physical_therapy_craftsman_aboard_the_Military_Sealift_Command_hospital_ship_USNS_Comfort_(T-AH_20),_makes_a_wrist_brace_for_Teresa_De_la_Pena_during_a_Continuing_Promise_200.jpg: U.S. Air Force photo by Airman 1st Class Danielle Grannan
+US_Navy_070917-N-8704K-072_Lt._Gwen_Smith,_attached_to_Military_Sealift_Command_hospital_ship_USNS_Comfort_(T-AH_20),_performs_physical_therapy_for_Marcus_Pryce_at_the_Arima_Health_Facility.jpg: U.S. Navy photo by Mass Communication Specialist 2nd Class Joshua Karsten
+_US_Navy_070706-N-8704K-101_Lt._Gwen_Smith,_attached_to_Military_Sealift_Command_hospital_ship_USNS_Comfort_(T-AH_20),_performs_physical_therapy_with_the_help_of_translator_Zoela_Armstrong_at_the_Paul_Brown_Arena.jpg: U.S. Navy photo by Mass Communication Specialist 2nd Class Joshua Karsten
+_US_Navy_081610-A-6522B-002_Physical_therapist_Lt._Cmdr._Mitchel_Ideue,_Officer_in_Charge_of_Inpatient_Services_at_Landstuhl_Regional_Medical_Center,_in_Landstuhl,_Germany,_gives_Army_Sgt._Charlie_McCall_a_physical_therapy_trea.jpg: U.S. Navy photo
+_US_Navy_091003-N-8960W-011_Gunner's_Mate_2nd_Class_Patrick_Cornwell_undergoes_an_exam_by_Lt._Cristi_Zohlen_to_document_his_shoulder_pain_in_the_physical_therapy_clinic_aboard_the_aircraft_carrier_USS_Nimitz_(CVN_68).jpg: U.S. Navy photo by Mass Communication Specialist Seaman Apprentice Robert Winn
+_US_Navy_020128-N-6077T-008_CVN_74_crew_member_receives_medical_treatment_aboard_ship.jpg: U.S. Navy photo by Photographer’s Mate 1st Class Kevin H. Tierney
+derivative work: Jnyles (talk) | https://commons.wikimedia.org/wiki/File:Physical_Therapists_at_work.jpg | Public domain |
+| concepts/1000-true-fans | Kevin Kelly in 2022.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Kevin_Kelly_in_2022.jpg | CC BY-SA 4.0 |
+| concepts/call-to-action | Bake Sale CATA.jpg | CATA | https://commons.wikimedia.org/wiki/File:Bake_Sale_CATA.jpg | CC BY-SA 3.0 |
+| concepts/problem-agitate-solve | The cost of It - Murphy Varnish Co. ad by John Emory Powers.png | Copywriter: John E. Powers | https://commons.wikimedia.org/wiki/File:The_cost_of_It_-_Murphy_Varnish_Co._ad_by_John_Emory_Powers.png | Public domain |
+| concepts/before-after-bridge | The cost of It - Murphy Varnish Co. ad by John Emory Powers.png | Copywriter: John E. Powers | https://commons.wikimedia.org/wiki/File:The_cost_of_It_-_Murphy_Varnish_Co._ad_by_John_Emory_Powers.png | Public domain |
+| concepts/curiosity-gap | George Loewenstein (2012).jpg | MeJudice | https://commons.wikimedia.org/wiki/File:George_Loewenstein_(2012).jpg | CC BY 3.0 |
+| concepts/know-like-trust | Trust in others in Europe, OWID.svg | Our World In Data | https://commons.wikimedia.org/wiki/File:Trust_in_others_in_Europe,_OWID.svg | CC BY 3.0 |
+| concepts/storybrand-framework | Wax statue-61-mothers wax museum-kolkata-India.jpg | Yercaud-elango | https://commons.wikimedia.org/wiki/File:Wax_statue-61-mothers_wax_museum-kolkata-India.jpg | CC BY-SA 4.0 |
+| concepts/brand-voice | Wendy's flagship restaurant (Dublin, Ohio).jpg | Nheyob | https://commons.wikimedia.org/wiki/File:Wendy%27s_flagship_restaurant_(Dublin,_Ohio).jpg | CC BY-SA 4.0 |
+| concepts/risk-reversal | Stack of red Nike shoe boxes 01.jpg | Martin Michlmayr | https://commons.wikimedia.org/wiki/File:Stack_of_red_Nike_shoe_boxes_01.jpg | CC BY-SA 4.0 |
+| concepts/bundle-pricing | Value menu hamburgers.jpg | TheDapperDan | https://commons.wikimedia.org/wiki/File:Value_menu_hamburgers.jpg | Public domain |
+| concepts/rule-of-100 | Tem phiếu thời bao cấp.jpg | Myra Siason | https://commons.wikimedia.org/wiki/File:Tem_phi%E1%BA%BFu_th%E1%BB%9Di_bao_c%E1%BA%A5p.jpg | CC BY-SA 2.0 |
+| concepts/pennies-a-day-framing | Latte and dark coffee.jpg | Bex Walton | https://commons.wikimedia.org/wiki/File:Latte_and_dark_coffee.jpg | CC BY 2.0 |
+| concepts/stepps-contagious | Jonah Berger Headshot.jpg | Jonah Berger | https://commons.wikimedia.org/wiki/File:Jonah_Berger_Headshot.jpg | CC BY-SA 3.0 |
+| concepts/made-to-stick-success | Ice bath.jpg | Phu Son Nguyen from CA, USA | https://commons.wikimedia.org/wiki/File:Ice_bath.jpg | CC BY 2.0 |
+| concepts/content-pillars | (Fashion film) THYREN 2018 SPIRNG - SUMMER COLLECTION Fashion Ad Film (feat.Julia Ratner).webm | 88 Gymnastic Heroes | https://commons.wikimedia.org/wiki/File:(Fashion_film)_THYREN_2018_SPIRNG_-_SUMMER_COLLECTION_Fashion_Ad_Film_(feat.Julia_Ratner).webm | CC BY 3.0 |
+| concepts/content-repurposing | Gary Vaynerchuk public domain.jpg | Vaynermedia | https://commons.wikimedia.org/wiki/File:Gary_Vaynerchuk_public_domain.jpg | CC0 |
+| concepts/build-in-public | Flotilla - planning (Blendo Games).jpg | BlendoGames | https://commons.wikimedia.org/wiki/File:Flotilla_-_planning_(Blendo_Games).jpg | CC BY 2.0 |
+| concepts/owned-vs-rented-audience | GCD through successive subtractions.svg | Arthur Baelde | https://commons.wikimedia.org/wiki/File:GCD_through_successive_subtractions.svg | CC BY-SA 4.0 |
+| concepts/meddic-sales-qualification | Hollister, Trinity Leeds (12th April 2014).JPG | Mtaylor848 | https://commons.wikimedia.org/wiki/File:Hollister,_Trinity_Leeds_(12th_April_2014).JPG | CC BY-SA 3.0 |
+| concepts/alternative-close | Hollister, Trinity Leeds (12th April 2014).JPG | Mtaylor848 | https://commons.wikimedia.org/wiki/File:Hollister,_Trinity_Leeds_(12th_April_2014).JPG | CC BY-SA 3.0 |
+| concepts/trial-close | Hollister, Trinity Leeds (12th April 2014).JPG | Mtaylor848 | https://commons.wikimedia.org/wiki/File:Hollister,_Trinity_Leeds_(12th_April_2014).JPG | CC BY-SA 3.0 |
+| concepts/upselling | Popcorn - Studio - 2011.jpg | Bill Ebbesen | https://commons.wikimedia.org/wiki/File:Popcorn_-_Studio_-_2011.jpg | CC BY-SA 3.0 |
+| concepts/dark-patterns | Dark patterns example.svg | Cmglee | https://commons.wikimedia.org/wiki/File:Dark_patterns_example.svg | CC BY-SA 4.0 |
+| concepts/hook-story-offer | Production photo - 1949 filmed for television infomercial - Papa Bernard, Vita-Mix Blender, Natural Foods Institute.jpg | This studio production photo was taken by a photographer working for Ray and Betty Culley, owners of Cinécraft Productions, a Cleveland, Ohio motion picture studio,  in 1949. | https://commons.wikimedia.org/wiki/File:Production_photo_-_1949_filmed_for_television_infomercial_-_Papa_Bernard,_Vita-Mix_Blender,_Natural_Foods_Institute.jpg | CC BY-SA 2.5 |
+| concepts/value-ladder | Steve Jobs and Macintosh computer, January 1984, by Bernard Gotfryd - edited.jpg | Photo: Bernard Gotfryd - Edited from tif by Cart | https://commons.wikimedia.org/wiki/File:Steve_Jobs_and_Macintosh_computer,_January_1984,_by_Bernard_Gotfryd_-_edited.jpg | Public domain |
+| concepts/specificity-in-copy | Procter & Gamble logo.svg | Procter &amp; Gamble.
+The original uploader was KarimKoueider at English Wikipedia..
+
+Later version(s) were uploaded by Cristianocampo93, JJMC89, Ridwan97 at en.wikipedia. | https://commons.wikimedia.org/wiki/File:Procter_%26_Gamble_logo.svg | Public domain |
+| concepts/four-us-headlines | Airfleet ordered to West Virginia Battlefield during the Blair Mountain fight 1921.png | The Washington Times | https://commons.wikimedia.org/wiki/File:Airfleet_ordered_to_West_Virginia_Battlefield_during_the_Blair_Mountain_fight_1921.png | Public domain |
+| concepts/voice-of-customer | Positive Customer Reviews in Ecommerce.jpg | Zuko.io Images | https://commons.wikimedia.org/wiki/File:Positive_Customer_Reviews_in_Ecommerce.jpg | CC BY 2.0 |
+| concepts/goal-gradient-effect | Kundenkarten.JPG | User:Mattes | https://commons.wikimedia.org/wiki/File:Kundenkarten.JPG | Public domain |
+| concepts/endowed-progress-effect | Kundenkarten.JPG | User:Mattes | https://commons.wikimedia.org/wiki/File:Kundenkarten.JPG | Public domain |
+| concepts/compromise-effect | Red and white wine in glass.jpg | André Karwath | https://commons.wikimedia.org/wiki/File:Red_and_white_wine_in_glass.jpg | CC BY-SA 2.5 |
+| concepts/mental-availability | Bsharp1.jpg | Ehrenberg-Bass Institute for Marketing Science | https://commons.wikimedia.org/wiki/File:Bsharp1.jpg | Public domain |
+| concepts/niche-down | 8210 Brewery in Abbaye Notre-Dame de Saint-Remy Rochefort 2007 Luca Galuzzi.jpg | Luca Galuzzi (Lucag) | https://commons.wikimedia.org/wiki/File:8210_Brewery_in_Abbaye_Notre-Dame_de_Saint-Remy_Rochefort_2007_Luca_Galuzzi.jpg | CC BY-SA 2.5 |
+| concepts/minimum-viable-audience | Seth Godin in 2009.jpg | Joi Ito | https://commons.wikimedia.org/wiki/File:Seth_Godin_in_2009.jpg | CC BY 2.0 |
+| concepts/five-stages-of-awareness | The cost of It - Murphy Varnish Co. ad by John Emory Powers.png | Copywriter: John E. Powers | https://commons.wikimedia.org/wiki/File:The_cost_of_It_-_Murphy_Varnish_Co._ad_by_John_Emory_Powers.png | Public domain |
+| concepts/sparkline-presentation | Martin Luther King Jr National Historic Site (36233249121).jpg | National Park Service | https://commons.wikimedia.org/wiki/File:Martin_Luther_King_Jr_National_Historic_Site_(36233249121).jpg | Public domain |
+| concepts/zero-moment-of-truth | 5 online Marketplaces and websites for selling gadgets (1).png | Dofyindia | https://commons.wikimedia.org/wiki/File:5_online_Marketplaces_and_websites_for_selling_gadgets_(1).png | CC0 |
+| concepts/tripwire-offer | Photographer Photographing Nevada Mountains.jpg | Noah Wulf | https://commons.wikimedia.org/wiki/File:Photographer_Photographing_Nevada_Mountains.jpg | CC BY-SA 4.0 |
+| concepts/consultative-selling | Hollister, Trinity Leeds (12th April 2014).JPG | Mtaylor848 | https://commons.wikimedia.org/wiki/File:Hollister,_Trinity_Leeds_(12th_April_2014).JPG | CC BY-SA 3.0 |
+| concepts/user-generated-content | Access Terminal (362738471).jpg | ▓▒░ TORLEY ░▒▓ | https://commons.wikimedia.org/wiki/File:Access_Terminal_(362738471).jpg | CC BY-SA 2.0 |
+| concepts/micro-influencers | Chiara Ferragni - Giorgio Armani Show - Milan Fashion Week - 23 Sept. 2013.jpg | Giorgio Montersino from Milan, Italy | https://commons.wikimedia.org/wiki/File:Chiara_Ferragni_-_Giorgio_Armani_Show_-_Milan_Fashion_Week_-_23_Sept._2013.jpg | CC BY-SA 2.0 |
+| concepts/social-selling | Social Media Make Up Blogger & Make Up Posts.jpg | geehairimages | https://commons.wikimedia.org/wiki/File:Social_Media_Make_Up_Blogger_%26_Make_Up_Posts.jpg | CC BY 2.0 |
+| concepts/distinctive-brand-assets | Coca Cola Flasche - Original Taste.jpg | DYVER | https://commons.wikimedia.org/wiki/File:Coca_Cola_Flasche_-_Original_Taste.jpg | CC BY-SA 4.0 |
+| concepts/content-calendar | Calendar (part of a set) MET DP-13486-011.jpg | Asprey | https://commons.wikimedia.org/wiki/File:Calendar_(part_of_a_set)_MET_DP-13486-011.jpg | CC0 |
+| concepts/cost-of-inaction | Dji fly 20230602 13826 PM 27 1719032149374 photo optimized.jpg | Wikipedeon | https://commons.wikimedia.org/wiki/File:Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg | CC BY-SA 4.0 |
+| concepts/referral-marketing | I Can See Word With Friends on your Phone! (5029528301).jpg | cogdogblog | https://commons.wikimedia.org/wiki/File:I_Can_See_Word_With_Friends_on_your_Phone!_(5029528301).jpg | CC BY 2.0 |
+| concepts/customer-testimonials | The Impact Of Wikipedia.webm | Vgrigas | https://commons.wikimedia.org/wiki/File:The_Impact_Of_Wikipedia.webm | CC BY-SA 3.0 |
+| concepts/rule-of-three-copy | The3bears-30.jpg | Walter Crane | https://commons.wikimedia.org/wiki/File:The3bears-30.jpg | Public domain |
+| concepts/price-anchoring-menu | Menu of Fatto a Mano Pizzeria, North Laine (desserts).jpg | Andy Li | https://commons.wikimedia.org/wiki/File:Menu_of_Fatto_a_Mano_Pizzeria,_North_Laine_(desserts).jpg | CC0 |
+| concepts/morning-sunlight-exposure | Biological clock human.svg | NoNameGYassineMrabetTalk✉ fixed by Addicted04 | https://commons.wikimedia.org/wiki/File:Biological_clock_human.svg | CC BY-SA 3.0 |
+| concepts/alcohol-and-sleep | Twisted stem glass.JPG | User:Theroadislong | https://commons.wikimedia.org/wiki/File:Twisted_stem_glass.JPG | CC BY-SA 3.0 |
+| concepts/cool-bedroom-rule | Wiki ostrich.jpg | Arno / Coen | https://commons.wikimedia.org/wiki/File:Wiki_ostrich.jpg | CC BY-SA 3.0 |
+| concepts/wind-down-routine | 2023 CDC recommendations for amount of sleep needed, by age.svg | RCraig09 | https://commons.wikimedia.org/wiki/File:2023_CDC_recommendations_for_amount_of_sleep_needed,_by_age.svg | CC BY-SA 4.0 |
+| concepts/sleep-regularity | Biological clock human.svg | NoNameGYassineMrabetTalk✉ fixed by Addicted04 | https://commons.wikimedia.org/wiki/File:Biological_clock_human.svg | CC BY-SA 3.0 |
+| concepts/reps-in-reserve | Man lifting a heavy barbell.jpg | Binyamin Mellish | https://commons.wikimedia.org/wiki/File:Man_lifting_a_heavy_barbell.jpg | CC0 |
+| concepts/rest-between-sets | Small group fitness sessions bundall.jpg | Getmotivatedfitnes | https://commons.wikimedia.org/wiki/File:Small_group_fitness_sessions_bundall.jpg | CC BY-SA 4.0 |
+| concepts/talk-test | Girls jog along Morro Strand State Beach.jpg | Mike Baird from Morro Bay, USA | https://commons.wikimedia.org/wiki/File:Girls_jog_along_Morro_Strand_State_Beach.jpg | CC BY 2.0 |
+| concepts/hiit | HIIT Workout.jpg | Kiet Le | https://commons.wikimedia.org/wiki/File:HIIT_Workout.jpg | CC BY 2.0 |
+| concepts/sarcopenia | 1025 Atrophy.png | OpenStax | https://commons.wikimedia.org/wiki/File:1025_Atrophy.png | CC BY 4.0 |
+| concepts/daily-protein-target | AminoAcidball.svg | GYassineMrabetTalk✉ This W3C-unspecified vector image was created with Inkscape . | https://commons.wikimedia.org/wiki/File:AminoAcidball.svg | Public domain |
+| concepts/creatine | CreatineStructure.png | Amobarbytal | https://commons.wikimedia.org/wiki/File:CreatineStructure.png | CC0 |
+| concepts/added-sugar-limit | Abwaage der Zutaten.JPG | Wald1siedel | https://commons.wikimedia.org/wiki/File:Abwaage_der_Zutaten.JPG | CC BY-SA 3.0 |
+| concepts/pollans-food-rules | Michael Pollan in 2025.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Michael_Pollan_in_2025.jpg | CC BY-SA 4.0 |
+| concepts/hara-hachi-bu | Naha Okinawa Japan Shuri-Castle-01.jpg | CEphoto, Uwe Aranas | https://commons.wikimedia.org/wiki/File:Naha_Okinawa_Japan_Shuri-Castle-01.jpg | CC BY-SA 3.0 |
+| concepts/blue-zones | Sardinia in Italy.svg | TUBS | https://commons.wikimedia.org/wiki/File:Sardinia_in_Italy.svg | CC BY-SA 3.0 |
+| concepts/mindful-eating | Raisins 01.jpg | Paweł Kuźniar (Jojo_1, Jojo) | https://commons.wikimedia.org/wiki/File:Raisins_01.jpg | CC BY-SA 3.0 |
+| concepts/urine-color-check | Human urine sample.jpg | en:User:Markhamilton | https://commons.wikimedia.org/wiki/File:Human_urine_sample.jpg | Public domain |
+| concepts/sitting-breaks | Family watching television 1958.jpg | Evert F. Baumgardner | https://commons.wikimedia.org/wiki/File:Family_watching_television_1958.jpg | Public domain |
+| concepts/hip-hinge | Deadlift-phase 1.JPG | stu_spivack | https://commons.wikimedia.org/wiki/File:Deadlift-phase_1.JPG | CC BY-SA 2.0 |
+| concepts/active-recovery | Women walking in Hyderabad street.jpg | IgorZed | https://commons.wikimedia.org/wiki/File:Women_walking_in_Hyderabad_street.jpg | CC BY-SA 2.0 |
+| concepts/harvard-study-of-adult-development | Harvard University coat of arms.svg | Harvard University | https://commons.wikimedia.org/wiki/File:Harvard_University_coat_of_arms.svg | Public domain |
+| concepts/daily-step-count | Omron HJ112.jpg | Arthbkins at English Wikipedia | https://commons.wikimedia.org/wiki/File:Omron_HJ112.jpg | Public domain |
+| concepts/intermittent-fasting | Empty table setting plate fork knife (42585288225).jpg | Stock Catalog | https://commons.wikimedia.org/wiki/File:Empty_table_setting_plate_fork_knife_(42585288225).jpg | CC BY 2.0 |
+| concepts/dynamic-vs-static-stretching | Siberian Tiger by Malene Th.jpg | Malene Thyssen | https://commons.wikimedia.org/wiki/File:Siberian_Tiger_by_Malene_Th.jpg | CC BY 2.5 |
+| concepts/weekend-warrior | TaipeiMetro-Cleaner.JPG | mailer_diablo | https://commons.wikimedia.org/wiki/File:TaipeiMetro-Cleaner.JPG | CC BY-SA 3.0 |
+| concepts/resting-heart-rate | Normal electrocardiogram.jpg | medipics1066 | https://commons.wikimedia.org/wiki/File:Normal_electrocardiogram.jpg | CC BY 2.0 |
+| concepts/post-meal-walk | Women walking in Hyderabad street.jpg | IgorZed | https://commons.wikimedia.org/wiki/File:Women_walking_in_Hyderabad_street.jpg | CC BY-SA 2.0 |
+| concepts/nutrient-density | Nutrient-dense-foods-nutritarian.jpg | Jengod | https://commons.wikimedia.org/wiki/File:Nutrient-dense-foods-nutritarian.jpg | CC BY-SA 3.0 |
+| concepts/meal-prep | Chicken Francese Meal Prep.jpg | MattLanzaWiki | https://commons.wikimedia.org/wiki/File:Chicken_Francese_Meal_Prep.jpg | CC BY-SA 4.0 |
+| concepts/deep-sleep-vs-rem | Sleep Hypnogram.svg | RazerM | https://commons.wikimedia.org/wiki/File:Sleep_Hypnogram.svg | CC BY-SA 3.0 |
+| concepts/cortisol-stress-hormone | Cortisol3.svg | NEUROtiker | https://commons.wikimedia.org/wiki/File:Cortisol3.svg | Public domain |
+| concepts/green-time | Startrails above Gunung Bromo - Indonesia.jpg | Thomas Fuhrmann | https://commons.wikimedia.org/wiki/File:Startrails_above_Gunung_Bromo_-_Indonesia.jpg | CC BY-SA 4.0 |
+| concepts/daily-sunscreen | Sunscreen on back under normal and UV light.jpg | Photograph by Andrew Steele (https://andrewsteele.co.uk), jointly released into the public domain by the person in the photo (wiki user HYanWong). | https://commons.wikimedia.org/wiki/File:Sunscreen_on_back_under_normal_and_UV_light.jpg | CC0 |
+| concepts/strength-training-twice-weekly | TwoDumbbells.JPG | ? | https://commons.wikimedia.org/wiki/File:TwoDumbbells.JPG | CC BY-SA 3.0 |
+| concepts/balance-training | Model Balancing.jpg | Ye Rose Studio, Providence, R.I. | https://commons.wikimedia.org/wiki/File:Model_Balancing.jpg | Public domain |
+| concepts/phone-out-of-the-bedroom | Wikipedia homepage on a large Android phone, 2015-04-16.jpg | Sage Ross | https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg | CC BY-SA 4.0 |
+| concepts/brain-dump-before-bed | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/periodization | BSK CSOB MARATON046 (33791445325).jpg | Bratislavská župa from Bratislava, Slovakia | https://commons.wikimedia.org/wiki/File:BSK_CSOB_MARATON046_(33791445325).jpg | CC BY 2.0 |
+| concepts/weekly-training-volume | Hyperplasia vs Hypertrophy.svg | SchwarzeMelancholie (talk) | https://commons.wikimedia.org/wiki/File:Hyperplasia_vs_Hypertrophy.svg | CC BY-SA 3.0 |
+| concepts/liquid-calories | Soft drink shelf 2.jpg | Wilfredo Rodríguez (Wilfredor) | https://commons.wikimedia.org/wiki/File:Soft_drink_shelf_2.jpg | CC BY-SA 4.0 |
+| concepts/rest-and-digest | 1503 Connections of the Parasympathetic Nervous System.jpg | OpenStax College | https://commons.wikimedia.org/wiki/File:1503_Connections_of_the_Parasympathetic_Nervous_System.jpg | CC BY 3.0 |
+| concepts/foam-rolling | Wałek do masażu3.jpg | Aleksander Durkiewicz | https://commons.wikimedia.org/wiki/File:Wa%C5%82ek_do_masa%C5%BCu3.jpg | CC BY-SA 4.0 |
+| concepts/warm-bath-before-bed | Norblin Bath in the park (detail) 02.jpg | Jean-Pierre Norblin de La Gourdaine | https://commons.wikimedia.org/wiki/File:Norblin_Bath_in_the_park_(detail)_02.jpg | Public domain |
+| concepts/track-your-workouts | Cycling in Amsterdam (893).jpg | Marc van Woudenberg | https://commons.wikimedia.org/wiki/File:Cycling_in_Amsterdam_(893).jpg | CC BY-SA 2.0 |
+| concepts/water-before-meals | Clean water for a village in West Lombok (10686572086).jpg | Josh Estey/AusAID | https://commons.wikimedia.org/wiki/File:Clean_water_for_a_village_in_West_Lombok_(10686572086).jpg | CC BY 2.0 |
+| concepts/five-a-day | 5 a day advertisement at the NIH metro.jpg | Fred Hirsch (Photographer) | https://commons.wikimedia.org/wiki/File:5_a_day_advertisement_at_the_NIH_metro.jpg | Public domain |
+| concepts/late-dinner-and-sleep | Heartburn.png | IntentionallyDense | https://commons.wikimedia.org/wiki/File:Heartburn.png | CC BY-SA 3.0 |
+| concepts/grip-strength | Push Hands-close up.jpg | Diana from tampa, usa | https://commons.wikimedia.org/wiki/File:Push_Hands-close_up.jpg | CC BY 2.0 |
+| concepts/shitty-first-drafts | Anne-Lamott-2013-San-Francisco (cropped).jpg | Zboralski | https://commons.wikimedia.org/wiki/File:Anne-Lamott-2013-San-Francisco_(cropped).jpg | CC BY-SA 3.0 |
+| concepts/freewriting | Woman writing on a notebook with a pen.jpg | Kristin Hardwick | https://commons.wikimedia.org/wiki/File:Woman_writing_on_a_notebook_with_a_pen.jpg | CC0 |
+| concepts/hemingway-stop-mid-flow | ErnestHemingway.jpg | Lloyd Arnold | https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg | Public domain |
+| concepts/taste-gap | IraGlass-byPhilipRomano2.jpg | PhilipRomano | https://commons.wikimedia.org/wiki/File:IraGlass-byPhilipRomano2.jpg | CC BY-SA 4.0 |
+| concepts/steal-like-an-artist | Austin Kleon 2015.jpg | Larry D. Moore | https://commons.wikimedia.org/wiki/File:Austin_Kleon_2015.jpg | CC BY 4.0 |
+| concepts/slow-hunch | Tim Berners-Lee at the 2025 Web Summit (Cropped).jpg | Summit | https://commons.wikimedia.org/wiki/File:Tim_Berners-Lee_at_the_2025_Web_Summit_(Cropped).jpg | CC BY 4.0 |
+| concepts/wallas-four-stages | Graham Wallas.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Graham_Wallas.jpg | Public domain |
+| concepts/nominal-group-technique | Brainstorming Customer Needs (2).jpg | Steveonmz | https://commons.wikimedia.org/wiki/File:Brainstorming_Customer_Needs_(2).jpg | CC BY-SA 4.0 |
+| concepts/production-blocking | Brainstorming Customer Needs (2).jpg | Steveonmz | https://commons.wikimedia.org/wiki/File:Brainstorming_Customer_Needs_(2).jpg | CC BY-SA 4.0 |
+| concepts/dot-voting | Bananas on countertop.JPG | N734LQ | https://commons.wikimedia.org/wiki/File:Bananas_on_countertop.JPG | Public domain |
+| concepts/moonshot-thinking | Astro Teller in 2025 01.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:Astro_Teller_in_2025_01.jpg | CC BY-SA 4.0 |
+| concepts/medici-effect | Eastgate Centre, Harare, Zimbabwe.jpg | David Brazier | https://commons.wikimedia.org/wiki/File:Eastgate_Centre,_Harare,_Zimbabwe.jpg | CC BY-SA 3.0 |
+| concepts/decomposition | 6 Decomposition Structure.svg | itl.nist.gov | https://commons.wikimedia.org/wiki/File:6_Decomposition_Structure.svg | Public domain |
+| concepts/timeboxing | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/second-brain | Carter-notes-pope-mtg-xl.jpg | Jimmy Carter | https://commons.wikimedia.org/wiki/File:Carter-notes-pope-mtg-xl.jpg | Public domain |
+| concepts/focused-vs-diffuse-mode | Barb Oakley jpg.jpg | John Meiu | https://commons.wikimedia.org/wiki/File:Barb_Oakley_jpg.jpg | CC BY-SA 4.0 |
+| concepts/perfect-enemy-of-good | Stanley Kubrick in Dr. Strangelove Trailer (4) Cropped.jpg | Columbia Pictures | https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_in_Dr._Strangelove_Trailer_(4)_Cropped.jpg | Public domain |
+| concepts/snowflake-method | Snowflake macro photography 1.jpg | Alexey Kljatov | https://commons.wikimedia.org/wiki/File:Snowflake_macro_photography_1.jpg | CC BY-SA 4.0 |
+| concepts/alternative-uses-task | Final divergent thinking.jpg | Aishwarya.gudadhe | https://commons.wikimedia.org/wiki/File:Final_divergent_thinking.jpg | CC BY-SA 4.0 |
+| concepts/provocation-po | Edward de Bono - The Hub Kings Cross 2009 13.jpg | Impact Hub | https://commons.wikimedia.org/wiki/File:Edward_de_Bono_-_The_Hub_Kings_Cross_2009_13.jpg | CC BY-SA 2.0 |
+| concepts/solomons-paradox | King Solomon in Old Age higher-contrast version.png | Yitzilitt | https://commons.wikimedia.org/wiki/File:King_Solomon_in_Old_Age_higher-contrast_version.png | CC BY-SA 4.0 |
+| concepts/twenty-percent-time | 3M wordmark.svg | Stephen Dunne of Siegel &amp; Gale | https://commons.wikimedia.org/wiki/File:3M_wordmark.svg | Public domain |
+| concepts/real-artists-ship | Steve Jobs Headshot 2010 (cropped 6).jpg | Matthew Yohe | https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010_(cropped_6).jpg | CC BY-SA 3.0 |
+| concepts/the-resistance | Author Steven Pressfield, June 2011.JPG | Ciro612 | https://commons.wikimedia.org/wiki/File:Author_Steven_Pressfield,_June_2011.JPG | CC0 |
+| concepts/creative-ritual | Twyla Tharp.jpg | Susan Sterner.〔The original uploader was Emerson7 at English Wikipedia.〕 | https://commons.wikimedia.org/wiki/File:Twyla_Tharp.jpg | Public domain |
+| concepts/pantser-vs-plotter | Stephen King at the 2024 Toronto International Film Festival 2 (cropped).jpg | Kevin Payravi | https://commons.wikimedia.org/wiki/File:Stephen_King_at_the_2024_Toronto_International_Film_Festival_2_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/reverse-engineering | Tupolev Tu-4, Soviet - Air Force AN0189663.jpg | Dmitry Avdeev | https://commons.wikimedia.org/wiki/File:Tupolev_Tu-4,_Soviet_-_Air_Force_AN0189663.jpg | CC BY-SA 3.0 |
+| concepts/jugaad | Underbelly of Jugaad.jpg | Chetan Prasad techno sleuth | https://commons.wikimedia.org/wiki/File:Underbelly_of_Jugaad.jpg | CC BY-SA 3.0 |
+| concepts/idea-muscle | James-0144.jpg | Chooseyourself-altucher | https://commons.wikimedia.org/wiki/File:James-0144.jpg | CC BY-SA 4.0 |
+| concepts/six-honest-serving-men | Rudyard Kipling (portrait).jpg | Elliott &amp; Fry | https://commons.wikimedia.org/wiki/File:Rudyard_Kipling_(portrait).jpg | Public domain |
+| concepts/idea-killer-phrases | Brainstorming Customer Needs (2).jpg | Steveonmz | https://commons.wikimedia.org/wiki/File:Brainstorming_Customer_Needs_(2).jpg | CC BY-SA 4.0 |
+| concepts/not-invented-here | Hub (PSF).png | Pearson Scott Foresman | https://commons.wikimedia.org/wiki/File:Hub_(PSF).png | Public domain |
+| concepts/assumption-busting | Open gate in electric fence - geograph.org.uk - 999036.jpg | Greg Morss | https://commons.wikimedia.org/wiki/File:Open_gate_in_electric_fence_-_geograph.org.uk_-_999036.jpg | CC BY-SA 2.0 |
+| concepts/second-draft-minus-ten | Stephen King at the 2024 Toronto International Film Festival 2 (cropped).jpg | Kevin Payravi | https://commons.wikimedia.org/wiki/File:Stephen_King_at_the_2024_Toronto_International_Film_Festival_2_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/boredom-boosts-creativity | Souvenir Seller - Moscow - Russia cropped.JPG | Adam Jones Adam63, cropped/retouched by User:Dcoetzee | https://commons.wikimedia.org/wiki/File:Souvenir_Seller_-_Moscow_-_Russia_cropped.JPG | CC BY-SA 3.0 |
+| concepts/creative-confidence | David M Kelley 2026.jpg | Cmichel67 | https://commons.wikimedia.org/wiki/File:David_M_Kelley_2026.jpg | CC BY-SA 4.0 |
+| concepts/skunk-works | F117-palmdale-040625-01.jpg | Alan Radecki | https://commons.wikimedia.org/wiki/File:F117-palmdale-040625-01.jpg | CC BY 2.5 |
+| concepts/problem-well-stated | Charles F. Kettering.jpg | ? | https://commons.wikimedia.org/wiki/File:Charles_F._Kettering.jpg | Public domain |
+| concepts/extreme-users | Center Blvd 48th Av td (2019-04-14) 06.jpg | Tdorante10 | https://commons.wikimedia.org/wiki/File:Center_Blvd_48th_Av_td_(2019-04-14)_06.jpg | CC BY-SA 4.0 |
+| concepts/brain-dump | GX-263 - Blue carbonless notebooks with a pattern and pen rest atop stacks in wooden drawer shelf.jpg | Palm Beach Police Department | https://commons.wikimedia.org/wiki/File:GX-263_-_Blue_carbonless_notebooks_with_a_pattern_and_pen_rest_atop_stacks_in_wooden_drawer_shelf.jpg | Public domain |
+| concepts/start-late-leave-early | Screenplaybw.jpg | Entheta | https://commons.wikimedia.org/wiki/File:Screenplaybw.jpg | CC BY-SA 3.0 |
+| concepts/show-your-work | Austin Kleon 2015.jpg | Larry D. Moore | https://commons.wikimedia.org/wiki/File:Austin_Kleon_2015.jpg | CC BY 4.0 |
+| concepts/trollope-daily-quota | Picture of Anthony Trollope.jpg | Napoleon Sarony | https://commons.wikimedia.org/wiki/File:Picture_of_Anthony_Trollope.jpg | Public domain |
+| concepts/mood-board | Moodboard.jpg | Aminabell | https://commons.wikimedia.org/wiki/File:Moodboard.jpg | CC BY-SA 4.0 |
+| concepts/doodling-boosts-attention | Luise Kritzelzeichnung.jpg | Louise of Mecklenburg-Strelitz | https://commons.wikimedia.org/wiki/File:Luise_Kritzelzeichnung.jpg | Public domain |
+| concepts/door-closed-door-open | Stephen King at the 2024 Toronto International Film Festival 2 (cropped).jpg | Kevin Payravi | https://commons.wikimedia.org/wiki/File:Stephen_King_at_the_2024_Toronto_International_Film_Festival_2_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/lead-user-innovation | Eric Von Hippel (3362244285).jpg | Jean-Baptiste LABRUNE from Cambridge, MA, USA | https://commons.wikimedia.org/wiki/File:Eric_Von_Hippel_(3362244285).jpg | CC BY-SA 2.0 |
+| concepts/hackathon | Junction 2015.jpg | Vmuru | https://commons.wikimedia.org/wiki/File:Junction_2015.jpg | CC BY-SA 4.0 |
+| concepts/luck-surface-area | Four-leaf clover.jpg | Phyzome under the GFDL. | https://commons.wikimedia.org/wiki/File:Four-leaf_clover.jpg | CC BY-SA 3.0 |
+| concepts/matthew-effect | Robert K. Merton (1965).jpg | Eric Koch for Anefo | https://commons.wikimedia.org/wiki/File:Robert_K._Merton_(1965).jpg | CC0 |
+| concepts/risk-of-ruin | 13-02-27-spielbank-wiesbaden-by-RalfR-093.jpg | Ralf Roletschek | https://commons.wikimedia.org/wiki/File:13-02-27-spielbank-wiesbaden-by-RalfR-093.jpg | CC BY-SA 3.0 |
+| concepts/skill-luck-continuum | Four-leaf clover.jpg | Phyzome under the GFDL. | https://commons.wikimedia.org/wiki/File:Four-leaf_clover.jpg | CC BY-SA 3.0 |
+| concepts/resulting | Annie Duke jgphoto 002.jpg | Annie Duke | https://commons.wikimedia.org/wiki/File:Annie_Duke_jgphoto_002.jpg | CC BY-SA 4.0 |
+| concepts/narrative-fallacy | Taleb mug.JPG | Sarah Josephine Taleb | https://commons.wikimedia.org/wiki/File:Taleb_mug.JPG | Attribution |
+| concepts/skin-in-the-game | P1050763 Louvre code Hammurabi face rwk.JPG | Mbzt | https://commons.wikimedia.org/wiki/File:P1050763_Louvre_code_Hammurabi_face_rwk.JPG | CC BY 3.0 |
+| concepts/hormesis | Hormesis — Two Sides of the Same Coin.webp | Dipita Bhakta-Guha, Thomas Efferth | https://commons.wikimedia.org/wiki/File:Hormesis_%E2%80%94_Two_Sides_of_the_Same_Coin.webp | CC BY 4.0 |
+| concepts/iatrogenics | Iatros.jpg | The Peytel Arybalos, | https://commons.wikimedia.org/wiki/File:Iatros.jpg | Public domain |
+| concepts/law-of-the-instrument | Photo of Abraham Harold Maslow by William Carter (cropped).jpg | William Carter | https://commons.wikimedia.org/wiki/File:Photo_of_Abraham_Harold_Maslow_by_William_Carter_(cropped).jpg | Public domain |
+| concepts/streetlight-effect | Lamppost and tree.jpg | Michiel Jelijs | https://commons.wikimedia.org/wiki/File:Lamppost_and_tree.jpg | CC BY 2.0 |
+| concepts/betteridges-law-of-headlines | 1918 Headlines from Chicago newspapers - Spanish flu - 1918 influenza pandemic.jpg | Various newspapers in Chicago, Illinois, U.S., in 1918 | https://commons.wikimedia.org/wiki/File:1918_Headlines_from_Chicago_newspapers_-_Spanish_flu_-_1918_influenza_pandemic.jpg | Public domain |
+| concepts/gell-mann-amnesia-effect | MichaelCrichton 2.jpg | Jon Chase photo/Harvard News Office | https://commons.wikimedia.org/wiki/File:MichaelCrichton_2.jpg | CC BY-SA 3.0 |
+| concepts/hickams-dictum | William of Ockham.png | self-created (Moscarlop) | https://commons.wikimedia.org/wiki/File:William_of_Ockham.png | CC BY-SA 3.0 |
+| concepts/law-of-reversed-effort | Playing with water, light and leaves.jpg | Lesekreis | https://commons.wikimedia.org/wiki/File:Playing_with_water,_light_and_leaves.jpg | CC0 |
+| concepts/compound-effect | Darren Hardy.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Darren_Hardy.jpg | CC BY-SA 3.0 |
+| concepts/two-second-rule | Two-second-rule diagram.png | User: at en.wikipedia | https://commons.wikimedia.org/wiki/File:Two-second-rule_diagram.png | Public domain |
+| concepts/rule-of-threes-survival | Astronaut survival training - GPN-2006-000028.jpg | NASA | https://commons.wikimedia.org/wiki/File:Astronaut_survival_training_-_GPN-2006-000028.jpg | Public domain |
+| concepts/half-your-age-plus-seven | A couple walking in Croome Park - geograph.org.uk - 5281775.jpg | Philip Halling | https://commons.wikimedia.org/wiki/File:A_couple_walking_in_Croome_Park_-_geograph.org.uk_-_5281775.jpg | CC BY-SA 2.0 |
+| concepts/winner-effect | Testosteron.svg | NEUROtiker | https://commons.wikimedia.org/wiki/File:Testosteron.svg | Public domain |
+| concepts/lollapalooza-effect | Charlie Munger (cropped).jpg | Nick | https://commons.wikimedia.org/wiki/File:Charlie_Munger_(cropped).jpg | CC BY 2.0 |
+| concepts/good-fast-cheap | Project-triangle-en.svg | Mapto | https://commons.wikimedia.org/wiki/File:Project-triangle-en.svg | Public domain |
+| concepts/pascals-wager | Blaise Pascal Versailles.JPG | unknown; a copy of the painting of François II Quesnel, which was made for Gérard Edelinck en 1691[réf. nécessaire]. | https://commons.wikimedia.org/wiki/File:Blaise_Pascal_Versailles.JPG | Public domain |
+| concepts/underdog-effect | Osmar Schindler David und Goliath.jpg | Osmar Schindler (1869-1927) | https://commons.wikimedia.org/wiki/File:Osmar_Schindler_David_und_Goliath.jpg | Public domain |
+| concepts/chance-favours-the-prepared-mind | Louis Pasteur, foto av Paul Nadar, Crisco edit.jpg | Paul Nadar | https://commons.wikimedia.org/wiki/File:Louis_Pasteur,_foto_av_Paul_Nadar,_Crisco_edit.jpg | Public domain |
+| concepts/ask-culture-vs-guess-culture | Stephen Avenue 3.jpg | https://commons.wikimedia.org/wiki/User:Thivierr | https://commons.wikimedia.org/wiki/File:Stephen_Avenue_3.jpg | CC BY-SA 3.0 |
+| concepts/near-miss-effect | Las Vegas slot machines.jpg | User:Yamaguchi先生 | https://commons.wikimedia.org/wiki/File:Las_Vegas_slot_machines.jpg | CC BY-SA 3.0 |
+| concepts/superstitious-pigeons | B.F. Skinner at Harvard circa 1950 (cropped).jpg | Silly rabbit | https://commons.wikimedia.org/wiki/File:B.F._Skinner_at_Harvard_circa_1950_(cropped).jpg | CC BY 3.0 |
+| concepts/dread-risk | Gerd Gigerenzer (26970147768) (cropped).jpg | Heinrich-Böll-Stiftung from Berlin, Deutschland | https://commons.wikimedia.org/wiki/File:Gerd_Gigerenzer_(26970147768)_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/st-petersburg-paradox | Porträt des Daniel Bernoulli - edit1.jpg | UnknownEdited by Bammesk | https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Daniel_Bernoulli_-_edit1.jpg | CC BY-SA 4.0 |
+| concepts/five-percent-rule-rent-vs-buy | Kaohsiung Mosque First Building.JPG | Chongkian | https://commons.wikimedia.org/wiki/File:Kaohsiung_Mosque_First_Building.JPG | CC BY-SA 4.0 |
+| concepts/thirty-thirty-lightning-rule | Port and lighthouse overnight storm with lightning in Port-la-Nouvelle.jpg | Maxime Raynal from France | https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg | CC BY 2.0 |
+| concepts/two-hour-food-rule | Food Safety - Cut Waste in Refrigerators (20200608-FSIS-LSC-0179).jpg | USDAgov | https://commons.wikimedia.org/wiki/File:Food_Safety_-_Cut_Waste_in_Refrigerators_(20200608-FSIS-LSC-0179).jpg | Public domain |
+| concepts/bias-for-action | Fell runners at the start of the 2006 Isle of Jura Fell Race - geograph.org.uk - 1451056.jpg | Andrew Curtis | https://commons.wikimedia.org/wiki/File:Fell_runners_at_the_start_of_the_2006_Isle_of_Jura_Fell_Race_-_geograph.org.uk_-_1451056.jpg | CC BY-SA 2.0 |
+| concepts/cipollas-laws-of-stupidity | Pieter Bruegel the Elder - The Ass in the School - WGA03526.jpg | Pieter Bruegel the Elder | https://commons.wikimedia.org/wiki/File:Pieter_Bruegel_the_Elder_-_The_Ass_in_the_School_-_WGA03526.jpg | Public domain |
+| concepts/stiglers-law-of-eponymy | Edmund Halley.jpg | Thomas Murray | https://commons.wikimedia.org/wiki/File:Edmund_Halley.jpg | Public domain |
+| concepts/kidlins-law | Noun Brain Nithinan 2452319.svg | Nithinan Tatah, TH | https://commons.wikimedia.org/wiki/File:Noun_Brain_Nithinan_2452319.svg | CC BY 4.0 |
+| concepts/precautionary-principle | Beech Forest (AU), Great Otway National Park, Beauchamp Falls -- 2019 -- 1271.jpg | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:Beech_Forest_(AU),_Great_Otway_National_Park,_Beauchamp_Falls_--_2019_--_1271.jpg | CC BY-SA 4.0 |
+| concepts/counterfactual-thinking | Olympic rings without rims.svg | Original author: Pierre de Coubertin (1863-1937) | https://commons.wikimedia.org/wiki/File:Olympic_rings_without_rims.svg | Public domain |
+| concepts/martingale-fallacy | 13-02-27-spielbank-wiesbaden-by-RalfR-094.jpg | Ralf Roletschek | https://commons.wikimedia.org/wiki/File:13-02-27-spielbank-wiesbaden-by-RalfR-094.jpg | CC BY-SA 3.0 |
+| concepts/law-of-holes | Stop Digging ^ - geograph.org.uk - 195319.jpg | Chris Wimbush | https://commons.wikimedia.org/wiki/File:Stop_Digging_%5E_-_geograph.org.uk_-_195319.jpg | CC BY-SA 2.0 |
+| concepts/ten-percent-rule-running | London Marathon 24.04.2016 - DSC04997 (26015726153).jpg | JULIAN MASON from London, UK | https://commons.wikimedia.org/wiki/File:London_Marathon_24.04.2016_-_DSC04997_(26015726153).jpg | CC BY 2.0 |
+| concepts/sour-grapes | Chauveau - Fables de La Fontaine - 03-11.png | François Chauveau | https://commons.wikimedia.org/wiki/File:Chauveau_-_Fables_de_La_Fontaine_-_03-11.png | Public domain |
+| concepts/narrow-framing | Framing effect illustration.jpg | Mushki Brichta | https://commons.wikimedia.org/wiki/File:Framing_effect_illustration.jpg | CC BY-SA 4.0 |
+| concepts/other-lane-illusion | World Class Traffic Jam 2 (7454479488).jpg | joiseyshowaa from Freehold, NJ, USA | https://commons.wikimedia.org/wiki/File:World_Class_Traffic_Jam_2_(7454479488).jpg | CC BY-SA 2.0 |
+| concepts/friendship-paradox | Moreno Sociogram 2nd Grade.png | Martin Grandjean | https://commons.wikimedia.org/wiki/File:Moreno_Sociogram_2nd_Grade.png | CC BY-SA 4.0 |
+| concepts/tipping-rule-of-thumb | 20151007 174039-S.jpg | Adeeto | https://commons.wikimedia.org/wiki/File:20151007_174039-S.jpg | CC BY-SA 4.0 |
+| concepts/three-quotes-rule | Classification of categories by central procurement strategies.png | OCM Management Consultants | https://commons.wikimedia.org/wiki/File:Classification_of_categories_by_central_procurement_strategies.png | CC BY-SA 4.0 |
+| concepts/muphrys-law | Buntstifte -- 2021 -- 9164.jpg | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:Buntstifte_--_2021_--_9164.jpg | CC BY-SA 4.0 |
+| concepts/recognition-heuristic | Gerd Gigerenzer (26970147768) (cropped).jpg | Heinrich-Böll-Stiftung from Berlin, Deutschland | https://commons.wikimedia.org/wiki/File:Gerd_Gigerenzer_(26970147768)_(cropped).jpg | CC BY-SA 2.0 |
+| stories/44-sea-venture-bermuda-wreck-1609 | Stamp Bermuda 1910 3p.jpg | ? | https://commons.wikimedia.org/wiki/File:Stamp_Bermuda_1910_3p.jpg | Public domain |
+| stories/44-walter-harper-denali-first-summit | Walter harper.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Walter_harper.jpg | Public domain |
+| stories/44-worsley-last-antarctic-solo-crossing | Berkner Island SAT.png | USGS | https://commons.wikimedia.org/wiki/File:Berkner_Island_SAT.png | Public domain |
+| stories/44-chelyuskin-ice-floe-rescue-1934 | Пароход Челюскин.jpg | Русский матрос | https://commons.wikimedia.org/wiki/File:%D0%9F%D0%B0%D1%80%D0%BE%D1%85%D0%BE%D0%B4_%D0%A7%D0%B5%D0%BB%D1%8E%D1%81%D0%BA%D0%B8%D0%BD.jpg | Public domain |
+| stories/44-mackenzie-first-crossing-north-america | Alexander MacKenzie by Thomas Lawrence (c.1800).jpg | Thomas Lawrence | https://commons.wikimedia.org/wiki/File:Alexander_MacKenzie_by_Thomas_Lawrence_(c.1800).jpg | Public domain |
+| stories/45-lister-carbolic-antisepsis | Joseph Lister 1902.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Joseph_Lister_1902.jpg | Public domain |
+| stories/45-st-francis-dam-mulholland | William Mulholland, 1924.jpg | Los Angeles Herald-Examiner | https://commons.wikimedia.org/wiki/File:William_Mulholland,_1924.jpg | Public domain |
+| stories/45-rutherford-gold-foil-bounce | Geiger-Marsden apparatus CGI mock-up.png | Kurzon | https://commons.wikimedia.org/wiki/File:Geiger-Marsden_apparatus_CGI_mock-up.png | CC BY 3.0 |
+| stories/45-piot-discovers-ebola-1976 | Peter Piot.jpg | PieterMorlion at Dutch Wikipedia
+
+(Original text: Pieter Morlion) | https://commons.wikimedia.org/wiki/File:Peter_Piot.jpg | CC BY 2.5 |
+| stories/46-anthony-ray-hinton-30-years | Anthony Ray Hinton.jpg | United States House of Representatives - Office of Doug Jones | https://commons.wikimedia.org/wiki/File:Anthony_Ray_Hinton.jpg | Public domain |
+| stories/46-crippen-caught-by-wireless | Dr crippen.jpg | Threedots dead at en.wikipedia | https://commons.wikimedia.org/wiki/File:Dr_crippen.jpg | Public domain |
+| stories/46-martin-guerre-imposter-1560 | Thumbnail (5).jpg | ? | https://commons.wikimedia.org/wiki/File:Thumbnail_(5).jpg | CC BY-SA 4.0 |
+| stories/46-gideon-pencil-petition | Clarence Earl Gideon.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Clarence_Earl_Gideon.jpg | Public domain |
+| stories/46-ernesto-miranda-rights-warning | Ernesto Miranda 1967.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Ernesto_Miranda_1967.jpg | Public domain |
+| stories/46-harry-thaw-stanford-white-murder | Harry Kendall Thaw circa 1905 headcrop.png | Bain; cropped by Beyond My Ken (talk) 20:19, 24 April 2015 (UTC) | https://commons.wikimedia.org/wiki/File:Harry_Kendall_Thaw_circa_1905_headcrop.png | Public domain |
+| people/steve-jobs | Steve Jobs Headshot 2010 (cropped 6).jpg | Matthew Yohe | https://commons.wikimedia.org/wiki/File:Steve_Jobs_Headshot_2010_(cropped_6).jpg | CC BY-SA 3.0 |
+| stories/47-spyridon-louis-first-olympic-marathon | Spyridon Louis 1896.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Spyridon_Louis_1896.jpg | Public domain |
+| people/jonathan-haidt | Jonathan Haidt in 2012 (3x4 cropped).jpg | Miller Center | https://commons.wikimedia.org/wiki/File:Jonathan_Haidt_in_2012_(3x4_cropped).jpg | CC BY 2.0 |
+| stories/48-andy-grove-intel-memory-exit | Intel Inside (3607903903) (cropped).jpg | Steve Jurvetson from Los Altos, USA | https://commons.wikimedia.org/wiki/File:Intel_Inside_(3607903903)_(cropped).jpg | CC BY 2.0 |
+| stories/48-traitorous-eight-fairchild | Fairchild Bldg.jpg | en:User:Dicklyon | https://commons.wikimedia.org/wiki/File:Fairchild_Bldg.jpg | Copyrighted free use |
+| stories/48-boo-com-fashion-flop | Boo-com.png | Boo.com | https://commons.wikimedia.org/wiki/File:Boo-com.png | Public domain |

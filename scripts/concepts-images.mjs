@@ -41,8 +41,9 @@ async function save(s, url) {
 
 // 1) batch: Wikipedia lead images, 50 titles per request
 const lead = {};
-for (let i = 0; i < todo.length; i += 50) {
-  const batch = todo.slice(i, i + 50), titles = [...new Set(batch.flatMap((s) => s.wiki))];
+const allTitles = [...new Set(todo.flatMap((s) => s.wiki))]; // the API takes at most 50 titles per request
+for (let i = 0; i < allTitles.length; i += 50) {
+  const titles = allTitles.slice(i, i + 50);
   const j = await api('en.wikipedia.org', 'action=query&redirects=1&prop=pageimages&piprop=thumbnail|name&pithumbsize=960&titles=' + encodeURIComponent(titles.join('|')));
   const alias = {}; // normalized/redirected title -> requested title
   for (const t of titles) alias[t] = t;

@@ -105,7 +105,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
     type Slide = { h?: string; k?: string; cover?: boolean; c?: boolean; t: string; cut?: { sep: string; min: number } };
-    type Item = { id: string; k: 's' | 'b' | 'c' | 'p'; slug: string; arc?: string[][]; tl?: string[]; pb?: string[]; ex?: string; why?: string; apply?: string[]; hook: string; desc: string; body?: string; concepts?: any[]; takeaways?: string[]; action?: string[]; short?: string; img: string; user: string; _s?: Slide[] };
+    type Item = { id: string; k: 's' | 'b' | 'c' | 'p'; slug: string; arc?: string[][]; ops?: string[]; tl?: string[]; pb?: string[]; ex?: string; why?: string; apply?: string[]; hook: string; desc: string; body?: string; concepts?: any[]; takeaways?: string[]; action?: string[]; short?: string; img: string; user: string; _s?: Slide[] };
 
     const seen = new Set<string>(get('dl_seen', []));
     const liked = new Set<string>(get('dl_liked', []));
@@ -154,8 +154,9 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     const slides = (it: Item): Slide[] => (it._s ||= it.k === 's'
       ? [{ t: it.hook, c: true }, ...chunk(it.body!)] // stories: hook right after the cover, centred
       : it.k === 'p'
-      ? [...it.arc!.map(([era, k, t], n) => ({ h: `${['The Early Spark', 'The Pre-Fame Hustle', 'The First Big Break', 'The Crucible', 'The Breakthrough'][n]} · ${era}`, k, t })),
-         { h: 'Career milestones', k: it.tl![0], ...list(it.tl!.slice(1), (x) => '• ' + x) }, { h: 'The Playbook', k: it.pb![0], ...list(it.pb!.slice(1), (x, n) => `${n + 1}. ${x}`) }]
+      ? [...it.arc!.slice(0, 5).map(([era, k, t], n) => ({ h: `${['Roots & Formative Years', 'Education & Early Hustles', 'The First Breakthrough', 'The Defining Crisis', 'Reinvention & Peak Rise'][n]} · ${era}`, k, t })),
+         { h: 'Inside their operating system', k: it.ops![0], ...list(it.ops!.slice(1), (x) => '• ' + x) }, { h: 'The Shadow Side', k: it.arc![5][1], t: it.arc![5][2] },
+         { h: 'Career by the numbers', k: it.tl![0], ...list(it.tl!.slice(1), (x) => '• ' + x) }, { h: 'The Playbook', k: it.pb![0], ...list(it.pb!.slice(1), (x, n) => `${n + 1}. ${x}`) }]
       : it.k === 'c'
       ? [{ h: 'What it is', t: it.desc }, { h: 'In real life', t: `${it.ex}\n\nWhy it counts: ${it.why}` }, { h: 'Use it', t: it.apply!.map((x, n) => `${n + 1}. ${x}`).join('\n') }]
       : [{ t: it.desc },
@@ -185,7 +186,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     // ---------- story viewer ----------
     let V: { list: Item[]; i: number; j: number } | null = null;
     const vEl = $('#v');
-    const vSlides = (it: Item): Slide[] => (it.k === 's' ? slides(it) : [it.k === 'p' ? { h: it.hook, t: it.desc, cover: true } : it.k === 'c' ? { h: it.short, t: it.hook, cover: true } : { t: it.hook, h: '' }, ...slides(it)]);
+    const vSlides = (it: Item): Slide[] => (it.k === 's' ? slides(it) : [it.k === 'p' ? { h: it.hook, t: it.desc, cover: true } : it.k === 'b' ? { h: it.short, t: '', cover: true } : it.k === 'c' ? { h: it.short, t: it.hook, cover: true } : { t: it.hook, h: '' }, ...slides(it)]);
     const drawV = () => {
       if (!V) return;
       const it = V.list[V.i], s = vSlides(it), sl = s[V.j];
@@ -197,7 +198,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         <div class="bars">${s.map((_, n) => `<i class="${n <= V!.j ? 'on' : ''}"></i>`).join('')}</div>
         <div class="vh"><img src="${it.img}" alt="" /><b>${esc(it.user)}</b><span>${kindLabel(it)}</span>
           <button class="vx" aria-label="Close">${ICONS.x}</button></div>
-        <div class="vt ${V.j === 0 ? 'big' : ''}${sl.cover ? ' cvr' : ''}${sl.c ? ' ctr' : ''}">${slideHtml(sl)}${sl.cover ? `<img class="cimg" src="${it.img}" alt="" />` : ''}</div>
+        <div class="vt ${V.j === 0 ? 'big' : ''}${sl.cover ? ' cvr' : ''}${sl.cover && it.k === 'b' ? ' bk' : ''}${sl.c ? ' ctr' : ''}">${slideHtml(sl)}${sl.cover ? `<img class="cimg" src="${it.img}" alt="" />` : ''}</div>
         <div class="vf"><span>Send message</span>${ICONS.heart}${ICONS.share}</div>
       </div>`;
       fitSlide(vEl.querySelector('.vt')!);
@@ -244,7 +245,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       return `<article class="post" data-id="${it.id}">
         <div class="ph"><img class="av" src="${it.img}" alt="" loading="lazy" /><b>${esc(it.user)}</b><span class="dim">• ${ago(it)}h</span><button class="ib mr" aria-label="More">${ICONS.dots}</button></div>
         <div class="carw"><div class="car">
-          ${it.k === 'c' || it.k === 'p' ? `<div class="sl cov${it.k === 'p' ? ' pc' : ''}"><h3>${esc(it.k === 'p' ? it.hook : it.short!)}</h3><p>${esc(it.k === 'p' ? it.desc : it.hook)}</p><img src="${it.img}" alt="" loading="lazy" /></div>` : `<div class="sl"><img src="${it.img}" alt="" loading="lazy" /></div>`}
+          ${it.k === 'c' || it.k === 'p' || it.k === 'b' ? `<div class="sl cov${it.k === 'p' ? ' pc' : it.k === 'b' ? ' bc' : ''}"><h3>${esc(it.k === 'p' ? it.hook : it.short!)}</h3>${it.k === 'b' ? '' : `<p>${esc(it.k === 'p' ? it.desc : it.hook)}</p>`}<img src="${it.img}" alt="" loading="lazy" /></div>` : `<div class="sl"><img src="${it.img}" alt="" loading="lazy" /></div>`}
           ${sl.map((s) => `<div class="sl txt${it.k === 'c' ? ' cc' : it.k === 'p' ? ' pp' : ''}${s.c ? ' ctr' : ''}">${slideHtml(s)}</div>`).join('')}
         </div><button class="arr l" hidden aria-label="Previous">${ICONS.l}</button><button class="arr r" aria-label="Next">${ICONS.r}</button></div>
         <div class="act">
@@ -434,11 +435,11 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         id: 'c' + slug, k: 'c', slug, short, hook, desc, ex, why, apply, img: `/assets/concepts/${slug}.jpg`,
         user: uname(slug.split('-').filter((w: string) => !/^(the|of|a|an|and|vs)$/.test(w)), slug),
       }));
-      const P: Item[] = pr.map(([slug, short, role, hook, desc, arc, tl, pb]: any[]) => ({
-        id: 'p' + slug, k: 'p', slug, short, hook, desc, arc, tl, pb, img: `/assets/people/${slug}.jpg`,
+      const P: Item[] = pr.map(([slug, short, role, hook, desc, arc, ops, tl, pb]: any[]) => ({
+        id: 'p' + slug, k: 'p', slug, short, hook, desc, arc, ops, tl, pb, img: `/assets/people/${slug}.jpg`,
         user: uname(slug.split('-').filter((w: string) => !/^(the|of|a|an|and|vs|de|von|van|al|bin)$/.test(w)), slug),
       }));
-      all = [...S, ...B, ...C, ...P]; if (location.search === '?p') all = P; // TMPTEST
+      all = [...S, ...B, ...C, ...P];
       reshuffle();
       byId = new Map(items.map((i) => [i.id, i]));
       drawTray();
@@ -516,8 +517,10 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     .sl.cov{display:flex;flex-direction:column;gap:6px;padding:22px 18px 18px;text-align:center;background:var(--card)}
     .sl.cov h3{margin:0;font-size:25px;line-height:30px}.sl.cov p{margin:0;font-size:14px;line-height:19px;color:var(--dim)}
     .sl.cov img{flex:1;min-height:0;width:100%;height:auto;margin-top:8px;border-radius:10px;object-fit:cover}
+    .sl.cov.bc img,.vt.bk .cimg{object-fit:contain}
+    .vt.bk .cimg{height:62%}
     .sl.cov.pc h3{font-size:21px;line-height:27px}
-    .sl.txt.pp{font-size:20px;line-height:29px}.sl.txt.pp h4{margin:0 0 8px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#0095f6}.sl.txt.pp h5{margin:0 0 12px;font-size:25px;line-height:31px}
+    .sl.txt.pp{font-size:19px;line-height:27px}.sl.txt.pp h4{margin:0 0 8px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#0095f6}.sl.txt.pp h5{margin:0 0 12px;font-size:25px;line-height:31px}
     .vt h5{margin:0 0 12px;font-size:24px;line-height:30px}
     .sl.txt.cc{font-size:20px;line-height:29px}.sl.txt.cc h4{margin:0 0 12px;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:#0095f6}
     .vt h4{margin:0 0 12px}.vt.cvr{text-align:center}.vt.cvr h4{font-size:28px;line-height:34px;text-transform:none;letter-spacing:0;color:inherit}.vt.big.cvr p{font-size:16px;line-height:23px;font-weight:400}

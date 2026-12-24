@@ -1,32 +1,34 @@
-// Usage: node scripts/check-people.mjs src/data/people/x.jsonl ...   (format + length limits so every slide fits the frame; overlap vs ALL files in src/data/people)
-import { readFileSync, readdirSync, existsSync } from 'node:fs';
-const norm = (s) => s.toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '').replace(/[^a-z0-9]+/g, ' ').trim();
-const dir = new URL('../src/data/people/', import.meta.url).pathname;
-const mine = process.argv.slice(2).map((f) => f.split('/').pop());
-const keys = new Map(); // name/slug -> file
-for (const f of readdirSync(dir).filter((f) => f.endsWith('.jsonl') && !mine.includes(f)))
-  for (const l of readFileSync(dir + f, 'utf8').split('\n').filter(Boolean)) { try { const r = JSON.parse(l); keys.set(norm(r.name), f); keys.set(norm(r.slug.replace(/-/g, ' ')), f); } catch {} }
-const bad = [], own = new Set(); let n = 0;
-const rng = (s, a, b, w) => (typeof s !== 'string' || s.length < a || s.length > b) && bad.push(`${w}: length ${s?.length} not ${a}-${b}`);
+// Usage: node scripts/check-people.mjs file.jsonl ...   (OLD=<dir of original files> also checks every entry matches the original slug/name/role/wiki/imgq)
+import { readFileSync, existsSync } from 'node:fs';
+import { basename } from 'node:path';
+const KEYS = 'hook,imgq,name,ops,role,rise,roots,early,crisis,break,shadow,slug,sub,tl,pb,wiki'.split(',').sort().join();
+const bad = [], names = new Set();
+let n = 0;
+const len = (v, a, b, w, f) => { if (typeof v !== 'string' || v.length < a || v.length > b) bad.push(`${w} ${f} length ${v?.length} (want ${a}-${b}): ${String(v).slice(0, 50)}`); };
+const items = (v, cnt, a, b, w, f, label) => {
+  if (!Array.isArray(v) || v.length < cnt[0] || v.length > cnt[1]) return bad.push(`${w} ${f} needs ${cnt[0]}-${cnt[1]} items`);
+  v.forEach((x, i) => { len(x, a, b, w, `${f}[${i}]`); if (label && !/^[^:]{3,40}: /.test(x)) bad.push(`${w} ${f}[${i}] needs "Label: text"`); });
+};
 for (const file of process.argv.slice(2)) {
+  const old = process.env.OLD && existsSync(process.env.OLD + '/' + basename(file)) ? Object.fromEntries(readFileSync(process.env.OLD + '/' + basename(file), 'utf8').split('\n').filter(Boolean).map((l) => { const o = JSON.parse(l); return [o.slug, o]; })) : null;
+  const slugs = new Set();
   readFileSync(file, 'utf8').split('\n').filter(Boolean).forEach((l, i) => {
-    let r; const at = `${file.split('/').pop()}:${i + 1}`;
-    try { r = JSON.parse(l); } catch { return bad.push(`${at} bad JSON`); }
-    n++; const w = (x) => `${at} ${r.slug} ${x}`, B = (s, a, b, x) => rng(s, a, b, w(x));
-    const ks = Object.keys(r).sort().join();
-    if (ks !== 'arc,hook,imgq,name,pb,role,slug,sub,tl,wiki') bad.push(w('fields: ' + ks));
-    if (!/^[a-z0-9]+(-[a-z0-9]+)*$/.test(r.slug || '')) bad.push(w('slug'));
-    B(r.name, 3, 40, 'name'); B(r.role, 3, 42, 'role'); B(r.hook, 50, 130, 'hook'); B(r.sub, 25, 75, 'sub'); B(r.imgq, 3, 60, 'imgq');
-    if (!Array.isArray(r.wiki) || r.wiki.length < 1 || r.wiki.length > 3) bad.push(w('wiki 1-3 titles'));
-    if (!Array.isArray(r.arc) || r.arc.length !== 5) bad.push(w('arc must have 5'));
-    else r.arc.forEach((a, k) => { if (Object.keys(a).sort().join() !== 'body,era,title') bad.push(w(`arc${k} fields`)); B(a.era, 2, 24, `arc${k}.era`); B(a.title, 12, 52, `arc${k}.title`); B(a.body, 150, 330, `arc${k}.body`); });
-    if (!r.tl || !Array.isArray(r.tl.items) || r.tl.items.length !== 4) bad.push(w('tl needs 4 items')); else { B(r.tl.title, 12, 52, 'tl.title'); r.tl.items.forEach((x, k) => B(x, 25, 95, `tl${k}`)); }
-    if (!r.pb || !Array.isArray(r.pb.items) || r.pb.items.length !== 3) bad.push(w('pb needs 3 items')); else { B(r.pb.title, 12, 52, 'pb.title'); r.pb.items.forEach((x, k) => { B(x, 45, 120, `pb${k}`); if (!/^[^:]{3,40}: /.test(x)) bad.push(w(`pb${k} must start "Short lesson: explanation"`)); }); }
-    const k1 = norm(r.name || ''), k2 = norm((r.slug || '').replace(/-/g, ' '));
-    for (const k of [k1, k2]) { if (own.has(k) && k === k1) bad.push(w('duplicate inside your files')); if (keys.has(k)) bad.push(w(`OVERLAP with ${keys.get(k)}`)); }
-    own.add(k1); own.add(k2);
-    if (process.env.IMG && !existsSync(new URL(`../public/assets/people/${r.slug}.jpg`, import.meta.url).pathname)) bad.push(w('no image yet'));
+    let p; try { p = JSON.parse(l); } catch { return bad.push(`${file}:${i + 1} bad JSON`); }
+    n++; const w = `${basename(file)}:${i + 1} ${p.slug}`;
+    if (Object.keys(p).sort().join() !== KEYS) bad.push(`${w} fields: ${Object.keys(p).sort().join()}`);
+    if (names.has(p.slug)) bad.push(`${w} duplicate slug`); names.add(p.slug); slugs.add(p.slug);
+    if (old) { const o = old[p.slug]; if (!o) bad.push(`${w} slug not in original`); else for (const k of ['name', 'role', 'imgq', 'wiki']) if (JSON.stringify(o[k]) !== JSON.stringify(p[k])) bad.push(`${w} ${k} changed`); }
+    len(p.name, 3, 40, w, 'name'); len(p.role, 3, 42, w, 'role');
+    len(p.hook, 50, 150, w, 'hook'); len(p.sub, 25, 80, w, 'sub');
+    for (const k of ['roots', 'early', 'break', 'crisis', 'rise']) { const a = p[k] || {}; len(a.era, 2, 24, w, k + '.era'); len(a.title, 12, 60, w, k + '.title'); len(a.body, 230, 410, w, k + '.body'); }
+    len(p.ops?.title, 12, 60, w, 'ops.title'); items(p.ops?.items, [3, 3], 80, 150, w, 'ops.items', true);
+    len(p.shadow?.title, 12, 60, w, 'shadow.title'); len(p.shadow?.body, 230, 410, w, 'shadow.body');
+    len(p.tl?.title, 12, 60, w, 'tl.title'); items(p.tl?.items, [4, 5], 20, 90, w, 'tl.items');
+    len(p.pb?.title, 12, 60, w, 'pb.title'); items(p.pb?.items, [3, 3], 60, 130, w, 'pb.items', true);
+    if (!Array.isArray(p.wiki) || p.wiki.length < 1 || p.wiki.length > 3) bad.push(`${w} wiki 1-3`);
+    if (process.env.IMG && !existsSync(`public/assets/people/${p.slug}.jpg`)) bad.push(`${w} no image`);
   });
+  if (old) for (const s of Object.keys(old)) if (!slugs.has(s)) bad.push(`${basename(file)} missing original ${s}`);
 }
-console.log(bad.length ? bad.join('\n') : `ALL OK (${n} people)`);
+console.log(bad.join('\n') + (bad.length ? `\n${bad.length} PROBLEMS` : `ALL OK (${n} people)`));
 process.exit(bad.length ? 1 : 0);
