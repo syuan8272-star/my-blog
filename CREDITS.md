@@ -6575,3 +6575,1047 @@ derivative work: Joey Roe | https://commons.wikimedia.org/wiki/File:Hadza_montag
 | stories/60-ann-hodges-meteorite-sylacauga | 2024-10-21 - Tuscaloosa, AL, USA - Hodges (Sylacauga) Meteorite (cropped).jpg | Kai NeSmith | https://commons.wikimedia.org/wiki/File:2024-10-21_-_Tuscaloosa,_AL,_USA_-_Hodges_(Sylacauga)_Meteorite_(cropped).jpg | CC BY 4.0 |
 | stories/60-huberta-hippo-walked-south-africa | Huberta uitstalling.jpg | Morné van Rooyen | https://commons.wikimedia.org/wiki/File:Huberta_uitstalling.jpg | Attribution |
 | stories/60-pale-male-fifth-avenue-hawk | Palemale.jpg | jeremy Seto | https://commons.wikimedia.org/wiki/File:Palemale.jpg | CC BY-SA 2.0 |
+| concepts/praise-the-process | Fixed versus growth mindset.png | U3170151 | https://commons.wikimedia.org/wiki/File:Fixed_versus_growth_mindset.png | CC BY-SA 4.0 |
+| concepts/bribes-vs-rewards | Child driveable shopping cart.jpg | Jidanni | https://commons.wikimedia.org/wiki/File:Child_driveable_shopping_cart.jpg | CC BY-SA 3.0 |
+| concepts/sibling-rivalry | Première discorde.jpg | William-Adolphe Bouguereau | https://commons.wikimedia.org/wiki/File:Premi%C3%A8re_discorde.jpg | Public domain |
+| concepts/sportscasting | Première discorde.jpg | William-Adolphe Bouguereau | https://commons.wikimedia.org/wiki/File:Premi%C3%A8re_discorde.jpg | Public domain |
+| concepts/fair-is-not-equal | Children with brown bear cake (1986).jpg | Whiteghost.ink | https://commons.wikimedia.org/wiki/File:Children_with_brown_bear_cake_(1986).jpg | CC BY-SA 4.0 |
+| concepts/sibling-comparison-trap | Me and my other brother.jpg | Fidelis Manyange aka manfidza | https://commons.wikimedia.org/wiki/File:Me_and_my_other_brother.jpg | CC BY-SA 4.0 |
+| concepts/golden-child-and-scapegoat | Albrecht Dürer - Man of Sorrows with Hands Bound - WGA7346.jpg | Albrecht Dürer | https://commons.wikimedia.org/wiki/File:Albrecht_D%C3%BCrer_-_Man_of_Sorrows_with_Hands_Bound_-_WGA7346.jpg | Public domain |
+| concepts/family-dinner-effect | Filet de bœuf.jpg | Ɱ | https://commons.wikimedia.org/wiki/File:Filet_de_b%C5%93uf.jpg | CC BY-SA 3.0 |
+| concepts/division-of-responsibility | Family eating meal.jpg | National Cancer Institute | https://commons.wikimedia.org/wiki/File:Family_eating_meal.jpg | Public domain |
+| concepts/pick-your-battles | Baby Sofia.jpg | James.rybarsyk | https://commons.wikimedia.org/wiki/File:Baby_Sofia.jpg | CC BY-SA 4.0 |
+| concepts/limited-choices | Curiosità di bambino.jpg | Rosapicci | https://commons.wikimedia.org/wiki/File:Curiosit%C3%A0_di_bambino.jpg | CC BY-SA 4.0 |
+| concepts/enforceable-statements | Baby Sofia.jpg | James.rybarsyk | https://commons.wikimedia.org/wiki/File:Baby_Sofia.jpg | CC BY-SA 4.0 |
+| concepts/logical-consequences | Price list. (1897) (14776578945).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Price_list._(1897)_(14776578945).jpg | No restrictions |
+| concepts/planned-ignoring | ExtinctionCurve.jpg | LieSpotter | https://commons.wikimedia.org/wiki/File:ExtinctionCurve.jpg | CC0 |
+| concepts/time-out | Ett hem (26 akvareller) (Carl Larsson) - Nationalmuseum - 24208.tif | Carl Larsson | https://commons.wikimedia.org/wiki/File:Ett_hem_(26_akvareller)_(Carl_Larsson)_-_Nationalmuseum_-_24208.tif | Public domain |
+| concepts/hand-model-of-the-brain | Daniel J. Siegel by Gage Skidmore.jpg | Gage Skidmore | https://commons.wikimedia.org/wiki/File:Daniel_J._Siegel_by_Gage_Skidmore.jpg | CC BY-SA 3.0 |
+| concepts/rupture-and-repair | HeavenlyBundlePouch.jpg | Dynam0tv | https://commons.wikimedia.org/wiki/File:HeavenlyBundlePouch.jpg | Public domain |
+| concepts/unified-front | Baby Sofia.jpg | James.rybarsyk | https://commons.wikimedia.org/wiki/File:Baby_Sofia.jpg | CC BY-SA 4.0 |
+| concepts/say-what-to-do | Baby Sofia.jpg | James.rybarsyk | https://commons.wikimedia.org/wiki/File:Baby_Sofia.jpg | CC BY-SA 4.0 |
+| concepts/age-appropriate-chores | The Girl Guides Association in Britain, 1914-1918 Q27921.jpg | Lewis, George P. (Photographer) | https://commons.wikimedia.org/wiki/File:The_Girl_Guides_Association_in_Britain,_1914-1918_Q27921.jpg | Public domain |
+| concepts/allowance-as-teaching-tool | Pay Day for Boy Scouts at a fruit-picking camp near Cambridge in 1943. D16223.jpg | Ministry of Information Photo Division Photographer, Wildman Shaw | https://commons.wikimedia.org/wiki/File:Pay_Day_for_Boy_Scouts_at_a_fruit-picking_camp_near_Cambridge_in_1943._D16223.jpg | Public domain |
+| concepts/parental-burnout | Components of Parenting Stress.png | Hkim243, Richard R. Abidin, EdD. | https://commons.wikimedia.org/wiki/File:Components_of_Parenting_Stress.png | CC BY-SA 4.0 |
+| concepts/uninvolved-parenting | Chalet Eugenia Kitchen No.3.png | Florian343 | https://commons.wikimedia.org/wiki/File:Chalet_Eugenia_Kitchen_No.3.png | CC BY-SA 4.0 |
+| concepts/imaginary-audience | Teens sharing a song.jpg | SCA Svenska Cellulosa Aktiebolaget | https://commons.wikimedia.org/wiki/File:Teens_sharing_a_song.jpg | CC BY 2.0 |
+| concepts/personal-fable | Teens sharing a song.jpg | SCA Svenska Cellulosa Aktiebolaget | https://commons.wikimedia.org/wiki/File:Teens_sharing_a_song.jpg | CC BY 2.0 |
+| concepts/identity-status | Runway of Love Patrick Kelly Philadelphia Museum of Art ( 162) (14161251325).jpg | Regan Vercruysse from Stewartsville, New Jersey, USA | https://commons.wikimedia.org/wiki/File:Runway_of_Love_Patrick_Kelly_Philadelphia_Museum_of_Art_(_162)_(14161251325).jpg | CC BY 2.0 |
+| concepts/teen-sleep-shift | DSPS biorhytm.jpg | Waka Maka Faka | https://commons.wikimedia.org/wiki/File:DSPS_biorhytm.jpg | CC BY-SA 4.0 |
+| concepts/side-by-side-talking | Teens sharing a song.jpg | SCA Svenska Cellulosa Aktiebolaget | https://commons.wikimedia.org/wiki/File:Teens_sharing_a_song.jpg | CC BY 2.0 |
+| concepts/special-time | Playfulness by Paul Manship, 1912-1914 - DSC03107.JPG | Paul Manship, sculptor. | https://commons.wikimedia.org/wiki/File:Playfulness_by_Paul_Manship,_1912-1914_-_DSC03107.JPG | Public domain |
+| concepts/transition-warnings | Farberware-Minute-Timer-White.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Farberware-Minute-Timer-White.jpg | Public domain |
+| concepts/visual-routine-chart | The checklist for the composting (6881977059).jpg | SuSanA Secretariat | https://commons.wikimedia.org/wiki/File:The_checklist_for_the_composting_(6881977059).jpg | CC BY 2.0 |
+| concepts/dialogic-reading | Jacob de Gheyn (II) - Woman and Child looking at a Picture Book - WGA08699.jpg | Jacob de Gheyn II | https://commons.wikimedia.org/wiki/File:Jacob_de_Gheyn_(II)_-_Woman_and_Child_looking_at_a_Picture_Book_-_WGA08699.jpg | Public domain |
+| concepts/behavior-is-communication | Walter de Maria Vertikaler Erdkilometer.jpg | No machine-readable author provided. Kucharek assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Walter_de_Maria_Vertikaler_Erdkilometer.jpg | Public domain |
+| concepts/graduated-freedom | Teens sharing a song.jpg | SCA Svenska Cellulosa Aktiebolaget | https://commons.wikimedia.org/wiki/File:Teens_sharing_a_song.jpg | CC BY 2.0 |
+| concepts/strengths-based-parenting | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/family-media-plan | Person reading an ebook.jpg | picjumbo.com | https://commons.wikimedia.org/wiki/File:Person_reading_an_ebook.jpg | CC0 |
+| concepts/family-mission-statement | Sauk Indian family by Frank Rinehart 1899.jpg | Frank Rinehart | https://commons.wikimedia.org/wiki/File:Sauk_Indian_family_by_Frank_Rinehart_1899.jpg | Public domain |
+| concepts/different-house-different-rules | The Favorite by Georgios Iakovidis.jpg | Georgios Jakobides | https://commons.wikimedia.org/wiki/File:The_Favorite_by_Georgios_Iakovidis.jpg | Public domain |
+| concepts/peer-effect-on-teen-risk | Laurence Steinberg.jpg | Models for Change | https://commons.wikimedia.org/wiki/File:Laurence_Steinberg.jpg | CC BY 2.0 |
+| concepts/three-jars | Personal savings.webp | FRED | https://commons.wikimedia.org/wiki/File:Personal_savings.webp | Public domain |
+| concepts/lie-trap | Pinocchio.jpg | Enrico Mazzanti (1852-1910) | https://commons.wikimedia.org/wiki/File:Pinocchio.jpg | Public domain |
+| concepts/family-rituals | Tradition-Warner-Highsmith.jpeg | Artist is Olin Levi Warner (1844–1896). Photographed 2007 by Carol Highsmith (1946–), who explicitly placed the photograph in the public domain. | https://commons.wikimedia.org/wiki/File:Tradition-Warner-Highsmith.jpeg | Public domain |
+| concepts/parental-monitoring | Teens sharing a song.jpg | SCA Svenska Cellulosa Aktiebolaget | https://commons.wikimedia.org/wiki/File:Teens_sharing_a_song.jpg | CC BY 2.0 |
+| concepts/technoference | Text hug (16232940323).jpg | Matt Brown from London, England | https://commons.wikimedia.org/wiki/File:Text_hug_(16232940323).jpg | CC BY 2.0 |
+| concepts/ask-before-advising | Active listening.png | U3213549 | https://commons.wikimedia.org/wiki/File:Active_listening.png | CC BY-SA 4.0 |
+| concepts/teach-real-apologies | There's no crying in baseball! (4549295140) 2.jpg | Jax House | https://commons.wikimedia.org/wiki/File:There%27s_no_crying_in_baseball!_(4549295140)_2.jpg | CC BY-SA 2.0 |
+| concepts/homework-ownership | Homework - vector maths.jpg | No machine-readable author provided. Fir0002 assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Homework_-_vector_maths.jpg | GFDL 1.2 |
+| concepts/parallel-parenting | Child with suitcase.jpg | Nancy Wong | https://commons.wikimedia.org/wiki/File:Child_with_suitcase.jpg | CC BY-SA 3.0 |
+| concepts/let-me-think-about-it | Selection - Digital Preservation.png | Jørgen Stamp | https://commons.wikimedia.org/wiki/File:Selection_-_Digital_Preservation.png | CC BY 2.5 dk |
+| concepts/error-log | Notebooks.jpg | L.Marie | https://commons.wikimedia.org/wiki/File:Notebooks.jpg | CC BY 2.0 |
+| concepts/exam-wrapper | Webb Model by Helene Mehner (53059670266).jpg | James Webb Space Telescope | https://commons.wikimedia.org/wiki/File:Webb_Model_by_Helene_Mehner_(53059670266).jpg | Public domain |
+| concepts/two-pass-exam-strategy | Donboscocambodia0001.JPG | Albeiro Rodas - albeiror24@gmail.com | https://commons.wikimedia.org/wiki/File:Donboscocambodia0001.JPG | Public domain |
+| concepts/marks-per-minute-budget | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/process-of-elimination | Exams Start... Now.jpg | Ryan McGilchrist | https://commons.wikimedia.org/wiki/File:Exams_Start..._Now.jpg | CC BY-SA 2.0 |
+| concepts/exam-formula-dump | Month - Knuckles (en).svg | Tijmen Stam / IIVQ | https://commons.wikimedia.org/wiki/File:Month_-_Knuckles_(en).svg | CC BY-SA 3.0 |
+| concepts/expressive-writing-before-exams | Fountain pen writing (literacy).jpg | Petar Milošević | https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_(literacy).jpg | CC BY-SA 4.0 |
+| concepts/past-paper-practice | Four Tulane University Students Studying January 2008.jpg | Tulane Public Relations | https://commons.wikimedia.org/wiki/File:Four_Tulane_University_Students_Studying_January_2008.jpg | CC BY 2.0 |
+| concepts/first-instinct-fallacy | Donboscocambodia0001.JPG | Albeiro Rodas - albeiror24@gmail.com | https://commons.wikimedia.org/wiki/File:Donboscocambodia0001.JPG | Public domain |
+| concepts/minimum-information-principle | Flash cards for language learning.jpg | bfishadow | https://commons.wikimedia.org/wiki/File:Flash_cards_for_language_learning.jpg | CC BY 2.0 |
+| concepts/production-effect | Muse reading Louvre CA2220 (cropped).jpg | Klügmann Painter | https://commons.wikimedia.org/wiki/File:Muse_reading_Louvre_CA2220_(cropped).jpg | Public domain |
+| concepts/drawing-effect | Da Vinci Vitruve Luc Viatour.jpg | Leonardo da Vinci | https://commons.wikimedia.org/wiki/File:Da_Vinci_Vitruve_Luc_Viatour.jpg | Public domain |
+| concepts/wakeful-rest | Hearts of purple and gold 130806-F-YC840-003.jpg | Senior Airman Aubrey White | https://commons.wikimedia.org/wiki/File:Hearts_of_purple_and_gold_130806-F-YC840-003.jpg | Public domain |
+| concepts/stereotype-threat | Claude Steele - TeachAIDS Interview (19719334549).jpg | TeachAIDS from Stanford, California, USA | https://commons.wikimedia.org/wiki/File:Claude_Steele_-_TeachAIDS_Interview_(19719334549).jpg | CC BY-SA 2.0 |
+| concepts/command-words | Essais Titelblatt (1588).png | Michel de Montaigne († 1592) | https://commons.wikimedia.org/wiki/File:Essais_Titelblatt_(1588).png | Public domain |
+| concepts/struggle-timer | Noun Brain Nithinan 2452319.svg | Nithinan Tatah, TH | https://commons.wikimedia.org/wiki/File:Noun_Brain_Nithinan_2452319.svg | CC BY 4.0 |
+| concepts/office-hours | Business hours, Baja Fresh, Germantown, Maryland, August 25, 2016.jpg | Illegitimate Barrister | https://commons.wikimedia.org/wiki/File:Business_hours,_Baja_Fresh,_Germantown,_Maryland,_August_25,_2016.jpg | CC BY-SA 4.0 |
+| concepts/study-group-rules | Study Group.JPG | Tbuckley89 | https://commons.wikimedia.org/wiki/File:Study_Group.JPG | CC BY-SA 3.0 |
+| concepts/jigsaw-method | Elliot Aronson 1972.jpg | Vera Aronson | https://commons.wikimedia.org/wiki/File:Elliot_Aronson_1972.jpg | CC BY-SA 3.0 |
+| concepts/sanity-check-estimate | Candy corn contest jar.jpg | Apneet Jolly | https://commons.wikimedia.org/wiki/File:Candy_corn_contest_jar.jpg | CC BY 2.0 |
+| concepts/show-your-steps | Konkretismus (DSC04014).jpg | Dr. Klaus Retzlaff at German WikipediaOriginal text: Autor des Bildes: Dr. Klaus Retzlaff | https://commons.wikimedia.org/wiki/File:Konkretismus_(DSC04014).jpg | CC BY-SA 3.0 |
+| concepts/one-page-cheat-sheet | Cheating.JPG | Hariadhi, myself | https://commons.wikimedia.org/wiki/File:Cheating.JPG | CC BY 2.5 |
+| concepts/85-percent-rule | Zone of proximal development.svg | Dcoetzee | https://commons.wikimedia.org/wiki/File:Zone_of_proximal_development.svg | CC0 |
+| concepts/student-generated-questions | Question in a question in a question in a question.gif | Khaydock | https://commons.wikimedia.org/wiki/File:Question_in_a_question_in_a_question_in_a_question.gif | CC BY-SA 3.0 |
+| concepts/24-hour-note-review | Carter-notes-pope-mtg-xl.jpg | Jimmy Carter | https://commons.wikimedia.org/wiki/File:Carter-notes-pope-mtg-xl.jpg | Public domain |
+| concepts/output-goals-vs-time-goals | Benjamin Franklin's Schedule (cropped).jpg | The Atlantic | https://commons.wikimedia.org/wiki/File:Benjamin_Franklin%27s_Schedule_(cropped).jpg | Public domain |
+| concepts/music-while-studying | Wolfgang-amadeus-mozart 1.jpg | Barbara Krafft | https://commons.wikimedia.org/wiki/File:Wolfgang-amadeus-mozart_1.jpg | Public domain |
+| concepts/study-log | PIA24794-MarsIngenuityHelicopter-Logbook-Flt9&10-20210816.jpg | NASA/JPL-Caltech | https://commons.wikimedia.org/wiki/File:PIA24794-MarsIngenuityHelicopter-Logbook-Flt9%2610-20210816.jpg | ? |
+| concepts/redo-it-cold | Anki flashcard question and answer math.gif | Damien Elmes | https://commons.wikimedia.org/wiki/File:Anki_flashcard_question_and_answer_math.gif | GPL |
+| concepts/exam-dress-rehearsal | Snow White - Dress Rehearsal.jpg | Fabrice Florin | https://commons.wikimedia.org/wiki/File:Snow_White_-_Dress_Rehearsal.jpg | CC BY-SA 2.0 |
+| concepts/own-words-rule | Carter-notes-pope-mtg-xl.jpg | Jimmy Carter | https://commons.wikimedia.org/wiki/File:Carter-notes-pope-mtg-xl.jpg | Public domain |
+| concepts/open-book-exam-trap | Donboscocambodia0001.JPG | Albeiro Rodas - albeiror24@gmail.com | https://commons.wikimedia.org/wiki/File:Donboscocambodia0001.JPG | Public domain |
+| concepts/concept-map | Electricity Concept Map.gif | NASA | https://commons.wikimedia.org/wiki/File:Electricity_Concept_Map.gif | Public domain |
+| concepts/comments-beat-grades | General Feedback Loop.svg | GliderMaven | https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg | CC0 |
+| concepts/plug-it-back-in | NewtonIteration Ani.gif | Ralf Pfeifer | https://commons.wikimedia.org/wiki/File:NewtonIteration_Ani.gif | CC BY-SA 3.0 |
+| concepts/five-minute-essay-plan | Essais Titelblatt (1588).png | Michel de Montaigne († 1592) | https://commons.wikimedia.org/wiki/File:Essais_Titelblatt_(1588).png | Public domain |
+| concepts/syllabus-checklist | Questionnaire-checklist-completed.png | https://pixabay.com/users/472301-472301/ | https://commons.wikimedia.org/wiki/File:Questionnaire-checklist-completed.png | CC0 |
+| concepts/concrete-examples-effect | The elements of astronomy; a textbook (1919) (14595597958).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:The_elements_of_astronomy;_a_textbook_(1919)_(14595597958).jpg | No restrictions |
+| concepts/predict-the-exam-questions | Four Tulane University Students Studying January 2008.jpg | Tulane Public Relations | https://commons.wikimedia.org/wiki/File:Four_Tulane_University_Students_Studying_January_2008.jpg | CC BY 2.0 |
+| concepts/draw-the-problem | Lilavati-problem.png | Bhaskaracharya | https://commons.wikimedia.org/wiki/File:Lilavati-problem.png | Public domain |
+| concepts/expected-value-of-a-guess | Standard deviation diagram micro.svg | Ainali | https://commons.wikimedia.org/wiki/File:Standard_deviation_diagram_micro.svg | CC BY-SA 3.0 |
+| concepts/peel-paragraph | Essais Titelblatt (1588).png | Michel de Montaigne († 1592) | https://commons.wikimedia.org/wiki/File:Essais_Titelblatt_(1588).png | Public domain |
+| concepts/flag-your-confusions | Carter-notes-pope-mtg-xl.jpg | Jimmy Carter | https://commons.wikimedia.org/wiki/File:Carter-notes-pope-mtg-xl.jpg | Public domain |
+| concepts/screen-free-study-breaks | NoonDayRestWomenAlfredTPalmer.jpg | Alfred T. Palmer | https://commons.wikimedia.org/wiki/File:NoonDayRestWomenAlfredTPalmer.jpg | Public domain |
+| concepts/set-out-your-gear | Good Habits (Abby the Pup).jpg | AbbythePup | https://commons.wikimedia.org/wiki/File:Good_Habits_(Abby_the_Pup).jpg | CC BY-SA 4.0 |
+| concepts/easy-win-first | Lady and Child asleep in a punter under the willows (1887) - John Singer Sargent (1886 - 1925) (30462902862).jpg | Pedro Ribeiro Simões from Lisboa, Portugal | https://commons.wikimedia.org/wiki/File:Lady_and_Child_asleep_in_a_punter_under_the_willows_(1887)_-_John_Singer_Sargent_(1886_-_1925)_(30462902862).jpg | CC BY 2.0 |
+| concepts/strict-self-marking | Postcard of Austro-Hungary - 1904 - Red Moon at Night (Wittig collection) - obverse.jpeg | ? | https://commons.wikimedia.org/wiki/File:Postcard_of_Austro-Hungary_-_1904_-_Red_Moon_at_Night_(Wittig_collection)_-_obverse.jpeg | Public domain |
+| concepts/tell-them-three-times | Reijiro Wakatsuki giving a speech at the London Naval Conference.jpg | 毎日新聞社 | https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_giving_a_speech_at_the_London_Naval_Conference.jpg | Public domain |
+| concepts/picture-superiority-effect | Visual-Storytelling.jpg | Stellapark025 | https://commons.wikimedia.org/wiki/File:Visual-Storytelling.jpg | CC BY-SA 4.0 |
+| concepts/death-by-powerpoint | ColumbiaFLIR2003.gif | ? | https://commons.wikimedia.org/wiki/File:ColumbiaFLIR2003.gif | Public domain |
+| concepts/redundancy-principle | Prof. Richard E. Mayer - On the role and design of video for learning. 2011.jpg | 239MikeO | https://commons.wikimedia.org/wiki/File:Prof._Richard_E._Mayer_-_On_the_role_and_design_of_video_for_learning._2011.jpg | CC BY 3.0 |
+| concepts/cold-open | BBC Television Centre construction staged graphic.png | Steven Osborn | https://commons.wikimedia.org/wiki/File:BBC_Television_Centre_construction_staged_graphic.png | CC BY-SA 4.0 |
+| concepts/callback | Jesus is coming.. Look Busy (George Carlin).jpg | Bonnie from Kendall Park, NJ, USA | https://commons.wikimedia.org/wiki/File:Jesus_is_coming.._Look_Busy_(George_Carlin).jpg | CC BY-SA 2.0 |
+| concepts/rhetorical-question | Sonnet 18 1609 2.jpg | William Shakespeare | https://commons.wikimedia.org/wiki/File:Sonnet_18_1609_2.jpg | Public domain |
+| concepts/monroes-motivated-sequence | Cupar Town Council Minutes.jpg | Cupar Burgh Council | https://commons.wikimedia.org/wiki/File:Cupar_Town_Council_Minutes.jpg | Public domain |
+| concepts/speedy-meetings | Sitzung von Wiki Loves Broadcast im Kontor Hamburg.jpg | Wikiolo | https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg | CC BY-SA 4.0 |
+| concepts/round-robin | Sitzung von Wiki Loves Broadcast im Kontor Hamburg.jpg | Wikiolo | https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg | CC BY-SA 4.0 |
+| concepts/stand-up-meeting | Scrum Agile events.png | Stefan Morcov | https://commons.wikimedia.org/wiki/File:Scrum_Agile_events.png | CC BY-SA 4.0 |
+| concepts/senior-speaks-last | Ford A9516 NLGRF photo contact sheet (1976-05-01)(Gerald Ford Library).jpg | David Hume Kennerly | https://commons.wikimedia.org/wiki/File:Ford_A9516_NLGRF_photo_contact_sheet_(1976-05-01)(Gerald_Ford_Library).jpg | Public domain |
+| concepts/memorise-opening-and-close | Reijiro Wakatsuki giving a speech at the London Naval Conference.jpg | 毎日新聞社 | https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_giving_a_speech_at_the_London_Naval_Conference.jpg | Public domain |
+| concepts/walk-the-room | Wien - Staatsoper, Zuschauerraum mit Bühne.JPG | C.Stadler/Bwag | https://commons.wikimedia.org/wiki/File:Wien_-_Staatsoper,_Zuschauerraum_mit_B%C3%BChne.JPG | CC BY-SA 4.0 |
+| concepts/presenter-plan-b | IFA 2012 IMG 5767.JPG | Michael Movchin | https://commons.wikimedia.org/wiki/File:IFA_2012_IMG_5767.JPG | CC BY-SA 3.0 |
+| concepts/rehearse-out-loud | Marco Ricci - Rehearsal of an opera - Google Art Project (2328395) retuschiert.jpg | Marco Ricci | https://commons.wikimedia.org/wiki/File:Marco_Ricci_-_Rehearsal_of_an_opera_-_Google_Art_Project_(2328395)_retuschiert.jpg | Public domain |
+| concepts/record-yourself | How to make video.webm | No Magnolia Productions | https://commons.wikimedia.org/wiki/File:How_to_make_video.webm | CC BY 3.0 |
+| concepts/speak-slower | Real-time MRI - Speaking (English).ogv | Biomedizinische NMR Forschungs GmbH | https://commons.wikimedia.org/wiki/File:Real-time_MRI_-_Speaking_(English).ogv | CC BY-SA 3.0 |
+| concepts/vocal-variety | Reijiro Wakatsuki giving a speech at the London Naval Conference.jpg | 毎日新聞社 | https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_giving_a_speech_at_the_London_Naval_Conference.jpg | Public domain |
+| concepts/gesture-box | Madonna @ Berlinale (1) cropped.jpg | Madonna_@_Berlinale_(1).jpg: Siebbi
+derivative work: Truu (talk) | https://commons.wikimedia.org/wiki/File:Madonna_@_Berlinale_(1)_cropped.jpg | CC BY 3.0 |
+| concepts/plant-then-move | SFOperaHouse2 (8189967420).jpg | Ed and Eddie from Palo Alto, USA | https://commons.wikimedia.org/wiki/File:SFOperaHouse2_(8189967420).jpg | CC BY-SA 2.0 |
+| concepts/uptalk | Mabel Vernon Speaking 276014v.jpg | ? | https://commons.wikimedia.org/wiki/File:Mabel_Vernon_Speaking_276014v.jpg | Public domain |
+| concepts/five-second-moment | John Everett Millais (1829-1896) - The Boyhood of Raleigh - N01691 - National Gallery.jpg | John Everett Millais | https://commons.wikimedia.org/wiki/File:John_Everett_Millais_(1829-1896)_-_The_Boyhood_of_Raleigh_-_N01691_-_National_Gallery.jpg | Public domain |
+| concepts/stakes | John Everett Millais (1829-1896) - The Boyhood of Raleigh - N01691 - National Gallery.jpg | John Everett Millais | https://commons.wikimedia.org/wiki/File:John_Everett_Millais_(1829-1896)_-_The_Boyhood_of_Raleigh_-_N01691_-_National_Gallery.jpg | Public domain |
+| concepts/question-behind-the-question | Question in a question in a question in a question.gif | Khaydock | https://commons.wikimedia.org/wiki/File:Question_in_a_question_in_a_question_in_a_question.gif | CC BY-SA 3.0 |
+| concepts/i-dont-know-ill-find-out | Reijiro Wakatsuki giving a speech at the London Naval Conference.jpg | 毎日新聞社 | https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_giving_a_speech_at_the_London_Naval_Conference.jpg | Public domain |
+| concepts/sandwich-the-qa | Reijiro Wakatsuki giving a speech at the London Naval Conference.jpg | 毎日新聞社 | https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_giving_a_speech_at_the_London_Naval_Conference.jpg | Public domain |
+| concepts/answer-then-stop | Reijiro Wakatsuki giving a speech at the London Naval Conference.jpg | 毎日新聞社 | https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_giving_a_speech_at_the_London_Naval_Conference.jpg | Public domain |
+| concepts/look-at-the-camera | Logicool StreamCam (cropped).jpg | Masahiko OHKUBO from Kobe, Japan | https://commons.wikimedia.org/wiki/File:Logicool_StreamCam_(cropped).jpg | CC BY 2.0 |
+| concepts/blank-the-screen | LibreOffice 7.2.4.1 Impress screenshot.png | Software:
+The Document Foundation and contributors
+Template:
+Risyad Rais
+Screenshot:
+
+VulcanSphere | https://commons.wikimedia.org/wiki/File:LibreOffice_7.2.4.1_Impress_screenshot.png | CC BY-SA 4.0 |
+| concepts/back-row-test | EFP 2015 speaker.jpg | Adrian Soldati | https://commons.wikimedia.org/wiki/File:EFP_2015_speaker.jpg | CC BY-SA 4.0 |
+| concepts/one-idea-per-slide | EFP 2015 speaker.jpg | Adrian Soldati | https://commons.wikimedia.org/wiki/File:EFP_2015_speaker.jpg | CC BY-SA 4.0 |
+| concepts/outline-before-slides | LibreOffice 7.2.4.1 Impress screenshot.png | Software:
+The Document Foundation and contributors
+Template:
+Risyad Rais
+Screenshot:
+
+VulcanSphere | https://commons.wikimedia.org/wiki/File:LibreOffice_7.2.4.1_Impress_screenshot.png | CC BY-SA 4.0 |
+| concepts/handouts-after | Unemployed men queued outside a depression soup kitchen opened in Chicago by Al Capone, 02-1931 - NARA - 541927.jpg | Unknown authorUnknown author or not provided | https://commons.wikimedia.org/wiki/File:Unemployed_men_queued_outside_a_depression_soup_kitchen_opened_in_Chicago_by_Al_Capone,_02-1931_-_NARA_-_541927.jpg | Public domain |
+| concepts/when-you-go-blank | View of a performance on stage from the wings.jpg | Paul Goyette from Chicago, USA | https://commons.wikimedia.org/wiki/File:View_of_a_performance_on_stage_from_the_wings.jpg | CC BY-SA 2.0 |
+| concepts/pre-performance-routine | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/reclaim-the-floor | Beside the Bonnie Brier Bush - illustration 009.png | Artist not named. | https://commons.wikimedia.org/wiki/File:Beside_the_Bonnie_Brier_Bush_-_illustration_009.png | Public domain |
+| concepts/finish-early | Lenin at Tampere.JPG | ? | https://commons.wikimedia.org/wiki/File:Lenin_at_Tampere.JPG | CC BY 1.0 |
+| concepts/smooth-handoff | Pushing van together (cropped).jpg | Clear Path International | https://commons.wikimedia.org/wiki/File:Pushing_van_together_(cropped).jpg | CC BY 2.0 |
+| concepts/hold-for-the-laugh | Scene from One Week (1920).webm | Edward F. Cline, Buster Keaton | https://commons.wikimedia.org/wiki/File:Scene_from_One_Week_(1920).webm | Public domain |
+| concepts/show-of-hands | Batsheva theater crowd in Tel Aviv by David Shankbone.jpg | David Shankbone | https://commons.wikimedia.org/wiki/File:Batsheva_theater_crowd_in_Tel_Aviv_by_David_Shankbone.jpg | CC BY-SA 3.0 |
+| concepts/humanize-the-numbers | Standard Normal Distribution-en.svg | Д.Ильин: vectorization | https://commons.wikimedia.org/wiki/File:Standard_Normal_Distribution-en.svg | CC0 |
+| concepts/keyword-notes | LA2-katalogkort.jpg | This photo (C) by Lars Aronsson | https://commons.wikimedia.org/wiki/File:LA2-katalogkort.jpg | CC SA 1.0 |
+| concepts/friendly-face | La Diseuse de bonne aventure, Caravaggio (Louvre INV 55) 02.jpg | Coyau | https://commons.wikimedia.org/wiki/File:La_Diseuse_de_bonne_aventure,_Caravaggio_(Louvre_INV_55)_02.jpg | Public domain |
+| concepts/vocal-warm-up | Vocal Warm-Up - United States Navy Band.webm | United States Navy Band | https://commons.wikimedia.org/wiki/File:Vocal_Warm-Up_-_United_States_Navy_Band.webm | Public domain |
+| concepts/short-sentences | Judy Chu speaking in support of the No Ban Act.jpg | Judy Chu | https://commons.wikimedia.org/wiki/File:Judy_Chu_speaking_in_support_of_the_No_Ban_Act.jpg | Public domain |
+| concepts/write-your-own-introduction | Reijiro Wakatsuki giving a speech at the London Naval Conference.jpg | 毎日新聞社 | https://commons.wikimedia.org/wiki/File:Reijiro_Wakatsuki_giving_a_speech_at_the_London_Naval_Conference.jpg | Public domain |
+| concepts/signal-your-confidence | Standard deviation diagram micro.svg | Ainali | https://commons.wikimedia.org/wiki/File:Standard_deviation_diagram_micro.svg | CC BY-SA 3.0 |
+| concepts/prewire-the-meeting | Occupy Wall Street Washington Square Park 2011 Shankbone.JPG | David Shankbone | https://commons.wikimedia.org/wiki/File:Occupy_Wall_Street_Washington_Square_Park_2011_Shankbone.JPG | CC BY 3.0 |
+| concepts/remove-the-barrier | Carter and Ford in a debate, September 23, 1976 (cropped).jpg | David Hume Kennerly | https://commons.wikimedia.org/wiki/File:Carter_and_Ford_in_a_debate,_September_23,_1976_(cropped).jpg | Public domain |
+| concepts/zombie-nouns | Zombie Walk 2016 (29560783686).jpg | GoToVan | https://commons.wikimedia.org/wiki/File:Zombie_Walk_2016_(29560783686).jpg | CC BY 2.0 |
+| concepts/read-it-aloud | Read Aloud with sign language.jpg | Onwuka Glory | https://commons.wikimedia.org/wiki/File:Read_Aloud_with_sign_language.jpg | CC0 |
+| concepts/parallel-structure | Resume.pdf | User:JEETAN PAL GUPTA | https://commons.wikimedia.org/wiki/File:Resume.pdf | Public domain |
+| concepts/one-idea-per-paragraph | The Library of fiction - or, Family story-teller, consisting of original tales, essays, and sketches of character (1836) (14765961962).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:The_Library_of_fiction_-_or,_Family_story-teller,_consisting_of_original_tales,_essays,_and_sketches_of_character_(1836)_(14765961962).jpg | No restrictions |
+| concepts/flesch-reading-ease | Flesch Kincaid readability tests.svg | Cmglee | https://commons.wikimedia.org/wiki/File:Flesch_Kincaid_readability_tests.svg | CC BY-SA 4.0 |
+| concepts/write-for-one-reader | Person writing with a ballpoint pen on a notebook.jpg | Philsacor | https://commons.wikimedia.org/wiki/File:Person_writing_with_a_ballpoint_pen_on_a_notebook.jpg | CC0 |
+| concepts/you-attitude | James V. Coffey San Francisco News Letter 1898.jpg | San Francisco News Letter | https://commons.wikimedia.org/wiki/File:James_V._Coffey_San_Francisco_News_Letter_1898.jpg | Public domain |
+| concepts/stop-mid-sentence | ErnestHemingway.jpg | Lloyd Arnold | https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg | Public domain |
+| concepts/writer-and-editor-hats | Seattle Daily Times news editor quarters - 1900.jpg | Book edited and compiled by Alfred D. Bowen. The photos are uncredited. | https://commons.wikimedia.org/wiki/File:Seattle_Daily_Times_news_editor_quarters_-_1900.jpg | Public domain |
+| concepts/let-it-rest | Seattle Daily Times news editor quarters - 1900.jpg | Book edited and compiled by Alfred D. Bowen. The photos are uncredited. | https://commons.wikimedia.org/wiki/File:Seattle_Daily_Times_news_editor_quarters_-_1900.jpg | Public domain |
+| concepts/proofread-backwards | Titivillus.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Titivillus.jpg | Public domain |
+| concepts/change-the-medium | HP Laserjet 5 DN 1.jpg | Thiemo Schuff | https://commons.wikimedia.org/wiki/File:HP_Laserjet_5_DN_1.jpg | CC BY-SA 3.0 de |
+| concepts/skimmable-formatting | Trajan typeface specimen.svg | GearedBull at English Wikimedia Commons | https://commons.wikimedia.org/wiki/File:Trajan_typeface_specimen.svg | Public domain |
+| concepts/thesis-statement | Essais Titelblatt (1588).png | Michel de Montaigne († 1592) | https://commons.wikimedia.org/wiki/File:Essais_Titelblatt_(1588).png | Public domain |
+| concepts/one-inch-picture-frame | Anne-Lamott-2013-San-Francisco (cropped).jpg | Zboralski | https://commons.wikimedia.org/wiki/File:Anne-Lamott-2013-San-Francisco_(cropped).jpg | CC BY-SA 3.0 |
+| concepts/shut-up-and-write | Coworking space S2M Utrecht, the Netherlands.jpg | 21st Innovator | https://commons.wikimedia.org/wiki/File:Coworking_space_S2M_Utrecht,_the_Netherlands.jpg | CC0 |
+| concepts/match-the-register | Company-Shocked-Gillray.jpeg | James Gillray | https://commons.wikimedia.org/wiki/File:Company-Shocked-Gillray.jpeg | Public domain |
+| concepts/unpack-the-prompt | Essais Titelblatt (1588).png | Michel de Montaigne († 1592) | https://commons.wikimedia.org/wiki/File:Essais_Titelblatt_(1588).png | Public domain |
+| concepts/address-the-counterargument | Archive dot org edition Key to Uncle Tom's Cabin cover title page table of contents 02.jpg | Harriet Stowe, Internet Archive, book scanner | https://commons.wikimedia.org/wiki/File:Archive_dot_org_edition_Key_to_Uncle_Tom%27s_Cabin_cover_title_page_table_of_contents_02.jpg | Public domain |
+| concepts/bookend-conclusion | Essais Titelblatt (1588).png | Michel de Montaigne († 1592) | https://commons.wikimedia.org/wiki/File:Essais_Titelblatt_(1588).png | Public domain |
+| concepts/paraphrase-not-patchwrite | Students examining books in the Library of Congress8d23159v.jpg | Marjory Collins | https://commons.wikimedia.org/wiki/File:Students_examining_books_in_the_Library_of_Congress8d23159v.jpg | Public domain |
+| concepts/file-version-naming | Desktop folder thumb bkgd=none.png | Apple Inc. | https://commons.wikimedia.org/wiki/File:Desktop_folder_thumb_bkgd%3Dnone.png | Public domain |
+| concepts/suggest-dont-overwrite | Sample of collaborative editing using google doc.png | Subhashish Panigrahi | https://commons.wikimedia.org/wiki/File:Sample_of_collaborative_editing_using_google_doc.png | CC BY-SA 3.0 |
+| concepts/executive-summary | Hurt Report cover page.png | National Highway Traffic Safety Administration | https://commons.wikimedia.org/wiki/File:Hurt_Report_cover_page.png | Public domain |
+| concepts/descriptive-link-text | Hyperlink example.svg | Belbury, cursor by Dub | https://commons.wikimedia.org/wiki/File:Hyperlink_example.svg | CC BY 4.0 |
+| concepts/avoid-all-caps | LNER Class A4 4468 Mallard Nameplate.jpg | p_a_h from United Kingdom | https://commons.wikimedia.org/wiki/File:LNER_Class_A4_4468_Mallard_Nameplate.jpg | CC BY 2.0 |
+| concepts/old-before-new | Gold chain with gemstones and enamel, late 16th century, The Royal Armoury, Sweden.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Gold_chain_with_gemstones_and_enamel,_late_16th_century,_The_Royal_Armoury,_Sweden.jpg | Public domain |
+| concepts/intensifier-trap | Bookman Ornament 9617 (bookshelf).svg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Bookman_Ornament_9617_(bookshelf).svg | Public domain |
+| concepts/strong-verbs-over-adverbs | Road Runner Racing Sprint R - Flickr - exfordy.jpg | Brian Snelson from Hockley, Essex, England | https://commons.wikimedia.org/wiki/File:Road_Runner_Racing_Sprint_R_-_Flickr_-_exfordy.jpg | CC BY 2.0 |
+| concepts/find-your-pet-words | Magnifying glass2.jpg | Heptagon | https://commons.wikimedia.org/wiki/File:Magnifying_glass2.jpg | Public domain |
+| concepts/so-what-test | Unclothed woman behind question mark sign.jpg | National Photo Company | https://commons.wikimedia.org/wiki/File:Unclothed_woman_behind_question_mark_sign.jpg | Public domain |
+| concepts/descriptive-headings | Airfleet ordered to West Virginia Battlefield during the Blair Mountain fight 1921.png | The Washington Times | https://commons.wikimedia.org/wiki/File:Airfleet_ordered_to_West_Virginia_Battlefield_during_the_Blair_Mountain_fight_1921.png | Public domain |
+| concepts/write-the-intro-last | Leonid Pasternak - The Passion of creation.jpg | Leonid Pasternak | https://commons.wikimedia.org/wiki/File:Leonid_Pasternak_-_The_Passion_of_creation.jpg | Public domain |
+| concepts/speak-your-draft | Dictaphone operator.jpg | Columbia Phonograph Co. | https://commons.wikimedia.org/wiki/File:Dictaphone_operator.jpg | Public domain |
+| concepts/specific-thank-you | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/polite-no | Ashy headed goose shaking its feathers.jpg | Slyflies | https://commons.wikimedia.org/wiki/File:Ashy_headed_goose_shaking_its_feathers.jpg | CC0 |
+| concepts/elegant-variation-trap | Close up Samuel Johnson Folio and Abridged dictionaries – letter M.JPG | Jkarjalainen | https://commons.wikimedia.org/wiki/File:Close_up_Samuel_Johnson_Folio_and_Abridged_dictionaries_%E2%80%93_letter_M.JPG | CC BY-SA 3.0 |
+| concepts/resume-summary-three-lines | Curriculum Vitae of Gabor B. Racz.pdf | Paula Brashear | https://commons.wikimedia.org/wiki/File:Curriculum_Vitae_of_Gabor_B._Racz.pdf | CC0 |
+| concepts/cover-letter-mirror | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/one-page-resume-rule | Curriculum Vitae of Gabor B. Racz.pdf | Paula Brashear | https://commons.wikimedia.org/wiki/File:Curriculum_Vitae_of_Gabor_B._Racz.pdf | CC0 |
+| concepts/tldr-summary | Evolution 36 mail.png | AlexanderVanLoon | https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png | CC BY-SA 3.0 |
+| concepts/name-the-deadline | Evolution 36 mail.png | AlexanderVanLoon | https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png | CC BY-SA 3.0 |
+| concepts/dangling-modifier | Water reflection of a wooden house surrounded by trees with farmers walking in the paddy fields of Vang Vieng Laos.jpg | Basile Morin | https://commons.wikimedia.org/wiki/File:Water_reflection_of_a_wooden_house_surrounded_by_trees_with_farmers_walking_in_the_paddy_fields_of_Vang_Vieng_Laos.jpg | CC BY-SA 4.0 |
+| concepts/edit-big-to-small | Seattle Daily Times news editor quarters - 1900.jpg | Book edited and compiled by Alfred D. Bowen. The photos are uncredited. | https://commons.wikimedia.org/wiki/File:Seattle_Daily_Times_news_editor_quarters_-_1900.jpg | Public domain |
+| concepts/make-it-easy-to-recommend | Waterman's Ideal Fountain Pens (enamel sign).jpg | Britta Gustafson | https://commons.wikimedia.org/wiki/File:Waterman%27s_Ideal_Fountain_Pens_(enamel_sign).jpg | CC BY-SA 2.0 |
+| concepts/cold-reader-test | ScientificReview.jpg | Center for Scientific Review [2] | https://commons.wikimedia.org/wiki/File:ScientificReview.jpg | Public domain |
+| concepts/rename-the-thread | Evolution 36 mail.png | AlexanderVanLoon | https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png | CC BY-SA 3.0 |
+| concepts/tailored-cover-letter | Letter of Resignation in Old Typewriter.jpg | CIPHR Connect | https://commons.wikimedia.org/wiki/File:Letter_of_Resignation_in_Old_Typewriter.jpg | CC BY 2.0 |
+| concepts/thank-you-note-after-interview | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/questions-to-ask-the-interviewer | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/story-bank | John Everett Millais (1829-1896) - The Boyhood of Raleigh - N01691 - National Gallery.jpg | John Everett Millais | https://commons.wikimedia.org/wiki/File:John_Everett_Millais_(1829-1896)_-_The_Boyhood_of_Raleigh_-_N01691_-_National_Gallery.jpg | Public domain |
+| concepts/situational-interview-questions | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/panel-interview | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/recruiter-phone-screen | 30a Sammlung Eybl Großbritannien. Alfred Leete (1882–1933) Britons (Kitchener) wants you (Briten Kitchener braucht Euch). 1914 (Nachdruck), 74 x 50 cm. (Slg.Nr. 552).jpg | A. Erhardt | https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg | Public domain |
+| concepts/take-home-assignment | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/mock-interview | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/reference-check | Montacute houses (8) (geograph 7528887).jpg | Michael Dibb | https://commons.wikimedia.org/wiki/File:Montacute_houses_(8)_(geograph_7528887).jpg | CC BY-SA 2.0 |
+| concepts/explaining-an-employment-gap | Unemployment rate, World, 2025 (cropped).svg | ILO Modelled Estimates, via World Bank (2026) – processed by Our World in Data | https://commons.wikimedia.org/wiki/File:Unemployment_rate,_World,_2025_(cropped).svg | CC BY 4.0 |
+| concepts/working-with-recruiters | 30a Sammlung Eybl Großbritannien. Alfred Leete (1882–1933) Britons (Kitchener) wants you (Briten Kitchener braucht Euch). 1914 (Nachdruck), 74 x 50 cm. (Slg.Nr. 552).jpg | A. Erhardt | https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg | Public domain |
+| concepts/job-scam-red-flags | Scam letter posted within South Africa.jpg | HelenOnline | https://commons.wikimedia.org/wiki/File:Scam_letter_posted_within_South_Africa.jpg | CC BY-SA 3.0 |
+| concepts/cold-outreach-email | Evolution 36 mail.png | AlexanderVanLoon | https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png | CC BY-SA 3.0 |
+| concepts/employee-referral | 30a Sammlung Eybl Großbritannien. Alfred Leete (1882–1933) Britons (Kitchener) wants you (Briten Kitchener braucht Euch). 1914 (Nachdruck), 74 x 50 cm. (Slg.Nr. 552).jpg | A. Erhardt | https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg | Public domain |
+| concepts/coffee-chat | Café de Flore.jpg | Arnaud 25 | https://commons.wikimedia.org/wiki/File:Caf%C3%A9_de_Flore.jpg | Public domain |
+| concepts/linkedin-headline | Social networking services.jpg | Wilgengebroed on Flickr | https://commons.wikimedia.org/wiki/File:Social_networking_services.jpg | CC BY 2.0 |
+| concepts/follow-up-after-applying | Evolution 36 mail.png | AlexanderVanLoon | https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png | CC BY-SA 3.0 |
+| concepts/job-search-funnel | 30a Sammlung Eybl Großbritannien. Alfred Leete (1882–1933) Britons (Kitchener) wants you (Briten Kitchener braucht Euch). 1914 (Nachdruck), 74 x 50 cm. (Slg.Nr. 552).jpg | A. Erhardt | https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg | Public domain |
+| concepts/targeted-applications | BULLSEYE^ - The Squirrel Pub Stevenage - geograph.org.uk - 7937160.jpg | Andrew Logan | https://commons.wikimedia.org/wiki/File:BULLSEYE%5E_-_The_Squirrel_Pub_Stevenage_-_geograph.org.uk_-_7937160.jpg | CC BY-SA 2.0 |
+| concepts/company-due-diligence | Society.svg | Original:  MisterMatt Vector:  MesserWoland | https://commons.wikimedia.org/wiki/File:Society.svg | CC BY-SA 3.0 |
+| concepts/interview-red-flags | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/deflecting-the-salary-question | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/current-salary-disclosure | Equal Work-Equal Pay MET 54.96.1.jpg | Joseph Stella | https://commons.wikimedia.org/wiki/File:Equal_Work-Equal_Pay_MET_54.96.1.jpg | CC0 |
+| concepts/sign-on-bonus | Automated Postal Center and new Priority Mail box display (5115759015).jpg | tales of a wandering youkai | https://commons.wikimedia.org/wiki/File:Automated_Postal_Center_and_new_Priority_Mail_box_display_(5115759015).jpg | CC BY 2.0 |
+| concepts/equity-vesting-and-cliff | Aktie Chicago Burlington.jpg | Issued by Chicago, Burlington and Quincy Railroad Company in 1885, reproduced from an original document by Palauenc05. | https://commons.wikimedia.org/wiki/File:Aktie_Chicago_Burlington.jpg | Public domain |
+| concepts/enthusiasm-before-the-ask | Negotiations about Iranian Nuclear Program - Foreign Ministers and other Officials of P5+1 Iran and EU in Lausanne.jpg | United States Department of State | https://commons.wikimedia.org/wiki/File:Negotiations_about_Iranian_Nuclear_Program_-_Foreign_Ministers_and_other_Officials_of_P5%2B1_Iran_and_EU_in_Lausanne.jpg | Public domain |
+| concepts/ask-for-time-to-decide | Selection - Digital Preservation.png | Jørgen Stamp | https://commons.wikimedia.org/wiki/File:Selection_-_Digital_Preservation.png | CC BY 2.5 dk |
+| concepts/get-the-offer-in-writing | Pen used by President Calvin Coolidge to sign the Contract Air Mail Act of 1925.jpg | Smithsonian Institution | https://commons.wikimedia.org/wiki/File:Pen_used_by_President_Calvin_Coolidge_to_sign_the_Contract_Air_Mail_Act_of_1925.jpg | CC BY-SA 4.0 |
+| concepts/negotiating-title-and-level | Business Card MET 25785.jpg | Creator:Robert Lovett | https://commons.wikimedia.org/wiki/File:Business_Card_MET_25785.jpg | CC0 |
+| concepts/job-leveling | Guardi Palace steps (detail) 02.jpg | Francesco Guardi | https://commons.wikimedia.org/wiki/File:Guardi_Palace_steps_(detail)_02.jpg | Public domain |
+| concepts/business-case-for-a-raise | 2026-12-05 - Plaque commemorating meeting place for black business people in Ft. Worth, TX.jpg | Ertain | https://commons.wikimedia.org/wiki/File:2026-12-05_-_Plaque_commemorating_meeting_place_for_black_business_people_in_Ft._Worth,_TX.jpg | CC BY 4.0 |
+| concepts/timing-a-raise-ask | Brooklyn Museum - Comme Sisyphe - Honoré Daumier.jpg | Honoré Daumier | https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Comme_Sisyphe_-_Honor%C3%A9_Daumier.jpg | Public domain |
+| concepts/act-at-the-next-level | Louis C. Menetrey DA-SC-83-08758.JPG | Robert D. Ward | https://commons.wikimedia.org/wiki/File:Louis_C._Menetrey_DA-SC-83-08758.JPG | Public domain |
+| concepts/loyalty-tax | EFTA00003028-Beach-House - Cluttered desk with papers sticky notes a calculator and a mouse suggesting busy work.jpg | Federal Bureau of Investigation | https://commons.wikimedia.org/wiki/File:EFTA00003028-Beach-House_-_Cluttered_desk_with_papers_sticky_notes_a_calculator_and_a_mouse_suggesting_busy_work.jpg | Public domain |
+| concepts/pay-compression | Executives watch women AWA factory workers making radio valves, 1936, by Sam Hood (4442212730).jpg | Sam Hood | https://commons.wikimedia.org/wiki/File:Executives_watch_women_AWA_factory_workers_making_radio_valves,_1936,_by_Sam_Hood_(4442212730).jpg | Public domain |
+| concepts/30-60-90-day-plan | Organizationalsocializationmodel.jpg | Brianrangell | https://commons.wikimedia.org/wiki/File:Organizationalsocializationmodel.jpg | CC BY-SA 3.0 |
+| concepts/early-wins | Organizationalsocializationmodel.jpg | Brianrangell | https://commons.wikimedia.org/wiki/File:Organizationalsocializationmodel.jpg | CC BY-SA 3.0 |
+| concepts/probation-period | The ancient Meitei language names of the first three months out of the twelve lunar months of the classical Meitei calendar in Meitei script.jpg | Haoreima | https://commons.wikimedia.org/wiki/File:The_ancient_Meitei_language_names_of_the_first_three_months_out_of_the_twelve_lunar_months_of_the_classical_Meitei_calendar_in_Meitei_script.jpg | Public domain |
+| concepts/resigning-gracefully | Interior of The SCO Group offices Florham Park NJ December 2008.jpg | Jonathan Schilling | https://commons.wikimedia.org/wiki/File:Interior_of_The_SCO_Group_offices_Florham_Park_NJ_December_2008.jpg | CC BY-SA 4.0 |
+| concepts/severance-negotiation | Clinton signing document.jpg | The original uploader was Textorus at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Clinton_signing_document.jpg | Public domain |
+| concepts/layoff-readiness | Cardboard box with office supplies.jpg | Oneupweb | https://commons.wikimedia.org/wiki/File:Cardboard_box_with_office_supplies.jpg | CC BY-SA 4.0 |
+| concepts/non-compete-clause | Joan Crawford William Morris Agency contract on March 21, 1968, page 1.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Joan_Crawford_William_Morris_Agency_contract_on_March_21,_1968,_page_1.jpg | Public domain |
+| concepts/asking-for-rejection-feedback | General Feedback Loop.svg | GliderMaven | https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg | CC0 |
+| concepts/proof-of-work-project | MSI laptop with English Wikipedia screenshot 20100614.jpg | Kristoferb at English Wikipedia | https://commons.wikimedia.org/wiki/File:MSI_laptop_with_English_Wikipedia_screenshot_20100614.jpg | CC BY-SA 4.0 |
+| concepts/returnship | Woman stretches at home office desk while working on laptop.jpg | Shixart1985 | https://commons.wikimedia.org/wiki/File:Woman_stretches_at_home_office_desk_while_working_on_laptop.jpg | CC BY 2.0 |
+| concepts/contract-to-hire | Mexican Fruit Pickers (7618119180).jpg | Alex Proimos from Sydney, Australia | https://commons.wikimedia.org/wiki/File:Mexican_Fruit_Pickers_(7618119180).jpg | CC BY 2.0 |
+| concepts/research-your-interviewer | Job interview.jpg | Alan Cleaver from Whitehaven, United Kingdom | https://commons.wikimedia.org/wiki/File:Job_interview.jpg | CC BY 2.0 |
+| concepts/contact-the-hiring-manager | 30a Sammlung Eybl Großbritannien. Alfred Leete (1882–1933) Britons (Kitchener) wants you (Briten Kitchener braucht Euch). 1914 (Nachdruck), 74 x 50 cm. (Slg.Nr. 552).jpg | A. Erhardt | https://commons.wikimedia.org/wiki/File:30a_Sammlung_Eybl_Gro%C3%9Fbritannien._Alfred_Leete_(1882%E2%80%931933)_Britons_(Kitchener)_wants_you_(Briten_Kitchener_braucht_Euch)._1914_(Nachdruck),_74_x_50_cm._(Slg.Nr._552).jpg | Public domain |
+| concepts/clutter-hotspots | Julie child kitchen.jpg | RadioFan (talk) | https://commons.wikimedia.org/wiki/File:Julie_child_kitchen.jpg | CC BY-SA 3.0 |
+| concepts/landing-strip-entryway | Arch-render-vestibule.png | ? | https://commons.wikimedia.org/wiki/File:Arch-render-vestibule.png | CC BY-SA 2.5 |
+| concepts/20-20-rule-minimalists | Minimalists Trio (cropped).jpg | Professorshawn | https://commons.wikimedia.org/wiki/File:Minimalists_Trio_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/reverse-hanger-trick | Wire-and-Wooden-CoatHangers.JPG | ? | https://commons.wikimedia.org/wiki/File:Wire-and-Wooden-CoatHangers.JPG | Public domain |
+| concepts/maybe-box-decluttering | Box.agr.jpg | ArnoldReinhold | https://commons.wikimedia.org/wiki/File:Box.agr.jpg | CC BY-SA 3.0 |
+| concepts/30-day-wish-list | Michelangelo shopping list.jpg | Michelangelo | https://commons.wikimedia.org/wiki/File:Michelangelo_shopping_list.jpg | Public domain |
+| concepts/capsule-wardrobe | Capsule Travel Wardrobe.png | Geneva Vanderzeil apairandasparediy.com | https://commons.wikimedia.org/wiki/File:Capsule_Travel_Wardrobe.png | CC BY 2.0 |
+| concepts/fair-play-system-chores | Good housekeeping 1908 08 a.jpg | John Cecil Clay | https://commons.wikimedia.org/wiki/File:Good_housekeeping_1908_08_a.jpg | Public domain |
+| concepts/chore-rotation | Good housekeeping 1908 08 a.jpg | John Cecil Clay | https://commons.wikimedia.org/wiki/File:Good_housekeeping_1908_08_a.jpg | Public domain |
+| concepts/proportional-expense-split | Elaine Colgan and her roommate, Alice8d18610v.jpg | Marjory Collins | https://commons.wikimedia.org/wiki/File:Elaine_Colgan_and_her_roommate,_Alice8d18610v.jpg | Public domain |
+| concepts/roommate-agreement | Elaine Colgan and her roommate, Alice8d18610v.jpg | Marjory Collins | https://commons.wikimedia.org/wiki/File:Elaine_Colgan_and_her_roommate,_Alice8d18610v.jpg | Public domain |
+| concepts/sunday-reset | The Girl Guides Association in Britain, 1914-1918 Q27921.jpg | Lewis, George P. (Photographer) | https://commons.wikimedia.org/wiki/File:The_Girl_Guides_Association_in_Britain,_1914-1918_Q27921.jpg | Public domain |
+| concepts/kitchen-closing-routine | Julie child kitchen.jpg | RadioFan (talk) | https://commons.wikimedia.org/wiki/File:Julie_child_kitchen.jpg | CC BY-SA 3.0 |
+| concepts/clean-as-you-go | Mise en place for hot station.jpg | Charles Haynes | https://commons.wikimedia.org/wiki/File:Mise_en_place_for_hot_station.jpg | CC BY-SA 2.0 |
+| concepts/top-to-bottom-cleaning | The Girl Guides Association in Britain, 1914-1918 Q27921.jpg | Lewis, George P. (Photographer) | https://commons.wikimedia.org/wiki/File:The_Girl_Guides_Association_in_Britain,_1914-1918_Q27921.jpg | Public domain |
+| concepts/cleaning-dwell-time | Vacuum Clean.jpg | ebrunar | https://commons.wikimedia.org/wiki/File:Vacuum_Clean.jpg | CC BY 2.0 |
+| concepts/zone-cleaning | The Girl Guides Association in Britain, 1914-1918 Q27921.jpg | Lewis, George P. (Photographer) | https://commons.wikimedia.org/wiki/File:The_Girl_Guides_Association_in_Britain,_1914-1918_Q27921.jpg | Public domain |
+| concepts/keepsake-box | Navy chiefs adopt Army soldier during training course 150916-F-ES880-009.jpg | Staff Sgt. Maria Castle | https://commons.wikimedia.org/wiki/File:Navy_chiefs_adopt_Army_soldier_during_training_course_150916-F-ES880-009.jpg | Public domain |
+| concepts/use-it-up-night | Food Waste Fiasco (15819007150).jpg | Sean Aranda | https://commons.wikimedia.org/wiki/File:Food_Waste_Fiasco_(15819007150).jpg | CC BY-SA 2.0 |
+| concepts/one-percent-home-maintenance | FEMA - 44586 - Tornado damaged mobile home being repaired in Oklahoma.jpg | Patsy Lynch | https://commons.wikimedia.org/wiki/File:FEMA_-_44586_-_Tornado_damaged_mobile_home_being_repaired_in_Oklahoma.jpg | Public domain |
+| concepts/preventive-maintenance-home | Bundesarchiv Bild 183-E0208-0005-001, Reparatur eines Traktors.jpg | Krueger | https://commons.wikimedia.org/wiki/File:Bundesarchiv_Bild_183-E0208-0005-001,_Reparatur_eines_Traktors.jpg | CC BY-SA 3.0 de |
+| concepts/seasonal-home-checklist | Household radiator.jpg | ? | https://commons.wikimedia.org/wiki/File:Household_radiator.jpg | CC BY-SA 3.0 |
+| concepts/know-your-shutoff-valve | Jtecul.jpg | own | https://commons.wikimedia.org/wiki/File:Jtecul.jpg | CC BY-SA 3.0 |
+| concepts/moving-essentials-box | The Movings by Louis-Léopold Boilly.jpg | Louis-Léopold Boilly | https://commons.wikimedia.org/wiki/File:The_Movings_by_Louis-L%C3%A9opold_Boilly.jpg | Public domain |
+| concepts/declutter-before-packing | Julien Demenagement 1876.jpg | Henri Julien (1852-1908) | https://commons.wikimedia.org/wiki/File:Julien_Demenagement_1876.jpg | Public domain |
+| concepts/home-inventory-video | Teenage Engineering Pocket Operators - PO-14 sub & stock cartons - 2015 NAMM Show.jpg | Pete Brown from Gambrills, MD, USA | https://commons.wikimedia.org/wiki/File:Teenage_Engineering_Pocket_Operators_-_PO-14_sub_%26_stock_cartons_-_2015_NAMM_Show.jpg | CC BY 2.0 |
+| concepts/buy-once-cry-once | Merrickville Rideau Canal locks.jpg | Alanadexter at English Wikipedia | https://commons.wikimedia.org/wiki/File:Merrickville_Rideau_Canal_locks.jpg | Public domain |
+| concepts/borrow-before-you-buy | Fletcher Free Library Tools.jpg | Johinsa | https://commons.wikimedia.org/wiki/File:Fletcher_Free_Library_Tools.jpg | CC BY-SA 3.0 |
+| concepts/repair-first | Repair Cafe by Ilvy Njiokiktjien.jpg | Ilvy Njiokiktjien | https://commons.wikimedia.org/wiki/File:Repair_Cafe_by_Ilvy_Njiokiktjien.jpg | CC BY-SA 3.0 |
+| concepts/vampire-power | Tricklestar Plug Strip.jpg | SurgeIntern | https://commons.wikimedia.org/wiki/File:Tricklestar_Plug_Strip.jpg | CC BY-SA 4.0 |
+| concepts/consumable-gifts | Prezenty EXP 096 (ubt).JPG | Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com] | https://commons.wikimedia.org/wiki/File:Prezenty_EXP_096_(ubt).JPG | CC BY 4.0 |
+| concepts/one-touch-mail-rule | LibreOffice Writer 6.3.png | Hatas | https://commons.wikimedia.org/wiki/File:LibreOffice_Writer_6.3.png | CC BY-SA 4.0 |
+| concepts/paper-clutter-triage | Paper Shredder.jpg | High Plains Drifter at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Paper_Shredder.jpg | Public domain |
+| concepts/everything-has-a-home | Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg | Joseph-Siffred Duplessis | https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg | Public domain |
+| concepts/container-rule-storage | Atifells de cuina andalusins, Museu Arqueològic Municipal d'Alcoi.JPG | Joanbanjo | https://commons.wikimedia.org/wiki/File:Atifells_de_cuina_andalusins,_Museu_Arqueol%C3%B2gic_Municipal_d%27Alcoi.JPG | CC BY-SA 3.0 |
+| concepts/declutter-by-category | Marie Kondō, 2016 (cropped).jpg | RISE | https://commons.wikimedia.org/wiki/File:Marie_Kond%C5%8D,_2016_(cropped).jpg | CC BY 2.0 |
+| concepts/one-load-a-day | Italian hanging laundry.jpg | Sherurcij at en.wikipedia | https://commons.wikimedia.org/wiki/File:Italian_hanging_laundry.jpg | Attribution |
+| concepts/two-hamper-sorting | Italian hanging laundry.jpg | Sherurcij at en.wikipedia | https://commons.wikimedia.org/wiki/File:Italian_hanging_laundry.jpg | Attribution |
+| concepts/clean-enough-standard | The Girl Guides Association in Britain, 1914-1918 Q27921.jpg | Lewis, George P. (Photographer) | https://commons.wikimedia.org/wiki/File:The_Girl_Guides_Association_in_Britain,_1914-1918_Q27921.jpg | Public domain |
+| concepts/cleaning-power-hour | The Girl Guides Association in Britain, 1914-1918 Q27921.jpg | Lewis, George P. (Photographer) | https://commons.wikimedia.org/wiki/File:The_Girl_Guides_Association_in_Britain,_1914-1918_Q27921.jpg | Public domain |
+| concepts/shop-your-house-first | Badewannen-Ruhebank in München - 446b.jpg | Martinus KE | https://commons.wikimedia.org/wiki/File:Badewannen-Ruhebank_in_M%C3%BCnchen_-_446b.jpg | CC BY-SA 4.0 |
+| concepts/shoes-off-policy | Genkan-M9778.jpg | Fg2 | https://commons.wikimedia.org/wiki/File:Genkan-M9778.jpg | Public domain |
+| concepts/monthly-alarm-check | Smoke detector.JPG | Tumi-1983 | https://commons.wikimedia.org/wiki/File:Smoke_detector.JPG | CC BY-SA 3.0 |
+| concepts/store-where-you-use | Practical Demonstrations of Ergonomic Principles.webm | National Institute for Occupational Safety and Health, U.S. Centers for Disease Control and Prevention | https://commons.wikimedia.org/wiki/File:Practical_Demonstrations_of_Ergonomic_Principles.webm | Public domain |
+| concepts/four-box-method | Basement before.jpg | No machine-readable author provided. Rfein1~commonswiki assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Basement_before.jpg | Public domain |
+| concepts/change-your-filters | HEPA Filter.png | BruceBlaus | https://commons.wikimedia.org/wiki/File:HEPA_Filter.png | CC BY-SA 4.0 |
+| concepts/donation-bag-by-the-door | Thrift store goodies.jpg | Valerie Everett | https://commons.wikimedia.org/wiki/File:Thrift_store_goodies.jpg | CC BY-SA 2.0 |
+| concepts/gift-guilt-release | Prezenty EXP 096 (ubt).JPG | Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com] | https://commons.wikimedia.org/wiki/File:Prezenty_EXP_096_(ubt).JPG | CC BY 4.0 |
+| concepts/storage-unit-trap | Storage lockers at Tampere railway station.jpg | JIP | https://commons.wikimedia.org/wiki/File:Storage_lockers_at_Tampere_railway_station.jpg | CC BY-SA 4.0 |
+| concepts/three-product-cleaning-kit | Vacuum Clean.jpg | ebrunar | https://commons.wikimedia.org/wiki/File:Vacuum_Clean.jpg | CC BY 2.0 |
+| concepts/serving-size-trap | Bowl of toasted cereal.jpg | U.S. Department of Agriculture | https://commons.wikimedia.org/wiki/File:Bowl_of_toasted_cereal.jpg | Public domain |
+| concepts/ingredient-list-order | Galbi-tang ingredients.jpg | Korean Culture and Information Service | https://commons.wikimedia.org/wiki/File:Galbi-tang_ingredients.jpg | KOGL Type 1 |
+| concepts/per-100g-comparison | US Nutritional Fact Label 2.svg | Trounce | https://commons.wikimedia.org/wiki/File:US_Nutritional_Fact_Label_2.svg | Public domain |
+| concepts/five-twenty-rule-daily-value | US Nutritional Fact Label 2.svg | Trounce | https://commons.wikimedia.org/wiki/File:US_Nutritional_Fact_Label_2.svg | Public domain |
+| concepts/sugars-many-names | Sucre blanc cassonade complet rapadura.jpg | Romain Behar | https://commons.wikimedia.org/wiki/File:Sucre_blanc_cassonade_complet_rapadura.jpg | Public domain |
+| concepts/natural-label-claims | Artistic illustration of actual packaging that claim to alleviate infant discomfort. Any resemblance to actual product packaging is coincidental.jpg | Authors of the study:
+
+   Prof Nigel Rollins, MD
+   Ellen Piwoz, ScD
+   Phillip Baker, PhD
+   Gillian Kingston, PhD
+   Kopano Matlwa Mabaso, PhD
+   Prof David McCoy, DrPH
+   Paulo Augusto Ribeiro Neves, PhD
+   Prof Rafael Pérez-Escamilla, PhD
+   Prof Linda Richter, PhD
+   Prof Katheryn Russ, PhD
+   Prof Gita Sen, PhD
+   Cecília Tomori, PhD
+   Prof Cesar G Victora, MD
+   Paul Zambrano, MD
+   Prof Gerard Hastings, PhD
+
+    on behalf of the2023 Lancet Breastfeeding Series Group | https://commons.wikimedia.org/wiki/File:Artistic_illustration_of_actual_packaging_that_claim_to_alleviate_infant_discomfort._Any_resemblance_to_actual_product_packaging_is_coincidental.jpg | CC BY 3.0 igo |
+| concepts/plate-size-illusion | Delboeuf illusion.svg | Washiucho | https://commons.wikimedia.org/wiki/File:Delboeuf_illusion.svg | Public domain |
+| concepts/sensory-specific-satiety | Chinese buffet2.jpg | ? | https://commons.wikimedia.org/wiki/File:Chinese_buffet2.jpg | CC BY-SA 3.0 |
+| concepts/mise-en-place | Mise en place for hot station.jpg | Charles Haynes | https://commons.wikimedia.org/wiki/File:Mise_en_place_for_hot_station.jpg | CC BY-SA 2.0 |
+| concepts/salt-fat-acid-heat | Salad, Romaine lettuce, cucumber, tomato, green pepper, radish, alfalfa sprouts, black olives, lemon juice, salt & olive oil (7765310086).jpg | Lablascovegmenu from London | https://commons.wikimedia.org/wiki/File:Salad,_Romaine_lettuce,_cucumber,_tomato,_green_pepper,_radish,_alfalfa_sprouts,_black_olives,_lemon_juice,_salt_%26_olive_oil_(7765310086).jpg | CC BY 2.0 |
+| concepts/maillard-reaction | Brioche.jpg | ? | https://commons.wikimedia.org/wiki/File:Brioche.jpg | CC BY-SA 3.0 |
+| concepts/resting-meat | Max's Roasted Chicken - Evan Swigart.jpg | Evan Swigart from Chicago, USA | https://commons.wikimedia.org/wiki/File:Max%27s_Roasted_Chicken_-_Evan_Swigart.jpg | CC BY 2.0 |
+| concepts/sharp-knife-rule | Cucina 012.jpg | Kagor | https://commons.wikimedia.org/wiki/File:Cucina_012.jpg | CC BY-SA 3.0 |
+| concepts/batch-cooking | Chicken Francese Meal Prep.jpg | MattLanzaWiki | https://commons.wikimedia.org/wiki/File:Chicken_Francese_Meal_Prep.jpg | CC BY-SA 4.0 |
+| concepts/pantry-staples | Residential-pantry.jpg | Tysto | https://commons.wikimedia.org/wiki/File:Residential-pantry.jpg | Public domain |
+| concepts/cross-contamination | Disabled and Here - cutting green onions with kitchen scissors.jpg | Chona Kasinger | https://commons.wikimedia.org/wiki/File:Disabled_and_Here_-_cutting_green_onions_with_kitchen_scissors.jpg | CC BY 4.0 |
+| concepts/food-danger-zone | Fall Leftovers Container (32485201180).jpg | daryl_mitchell from Saskatoon, Saskatchewan, Canada | https://commons.wikimedia.org/wiki/File:Fall_Leftovers_Container_(32485201180).jpg | CC BY-SA 2.0 |
+| concepts/never-shop-hungry | Westside Market in Manhattan, NYC IMG 5615.JPG | Billy Hathorn | https://commons.wikimedia.org/wiki/File:Westside_Market_in_Manhattan,_NYC_IMG_5615.JPG | CC BY-SA 3.0 |
+| concepts/best-before-vs-use-by | Expiration.jpg | Edward Betts | https://commons.wikimedia.org/wiki/File:Expiration.jpg | Public domain |
+| concepts/bliss-point | Opened bag of Ruffles All Dressed potato chips (cropped).jpg | Ser Amantio di Nicolao | https://commons.wikimedia.org/wiki/File:Opened_bag_of_Ruffles_All_Dressed_potato_chips_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/what-the-hell-effect | Seven maple leaf cookies on a plate.jpg | Hannah Clover | https://commons.wikimedia.org/wiki/File:Seven_maple_leaf_cookies_on_a_plate.jpg | CC BY-SA 4.0 |
+| concepts/overhydration-risk | Glass-half-full.jpeg | jenny downing | https://commons.wikimedia.org/wiki/File:Glass-half-full.jpeg | CC BY 2.0 |
+| concepts/hidden-sodium | Na (Sodium).jpg | The original uploader was Dnn87 at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Na_(Sodium).jpg | CC BY-SA 3.0 |
+| concepts/unsaturated-vs-saturated-fat | XBio illustration – Saturated Fatty Acid.png | explorebiology | https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Saturated_Fatty_Acid.png | CC BY 4.0 |
+| concepts/whole-vs-refined-grains | Wheat-kernel nutrition.svg | Jkwchui | https://commons.wikimedia.org/wiki/File:Wheat-kernel_nutrition.svg | CC BY-SA 3.0 |
+| concepts/veggies-first-food-order | Suckale08 fig3 glucose insulin day.png | Jakob Suckale, Michele Solimena | https://commons.wikimedia.org/wiki/File:Suckale08_fig3_glucose_insulin_day.png | CC BY 3.0 |
+| concepts/eat-the-rainbow | Berries.jpg | jchatoff from venice beach, usa | https://commons.wikimedia.org/wiki/File:Berries.jpg | CC BY 2.0 |
+| concepts/fermented-foods | Tomb of Nakht (13).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Tomb_of_Nakht_(13).jpg | Public domain |
+| concepts/iron-plus-vitamin-c | Heme B.svg | Roger Burger | https://commons.wikimedia.org/wiki/File:Heme_B.svg | Public domain |
+| concepts/umami | Soy sauce with wasabi.jpg | Melissa Doroquez | https://commons.wikimedia.org/wiki/File:Soy_sauce_with_wasabi.jpg | CC BY-SA 2.0 |
+| concepts/smoke-point | Olive oil from Oneglia.jpg | Lemone | https://commons.wikimedia.org/wiki/File:Olive_oil_from_Oneglia.jpg | CC BY-SA 4.0 |
+| concepts/meat-thermometer | Meat thermometer.jpg | Bev Sykes from Davis, CA, USA | https://commons.wikimedia.org/wiki/File:Meat_thermometer.jpg | CC BY 2.0 |
+| concepts/read-recipe-first | Backzutaten 041.jpg | Peng 10:53, 17 November 2007 (UTC) | https://commons.wikimedia.org/wiki/File:Backzutaten_041.jpg | CC BY-SA 3.0 |
+| concepts/meal-skipping-rebound | Amandines de Provence, poster by Leonetto Cappiello, 1900.jpg | Leonetto Cappiello | https://commons.wikimedia.org/wiki/File:Amandines_de_Provence,_poster_by_Leonetto_Cappiello,_1900.jpg | Public domain |
+| concepts/hand-portion-guide | Bowl of toasted cereal.jpg | U.S. Department of Agriculture | https://commons.wikimedia.org/wiki/File:Bowl_of_toasted_cereal.jpg | Public domain |
+| concepts/freezer-label-and-date | Light glinting off icicles.jpg | Daler Boi | https://commons.wikimedia.org/wiki/File:Light_glinting_off_icicles.jpg | CC BY-SA 4.0 |
+| concepts/default-dinners | Chicken Noodle Soup US.jpg | Nichijyou123 | https://commons.wikimedia.org/wiki/File:Chicken_Noodle_Soup_US.jpg | CC BY-SA 4.0 |
+| concepts/beans-budget-protein | Various legumes.jpg | Keith Weller, Agricultural Research Service, USDA | https://commons.wikimedia.org/wiki/File:Various_legumes.jpg | Public domain |
+| concepts/one-pan-cooking | USS John C. Stennis baker.jpg | Petty Officer 3rd Class Paul J. Perkins, U.S. Navy | https://commons.wikimedia.org/wiki/File:USS_John_C._Stennis_baker.jpg | Public domain |
+| concepts/thirst-is-late | William-Adolphe Bouguereau (1825-1905) - Thirst (1886).jpg | William-Adolphe Bouguereau | https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_Thirst_(1886).jpg | Public domain |
+| concepts/electrolytes-and-hydration | Oral rehydration solution.xcf | Sachinthonakkara | https://commons.wikimedia.org/wiki/File:Oral_rehydration_solution.xcf | CC0 |
+| concepts/water-rich-foods | Taiwan 2009 Tainan City Organic Farm Watermelon FRD 7962.jpg | Fred Hsu (Wikipedia:User:Fred Hsu on en.wikipedia) | https://commons.wikimedia.org/wiki/File:Taiwan_2009_Tainan_City_Organic_Farm_Watermelon_FRD_7962.jpg | CC BY-SA 3.0 |
+| concepts/caffeine-dehydration-myth | Caffeine structure.svg | Vaccinationist | https://commons.wikimedia.org/wiki/File:Caffeine_structure.svg | Public domain |
+| concepts/supermarket-layout-tricks | Stop&Shop.jpg | NYC Guru | https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg | CC BY-SA 4.0 |
+| concepts/taste-as-you-go | Agdz-rosino-05.jpg | Rosino | https://commons.wikimedia.org/wiki/File:Agdz-rosino-05.jpg | CC BY-SA 2.0 |
+| concepts/deglazing | Pork sirloin chop with cider pan sauce.jpg | Laurel F | https://commons.wikimedia.org/wiki/File:Pork_sirloin_chop_with_cider_pan_sauce.jpg | CC BY-SA 2.0 |
+| concepts/salt-your-pasta-water | (Pasta) by David Adam Kess (pic.2).jpg | David Adam Kess | https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg | CC BY-SA 4.0 |
+| concepts/restaurant-portion-split | Bowl of toasted cereal.jpg | U.S. Department of Agriculture | https://commons.wikimedia.org/wiki/File:Bowl_of_toasted_cereal.jpg | Public domain |
+| concepts/washing-produce-properly | Fruit Platter- Seasonal Fruits.jpg | روتانا | https://commons.wikimedia.org/wiki/File:Fruit_Platter-_Seasonal_Fruits.jpg | CC BY 4.0 |
+| concepts/shop-your-fridge-first | Food Waste Fiasco (15819007150).jpg | Sean Aranda | https://commons.wikimedia.org/wiki/File:Food_Waste_Fiasco_(15819007150).jpg | CC BY-SA 2.0 |
+| concepts/time-under-tension | Hairy chest - Foto Giovanni Dall'Orto, 25 luglio 2010a.jpg | G.dallorto | https://commons.wikimedia.org/wiki/File:Hairy_chest_-_Foto_Giovanni_Dall%27Orto,_25_luglio_2010a.jpg | Attribution |
+| concepts/mind-muscle-connection | Latissimus.jpg | Leo Testut | https://commons.wikimedia.org/wiki/File:Latissimus.jpg | Public domain |
+| concepts/training-to-failure | Squats.svg | derivative work: Urutseg (talk) | https://commons.wikimedia.org/wiki/File:Squats.svg | CC BY-SA 3.0 |
+| concepts/full-range-of-motion | Muscle Strengthening at the Gym - Seated Leg Press.webm | Centers for Disease Control and Prevention | https://commons.wikimedia.org/wiki/File:Muscle_Strengthening_at_the_Gym_-_Seated_Leg_Press.webm | Public domain |
+| concepts/bracing-your-core | Deadlift-phase 1.JPG | stu_spivack | https://commons.wikimedia.org/wiki/File:Deadlift-phase_1.JPG | CC BY-SA 2.0 |
+| concepts/neutral-spine | Posture types (vertebral column).jpg | Public domainPublic domainfalsefalse
+
+
+
+
+
+This work has been released into the public domain by its author, ru:User:V-Ugnivenko. This applies worldwide.In some countries this may not be legally possible; if so:ru:User:V-Ugnivenko grants anyone the right to use this work for any purpose, without any conditions, unless such conditions are required by law.
+Public domainPublic domainfalsefalse | https://commons.wikimedia.org/wiki/File:Posture_types_(vertebral_column).jpg | Public domain |
+| concepts/running-cadence | London Marathon 24.04.2016 - DSC04997 (26015726153).jpg | JULIAN MASON from London, UK | https://commons.wikimedia.org/wiki/File:London_Marathon_24.04.2016_-_DSC04997_(26015726153).jpg | CC BY 2.0 |
+| concepts/shin-splints | Tibia - frontal view2.png | Anatomography | https://commons.wikimedia.org/wiki/File:Tibia_-_frontal_view2.png | CC BY-SA 2.1 jp |
+| concepts/plantar-fasciitis | PF-PainAreas.jpg | Kosi Gramatikoff User:Kosigrim | https://commons.wikimedia.org/wiki/File:PF-PainAreas.jpg | Public domain |
+| concepts/tendons-adapt-slowly | Tendon - add - high mag.jpg | Nephron | https://commons.wikimedia.org/wiki/File:Tendon_-_add_-_high_mag.jpg | CC BY-SA 3.0 |
+| concepts/peace-and-love-injury-care | Ankle en.svg | An svg version of image:Ankle.PNG by me (Jak). | https://commons.wikimedia.org/wiki/File:Ankle_en.svg | Public domain |
+| concepts/eccentric-training | Marine Pull-ups.jpg | Cpl. C.J. Yard, USMC | https://commons.wikimedia.org/wiki/File:Marine_Pull-ups.jpg | Public domain |
+| concepts/cool-down | London Marathon 24.04.2016 - DSC04997 (26015726153).jpg | JULIAN MASON from London, UK | https://commons.wikimedia.org/wiki/File:London_Marathon_24.04.2016_-_DSC04997_(26015726153).jpg | CC BY 2.0 |
+| concepts/prehab | 202411 Physical Therapy Male.svg | DataBase Center for Life Science (DBCLS) | https://commons.wikimedia.org/wiki/File:202411_Physical_Therapy_Male.svg | CC BY 4.0 |
+| concepts/single-leg-training | Airman performing lunge.jpg | U.S. Air Force photo by Senior Airman Myles Stepp | https://commons.wikimedia.org/wiki/File:Airman_performing_lunge.jpg | Public domain |
+| concepts/rep-ranges | Rack of weight.jpg | bozdoz | https://commons.wikimedia.org/wiki/File:Rack_of_weight.jpg | CC BY 2.0 |
+| concepts/double-progression | TwoDumbbells.JPG | ? | https://commons.wikimedia.org/wiki/File:TwoDumbbells.JPG | CC BY-SA 3.0 |
+| concepts/good-pain-vs-bad-pain | Wrist pain.jpg | Injurymap | https://commons.wikimedia.org/wiki/File:Wrist_pain.jpg | CC BY 4.0 |
+| concepts/motion-is-lotion | Joint.svg | Madhero88 | https://commons.wikimedia.org/wiki/File:Joint.svg | CC BY-SA 3.0 |
+| concepts/tech-neck | Cervical vertebrae lateral2.png | Anatomography | https://commons.wikimedia.org/wiki/File:Cervical_vertebrae_lateral2.png | CC BY-SA 2.1 jp |
+| concepts/monitor-height | Practical Demonstrations of Ergonomic Principles.webm | National Institute for Occupational Safety and Health, U.S. Centers for Disease Control and Prevention | https://commons.wikimedia.org/wiki/File:Practical_Demonstrations_of_Ergonomic_Principles.webm | Public domain |
+| concepts/long-run | Endurance training for Mt Carstensz Pyramid.JPG | Virender Singh Malik | https://commons.wikimedia.org/wiki/File:Endurance_training_for_Mt_Carstensz_Pyramid.JPG | CC BY-SA 4.0 |
+| concepts/negative-split | 2012 Bupa London 10000 Blackfriars Bridge.jpg | Marie-Lan Nguyen | https://commons.wikimedia.org/wiki/File:2012_Bupa_London_10000_Blackfriars_Bridge.jpg | CC BY 2.5 |
+| concepts/stair-climbing | Stair stepper.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:Stair_stepper.webp | CC0 |
+| concepts/hitting-the-wall | Statue of the Tired Man.JPG | User:Burrows | https://commons.wikimedia.org/wiki/File:Statue_of_the_Tired_Man.JPG | Public domain |
+| concepts/run-walk-method | Jeff Galloway 2015.jpg | Lance Cpl. Timothy Turner | https://commons.wikimedia.org/wiki/File:Jeff_Galloway_2015.jpg | Public domain |
+| concepts/strides | Usain Bolt 2012 Olympics 1.jpg | Nick Webb from London, United Kingdom | https://commons.wikimedia.org/wiki/File:Usain_Bolt_2012_Olympics_1.jpg | CC BY 2.0 |
+| concepts/tapering | BMW Dallas Marathon.jpg | FeaturingDallas | https://commons.wikimedia.org/wiki/File:BMW_Dallas_Marathon.jpg | CC BY 4.0 |
+| concepts/mobility-vs-flexibility | Överspagat.jpg | Mollerjoakim | https://commons.wikimedia.org/wiki/File:%C3%96verspagat.jpg | CC BY-SA 3.0 |
+| concepts/wolffs-law | Bone density scanner.jpg | Kevin Vrrrreeeeeeeeee.... | https://commons.wikimedia.org/wiki/File:Bone_density_scanner.jpg | CC BY-SA 2.0 |
+| concepts/push-pull-balance | Bench press 1.jpg | Lance Cpl. Ronald W. Stauffer | https://commons.wikimedia.org/wiki/File:Bench_press_1.jpg | Public domain |
+| concepts/training-age | USMC-Rich Froning Jr.jpg | Lance Cpl. Derrick K. Irions | https://commons.wikimedia.org/wiki/File:USMC-Rich_Froning_Jr.jpg | Public domain |
+| concepts/exercise-order | Small group fitness sessions bundall.jpg | Getmotivatedfitnes | https://commons.wikimedia.org/wiki/File:Small_group_fitness_sessions_bundall.jpg | CC BY-SA 4.0 |
+| concepts/lactate-threshold | Cannon Hill parkrun event 71 (669) (6659543339).jpg | Paul Holloway from Birmingham, United Kingdom | https://commons.wikimedia.org/wiki/File:Cannon_Hill_parkrun_event_71_(669)_(6659543339).jpg | CC BY-SA 2.0 |
+| concepts/shoe-rotation | Air Jordan 1 Banned.jpg | HI 622 | https://commons.wikimedia.org/wiki/File:Air_Jordan_1_Banned.jpg | CC BY-SA 4.0 |
+| concepts/cold-plunge-and-muscle-growth | Karyn Marshall Ice Bath.jpg | Dr. Dennis Cronk | https://commons.wikimedia.org/wiki/File:Karyn_Marshall_Ice_Bath.jpg | CC BY-SA 2.5 |
+| concepts/hip-flexor-tightness | Gray430-en.svg | Jmarchn | https://commons.wikimedia.org/wiki/File:Gray430-en.svg | CC BY-SA 3.0 |
+| concepts/knees-over-toes-myth | Squats.svg | derivative work: Urutseg (talk) | https://commons.wikimedia.org/wiki/File:Squats.svg | CC BY-SA 3.0 |
+| concepts/ego-lifting | Bench press 1.jpg | Lance Cpl. Ronald W. Stauffer | https://commons.wikimedia.org/wiki/File:Bench_press_1.jpg | Public domain |
+| concepts/fitness-fatigue-model | Athletic training for school boys (1910) (14784858745).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Athletic_training_for_school_boys_(1910)_(14784858745).jpg | No restrictions |
+| concepts/cross-training | 40. Schwimmzonen- und Mastersmeeting Enns 2017 100m Brust Herren USC Traun-9897.jpg | Isiwal | https://commons.wikimedia.org/wiki/File:40._Schwimmzonen-_und_Mastersmeeting_Enns_2017_100m_Brust_Herren_USC_Traun-9897.jpg | CC BY-SA 4.0 |
+| concepts/rest-days | Cat resting on a couch (Unsplash).jpg | Erik-Jan Leusink ejleusink | https://commons.wikimedia.org/wiki/File:Cat_resting_on_a_couch_(Unsplash).jpg | CC0 |
+| concepts/grease-the-groove | Marine Pull-ups.jpg | Cpl. C.J. Yard, USMC | https://commons.wikimedia.org/wiki/File:Marine_Pull-ups.jpg | Public domain |
+| concepts/progressions-and-regressions | Planche.jpg | Jonathanfv | https://commons.wikimedia.org/wiki/File:Planche.jpg | CC BY 3.0 |
+| concepts/traffic-light-pain-rule | Les secouristes transportant un jouer blessé sur uns civière.jpg | MBIELE HAPPI RAPHAEL | https://commons.wikimedia.org/wiki/File:Les_secouristes_transportant_un_jouer_bless%C3%A9_sur_uns_civi%C3%A8re.jpg | CC BY-SA 4.0 |
+| concepts/fixed-workout-schedule | Calendar (part of a set) MET DP-13486-011.jpg | Asprey | https://commons.wikimedia.org/wiki/File:Calendar_(part_of_a_set)_MET_DP-13486-011.jpg | CC0 |
+| concepts/rotator-cuff-care | Shoulder joint bf.svg | Jmarchn | https://commons.wikimedia.org/wiki/File:Shoulder_joint_bf.svg | CC BY-SA 3.0 |
+| concepts/loaded-carries | Car-lift-from-platform.jpg | Otto Acron | https://commons.wikimedia.org/wiki/File:Car-lift-from-platform.jpg | CC BY-SA 3.0 |
+| concepts/anti-rotation-core-training | A U.S. Coast Guard recruit, assigned to Company Oscar 188, performs a plank during incentive training at Coast Guard Training Center Cape May in Cape May, N.J., July 31, 2013 130731-G-WA946-943.jpg | Chief Warrant Officer Donnie Brzuska | https://commons.wikimedia.org/wiki/File:A_U.S._Coast_Guard_recruit,_assigned_to_Company_Oscar_188,_performs_a_plank_during_incentive_training_at_Coast_Guard_Training_Center_Cape_May_in_Cape_May,_N.J.,_July_31,_2013_130731-G-WA946-943.jpg | Public domain |
+| concepts/physiological-sigh | Real-time MRI - Thorax.ogv | Biomedizinische NMR Forschungs GmbH | https://commons.wikimedia.org/wiki/File:Real-time_MRI_-_Thorax.ogv | CC BY-SA 3.0 |
+| concepts/box-breathing | Real-time MRI - Thorax.ogv | Biomedizinische NMR Forschungs GmbH | https://commons.wikimedia.org/wiki/File:Real-time_MRI_-_Thorax.ogv | CC BY-SA 3.0 |
+| concepts/belly-breathing | Respiratory system.svg | Theresa knott | https://commons.wikimedia.org/wiki/File:Respiratory_system.svg | CC BY-SA 3.0 |
+| concepts/leaves-on-a-stream | Цврцка 2 PPRP001.jpg | Svjetlopis, Vladimir Tadic | https://commons.wikimedia.org/wiki/File:%D0%A6%D0%B2%D1%80%D1%86%D0%BA%D0%B0_2_PPRP001.jpg | CC BY-SA 4.0 |
+| concepts/passengers-on-the-bus | LTZ1328-19-20241030-160332.jpg | SIA321 | https://commons.wikimedia.org/wiki/File:LTZ1328-19-20241030-160332.jpg | CC BY-SA 4.0 |
+| concepts/dropping-the-rope | Queen Mary's Auxilary Army Corps tug-o-war, 3 August 1918 (cropped).jpg | National Library NZ on The Commons | https://commons.wikimedia.org/wiki/File:Queen_Mary%27s_Auxilary_Army_Corps_tug-o-war,_3_August_1918_(cropped).jpg | Public domain |
+| concepts/values-vs-goals | Les 32 vents de Provence.jpg | Compo | https://commons.wikimedia.org/wiki/File:Les_32_vents_de_Provence.jpg | CC BY-SA 4.0 |
+| concepts/tipp-skills | DBT therapy by hariadhi.svg | Hariadhi | https://commons.wikimedia.org/wiki/File:DBT_therapy_by_hariadhi.svg | CC0 |
+| concepts/stop-skill | DBT therapy by hariadhi.svg | Hariadhi | https://commons.wikimedia.org/wiki/File:DBT_therapy_by_hariadhi.svg | CC0 |
+| concepts/check-the-facts | DBT therapy by hariadhi.svg | Hariadhi | https://commons.wikimedia.org/wiki/File:DBT_therapy_by_hariadhi.svg | CC0 |
+| concepts/self-soothe-with-five-senses | DBT therapy by hariadhi.svg | Hariadhi | https://commons.wikimedia.org/wiki/File:DBT_therapy_by_hariadhi.svg | CC0 |
+| concepts/build-mastery | DBT therapy by hariadhi.svg | Hariadhi | https://commons.wikimedia.org/wiki/File:DBT_therapy_by_hariadhi.svg | CC0 |
+| concepts/please-skills | DBT therapy by hariadhi.svg | Hariadhi | https://commons.wikimedia.org/wiki/File:DBT_therapy_by_hariadhi.svg | CC0 |
+| concepts/healthy-distraction | DBT therapy by hariadhi.svg | Hariadhi | https://commons.wikimedia.org/wiki/File:DBT_therapy_by_hariadhi.svg | CC0 |
+| concepts/pros-and-cons-of-urges | DBT therapy by hariadhi.svg | Hariadhi | https://commons.wikimedia.org/wiki/File:DBT_therapy_by_hariadhi.svg | CC0 |
+| concepts/intolerance-of-uncertainty | Blank Fork.png | United States Department of Agriculture | https://commons.wikimedia.org/wiki/File:Blank_Fork.png | Public domain |
+| concepts/reassurance-seeking | Edvard Munch, 1893, The Scream, oil, tempera and pastel on cardboard, 91 x 73 cm, National Gallery of Norway.jpg | Edvard Munch | https://commons.wikimedia.org/wiki/File:Edvard_Munch,_1893,_The_Scream,_oil,_tempera_and_pastel_on_cardboard,_91_x_73_cm,_National_Gallery_of_Norway.jpg | Public domain |
+| concepts/fortune-telling | Шевченко Т. Г. (1841) Циганка-ворожка.jpg | Taras Shevchenko | https://commons.wikimedia.org/wiki/File:%D0%A8%D0%B5%D0%B2%D1%87%D0%B5%D0%BD%D0%BA%D0%BE_%D0%A2._%D0%93._(1841)_%D0%A6%D0%B8%D0%B3%D0%B0%D0%BD%D0%BA%D0%B0-%D0%B2%D0%BE%D1%80%D0%BE%D0%B6%D0%BA%D0%B0.jpg | Public domain |
+| concepts/co-rumination | Dattatreya nadahalli.jpg | Dattatreya nadahalli | https://commons.wikimedia.org/wiki/File:Dattatreya_nadahalli.jpg | CC BY-SA 4.0 |
+| concepts/suds-rating | CelsiusKelvinThermometer.jpg | Martinvl | https://commons.wikimedia.org/wiki/File:CelsiusKelvinThermometer.jpg | CC BY-SA 3.0 |
+| concepts/dropping-anchor | Kotwica SS Poznań.JPG | Radomil | https://commons.wikimedia.org/wiki/File:Kotwica_SS_Pozna%C5%84.JPG | CC BY-SA 3.0 |
+| concepts/problem-vs-emotion-focused-coping | Transactional Model of Stress and Coping - Richard Lazarus.svg | Philipp Guttmann | https://commons.wikimedia.org/wiki/File:Transactional_Model_of_Stress_and_Coping_-_Richard_Lazarus.svg | CC BY-SA 4.0 |
+| concepts/avoidance-coping | Procrastination - do it.jpg | Vic | https://commons.wikimedia.org/wiki/File:Procrastination_-_do_it.jpg | CC BY 2.0 |
+| concepts/fear-of-fear | Panic attack.svg | FrozenMan | https://commons.wikimedia.org/wiki/File:Panic_attack.svg | Public domain |
+| concepts/cbt-triangle | Cognitive behavioral therapy - basic tenets.svg | Urstadt
+
+translator: Manlleus (ca,es) | https://commons.wikimedia.org/wiki/File:Cognitive_behavioral_therapy_-_basic_tenets.svg | CC BY-SA 3.0 |
+| concepts/doing-mode-vs-being-mode | Hand wash dishes.jpeg | User:Quadell | https://commons.wikimedia.org/wiki/File:Hand_wash_dishes.jpeg | CC BY-SA 3.0 |
+| concepts/eustress-vs-distress | Portrait Hans Selye.jpg | Jean-Paul Rioux | https://commons.wikimedia.org/wiki/File:Portrait_Hans_Selye.jpg | CC BY-SA 4.0 |
+| concepts/coping-toolbox | "site toolbox Armorgard TuffBank London construction site 20 November 2019.jpg".jpg | 5Diraptor | https://commons.wikimedia.org/wiki/File:%22site_toolbox_Armorgard_TuffBank_London_construction_site_20_November_2019.jpg%22.jpg | CC BY-SA 4.0 |
+| concepts/sunday-scaries | Galileo moon phases.jpg | Galileo Galilei | https://commons.wikimedia.org/wiki/File:Galileo_moon_phases.jpg | Public domain |
+| concepts/hurry-sickness | Early rush hour - no commuters - geograph.org.uk - 4745955.jpg | Fernweh | https://commons.wikimedia.org/wiki/File:Early_rush_hour_-_no_commuters_-_geograph.org.uk_-_4745955.jpg | CC BY-SA 2.0 |
+| concepts/boreout | Gulf Worldwide Sales & Marketing Team.jpg | MarkJaysonAranda | https://commons.wikimedia.org/wiki/File:Gulf_Worldwide_Sales_%26_Marketing_Team.jpg | CC BY-SA 3.0 |
+| concepts/know-your-stress-signals | Classes of stresses that plants are exposed to.jpg | Zandalinas, Sara I.; Fritschi, Felix B.; Mittler, Ron (2021) | https://commons.wikimedia.org/wiki/File:Classes_of_stresses_that_plants_are_exposed_to.jpg | CC BY 4.0 |
+| concepts/oxygen-mask-principle | Walking for Health in Epsom-5Aug2009 (3).jpg | Walking for Health  Paul Glendell / Natural England | https://commons.wikimedia.org/wiki/File:Walking_for_Health_in_Epsom-5Aug2009_(3).jpg | CC BY-SA 2.0 |
+| concepts/safe-place-imagery | Chartres Cathedral 020 south facade TTaylor.JPG | User:TTaylor | https://commons.wikimedia.org/wiki/File:Chartres_Cathedral_020_south_facade_TTaylor.JPG | Public domain |
+| concepts/coping-statements | Cognitive behavioral therapy - basic tenets.svg | Urstadt
+
+translator: Manlleus (ca,es) | https://commons.wikimedia.org/wiki/File:Cognitive_behavioral_therapy_-_basic_tenets.svg | CC BY-SA 3.0 |
+| concepts/mood-tracking | The Diary of a Young Girl at the Anne Frank Zentrum.jpg | Rodrigo Galindez | https://commons.wikimedia.org/wiki/File:The_Diary_of_a_Young_Girl_at_the_Anne_Frank_Zentrum.jpg | CC BY 2.0 |
+| concepts/move-to-lift-mood | Cycling in Amsterdam (893).jpg | Marc van Woudenberg | https://commons.wikimedia.org/wiki/File:Cycling_in_Amsterdam_(893).jpg | CC BY-SA 2.0 |
+| concepts/caffeine-and-anxiety | Caffeine structure.svg | Vaccinationist | https://commons.wikimedia.org/wiki/File:Caffeine_structure.svg | Public domain |
+| concepts/positive-beliefs-about-worry | Rama became very much worried about Sita. His brother Lakshmana consoled him.jpg | Chitra Ramayana by Ramachandra Madhwa Mahishi, Illustrated by Balasaheb Pandit Pant Pratinidhi, 1916 | https://commons.wikimedia.org/wiki/File:Rama_became_very_much_worried_about_Sita._His_brother_Lakshmana_consoled_him.jpg | Public domain |
+| concepts/worst-best-most-likely | Cognitive behavioral therapy - basic tenets.svg | Urstadt
+
+translator: Manlleus (ca,es) | https://commons.wikimedia.org/wiki/File:Cognitive_behavioral_therapy_-_basic_tenets.svg | CC BY-SA 3.0 |
+| concepts/stress-inoculation | Donald Meichenbaum at TMI's 29th Annual Conference 2025 (crop).png | Rosiestep | https://commons.wikimedia.org/wiki/File:Donald_Meichenbaum_at_TMI%27s_29th_Annual_Conference_2025_(crop).png | CC BY-SA 4.0 |
+| concepts/dialectical-thinking | DBT therapy by hariadhi.svg | Hariadhi | https://commons.wikimedia.org/wiki/File:DBT_therapy_by_hariadhi.svg | CC0 |
+| concepts/four-recovery-experiences | NIOSH Working with Stress Part 1 of 2.webm | National Institute for Occupational Safety and Health, U.S. Centers for Disease Control and Prevention | https://commons.wikimedia.org/wiki/File:NIOSH_Working_with_Stress_Part_1_of_2.webm | Public domain |
+| concepts/humor-as-coping | Laughing boy at golden hour.jpg | Basile Morin | https://commons.wikimedia.org/wiki/File:Laughing_boy_at_golden_hour.jpg | CC BY-SA 4.0 |
+| concepts/music-for-calming | Louis Gallait - Power of Music - Walters 37134.jpg | Louis Gallait | https://commons.wikimedia.org/wiki/File:Louis_Gallait_-_Power_of_Music_-_Walters_37134.jpg | Public domain |
+| concepts/magnification-and-minimization | David Burns 1.jpg | Muboshgu | https://commons.wikimedia.org/wiki/File:David_Burns_1.jpg | CC BY-SA 4.0 |
+| concepts/three-minute-breathing-space | Woman sitting with her head turned downwards to her right and eyes closed MET DP855126.jpg | Marcantonio Raimondi / anonymous | https://commons.wikimedia.org/wiki/File:Woman_sitting_with_her_head_turned_downwards_to_her_right_and_eyes_closed_MET_DP855126.jpg | CC0 |
+| concepts/transition-ritual | Gandrung banyuwangi.jpg | Candra Firmansyah | https://commons.wikimedia.org/wiki/File:Gandrung_banyuwangi.jpg | CC BY-SA 4.0 |
+| concepts/walking-meditation | Kinhin.jpg | Kanzeon Zen Center | https://commons.wikimedia.org/wiki/File:Kinhin.jpg | CC BY 2.0 |
+| concepts/time-with-animals | Lengthy body Kanni.jpg | Crkuberan | https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg | CC BY-SA 4.0 |
+| concepts/stonewalling | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/20-minute-cooldown-break | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/kitchen-sinking | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/scorekeeping-in-relationships | Manufacture of needles Wellcome V0023631.jpg | ? | https://commons.wikimedia.org/wiki/File:Manufacture_of_needles_Wellcome_V0023631.jpg | CC BY 4.0 |
+| concepts/jade-justify-argue-defend-explain | Hand Stop Sign 1724.jpg | James Emery | https://commons.wikimedia.org/wiki/File:Hand_Stop_Sign_1724.jpg | CC BY 2.0 |
+| concepts/no-is-a-complete-sentence | Ashy headed goose shaking its feathers.jpg | Slyflies | https://commons.wikimedia.org/wiki/File:Ashy_headed_goose_shaking_its_feathers.jpg | CC0 |
+| concepts/over-explaining | Text behind the bust of Şihabetdin Märcani in Kazan.jpg | Reda Kerbush | https://commons.wikimedia.org/wiki/File:Text_behind_the_bust_of_%C5%9Eihabetdin_M%C3%A4rcani_in_Kazan.jpg | CC BY-SA 4.0 |
+| concepts/boundary-vs-ultimatum | Unceremonious Treatment of the Russian Ultimatum.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Unceremonious_Treatment_of_the_Russian_Ultimatum.jpg | PDM-owner |
+| concepts/clear-is-kind | Brené Brown and Malcolm Gladwell at SXSW 2025 06 (cropped).jpg | Bea Phi | https://commons.wikimedia.org/wiki/File:Bren%C3%A9_Brown_and_Malcolm_Gladwell_at_SXSW_2025_06_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/verbal-judo | Judo throw.jpg | Schnuffel2002 | https://commons.wikimedia.org/wiki/File:Judo_throw.jpg | CC BY-SA 3.0 |
+| concepts/spikes-breaking-bad-news | Doctor talking with a patient.jpg | National Cancer Institute | https://commons.wikimedia.org/wiki/File:Doctor_talking_with_a_patient.jpg | Public domain |
+| concepts/warning-shot | Plain home talk about the human system-the habits of men and women-the cause and prevention of disease-our sexual relations and social natures (1896) (14763998582).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Plain_home_talk_about_the_human_system-the_habits_of_men_and_women-the_cause_and_prevention_of_disease-our_sexual_relations_and_social_natures_(1896)_(14763998582).jpg | No restrictions |
+| concepts/naming-the-elephant | Elephant's tea party, Robur Tea Room, Sydney, 24 March 1939 - Sam Hood (3529604677).jpg | Sam Hood | https://commons.wikimedia.org/wiki/File:Elephant%27s_tea_party,_Robur_Tea_Room,_Sydney,_24_March_1939_-_Sam_Hood_(3529604677).jpg | Public domain |
+| concepts/rehearse-the-hard-talk | Marco Ricci - Rehearsal of an opera - Google Art Project (2328395) retuschiert.jpg | Marco Ricci | https://commons.wikimedia.org/wiki/File:Marco_Ricci_-_Rehearsal_of_an_opera_-_Google_Art_Project_(2328395)_retuschiert.jpg | Public domain |
+| concepts/side-by-side-conversations | Women walking in Hyderabad street.jpg | IgorZed | https://commons.wikimedia.org/wiki/File:Women_walking_in_Hyderabad_street.jpg | CC BY-SA 2.0 |
+| concepts/non-apology | Barty Crusoe and his man Saturday (1909) (14799229713).jpg | Burnett, Frances Hodgson, 1849-1924 | https://commons.wikimedia.org/wiki/File:Barty_Crusoe_and_his_man_Saturday_(1909)_(14799229713).jpg | No restrictions |
+| concepts/forgiveness-vs-reconciliation | Marco aurelio e barbaros - museus capitolinos.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Marco_aurelio_e_barbaros_-_museus_capitolinos.jpg | CC BY-SA 3.0 |
+| concepts/making-amends | Hands repairing a car door latch using a screwdriver in a workshop setting.jpg | Shixart1985 | https://commons.wikimedia.org/wiki/File:Hands_repairing_a_car_door_latch_using_a_screwdriver_in_a_workshop_setting.jpg | CC BY 2.0 |
+| concepts/externalizing-the-problem | Michael White photo.jpg | Jill Freedman | https://commons.wikimedia.org/wiki/File:Michael_White_photo.jpg | CC BY-SA 3.0 |
+| concepts/task-vs-relationship-conflict | Team work.jpg | Japuraalwis | https://commons.wikimedia.org/wiki/File:Team_work.jpg | CC BY-SA 3.0 |
+| concepts/trade-off-response | WHEN THE MAJOR HOME OIL DEALER RAN OUT OF FUEL A SPECIAL BOARD WAS ACTIVATED FOR EMERGENCY DELIVERIES. MORE THAN 250... - NARA - 555392.jpg | David Falconer | https://commons.wikimedia.org/wiki/File:WHEN_THE_MAJOR_HOME_OIL_DEALER_RAN_OUT_OF_FUEL_A_SPECIAL_BOARD_WAS_ACTIVATED_FOR_EMERGENCY_DELIVERIES._MORE_THAN_250..._-_NARA_-_555392.jpg | Public domain |
+| concepts/switch-to-voice | Evolution 36 mail.png | AlexanderVanLoon | https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png | CC BY-SA 3.0 |
+| concepts/silent-treatment | Silent treatment.jpg | Loudology | https://commons.wikimedia.org/wiki/File:Silent_treatment.jpg | CC BY-SA 4.0 |
+| concepts/resentment-is-a-signal | PSM V36 D697 Bitter facial expressions.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:PSM_V36_D697_Bitter_facial_expressions.jpg | Public domain |
+| concepts/tone-policing | Trans feminism symbols and megaphone, transgender flag.jpg | Lua Eva Blue | https://commons.wikimedia.org/wiki/File:Trans_feminism_symbols_and_megaphone,_transgender_flag.jpg | CC BY 4.0 |
+| concepts/right-vs-relationship | A sample argument using objections.png | Sujai Thomman | https://commons.wikimedia.org/wiki/File:A_sample_argument_using_objections.png | CC BY-SA 4.0 |
+| concepts/processing-a-regrettable-incident | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/talking-stick | Kwakwakawakwtribesman.jpeg | Edward S. Curtis | https://commons.wikimedia.org/wiki/File:Kwakwakawakwtribesman.jpeg | Public domain |
+| concepts/accepting-influence | Dr. John Gottman 123 (cropped).jpg | Tkunovsky | https://commons.wikimedia.org/wiki/File:Dr._John_Gottman_123_(cropped).jpg | CC0 |
+| concepts/bring-in-a-mediator | Chambre du mediateur.jpg | Jan Van Vianen | https://commons.wikimedia.org/wiki/File:Chambre_du_mediateur.jpg | Public domain |
+| concepts/permission-based-feedback | General Feedback Loop.svg | GliderMaven | https://commons.wikimedia.org/wiki/File:General_Feedback_Loop.svg | CC0 |
+| concepts/ladder-of-inference | WOODEN LADDER.jpg | Nadinviki | https://commons.wikimedia.org/wiki/File:WOODEN_LADDER.jpg | CC BY-SA 4.0 |
+| concepts/lower-your-voice-to-de-escalate | Break it Up (4305086397) (cropped).jpg | Jon | https://commons.wikimedia.org/wiki/File:Break_it_Up_(4305086397)_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/limited-choices-de-escalation | Break it Up (4305086397) (cropped).jpg | Jon | https://commons.wikimedia.org/wiki/File:Break_it_Up_(4305086397)_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/calm-down-backfire | Angry man with clenched fist, photo.jpg | ACWells | https://commons.wikimedia.org/wiki/File:Angry_man_with_clenched_fist,_photo.jpg | CC0 |
+| concepts/porous-vs-rigid-boundaries | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/hostile-attribution-bias | Japanese car accident.jpg | Shuets Udono | https://commons.wikimedia.org/wiki/File:Japanese_car_accident.jpg | CC BY-SA 2.0 |
+| concepts/overclaiming-responsibility | Manufacture of needles Wellcome V0023631.jpg | ? | https://commons.wikimedia.org/wiki/File:Manufacture_of_needles_Wellcome_V0023631.jpg | CC BY 4.0 |
+| concepts/always-and-never-words | Jack Klugman Tony Randall Odd Couple 1973.JPG | ABC Television | https://commons.wikimedia.org/wiki/File:Jack_Klugman_Tony_Randall_Odd_Couple_1973.JPG | Public domain |
+| concepts/agree-to-disagree | Family barbecue at the backyard (4881714561).jpg | State Library and Archives of Florida | https://commons.wikimedia.org/wiki/File:Family_barbecue_at_the_backyard_(4881714561).jpg | Public domain |
+| concepts/both-and-thinking | DBT therapy by hariadhi.svg | Hariadhi | https://commons.wikimedia.org/wiki/File:DBT_therapy_by_hariadhi.svg | CC0 |
+| concepts/dear-man | DBT therapy by hariadhi.svg | Hariadhi | https://commons.wikimedia.org/wiki/File:DBT_therapy_by_hariadhi.svg | CC0 |
+| concepts/solutions-vs-support-question | Active listening.png | U3213549 | https://commons.wikimedia.org/wiki/File:Active_listening.png | CC BY-SA 4.0 |
+| concepts/unsent-letter | Fountain pen writing (literacy).jpg | Petar Milošević | https://commons.wikimedia.org/wiki/File:Fountain_pen_writing_(literacy).jpg | CC BY-SA 4.0 |
+| concepts/no-ambushes-heads-up | Stephen Avenue 3.jpg | https://commons.wikimedia.org/wiki/User:Thivierr | https://commons.wikimedia.org/wiki/File:Stephen_Avenue_3.jpg | CC BY-SA 3.0 |
+| concepts/empty-chair-technique | Fritz Perls.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Fritz_Perls.jpg | Public domain |
+| concepts/help-me-understand | Kométa C-2020 F3 (NEOWISE).jpg | Palonitor | https://commons.wikimedia.org/wiki/File:Kom%C3%A9ta_C-2020_F3_(NEOWISE).jpg | CC BY-SA 4.0 |
+| concepts/conflict-do-over | Hacker repairs a computer - Linux Day in Torino 2022.jpg | EnricoCastelli | https://commons.wikimedia.org/wiki/File:Hacker_repairs_a_computer_-_Linux_Day_in_Torino_2022.jpg | CC0 |
+| concepts/propinquity-effect | Factors influencing Interpersonal attraction.svg | UX Stalin | https://commons.wikimedia.org/wiki/File:Factors_influencing_Interpersonal_attraction.svg | CC BY-SA 4.0 |
+| concepts/perceived-partner-responsiveness | Couple in love (8175382088).jpg | Pedro Ribeiro Simões from Lisboa, Portugal | https://commons.wikimedia.org/wiki/File:Couple_in_love_(8175382088).jpg | CC BY 2.0 |
+| concepts/social-vs-emotional-loneliness | Thoma Loneliness.jpg | Hans Thoma | https://commons.wikimedia.org/wiki/File:Thoma_Loneliness.jpg | Public domain |
+| concepts/reach-out-gap | Best friends (1934), by Romualdo Locatelli.jpg | Romualdo Locatelli | https://commons.wikimedia.org/wiki/File:Best_friends_(1934),_by_Romualdo_Locatelli.jpg | Public domain |
+| concepts/compliment-gap | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/conversation-ending-mismatch | Simon Glücklich Paar im Gespräch.jpg | Simon Glücklich | https://commons.wikimedia.org/wiki/File:Simon_Gl%C3%BCcklich_Paar_im_Gespr%C3%A4ch.jpg | Public domain |
+| concepts/compersion | Antwerp Pride 2025 at Jordaenskaai 04.jpg | Андрей Романенко | https://commons.wikimedia.org/wiki/File:Antwerp_Pride_2025_at_Jordaenskaai_04.jpg | CC BY-SA 4.0 |
+| concepts/misattribution-of-arousal | Capilano Suspension Bridge, Vancouver, Canada (July 2016) 1.jpg | Markus Säynevirta | https://commons.wikimedia.org/wiki/File:Capilano_Suspension_Bridge,_Vancouver,_Canada_(July_2016)_1.jpg | CC BY-SA 4.0 |
+| concepts/platinum-rule | Golden rule sign - DPLA - 49f451158847e00398bdb30ef4bf667f.jpg | ? | https://commons.wikimedia.org/wiki/File:Golden_rule_sign_-_DPLA_-_49f451158847e00398bdb30ef4bf667f.jpg | Public domain |
+| concepts/conversational-narcissism | Two young people demonstrating a lively conversation.jpg | Ananian | https://commons.wikimedia.org/wiki/File:Two_young_people_demonstrating_a_lively_conversation.jpg | CC BY-SA 3.0 |
+| concepts/positive-illusions-in-love | Frank Bernard Dicksee - Romeo and Juliet, 1884.jpg | Frank Bernard Dicksee | https://commons.wikimedia.org/wiki/File:Frank_Bernard_Dicksee_-_Romeo_and_Juliet,_1884.jpg | Public domain |
+| concepts/matching-hypothesis | A couple walking in Croome Park - geograph.org.uk - 5281775.jpg | Philip Halling | https://commons.wikimedia.org/wiki/File:A_couple_walking_in_Croome_Park_-_geograph.org.uk_-_5281775.jpg | CC BY-SA 2.0 |
+| concepts/shyness-vs-introversion | 20220801 Introversion - Shyness - Social anxiety disorder - comparative chart.svg | RCraig09 | https://commons.wikimedia.org/wiki/File:20220801_Introversion_-_Shyness_-_Social_anxiety_disorder_-_comparative_chart.svg | CC BY-SA 4.0 |
+| concepts/parasocial-relationships | Chigul on NDaniTv for reuse licence 02.png | NDaniTV | https://commons.wikimedia.org/wiki/File:Chigul_on_NDaniTv_for_reuse_licence_02.png | CC BY 3.0 |
+| concepts/benign-violation-theory | Volunteer Community Relations DVIDS190255.jpg | Staff Sgt. Marc Lane | https://commons.wikimedia.org/wiki/File:Volunteer_Community_Relations_DVIDS190255.jpg | Public domain |
+| concepts/rejection-therapy | Karlskronavarvet port 17.jpg | Lennart Bergqvist | https://commons.wikimedia.org/wiki/File:Karlskronavarvet_port_17.jpg | PDM-owner |
+| concepts/dependency-paradox | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/destiny-vs-growth-beliefs | Nr Vorupoer 2013-12-29 1 cropped.jpg | Slaunger | https://commons.wikimedia.org/wiki/File:Nr_Vorupoer_2013-12-29_1_cropped.jpg | CC BY-SA 3.0 |
+| concepts/passionate-vs-companionate-love | Robert Barnes - Elderly Couple on a Park Bench, with Two Men Beyond - B1977.14.20920 - Yale Center for British Art.jpg | Robert Barnes | https://commons.wikimedia.org/wiki/File:Robert_Barnes_-_Elderly_Couple_on_a_Park_Bench,_with_Two_Men_Beyond_-_B1977.14.20920_-_Yale_Center_for_British_Art.jpg | CC0 |
+| concepts/deep-talk-gap | Simon Glücklich Paar im Gespräch.jpg | Simon Glücklich | https://commons.wikimedia.org/wiki/File:Simon_Gl%C3%BCcklich_Paar_im_Gespr%C3%A4ch.jpg | Public domain |
+| concepts/talking-to-strangers-gap | Peking Radfahrer-20071021-RM-090349.jpg | Ermell | https://commons.wikimedia.org/wiki/File:Peking_Radfahrer-20071021-RM-090349.jpg | CC BY-SA 4.0 |
+| concepts/gift-giving-gap | Prezenty EXP 096 (ubt).JPG | Tomasz Sienicki [user: tsca, mail: tomasz.sienicki at gmail.com] | https://commons.wikimedia.org/wiki/File:Prezenty_EXP_096_(ubt).JPG | CC BY 4.0 |
+| concepts/relationship-escalator | RA symbol.jpg | Evilfreethinker | https://commons.wikimedia.org/wiki/File:RA_symbol.jpg | CC BY 4.0 |
+| concepts/consequential-strangers | Social-network.svg | Wykis | https://commons.wikimedia.org/wiki/File:Social-network.svg | Public domain |
+| concepts/positive-solitude | Pyle pirate marooned.jpg | Howard Pyle | https://commons.wikimedia.org/wiki/File:Pyle_pirate_marooned.jpg | Public domain |
+| concepts/shared-reality | Tory Higgins.jpg | Emily Nakkawita | https://commons.wikimedia.org/wiki/File:Tory_Higgins.jpg | CC BY-SA 4.0 |
+| concepts/positivity-resonance | Barbara Fredrickson 2019.jpg | Gabriella Clare Marino | https://commons.wikimedia.org/wiki/File:Barbara_Fredrickson_2019.jpg | CC BY-SA 4.0 |
+| concepts/find-remind-and-bind | Defense.gov News Photo 110712-N-TT977-054 - Chairman of the Joint Chiefs of Staff Adm. Mike Mullen thanks a Chinese People s Liberation Army Air Force PLAAF airman after a tour of a Sukhoi (cropped).jpg | Petty Officer 1st Class Chad J. McNeeley, U.S. Navy | https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_110712-N-TT977-054_-_Chairman_of_the_Joint_Chiefs_of_Staff_Adm._Mike_Mullen_thanks_a_Chinese_People_s_Liberation_Army_Air_Force_PLAAF_airman_after_a_tour_of_a_Sukhoi_(cropped).jpg | Public domain |
+| concepts/the-art-of-gathering | Dinner Table Setup at C & J's Friendsgiving.jpg | takasphoto.com | https://commons.wikimedia.org/wiki/File:Dinner_Table_Setup_at_C_%26_J%27s_Friendsgiving.jpg | CC BY-SA 2.0 |
+| concepts/post-event-processing | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/jealousy-vs-envy | Đánh ghen.JPG | ? | https://commons.wikimedia.org/wiki/File:%C4%90%C3%A1nh_ghen.JPG | Public domain |
+| concepts/name-principle | Dale Carnegie (1937).jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Dale_Carnegie_(1937).jpg | Public domain |
+| concepts/communal-vs-exchange-relationships | Social Network Diagram (segment).svg | Original: DarwinPeacock
+SVG-Conversation: Maklaan | https://commons.wikimedia.org/wiki/File:Social_Network_Diagram_(segment).svg | CC BY 3.0 |
+| concepts/invisible-support | Nursing home.JPG | Thomas Bjørkan | https://commons.wikimedia.org/wiki/File:Nursing_home.JPG | CC BY-SA 3.0 |
+| concepts/fear-of-being-single | Frank Bernard Dicksee - Romeo and Juliet, 1884.jpg | Frank Bernard Dicksee | https://commons.wikimedia.org/wiki/File:Frank_Bernard_Dicksee_-_Romeo_and_Juliet,_1884.jpg | Public domain |
+| concepts/assortative-mating | Auvert rodolfo alberto switzerland 1943.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Auvert_rodolfo_alberto_switzerland_1943.png | Public domain |
+| concepts/backchanneling | Active listening.png | U3213549 | https://commons.wikimedia.org/wiki/File:Active_listening.png | CC BY-SA 4.0 |
+| concepts/chameleon-effect | Matera, Italy. Still unaware of despair, a small boy of Matera, Italy, unconsciously repeats the gesture of his... - NARA - 541739.tif | Unknown authorUnknown author or not provided | https://commons.wikimedia.org/wiki/File:Matera,_Italy._Still_unaware_of_despair,_a_small_boy_of_Matera,_Italy,_unconsciously_repeats_the_gesture_of_his..._-_NARA_-_541739.tif | Public domain |
+| concepts/vulnerability-hangover | Brené Brown and Malcolm Gladwell at SXSW 2025 06 (cropped).jpg | Bea Phi | https://commons.wikimedia.org/wiki/File:Bren%C3%A9_Brown_and_Malcolm_Gladwell_at_SXSW_2025_06_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/loneliness-hypervigilance | JTCacioppo.jpg | John T. Cacioppo | https://commons.wikimedia.org/wiki/File:JTCacioppo.jpg | CC BY 3.0 |
+| concepts/self-verification-theory | James Gillray - The Reflection, Grotesque Fat man Looking in a Hand Mirror - B1977.14.6036 - Yale Center for British Art.jpg | James Gillray | https://commons.wikimedia.org/wiki/File:James_Gillray_-_The_Reflection,_Grotesque_Fat_man_Looking_in_a_Hand_Mirror_-_B1977.14.6036_-_Yale_Center_for_British_Art.jpg | CC0 |
+| concepts/decisional-vs-emotional-forgiveness | Marco aurelio e barbaros - museus capitolinos.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Marco_aurelio_e_barbaros_-_museus_capitolinos.jpg | CC BY-SA 3.0 |
+| concepts/acting-extraverted | 20220822 Distinguishing introversion and extraversion (extroversion) - comparison chart.svg | RCraig09 | https://commons.wikimedia.org/wiki/File:20220822_Distinguishing_introversion_and_extraversion_(extroversion)_-_comparison_chart.svg | CC BY-SA 4.0 |
+| concepts/loneliness-contagion | Thoma Loneliness.jpg | Hans Thoma | https://commons.wikimedia.org/wiki/File:Thoma_Loneliness.jpg | Public domain |
+| concepts/cyberball-social-exclusion | Children playing ball - "Singing As We Go" (1925) - Mabel Betsy Hill.jpg | Mabel Betsy Hill | https://commons.wikimedia.org/wiki/File:Children_playing_ball_-_%22Singing_As_We_Go%22_(1925)_-_Mabel_Betsy_Hill.jpg | Public domain |
+| concepts/need-to-belong | Roy Baumeister.jpg | ZURICH.MINDS | https://commons.wikimedia.org/wiki/File:Roy_Baumeister.jpg | CC BY-SA 3.0 |
+| concepts/truth-default-theory | Two Friends Shaking Hands.jpg | Dhiriart | https://commons.wikimedia.org/wiki/File:Two_Friends_Shaking_Hands.jpg | CC BY-SA 4.0 |
+| concepts/voice-connection-effect | CandlestickTelephoneGal.jpg | ? | https://commons.wikimedia.org/wiki/File:CandlestickTelephoneGal.jpg | Public domain |
+| concepts/compliment-deflection | Politeness - Punch cartoon - Project Gutenberg eText 16619.png | ? | https://commons.wikimedia.org/wiki/File:Politeness_-_Punch_cartoon_-_Project_Gutenberg_eText_16619.png | Public domain |
+| concepts/warmth-before-competence | Friendship love and truth.jpg | Currier and Ives | https://commons.wikimedia.org/wiki/File:Friendship_love_and_truth.jpg | Public domain |
+| concepts/apr-vs-apy | Effective annual percentage rate.svg | Petteri Aimonen | https://commons.wikimedia.org/wiki/File:Effective_annual_percentage_rate.svg | Public domain |
+| concepts/amortization-front-loading | 30 year mortgage calculator.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:30_year_mortgage_calculator.webp | CC0 |
+| concepts/marginal-vs-effective-tax-rate | TopTaxIncidence PikettySaez2007.png | T Piketty, E Saez | https://commons.wikimedia.org/wiki/File:TopTaxIncidence_PikettySaez2007.png | Public domain |
+| concepts/tax-deduction-vs-tax-credit | Seal of the United States Internal Revenue Service.svg | U.S. Government | https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Internal_Revenue_Service.svg | Public domain |
+| concepts/tax-refund-is-not-a-bonus | Form W-4, 2012.pdf | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Form_W-4,_2012.pdf | Public domain |
+| concepts/long-term-capital-gains | Money-2180330 1920.jpg | kschneider2991 | https://commons.wikimedia.org/wiki/File:Money-2180330_1920.jpg | CC0 |
+| concepts/tax-loss-harvesting | Stock market charts illustration.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Stock_market_charts_illustration.jpg | CC0 |
+| concepts/wash-sale-rule | Seal of the United States Internal Revenue Service.svg | U.S. Government | https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Internal_Revenue_Service.svg | Public domain |
+| concepts/roth-vs-traditional-retirement | Joint Expeditionary Base takes the Military Saves Pledge 150127-N-IN807-016.jpg | Petty Officer 2nd Class Jared Aldape | https://commons.wikimedia.org/wiki/File:Joint_Expeditionary_Base_takes_the_Military_Saves_Pledge_150127-N-IN807-016.jpg | Public domain |
+| concepts/standard-vs-itemized-deduction | The End of Parliament (BM 1868,0808.5546).jpg | Print made by: William Dent
+
+Published by: J Brown | https://commons.wikimedia.org/wiki/File:The_End_of_Parliament_(BM_1868,0808.5546).jpg | Public domain |
+| concepts/hsa-triple-tax-advantage | Types of Healthcare in the US.png | Catboy69 | https://commons.wikimedia.org/wiki/File:Types_of_Healthcare_in_the_US.png | CC0 |
+| concepts/deductible-vs-premium-tradeoff | Insurance contract.jpg | Charles Simms | https://commons.wikimedia.org/wiki/File:Insurance_contract.jpg | Public domain |
+| concepts/out-of-pocket-maximum | Share of out of pocket expenditure on healthcare, World, 2023 (cropped).svg | Our World In Data | https://commons.wikimedia.org/wiki/File:Share_of_out_of_pocket_expenditure_on_healthcare,_World,_2023_(cropped).svg | CC BY 4.0 |
+| concepts/in-network-vs-out-of-network | Te Papa Foundation reception official party 2026.jpg | Government House, Department of the Prime Minister and Cabinet | https://commons.wikimedia.org/wiki/File:Te_Papa_Foundation_reception_official_party_2026.jpg | CC0 |
+| concepts/term-vs-whole-life-insurance | Life insurance certificate issued by the Yorkshire Fire & Life Insurance Company to Samuel Holt, Liverpool, England, 1851. On display at the British Museum in London.jpg | Osama Shukir Muhammed Amin FRCP(Glasg) | https://commons.wikimedia.org/wiki/File:Life_insurance_certificate_issued_by_the_Yorkshire_Fire_%26_Life_Insurance_Company_to_Samuel_Holt,_Liverpool,_England,_1851._On_display_at_the_British_Museum_in_London.jpg | CC BY-SA 4.0 |
+| concepts/replacement-cost-vs-actual-cash-value | Asphalt shingles damage.jpg | Samuel Bolton | https://commons.wikimedia.org/wiki/File:Asphalt_shingles_damage.jpg | CC BY-SA 4.0 |
+| concepts/umbrella-liability-insurance | Edison NJ outside The Coffee House pouring rain red umbrellas and chairs.JPG | Tomwsulcer | https://commons.wikimedia.org/wiki/File:Edison_NJ_outside_The_Coffee_House_pouring_rain_red_umbrellas_and_chairs.JPG | CC0 |
+| concepts/beneficiary-designation-beats-will | Life insurance certificate issued by the Yorkshire Fire & Life Insurance Company to Samuel Holt, Liverpool, England, 1851. On display at the British Museum in London.jpg | Osama Shukir Muhammed Amin FRCP(Glasg) | https://commons.wikimedia.org/wiki/File:Life_insurance_certificate_issued_by_the_Yorkshire_Fire_%26_Life_Insurance_Company_to_Samuel_Holt,_Liverpool,_England,_1851._On_display_at_the_British_Museum_in_London.jpg | CC BY-SA 4.0 |
+| concepts/payment-history-credit-score | Ficoheadquarters.jpg | Coolcaesar | https://commons.wikimedia.org/wiki/File:Ficoheadquarters.jpg | CC BY-SA 4.0 |
+| concepts/hard-vs-soft-credit-inquiry | Credit-cards.jpg | Lotus Head from Johannesburg, Gauteng, South Africa | https://commons.wikimedia.org/wiki/File:Credit-cards.jpg | CC BY-SA 2.5 |
+| concepts/credit-history-length | Credit-cards.jpg | Lotus Head from Johannesburg, Gauteng, South Africa | https://commons.wikimedia.org/wiki/File:Credit-cards.jpg | CC BY-SA 2.5 |
+| concepts/credit-card-grace-period | Credit-cards.jpg | Lotus Head from Johannesburg, Gauteng, South Africa | https://commons.wikimedia.org/wiki/File:Credit-cards.jpg | CC BY-SA 2.5 |
+| concepts/balance-transfer-card | Credit Card Debt in the US.png | Tiffany Farrant | https://commons.wikimedia.org/wiki/File:Credit_Card_Debt_in_the_US.png | CC BY 2.0 |
+| concepts/cosigning-a-loan | RAJUK and Standard Chartered Bank loan agreement signing, Dhaka, 2016-11-09.jpg | Press Information Department | https://commons.wikimedia.org/wiki/File:RAJUK_and_Standard_Chartered_Bank_loan_agreement_signing,_Dhaka,_2016-11-09.jpg | Public domain |
+| concepts/interest-capitalization | Ryazan Airborne School 2013 (505-45).jpg | Vitaly V. Kuzmin | https://commons.wikimedia.org/wiki/File:Ryazan_Airborne_School_2013_(505-45).jpg | CC BY-SA 4.0 |
+| concepts/negative-equity-underwater-loan | Assorted United States coins.jpg | Elembis | https://commons.wikimedia.org/wiki/File:Assorted_United_States_coins.jpg | Public domain |
+| concepts/private-mortgage-insurance | 30 year mortgage calculator.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:30_year_mortgage_calculator.webp | CC0 |
+| concepts/fixed-vs-adjustable-rate-mortgage | Mortgage Loan Principal Expenses Interest Rates Loan Term Total Payment 02.png | Gallowolf | https://commons.wikimedia.org/wiki/File:Mortgage_Loan_Principal_Expenses_Interest_Rates_Loan_Term_Total_Payment_02.png | CC BY-SA 4.0 |
+| concepts/refinance-break-even | 30 year mortgage calculator.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:30_year_mortgage_calculator.webp | CC0 |
+| concepts/bond-prices-and-interest-rates | Vereinigte Ostindische Compagnie bond - Middelburg - Amsterdam - 1622.jpg | Jacob Cornelisz. van Neck (Necq) | https://commons.wikimedia.org/wiki/File:Vereinigte_Ostindische_Compagnie_bond_-_Middelburg_-_Amsterdam_-_1622.jpg | Public domain |
+| concepts/target-date-funds | Middleton Hospital farewell to Dr. P. S. Hunter, 1939.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Middleton_Hospital_farewell_to_Dr._P._S._Hunter,_1939.jpg | Public domain |
+| concepts/bid-ask-spread | Order book depth chart.gif | Kjerish | https://commons.wikimedia.org/wiki/File:Order_book_depth_chart.gif | CC BY-SA 4.0 |
+| concepts/limit-vs-market-order | Front of Brussels Stock Exchange 2023 cropped.jpg | Guy Delsaut | https://commons.wikimedia.org/wiki/File:Front_of_Brussels_Stock_Exchange_2023_cropped.jpg | CC BY-SA 4.0 |
+| concepts/dividends-are-not-free-money | 1993 Bill of Rights Half Dollar Obverse and Reverse.jpg | www.usmint.gov | https://commons.wikimedia.org/wiki/File:1993_Bill_of_Rights_Half_Dollar_Obverse_and_Reverse.jpg | Public domain |
+| concepts/cost-basis | Money-2180330 1920.jpg | kschneider2991 | https://commons.wikimedia.org/wiki/File:Money-2180330_1920.jpg | CC0 |
+| concepts/sales-loads-mutual-funds | President of Ukraine met with National Security Advisor to the President of the United States (52477942215).jpg | President Of Ukraine from Україна | https://commons.wikimedia.org/wiki/File:President_of_Ukraine_met_with_National_Security_Advisor_to_the_President_of_the_United_States_(52477942215).jpg | CC0 |
+| concepts/pump-and-dump | Bubble.folly.jpg | ? | https://commons.wikimedia.org/wiki/File:Bubble.folly.jpg | Public domain |
+| concepts/fdic-insurance-limit | Seal of the United States Federal Deposit Insurance Corporation.svg | U.S. Government | https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Federal_Deposit_Insurance_Corporation.svg | Public domain |
+| concepts/delaying-social-security | Private Sector to Social Benefits.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:Private_Sector_to_Social_Benefits.webp | CC0 |
+| concepts/real-interest-rate | Inflation-Indexed Government Bond Yield.png | Ben Bernanke | https://commons.wikimedia.org/wiki/File:Inflation-Indexed_Government_Bond_Yield.png | Public domain |
+| concepts/free-annual-credit-reports | Great Seal of the United States (obverse).svg | U.S. Government | https://commons.wikimedia.org/wiki/File:Great_Seal_of_the_United_States_(obverse).svg | Public domain |
+| concepts/debt-consolidation | Credit Card Debt in the US.png | Tiffany Farrant | https://commons.wikimedia.org/wiki/File:Credit_Card_Debt_in_the_US.png | CC BY 2.0 |
+| concepts/cd-ladder | Community Noun project 39956.svg | Iain Hector | https://commons.wikimedia.org/wiki/File:Community_Noun_project_39956.svg | CC BY 3.0 |
+| concepts/asset-location | Card Filing Cabinet.jpg | Watty62 | https://commons.wikimedia.org/wiki/File:Card_Filing_Cabinet.jpg | CC BY-SA 4.0 |
+| concepts/disability-insurance | Pipe installation 2.jpg | Tomas Castelazo | https://commons.wikimedia.org/wiki/File:Pipe_installation_2.jpg | CC BY-SA 3.0 |
+| concepts/high-yield-savings-account | SampleBankbook.png | Sergio Ortega | https://commons.wikimedia.org/wiki/File:SampleBankbook.png | CC BY-SA 3.0 |
+| concepts/secured-vs-unsecured-debt | Foreclosedhome.JPG | User:Brendel at en.wikipedia.org | https://commons.wikimedia.org/wiki/File:Foreclosedhome.JPG | CC BY-SA 3.0 |
+| concepts/mutual-fund-capital-gains-distribution | The Investment Building.jpg | APK | https://commons.wikimedia.org/wiki/File:The_Investment_Building.jpg | CC BY-SA 4.0 |
+| concepts/mortgage-escrow | 30 year mortgage calculator.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:30_year_mortgage_calculator.webp | CC0 |
+| concepts/prequalified-vs-preapproved | 30 year mortgage calculator.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:30_year_mortgage_calculator.webp | CC0 |
+| concepts/shrinkflation | Pascal binczak.jpg | Pascalouu | https://commons.wikimedia.org/wiki/File:Pascal_binczak.jpg | CC BY-SA 3.0 |
+| concepts/drip-pricing | Ticket (unseparated) Kurkino-Berchtesgaden.JPG | Andreas -horn- Hornig | https://commons.wikimedia.org/wiki/File:Ticket_(unseparated)_Kurkino-Berchtesgaden.JPG | CC BY-SA 3.0 |
+| concepts/ponzi-scheme | Charles Ponzi working at desk (4x3 cropped border, no text, boosted contrast).jpg | missing name | https://commons.wikimedia.org/wiki/File:Charles_Ponzi_working_at_desk_(4x3_cropped_border,_no_text,_boosted_contrast).jpg | Public domain |
+| concepts/mlm-red-flags | Pyramid scheme diagram.svg | Security and Exchange commission, U.S. Federal Govt.This vector version by Mysid | https://commons.wikimedia.org/wiki/File:Pyramid_scheme_diagram.svg | Public domain |
+| concepts/greenwashing | Eco MOL (solar powered) petrol station. - Budapest, XII. distr. Istenhegyi St., 55.JPG | Globetrotter19 | https://commons.wikimedia.org/wiki/File:Eco_MOL_(solar_powered)_petrol_station._-_Budapest,_XII._distr._Istenhegyi_St.,_55.JPG | CC BY-SA 3.0 |
+| concepts/advance-fee-scam | Automated Postal Center and new Priority Mail box display (5115759015).jpg | tales of a wandering youkai | https://commons.wikimedia.org/wiki/File:Automated_Postal_Center_and_new_Priority_Mail_box_display_(5115759015).jpg | CC BY 2.0 |
+| concepts/bait-and-switch | Playstation 5 being displayed in electronics retail store - 1.jpg | KKPCW | https://commons.wikimedia.org/wiki/File:Playstation_5_being_displayed_in_electronics_retail_store_-_1.jpg | CC BY-SA 4.0 |
+| concepts/cost-per-use | Cliff Climbers Combat boot Shoes Blast.png | Cliff Climbers | https://commons.wikimedia.org/wiki/File:Cliff_Climbers_Combat_boot_Shoes_Blast.png | CC BY-SA 2.5 |
+| concepts/fake-check-scam | Getty Images, Bank check, Rostov-on-Don, Russia.jpg | Vyacheslav Argenberg | https://commons.wikimedia.org/wiki/File:Getty_Images,_Bank_check,_Rostov-on-Don,_Russia.jpg | CC BY 4.0 |
+| concepts/introductory-rate-cliff | Stealth Fiber Crew installing fiber cable underneath the streets of Manhattan.jpg | Stealth Communications | https://commons.wikimedia.org/wiki/File:Stealth_Fiber_Crew_installing_fiber_cable_underneath_the_streets_of_Manhattan.jpg | CC BY-SA 3.0 |
+| concepts/extended-warranty-math | Kitchen island embedded microwave.jpg | Sonny doe | https://commons.wikimedia.org/wiki/File:Kitchen_island_embedded_microwave.jpg | CC BY-SA 4.0 |
+| concepts/mandatory-arbitration-clause | LCIA view from outside.jpg | Mar9254 | https://commons.wikimedia.org/wiki/File:LCIA_view_from_outside.jpg | CC BY-SA 4.0 |
+| concepts/cooling-off-rule | GroenLinks members going door-to-door, Groningen (2018).jpg | Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons.(Want to use this image?) | https://commons.wikimedia.org/wiki/File:GroenLinks_members_going_door-to-door,_Groningen_(2018).jpg | CC BY-SA 4.0 |
+| concepts/chargeback | Credit-cards.jpg | Lotus Head from Johannesburg, Gauteng, South Africa | https://commons.wikimedia.org/wiki/File:Credit-cards.jpg | CC BY-SA 2.5 |
+| concepts/gift-card-scam | OSH gift card.jpg | Tom Eppenberger Jr.  Color-corrected and cropped by Daniel Case | https://commons.wikimedia.org/wiki/File:OSH_gift_card.jpg | CC BY 2.0 |
+| concepts/fake-reviews | LED strip Amazon review.jpg | Dennis Sylvester Hurd | https://commons.wikimedia.org/wiki/File:LED_strip_Amazon_review.jpg | CC0 |
+| concepts/reference-price-trick | 99 Cents Only Store sale sign.jpg | Busition | https://commons.wikimedia.org/wiki/File:99_Cents_Only_Store_sale_sign.jpg | CC BY 4.0 |
+| concepts/mail-in-rebate-breakage | ASR9006.jpg | The original uploader was Redfox hq at Romanian Wikipedia. | https://commons.wikimedia.org/wiki/File:ASR9006.jpg | CC BY 3.0 |
+| concepts/celebrity-endorsement | Sports stars smoke camels.jpg | Camel cigarettes | https://commons.wikimedia.org/wiki/File:Sports_stars_smoke_camels.jpg | Public domain |
+| concepts/lowballing | Car dealership.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:Car_dealership.webp | CC0 |
+| concepts/checkout-aisle-impulse-buys | Stop&Shop.jpg | NYC Guru | https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg | CC BY-SA 4.0 |
+| concepts/overdraft-fees | Overdraft - Punch cartoon - Project Gutenberg eText 16113.png | ? | https://commons.wikimedia.org/wiki/File:Overdraft_-_Punch_cartoon_-_Project_Gutenberg_eText_16113.png | Public domain |
+| concepts/eye-level-shelf-placement | Stop&Shop.jpg | NYC Guru | https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg | CC BY-SA 4.0 |
+| concepts/grandparent-scam | A Confidence Trick - JM Staniforth.png | Joseph Morewodd Staniforth | https://commons.wikimedia.org/wiki/File:A_Confidence_Trick_-_JM_Staniforth.png | Public domain |
+| concepts/apr-vs-interest-rate | Effective annual percentage rate.svg | Petteri Aimonen | https://commons.wikimedia.org/wiki/File:Effective_annual_percentage_rate.svg | Public domain |
+| concepts/lemon-law | Fotografía de taller.jpg | Madridsocialhub | https://commons.wikimedia.org/wiki/File:Fotograf%C3%ADa_de_taller.jpg | CC BY-SA 4.0 |
+| concepts/as-is-sales | IKEA Damansara Market Hall (As-Is section) 20221125 102122.jpg | Wiki Farazi | https://commons.wikimedia.org/wiki/File:IKEA_Damansara_Market_Hall_(As-Is_section)_20221125_102122.jpg | CC0 |
+| concepts/gym-membership-effect | Amsterdam - Gymnasium - 0591.jpg | Jorge Royan | https://commons.wikimedia.org/wiki/File:Amsterdam_-_Gymnasium_-_0591.jpg | CC BY-SA 3.0 |
+| concepts/roach-motel-pattern | Dark patterns example.svg | Cmglee | https://commons.wikimedia.org/wiki/File:Dark_patterns_example.svg | CC BY-SA 4.0 |
+| concepts/puffery | 1881-01-22-sigaretti-indiani-al-cannabis-indica.jpg | Farmacia Terni | https://commons.wikimedia.org/wiki/File:1881-01-22-sigaretti-indiani-al-cannabis-indica.jpg | Public domain |
+| concepts/health-halo | US Nutritional Fact Label 2.svg | Trounce | https://commons.wikimedia.org/wiki/File:US_Nutritional_Fact_Label_2.svg | Public domain |
+| concepts/native-advertising | Old man reading newspaper early in the morning at Basantapur-IMG 6800.jpg | Bijay Chaurasia | https://commons.wikimedia.org/wiki/File:Old_man_reading_newspaper_early_in_the_morning_at_Basantapur-IMG_6800.jpg | CC BY-SA 4.0 |
+| concepts/credit-card-rewards-trap | Credit-cards.jpg | Lotus Head from Johannesburg, Gauteng, South Africa | https://commons.wikimedia.org/wiki/File:Credit-cards.jpg | CC BY-SA 2.5 |
+| concepts/price-match-guarantee | Comercio en la plaza del 9 de abril de 1947, Tánger, Marruecos, 2015-12-11, DD 78.JPG | Diego Delso | https://commons.wikimedia.org/wiki/File:Comercio_en_la_plaza_del_9_de_abril_de_1947,_T%C3%A1nger,_Marruecos,_2015-12-11,_DD_78.JPG | CC BY-SA 4.0 |
+| concepts/government-impersonation-scam | Seal of the United States Internal Revenue Service.svg | U.S. Government | https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Internal_Revenue_Service.svg | Public domain |
+| concepts/call-back-rule | Telefon BW 2012-02-18 13-44-32.JPG | Berthold Werner | https://commons.wikimedia.org/wiki/File:Telefon_BW_2012-02-18_13-44-32.JPG | CC BY-SA 3.0 |
+| concepts/j-shaped-reviews | PSU no load 5 star rating chart.png | PSUdesigner | https://commons.wikimedia.org/wiki/File:PSU_no_load_5_star_rating_chart.png | CC BY-SA 3.0 |
+| concepts/affiliate-links | Close-up of the headphones on the table next to a turntable in a blurry background.jpg | Shixart1985 | https://commons.wikimedia.org/wiki/File:Close-up_of_the_headphones_on_the_table_next_to_a_turntable_in_a_blurry_background.jpg | CC BY 2.0 |
+| concepts/restocking-fee | Woman in a store returning a dead fish in a tank.JPG | Tomwsulcer | https://commons.wikimedia.org/wiki/File:Woman_in_a_store_returning_a_dead_fish_in_a_tank.JPG | CC0 |
+| concepts/bulk-buying-illusion | Sam's Club store.jpg | Caldorwards4 | https://commons.wikimedia.org/wiki/File:Sam%27s_Club_store.jpg | Public domain |
+| concepts/fake-prize-scam | Lottoscamimage1.jpg | Jamil Velji | https://commons.wikimedia.org/wiki/File:Lottoscamimage1.jpg | Public domain |
+| concepts/click-wrap-agreements | Ripon Cathedral Rood Screen, Nth Yorkshire, UK - Diliff.jpg | Diliff | https://commons.wikimedia.org/wiki/File:Ripon_Cathedral_Rood_Screen,_Nth_Yorkshire,_UK_-_Diliff.jpg | CC BY-SA 3.0 |
+| concepts/charity-scam | Universal North Building.JPG | AgnosticPreachersKid | https://commons.wikimedia.org/wiki/File:Universal_North_Building.JPG | CC BY-SA 3.0 |
+| concepts/cash-advance-fees | Credit-cards.jpg | Lotus Head from Johannesburg, Gauteng, South Africa | https://commons.wikimedia.org/wiki/File:Credit-cards.jpg | CC BY-SA 2.5 |
+| concepts/fake-invoice-scam | Fleeingprinceimage2.jpg | Jamil Velji | https://commons.wikimedia.org/wiki/File:Fleeingprinceimage2.jpg | CC BY-SA 3.0 |
+| concepts/rental-car-insurance-upsell | Enterprise Rent-A-Car in South Burlington, Vermont.jpg | Harrison Keely | https://commons.wikimedia.org/wiki/File:Enterprise_Rent-A-Car_in_South_Burlington,_Vermont.jpg | CC BY 4.0 |
+| concepts/asterisk-claims | Minnesota Tax Cut Rally 2011 (5697256303).jpg | Fibonacci Blue from Minnesota, USA | https://commons.wikimedia.org/wiki/File:Minnesota_Tax_Cut_Rally_2011_(5697256303).jpg | Public domain |
+| concepts/out-the-door-price | Car dealership.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:Car_dealership.webp | CC0 |
+| concepts/password-manager | Bitwarden Desktop 2025.7.0 screenshot.webp | Software: Bitwarden Inc.Screenshot: VulcanSphere | https://commons.wikimedia.org/wiki/File:Bitwarden_Desktop_2025.7.0_screenshot.webp | GPLv3 |
+| concepts/passphrase | Bitwarden Desktop 2024.12.1 passphrase generator screenshot.webp | Software:
+Bitwarden Inc.
+Screenshot:
+
+VulcanSphere | https://commons.wikimedia.org/wiki/File:Bitwarden_Desktop_2024.12.1_passphrase_generator_screenshot.webp | GPLv3 |
+| concepts/password-reuse | Bunch of keys psychiatric hospital Aarhus.jpg | Ciara Ní Riain | https://commons.wikimedia.org/wiki/File:Bunch_of_keys_psychiatric_hospital_Aarhus.jpg | CC BY-SA 4.0 |
+| concepts/spear-phishing | Example bank phishing email.svg | Original template by User:Isochrone, amended by User:Belbury | https://commons.wikimedia.org/wiki/File:Example_bank_phishing_email.svg | CC BY 4.0 |
+| concepts/smishing | Party SMS.jpg | Thomas van de Weerd from Utrecht, The Netherlands | https://commons.wikimedia.org/wiki/File:Party_SMS.jpg | CC BY 2.0 |
+| concepts/vishing | Grimy old telephone in a motel with curly wire and handset and message notification light.jpg | Jengod | https://commons.wikimedia.org/wiki/File:Grimy_old_telephone_in_a_motel_with_curly_wire_and_handset_and_message_notification_light.jpg | CC BY-SA 4.0 |
+| concepts/passkeys | Bitwarden Passkey window screenshot.png | Software: Bitwarden Inc.Screenshot: VulcanSphere | https://commons.wikimedia.org/wiki/File:Bitwarden_Passkey_window_screenshot.png | GPLv3 |
+| concepts/social-engineering | Kevin Mitnick ex hacker y ahora famoso consultor en redes en Campus Party México 2010 (cropped).jpg | Campus Party México | https://commons.wikimedia.org/wiki/File:Kevin_Mitnick_ex_hacker_y_ahora_famoso_consultor_en_redes_en_Campus_Party_M%C3%A9xico_2010_(cropped).jpg | CC BY 2.0 |
+| concepts/lookalike-domains | An annotated example of a domain name.png | ComputerUserUser | https://commons.wikimedia.org/wiki/File:An_annotated_example_of_a_domain_name.png | CC0 |
+| concepts/quishing | QR code for mobile English Wikipedia.svg | Brdall | https://commons.wikimedia.org/wiki/File:QR_code_for_mobile_English_Wikipedia.svg | Public domain |
+| concepts/tech-support-scam | Example of a technical support scam popup.png | Pahunkat | https://commons.wikimedia.org/wiki/File:Example_of_a_technical_support_scam_popup.png | Public domain |
+| concepts/data-breach-check | Have I Been Pwned (2025 rebrand) - Logo Have I Been Pwned.svg | Mikael (Luft Design) | https://commons.wikimedia.org/wiki/File:Have_I_Been_Pwned_(2025_rebrand)_-_Logo_Have_I_Been_Pwned.svg | BSD |
+| concepts/software-updates | GM Software Update 654.30.jpg | Tony Webster | https://commons.wikimedia.org/wiki/File:GM_Software_Update_654.30.jpg | CC BY-SA 4.0 |
+| concepts/public-wifi-risk | Атака злой двойник.jpg | Morsview | https://commons.wikimedia.org/wiki/File:%D0%90%D1%82%D0%B0%D0%BA%D0%B0_%D0%B7%D0%BB%D0%BE%D0%B9_%D0%B4%D0%B2%D0%BE%D0%B9%D0%BD%D0%B8%D0%BA.jpg | CC BY-SA 3.0 |
+| concepts/vpn-limits | Virtual Private Network overview.svg | Ludovic.ferre (talk · contribs) | https://commons.wikimedia.org/wiki/File:Virtual_Private_Network_overview.svg | CC BY-SA 4.0 |
+| concepts/sim-swap | Mobile Phone Evolution 1992 - 2014.jpg | Jojhnjoy | https://commons.wikimedia.org/wiki/File:Mobile_Phone_Evolution_1992_-_2014.jpg | Public domain |
+| concepts/security-questions | David Kernell mug shot.jpg | United States Marshals Service | https://commons.wikimedia.org/wiki/File:David_Kernell_mug_shot.jpg | Public domain |
+| concepts/hover-before-you-click | Hyperlink example.svg | Belbury, cursor by Dub | https://commons.wikimedia.org/wiki/File:Hyperlink_example.svg | CC BY 4.0 |
+| concepts/incognito-mode-myth | Private Browsing in Firefox 157.0 on Linux.png | Software: Mozilla Foundation and contributorsScreenshot: Exploraz | https://commons.wikimedia.org/wiki/File:Private_Browsing_in_Firefox_157.0_on_Linux.png | MPL 2 |
+| concepts/backup-codes | U2F Hardware Authentication Security Keys (Yubico Yubikey 4 and Feitian MultiPass FIDO) (42286852310).jpg | Tony Webster from Minneapolis, Minnesota, United States | https://commons.wikimedia.org/wiki/File:U2F_Hardware_Authentication_Security_Keys_(Yubico_Yubikey_4_and_Feitian_MultiPass_FIDO)_(42286852310).jpg | CC BY 2.0 |
+| concepts/app-permissions | Instagram app on smartphone (grass background) (cropped).jpg | Santeri Viinamäki (both photo and screenshot) | https://commons.wikimedia.org/wiki/File:Instagram_app_on_smartphone_(grass_background)_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/privacy-checkup | Microsoft PowerToys Symbol 060 Toggle AUS.png | Microsoft Corporation | https://commons.wikimedia.org/wiki/File:Microsoft_PowerToys_Symbol_060_Toggle_AUS.png | MIT |
+| concepts/data-minimization | Shredded Paper (49818912403).jpg | Ajay Suresh from New York, NY, USA | https://commons.wikimedia.org/wiki/File:Shredded_Paper_(49818912403).jpg | CC BY 2.0 |
+| concepts/digital-footprint | Footprints.png | Dulliman (retourched file) | https://commons.wikimedia.org/wiki/File:Footprints.png | CC0 |
+| concepts/online-reputation-audit | Google search result for Magic Flute opera.png | Mplungjan | https://commons.wikimedia.org/wiki/File:Google_search_result_for_Magic_Flute_opera.png | CC BY-SA 4.0 |
+| concepts/context-collapse | Social media platter.svg | Gemdation | https://commons.wikimedia.org/wiki/File:Social_media_platter.svg | CC0 |
+| concepts/front-page-test | NYTimes-Page1-11-11-1918.jpg | Charles Ransom Miller | https://commons.wikimedia.org/wiki/File:NYTimes-Page1-11-11-1918.jpg | Public domain |
+| concepts/sharenting | Children of Bihar 2026 (1).jpg | Muhammad Saddam Hussain | https://commons.wikimedia.org/wiki/File:Children_of_Bihar_2026_(1).jpg | CC BY-SA 4.0 |
+| concepts/tracking-cookies | HTTP logo.svg | IETF HTTP Working Group (HTTPbis) | https://commons.wikimedia.org/wiki/File:HTTP_logo.svg | Public domain |
+| concepts/you-are-the-product | Piccadilly Circus 2014.jpg | DanielMichaelPerry | https://commons.wikimedia.org/wiki/File:Piccadilly_Circus_2014.jpg | CC0 |
+| concepts/privacy-paradox | Bansky one nation under cctv.jpg | Banksy | https://commons.wikimedia.org/wiki/File:Bansky_one_nation_under_cctv.jpg | CC BY-SA 2.0 |
+| concepts/photo-metadata | Buick Terraza -- 09-26-2009 Exif.png | BuickCentury04 | https://commons.wikimedia.org/wiki/File:Buick_Terraza_--_09-26-2009_Exif.png | Public domain |
+| concepts/email-aliases | Letters (2568688831).jpg | Andreas Duess | https://commons.wikimedia.org/wiki/File:Letters_(2568688831).jpg | CC BY 2.0 |
+| concepts/terms-of-service-fatigue | Legal Contract & Signature - Warm Tones.jpg | Blogtrepreneur | https://commons.wikimedia.org/wiki/File:Legal_Contract_%26_Signature_-_Warm_Tones.jpg | CC BY 2.0 |
+| concepts/shoulder-surfing | Most of the commuters are absorbed by their cell phones in a Taipei Metro train.jpg | ThomasYehYeh | https://commons.wikimedia.org/wiki/File:Most_of_the_commuters_are_absorbed_by_their_cell_phones_in_a_Taipei_Metro_train.jpg | CC BY-SA 4.0 |
+| concepts/digital-legacy | Hungarian family photo album, photo 7.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Hungarian_family_photo_album,_photo_7.jpg | Public domain |
+| concepts/notification-batching | Blackview A60 Smartphone Android mobile phone and folio case.jpg | Acabashi | https://commons.wikimedia.org/wiki/File:Blackview_A60_Smartphone_Android_mobile_phone_and_folio_case.jpg | CC BY-SA 4.0 |
+| concepts/grayscale-phone | Person reading an ebook.jpg | picjumbo.com | https://commons.wikimedia.org/wiki/File:Person_reading_an_ebook.jpg | CC0 |
+| concepts/infinite-scroll | Scrolling on phone.jpg | Japanexperterna.se | https://commons.wikimedia.org/wiki/File:Scrolling_on_phone.jpg | CC BY-SA 2.0 |
+| concepts/phone-stacking | Text hug (16232940323).jpg | Matt Brown from London, England | https://commons.wikimedia.org/wiki/File:Text_hug_(16232940323).jpg | CC BY 2.0 |
+| concepts/passive-vs-active-use | Reading mail at night (Unsplash).jpg | Jay Wennington jaywennington | https://commons.wikimedia.org/wiki/File:Reading_mail_at_night_(Unsplash).jpg | CC0 |
+| concepts/feed-curation | Social media platter.svg | Gemdation | https://commons.wikimedia.org/wiki/File:Social_media_platter.svg | CC0 |
+| concepts/parasocial-relationship | Chigul on NDaniTv for reuse licence 02.png | NDaniTV | https://commons.wikimedia.org/wiki/File:Chigul_on_NDaniTv_for_reuse_licence_02.png | CC BY 3.0 |
+| concepts/streaks | Loss Aversion.png | Laurenrosenberger | https://commons.wikimedia.org/wiki/File:Loss_Aversion.png | CC BY-SA 4.0 |
+| concepts/deepfakes | Dictators - Kim Jong-Un by RepresentUs.webm | RepresentUs | https://commons.wikimedia.org/wiki/File:Dictators_-_Kim_Jong-Un_by_RepresentUs.webm | CC BY 3.0 |
+| concepts/reverse-image-search | GoogleImageSearch.png | Google LLC (logo)  Raysonho @ Open Grid Scheduler / Grid Engine (image thumbnail) | https://commons.wikimedia.org/wiki/File:GoogleImageSearch.png | Public domain |
+| concepts/ai-hallucination | Photoreal-train.webm | Sora/OpenAI | https://commons.wikimedia.org/wiki/File:Photoreal-train.webm | Public domain |
+| concepts/prompt-privacy | Samsung headquarters.jpg | Oskar Alexanderson | https://commons.wikimedia.org/wiki/File:Samsung_headquarters.jpg | CC BY-SA 2.0 |
+| concepts/social-comparison | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/sensitivity-and-specificity | PPV, NPV, Sensitivity and Specificity.svg | Original by Luigi Albert Maria | https://commons.wikimedia.org/wiki/File:PPV,_NPV,_Sensitivity_and_Specificity.svg | CC BY-SA 4.0 |
+| concepts/cumulative-false-positives | False positives and false negatives.svg | User:Waldyrious | https://commons.wikimedia.org/wiki/File:False_positives_and_false_negatives.svg | CC BY-SA 4.0 |
+| concepts/number-needed-to-treat | Illustration of risk reduction.svg | Psarka | https://commons.wikimedia.org/wiki/File:Illustration_of_risk_reduction.svg | CC BY-SA 4.0 |
+| concepts/overdiagnosis | Thyroid papillary carcinoma histopathology (4).jpg | No machine-readable author provided. KGH assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Thyroid_papillary_carcinoma_histopathology_(4).jpg | CC BY-SA 3.0 |
+| concepts/case-vs-infection-fatality-rate | Covid-19 Testing Site - geograph.org.uk - 6465327.jpg | DS Pugh | https://commons.wikimedia.org/wiki/File:Covid-19_Testing_Site_-_geograph.org.uk_-_6465327.jpg | CC BY-SA 2.0 |
+| concepts/natural-frequencies | Gerd Gigerenzer (26970147768) (cropped).jpg | Heinrich-Böll-Stiftung from Berlin, Deutschland | https://commons.wikimedia.org/wiki/File:Gerd_Gigerenzer_(26970147768)_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/reference-range | Hematology .jpg | Mahmood Jawdat | https://commons.wikimedia.org/wiki/File:Hematology_.jpg | CC BY-SA 4.0 |
+| concepts/white-coat-effect | Lab coat and scrubs.jpg | Samir | https://commons.wikimedia.org/wiki/File:Lab_coat_and_scrubs.jpg | CC BY-SA 3.0 |
+| concepts/incidental-findings | Structural MRI animation.ogv | Structural.gif: Dwayne Reed (talk)
+The original uploader was Dwayne Reed at English Wikipedia.
+
+derivative work: Sherool (talk) | https://commons.wikimedia.org/wiki/File:Structural_MRI_animation.ogv | CC BY-SA 3.0 |
+| concepts/surrogate-endpoints | Heart monitor, 1965 (51854680168).jpg | Seattle Municipal Archives from Seattle, WA | https://commons.wikimedia.org/wiki/File:Heart_monitor,_1965_(51854680168).jpg | CC BY 2.0 |
+| concepts/mouse-study-caveat | Wistar rat.jpg | Janet Stephens (photographer) | https://commons.wikimedia.org/wiki/File:Wistar_rat.jpg | Public domain |
+| concepts/observational-vs-randomized-trials | Flowchart of Phases of Parallel Randomized Trial - Modified from CONSORT 2010.png | PrevMedFellow | https://commons.wikimedia.org/wiki/File:Flowchart_of_Phases_of_Parallel_Randomized_Trial_-_Modified_from_CONSORT_2010.png | CC BY-SA 3.0 |
+| concepts/healthy-user-bias | B vitamin supplement tablets.jpg | Ragesoss | https://commons.wikimedia.org/wiki/File:B_vitamin_supplement_tablets.jpg | CC BY-SA 3.0 |
+| concepts/hierarchy-of-evidence | Hierarchy of Evidence-en.svg | Jmarchn | https://commons.wikimedia.org/wiki/File:Hierarchy_of_Evidence-en.svg | CC BY 4.0 |
+| concepts/sponsor-bias | For Wikipedia- SAI lo go.jpg | Abelinkie | https://commons.wikimedia.org/wiki/File:For_Wikipedia-_SAI_lo_go.jpg | Public domain |
+| concepts/hedge-words-in-headlines | Coffe.jpg | Diegojaf22 | https://commons.wikimedia.org/wiki/File:Coffe.jpg | CC BY 3.0 |
+| concepts/push-poll | Campaign Signs DSC02551 (1905616979).jpg | Josh Larios from Seattle, US | https://commons.wikimedia.org/wiki/File:Campaign_Signs_DSC02551_(1905616979).jpg | CC BY-SA 2.0 |
+| concepts/question-wording-effects | Visitor Use Survey (54424532671).jpg | Joshua Tree National Park | https://commons.wikimedia.org/wiki/File:Visitor_Use_Survey_(54424532671).jpg | Public domain |
+| concepts/nonresponse-bias | Voter poll.jpg | RadioFan (talk) | https://commons.wikimedia.org/wiki/File:Voter_poll.jpg | CC BY-SA 3.0 |
+| concepts/press-release-spin | Wikimedia Foundation press release template.pdf | Matthew (WMF) | https://commons.wikimedia.org/wiki/File:Wikimedia_Foundation_press_release_template.pdf | CC BY-SA 4.0 |
+| concepts/likely-vs-registered-voters | Voter poll.jpg | RadioFan (talk) | https://commons.wikimedia.org/wiki/File:Voter_poll.jpg | CC BY-SA 3.0 |
+| concepts/margin-of-error-on-the-gap | Margin-of-error-95.svg | Zieben007 | https://commons.wikimedia.org/wiki/File:Margin-of-error-95.svg | CC BY-SA 3.0 |
+| concepts/poll-averages | Screen Actors Guild 2000-2012 membership graph screenshot.png | djr13 | https://commons.wikimedia.org/wiki/File:Screen_Actors_Guild_2000-2012_membership_graph_screenshot.png | CC0 |
+| concepts/dual-axis-charts | Composition of 38th Parliament.svg | Original: Andrew_pmk~commonswiki Vector:  Morpheus7377 | https://commons.wikimedia.org/wiki/File:Composition_of_38th_Parliament.svg | CC0 |
+| concepts/per-capita-thinking | Agricultural-area-per-capita.svg | Hannah Ritchie and Max Roser | https://commons.wikimedia.org/wiki/File:Agricultural-area-per-capita.svg | CC BY 4.0 |
+| concepts/cherry-picked-time-window | Global warming hiatus.gif | Physikinger | https://commons.wikimedia.org/wiki/File:Global_warming_hiatus.gif | CC0 |
+| concepts/log-scale-charts | Internet host count 1988-2012 log scale.png | Ke4roh | https://commons.wikimedia.org/wiki/File:Internet_host_count_1988-2012_log_scale.png | CC BY-SA 3.0 |
+| concepts/post-hoc-fallacy | Rhinovirus isosurface.png | Thomas Splettstoesser (www.scistyle.com) | https://commons.wikimedia.org/wiki/File:Rhinovirus_isosurface.png | CC BY-SA 4.0 |
+| concepts/proprietary-blend | Iodine pills.jpg | Mx. Granger | https://commons.wikimedia.org/wiki/File:Iodine_pills.jpg | CC0 |
+| concepts/third-party-tested-supplements | NSF International logo.svg | ™/®NSF International | https://commons.wikimedia.org/wiki/File:NSF_International_logo.svg | Public domain |
+| concepts/detox-claims | Anatomy Abdomen Tiesworks.jpg | Tvanbr | https://commons.wikimedia.org/wiki/File:Anatomy_Abdomen_Tiesworks.jpg | Public domain |
+| concepts/micromorts | Sir David Spiegelhalter.jpg | Paul Clarke | https://commons.wikimedia.org/wiki/File:Sir_David_Spiegelhalter.jpg | CC BY-SA 4.0 |
+| concepts/lifetime-vs-annual-risk | Life expectancy UN map gradient 2023.png | Lady3mlnm | https://commons.wikimedia.org/wiki/File:Life_expectancy_UN_map_gradient_2023.png | CC0 |
+| concepts/incidence-vs-prevalence | Can-Human-Movements-Explain-Heterogeneous-Propagation-of-Dengue-Fever-in-Cambodia-pntd.0001957.s008.ogv | Teurlai M, Huy R, Cazelles B, Duboz R, Baehr C, Vong S | https://commons.wikimedia.org/wiki/File:Can-Human-Movements-Explain-Heterogeneous-Propagation-of-Dengue-Fever-in-Cambodia-pntd.0001957.s008.ogv | CC BY 2.5 |
+| concepts/age-adjusted-rates | Tumor Mesothelioma2 legend.jpg | Stevenfruitsmaak | https://commons.wikimedia.org/wiki/File:Tumor_Mesothelioma2_legend.jpg | CC BY-SA 4.0 |
+| concepts/bmi-blind-spots | BMI chart.png | nagualdesign | https://commons.wikimedia.org/wiki/File:BMI_chart.png | CC BY-SA 4.0 |
+| concepts/percentiles-growth-charts | CDC growth chart boys birth to 36 mths cj41c017.pdf | CDC | https://commons.wikimedia.org/wiki/File:CDC_growth_chart_boys_birth_to_36_mths_cj41c017.pdf | Public domain |
+| concepts/wearable-calorie-estimates | Charge 3 (cropped).jpg | Vemerce | https://commons.wikimedia.org/wiki/File:Charge_3_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/n-of-1-experiments | The Street railway journal (1896) (14738769596).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:The_Street_railway_journal_(1896)_(14738769596).jpg | No restrictions |
+| concepts/vaccine-efficacy-vs-effectiveness | Fluzone.jpg | Photo Credit: Jim Gathany
+Content Providers(s): CDC | https://commons.wikimedia.org/wiki/File:Fluzone.jpg | Public domain |
+| concepts/medicalization | PLoS Volume3 Issue4 April2006.png | Public Library of Science | https://commons.wikimedia.org/wiki/File:PLoS_Volume3_Issue4_April2006.png | CC BY-SA 2.5 |
+| concepts/bran-questions | PARAMOUNT Eli Lilly Informed Consent Document.djvu | Eli Lilly and Company | https://commons.wikimedia.org/wiki/File:PARAMOUNT_Eli_Lilly_Informed_Consent_Document.djvu | CC BY 3.0 |
+| concepts/second-opinion | Mayo Clinic 2023 logo.svg | Mayo Clinic | https://commons.wikimedia.org/wiki/File:Mayo_Clinic_2023_logo.svg | Public domain |
+| concepts/spurious-correlations | Comparison confounder mediator.svg | Cmglee | https://commons.wikimedia.org/wiki/File:Comparison_confounder_mediator.svg | CC BY-SA 4.0 |
+| concepts/compared-to-what | Starr 011107-0010 Argyroxiphium sandwicense subsp. macrocephalum.jpg | Forest &amp; Kim Starr | https://commons.wikimedia.org/wiki/File:Starr_011107-0010_Argyroxiphium_sandwicense_subsp._macrocephalum.jpg | CC BY 3.0 |
+| concepts/false-precision | LED Digital Display.jpg | Mlogic | https://commons.wikimedia.org/wiki/File:LED_Digital_Display.jpg | CC BY-SA 3.0 |
+| concepts/trend-beats-single-reading | Balance à tabac 1850.JPG | Photographie personnelle User:Poussin jean | https://commons.wikimedia.org/wiki/File:Balance_%C3%A0_tabac_1850.JPG | CC BY-SA 3.0 |
+| concepts/single-study-syndrome | Andrew Wakefield in 2026.jpg | Mel Kate | https://commons.wikimedia.org/wiki/File:Andrew_Wakefield_in_2026.jpg | CC BY 4.0 |
+| concepts/affective-filter-hypothesis | Comprehensible input hypothesis.png | Shrebadegge | https://commons.wikimedia.org/wiki/File:Comprehensible_input_hypothesis.png | CC0 |
+| concepts/critical-period-hypothesis | Joseph Conrad-remastered to black and white.png | George Charles Beresford | https://commons.wikimedia.org/wiki/File:Joseph_Conrad-remastered_to_black_and_white.png | Public domain |
+| concepts/language-fossilization | Fossil rock uae.jpg | Nakshatraprem | https://commons.wikimedia.org/wiki/File:Fossil_rock_uae.jpg | CC BY-SA 4.0 |
+| concepts/false-friends-faux-amis | False friends, who and where.svg | Google, cmglee | https://commons.wikimedia.org/wiki/File:False_friends,_who_and_where.svg | Apache License 2.0 |
+| concepts/cognates | Etymological relations tree.svg | Gufosowa | https://commons.wikimedia.org/wiki/File:Etymological_relations_tree.svg | CC BY-SA 4.0 |
+| concepts/language-exchange-tandem | Woman smiling and using laptop during video call in cozy wooden room.jpg | Shixart1985 | https://commons.wikimedia.org/wiki/File:Woman_smiling_and_using_laptop_during_video_call_in_cozy_wooden_room.jpg | CC BY 2.0 |
+| concepts/minimal-pairs | Sheep and Ship (9429768599).jpg | Rennett Stowe from USA | https://commons.wikimedia.org/wiki/File:Sheep_and_Ship_(9429768599).jpg | CC BY 2.0 |
+| concepts/circumlocution | Bottle and corkscrew December 2014-2a.jpg | Alvesgaspar | https://commons.wikimedia.org/wiki/File:Bottle_and_corkscrew_December_2014-2a.jpg | CC BY-SA 4.0 |
+| concepts/passive-vs-active-vocabulary | DINNER (held by) CAFE RESTAURANT DE PARIS (at) "AVENUE L'OPERA,PARIS,(FRANCE?)" (FOREIGN;REST;) (NYPL Hades-274790-4000011134).jpg | Scan by NYPL | https://commons.wikimedia.org/wiki/File:DINNER_(held_by)_CAFE_RESTAURANT_DE_PARIS_(at)_%22AVENUE_L%27OPERA,PARIS,(FRANCE%3F)%22_(FOREIGN;REST;)_(NYPL_Hades-274790-4000011134).jpg | Public domain |
+| concepts/lexical-coverage-core-vocabulary | Top 100 English words.jpg | VTSGsRock | https://commons.wikimedia.org/wiki/File:Top_100_English_words.jpg | CC0 |
+| concepts/extensive-reading | ER Pamphlet.pdf | Extensive Reading Foundation | https://commons.wikimedia.org/wiki/File:ER_Pamphlet.pdf | CC0 |
+| concepts/tv-distinction-formal-you | Entrance lounge and reception desks of the Carlton Hotel Downtown Core Singapore.jpg | Basile Morin | https://commons.wikimedia.org/wiki/File:Entrance_lounge_and_reception_desks_of_the_Carlton_Hotel_Downtown_Core_Singapore.jpg | CC BY-SA 4.0 |
+| concepts/lingua-franca | Linguafranca.jpg | Desconeissut | https://commons.wikimedia.org/wiki/File:Linguafranca.jpg | CC BY-SA 4.0 |
+| concepts/output-hypothesis | Notebook-writing-man-book-person-blur-1176206.jpg | PxHere | https://commons.wikimedia.org/wiki/File:Notebook-writing-man-book-person-blur-1176206.jpg | CC0 |
+| concepts/sentence-mining | Leitner system alternative.svg | Zirguezi | https://commons.wikimedia.org/wiki/File:Leitner_system_alternative.svg | CC0 |
+| concepts/first-language-interference | BilingualDictionaries.jpg | w:User:LinguistAtLarge | https://commons.wikimedia.org/wiki/File:BilingualDictionaries.jpg | CC BY-SA 3.0 |
+| concepts/ok-plateau | X Cubed.svg | Pieter Kuiper | https://commons.wikimedia.org/wiki/File:X_Cubed.svg | Public domain |
+| concepts/sampling-period | Roger Federer 2015 (cropped).jpg | Tatiana from Moscow, Russia | https://commons.wikimedia.org/wiki/File:Roger_Federer_2015_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/gear-acquisition-syndrome | GuitareClassique5.png | User:Martin Möller Talk | https://commons.wikimedia.org/wiki/File:GuitareClassique5.png | CC BY-SA 2.0 de |
+| concepts/backward-chaining | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/whole-part-whole-practice | Phleng Chat Thai (Piano Sheet Music).jpg | Siam-nationalsong | https://commons.wikimedia.org/wiki/File:Phleng_Chat_Thai_(Piano_Sheet_Music).jpg | CC BY-SA 3.0 |
+| concepts/master-copy-imitation | Joseph Siffrein Duplessis - Benjamin Franklin - Google Art Project.jpg | Joseph-Siffred Duplessis | https://commons.wikimedia.org/wiki/File:Joseph_Siffrein_Duplessis_-_Benjamin_Franklin_-_Google_Art_Project.jpg | Public domain |
+| concepts/practice-log | PIA24794-MarsIngenuityHelicopter-Logbook-Flt9&10-20210816.jpg | NASA/JPL-Caltech | https://commons.wikimedia.org/wiki/File:PIA24794-MarsIngenuityHelicopter-Logbook-Flt9%2610-20210816.jpg | ? |
+| concepts/slow-practice | Metronome.webm | Daniel Eriksson | https://commons.wikimedia.org/wiki/File:Metronome.webm | CC BY 4.0 |
+| concepts/quit-while-ahead-practice | ErnestHemingway.jpg | Lloyd Arnold | https://commons.wikimedia.org/wiki/File:ErnestHemingway.jpg | Public domain |
+| concepts/culture-shock | LtdExp Hato dept celemony in Tokyo Station 19521015.jpg | 日本国有鉄道 東京鉄道局 | https://commons.wikimedia.org/wiki/File:LtdExp_Hato_dept_celemony_in_Tokyo_Station_19521015.jpg | Public domain |
+| concepts/reverse-culture-shock | Battle Spanish Otomies Metztitlan.jpg | ? | https://commons.wikimedia.org/wiki/File:Battle_Spanish_Otomies_Metztitlan.jpg | Public domain |
+| concepts/high-context-vs-low-context | Informal Meeting of Ministers Responsible for Competitiveness (Industry) Handshake (39119244335).jpg | EU2018BG Bulgarian Presidency | https://commons.wikimedia.org/wiki/File:Informal_Meeting_of_Ministers_Responsible_for_Competitiveness_(Industry)_Handshake_(39119244335).jpg | CC BY 2.0 |
+| concepts/power-distance | Geert Hofstede 2012.jpg | Andres Tennus / Tartu Ülikool | https://commons.wikimedia.org/wiki/File:Geert_Hofstede_2012.jpg | CC BY-SA 4.0 |
+| concepts/monochronic-vs-polychronic-time | Wall clock at Piccadilly Station - geograph.org.uk - 4601166.jpg | Gerald England | https://commons.wikimedia.org/wiki/File:Wall_clock_at_Piccadilly_Station_-_geograph.org.uk_-_4601166.jpg | CC BY-SA 2.0 |
+| concepts/cultural-intelligence-cq | WLM international team meeting in Lagos 04.jpg | Ndahiro derrick | https://commons.wikimedia.org/wiki/File:WLM_international_team_meeting_in_Lagos_04.jpg | CC BY 4.0 |
+| concepts/third-culture-kid | School children at a school in Goa, India.jpg | Fredericknoronha | https://commons.wikimedia.org/wiki/File:School_children_at_a_school_in_Goa,_India.jpg | CC BY-SA 4.0 |
+| concepts/acculturation-strategies | A family party - the 200th birthday of the healthiest of Uncle Sam's adopted children - F. Graetz. LCCN2012645524.jpg | Graetz, F. (Friedrich), approximately 1840-approximately 1913, artist | https://commons.wikimedia.org/wiki/File:A_family_party_-_the_200th_birthday_of_the_healthiest_of_Uncle_Sam%27s_adopted_children_-_F._Graetz._LCCN2012645524.jpg | Public domain |
+| concepts/ethnocentrism | Гумплович.jpg | Anjalukic | https://commons.wikimedia.org/wiki/File:%D0%93%D1%83%D0%BC%D0%BF%D0%BB%D0%BE%D0%B2%D0%B8%D1%87.jpg | CC BY-SA 4.0 |
+| concepts/vacation-anticipation-effect | Harrison Fisher - Anticipation 1909.jpg | Harrison Fisher | https://commons.wikimedia.org/wiki/File:Harrison_Fisher_-_Anticipation_1909.jpg | Public domain |
+| concepts/slow-travel | Local bazaar outside of Mongkhet Myoma Market in one early morning of December.jpg | Sai Htun Lin | https://commons.wikimedia.org/wiki/File:Local_bazaar_outside_of_Mongkhet_Myoma_Market_in_one_early_morning_of_December.jpg | CC BY-SA 4.0 |
+| concepts/shoulder-season-travel | 2011 Dimos Thiras.png | Pitichinaccio | https://commons.wikimedia.org/wiki/File:2011_Dimos_Thiras.png | CC BY 3.0 |
+| concepts/geoarbitrage | Taking notes at a coffee table (Unsplash).jpg | Tran Mau Tri Tam tranmautritam | https://commons.wikimedia.org/wiki/File:Taking_notes_at_a_coffee_table_(Unsplash).jpg | CC0 |
+| concepts/travel-hacking-points-and-miles | MileagePlus1KPlat.jpg | https://www.flickr.com/people/globalx/ | https://commons.wikimedia.org/wiki/File:MileagePlus1KPlat.jpg | CC BY 2.0 |
+| concepts/two-is-one-one-is-none | PC-Netzteil (redundant).jpg | User Smial on de.wikipedia | https://commons.wikimedia.org/wiki/File:PC-Netzteil_(redundant).jpg | CC BY-SA 2.0 de |
+| concepts/leave-a-trip-plan | Aron Ralston on Capitol Peak Winter 2003 (cropped).JPG | Aron Ralston | https://commons.wikimedia.org/wiki/File:Aron_Ralston_on_Capitol_Peak_Winter_2003_(cropped).JPG | CC BY-SA 3.0 |
+| concepts/distraction-theft | Policemen apprehend a pickpocket taking a license from a pub Wellcome V0019439.jpg | ? | https://commons.wikimedia.org/wiki/File:Policemen_apprehend_a_pickpocket_taking_a_license_from_a_pub_Wellcome_V0019439.jpg | CC BY 4.0 |
+| concepts/jet-lag-light-timing | Reloxos no Parque do Pasatempo, Betanzos edit.jpg | Óscar  (xindilo/fotosderianxo) | https://commons.wikimedia.org/wiki/File:Reloxos_no_Parque_do_Pasatempo,_Betanzos_edit.jpg | CC BY-SA 2.0 |
+| concepts/overtourism | Trevi fountain with crowds.jpg | ? | https://commons.wikimedia.org/wiki/File:Trevi_fountain_with_crowds.jpg | Public domain |
+| concepts/hub-and-spoke-travel | Florence Collage.png | Rémy Lee | https://commons.wikimedia.org/wiki/File:Florence_Collage.png | CC BY-SA 4.0 |
+| concepts/minimum-connection-time | LACMTA Orange Line Warner Ctr.JPG | Wt90401 at English Wikipedia | https://commons.wikimedia.org/wiki/File:LACMTA_Orange_Line_Warner_Ctr.JPG | CC BY-SA 3.0 |
+| concepts/carry-on-only-travel | 100 2902.JPG | A MAGIC | https://commons.wikimedia.org/wiki/File:100_2902.JPG | CC BY-SA 3.0 |
+| concepts/cooper-color-code-awareness | Price Building illuminated at night in Quebec City.jpg | Wilfredo Rodríguez (Wilfredor) | https://commons.wikimedia.org/wiki/File:Price_Building_illuminated_at_night_in_Quebec_City.jpg | CC0 |
+| concepts/climb-high-sleep-low | Altitude Sickness Warning.jpg | Sistak | https://commons.wikimedia.org/wiki/File:Altitude_Sickness_Warning.jpg | CC BY-SA 2.0 |
+| concepts/individualism-vs-collectivism | Network (22612) - The Noun Project - black.svg | Ann Fandrey | https://commons.wikimedia.org/wiki/File:Network_(22612)_-_The_Noun_Project_-_black.svg | CC0 |
+| concepts/daily-stand-up | Scrum Agile events.png | Stefan Morcov | https://commons.wikimedia.org/wiki/File:Scrum_Agile_events.png | CC BY-SA 4.0 |
+| concepts/hippo-highest-paid-persons-opinion | Selection - Digital Preservation.png | Jørgen Stamp | https://commons.wikimedia.org/wiki/File:Selection_-_Digital_Preservation.png | CC BY 2.5 dk |
+| concepts/pre-wiring | Occupy Wall Street Washington Square Park 2011 Shankbone.JPG | David Shankbone | https://commons.wikimedia.org/wiki/File:Occupy_Wall_Street_Washington_Square_Park_2011_Shankbone.JPG | CC BY 3.0 |
+| concepts/cost-of-a-meeting | Sitzung von Wiki Loves Broadcast im Kontor Hamburg.jpg | Wikiolo | https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg | CC BY-SA 4.0 |
+| concepts/core-hours | Woman stretches at home office desk while working on laptop.jpg | Shixart1985 | https://commons.wikimedia.org/wiki/File:Woman_stretches_at_home_office_desk_while_working_on_laptop.jpg | CC BY 2.0 |
+| concepts/overcommunicate-remote | Stephen Avenue 3.jpg | https://commons.wikimedia.org/wiki/User:Thivierr | https://commons.wikimedia.org/wiki/File:Stephen_Avenue_3.jpg | CC BY-SA 3.0 |
+| concepts/virtual-watercooler | Clickon Water Dispenser.jpg | Kskhh | https://commons.wikimedia.org/wiki/File:Clickon_Water_Dispenser.jpg | CC BY-SA 4.0 |
+| concepts/right-to-disconnect | Annual working time in OECD.svg | Yuasan | https://commons.wikimedia.org/wiki/File:Annual_working_time_in_OECD.svg | CC0 |
+| concepts/assume-positive-intent | The suspect, identified only by his surname Lee, who was released from the Seoul Detention Center, claimed suspicions about the case to Agence France-Presse (AFP), which reported the case to French-speaking countries, sent by South Kore.png | Guillaume Lavallée, correspondant de l'Agence France-Presse (AFP) en Corée du Sud | https://commons.wikimedia.org/wiki/File:The_suspect,_identified_only_by_his_surname_Lee,_who_was_released_from_the_Seoul_Detention_Center,_claimed_suspicions_about_the_case_to_Agence_France-Presse_(AFP),_which_reported_the_case_to_French-speaking_countries,_sent_by_South_Kore.png | CC BY-SA 4.0 |
+| concepts/ask-forgiveness-not-permission | Commodore Grace M. Hopper, USN (covered) head and shoulders crop.jpg | James S. Davis | https://commons.wikimedia.org/wiki/File:Commodore_Grace_M._Hopper,_USN_(covered)_head_and_shoulders_crop.jpg | Public domain |
+| concepts/passive-aggressive-communication | High-grade Moral Imbecile D.jpg | Martin W. Barr | https://commons.wikimedia.org/wiki/File:High-grade_Moral_Imbecile_D.jpg | Public domain |
+| concepts/idiosyncrasy-credits | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/givers-takers-matchers | Adam Grant at the 2023 World Economic Forum (52693537938).jpg | Foundations World Economic Forum | https://commons.wikimedia.org/wiki/File:Adam_Grant_at_the_2023_World_Economic_Forum_(52693537938).jpg | CC BY 2.0 |
+| concepts/extreme-ownership | Jocko-Willink-SEAL.jpg | U.S. Navy | https://commons.wikimedia.org/wiki/File:Jocko-Willink-SEAL.jpg | Public domain |
+| concepts/no-asshole-rule | Bob Sutton.jpg | Eugene Kim | https://commons.wikimedia.org/wiki/File:Bob_Sutton.jpg | CC BY 2.0 |
+| concepts/check-in-round | Sitzung von Wiki Loves Broadcast im Kontor Hamburg.jpg | Wikiolo | https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg | CC BY-SA 4.0 |
+| concepts/paper-trail | Audit Cycle.jpg | Agasthya1992 | https://commons.wikimedia.org/wiki/File:Audit_Cycle.jpg | CC BY-SA 3.0 |
+| concepts/decision-log | Selection - Digital Preservation.png | Jørgen Stamp | https://commons.wikimedia.org/wiki/File:Selection_-_Digital_Preservation.png | CC BY 2.5 dk |
+| concepts/personal-user-manual | Stephen Avenue 3.jpg | https://commons.wikimedia.org/wiki/User:Thivierr | https://commons.wikimedia.org/wiki/File:Stephen_Avenue_3.jpg | CC BY-SA 3.0 |
+| concepts/rag-status | Traffic lights showing red, amber and green in Pershore - geograph.org.uk - 4248772.jpg | Jaggery | https://commons.wikimedia.org/wiki/File:Traffic_lights_showing_red,_amber_and_green_in_Pershore_-_geograph.org.uk_-_4248772.jpg | CC BY-SA 2.0 |
+| concepts/timeboxing-a-discussion | Sitzung von Wiki Loves Broadcast im Kontor Hamburg.jpg | Wikiolo | https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg | CC BY-SA 4.0 |
+| concepts/elephant-in-the-room | Elephant's tea party, Robur Tea Room, Sydney, 24 March 1939 - Sam Hood (3529604677).jpg | Sam Hood | https://commons.wikimedia.org/wiki/File:Elephant%27s_tea_party,_Robur_Tea_Room,_Sydney,_24_March_1939_-_Sam_Hood_(3529604677).jpg | Public domain |
+| concepts/firefighting-culture | Rescue workers near the semi-collapsed ten-story Uranus Building on Xuanyuan Road after the 2024 Hualien earthquake.jpg | 總統府 / Official Photo by Shufu Liu / Office of the President
+
+Perspective correction made by Basile Morin from the original version. | https://commons.wikimedia.org/wiki/File:Rescue_workers_near_the_semi-collapsed_ten-story_Uranus_Building_on_Xuanyuan_Road_after_the_2024_Hualien_earthquake.jpg | CC BY 2.0 |
+| concepts/follow-the-sun-handoff | World1074-(12-5L-37-5R).jpg | ? | https://commons.wikimedia.org/wiki/File:World1074-(12-5L-37-5R).jpg | CC BY-SA 3.0 |
+| concepts/swarming | Pushing van together (cropped).jpg | Clear Path International | https://commons.wikimedia.org/wiki/File:Pushing_van_together_(cropped).jpg | CC BY 2.0 |
+| concepts/team-huddle | Army vs. Air Force football 2021 21 (Army huddle).jpg | Michael Barera | https://commons.wikimedia.org/wiki/File:Army_vs._Air_Force_football_2021_21_(Army_huddle).jpg | CC BY-SA 4.0 |
+| concepts/swift-trust | TOMCAR Wiki Movies.jpg | Kellyharkins14, TOMCAR | https://commons.wikimedia.org/wiki/File:TOMCAR_Wiki_Movies.jpg | CC BY-SA 4.0 |
+| concepts/shared-mental-model | Pushing van together (cropped).jpg | Clear Path International | https://commons.wikimedia.org/wiki/File:Pushing_van_together_(cropped).jpg | CC BY 2.0 |
+| concepts/equal-airtime | CI types1s 2.jpg | Olga Generozova | https://commons.wikimedia.org/wiki/File:CI_types1s_2.jpg | CC BY 2.5 |
+| concepts/read-the-room | Panorama - Extinction Rebellion meeting in Treasury Gardens Melbourne - IMG 4387 - IMG 4388 (47440874011).jpg | Takver from Australia | https://commons.wikimedia.org/wiki/File:Panorama_-_Extinction_Rebellion_meeting_in_Treasury_Gardens_Melbourne_-_IMG_4387_-_IMG_4388_(47440874011).jpg | CC BY-SA 2.0 |
+| concepts/coalition-building | Secretary Kerry, Fellow ASEAN Foreign Ministers, Engage in 'ASEAN Handshake' Before Meeting in Burma.jpg | U.S. Department of State | https://commons.wikimedia.org/wiki/File:Secretary_Kerry,_Fellow_ASEAN_Foreign_Ministers,_Engage_in_%27ASEAN_Handshake%27_Before_Meeting_in_Burma.jpg | Public domain |
+| concepts/hidden-agenda | Horrors of the Irish-union; -botheration of poor Pat -or- a whisper across the Channel (BM 1851,0901.955).jpg | Print made by: James Gillray
+
+Published by: Hannah Humphrey | https://commons.wikimedia.org/wiki/File:Horrors_of_the_Irish-union;_-botheration_of_poor_Pat_-or-_a_whisper_across_the_Channel_(BM_1851,0901.955).jpg | Public domain |
+| concepts/bring-solutions-not-problems | Noun Brain Nithinan 2452319.svg | Nithinan Tatah, TH | https://commons.wikimedia.org/wiki/File:Noun_Brain_Nithinan_2452319.svg | CC BY 4.0 |
+| concepts/decide-discuss-inform | Sitzung von Wiki Loves Broadcast im Kontor Hamburg.jpg | Wikiolo | https://commons.wikimedia.org/wiki/File:Sitzung_von_Wiki_Loves_Broadcast_im_Kontor_Hamburg.jpg | CC BY-SA 4.0 |
+| concepts/one-remote-all-remote | Teliris VL Modular.JPG | Fuelrefuel | https://commons.wikimedia.org/wiki/File:Teliris_VL_Modular.JPG | CC BY-SA 3.0 |
+| concepts/dedicated-workspace | Marsham Street.jpg | Steve Cadman | https://commons.wikimedia.org/wiki/File:Marsham_Street.jpg | CC BY-SA 2.0 |
+| concepts/fake-commute | Peking Radfahrer-20071021-RM-090349.jpg | Ermell | https://commons.wikimedia.org/wiki/File:Peking_Radfahrer-20071021-RM-090349.jpg | CC BY-SA 4.0 |
+| concepts/async-video-updates | Adjusting photo with levels.ogv | No machine-readable author provided. OsvaldoGago assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Adjusting_photo_with_levels.ogv | CC BY-SA 3.0 |
+| concepts/emoji-acknowledgment | Popular Emoji Groups Noto Color Emoji.svg | Google | https://commons.wikimedia.org/wiki/File:Popular_Emoji_Groups_Noto_Color_Emoji.svg | OFL |
+| concepts/default-to-public-channels | LIS SidebarPicture.png | Diliff, University of Texas at Arlington Photograph Collection, 钉钉, Ninaras | https://commons.wikimedia.org/wiki/File:LIS_SidebarPicture.png | CC BY-SA 4.0 |
+| concepts/kickoff-meeting | 2023 RWC Project Planning Meeting in Fez.jpg | Rachidourkia | https://commons.wikimedia.org/wiki/File:2023_RWC_Project_Planning_Meeting_in_Fez.jpg | CC BY-SA 4.0 |
+| concepts/virtual-coworking | Coworking space S2M Utrecht, the Netherlands.jpg | 21st Innovator | https://commons.wikimedia.org/wiki/File:Coworking_space_S2M_Utrecht,_the_Netherlands.jpg | CC0 |
+| concepts/match-your-bosss-style | Talk it over with your boss - NARA - 535313.jpg | Unknown authorUnknown author or not provided | https://commons.wikimedia.org/wiki/File:Talk_it_over_with_your_boss_-_NARA_-_535313.jpg | Public domain |
+| concepts/weaponized-incompetence | Manufacture of needles Wellcome V0023631.jpg | ? | https://commons.wikimedia.org/wiki/File:Manufacture_of_needles_Wellcome_V0023631.jpg | CC BY 4.0 |
+| concepts/three-message-rule | Gossip-chat.png | Yesenia Estrella | https://commons.wikimedia.org/wiki/File:Gossip-chat.png | GPL |
+| concepts/define-what-success-looks-like | Discussing the completion of the Bay Hill Senior Enlisted Housing Project -- Guantanamo.jpg | Megan Burnham | https://commons.wikimedia.org/wiki/File:Discussing_the_completion_of_the_Bay_Hill_Senior_Enlisted_Housing_Project_--_Guantanamo.jpg | Public domain |
+| concepts/team-wins-wall | Pushing van together (cropped).jpg | Clear Path International | https://commons.wikimedia.org/wiki/File:Pushing_van_together_(cropped).jpg | CC BY 2.0 |
+| concepts/decide-by-date | Selection - Digital Preservation.png | Jørgen Stamp | https://commons.wikimedia.org/wiki/File:Selection_-_Digital_Preservation.png | CC BY 2.5 dk |
+| concepts/cone-of-uncertainty | Front doors in a home improvement store in the US 2.jpg | Stilfehler | https://commons.wikimedia.org/wiki/File:Front_doors_in_a_home_improvement_store_in_the_US_2.jpg | CC BY-SA 4.0 |
+| concepts/critical-chain | VA One AE Preliminary Project Timeline 2001-02.jpg | VA Enterprise Architecture Innovation Team | https://commons.wikimedia.org/wiki/File:VA_One_AE_Preliminary_Project_Timeline_2001-02.jpg | Public domain |
+| concepts/risk-matrix | Risk and Control Impact Assessment.JPG | QuiteUnusual | https://commons.wikimedia.org/wiki/File:Risk_and_Control_Impact_Assessment.JPG | CC0 |
+| concepts/four-risk-responses | ISS impact risk.jpg | National Aeronautics and Space Administration (NASA):
+
+NASA Johnson Space Center
+Orbital Debris Program Office | https://commons.wikimedia.org/wiki/File:ISS_impact_risk.jpg | Public domain |
+| concepts/bus-factor | Bus accident.jpg | Mutasim0hourani | https://commons.wikimedia.org/wiki/File:Bus_accident.jpg | CC BY-SA 3.0 |
+| concepts/do-confirm-checklist | The checklist for the composting (6881977059).jpg | SuSanA Secretariat | https://commons.wikimedia.org/wiki/File:The_checklist_for_the_composting_(6881977059).jpg | CC BY 2.0 |
+| concepts/gold-plating | Gilded frame being burnished with agate tool.jpg | Juangonzalez64 at English Wikipedia | https://commons.wikimedia.org/wiki/File:Gilded_frame_being_burnished_with_agate_tool.jpg | Public domain |
+| concepts/open-loops | Notebook with pen, August, 2019.jpg | Phil Slattery | https://commons.wikimedia.org/wiki/File:Notebook_with_pen,_August,_2019.jpg | CC BY-SA 4.0 |
+| concepts/fixed-date-flexible-scope | Hip, Hip, Hurrah! Artists’ Party, Skagen (Peder Severin Krøyer) - Gothenburg Museum of Art - F 62.tif | Peder Severin Krøyer | https://commons.wikimedia.org/wiki/File:Hip,_Hip,_Hurrah!_Artists%E2%80%99_Party,_Skagen_(Peder_Severin_Kr%C3%B8yer)_-_Gothenburg_Museum_of_Art_-_F_62.tif | Public domain |
+| concepts/handoff-notes | Siam lilacpoint.jpg | Karin Langner-Bahmann, upload von Martin Bahmann | https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg | CC BY-SA 3.0 |
+| concepts/dry-run | Snow White - Dress Rehearsal.jpg | Fabrice Florin | https://commons.wikimedia.org/wiki/File:Snow_White_-_Dress_Rehearsal.jpg | CC BY-SA 2.0 |
+| concepts/change-one-thing-at-a-time | WiFi Logo.svg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:WiFi_Logo.svg | Public domain |
+| concepts/reproduce-the-problem | Brake pad.jpg | A7N8X | https://commons.wikimedia.org/wiki/File:Brake_pad.jpg | CC BY-SA 3.0 |
+| concepts/last-known-good | HP Laserjet 5 DN 1.jpg | Thiemo Schuff | https://commons.wikimedia.org/wiki/File:HP_Laserjet_5_DN_1.jpg | CC BY-SA 3.0 de |
+| concepts/check-the-obvious-first | Tricklestar Plug Strip.jpg | SurgeIntern | https://commons.wikimedia.org/wiki/File:Tricklestar_Plug_Strip.jpg | CC BY-SA 4.0 |
+| concepts/work-breakdown-structure | Work Breakdown Structure of Aircraft System.jpg | US gov | https://commons.wikimedia.org/wiki/File:Work_Breakdown_Structure_of_Aircraft_System.jpg | Public domain |
+| concepts/messy-middle | Madame de Pompadour.jpg | François Boucher | https://commons.wikimedia.org/wiki/File:Madame_de_Pompadour.jpg | Public domain |
+| concepts/approach-vs-avoidance-goals | Schoolgirls in Bamozai.JPG | Capt. John Severns, U.S. Air Force | https://commons.wikimedia.org/wiki/File:Schoolgirls_in_Bamozai.JPG | Public domain |
+| concepts/long-lead-items | Passports-assorted.jpg | Normadic at English Wikipedia, User:Quistnix, बिजय पोख्रेल, and the PRC Government (as indicated in the file for the PRC passport) | https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg | CC BY-SA 4.0 |
+| concepts/contingency-reserve | Hindu wedding rituals b (cropped).jpg | Will | https://commons.wikimedia.org/wiki/File:Hindu_wedding_rituals_b_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/first-night-box | The Movings by Louis-Léopold Boilly.jpg | Louis-Léopold Boilly | https://commons.wikimedia.org/wiki/File:The_Movings_by_Louis-L%C3%A9opold_Boilly.jpg | Public domain |
+| concepts/purge-before-you-pack | Basement before.jpg | No machine-readable author provided. Rfein1~commonswiki assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Basement_before.jpg | Public domain |
+| concepts/anchor-activity | Colosseo 2020.jpg | FeaturedPics | https://commons.wikimedia.org/wiki/File:Colosseo_2020.jpg | CC BY-SA 4.0 |
+| concepts/day-of-point-person | Wedding planner.jpg | Francisco Osorio from Santiago, Chile | https://commons.wikimedia.org/wiki/File:Wedding_planner.jpg | CC BY 2.0 |
+| concepts/run-of-show | Stockholm Mae Westival group 1993.jpg | Tobias Hylander on Stage Freight assignment for LJP | https://commons.wikimedia.org/wiki/File:Stockholm_Mae_Westival_group_1993.jpg | Public domain |
+| concepts/guest-list-tiers | Hindu wedding rituals b (cropped).jpg | Will | https://commons.wikimedia.org/wiki/File:Hindu_wedding_rituals_b_(cropped).jpg | CC BY-SA 2.0 |
+| concepts/daily-spending-cap | Brooklyn Museum - Comme Sisyphe - Honoré Daumier.jpg | Honoré Daumier | https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Comme_Sisyphe_-_Honor%C3%A9_Daumier.jpg | Public domain |
+| concepts/digital-copies-of-key-documents | Passports-assorted.jpg | Normadic at English Wikipedia, User:Quistnix, बिजय पोख्रेल, and the PRC Government (as indicated in the file for the PRC passport) | https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg | CC BY-SA 4.0 |
+| concepts/estimate-by-analogy | Candy corn contest jar.jpg | Apneet Jolly | https://commons.wikimedia.org/wiki/File:Candy_corn_contest_jar.jpg | CC BY 2.0 |
+| concepts/estimate-the-pieces | Candy corn contest jar.jpg | Apneet Jolly | https://commons.wikimedia.org/wiki/File:Candy_corn_contest_jar.jpg | CC BY 2.0 |
+| concepts/lead-time-vs-work-time | Atua Kosua shrine4.jpg | Shahadusadik | https://commons.wikimedia.org/wiki/File:Atua_Kosua_shrine4.jpg | CC BY-SA 4.0 |
+| concepts/done-is-better-than-perfect | Stanley Kubrick in Dr. Strangelove Trailer (4) Cropped.jpg | Columbia Pictures | https://commons.wikimedia.org/wiki/File:Stanley_Kubrick_in_Dr._Strangelove_Trailer_(4)_Cropped.jpg | Public domain |
+| concepts/swatch-test | Multicolored tempera paints.jpg | Joyful spherical creature | https://commons.wikimedia.org/wiki/File:Multicolored_tempera_paints.jpg | CC BY-SA 4.0 |
+| concepts/known-unknowns | Defense.gov News Photo 020221-D-9880W-080.jpg | R. D. Ward | https://commons.wikimedia.org/wiki/File:Defense.gov_News_Photo_020221-D-9880W-080.jpg | Public domain |
+| concepts/lessons-learned-log | Woman writing on a notebook with a pen.jpg | Kristin Hardwick | https://commons.wikimedia.org/wiki/File:Woman_writing_on_a_notebook_with_a_pen.jpg | CC0 |
+| concepts/go-no-go-checkpoint | NASA seal.svg | The original uploader was Vargklo at English Wikipedia. | https://commons.wikimedia.org/wiki/File:NASA_seal.svg | Public domain |
+| concepts/rollback-plan | Wikipedia homepage on a large Android phone, 2015-04-16.jpg | Sage Ross | https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg | CC BY-SA 4.0 |
+| concepts/tripwires | TWS 295 Sirens, Saudi Arabia Warning System.jpg | Hssengineering | https://commons.wikimedia.org/wiki/File:TWS_295_Sirens,_Saudi_Arabia_Warning_System.jpg | CC BY-SA 4.0 |
+| concepts/process-of-elimination-fixes | Wikipedia homepage on a large Android phone, 2015-04-16.jpg | Sage Ross | https://commons.wikimedia.org/wiki/File:Wikipedia_homepage_on_a_large_Android_phone,_2015-04-16.jpg | CC BY-SA 4.0 |
+| concepts/drop-dead-date | Wedding-invitation-cards.jpg | ? | https://commons.wikimedia.org/wiki/File:Wedding-invitation-cards.jpg | CC BY-SA 3.0 |
+| concepts/rolling-wave-planning | The Shell of the White House during the Renovation-05-17-1950 b.jpg | Abbie Rowe | https://commons.wikimedia.org/wiki/File:The_Shell_of_the_White_House_during_the_Renovation-05-17-1950_b.jpg | Public domain |
+| concepts/task-dependencies | Pert chart colored.svg | Pert_chart_colored.gif: Original uploader was Jeremykemp at en.wikipedia
+derivative work: Rehua (talk) | https://commons.wikimedia.org/wiki/File:Pert_chart_colored.svg | Public domain |
+| concepts/spot-the-difference | WiFi Logo.svg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:WiFi_Logo.svg | Public domain |
+| concepts/decision-deadline | Selection - Digital Preservation.png | Jørgen Stamp | https://commons.wikimedia.org/wiki/File:Selection_-_Digital_Preservation.png | CC BY 2.5 dk |
+| concepts/standard-operating-procedure | The checklist for the composting (6881977059).jpg | SuSanA Secretariat | https://commons.wikimedia.org/wiki/File:The_checklist_for_the_composting_(6881977059).jpg | CC BY 2.0 |
+| concepts/refundable-first | Livorno - Hotel Palazzo - 2025-09-29 20-09-38 001.jpg | Terragio67 | https://commons.wikimedia.org/wiki/File:Livorno_-_Hotel_Palazzo_-_2025-09-29_20-09-38_001.jpg | CC BY-SA 4.0 |
+| concepts/last-responsible-moment | Julien Demenagement 1876.jpg | Henri Julien (1852-1908) | https://commons.wikimedia.org/wiki/File:Julien_Demenagement_1876.jpg | Public domain |
+| concepts/measure-twice-cut-once | Tape Measure 25' Klein Tools.jpg | Klein Tools | https://commons.wikimedia.org/wiki/File:Tape_Measure_25%27_Klein_Tools.jpg | CC BY-SA 4.0 |
+| concepts/expected-vs-actual | Print, ticket, advertisement, trade-card, poster (BM C,2.1787-1791).jpg | ? | https://commons.wikimedia.org/wiki/File:Print,_ticket,_advertisement,_trade-card,_poster_(BM_C,2.1787-1791).jpg | Public domain |
+| concepts/one-sentence-problem-statement | Noun Brain Nithinan 2452319.svg | Nithinan Tatah, TH | https://commons.wikimedia.org/wiki/File:Noun_Brain_Nithinan_2452319.svg | CC BY 4.0 |
+| concepts/change-order | Responsive Web Design for Desktop, Notebook, Tablet and Mobile Phone.png | Muhammad Rafizeldi (MRafizeldi) | https://commons.wikimedia.org/wiki/File:Responsive_Web_Design_for_Desktop,_Notebook,_Tablet_and_Mobile_Phone.png | CC BY-SA 3.0 |
+| concepts/kill-fee | Photographer taking a group photograph of smiling students in front of the Tokyo station, Marunouchi, Japan.jpg | Basile Morin | https://commons.wikimedia.org/wiki/File:Photographer_taking_a_group_photograph_of_smiling_students_in_front_of_the_Tokyo_station,_Marunouchi,_Japan.jpg | CC BY-SA 4.0 |
+| concepts/upfront-deposit | Wedding cake with pillar supports, 2009.jpg | shine oa | https://commons.wikimedia.org/wiki/File:Wedding_cake_with_pillar_supports,_2009.jpg | CC BY 2.0 |
+| concepts/net-30-payment-terms | The American annual of photography (1914) (14778194054).jpg | Richard Trotter Jeffcott
+
+(Internet Archive Book Images) | https://commons.wikimedia.org/wiki/File:The_American_annual_of_photography_(1914)_(14778194054).jpg | No restrictions |
+| concepts/late-payment-fee | 1908 postcard with calendar - Canada (obverse).jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:1908_postcard_with_calendar_-_Canada_(obverse).jpg | Public domain |
+| concepts/statement-of-work | Pen used by President Calvin Coolidge to sign the Contract Air Mail Act of 1925.jpg | Smithsonian Institution | https://commons.wikimedia.org/wiki/File:Pen_used_by_President_Calvin_Coolidge_to_sign_the_Contract_Air_Mail_Act_of_1925.jpg | CC BY-SA 4.0 |
+| concepts/hourly-rate-trap | Jim's Art Desk (4462910289).jpg | FontShop from USA | https://commons.wikimedia.org/wiki/File:Jim%27s_Art_Desk_(4462910289).jpg | CC BY 2.0 |
+| concepts/flat-project-fee | Plumber at work.jpg | photo taken by flickr user rick | https://commons.wikimedia.org/wiki/File:Plumber_at_work.jpg | CC BY 2.0 |
+| concepts/tax-set-aside | Form 4868, 2010, with pen glasses phone.jpg | MoneyBlogNewz | https://commons.wikimedia.org/wiki/File:Form_4868,_2010,_with_pen_glasses_phone.jpg | CC BY 2.0 |
+| concepts/quarterly-estimated-taxes | Seal of the United States Internal Revenue Service.svg | U.S. Government | https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Internal_Revenue_Service.svg | Public domain |
+| concepts/feast-or-famine-cycle | Videographer-using-DSLR.jpg | Fvvdge | https://commons.wikimedia.org/wiki/File:Videographer-using-DSLR.jpg | CC BY-SA 4.0 |
+| concepts/separate-business-account | Account at financial institution, World, 2024 (cropped).svg | Global Findex Database - World Bank (2026) – processed by Our World in Data | https://commons.wikimedia.org/wiki/File:Account_at_financial_institution,_World,_2024_(cropped).svg | CC BY 4.0 |
+| concepts/profit-first | Belgium 2013 (11620905224).jpg | Bryan Ledgard | https://commons.wikimedia.org/wiki/File:Belgium_2013_(11620905224).jpg | CC BY 2.0 |
+| concepts/owners-pay | Archives of American Art - Richard H. Jansen - 2178.jpg | ? | https://commons.wikimedia.org/wiki/File:Archives_of_American_Art_-_Richard_H._Jansen_-_2178.jpg | Public domain |
+| concepts/warm-outreach | The cost of It - Murphy Varnish Co. ad by John Emory Powers.png | Copywriter: John E. Powers | https://commons.wikimedia.org/wiki/File:The_cost_of_It_-_Murphy_Varnish_Co._ad_by_John_Emory_Powers.png | Public domain |
+| concepts/discovery-call | Hollister, Trinity Leeds (12th April 2014).JPG | Mtaylor848 | https://commons.wikimedia.org/wiki/File:Hollister,_Trinity_Leeds_(12th_April_2014).JPG | CC BY-SA 3.0 |
+| concepts/proposal-follow-up | Hollister, Trinity Leeds (12th April 2014).JPG | Mtaylor848 | https://commons.wikimedia.org/wiki/File:Hollister,_Trinity_Leeds_(12th_April_2014).JPG | CC BY-SA 3.0 |
+| concepts/case-study-portfolio | Foodfotografie photokina 20080925.jpg | Elke Wetzig (Elya (talk)) | https://commons.wikimedia.org/wiki/File:Foodfotografie_photokina_20080925.jpg | CC BY-SA 3.0 |
+| concepts/annual-rate-increase | World inflation rate.png | Justin Liu (JJLiu112) | https://commons.wikimedia.org/wiki/File:World_inflation_rate.png | CC0 |
+| concepts/firing-a-client | Market Scene with Vendor and Customers - Zacatlan - Puebla - Mexico (52208328324).jpg | Adam Jones from Kelowna, BC, Canada | https://commons.wikimedia.org/wiki/File:Market_Scene_with_Vendor_and_Customers_-_Zacatlan_-_Puebla_-_Mexico_(52208328324).jpg | CC BY 2.0 |
+| concepts/rush-fee | Charles V ordonnant la traduction d'Aristote copy.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Charles_V_ordonnant_la_traduction_d%27Aristote_copy.jpg | Public domain |
+| concepts/underpromise-overdeliver | Pizza delivery rider.jpg | Michael Coghlan | https://commons.wikimedia.org/wiki/File:Pizza_delivery_rider.jpg | CC BY-SA 2.0 |
+| concepts/service-recovery-paradox | Filling out a form (9787696074).jpg | Oregon Department of Transportation | https://commons.wikimedia.org/wiki/File:Filling_out_a_form_(9787696074).jpg | CC BY 2.0 |
+| concepts/productized-service | The cost of It - Murphy Varnish Co. ad by John Emory Powers.png | Copywriter: John E. Powers | https://commons.wikimedia.org/wiki/File:The_cost_of_It_-_Murphy_Varnish_Co._ad_by_John_Emory_Powers.png | Public domain |
+| concepts/pre-selling | Sourdough Bread Loaf.jpg | Agelaia | https://commons.wikimedia.org/wiki/File:Sourdough_Bread_Loaf.jpg | CC BY 4.0 |
+| concepts/invoice-immediately | Cementerio, Tulcán, Ecuador, 2015-07-21, DD 60.JPG | Diego Delso | https://commons.wikimedia.org/wiki/File:Cementerio,_Tulc%C3%A1n,_Ecuador,_2015-07-21,_DD_60.JPG | CC BY-SA 4.0 |
+| concepts/sole-proprietor-vs-llc | Society.svg | Original:  MisterMatt Vector:  MesserWoland | https://commons.wikimedia.org/wiki/File:Society.svg | CC BY-SA 3.0 |
+| concepts/work-for-hire | Intellectual property Noun project.svg | Arthur Shlain | https://commons.wikimedia.org/wiki/File:Intellectual_property_Noun_project.svg | CC BY 3.0 |
+| concepts/revision-limits | Swarajati Timeline – Editing Files (4).jpg | Kinanthi Nugroho | https://commons.wikimedia.org/wiki/File:Swarajati_Timeline_%E2%80%93_Editing_Files_(4).jpg | CC BY-SA 3.0 |
+| concepts/deductible-business-expenses | Serial Podcast.jpg | Casey Fiesler from Atlanta | https://commons.wikimedia.org/wiki/File:Serial_Podcast.jpg | CC BY 2.0 |
+| concepts/monthly-bookkeeping | Jan Lievens (Dutch - Prince Charles Louis of the Palatinate with his Tutor Wolrad von Plessen in Historical Dress - Google Art Project.jpg | Jan Lievens (Dutch, 1607 - 1674) (1607 - 1674) – artist (Dutch) Details on Google Art Project | https://commons.wikimedia.org/wiki/File:Jan_Lievens_(Dutch_-_Prince_Charles_Louis_of_the_Palatinate_with_his_Tutor_Wolrad_von_Plessen_in_Historical_Dress_-_Google_Art_Project.jpg | Public domain |
+| concepts/cost-plus-pricing | LA2 Skultuna kontorsljusstake.jpg | LA2 | https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg | CC BY-SA 3.0 |
+| concepts/client-onboarding-questionnaire | Wedding planner.jpg | Francisco Osorio from Santiago, Chile | https://commons.wikimedia.org/wiki/File:Wedding_planner.jpg | CC BY 2.0 |
+| concepts/project-handoff | Kundenkarten.JPG | User:Mattes | https://commons.wikimedia.org/wiki/File:Kundenkarten.JPG | Public domain |
+| concepts/single-point-of-contact | Filling out a form (9787696074).jpg | Oregon Department of Transportation | https://commons.wikimedia.org/wiki/File:Filling_out_a_form_(9787696074).jpg | CC BY 2.0 |
+| concepts/dormant-client-reactivation | Kundenkarten.JPG | User:Mattes | https://commons.wikimedia.org/wiki/File:Kundenkarten.JPG | Public domain |
+| concepts/last-method-complaints | Filling out a form (9787696074).jpg | Oregon Department of Transportation | https://commons.wikimedia.org/wiki/File:Filling_out_a_form_(9787696074).jpg | CC BY 2.0 |
+| concepts/milestone-billing | Desenho de um marco no PrjetctLibre.png | Xexeo | https://commons.wikimedia.org/wiki/File:Desenho_de_um_marco_no_PrjetctLibre.png | CC BY-SA 4.0 |
+| concepts/client-breakup-email | Evolution 36 mail.png | AlexanderVanLoon | https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png | CC BY-SA 3.0 |
+| concepts/contract-red-flags | Searchbar compare showing problem with magnifying glass.png | Jason Quinn | https://commons.wikimedia.org/wiki/File:Searchbar_compare_showing_problem_with_magnifying_glass.png | CC BY-SA 3.0 |
+| concepts/professional-liability-insurance | Coast review (1910) (14760820941).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Coast_review_(1910)_(14760820941).jpg | No restrictions |
+| concepts/first-contact-resolution | Police contact centre 1970.jpg | West Midlands Police | https://commons.wikimedia.org/wiki/File:Police_contact_centre_1970.jpg | CC BY-SA 2.0 |
+| concepts/canned-responses | Shopping online with bank card.jpg | Bogdan Hoyaux / European Commission | https://commons.wikimedia.org/wiki/File:Shopping_online_with_bank_card.jpg | CC BY 4.0 |
+| concepts/rate-card | 1916 Griffith and Turner Co. - farm and garden supplies (1916) (14580164387).jpg | Griffith and Turner Co;
+
+Henry G. Gilbert Nursery and Seed Trade Catalog Collection | https://commons.wikimedia.org/wiki/File:1916_Griffith_and_Turner_Co._-_farm_and_garden_supplies_(1916)_(14580164387).jpg | No restrictions |
+| concepts/decline-and-refer | Davidfoto.jpg | Juan Consuegra | https://commons.wikimedia.org/wiki/File:Davidfoto.jpg | CC BY-SA 3.0 |
+| concepts/socioemotional-selectivity-theory | LanghorneHildamary(1901-1999).jpg | Henryvowles | https://commons.wikimedia.org/wiki/File:LanghorneHildamary(1901-1999).jpg | CC BY-SA 4.0 |
+| concepts/positivity-effect-in-ageing | Elderly Couple Eating.jpg | Bill Branson | https://commons.wikimedia.org/wiki/File:Elderly_Couple_Eating.jpg | CC0 |
+| concepts/bridges-transition-model | Rogue River Oregon USA.jpg | Hamad Darwish from Medford, Oregon, USA | https://commons.wikimedia.org/wiki/File:Rogue_River_Oregon_USA.jpg | CC BY 2.0 |
+| concepts/life-review | Robert N. Butler 2004.jpg | National Institutes of Health | https://commons.wikimedia.org/wiki/File:Robert_N._Butler_2004.jpg | Public domain |
+| concepts/generativity | Erik Erikson.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Erik_Erikson.jpg | Public domain |
+| concepts/ego-integrity-vs-despair | Erik Erikson.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Erik_Erikson.jpg | Public domain |
+| concepts/reminiscence-bump | Lifespan Retrieval Curve.jpg | Psyc3330 w11 | https://commons.wikimedia.org/wiki/File:Lifespan_Retrieval_Curve.jpg | Public domain |
+| concepts/u-curve-of-happiness | GDP-vs-Happiness-and-gradient-within-countries.png | Max Roser | https://commons.wikimedia.org/wiki/File:GDP-vs-Happiness-and-gradient-within-countries.png | CC BY 4.0 |
+| concepts/cognitive-reserve | Paris - Playing chess at the Jardins du Luxembourg - 2966.jpg | Jorge Royan | https://commons.wikimedia.org/wiki/File:Paris_-_Playing_chess_at_the_Jardins_du_Luxembourg_-_2966.jpg | CC BY-SA 3.0 |
+| concepts/sandwich-generation | Albert Edelfelt - Going to the Christening (1880) (detail).jpg | Albert Edelfelt | https://commons.wikimedia.org/wiki/File:Albert_Edelfelt_-_Going_to_the_Christening_(1880)_(detail).jpg | Public domain |
+| concepts/caregiver-burnout | Man Stressed At Work.jpg | CIPHR Connect | https://commons.wikimedia.org/wiki/File:Man_Stressed_At_Work.jpg | CC BY 2.0 |
+| concepts/advance-directive | Shakespeare-Testament.jpg | William Shakespeare and unknown scribe | https://commons.wikimedia.org/wiki/File:Shakespeare-Testament.jpg | Public domain |
+| concepts/power-of-attorney | Power of attorney.jpg | James D. Sims | https://commons.wikimedia.org/wiki/File:Power_of_attorney.jpg | Public domain |
+| concepts/ambiguous-loss | Hands of elderly African-American woman, holding tin cup - DPLA - a7d4baa95bff010fe958eb7fbaf3cbb0.jpg | ? | https://commons.wikimedia.org/wiki/File:Hands_of_elderly_African-American_woman,_holding_tin_cup_-_DPLA_-_a7d4baa95bff010fe958eb7fbaf3cbb0.jpg | Public domain |
+| concepts/anticipatory-grief | Schnorr von Carolsfeld Bibel in Bildern 1860 103.png | Julius Schnorr von Carolsfeld | https://commons.wikimedia.org/wiki/File:Schnorr_von_Carolsfeld_Bibel_in_Bildern_1860_103.png | Public domain |
+| concepts/social-convoy-model | Nursing home.JPG | Thomas Bjørkan | https://commons.wikimedia.org/wiki/File:Nursing_home.JPG | CC BY-SA 3.0 |
+| concepts/encore-career | Alfred Boxall's Military Cross.jpg | Europeana staff photographer | https://commons.wikimedia.org/wiki/File:Alfred_Boxall%27s_Military_Cross.jpg | Public domain |
+| concepts/go-go-slow-go-no-go-years | These boots are made for walking - Flickr - brewbooks.jpg | brewbooks from near Seattle, USA | https://commons.wikimedia.org/wiki/File:These_boots_are_made_for_walking_-_Flickr_-_brewbooks.jpg | CC BY-SA 2.0 |
+| concepts/balanced-time-perspective | 51 Professor Zimbardo in Wrocław 2019 (cropped).jpg | Celina Strzelecka | https://commons.wikimedia.org/wiki/File:51_Professor_Zimbardo_in_Wroc%C5%82aw_2019_(cropped).jpg | CC BY-SA 4.0 |
+| concepts/role-exit | KN-C18657. Retirement Party for Secret Service Chief U. E. Baughman.jpg | Robert LeRoy Knudsen | https://commons.wikimedia.org/wiki/File:KN-C18657._Retirement_Party_for_Secret_Service_Chief_U._E._Baughman.jpg | Public domain |
+| concepts/possible-selves | Reflection Of Old Durbar Square in Bike Mirror.jpg | Touristvlogs | https://commons.wikimedia.org/wiki/File:Reflection_Of_Old_Durbar_Square_in_Bike_Mirror.jpg | CC BY-SA 4.0 |
+| concepts/empty-nest-transition | Baby Sofia.jpg | James.rybarsyk | https://commons.wikimedia.org/wiki/File:Baby_Sofia.jpg | CC BY-SA 4.0 |
+| concepts/age-stereotype-embodiment | Becca Levy.jpg | Guggenham | https://commons.wikimedia.org/wiki/File:Becca_Levy.jpg | CC0 |
+| concepts/compression-of-morbidity | St. Louis Cardinals owner, Helene Britton (left) with her mother, Sarah Robison, and an unidentified man walking along the warning track in Sportsman's Park.jpg | Russell Froelich | https://commons.wikimedia.org/wiki/File:St._Louis_Cardinals_owner,_Helene_Britton_(left)_with_her_mother,_Sarah_Robison,_and_an_unidentified_man_walking_along_the_warning_track_in_Sportsman%27s_Park.jpg | Public domain |
+| concepts/healthspan-vs-lifespan | Life expectancy UN map gradient 2023.png | Lady3mlnm | https://commons.wikimedia.org/wiki/File:Life_expectancy_UN_map_gradient_2023.png | CC0 |
+| concepts/death-cafe | Chocolate cake and Victoria sponge.jpg | Acabashi | https://commons.wikimedia.org/wiki/File:Chocolate_cake_and_Victoria_sponge.jpg | CC BY-SA 4.0 |
+| concepts/social-prescribing | Jed shed refurbishing.jpg | Victuallers | https://commons.wikimedia.org/wiki/File:Jed_shed_refurbishing.jpg | CC BY-SA 3.0 |
+| concepts/cantril-ladder | Girl of Vietnam.jpg | Bùi Linh Ngân from Hanoi, Vietnam | https://commons.wikimedia.org/wiki/File:Girl_of_Vietnam.jpg | CC BY 2.0 |
+| concepts/self-discrepancy-theory | Tory Higgins.jpg | Emily Nakkawita | https://commons.wikimedia.org/wiki/File:Tory_Higgins.jpg | CC BY-SA 4.0 |
+| concepts/aging-in-place | Center Blvd 48th Av td (2019-04-14) 06.jpg | Tdorante10 | https://commons.wikimedia.org/wiki/File:Center_Blvd_48th_Av_td_(2019-04-14)_06.jpg | CC BY-SA 4.0 |
+| concepts/swedish-death-cleaning | Swedish Death Cleaning.jpg | Alexa Likes | https://commons.wikimedia.org/wiki/File:Swedish_Death_Cleaning.jpg | CC BY 4.0 |
+| concepts/retirement-honeymoon-phase | Frosty morning on Headingley Golf Course - geograph.org.uk - 93192.jpg | Chris Heaton | https://commons.wikimedia.org/wiki/File:Frosty_morning_on_Headingley_Golf_Course_-_geograph.org.uk_-_93192.jpg | CC BY-SA 2.0 |
+| concepts/university-of-the-third-age | Ashs-learning-common-kauri.jpg | Mosborne01 | https://commons.wikimedia.org/wiki/File:Ashs-learning-common-kauri.jpg | CC BY-SA 3.0 |
+| concepts/loneliness-vs-social-isolation | Thoma Loneliness.jpg | Hans Thoma | https://commons.wikimedia.org/wiki/File:Thoma_Loneliness.jpg | Public domain |
+| concepts/counting-blessings-weekly | SonjaLyubomirsky.jpg | Shokc | https://commons.wikimedia.org/wiki/File:SonjaLyubomirsky.jpg | CC BY-SA 4.0 |
+| concepts/best-possible-self | Greek uc psi icon.svg | Mrmw | https://commons.wikimedia.org/wiki/File:Greek_uc_psi_icon.svg | Public domain |
+| concepts/regret-opportunity-principle | Maud-Muller-Brown.jpeg | John Gast, artist, after J.G. Brown | https://commons.wikimedia.org/wiki/File:Maud-Muller-Brown.jpeg | Public domain |
+| concepts/dual-process-model-of-grief | Grief - old woman (70-ies).jpg | Ion Chibzii from Chisinau. , Moldova. | https://commons.wikimedia.org/wiki/File:Grief_-_old_woman_(70-ies).jpg | CC BY-SA 2.0 |
+| concepts/continuity-theory-of-ageing | An elderly Tibetan women holding a prayer wheel on Lhasa, Barkhor.jpg | Luca Galuzzi (Lucag) | https://commons.wikimedia.org/wiki/File:An_elderly_Tibetan_women_holding_a_prayer_wheel_on_Lhasa,_Barkhor.jpg | CC BY-SA 2.5 |
+| concepts/activity-theory-of-ageing | Middlesex Seniors v Essex Seniors at Highgate CC 028.jpg | Acabashi | https://commons.wikimedia.org/wiki/File:Middlesex_Seniors_v_Essex_Seniors_at_Highgate_CC_028.jpg | CC BY-SA 4.0 |
+| concepts/soc-model-of-ageing | Arthur Rubinstein.jpg | Carl Van Vechten | https://commons.wikimedia.org/wiki/File:Arthur_Rubinstein.jpg | Public domain |
+| concepts/fluid-vs-crystallized-intelligence | Raymond Cattell.jpg | Cattell family | https://commons.wikimedia.org/wiki/File:Raymond_Cattell.jpg | CC BY-SA 3.0 |
+| concepts/redemption-sequence | Sunrise after storm over the Solent.jpg | Phil Sangwell | https://commons.wikimedia.org/wiki/File:Sunrise_after_storm_over_the_Solent.jpg | CC BY 2.0 |
+| concepts/digital-estate-planning | Footprints.png | Dulliman (retourched file) | https://commons.wikimedia.org/wiki/File:Footprints.png | CC0 |
+| concepts/palliative-vs-hospice-care | De Greeff Hospice House.jpg | SAMCSTL | https://commons.wikimedia.org/wiki/File:De_Greeff_Hospice_House.jpg | CC BY 3.0 |
+| concepts/respite-care | Flickr - Official U.S. Navy Imagery - Sailors visit the Singapore Cheshire Home Day Care Centre..jpg | Official Navy Page from United States of America
+
+MC3 Grant Wamack/U.S. Navy | https://commons.wikimedia.org/wiki/File:Flickr_-_Official_U.S._Navy_Imagery_-_Sailors_visit_the_Singapore_Cheshire_Home_Day_Care_Centre..jpg | Public domain |
+| concepts/disenfranchised-grief | Royal Wootton Bassett War Memorial, Wiltshire.jpg | Memorialman | https://commons.wikimedia.org/wiki/File:Royal_Wootton_Bassett_War_Memorial,_Wiltshire.jpg | CC BY-SA 4.0 |
+| concepts/intergenerational-programs | Out from the Darkness- An Autobiography Unfolding the Life Story and Singular Vicissitudes of a Scandinavian Bartimǽus (1890) (14579338818).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Out_from_the_Darkness-_An_Autobiography_Unfolding_the_Life_Story_and_Singular_Vicissitudes_of_a_Scandinavian_Bartim%C7%BDus_(1890)_(14579338818).jpg | No restrictions |

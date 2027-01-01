@@ -105,7 +105,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
     type Slide = { h?: string; k?: string; cover?: boolean; c?: boolean; t: string; cut?: { sep: string; min: number } };
-    type Item = { id: string; k: 's' | 'b' | 'c' | 'p'; slug: string; arc?: string[][]; ops?: string[]; tl?: string[]; pb?: string[]; ex?: string; why?: string; apply?: string[]; hook: string; desc: string; body?: string; concepts?: any[]; takeaways?: string[]; action?: string[]; short?: string; img: string; user: string; _s?: Slide[] };
+    type Item = { id: string; k: 's' | 'b' | 'c' | 'p'; slug: string; arc?: string[][]; ops?: string[]; tl?: string[]; pb?: string[]; ex?: string; why?: string; apply?: string[]; hook: string; title?: string; desc: string; body?: string; concepts?: any[]; takeaways?: string[]; action?: string[]; short?: string; img: string; user: string; _s?: Slide[] };
 
     const seen = new Set<string>(get('dl_seen', []));
     const liked = new Set<string>(get('dl_liked', []));
@@ -152,7 +152,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     const list = (xs: string[], f: (x: string, n: number) => string): Slide => ({ t: xs.map(f).join('\n'), cut: { sep: '\n', min: Math.min(2, xs.length) } });
     const kindLabel = (it: Item) => ({ s: 'Story', b: 'Book', c: 'Concept', p: 'Biography' })[it.k];
     const slides = (it: Item): Slide[] => (it._s ||= it.k === 's'
-      ? [{ t: it.hook, c: true }, ...chunk(it.body!)] // stories: hook right after the cover, centred
+      ? [{ t: it.title || it.hook, c: true }, ...chunk(it.body!)] // stories: hook right after the cover, centred
       : it.k === 'p'
       ? [...it.arc!.slice(0, 5).map(([era, k, t], n) => ({ h: `${['Roots & Formative Years', 'Education & Early Hustles', 'The First Breakthrough', 'The Defining Crisis', 'Reinvention & Peak Rise'][n]} · ${era}`, k, t })),
          { h: 'Inside their operating system', k: it.ops![0], ...list(it.ops!.slice(1), (x) => '• ' + x) }, { h: 'The Shadow Side', k: it.arc![5][1], t: it.arc![5][2] },
@@ -244,7 +244,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       return `<article class="post" data-id="${it.id}">
         <div class="ph"><img class="av" src="${it.img}" alt="" loading="lazy" /><b>${esc(it.user)}</b><span class="dim">• ${ago(it)}h</span><button class="ib mr" aria-label="More">${ICONS.dots}</button></div>
         <div class="carw"><div class="car">
-          ${`<div class="sl cov${it.k === 'p' ? ' pc' : it.k === 'b' ? ' bc' : it.k === 's' ? ' sc' : ''}"><h3>${esc(it.k === 'p' || it.k === 's' ? it.hook : it.short!)}</h3>${it.k === 'b' || it.k === 's' ? '' : `<p>${esc(it.k === 'p' ? it.desc : it.hook)}</p>`}<img src="${it.img}" alt="" loading="lazy" /></div>`}
+          ${`<div class="sl cov${it.k === 'p' ? ' pc' : it.k === 'b' ? ' bc' : it.k === 's' ? ' sc' : ''}"><h3>${esc(it.k === 's' ? it.title || it.hook : it.k === 'p' ? it.hook : it.short!)}</h3>${it.k === 'b' || it.k === 's' ? '' : `<p>${esc(it.k === 'p' ? it.desc : it.hook)}</p>`}<img src="${it.img}" alt="" loading="lazy" /></div>`}
           ${sl.map((s) => `<div class="sl txt${it.k === 'c' ? ' cc' : it.k === 'p' ? ' pp' : ''}${s.c ? ' ctr' : ''}">${slideHtml(s)}</div>`).join('')}
         </div><button class="arr l" hidden aria-label="Previous">${ICONS.l}</button><button class="arr r" aria-label="Next">${ICONS.r}</button></div>
         <div class="act">
@@ -309,7 +309,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     const grid = (name: string, list: Item[]) => {
       lists[name] = list;
       $('#g-' + name).innerHTML = list.length
-        ? list.map((it, n) => `<button class="tile" data-g="${name}" data-n="${n}"><img src="${it.img}" alt="" loading="lazy" /><span>${esc(it.k === 's' ? it.hook : it.short!)}</span></button>`).join('')
+        ? list.map((it, n) => `<button class="tile" data-g="${name}" data-n="${n}"><img src="${it.img}" alt="" loading="lazy" /><span>${esc(it.k === 's' ? it.title || it.hook : it.short!)}</span></button>`).join('')
         : '<p class="dim empty">Nothing here yet.</p>';
     };
     document.addEventListener('click', (e) => {
@@ -422,8 +422,8 @@ const nav: [string, keyof typeof I, string, boolean][] = [
 
     // ---------- boot ----------
     Promise.all([fetch('/stories.json').then((r) => r.json()), fetch('/books.json').then((r) => r.json()), fetch('/concepts.json').then((r) => r.json()).catch(() => []), fetch('/people.json').then((r) => r.json()).catch(() => [])]).then(([sr, br, cr, pr]) => {
-      const S: Item[] = sr.map(([slug, hook, desc, body]: string[]) => ({
-        id: 's' + slug, k: 's', slug, hook, desc, body, img: `/assets/stories/${slug}.jpg`,
+      const S: Item[] = sr.map(([slug, hook, desc, body, title]: string[]) => ({
+        id: 's' + slug, k: 's', slug, hook, title, desc, body, img: `/assets/stories/${slug}.jpg`,
         user: uname(slug.replace(/^\d+-/, '').split('-'), slug),
       }));
       const B: Item[] = br.filter((b: any) => covers.has(b[0])).map(([slug, short, author, hook, desc, concepts, takeaways]: any[]) => ({
