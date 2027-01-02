@@ -11250,3 +11250,767 @@ derivative work: Bobek | https://commons.wikimedia.org/wiki/File:Kaleidoscope_tu
 | how/h06-speedometer | Toyota Corolla 2016 speedometer.jpg | Kskhh | https://commons.wikimedia.org/wiki/File:Toyota_Corolla_2016_speedometer.jpg | CC BY-SA 4.0 |
 | how/h06-power-steering | Chrysler PT Cruiser Steering Wheel at 2005 Chicago car show.jpg | Derek Kaczmarczyk from Naperville, US | https://commons.wikimedia.org/wiki/File:Chrysler_PT_Cruiser_Steering_Wheel_at_2005_Chicago_car_show.jpg | CC BY 2.0 |
 | how/h06-fuel-injection | PetrolDirectInjectionBMW.JPG | Ton1~commonswiki | https://commons.wikimedia.org/wiki/File:PetrolDirectInjectionBMW.JPG | CC BY-SA 3.0 |
+| how/h06-windscreen-wipers | Heckscheibenwischer kl.jpg | Igelball | https://commons.wikimedia.org/wiki/File:Heckscheibenwischer_kl.jpg | CC BY-SA 3.0 |
+| how/h06-regenerative-braking | Skoda 03 T roof.jpg | Michal Maňas | https://commons.wikimedia.org/wiki/File:Skoda_03_T_roof.jpg | CC BY 4.0 |
+| how/h06-parking-sensors | VW Golf VII - Parking sensor 02.jpg | Basotxerri | https://commons.wikimedia.org/wiki/File:VW_Golf_VII_-_Parking_sensor_02.jpg | CC BY-SA 4.0 |
+| how/h06-cats-eyes | LIGHTDOME.JPG | ELIOT2000 | https://commons.wikimedia.org/wiki/File:LIGHTDOME.JPG | Public domain |
+| how/h06-electric-bike | Electric Wheels in Fort Lauderdale, Florida.jpg | Austin Kirk | https://commons.wikimedia.org/wiki/File:Electric_Wheels_in_Fort_Lauderdale,_Florida.jpg | CC BY 2.0 |
+| how/h06-car-suspension | Suspension System (PSF).png | Pearson Scott Foresman | https://commons.wikimedia.org/wiki/File:Suspension_System_(PSF).png | Public domain |
+| how/h06-bicycle-balance | Left side of Flying Pigeon.jpg | 齐健 from Peking, People's Republic of China | https://commons.wikimedia.org/wiki/File:Left_side_of_Flying_Pigeon.jpg | CC BY 2.0 |
+| how/h06-car-headlights | Scooter headlights.jpg | Rob Brewer from Bristol, England | https://commons.wikimedia.org/wiki/File:Scooter_headlights.jpg | CC BY-SA 2.0 |
+| how/h06-car-clutch | Clutchdisc.jpg | w:User:Sonett72 and originally uploaded to w:Image:Clutchdisc.jpg Sonett72 (49901 bytes) (clutch disc) | https://commons.wikimedia.org/wiki/File:Clutchdisc.jpg | Public domain |
+| how/h06-roundabout | Roundabout 14 61.webm | Wikideas1 | https://commons.wikimedia.org/wiki/File:Roundabout_14_61.webm | CC0 |
+| how/h06-rear-view-mirror | Rear-view mirror.jpg | No machine-readable author provided. Dcoetzee assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Rear-view_mirror.jpg | Public domain |
+| how/h06-car-charger | TeslaV2DualCable.jpg | Lklundin | https://commons.wikimedia.org/wiki/File:TeslaV2DualCable.jpg | CC BY-SA 4.0 |
+| how/h06-hydrogen-car | Hyundai Nexo NH2 – Seoul Mobility Show 2025 (07).jpg | Treeinkr | https://commons.wikimedia.org/wiki/File:Hyundai_Nexo_NH2_%E2%80%93_Seoul_Mobility_Show_2025_(07).jpg | CC BY-SA 4.0 |
+| how/h06-tyre-pressure-sensor | Chevy Cruze TPMS display.jpg | WillisMoon | https://commons.wikimedia.org/wiki/File:Chevy_Cruze_TPMS_display.jpg | CC BY 4.0 |
+| how/h06-car-jack | The British Army in North-west Europe 1944-45 BU1571.jpg | Barker (Lt), No 5 Army Film &amp; Photographic Unit | https://commons.wikimedia.org/wiki/File:The_British_Army_in_North-west_Europe_1944-45_BU1571.jpg | Public domain |
+| how/h06-asphalt-road | Asphalt plant pic.jpg | Unknown photographer | https://commons.wikimedia.org/wiki/File:Asphalt_plant_pic.jpg | CC BY-SA 1.0 |
+| how/h06-carburettor | Holley 2280.jpg | Scheinwerfermann | https://commons.wikimedia.org/wiki/File:Holley_2280.jpg | Public domain |
+| how/h06-crumple-zone | Strefa zgniotu w tescie zderzeniowym.jpg | ? | https://commons.wikimedia.org/wiki/File:Strefa_zgniotu_w_tescie_zderzeniowym.jpg | Public domain |
+| how/h06-bicycle-chain | Chain.gif | Occupational Safety &amp; Health Administration (OSHA) part of the U.S. Department of Labor | https://commons.wikimedia.org/wiki/File:Chain.gif | Public domain |
+| how/h06-reversing-camera | Lexus backup camera1.jpg | https://www.flickr.com/photos/banoootah_qtr/ | https://commons.wikimedia.org/wiki/File:Lexus_backup_camera1.jpg | CC BY 2.0 |
+| how/h06-car-silencer | Old 3-muffler.jpg | Andei on | https://commons.wikimedia.org/wiki/File:Old_3-muffler.jpg | CC BY-SA 3.0 |
+| how/h06-car-air-conditioning | 1953 Imperial 2-tone with AC vents.jpg | CZmarlin  — Christopher Ziemnowicz, releases all rights but a photo credit would be appreciated if this image is used anywhere other than Wikipedia. Please leave a note at Wikipedia here. Thank you! | https://commons.wikimedia.org/wiki/File:1953_Imperial_2-tone_with_AC_vents.jpg | Public domain |
+| how/h07-jet-engine | Turbofan3 Labelled.gif | Richard Wheeler (Zephyris) | https://commons.wikimedia.org/wiki/File:Turbofan3_Labelled.gif | CC BY-SA 3.0 |
+| how/h07-helicopter | VH-SUF Taking Off.jpg | Fly45yt | https://commons.wikimedia.org/wiki/File:VH-SUF_Taking_Off.jpg | CC BY 4.0 |
+| how/h07-hot-air-balloon | 2006 Ojiya balloon festival 011.jpg | Kropsoq | https://commons.wikimedia.org/wiki/File:2006_Ojiya_balloon_festival_011.jpg | CC BY-SA 3.0 |
+| how/h06-remote-car-key | Car Keys.jpg | Mpelletier1 | https://commons.wikimedia.org/wiki/File:Car_Keys.jpg | CC BY-SA 3.0 |
+| how/h07-drone | DJI Phantom 1 1530564a.jpg | Nevit Dilmen (talk) | https://commons.wikimedia.org/wiki/File:DJI_Phantom_1_1530564a.jpg | CC BY-SA 3.0 |
+| how/h07-lifeboat-right | Lifeboat.17-31.underway.arp.jpg | Adrian Pingstone (User:Arpingstone) | https://commons.wikimedia.org/wiki/File:Lifeboat.17-31.underway.arp.jpg | Public domain |
+| how/h07-submarine-dive | US Navy 040730-N-1234E-002 PCU Virginia (SSN 774) returns to the General Dynamics Electric Boat shipyard.jpg | U.S. Navy photo by General Dynamics Electric Boat | https://commons.wikimedia.org/wiki/File:US_Navy_040730-N-1234E-002_PCU_Virginia_(SSN_774)_returns_to_the_General_Dynamics_Electric_Boat_shipyard.jpg | Public domain |
+| how/h07-maglev | L0-950.jpg | Saruno Hirobano | https://commons.wikimedia.org/wiki/File:L0-950.jpg | CC BY-SA 4.0 |
+| how/h07-container-ship-float | MAERSK MC KINNEY MÖLLER & MARSEILLE MAERSK (48694054418).jpg | kees torn | https://commons.wikimedia.org/wiki/File:MAERSK_MC_KINNEY_M%C3%96LLER_%26_MARSEILLE_MAERSK_(48694054418).jpg | CC BY-SA 2.0 |
+| how/h07-rocket-launch | Soyuz TMA-9 launch.jpg | Bill Ingalls | https://commons.wikimedia.org/wiki/File:Soyuz_TMA-9_launch.jpg | Public domain |
+| how/h07-satellite-orbit | Iridium satellite.jpg | Flickr user ideonexus | https://commons.wikimedia.org/wiki/File:Iridium_satellite.jpg | CC BY-SA 2.0 |
+| how/h07-parachute | Parachute Descent.jpg | SkydivePhoto | https://commons.wikimedia.org/wiki/File:Parachute_Descent.jpg | CC0 |
+| how/h07-iss-orbit | Iss065e241659.jpg | NASA Johnson Space Center | https://commons.wikimedia.org/wiki/File:Iss065e241659.jpg | Public domain |
+| how/h07-radar | Radar antenna.jpg | US Army | https://commons.wikimedia.org/wiki/File:Radar_antenna.jpg | Public domain |
+| how/h07-black-box | Fdr sidefront.jpg | NTSB | https://commons.wikimedia.org/wiki/File:Fdr_sidefront.jpg | Public domain |
+| how/h07-air-traffic-control | New-MIAL-ATC-Tower.jpg | Yatrik Sheth | https://commons.wikimedia.org/wiki/File:New-MIAL-ATC-Tower.jpg | CC BY 2.0 |
+| how/h07-sailboat-upwind | Points of Sail.svg | Quantenschaum42 | https://commons.wikimedia.org/wiki/File:Points_of_Sail.svg | CC BY-SA 4.0 |
+| how/h07-ship-propeller | Ship-propeller 2000.jpg | US gov | https://commons.wikimedia.org/wiki/File:Ship-propeller_2000.jpg | CC BY-SA 4.0 |
+| how/h07-carrier-catapult | USS Saratoga (CVA-60), F-14 on catapult.jpg | PH1 William Shayka, USN | https://commons.wikimedia.org/wiki/File:USS_Saratoga_(CVA-60),_F-14_on_catapult.jpg | Public domain |
+| how/h07-steam-train | Number 4468 Mallard in York.jpg | PTG Dudva | https://commons.wikimedia.org/wiki/File:Number_4468_Mallard_in_York.jpg | CC BY-SA 3.0 |
+| how/h07-rudder-turn | Brosen propelersterntychy.jpg | Brosen | https://commons.wikimedia.org/wiki/File:Brosen_propelersterntychy.jpg | CC BY 2.5 |
+| how/h07-railway-points | Railway turnout - Oulu Finland.jpg | Uploaded by TeVe | https://commons.wikimedia.org/wiki/File:Railway_turnout_-_Oulu_Finland.jpg | Public domain |
+| how/h07-train-wheels | Seitenkipper-Ua4201-Drehgestell.jpg | Ketamin at German Wikipedia | https://commons.wikimedia.org/wiki/File:Seitenkipper-Ua4201-Drehgestell.jpg | Public domain |
+| how/h07-train-pantograph | Schynige Platte diamond pantograph.jpg | Audrius Meskauskas (Audriusa) | https://commons.wikimedia.org/wiki/File:Schynige_Platte_diamond_pantograph.jpg | CC BY-SA 3.0 |
+| how/h07-spacesuit | Aldrin Apollo 11 cropped.jpg | Aldrin_Apollo_11_original.jpg: NASA
+derivative work: Scott MacDonald (talk) | https://commons.wikimedia.org/wiki/File:Aldrin_Apollo_11_cropped.jpg | Public domain |
+| how/h07-cable-car | Corona Cable Cars, Table Mountain.jpg | Fin.Seaman | https://commons.wikimedia.org/wiki/File:Corona_Cable_Cars,_Table_Mountain.jpg | CC0 |
+| how/h07-shuttle-tiles | STS-3 infrared on reentry.jpg | NASA | https://commons.wikimedia.org/wiki/File:STS-3_infrared_on_reentry.jpg | Public domain |
+| how/h07-rocket-stages | Black Brant.jpg | NASA/Wallops | https://commons.wikimedia.org/wiki/File:Black_Brant.jpg | Public domain |
+| how/h07-mars-rover | Curiosity Self-Portrait at 'Big Sky' Drilling Site.jpg | NASA | https://commons.wikimedia.org/wiki/File:Curiosity_Self-Portrait_at_%27Big_Sky%27_Drilling_Site.jpg | Public domain |
+| how/h07-weightless | Zero gravity flight trajectory C9-565 vector.svg | MikeRun | https://commons.wikimedia.org/wiki/File:Zero_gravity_flight_trajectory_C9-565_vector.svg | CC BY-SA 4.0 |
+| how/h07-sonar | Motte-Picquet-tugged-sonar.jpg | Jean-Michel Roche | https://commons.wikimedia.org/wiki/File:Motte-Picquet-tugged-sonar.jpg | CC BY-SA 3.0 |
+| how/h06-horn | Caterham Roadsport building - 028 - Horns - Flickr - exfordy.jpg | Brian Snelson from Hockley, Essex, England | https://commons.wikimedia.org/wiki/File:Caterham_Roadsport_building_-_028_-_Horns_-_Flickr_-_exfordy.jpg | CC BY 2.0 |
+| how/h07-lighthouse | MuseeMarine-phareFresnel-p1000466.jpg | Rama | https://commons.wikimedia.org/wiki/File:MuseeMarine-phareFresnel-p1000466.jpg | CeCILL |
+| how/h07-capsule-reentry | Apollo 15 splashdown.jpg | NASA | https://commons.wikimedia.org/wiki/File:Apollo_15_splashdown.jpg | Public domain |
+| how/h07-hubble | Hubble 2009 close-up 2.jpg | NASA | https://commons.wikimedia.org/wiki/File:Hubble_2009_close-up_2.jpg | Public domain |
+| how/h07-gps | Garmin Nüvi 200.jpg | Humberto Möckel | https://commons.wikimedia.org/wiki/File:Garmin_N%C3%BCvi_200.jpg | CC BY-SA 3.0 |
+| how/h07-glider | Dg800.jpg | DG Flugzeugbau | https://commons.wikimedia.org/wiki/File:Dg800.jpg | Copyrighted free use |
+| how/h07-hovercraft | Formel1 hovercraft.jpg | Thomas Philipp | https://commons.wikimedia.org/wiki/File:Formel1_hovercraft.jpg | CC BY-SA 3.0 |
+| how/h07-canal-lock | Lock and cottage on Aylesbury Arm of Grand Union - geograph.org.uk - 112420.jpg | George Mahoney | https://commons.wikimedia.org/wiki/File:Lock_and_cottage_on_Aylesbury_Arm_of_Grand_Union_-_geograph.org.uk_-_112420.jpg | CC BY-SA 2.0 |
+| how/h07-autopilot | FMS B747-cockpit.jpg | Snowdog | https://commons.wikimedia.org/wiki/File:FMS_B747-cockpit.jpg | Public domain |
+| how/h07-turbulence | Turbulence Stay Away.jpg | Peter Verwimp | https://commons.wikimedia.org/wiki/File:Turbulence_Stay_Away.jpg | CC BY-SA 4.0 |
+| how/h07-paper-plane | Papierflieger -- 2021 -- 7215.jpg | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:Papierflieger_--_2021_--_7215.jpg | CC BY-SA 4.0 |
+| how/h07-contrail | C-141 Starlifter contrail.jpg | Simons/Staff Sgt. | https://commons.wikimedia.org/wiki/File:C-141_Starlifter_contrail.jpg | Public domain |
+| how/h07-cabin-pressure | Boeing 737 fuselage train hull 3473.jpg | Dan Bennett from Seattle, USA | https://commons.wikimedia.org/wiki/File:Boeing_737_fuselage_train_hull_3473.jpg | CC BY 2.0 |
+| how/h07-anchor | Kotwica SS Poznań.JPG | Radomil | https://commons.wikimedia.org/wiki/File:Kotwica_SS_Pozna%C5%84.JPG | CC BY-SA 3.0 |
+| how/h07-ejection-seat | Flugwerft Schleißheim.jpg | Wald-Burger8 | https://commons.wikimedia.org/wiki/File:Flugwerft_Schlei%C3%9Fheim.jpg | CC BY-SA 3.0 |
+| how/h07-tiltrotor | MV-22 mcas Miramar 2014.JPG | FOX 52 | https://commons.wikimedia.org/wiki/File:MV-22_mcas_Miramar_2014.JPG | CC BY-SA 4.0 |
+| how/h07-airship | Zeppellin NT amk.JPG | AngMoKio | https://commons.wikimedia.org/wiki/File:Zeppellin_NT_amk.JPG | CC BY-SA 3.0 |
+| how/h08-sky-blue | July night sky (35972569256).jpg | Uroš Novina from Semič, Slovenia | https://commons.wikimedia.org/wiki/File:July_night_sky_(35972569256).jpg | CC BY 2.0 |
+| how/h08-clouds-float | ISS-40 Thunderheads near Borneo.jpg | NASA/Expedition 40 crew member | https://commons.wikimedia.org/wiki/File:ISS-40_Thunderheads_near_Borneo.jpg | Public domain |
+| how/h07-icebreaker | 120106-G-IA651-272 (6668116881).jpg | U.S. Department of Defense Current Photos | https://commons.wikimedia.org/wiki/File:120106-G-IA651-272_(6668116881).jpg | Public domain |
+| how/h07-sonic-boom | Dopplereffectsourcemovingrightatmach1.4.gif | Lookang many thanks to Fu-Kwun Hwang and author of Easy Java Simulation = Francisco Esquembre | https://commons.wikimedia.org/wiki/File:Dopplereffectsourcemovingrightatmach1.4.gif | CC BY-SA 3.0 |
+| how/h07-winglets | Airbus A350-941 F-WWCF MSN002 blended winglet ILA Berlin 2016 08.jpg | Julian Herzog (Website) | https://commons.wikimedia.org/wiki/File:Airbus_A350-941_F-WWCF_MSN002_blended_winglet_ILA_Berlin_2016_08.jpg | CC BY 4.0 |
+| how/h08-hail-stones | Granizo.jpg | nssl0001, National Severe Storms Laboratory (NSSL) Collection | https://commons.wikimedia.org/wiki/File:Granizo.jpg | Public domain |
+| how/h08-rainbow-form | Double-alaskan-rainbow.jpg | Eric Rolph at English Wikipedia | https://commons.wikimedia.org/wiki/File:Double-alaskan-rainbow.jpg | CC BY-SA 2.5 |
+| how/h08-rain-forms | Hard rain on a roof.jpg | W.carter | https://commons.wikimedia.org/wiki/File:Hard_rain_on_a_roof.jpg | CC0 |
+| how/h08-snowflake-shape | Snowflake (lumehelves).jpg | Janek Lass | https://commons.wikimedia.org/wiki/File:Snowflake_(lumehelves).jpg | CC BY 4.0 |
+| how/h08-hurricane-form | Dramatic Views of Hurricane Florence from the International Space Station From 9 12 (42828603210) (cropped).jpg | NASA/Goddard Space Flight Center | https://commons.wikimedia.org/wiki/File:Dramatic_Views_of_Hurricane_Florence_from_the_International_Space_Station_From_9_12_(42828603210)_(cropped).jpg | CC BY 2.0 |
+| how/h08-fog-forms | A foggy winter morning.jpg | Abdul Momin | https://commons.wikimedia.org/wiki/File:A_foggy_winter_morning.jpg | CC BY-SA 4.0 |
+| how/h08-sunset-red | Full cycle of a Sunset on the high plains of the Mojave Desert.jpg | Jessie Eastland | https://commons.wikimedia.org/wiki/File:Full_cycle_of_a_Sunset_on_the_high_plains_of_the_Mojave_Desert.jpg | CC BY-SA 3.0 |
+| how/h08-lightning-bolt | Port and lighthouse overnight storm with lightning in Port-la-Nouvelle.jpg | Maxime Raynal from France | https://commons.wikimedia.org/wiki/File:Port_and_lighthouse_overnight_storm_with_lightning_in_Port-la-Nouvelle.jpg | CC BY 2.0 |
+| how/h08-tornado-spin | F5 tornado Elie Manitoba 2007.jpg | Justin Hobson (Justin1569 at English Wikipedia) | https://commons.wikimedia.org/wiki/File:F5_tornado_Elie_Manitoba_2007.jpg | CC BY-SA 3.0 |
+| how/h08-aurora-lights | Aurora borealis over Eielson Air Force Base, Alaska.jpg | United States Air Force photo by Senior Airman Joshua Strang | https://commons.wikimedia.org/wiki/File:Aurora_borealis_over_Eielson_Air_Force_Base,_Alaska.jpg | Public domain |
+| how/h08-forecast-how | AtmosphericModelSchematic.png | NOAA | https://commons.wikimedia.org/wiki/File:AtmosphericModelSchematic.png | Public domain |
+| how/h08-wind-blows | Cherry tree moving in the wind 1.gif | W.carter | https://commons.wikimedia.org/wiki/File:Cherry_tree_moving_in_the_wind_1.gif | CC0 |
+| how/h08-seasons-why | Jahreszeiten Jahresringe.jpg | Meinolf Wewel | https://commons.wikimedia.org/wiki/File:Jahreszeiten_Jahresringe.jpg | CC BY 3.0 |
+| how/h08-thermometer-how | Mercury Thermometer.jpg | Anonimski | https://commons.wikimedia.org/wiki/File:Mercury_Thermometer.jpg | CC BY-SA 3.0 |
+| how/h08-barometer-work | Dosen-barometer.jpg | ? | https://commons.wikimedia.org/wiki/File:Dosen-barometer.jpg | CC BY-SA 3.0 |
+| how/h08-anemometer-spin | Wea00920.jpg | photographer: Archival Photograph by Mr. Sean Linehan, NOS, NGS | https://commons.wikimedia.org/wiki/File:Wea00920.jpg | Public domain |
+| how/h08-frost-forms | Saint-Amant 16 Gelée blanche 2008.jpg | JLPC | https://commons.wikimedia.org/wiki/File:Saint-Amant_16_Gel%C3%A9e_blanche_2008.jpg | CC BY-SA 3.0 |
+| how/h08-dew-drops | A drop of dew on a clover.jpg | MilkyWay's Stars | https://commons.wikimedia.org/wiki/File:A_drop_of_dew_on_a_clover.jpg | CC0 |
+| how/h08-monsoon-rains | Monsoon clouds near Nagercoil.jpg | w:user:PlaneMad | https://commons.wikimedia.org/wiki/File:Monsoon_clouds_near_Nagercoil.jpg | CC BY-SA 3.0 |
+| how/h08-el-nino | NOAA Nino.jpg | Content published by Rebecca Lindsey and reviewed by Tom Di Liberto. Image credit to NOAA Climate.gov | https://commons.wikimedia.org/wiki/File:NOAA_Nino.jpg | Public domain |
+| how/h08-jet-stream | Aerial Superhighway.ogv | NASA/Goddard Space Flight Center | https://commons.wikimedia.org/wiki/File:Aerial_Superhighway.ogv | Public domain |
+| how/h08-lightning-rod | Lightning-rod-diagram.svg | Wdchk | https://commons.wikimedia.org/wiki/File:Lightning-rod-diagram.svg | CC BY-SA 3.0 |
+| how/h08-sea-breeze | Sea-breeze in Hobart.jpg | Edoddridge | https://commons.wikimedia.org/wiki/File:Sea-breeze_in_Hobart.jpg | CC BY-SA 3.0 |
+| how/h08-rain-gauge | 2013-10-14 12 27 49 National Weather Service Standard Rain Gauge.JPG | Famartin | https://commons.wikimedia.org/wiki/File:2013-10-14_12_27_49_National_Weather_Service_Standard_Rain_Gauge.JPG | CC BY-SA 3.0 |
+| how/h08-weather-balloon | Transosonde.png | United States Navy | https://commons.wikimedia.org/wiki/File:Transosonde.png | Public domain |
+| how/h08-dust-devil | Dust devil.jpg | NASA | https://commons.wikimedia.org/wiki/File:Dust_devil.jpg | Public domain |
+| how/h08-waterspout | 20292-water spout (33100811810).jpg | oliver.dodd | https://commons.wikimedia.org/wiki/File:20292-water_spout_(33100811810).jpg | CC BY 2.0 |
+| how/h08-weather-satellite | GOES-R SPACECRAFT.jpg | NASA/NOAA | https://commons.wikimedia.org/wiki/File:GOES-R_SPACECRAFT.jpg | Public domain |
+| how/h08-sun-dog | Fargo Sundogs 2 18 09.jpg | Gopherboy6956 | https://commons.wikimedia.org/wiki/File:Fargo_Sundogs_2_18_09.jpg | Public domain |
+| how/h08-moon-halo | Solar Halo Feb 13 2021.jpg | Mitchell Underwood | https://commons.wikimedia.org/wiki/File:Solar_Halo_Feb_13_2021.jpg | CC BY-SA 4.0 |
+| how/h08-weather-radar | NSSL Doppler with rainshaft - NOAA.jpg | OAR/ERL/National Severe Storms Laboratory (NSSL) | https://commons.wikimedia.org/wiki/File:NSSL_Doppler_with_rainshaft_-_NOAA.jpg | Public domain |
+| how/h08-heat-wave | Heat Wave.jpg | U. S. National Weather Service/National Ocean Service | https://commons.wikimedia.org/wiki/File:Heat_Wave.jpg | Public domain |
+| how/h08-hygrometer | Haar-Hygrometer.jpg | Daniel FR at de.wikipedia.org | https://commons.wikimedia.org/wiki/File:Haar-Hygrometer.jpg | Public domain |
+| how/h08-wind-chill | Table of Wind Chill Index Values.svg | Faulty fractal | https://commons.wikimedia.org/wiki/File:Table_of_Wind_Chill_Index_Values.svg | CC BY 4.0 |
+| how/h08-sun-rays-clouds | Sun over Lake Hawea, New Zealand.jpg | Michal Klajban | https://commons.wikimedia.org/wiki/File:Sun_over_Lake_Hawea,_New_Zealand.jpg | CC BY-SA 4.0 |
+| how/h08-contrail-lines | Jet-contrails-tokyosky-japan-2018.webm | Nesnad | https://commons.wikimedia.org/wiki/File:Jet-contrails-tokyosky-japan-2018.webm | CC BY 4.0 |
+| how/h08-mirage-road | Farallon Islands at inferior mirage no mirage and superior mirage.jpg | Brocken Inaglory | https://commons.wikimedia.org/wiki/File:Farallon_Islands_at_inferior_mirage_no_mirage_and_superior_mirage.jpg | CC BY-SA 3.0 |
+| how/h08-green-flash | Development of Green Flash.jpg | Brocken Inaglory | https://commons.wikimedia.org/wiki/File:Development_of_Green_Flash.jpg | CC BY-SA 3.0 |
+| how/h08-st-elmos-fire | Elmo's fire-2.jpg | Elmo's_fire.jpg: UnknownUnknown 
+derivative work: Saibo (Δ) | https://commons.wikimedia.org/wiki/File:Elmo%27s_fire-2.jpg | Public domain |
+| how/h08-snow-line | Cho Oyu - North face.jpg | Steve Hicks | https://commons.wikimedia.org/wiki/File:Cho_Oyu_-_North_face.jpg | CC BY 2.0 |
+| how/h08-avalanche | Avalanche on Everest.jpg | Chagai at English Wikipedia | https://commons.wikimedia.org/wiki/File:Avalanche_on_Everest.jpg | Public domain |
+| how/h08-thunderstorm-life | Lightning Pritzerbe 01 (MK).jpg | Mathias Krumbholz | https://commons.wikimedia.org/wiki/File:Lightning_Pritzerbe_01_(MK).jpg | CC BY-SA 3.0 |
+| how/h08-lake-effect-snow | Lake Effect snow on January 10 2022.jpg | NASA/Aqua-MODIS | https://commons.wikimedia.org/wiki/File:Lake_Effect_snow_on_January_10_2022.jpg | Public domain |
+| how/h08-smell-of-rain | Water and soil splashed by the impact of a single raindrop.jpg | US Department of Agriculture | https://commons.wikimedia.org/wiki/File:Water_and_soil_splashed_by_the_impact_of_a_single_raindrop.jpg | Public domain |
+| how/h08-blizzard | Blizzard3 - NOAA.jpg | NOAA Photo Library | https://commons.wikimedia.org/wiki/File:Blizzard3_-_NOAA.jpg | CC BY 2.0 |
+| how/h09-earthquake | Quake epicenters 1963-98.png | NASA, DTAM project team | https://commons.wikimedia.org/wiki/File:Quake_epicenters_1963-98.png | Public domain |
+| how/h09-tsunami | 2004-tsunami.jpg | David Rydevik (email: david.rydevikgmail.com), Stockholm, Sweden. | https://commons.wikimedia.org/wiki/File:2004-tsunami.jpg | Public domain |
+| how/h09-tides | Tide overview.svg | The SVG code is valid. This  vector image was created with Inkscape-default | https://commons.wikimedia.org/wiki/File:Tide_overview.svg | CC BY-SA 3.0 |
+| how/h09-volcano | Augustine volcano Jan 24 2006 - Cyrus Read.jpg | Cyrus Read
+Geophysicist
+USGS, Alaska Volcano Observatory
+
+cread@usgs.gov | https://commons.wikimedia.org/wiki/File:Augustine_volcano_Jan_24_2006_-_Cyrus_Read.jpg | Public domain |
+| how/h09-river | Meander-en.svg | USDA &amp; Mysid | https://commons.wikimedia.org/wiki/File:Meander-en.svg | Public domain |
+| how/h09-glacier | Geikie Plateau Glacier.JPG | NASA / Christy Hansen | https://commons.wikimedia.org/wiki/File:Geikie_Plateau_Glacier.JPG | Public domain |
+| how/h09-caves | Labeled speleothems.jpg | Dave Bunnell / Under Earth Images | https://commons.wikimedia.org/wiki/File:Labeled_speleothems.jpg | CC BY-SA 2.5 |
+| how/h09-diamond | Diamant gisements.jpg | Aurelienreys | https://commons.wikimedia.org/wiki/File:Diamant_gisements.jpg | CC BY-SA 3.0 |
+| how/h09-raincycle | USGS WaterCycle English ONLINE 20221013.png | Hayley Corson-Dosch, Cee Nell, Rachel Volentine, Althea Archer, Ellen Bechtel, Jennifer Bruce, Nicole Felts, Tara Gross, Dianne Lopez-Trujillo, Charlotte Riggs, Emily Read | https://commons.wikimedia.org/wiki/File:USGS_WaterCycle_English_ONLINE_20221013.png | Public domain |
+| how/h09-solareclipse | Solar eclipse 1999 4.jpg | Luc Viatour | https://commons.wikimedia.org/wiki/File:Solar_eclipse_1999_4.jpg | CC BY-SA 3.0 |
+| how/h09-lunareclipse | Lunar eclipse 04-15-2014 by R Jay GaBany.jpg | Robert Jay GaBany | https://commons.wikimedia.org/wiki/File:Lunar_eclipse_04-15-2014_by_R_Jay_GaBany.jpg | CC BY-SA 3.0 |
+| how/h09-blackhole | Black hole - Messier 87 crop max res.jpg | Event Horizon Telescope, uploader cropped and converted TIF to JPG | https://commons.wikimedia.org/wiki/File:Black_hole_-_Messier_87_crop_max_res.jpg | CC BY 4.0 |
+| how/h09-moonphases | FullMoon2020.jpg | Achituv | https://commons.wikimedia.org/wiki/File:FullMoon2020.jpg | CC BY-SA 4.0 |
+| how/h09-sun | The Sun in white light.jpg | Matúš Motlo | https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg | CC BY-SA 4.0 |
+| how/h09-gravity | UGC 1810 and UGC 1813 in Arp 273 (captured by the Hubble Space Telescope).jpg | NASA, ESA, and the Hubble Heritage Team (STScI/AURA) | https://commons.wikimedia.org/wiki/File:UGC_1810_and_UGC_1813_in_Arp_273_(captured_by_the_Hubble_Space_Telescope).jpg | Public domain |
+| how/h09-telescope | 100inchHooker.jpg | Andrew Dunn | https://commons.wikimedia.org/wiki/File:100inchHooker.jpg | CC BY-SA 2.0 |
+| how/h09-stars | The Sun in white light.jpg | Matúš Motlo | https://commons.wikimedia.org/wiki/File:The_Sun_in_white_light.jpg | CC BY-SA 4.0 |
+| how/h08-lenticular-cloud | Lenticular Cloud over Harold's Cross Dublin Ireland 30-6-15.jpg | Omnisource5 | https://commons.wikimedia.org/wiki/File:Lenticular_Cloud_over_Harold%27s_Cross_Dublin_Ireland_30-6-15.jpg | CC BY-SA 4.0 |
+| how/h09-magneticfield | Geodynamo Between Reversals.gif | ? | https://commons.wikimedia.org/wiki/File:Geodynamo_Between_Reversals.gif | Public domain |
+| how/h08-freezing-rain | Ice storm (1).jpg | Douglas Knisely from USA | https://commons.wikimedia.org/wiki/File:Ice_storm_(1).jpg | CC BY-SA 2.0 |
+| how/h09-seasons | North season.jpg | Tauʻolunga | https://commons.wikimedia.org/wiki/File:North_season.jpg | CC0 |
+| how/h07-hydrofoil | "Meteor-197" hydrofoil in Saint Petersburg, Russia. 06-2022.jpg | Bestalex | https://commons.wikimedia.org/wiki/File:%22Meteor-197%22_hydrofoil_in_Saint_Petersburg,_Russia._06-2022.jpg | CC BY-SA 4.0 |
+| how/h09-comet | Comet Hale-Bopp 1995O1.jpg | E. Kolmhofer, H. Raab; Johannes-Kepler-Observatory, Linz, Austria (https://sternwarte.at) | https://commons.wikimedia.org/wiki/File:Comet_Hale-Bopp_1995O1.jpg | CC BY-SA 3.0 |
+| how/h09-rocket | Apollo 11 Launch - GPN-2000-000630.jpg | NASA | https://commons.wikimedia.org/wiki/File:Apollo_11_Launch_-_GPN-2000-000630.jpg | Public domain |
+| how/h09-spacestation | Foale ZeroG.jpg | NASA | https://commons.wikimedia.org/wiki/File:Foale_ZeroG.jpg | Public domain |
+| how/h09-plates | Tectonic plates (2022).svg | M.Bitton | https://commons.wikimedia.org/wiki/File:Tectonic_plates_(2022).svg | CC BY-SA 3.0 |
+| how/h09-aurora | Solar wind flow.gif | NASA's Conceptual Image Laboratory | https://commons.wikimedia.org/wiki/File:Solar_wind_flow.gif | Public domain |
+| how/h09-supernova | SN1994D.jpg | NASA/ESA, The Hubble Key Project Team and The High-Z Supernova Search Team | https://commons.wikimedia.org/wiki/File:SN1994D.jpg | Public domain |
+| how/h09-fossil | Fossil Diversity.png | PaleoNeolitic (montage creator) | https://commons.wikimedia.org/wiki/File:Fossil_Diversity.png | CC BY 4.0 |
+| how/h09-milkyway | ESO-VLT-Laser-phot-33a-07.jpg | ESO/Y. Beletsky | https://commons.wikimedia.org/wiki/File:ESO-VLT-Laser-phot-33a-07.jpg | CC BY 4.0 |
+| how/h09-meteor | Cosmic Fireball Falling Over ALMA.jpg | ESO/C. Malin | https://commons.wikimedia.org/wiki/File:Cosmic_Fireball_Falling_Over_ALMA.jpg | CC BY 4.0 |
+| how/h09-currents | Corrientes-oceanicas.png | Dr. Michael Pidwirny (see http://www.physicalgeography.net) | https://commons.wikimedia.org/wiki/File:Corrientes-oceanicas.png | Public domain |
+| how/h09-coral | Coral Outcrop Flynn Reef.jpg | Toby Hudson | https://commons.wikimedia.org/wiki/File:Coral_Outcrop_Flynn_Reef.jpg | CC BY-SA 3.0 |
+| how/h09-saltysea | Mar de Siete Colores - West (8331578284).jpg | Joao Carlos Medau from Campinas, Brazil | https://commons.wikimedia.org/wiki/File:Mar_de_Siete_Colores_-_West_(8331578284).jpg | CC BY 2.0 |
+| how/h09-beachsand | Race point (308191326).jpg | Art01852 | https://commons.wikimedia.org/wiki/File:Race_point_(308191326).jpg | CC BY 2.0 |
+| how/h09-waterfall | Cascada Dynjandi, Vestfirðir, Islandia, 2014-08-14, DD 136-138 HDR.JPG | Diego Delso | https://commons.wikimedia.org/wiki/File:Cascada_Dynjandi,_Vestfir%C3%B0ir,_Islandia,_2014-08-14,_DD_136-138_HDR.JPG | CC BY-SA 4.0 |
+| how/h09-waves | Porto Covo Outubro 2014-3.jpg | Alvesgaspar | https://commons.wikimedia.org/wiki/File:Porto_Covo_Outubro_2014-3.jpg | CC BY-SA 4.0 |
+| how/h09-earthlayers | Earth cutaway.png | CharlesC | https://commons.wikimedia.org/wiki/File:Earth_cutaway.png | CC BY-SA 3.0 |
+| how/h09-satellite | Geostationaryjava3D.gif | Lookang many thanks to author of original simulation = Francisco Esquembre author of Easy Java Simulation = Francisco Esquembre | https://commons.wikimedia.org/wiki/File:Geostationaryjava3D.gif | CC BY-SA 3.0 |
+| how/h09-saturnrings | PIA17172 Saturn eclipse mosaic bright crop.jpg | NASA / JPL-Caltech / Space Science Institute | https://commons.wikimedia.org/wiki/File:PIA17172_Saturn_eclipse_mosaic_bright_crop.jpg | Public domain |
+| how/h09-daynight | 006 Dune 45 in Sossusvlei at sunrise Photo by Giles Laurent.jpg | Giles Laurent | https://commons.wikimedia.org/wiki/File:006_Dune_45_in_Sossusvlei_at_sunrise_Photo_by_Giles_Laurent.jpg | CC BY-SA 4.0 |
+| how/h09-dunes | Dunas de Maspalomas.jpg | Himarerme | https://commons.wikimedia.org/wiki/File:Dunas_de_Maspalomas.jpg | Public domain |
+| how/h09-quicksand | Quicksand warning.jpg | Andrew Dunn (Website: http://www.andrewdunnphoto.com/) | https://commons.wikimedia.org/wiki/File:Quicksand_warning.jpg | CC BY-SA 2.0 |
+| how/h09-frozenlake | Lake Idro Italy 2005-08-16.jpg | No machine-readable author provided. Marius~commonswiki assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Lake_Idro_Italy_2005-08-16.jpg | CC BY-SA 3.0 |
+| how/h09-reentry | MSL HeatShield.jpg | NASA | https://commons.wikimedia.org/wiki/File:MSL_HeatShield.jpg | Public domain |
+| how/h09-sinkhole | 07 Imotski Crveno Jezero (1).jpg | Peter1936F | https://commons.wikimedia.org/wiki/File:07_Imotski_Crveno_Jezero_(1).jpg | CC BY-SA 4.0 |
+| how/h09-craters | Iapetus as seen by the Cassini probe - 20071008.jpg | NASA / JPL / Space Science Institute | https://commons.wikimedia.org/wiki/File:Iapetus_as_seen_by_the_Cassini_probe_-_20071008.jpg | Public domain |
+| how/h09-glowsea | Photinus pyralis Firefly glowing.jpg | art farmer from evansville indiana, usa | https://commons.wikimedia.org/wiki/File:Photinus_pyralis_Firefly_glowing.jpg | CC BY-SA 2.0 |
+| how/h09-avalanche | CargoNet Di 12 Euro 4000 Lønsdal - Bolna.jpg | Kabelleger / David Gubler (http://www.bahnbilder.ch). | https://commons.wikimedia.org/wiki/File:CargoNet_Di_12_Euro_4000_L%C3%B8nsdal_-_Bolna.jpg | CC BY-SA 3.0 |
+| how/h09-iceberg | Iceberg in the Arctic with its underside exposed.jpg | AWeith | https://commons.wikimedia.org/wiki/File:Iceberg_in_the_Arctic_with_its_underside_exposed.jpg | CC BY-SA 4.0 |
+| how/h09-geyser | Yellowstone National Park (WY, USA), Old Faithful Geyser -- 2022 -- 2599.jpg | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Old_Faithful_Geyser_--_2022_--_2599.jpg | CC BY-SA 4.0 |
+| how/h09-timezone | International Date Line.png | First file version uploader was User:Jailbird | https://commons.wikimedia.org/wiki/File:International_Date_Line.png | CC BY-SA 3.0 |
+| how/h10-sleep | Domenico Fetti - Sleeping Girl - WGA7863.jpg | Domenico Fetti | https://commons.wikimedia.org/wiki/File:Domenico_Fetti_-_Sleeping_Girl_-_WGA7863.jpg | Public domain |
+| how/h09-polaris | Ursa Minor constellation map.svg | Ursa Minor constellation map.png: Torsten Bronger / derivative work: Kxx | https://commons.wikimedia.org/wiki/File:Ursa_Minor_constellation_map.svg | CC BY-SA 3.0 |
+| how/h10-heartbeat | Heart anterior exterior view.png | Jerm | https://commons.wikimedia.org/wiki/File:Heart_anterior_exterior_view.png | CC BY 2.5 |
+| how/h10-memory | Gray739-emphasizing-hippocampus.png | Henry Vandyke Carter | https://commons.wikimedia.org/wiki/File:Gray739-emphasizing-hippocampus.png | Public domain |
+| how/h10-brain | Chimp Brain in a jar.jpg | Gaetan Lee . Tilt corrected by Kaldari. | https://commons.wikimedia.org/wiki/File:Chimp_Brain_in_a_jar.jpg | CC BY 2.0 |
+| how/h10-yawn | Yawning koala bear (3589381656) (cropped).jpg | National Media Museum | https://commons.wikimedia.org/wiki/File:Yawning_koala_bear_(3589381656)_(cropped).jpg | No restrictions |
+| how/h10-goosebumps | 2003-09-17 Goose bumps.jpg | Ildar Sagdejev (Specious) | https://commons.wikimedia.org/wiki/File:2003-09-17_Goose_bumps.jpg | CC BY-SA 3.0 |
+| how/h10-digestion | Digestive system diagram en.svg | Mariana Ruiz, Jmarchn | https://commons.wikimedia.org/wiki/File:Digestive_system_diagram_en.svg | Public domain |
+| how/h10-dreams | A dream (BM 1868,0808.9057).jpg | Print made by: Robert Seymour (?)
+
+Published by: Thomas McLean
+Printed by: Joseph Netherclift | https://commons.wikimedia.org/wiki/File:A_dream_(BM_1868,0808.9057).jpg | Public domain |
+| how/h10-hiccups | Respiratory system.svg | Theresa knott | https://commons.wikimedia.org/wiki/File:Respiratory_system.svg | CC BY-SA 3.0 |
+| how/h10-sneeze | Sneeze.JPG | James Gathany | https://commons.wikimedia.org/wiki/File:Sneeze.JPG | Public domain |
+| how/h10-skin | Human skin structure.jpg | ? | https://commons.wikimedia.org/wiki/File:Human_skin_structure.jpg | CC BY-SA 3.0 |
+| how/h10-bonehealing | Communitive midshaft humeral fracture callus.jpg | Bill Rhodes from Asheville | https://commons.wikimedia.org/wiki/File:Communitive_midshaft_humeral_fracture_callus.jpg | CC BY 2.0 |
+| how/h10-hairgrowth | Hair follicle-en.svg | United States National Institutes of Health | https://commons.wikimedia.org/wiki/File:Hair_follicle-en.svg | Public domain |
+| how/h10-bloodtypes | ABO blood type.svg | InvictaHOG | https://commons.wikimedia.org/wiki/File:ABO_blood_type.svg | Public domain |
+| how/h10-fever | Symptoms-fever.jpg | CDC | https://commons.wikimedia.org/wiki/File:Symptoms-fever.jpg | Public domain |
+| how/h10-balance | Vertigo.png | BruceBlaus | https://commons.wikimedia.org/wiki/File:Vertigo.png | CC BY-SA 4.0 |
+| how/h10-eye | Human eye with blood vessels.jpg | ROTFLOLEB | https://commons.wikimedia.org/wiki/File:Human_eye_with_blood_vessels.jpg | CC BY-SA 3.0 |
+| how/h10-muscles | Blausen 0801 SkeletalMuscle.png | BruceBlaus. When using this image in external sources it can be cited as:
+
+Blausen.com staff (2014). "Medical gallery of Blausen Medical 2014". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436. | https://commons.wikimedia.org/wiki/File:Blausen_0801_SkeletalMuscle.png | CC BY 3.0 |
+| how/h10-tears | USMC-04952.jpg | ? | https://commons.wikimedia.org/wiki/File:USMC-04952.jpg | Public domain |
+| how/h10-taste | زبان tongue.jpg | Mahdiabbasinv | https://commons.wikimedia.org/wiki/File:%D8%B2%D8%A8%D8%A7%D9%86_tongue.jpg | CC BY-SA 4.0 |
+| how/h10-smell | David Ryckaert (III) - Old women smelling a carnation (Allegory of smell).jpg | David Ryckaert III | https://commons.wikimedia.org/wiki/File:David_Ryckaert_(III)_-_Old_women_smelling_a_carnation_(Allegory_of_smell).jpg | Public domain |
+| how/h10-scab | Coagulation in vivo.png | Dr Graham Beards | https://commons.wikimedia.org/wiki/File:Coagulation_in_vivo.png | CC BY-SA 3.0 |
+| how/h10-pain | Wrist pain.jpg | Injurymap | https://commons.wikimedia.org/wiki/File:Wrist_pain.jpg | CC BY 4.0 |
+| how/h10-hearing | Human right ear (cropped).jpg | Genusfotografen (Tomas Gunnarsson) / Wikimedia Sverige | https://commons.wikimedia.org/wiki/File:Human_right_ear_(cropped).jpg | CC BY-SA 4.0 |
+| how/h10-lungs | Lungs diagram detailed.svg | Patrick J. Lynch, medical illustrator | https://commons.wikimedia.org/wiki/File:Lungs_diagram_detailed.svg | CC BY 2.5 |
+| how/h10-immune | Blausen 0909 WhiteBloodCells.png | BruceBlaus. When using this image in external sources it can be cited as:
+
+Blausen.com staff (2014). "Medical gallery of Blausen Medical 2014". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436. | https://commons.wikimedia.org/wiki/File:Blausen_0909_WhiteBloodCells.png | CC BY 3.0 |
+| how/h10-motionsick | Sea-sickness - published by G.S. Tregear, 96 Cheapside (cropped).jpg | Daderot | https://commons.wikimedia.org/wiki/File:Sea-sickness_-_published_by_G.S._Tregear,_96_Cheapside_(cropped).jpg | Public domain |
+| how/h10-blushing | Blushing girl 0001.jpg | Valerie Hinojosa | https://commons.wikimedia.org/wiki/File:Blushing_girl_0001.jpg | CC BY-SA 2.0 |
+| how/h10-kidneys | Blausen 0592 KidneyAnatomy 01.png | BruceBlaus. When using this image in external sources it can be cited as:
+
+Blausen.com staff (2014). "Medical gallery of Blausen Medical 2014". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436. | https://commons.wikimedia.org/wiki/File:Blausen_0592_KidneyAnatomy_01.png | CC BY 3.0 |
+| how/h10-sweat | Amanda Françozo At The Runner Sports Fragment.jpg | Bibikoff | https://commons.wikimedia.org/wiki/File:Amanda_Fran%C3%A7ozo_At_The_Runner_Sports_Fragment.jpg | CC BY 3.0 |
+| how/h10-fingerprints | Skin.png | US-Gov | https://commons.wikimedia.org/wiki/File:Skin.png | Public domain |
+| how/h10-colorblind | Ishihara 9.svg | Shinobu Ishihara | https://commons.wikimedia.org/wiki/File:Ishihara_9.svg | Public domain |
+| how/h10-insulin | Insulin struct.png | User:AtikaAtikawa | https://commons.wikimedia.org/wiki/File:Insulin_struct.png | CC BY-SA 4.0 |
+| how/h10-vaccines | Young girl about to receive a vaccine in her upper arm (48545990252).jpg | SELF Magazine | https://commons.wikimedia.org/wiki/File:Young_girl_about_to_receive_a_vaccine_in_her_upper_arm_(48545990252).jpg | CC BY 2.0 |
+| how/h10-teeth | Close up - chimpanzee teeth.png | Richard from Canton, United States | https://commons.wikimedia.org/wiki/File:Close_up_-_chimpanzee_teeth.png | CC BY 2.0 |
+| how/h10-bruise | Pferdekuss.jpg | Ribelle2289 | https://commons.wikimedia.org/wiki/File:Pferdekuss.jpg | CC0 |
+| how/h10-growing | Tib fib growth plates.jpg | Gilo1969 | https://commons.wikimedia.org/wiki/File:Tib_fib_growth_plates.jpg | CC BY 3.0 |
+| how/h10-caffeine | Caffeine structure.svg | Vaccinationist | https://commons.wikimedia.org/wiki/File:Caffeine_structure.svg | Public domain |
+| how/h10-sunburn | Sunburn Treatment Practices.jpg | Phil Kates | https://commons.wikimedia.org/wiki/File:Sunburn_Treatment_Practices.jpg | CC BY-SA 2.0 |
+| how/h10-voice | Gray956.png | Henry Vandyke Carter | https://commons.wikimedia.org/wiki/File:Gray956.png | Public domain |
+| how/h10-snoring | Obstruction ventilation apnée sommeil.svg | Habib M'henni | https://commons.wikimedia.org/wiki/File:Obstruction_ventilation_apn%C3%A9e_sommeil.svg | Public domain |
+| how/h10-funnybone | Brachial plexus 2.svg | Brachial_plexus.jpg: Original uploader was Mattopaedia at en.wikipedia
+derivative work: Captain-n00dle (talk), MissMJ | https://commons.wikimedia.org/wiki/File:Brachial_plexus_2.svg | Public domain |
+| how/h10-pupil | Eye iris.jpg | che (Please credit as "Petr Novák, Wikipedia" in case you use this outside Wikimedia projects.) | https://commons.wikimedia.org/wiki/File:Eye_iris.jpg | CC BY-SA 2.5 |
+| how/h10-pruney | Human fingers both sides 2.jpg | Sciencia58 | https://commons.wikimedia.org/wiki/File:Human_fingers_both_sides_2.jpg | CC BY-SA 4.0 |
+| how/h10-bloodpressure | 2020 Sfigmomanometr elektroniczny.jpg | Jacek Halicki | https://commons.wikimedia.org/wiki/File:2020_Sfigmomanometr_elektroniczny.jpg | CC BY-SA 4.0 |
+| how/h10-brainfreeze | Girl with Ice Cream - Southend-on-Sea - Essex - England (27713936233).jpg | Adam Jones from Kelowna, BC, Canada | https://commons.wikimedia.org/wiki/File:Girl_with_Ice_Cream_-_Southend-on-Sea_-_Essex_-_England_(27713936233).jpg | CC BY-SA 2.0 |
+| how/h10-knuckles | Cracking knuckles.jpg | Jaysin Trevino from Evanston, IL, US | https://commons.wikimedia.org/wiki/File:Cracking_knuckles.jpg | CC BY 2.0 |
+| how/h11-mri | Structural MRI animation.ogv | Structural.gif: Dwayne Reed (talk)
+The original uploader was Dwayne Reed at English Wikipedia.
+
+derivative work: Sherool (talk) | https://commons.wikimedia.org/wiki/File:Structural_MRI_animation.ogv | CC BY-SA 3.0 |
+| how/h11-antibiotics | Staphylococcus aureus (AB Test).jpg | CDC / Provider: Don Stalons | https://commons.wikimedia.org/wiki/File:Staphylococcus_aureus_(AB_Test).jpg | Public domain |
+| how/h11-xray | Xraymachine.JPG | Thomas Bjørkan | https://commons.wikimedia.org/wiki/File:Xraymachine.JPG | CC BY-SA 3.0 |
+| how/h11-ultrasound | Sonographer doing pediatric echocardiography.JPG | ? | https://commons.wikimedia.org/wiki/File:Sonographer_doing_pediatric_echocardiography.JPG | Public domain |
+| how/h10-stomachgrowl | Standardized-Patient-Program-examining-t he-abdomen.jpg | University of Michigan Medical School Information Services | https://commons.wikimedia.org/wiki/File:Standardized-Patient-Program-examining-t_he-abdomen.jpg | CC BY 2.0 |
+| how/h10-thirst | William-Adolphe Bouguereau (1825-1905) - Thirst (1886).jpg | William-Adolphe Bouguereau | https://commons.wikimedia.org/wiki/File:William-Adolphe_Bouguereau_(1825-1905)_-_Thirst_(1886).jpg | Public domain |
+| how/h11-bloodcount | Complete blood count and differential.jpg | SpicyMilkBoy | https://commons.wikimedia.org/wiki/File:Complete_blood_count_and_differential.jpg | CC BY-SA 4.0 |
+| how/h11-insulinpump | Insulin pump and infusion set.JPG | User:David-i98 at en.Wikipedia | https://commons.wikimedia.org/wiki/File:Insulin_pump_and_infusion_set.JPG | Public domain |
+| how/h11-ctscan | Drawing of CT fan beam (left) and patient in a CT imaging system.gif | Food and Drug Administration | https://commons.wikimedia.org/wiki/File:Drawing_of_CT_fan_beam_(left)_and_patient_in_a_CT_imaging_system.gif | Public domain |
+| how/h11-anaesthesia | A gray wolf being radio-collared.jpg | William Campbell | https://commons.wikimedia.org/wiki/File:A_gray_wolf_being_radio-collared.jpg | CC0 |
+| how/h11-pacemaker | St Jude Medical pacemaker with ruler.jpg | Steven Fruitsmaak | https://commons.wikimedia.org/wiki/File:St_Jude_Medical_pacemaker_with_ruler.jpg | CC BY 3.0 |
+| how/h11-dialysis | Hemodialysismachine.jpg | ? | https://commons.wikimedia.org/wiki/File:Hemodialysismachine.jpg | CC BY-SA 3.0 |
+| how/h11-lasik | US Navy 070501-N-5319A-007 Capt. Joseph Pasternak, an ophthalmology surgeon at National Naval Medical Center Bethesda, lines up the laser on Marine Corps Lt. Col. Lawrence Ryder's eye before beginning LASIK IntraLase surgery.jpg | U.S. Navy photo by Mass Communication Specialist 1st Class Brien Aho | https://commons.wikimedia.org/wiki/File:US_Navy_070501-N-5319A-007_Capt._Joseph_Pasternak,_an_ophthalmology_surgeon_at_National_Naval_Medical_Center_Bethesda,_lines_up_the_laser_on_Marine_Corps_Lt._Col._Lawrence_Ryder%27s_eye_before_beginning_LASIK_IntraLase_surgery.jpg | Public domain |
+| how/h11-glasses | GlassPerscriptionRig.jpg | User:Sugarcaddy | https://commons.wikimedia.org/wiki/File:GlassPerscriptionRig.jpg | Public domain |
+| how/h11-hearingaid | Conversor Pro - for brochure.jpg | Jbrassington | https://commons.wikimedia.org/wiki/File:Conversor_Pro_-_for_brochure.jpg | CC BY-SA 4.0 |
+| how/h11-allergy | Hives2010.JPG | James Heilman, MD | https://commons.wikimedia.org/wiki/File:Hives2010.JPG | CC BY-SA 3.0 |
+| how/h11-thermometer | 1024 Pyrometer-8445.jpg | Hedwig Storch | https://commons.wikimedia.org/wiki/File:1024_Pyrometer-8445.jpg | CC BY-SA 3.0 |
+| how/h11-aspirin | Acetylsalicylic acid.jpg | Oxetane lacx | https://commons.wikimedia.org/wiki/File:Acetylsalicylic_acid.jpg | CC BY 4.0 |
+| how/h11-transplant | Lost towel number 15 found.JPG | Tiiu Sild | https://commons.wikimedia.org/wiki/File:Lost_towel_number_15_found.JPG | Public domain |
+| how/h11-ecg | Patient lying in hospital bed in intensive care unit in Germany in 2015.jpg | Pittigrilli | https://commons.wikimedia.org/wiki/File:Patient_lying_in_hospital_bed_in_intensive_care_unit_in_Germany_in_2015.jpg | CC BY-SA 4.0 |
+| how/h11-pulseox | Wrist-oximeter.jpg | UusiAjaja | https://commons.wikimedia.org/wiki/File:Wrist-oximeter.jpg | CC0 |
+| how/h11-stethoscope | Stethoscope-2.png | this version: Sonarpulse. origenal:Huji | https://commons.wikimedia.org/wiki/File:Stethoscope-2.png | Public domain |
+| how/h11-bloodpressure | Blood pressure monitoring.jpg | rawpixel.com | https://commons.wikimedia.org/wiki/File:Blood_pressure_monitoring.jpg | CC0 |
+| how/h11-vaccine | Typhoid inoculation2.jpg | John Vachon(w) for the United States Farm Security Administration(w) | https://commons.wikimedia.org/wiki/File:Typhoid_inoculation2.jpg | Public domain |
+| how/h11-cochlear | Blausen 0244 CochlearImplant 01.png | BruceBlaus. When using this image in external sources it can be cited as:
+
+Blausen.com staff (2014). "Medical gallery of Blausen Medical 2014". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436. | https://commons.wikimedia.org/wiki/File:Blausen_0244_CochlearImplant_01.png | CC BY 3.0 |
+| how/h11-hearingtest | Audiologist, 2015.jpg | Bundesinnung Hörakustiker (bundesinnung_ha) | https://commons.wikimedia.org/wiki/File:Audiologist,_2015.jpg | CC BY-SA 2.0 |
+| how/h11-ventilator | Servo I Ventilator.jpg | BreathDriver | https://commons.wikimedia.org/wiki/File:Servo_I_Ventilator.jpg | CC BY-SA 4.0 |
+| how/h11-inhaler | AsthmaInhaler.jpg | No machine-readable author provided. Mendel assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:AsthmaInhaler.jpg | Public domain |
+| how/h11-contactlens | Contactlenzen Confortissimo.JPG | ? | https://commons.wikimedia.org/wiki/File:Contactlenzen_Confortissimo.JPG | CC BY-SA 3.0 |
+| how/h11-defibrillator | Defibrillation Electrode Position.jpg | PhilippN | https://commons.wikimedia.org/wiki/File:Defibrillation_Electrode_Position.jpg | CC BY-SA 3.0 |
+| how/h11-pcr | XBio illustration – Polymerase Chain Reaction.png | explorebiology | https://commons.wikimedia.org/wiki/File:XBio_illustration_%E2%80%93_Polymerase_Chain_Reaction.png | CC BY 4.0 |
+| how/h11-braces | Orthobraces - dental braces lower upper jaw.jpg | MAKY.OREL | https://commons.wikimedia.org/wiki/File:Orthobraces_-_dental_braces_lower_upper_jaw.jpg | CC BY-SA 3.0 |
+| how/h11-pregnancytest | Pregnancy test series starting to show positive.jpg | Grendelkhan | https://commons.wikimedia.org/wiki/File:Pregnancy_test_series_starting_to_show_positive.jpg | CC BY-SA 4.0 |
+| how/h11-transfusion | Erythrozytenkonzentrat neu.jpg | Erythrozytenkonzentrat.jpg: Pflegewiki-User Würfel
+derivative work:Midnightsnack | https://commons.wikimedia.org/wiki/File:Erythrozytenkonzentrat_neu.jpg | CC BY-SA 3.0 |
+| how/h11-sanitizer | COVID-19 au Bénin flacons de gel hydroalcoolique sur une table1.jpg | Adoscam | https://commons.wikimedia.org/wiki/File:COVID-19_au_B%C3%A9nin_flacons_de_gel_hydroalcoolique_sur_une_table1.jpg | CC BY-SA 4.0 |
+| how/h11-cast | Purple short leg cast.JPG | Pagemaker787 | https://commons.wikimedia.org/wiki/File:Purple_short_leg_cast.JPG | CC BY-SA 4.0 |
+| how/h11-stitches | Atraumatisches Nahtmaterial 17.JPG | Werneuchen | https://commons.wikimedia.org/wiki/File:Atraumatisches_Nahtmaterial_17.JPG | Public domain |
+| how/h10-kneejerk | Reflex hammer.png | Yaowkit | https://commons.wikimedia.org/wiki/File:Reflex_hammer.png | CC BY 4.0 |
+| how/h11-dnatest | DNA Diagnostics Center DNA paternity testing kit, Winschoten (2023) 17.jpg | Donald Trung Quoc Don (Chữ Hán: 徵國單) - Wikimedia Commons - © CC BY-SA 4.0 International.(Want to use this image?)Original publication 📤: --Donald Trung 『徵國單』 (No Fake News 💬) (WikiProject Numismatics 💴) (Articles 📚) 18:17, 8 June 2023 (UTC) | https://commons.wikimedia.org/wiki/File:DNA_Diagnostics_Center_DNA_paternity_testing_kit,_Winschoten_(2023)_17.jpg | CC BY-SA 4.0 |
+| how/h11-toothpaste | Toothpasteonbrush.jpg | Thegreenj | https://commons.wikimedia.org/wiki/File:Toothpasteonbrush.jpg | CC BY-SA 3.0 |
+| how/h11-kneereplacement | Knee Replacement.png | BruceBlaus | https://commons.wikimedia.org/wiki/File:Knee_Replacement.png | CC BY-SA 4.0 |
+| how/h11-prosthesis | Flickr - The U.S. Army - U.S. Army World Class Athlete Program Paralympic.jpg | The U.S. Army | https://commons.wikimedia.org/wiki/File:Flickr_-_The_U.S._Army_-_U.S._Army_World_Class_Athlete_Program_Paralympic.jpg | Public domain |
+| how/h11-cpap | CPAP.png | PruebasBMA | https://commons.wikimedia.org/wiki/File:CPAP.png | CC BY-SA 3.0 |
+| how/h11-sunscreen | Suncademy airless bottle sunscreen citronella active ingredients.jpg | Alpantex | https://commons.wikimedia.org/wiki/File:Suncademy_airless_bottle_sunscreen_citronella_active_ingredients.jpg | CC BY-SA 4.0 |
+| how/h11-incubator | Infant-Incubator-wBaby-1978-USA.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Infant-Incubator-wBaby-1978-USA.jpg | Public domain |
+| how/h11-endoscope | Endoscopy start.jpg | Samir | https://commons.wikimedia.org/wiki/File:Endoscopy_start.jpg | CC BY-SA 4.0 |
+| how/h11-bandage | Sparadrap 2.jpg | Photograph by Rama | https://commons.wikimedia.org/wiki/File:Sparadrap_2.jpg | CeCILL |
+| how/h11-robotsurgery | Laproscopic Surgery Robot.jpg | Nimur at English Wikipedia | https://commons.wikimedia.org/wiki/File:Laproscopic_Surgery_Robot.jpg | CC BY-SA 3.0 |
+| how/h11-eyechart | Snellen chart.svg | Jeff Dahl | https://commons.wikimedia.org/wiki/File:Snellen_chart.svg | CC BY-SA 3.0 |
+| how/h11-glucosemeter | Blausen 0301 Diabetes GlucoseMonitoring.png | BruceBlaus. When using this image in external sources it can be cited as:
+
+Blausen.com staff (2014). "Medical gallery of Blausen Medical 2014". WikiJournal of Medicine 1 (2). DOI:10.15347/wjm/2014.010. ISSN 2002-4436. | https://commons.wikimedia.org/wiki/File:Blausen_0301_Diabetes_GlucoseMonitoring.png | CC BY 3.0 |
+| how/h12-bird-migration | Migrationroutes.svg | L. Shyamal | https://commons.wikimedia.org/wiki/File:Migrationroutes.svg | Public domain |
+| how/h12-honey-bees-honey | The Lone Pollinator.jpg | Tanner Smida | https://commons.wikimedia.org/wiki/File:The_Lone_Pollinator.jpg | CC BY 4.0 |
+| how/h12-chameleon-colour | Panther Chameleon 738367 (cropped).jpg | Rod Waddington | https://commons.wikimedia.org/wiki/File:Panther_Chameleon_738367_(cropped).jpg | CC BY-SA 2.0 |
+| how/h11-syringe | HypodermicBronami.svg | Bronami | https://commons.wikimedia.org/wiki/File:HypodermicBronami.svg | CC BY-SA 4.0 |
+| how/h11-radiotherapy | Radiation therapy.jpg | Dina Wakulchik from Indianapolis, Indiana, USA | https://commons.wikimedia.org/wiki/File:Radiation_therapy.jpg | CC BY 2.0 |
+| how/h11-eeg | Spike-waves.png | ? | https://commons.wikimedia.org/wiki/File:Spike-waves.png | CC BY-SA 2.0 |
+| how/h12-birds-fly | Domestic Pigeon Flock.jpg | Toby Hudson | https://commons.wikimedia.org/wiki/File:Domestic_Pigeon_Flock.jpg | CC BY-SA 3.0 |
+| how/h12-bat-echolocation | Big-eared-townsend-fledermaus.jpg | PD-USGov, exact author unknown | https://commons.wikimedia.org/wiki/File:Big-eared-townsend-fledermaus.jpg | Public domain |
+| how/h12-spider-web | A classic circular form spider's web.jpg | Stephencdickson | https://commons.wikimedia.org/wiki/File:A_classic_circular_form_spider%27s_web.jpg | CC BY-SA 4.0 |
+| how/h12-photosynthesis-food | Photosynthesis en.svg | At09kg, Wattcle, Nefronus
+
+At09kg: original
+Wattcle: vector graphics
+Nefronus: redoing the vector graphics | https://commons.wikimedia.org/wiki/File:Photosynthesis_en.svg | CC BY-SA 4.0 |
+| how/h12-fish-gills | Carp gill defect.jpg | Guitardude012 | https://commons.wikimedia.org/wiki/File:Carp_gill_defect.jpg | CC BY 3.0 |
+| how/h12-snake-venom | Crotalus cerastes mesquite springs CA-2.jpg | derivative work: Victorrocha (talk · contribs)
+Crotalus_cerastes_mesquite_springs_CA.JPG: Tigerhawkvok (talk · contribs) | https://commons.wikimedia.org/wiki/File:Crotalus_cerastes_mesquite_springs_CA-2.jpg | CC BY-SA 3.0 |
+| how/h12-firefly-glow | Photuris lucicrescens.jpg | Bruce Marlin | https://commons.wikimedia.org/wiki/File:Photuris_lucicrescens.jpg | CC BY-SA 2.5 |
+| how/h12-plants-drink | Xylem and phloem diagram.svg | Nefronus | https://commons.wikimedia.org/wiki/File:Xylem_and_phloem_diagram.svg | CC BY-SA 4.0 |
+| how/h12-seed-sprouting | Sunflower seedlings.jpg | ? | https://commons.wikimedia.org/wiki/File:Sunflower_seedlings.jpg | CC BY-SA 3.0 |
+| how/h12-whale-breathing | Anim1754 - Flickr - NOAA Photo Library.jpg | NOAA Photo Library | https://commons.wikimedia.org/wiki/File:Anim1754_-_Flickr_-_NOAA_Photo_Library.jpg | Public domain |
+| how/h12-frog-tadpole | Red-eyed Leaf Frog (49661076226).jpg | Charlie Jackson | https://commons.wikimedia.org/wiki/File:Red-eyed_Leaf_Frog_(49661076226).jpg | CC BY 2.0 |
+| how/h12-hibernation-sleep | Bat in mine JAPAN.jpg | メルビル | https://commons.wikimedia.org/wiki/File:Bat_in_mine_JAPAN.jpg | CC BY-SA 4.0 |
+| how/h12-cuttlefish-camouflage | Sepia común (Sepia officinalis), Parque natural de la Arrábida, Portugal, 2020-07-21, DD 62.jpg | Diego Delso | https://commons.wikimedia.org/wiki/File:Sepia_com%C3%BAn_(Sepia_officinalis),_Parque_natural_de_la_Arr%C3%A1bida,_Portugal,_2020-07-21,_DD_62.jpg | CC BY-SA 4.0 |
+| how/h12-sunflower-sun | Sunflower sky backdrop.jpg | Fir0002 | https://commons.wikimedia.org/wiki/File:Sunflower_sky_backdrop.jpg | GFDL 1.2 |
+| how/h12-autumn-leaves | Momiji 紅葉するヤマモミジ B221212.JPG | 松岡明芳 | https://commons.wikimedia.org/wiki/File:Momiji_%E7%B4%85%E8%91%89%E3%81%99%E3%82%8B%E3%83%A4%E3%83%9E%E3%83%A2%E3%83%9F%E3%82%B8_B221212.JPG | CC BY 3.0 |
+| how/h12-salmon-return | Salmo salar.jpg | Knepp, Timothy | https://commons.wikimedia.org/wiki/File:Salmo_salar.jpg | Public domain |
+| how/h12-cactus-water | Various Cactaceae.jpg | G. Mütrel, Leipzig ; Berlin ; Wien : F.A. Brockhaus | https://commons.wikimedia.org/wiki/File:Various_Cactaceae.jpg | Public domain |
+| how/h12-mushroom-growing | Sparrige Schüppling (Pholiota squarrosa).jpg | Holger Krisp | https://commons.wikimedia.org/wiki/File:Sparrige_Sch%C3%BCppling_(Pholiota_squarrosa).jpg | CC BY 3.0 |
+| how/h12-coral-reef | Haeckel Hexacoralla.jpg | Ernst Haeckel | https://commons.wikimedia.org/wiki/File:Haeckel_Hexacoralla.jpg | Public domain |
+| how/h12-butterfly-change | Fesoj - Papilio machaon (by).jpg | fesoj | https://commons.wikimedia.org/wiki/File:Fesoj_-_Papilio_machaon_(by).jpg | CC BY 2.0 |
+| how/h12-venus-flytrap | Venus Flytrap showing trigger hairs.jpg | Noah Elhardt | https://commons.wikimedia.org/wiki/File:Venus_Flytrap_showing_trigger_hairs.jpg | CC BY-SA 2.5 |
+| how/h12-camel-hump | Camelus dromedarius in Nuweiba.jpg | Florian Prischl | https://commons.wikimedia.org/wiki/File:Camelus_dromedarius_in_Nuweiba.jpg | CC BY-SA 3.0 |
+| how/h12-woodpecker-headache | PileatedWoodpeckerFeedingonTree, crop.jpg | Joshlaymon | https://commons.wikimedia.org/wiki/File:PileatedWoodpeckerFeedingonTree,_crop.jpg | CC BY-SA 3.0 |
+| how/h12-owl-silent-flight | Bubo bubo sibiricus - 01.JPG | Carlos Delgado | https://commons.wikimedia.org/wiki/File:Bubo_bubo_sibiricus_-_01.JPG | CC BY-SA 4.0 |
+| how/h12-ant-trails | Red Ant - March 2025.jpg | Samantha Henneke from Seagrove, North Carolina, USA | https://commons.wikimedia.org/wiki/File:Red_Ant_-_March_2025.jpg | CC BY 2.0 |
+| how/h12-dandelion-seeds | DandelionFlower.jpg | Greg Hume | https://commons.wikimedia.org/wiki/File:DandelionFlower.jpg | CC BY-SA 3.0 |
+| how/h12-flower-pollination | Pollination Diagram.svg | YJaredY | https://commons.wikimedia.org/wiki/File:Pollination_Diagram.svg | CC BY-SA 4.0 |
+| how/h12-penguin-warm | Aptenodytes forsteri -Snow Hill Island, Antarctica -adults and juvenile-8.jpg | Ian Duffy from UK | https://commons.wikimedia.org/wiki/File:Aptenodytes_forsteri_-Snow_Hill_Island,_Antarctica_-adults_and_juvenile-8.jpg | CC BY 2.0 |
+| how/h12-mosquito-bite | Aedes aegypti.jpg | Muhammad Mahdi Karim | https://commons.wikimedia.org/wiki/File:Aedes_aegypti.jpg | GFDL 1.2 |
+| how/h12-dolphin-sleep | Tursiops truncatus 01.jpg | NASA | https://commons.wikimedia.org/wiki/File:Tursiops_truncatus_01.jpg | Public domain |
+| how/h12-electric-eel-shock | Electric-eel.jpg | Steven G. Johnson | https://commons.wikimedia.org/wiki/File:Electric-eel.jpg | CC BY-SA 3.0 |
+| how/h12-sea-turtle-hatchlings | Chelonia mydas is going for the air edit.jpg | Brocken Inaglory | https://commons.wikimedia.org/wiki/File:Chelonia_mydas_is_going_for_the_air_edit.jpg | CC BY-SA 3.0 |
+| how/h12-termite-mound | Coptotermes formosanus shiraki USGov k8204-7.jpg | Photo by Scott Bauer. | https://commons.wikimedia.org/wiki/File:Coptotermes_formosanus_shiraki_USGov_k8204-7.jpg | Public domain |
+| how/h12-tree-rings | Tree.ring.arp.jpg | Arpingstone | https://commons.wikimedia.org/wiki/File:Tree.ring.arp.jpg | Public domain |
+| how/h12-gecko-feet | Phelsuma l. laticauda.jpg | ? | https://commons.wikimedia.org/wiki/File:Phelsuma_l._laticauda.jpg | CC BY-SA 3.0 |
+| how/h12-hummingbird-hover | Trinidad and Tobago hummingbirds composite.jpg | Charles J. Sharp | https://commons.wikimedia.org/wiki/File:Trinidad_and_Tobago_hummingbirds_composite.jpg | CC BY-SA 4.0 |
+| how/h12-chick-in-egg | Huevo frito.jpg | Horacio Cambeiro | https://commons.wikimedia.org/wiki/File:Huevo_frito.jpg | CC BY-SA 4.0 |
+| how/h12-cat-purr | Siam lilacpoint.jpg | Karin Langner-Bahmann, upload von Martin Bahmann | https://commons.wikimedia.org/wiki/File:Siam_lilacpoint.jpg | CC BY-SA 3.0 |
+| how/h12-dog-nose | Lengthy body Kanni.jpg | Crkuberan | https://commons.wikimedia.org/wiki/File:Lengthy_body_Kanni.jpg | CC BY-SA 4.0 |
+| how/h12-shark-senses | White shark.jpg | Pterantula (Terry Goss) at en.wikipedia | https://commons.wikimedia.org/wiki/File:White_shark.jpg | CC BY 2.5 |
+| how/h12-octopus-jet | Octopus2.jpg | albert kok | https://commons.wikimedia.org/wiki/File:Octopus2.jpg | CC BY-SA 3.0 |
+| how/h12-kelp-forest | Fis01586.jpg | NOAA Photo Library | https://commons.wikimedia.org/wiki/File:Fis01586.jpg | CC BY 2.0 |
+| how/h12-moss-growing | Tionesta-ac-moss2.jpg | IvoShandor | https://commons.wikimedia.org/wiki/File:Tionesta-ac-moss2.jpg | CC BY 2.5 |
+| how/h13-bonds | Vereinigte Ostindische Compagnie bond - Middelburg - Amsterdam - 1622.jpg | Jacob Cornelisz. van Neck (Necq) | https://commons.wikimedia.org/wiki/File:Vereinigte_Ostindische_Compagnie_bond_-_Middelburg_-_Amsterdam_-_1622.jpg | Public domain |
+| how/h13-stock-market | New York Stock Exchange Facade 2015.jpg | Jeffrey Zeldman from Manhattan, USA | https://commons.wikimedia.org/wiki/File:New_York_Stock_Exchange_Facade_2015.jpg | CC BY 2.0 |
+| how/h12-jellyfish-sting | Jelly cc11.jpg | Dan90266 | https://commons.wikimedia.org/wiki/File:Jelly_cc11.jpg | CC BY-SA 2.0 |
+| how/h12-zebra-stripes | Plains Zebra Equus quagga cropped.jpg | Muhammad Mahdi Karim | https://commons.wikimedia.org/wiki/File:Plains_Zebra_Equus_quagga_cropped.jpg | GFDL 1.2 |
+| how/h12-mangrove-salt | Sonneratia alba - Manado (2).JPG | Ariefrahman | https://commons.wikimedia.org/wiki/File:Sonneratia_alba_-_Manado_(2).JPG | CC BY-SA 4.0 |
+| how/h12-cow-stomach | Ruminantia.jpg | File:Bison bonasus (Linnaeus 1758).jpg (Michael Gäbler)
+File:Tragulus javanicus jerusalem zoo.jpg (Levg)
+File:Kouré3.jpg (Dominik Schwarz)
+File:Reinbukken på frisk grønt beite. - panoramio.jpg (Are G Nilsen)
+File:Moschustier.jpg (F. Spangenberg [Der Irbis, eigenes Foto])
+File:Pronghorn antelope.jpg (Jack Dykinga) | https://commons.wikimedia.org/wiki/File:Ruminantia.jpg | Public domain |
+| how/h13-bitcoin | Bitcoin.svg | Grayliptrot | https://commons.wikimedia.org/wiki/File:Bitcoin.svg | Public domain |
+| how/h13-credit-cards | Credit-cards.jpg | Lotus Head from Johannesburg, Gauteng, South Africa | https://commons.wikimedia.org/wiki/File:Credit-cards.jpg | CC BY-SA 2.5 |
+| how/h13-banks | London.bankofengland.arp.jpg | Adrian Pingstone | https://commons.wikimedia.org/wiki/File:London.bankofengland.arp.jpg | Public domain |
+| how/h13-taxes | US Corporation Income Tax Return 2011 form 1120.jpg | Internal Revenue Service | https://commons.wikimedia.org/wiki/File:US_Corporation_Income_Tax_Return_2011_form_1120.jpg | Public domain |
+| how/h13-exchange-rates | Money-Euro-USD-LEI 53073-480x360 (4791385567).jpg | Emilian Robert Vicol from Com. Balanesti, Romania | https://commons.wikimedia.org/wiki/File:Money-Euro-USD-LEI_53073-480x360_(4791385567).jpg | CC BY 2.0 |
+| how/h13-inflation | World inflation rate.png | Justin Liu (JJLiu112) | https://commons.wikimedia.org/wiki/File:World_inflation_rate.png | CC0 |
+| how/h13-recession | Empty shop and house (gone now).jpg | lucyrfisher | https://commons.wikimedia.org/wiki/File:Empty_shop_and_house_(gone_now).jpg | CC BY 2.0 |
+| how/h13-insurance | Coast review (1910) (14760820941).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Coast_review_(1910)_(14760820941).jpg | No restrictions |
+| how/h13-supply-demand | Supply-demand-equilibrium.svg | SilverStar at English Wikipedia | https://commons.wikimedia.org/wiki/File:Supply-demand-equilibrium.svg | Public domain |
+| how/h13-mortgage | 30 year mortgage calculator.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:30_year_mortgage_calculator.webp | CC0 |
+| how/h13-atm | Früher Bankautomat von Nixdorf.jpg | photo taken by: de:User:Stahlkocher | https://commons.wikimedia.org/wiki/File:Fr%C3%BCher_Bankautomat_von_Nixdorf.jpg | CC BY-SA 3.0 |
+| how/h13-central-bank | Seal of the United States Federal Reserve System.svg | U.S. Government | https://commons.wikimedia.org/wiki/File:Seal_of_the_United_States_Federal_Reserve_System.svg | Public domain |
+| how/h13-etf | Chicago Stock Exchange elevator screen.JPG | Miguel Hermoso Cuesta | https://commons.wikimedia.org/wiki/File:Chicago_Stock_Exchange_elevator_screen.JPG | CC BY-SA 4.0 |
+| how/h13-savings-account | SampleBankbook.png | Sergio Ortega | https://commons.wikimedia.org/wiki/File:SampleBankbook.png | CC BY-SA 3.0 |
+| how/h13-pension | Retired couple walking on Onesmoor Road - geograph.org.uk - 6762827.jpg | Neil Theasby | https://commons.wikimedia.org/wiki/File:Retired_couple_walking_on_Onesmoor_Road_-_geograph.org.uk_-_6762827.jpg | CC BY-SA 2.0 |
+| how/h13-banknotes | Jiao zi.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Jiao_zi.jpg | Public domain |
+| how/h13-credit-score | Credit Report - The Noun Project.svg | Consumer Financial Protection Bureau | https://commons.wikimedia.org/wiki/File:Credit_Report_-_The_Noun_Project.svg | CC0 |
+| how/h13-coins | Clay coin mint discovered at Leicester.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Clay_coin_mint_discovered_at_Leicester.jpg | Public domain |
+| how/h13-compound-interest | Compound interest (English).gif | Kazov | https://commons.wikimedia.org/wiki/File:Compound_interest_(English).gif | CC BY-SA 4.0 |
+| how/h13-gold | Gold bullion 2.jpg | Szaaman | https://commons.wikimedia.org/wiki/File:Gold_bullion_2.jpg | Public domain |
+| how/h13-chip-card | JGC VISA01s.jpg | 663highland | https://commons.wikimedia.org/wiki/File:JGC_VISA01s.jpg | Public domain |
+| how/h13-contactless-pay | Contactless Payment Card opened to show RF antenna.jpg | AmarinderBrar | https://commons.wikimedia.org/wiki/File:Contactless_Payment_Card_opened_to_show_RF_antenna.jpg | CC BY-SA 4.0 |
+| how/h13-ipo | Somali Stock Exchange event.jpg | Somali Stock Exchange Agent | https://commons.wikimedia.org/wiki/File:Somali_Stock_Exchange_event.jpg | CC BY-SA 4.0 |
+| how/h13-ticker | Women in Waldorf-Astoria.jpg | Underwood &amp; Underwood, Photographer | https://commons.wikimedia.org/wiki/File:Women_in_Waldorf-Astoria.jpg | Public domain |
+| how/h13-wire-transfer | Community Noun project 39956.svg | Iain Hector | https://commons.wikimedia.org/wiki/File:Community_Noun_project_39956.svg | CC BY 3.0 |
+| how/h13-barter | Barter-Chickens for Subscription.jpg | F.S. Church, published in Harper's Weekly, January 17, 1874, p. 61. | https://commons.wikimedia.org/wiki/File:Barter-Chickens_for_Subscription.jpg | Public domain |
+| how/h13-paycheck | Paycheck.png | Леонид Макаров | https://commons.wikimedia.org/wiki/File:Paycheck.png | CC0 |
+| how/h13-budget | Brooklyn Museum - Comme Sisyphe - Honoré Daumier.jpg | Honoré Daumier | https://commons.wikimedia.org/wiki/File:Brooklyn_Museum_-_Comme_Sisyphe_-_Honor%C3%A9_Daumier.jpg | Public domain |
+| how/h13-short-selling | Short (finance).png | Grochim | https://commons.wikimedia.org/wiki/File:Short_(finance).png | CC BY-SA 3.0 |
+| how/h13-bank-run | Bank Run on American Union Bank.jpeg | Wikideas1 Wikideas1 (talk) (Uploads) | https://commons.wikimedia.org/wiki/File:Bank_Run_on_American_Union_Bank.jpeg | Public domain |
+| how/h13-gift-card | OSH gift card.jpg | Tom Eppenberger Jr.  Color-corrected and cropped by Daniel Case | https://commons.wikimedia.org/wiki/File:OSH_gift_card.jpg | CC BY 2.0 |
+| how/h13-barcode | Tally scanning robot.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:Tally_scanning_robot.webp | CC0 |
+| how/h13-dividend | The Minister of Shipping Shri Shatrughan Sinha presenting a dividend cheque on behalf of Shipping Corporation of India for Prime Minister's National Relief Fund (PMNRF) to Prime Minister Shri Atal Bihari Vajpayee in New Delhi on.jpg | Government of India | https://commons.wikimedia.org/wiki/File:The_Minister_of_Shipping_Shri_Shatrughan_Sinha_presenting_a_dividend_cheque_on_behalf_of_Shipping_Corporation_of_India_for_Prime_Minister%27s_National_Relief_Fund_(PMNRF)_to_Prime_Minister_Shri_Atal_Bihari_Vajpayee_in_New_Delhi_on.jpg | GODL-India |
+| how/h13-dow-index | DJIA historical graph (log).svg | Lalala666 at English Wikipedia | https://commons.wikimedia.org/wiki/File:DJIA_historical_graph_(log).svg | Public domain |
+| how/h13-escrow | Cavendish House closing down sale - geograph.org.uk - 7699036.jpg | Philip Halling | https://commons.wikimedia.org/wiki/File:Cavendish_House_closing_down_sale_-_geograph.org.uk_-_7699036.jpg | CC BY-SA 2.0 |
+| how/h13-crypto-wallet | Coldcard Hardware Cryptocurrency Wallet - Crypto.jpg | Tony Webster | https://commons.wikimedia.org/wiki/File:Coldcard_Hardware_Cryptocurrency_Wallet_-_Crypto.jpg | CC BY 2.0 |
+| how/h13-lottery | Bingo balls in bingo drum.jpg | elizaIO | https://commons.wikimedia.org/wiki/File:Bingo_balls_in_bingo_drum.jpg | CC BY-SA 2.0 |
+| how/h13-vat | Countries with VAT.svg | Getsnoopy | https://commons.wikimedia.org/wiki/File:Countries_with_VAT.svg | CC BY-SA 4.0 |
+| how/h13-counterfeit | Counterfeit 100 dollar bill, dated 1974 but probably made later, over-stamped with "Contrefaçon" on both sides. On display at the British Museum, London.jpg | Osama Shukir Muhammed Amin FRCP(Glasg) | https://commons.wikimedia.org/wiki/File:Counterfeit_100_dollar_bill,_dated_1974_but_probably_made_later,_over-stamped_with_%22Contrefa%C3%A7on%22_on_both_sides._On_display_at_the_British_Museum,_London.jpg | CC BY-SA 4.0 |
+| how/h13-auction | Auction Room - geograph.org.uk - 5582981.jpg | N Chadwick | https://commons.wikimedia.org/wiki/File:Auction_Room_-_geograph.org.uk_-_5582981.jpg | CC BY-SA 2.0 |
+| how/h13-blockchain | Blockchain-Process.png | B140970324 | https://commons.wikimedia.org/wiki/File:Blockchain-Process.png | CC BY-SA 4.0 |
+| how/h13-stock-broker | Stockbroker.jpg | Andyhill8 | https://commons.wikimedia.org/wiki/File:Stockbroker.jpg | Public domain |
+| how/h14-bill-law | US Capitol east side.JPG | Martin Falbisoner | https://commons.wikimedia.org/wiki/File:US_Capitol_east_side.JPG | CC BY-SA 3.0 |
+| how/h14-voting-machine | Eleições (15263106629) (cropped).jpg | Senado Federal | https://commons.wikimedia.org/wiki/File:Elei%C3%A7%C3%B5es_(15263106629)_(cropped).jpg | CC BY 2.0 |
+| how/h14-secret-ballot | Luis Guillermo Solís, elecciones abril 2014.jpg | MadriCR | https://commons.wikimedia.org/wiki/File:Luis_Guillermo_Sol%C3%ADs,_elecciones_abril_2014.jpg | CC BY-SA 3.0 |
+| how/h13-gdp | Gdp-worldbank.svg | Infographic: Our World in DataData: Eurostat, OECD, IMF, and World Bank (2026) – with minor processing by Our World in Data | https://commons.wikimedia.org/wiki/File:Gdp-worldbank.svg | CC BY 4.0 |
+| how/h13-credit-union | CoastalFederalCreditUnion-CreedmoorBranch.jpg | Haelliott | https://commons.wikimedia.org/wiki/File:CoastalFederalCreditUnion-CreedmoorBranch.jpg | CC BY-SA 3.0 |
+| how/h14-trial | European Court of Human Rights, courtroom, 2014 (cropped).JPG | Adrian Grycuk | https://commons.wikimedia.org/wiki/File:European_Court_of_Human_Rights,_courtroom,_2014_(cropped).JPG | CC BY-SA 3.0 pl |
+| how/h14-patent | US Patent cover (US Patent 5,860,492).jpg | USPTO | https://commons.wikimedia.org/wiki/File:US_Patent_cover_(US_Patent_5,860,492).jpg | Public domain |
+| how/h13-stock-split | Aktie Chicago Burlington.jpg | Issued by Chicago, Burlington and Quincy Railroad Company in 1885, reproduced from an original document by Palauenc05. | https://commons.wikimedia.org/wiki/File:Aktie_Chicago_Burlington.jpg | Public domain |
+| how/h14-jury | Jury box cropped.jpg | Ken Lund from Reno, NV, USA | https://commons.wikimedia.org/wiki/File:Jury_box_cropped.jpg | CC BY-SA 2.0 |
+| how/h13-mutual-fund | 2023-07-18 – PBBM signs Maharlika Investment Fund Act, PH’s first-ever sovereign wealth fund.jpg | Presidential Communications Office | https://commons.wikimedia.org/wiki/File:2023-07-18_%E2%80%93_PBBM_signs_Maharlika_Investment_Fund_Act,_PH%E2%80%99s_first-ever_sovereign_wealth_fund.jpg | Public domain |
+| how/h14-stamp | Nicaragua1 1913.jpg | Nicagura Post Office. Stamp artist unknown, work more than 70 years old. | https://commons.wikimedia.org/wiki/File:Nicaragua1_1913.jpg | Public domain |
+| how/h14-fire-department | Dublin Fire Brigade Pump Ladder D32.jpg | William Murphy | https://commons.wikimedia.org/wiki/File:Dublin_Fire_Brigade_Pump_Ladder_D32.jpg | CC BY-SA 2.0 |
+| how/h14-emergency-call | Emergency telephone numbers in the world.svg | The RedBurn | https://commons.wikimedia.org/wiki/File:Emergency_telephone_numbers_in_the_world.svg | CC BY-SA 4.0 |
+| how/h14-mail | HK Postman Collect Letters.JPG | Chong Fat | https://commons.wikimedia.org/wiki/File:HK_Postman_Collect_Letters.JPG | Public domain |
+| how/h14-barcode | UPC-A-036000291452.svg | toguro | https://commons.wikimedia.org/wiki/File:UPC-A-036000291452.svg | CC0 |
+| how/h14-supermarket | Stop&Shop.jpg | NYC Guru | https://commons.wikimedia.org/wiki/File:Stop%26Shop.jpg | CC BY-SA 4.0 |
+| how/h14-self-checkout | Self checkout using NCR Fastlane machines.jpg | pin add | https://commons.wikimedia.org/wiki/File:Self_checkout_using_NCR_Fastlane_machines.jpg | CC BY 2.0 |
+| how/h14-census | Volkstelling 1925 Census.jpg | ? | https://commons.wikimedia.org/wiki/File:Volkstelling_1925_Census.jpg | Public domain |
+| how/h14-airport-security | VTBS-luggage screening.JPG | User:Mattes | https://commons.wikimedia.org/wiki/File:VTBS-luggage_screening.JPG | Public domain |
+| how/h14-landfill | Landfill.jpg | Michelle Arseneault | https://commons.wikimedia.org/wiki/File:Landfill.jpg | CC BY-SA 3.0 |
+| how/h14-time-zones | World Time Zones Map.svg | Heitordp | https://commons.wikimedia.org/wiki/File:World_Time_Zones_Map.svg | Public domain |
+| how/h14-leap-year | Einstellbarer Wandkalender mit Werbung für Fewa BW 2026-07-14 16-54-04 N.jpg | Berthold Werner | https://commons.wikimedia.org/wiki/File:Einstellbarer_Wandkalender_mit_Werbung_f%C3%BCr_Fewa_BW_2026-07-14_16-54-04_N.jpg | CC BY-SA 4.0 |
+| how/h14-atomic-clock | Caesium clock block.svg | Constant314 | https://commons.wikimedia.org/wiki/File:Caesium_clock_block.svg | CC0 |
+| how/h14-recycling | RecyclingSymbolGreen.png | ? | https://commons.wikimedia.org/wiki/File:RecyclingSymbolGreen.png | Public domain |
+| how/h14-dewey | HK Wan Chai Library Inside Bookcase a.jpg | Skwanem | https://commons.wikimedia.org/wiki/File:HK_Wan_Chai_Library_Inside_Bookcase_a.jpg | CC BY-SA 3.0 |
+| how/h14-garbage-truck | LA-City-Sanitation-trash-truck-1.jpg | Bdonjc | https://commons.wikimedia.org/wiki/File:LA-City-Sanitation-trash-truck-1.jpg | CC BY-SA 4.0 |
+| how/h14-olympics | Olympic rings without rims.svg | Original author: Pierre de Coubertin (1863-1937) | https://commons.wikimedia.org/wiki/File:Olympic_rings_without_rims.svg | Public domain |
+| how/h14-library | SanDiegoCityCollegeLearningResource - bookshelf.jpg | Joe Crawford from Moorpark, California, USA | https://commons.wikimedia.org/wiki/File:SanDiegoCityCollegeLearningResource_-_bookshelf.jpg | CC BY 2.0 |
+| how/h14-blood-donation | Blood donation pictogram.svg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Blood_donation_pictogram.svg | CC0 |
+| how/h14-water-treatment | Illustration of a typical drinking water treatment process.png | CK-12 Foundation | https://commons.wikimedia.org/wiki/File:Illustration_of_a_typical_drinking_water_treatment_process.png | CC BY-SA 3.0 |
+| how/h14-power-grid | 500kV 3-Phase Transmission Lines.png | Varistor60 | https://commons.wikimedia.org/wiki/File:500kV_3-Phase_Transmission_Lines.png | CC BY-SA 4.0 |
+| how/h14-vaccination | Smallpox vaccine.jpg | Photo Credit: James Gathany
+Content Providers(s): CDC | https://commons.wikimedia.org/wiki/File:Smallpox_vaccine.jpg | Public domain |
+| how/h14-air-traffic-control | Air traffic controller Skyguide at Airport Zurich.jpg | Petar Marjanovic | https://commons.wikimedia.org/wiki/File:Air_traffic_controller_Skyguide_at_Airport_Zurich.jpg | CC BY-SA 3.0 |
+| how/h14-traffic-light | BollardsOnWorksite.jpg | Gordon Edwards (Gordon) | https://commons.wikimedia.org/wiki/File:BollardsOnWorksite.jpg | CC BY-SA 2.5 |
+| how/h14-triage | Mölndals sjukhus provtagningstält 2020.jpg | Vogler | https://commons.wikimedia.org/wiki/File:M%C3%B6lndals_sjukhus_provtagningst%C3%A4lt_2020.jpg | CC BY-SA 4.0 |
+| how/h14-passport | Passports-assorted.jpg | Normadic at English Wikipedia, User:Quistnix, बिजय पोख्रेल, and the PRC Government (as indicated in the file for the PRC passport) | https://commons.wikimedia.org/wiki/File:Passports-assorted.jpg | CC BY-SA 4.0 |
+| how/h14-sewage | La Crosse wastewater treatment facility-2.jpg | Wikideas1 | https://commons.wikimedia.org/wiki/File:La_Crosse_wastewater_treatment_facility-2.jpg | CC0 |
+| how/h14-atm | Früher Bankautomat von Nixdorf.jpg | photo taken by: de:User:Stahlkocher | https://commons.wikimedia.org/wiki/File:Fr%C3%BCher_Bankautomat_von_Nixdorf.jpg | CC BY-SA 3.0 |
+| how/h14-postal-code | Farrer post code.jpg | The original uploader was Tdmalone at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Farrer_post_code.jpg | CC BY-SA 2.5 |
+| how/h14-parking-meter | Parking Meter Front.JPG | Angelsharum | https://commons.wikimedia.org/wiki/File:Parking_Meter_Front.JPG | CC0 |
+| how/h14-banknote | Hologram.jpg | Heike Löchel | https://commons.wikimedia.org/wiki/File:Hologram.jpg | CC BY-SA 3.0 |
+| how/h14-fingerprint | Fingerprintforcriminologystubs.jpg | Cyrillic at English Wikipedia | https://commons.wikimedia.org/wiki/File:Fingerprintforcriminologystubs.jpg | CC BY-SA 3.0 |
+| how/h14-coin | Penny Press, Royal Armouries, Leeds (24th June 2010).jpg | Mtaylor848 | https://commons.wikimedia.org/wiki/File:Penny_Press,_Royal_Armouries,_Leeds_(24th_June_2010).jpg | CC BY-SA 3.0 |
+| how/h14-subway | Seoul-metro-2009-20180916-103548.jpg | LERK | https://commons.wikimedia.org/wiki/File:Seoul-metro-2009-20180916-103548.jpg | CC BY-SA 4.0 |
+| how/h14-radar-gun | Polizei laser messung.jpg | VisualBeo at German Wikipedia | https://commons.wikimedia.org/wiki/File:Polizei_laser_messung.jpg | CC BY-SA 3.0 |
+| how/h14-drivers-license | Driving licence Poland 2013 recto.png | Government of Poland | https://commons.wikimedia.org/wiki/File:Driving_licence_Poland_2013_recto.png | Public domain |
+| how/h14-taxi-meter | North American taximeter (cropped).png | Ratfor | https://commons.wikimedia.org/wiki/File:North_American_taximeter_(cropped).png | CC BY 4.0 |
+| how/h14-metal-detector | Walk-through metal detector, schol in Russia.jpg | Georg Pik | https://commons.wikimedia.org/wiki/File:Walk-through_metal_detector,_schol_in_Russia.jpg | CC0 |
+| how/h14-lottery | Revolving lottery machine,kaitenshiki-cyusenki,japan.JPG | katorisi | https://commons.wikimedia.org/wiki/File:Revolving_lottery_machine,kaitenshiki-cyusenki,japan.JPG | CC BY 3.0 |
+| how/h15-bread-rising | Korb mit Brötchen.JPG | 3268zauber | https://commons.wikimedia.org/wiki/File:Korb_mit_Br%C3%B6tchen.JPG | CC BY-SA 3.0 |
+| how/h15-popcorn-pop | Popcorn - Studio - 2011.jpg | Bill Ebbesen | https://commons.wikimedia.org/wiki/File:Popcorn_-_Studio_-_2011.jpg | CC BY-SA 3.0 |
+| how/h15-espresso-coffee | Roasted coffee beans.jpg | MarkSweep | https://commons.wikimedia.org/wiki/File:Roasted_coffee_beans.jpg | Public domain |
+| how/h14-photo-finish | 2013 WSDC Sochi - Photo finish camera.JPG | Sasha Krotov | https://commons.wikimedia.org/wiki/File:2013_WSDC_Sochi_-_Photo_finish_camera.JPG | CC BY 3.0 |
+| how/h14-museum | Museo Chileno de Arte Precolombino - 2020 - 10.jpg | LuisCG11 | https://commons.wikimedia.org/wiki/File:Museo_Chileno_de_Arte_Precolombino_-_2020_-_10.jpg | CC BY-SA 4.0 |
+| how/h14-ambulance | Stockholm, ambulans, 2014, 21.jpg | AleWi | https://commons.wikimedia.org/wiki/File:Stockholm,_ambulans,_2014,_21.jpg | CC BY-SA 4.0 |
+| how/h14-weather-forecast | Mildura Airport Weatherstation.jpg | Longhair at English Wikipedia | https://commons.wikimedia.org/wiki/File:Mildura_Airport_Weatherstation.jpg | Public domain |
+| how/h15-chocolate-making | Three Bars (1).jpg | Lynnereal | https://commons.wikimedia.org/wiki/File:Three_Bars_(1).jpg | CC BY-SA 4.0 |
+| how/h15-cheese-making | International cheese platters.jpg | Tim Reckmann | https://commons.wikimedia.org/wiki/File:International_cheese_platters.jpg | CC BY 2.0 |
+| how/h15-tea-steeping | Tea bags.jpg | André Karwath aka Aka | https://commons.wikimedia.org/wiki/File:Tea_bags.jpg | CC BY-SA 2.5 |
+| how/h15-ice-cream | Vanilla Ice Cream Cone at Camp Manitoulin.jpg | Steven Depolo | https://commons.wikimedia.org/wiki/File:Vanilla_Ice_Cream_Cone_at_Camp_Manitoulin.jpg | CC BY 2.0 |
+| how/h15-frying-egg | Fried Egg 2.jpg | Matthew Murdoch | https://commons.wikimedia.org/wiki/File:Fried_Egg_2.jpg | CC BY 2.0 |
+| how/h15-beer-brewing | The Brewer designed and engraved in the Sixteenth. Century by J Amman.png | Jost Amman | https://commons.wikimedia.org/wiki/File:The_Brewer_designed_and_engraved_in_the_Sixteenth._Century_by_J_Amman.png | Public domain |
+| how/h15-wine-fermenting | Four colors of wine 2.png | User:A.Savin
+User:Aka (André Karwath)
+User:Missvain | https://commons.wikimedia.org/wiki/File:Four_colors_of_wine_2.png | CC BY-SA 4.0 |
+| how/h15-fizzy-drinks | Tumbler of cola with ice.jpg | Simon Cousins from High Wycombe, England | https://commons.wikimedia.org/wiki/File:Tumbler_of_cola_with_ice.jpg | CC BY 2.0 |
+| how/h15-yogurt-making | Joghurt.jpg | No machine-readable author provided. Rainer Zenz assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Joghurt.jpg | CC BY-SA 3.0 |
+| how/h15-sourdough-starter | Sourdough Bread Loaf.jpg | Agelaia | https://commons.wikimedia.org/wiki/File:Sourdough_Bread_Loaf.jpg | CC BY 4.0 |
+| how/h15-deep-frying | Deepfryer.jpg | User:Kristofer2 | https://commons.wikimedia.org/wiki/File:Deepfryer.jpg | Public domain |
+| how/h15-pressure-cooker | Instant Pot (49907000991).jpg | Ajay Suresh from New York, NY, USA | https://commons.wikimedia.org/wiki/File:Instant_Pot_(49907000991).jpg | CC BY 2.0 |
+| how/h15-artificial-sweeteners | No-Calorie-Sweetener-Packets.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:No-Calorie-Sweetener-Packets.jpg | Public domain |
+| how/h15-salt-curing | ProsciuttoSeaSalt.JPG | Deathworm at English Wikipedia | https://commons.wikimedia.org/wiki/File:ProsciuttoSeaSalt.JPG | Public domain |
+| how/h15-baking-soda | BakingPowder.jpg | Lou Sander | https://commons.wikimedia.org/wiki/File:BakingPowder.jpg | CC BY-SA 3.0 |
+| how/h15-pickles | Pickle.jpg | Renee Comet (photographer) | https://commons.wikimedia.org/wiki/File:Pickle.jpg | Public domain |
+| how/h15-canning-jars | FMIB 34482 Making Salmon Cans.jpeg | John Nathan Cobb | https://commons.wikimedia.org/wiki/File:FMIB_34482_Making_Salmon_Cans.jpeg | Public domain |
+| how/h15-chili-heat | Madame Jeanette and other chillies.jpg | Takeaway | https://commons.wikimedia.org/wiki/File:Madame_Jeanette_and_other_chillies.jpg | CC BY-SA 4.0 |
+| how/h15-whipped-cream | Hot chocolate (2).jpg | masatoshi_ from Kyoto, Japan | https://commons.wikimedia.org/wiki/File:Hot_chocolate_(2).jpg | CC BY 2.0 |
+| how/h15-mayonnaise | Mayonnaise (1).jpg | jules | https://commons.wikimedia.org/wiki/File:Mayonnaise_(1).jpg | CC BY 2.0 |
+| how/h15-caramel | Caramel-2.jpg | No machine-readable author provided. Rainer Zenz assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Caramel-2.jpg | CC BY-SA 3.0 |
+| how/h15-maple-syrup | Maple syrup.jpg | User:Miguel Andrade | https://commons.wikimedia.org/wiki/File:Maple_syrup.jpg | Public domain |
+| how/h15-onion-tears | Mixed onions.jpg | Colin | https://commons.wikimedia.org/wiki/File:Mixed_onions.jpg | CC BY-SA 3.0 |
+| how/h15-sauerkraut | Fourchette avec choucroute.jpg | Annakareninerussie | https://commons.wikimedia.org/wiki/File:Fourchette_avec_choucroute.jpg | CC BY-SA 4.0 |
+| how/h15-vinegar-making | Eguilles 20110828 14.jpg | Georges Seguin (Okki) | https://commons.wikimedia.org/wiki/File:Eguilles_20110828_14.jpg | CC BY-SA 3.0 |
+| how/h15-gelatin-jelly | Rainbow-Jello-Cut-2004-Jul-30.jpg | ? | https://commons.wikimedia.org/wiki/File:Rainbow-Jello-Cut-2004-Jul-30.jpg | CC BY-SA 2.5 |
+| how/h15-honey-making | Runny hunny.jpg | Scott Bauer, USDA ARS | https://commons.wikimedia.org/wiki/File:Runny_hunny.jpg | Public domain |
+| how/h15-meringue | Meringues 9027.jpg | Mike Lehmann, Mike Switzerland 12:44, 27 January 2007 (UTC) | https://commons.wikimedia.org/wiki/File:Meringues_9027.jpg | CC BY-SA 3.0 |
+| how/h15-steak-sear | Steak with shitaki mushrooms.jpg | Jon Sullivan | https://commons.wikimedia.org/wiki/File:Steak_with_shitaki_mushrooms.jpg | Public domain |
+| how/h15-cooking-rice | 20201102.Hengnan.Hybrid rice Sanyou-1.6.jpg | China News Service | https://commons.wikimedia.org/wiki/File:20201102.Hengnan.Hybrid_rice_Sanyou-1.6.jpg | CC BY 3.0 |
+| how/h15-soy-sauce | Soy sauce 2.jpg | 국립국어원 | https://commons.wikimedia.org/wiki/File:Soy_sauce_2.jpg | CC BY-SA 2.0 kr |
+| how/h15-butter-churning | Švédský koláč naruby 904 (cropped).JPG | Matěj Baťha | https://commons.wikimedia.org/wiki/File:%C5%A0v%C3%A9dsk%C3%BD_kol%C3%A1%C4%8D_naruby_904_(cropped).JPG | CC BY-SA 3.0 |
+| how/h15-nonstick-pan | Polytetrafluorethylen.svg | Roland.chem | https://commons.wikimedia.org/wiki/File:Polytetrafluorethylen.svg | Public domain |
+| how/h15-mint-cool | Pfefferminze natur peppermint.jpg | ? | https://commons.wikimedia.org/wiki/File:Pfefferminze_natur_peppermint.jpg | CC BY 3.0 |
+| how/h15-champagne-bubbles | Glass of champagne.jpg | bgvjpe | https://commons.wikimedia.org/wiki/File:Glass_of_champagne.jpg | CC BY 2.0 |
+| how/h15-pasta-boiling | (Pasta) by David Adam Kess (pic.2).jpg | David Adam Kess | https://commons.wikimedia.org/wiki/File:(Pasta)_by_David_Adam_Kess_(pic.2).jpg | CC BY-SA 4.0 |
+| how/h15-tofu-making | Japanese SilkyTofu (Kinugoshi Tofu).JPG | DryPot | https://commons.wikimedia.org/wiki/File:Japanese_SilkyTofu_(Kinugoshi_Tofu).JPG | CC BY-SA 3.0 |
+| how/h15-cast-iron-pan | Cast-Iron-Pan.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Cast-Iron-Pan.jpg | Public domain |
+| how/h15-kombucha-brewing | Kombucha Mature.jpg | Mgarten at English Wikipedia | https://commons.wikimedia.org/wiki/File:Kombucha_Mature.jpg | CC BY-SA 3.0 |
+| how/h15-milk-pasteurization | Give The Bottle-Fed Baby a Chance For It's Life poster.jpg | Chicago Department of Health artist | https://commons.wikimedia.org/wiki/File:Give_The_Bottle-Fed_Baby_a_Chance_For_It%27s_Life_poster.jpg | Public domain |
+| how/h15-wasabi-kick | Wasabia japonica 4.JPG | Qwert1234 | https://commons.wikimedia.org/wiki/File:Wasabia_japonica_4.JPG | CC BY-SA 3.0 |
+| how/h15-banana-ripening | Bananavarieties.jpg | TimothyPilgrim | https://commons.wikimedia.org/wiki/File:Bananavarieties.jpg | CC BY-SA 3.0 |
+| how/h15-instant-coffee | Instant coffee.jpg | Editor at Large | https://commons.wikimedia.org/wiki/File:Instant_coffee.jpg | CC BY-SA 2.5 |
+| how/h15-sous-vide | Sous Vide Cooking.jpg | Pedro.serna | https://commons.wikimedia.org/wiki/File:Sous_Vide_Cooking.jpg | CC BY-SA 4.0 |
+| how/h15-smoked-food | Picswiss BE-91-01 Freilichtmuseum Ballenberg-.jpg | Roland Zumbühl (Picswiss), Arlesheim (Commons:Picswiss project) | https://commons.wikimedia.org/wiki/File:Picswiss_BE-91-01_Freilichtmuseum_Ballenberg-.jpg | CC BY-SA 3.0 |
+| how/h15-cotton-candy | Cotton candy Μαλλί της γριάς.JPG | FocalPoint | https://commons.wikimedia.org/wiki/File:Cotton_candy_%CE%9C%CE%B1%CE%BB%CE%BB%CE%AF_%CF%84%CE%B7%CF%82_%CE%B3%CF%81%CE%B9%CE%AC%CF%82.JPG | CC BY-SA 3.0 |
+| how/h16-wind-turbine | Windmills D1-D4 (Thornton Bank).jpg | Hans Hillewaert | https://commons.wikimedia.org/wiki/File:Windmills_D1-D4_(Thornton_Bank).jpg | CC BY-SA 4.0 |
+| how/h16-nuclear-plant | Centrale-nucléaire-de-saint-alban-1.jpg | Pilat.Oueb | https://commons.wikimedia.org/wiki/File:Centrale-nucl%C3%A9aire-de-saint-alban-1.jpg | CC BY-SA 4.0 |
+| how/h16-power-grid | Electricity grid simple- North America.svg | United States Department of Energy, SVG version by User:J JMesserly | https://commons.wikimedia.org/wiki/File:Electricity_grid_simple-_North_America.svg | Public domain |
+| how/h16-wall-socket | French-power-socket.jpg | Etienne Rastoul (User:FF7Sephiroth) | https://commons.wikimedia.org/wiki/File:French-power-socket.jpg | Public domain |
+| how/h16-power-bank | Acp tzero dsc00309.jpg | User D0li0 on en.wikipedia | https://commons.wikimedia.org/wiki/File:Acp_tzero_dsc00309.jpg | CC BY-SA 3.0 |
+| how/h16-sewer | Moscow Kuryanovo wastewater plant asv2018-08.jpg | A.Savin | https://commons.wikimedia.org/wiki/File:Moscow_Kuryanovo_wastewater_plant_asv2018-08.jpg | FAL |
+| how/h16-water-treatment | Dalecarlia Water Treatment Plant.jpg | AgnosticPreachersKid | https://commons.wikimedia.org/wiki/File:Dalecarlia_Water_Treatment_Plant.jpg | CC BY-SA 3.0 |
+| how/h16-lithium-battery | Battery-lithium-cr2032.jpg | Krzysztof Woźnica - KyloDee | https://commons.wikimedia.org/wiki/File:Battery-lithium-cr2032.jpg | Public domain |
+| how/h16-hydro-dam | ThreeGorgesDam-China2009.jpg | Source file: Le Grand Portage
+Derivative work: Rehman | https://commons.wikimedia.org/wiki/File:ThreeGorgesDam-China2009.jpg | CC BY 2.0 |
+| how/h16-fuse | Tektronixoscilloscope442backfuse-ccbysawikipedia.jpg | DeltaFalcon | https://commons.wikimedia.org/wiki/File:Tektronixoscilloscope442backfuse-ccbysawikipedia.jpg | CC BY-SA 3.0 |
+| how/h16-lightning-rod | NBPowerTransmissionTowerMaintenance.JPG | Tew3 | https://commons.wikimedia.org/wiki/File:NBPowerTransmissionTowerMaintenance.JPG | CC BY 3.0 |
+| how/h16-geothermal | Krafla geothermal power station wiki.jpg | Ásgeir Eggertsson | https://commons.wikimedia.org/wiki/File:Krafla_geothermal_power_station_wiki.jpg | CC BY-SA 3.0 |
+| how/h16-street-light | Paris, Notre Dame -- 2014 -- 1479.jpg | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:Paris,_Notre_Dame_--_2014_--_1479.jpg | CC BY-SA 4.0 |
+| how/h16-circuit-breaker | Jtecul.jpg | own | https://commons.wikimedia.org/wiki/File:Jtecul.jpg | CC BY-SA 3.0 |
+| how/h16-transformer | Philips N4422 without background.png | Raimond Spekking | https://commons.wikimedia.org/wiki/File:Philips_N4422_without_background.png | CC BY-SA 4.0 |
+| how/h16-tap-pressure | Grand Coulee Dam spillway.jpg | David Brodbeck from Seattle, WA, USA | https://commons.wikimedia.org/wiki/File:Grand_Coulee_Dam_spillway.jpg | CC BY 2.0 |
+| how/h16-gas-pipeline | HDPE Pipeline in a harsh Australian environment.jpg | GordonJ86 | https://commons.wikimedia.org/wiki/File:HDPE_Pipeline_in_a_harsh_Australian_environment.jpg | CC BY-SA 4.0 |
+| how/h16-light-bulb | Light-bulbs.jpg | Hidalgo944 | https://commons.wikimedia.org/wiki/File:Light-bulbs.jpg | CC BY-SA 4.0 |
+| how/h16-light-switch | Opened light switch.JPG | Oleg Alexandrov | https://commons.wikimedia.org/wiki/File:Opened_light_switch.JPG | Public domain |
+| how/h16-fireworks | New Year's Eve on Sydney Harbour.jpg | Rob Chandler | https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_on_Sydney_Harbour.jpg | CC BY-SA 2.0 |
+| how/h16-surge-protector | IMO SPD 40-275 Surge Protection Device E-Magnetica.jpg | Stan Zurek, Editor-in-Chief of Encyclopedia Magnetica, E-Magnetica.pl | https://commons.wikimedia.org/wiki/File:IMO_SPD_40-275_Surge_Protection_Device_E-Magnetica.jpg | CC BY-SA 4.0 |
+| how/h16-water-heater | Natural gas storage water heater.gif | US Department of Energy | https://commons.wikimedia.org/wiki/File:Natural_gas_storage_water_heater.gif | Public domain |
+| how/h16-radiator | Household radiator.jpg | ? | https://commons.wikimedia.org/wiki/File:Household_radiator.jpg | CC BY-SA 3.0 |
+| how/h16-electric-meter | Yipwm 1b (7691592010).jpg | Greg Goebel from Loveland CO, USA | https://commons.wikimedia.org/wiki/File:Yipwm_1b_(7691592010).jpg | CC BY-SA 2.0 |
+| how/h16-led-bulb | Led-lampa.jpg | Zátonyi Sándor, (ifj.) Fizped | https://commons.wikimedia.org/wiki/File:Led-lampa.jpg | CC BY 3.0 |
+| how/h16-water-meter | Water meter 2006.jpg | ? | https://commons.wikimedia.org/wiki/File:Water_meter_2006.jpg | CC BY 2.5 |
+| how/h16-flush-toilet | Toilet double flush 01.jpg | Eugenio Hansen, OFS | https://commons.wikimedia.org/wiki/File:Toilet_double_flush_01.jpg | CC BY-SA 3.0 |
+| how/h15-toast-browning | Consumer Reports - Hamilton Beach Digital toaster.tiff | Consumer Reports | https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_Hamilton_Beach_Digital_toaster.tiff | CC BY-SA 4.0 |
+| how/h16-septic-tank | Septic tank Bolduc.jpg | Nonztp | https://commons.wikimedia.org/wiki/File:Septic_tank_Bolduc.jpg | CC BY-SA 4.0 |
+| how/h16-well-pump | Traditional Well-Kerala.JPG | MANOJTV at English Wikipedia | https://commons.wikimedia.org/wiki/File:Traditional_Well-Kerala.JPG | CC BY-SA 3.0 |
+| how/h16-solar-panel | Dji fly 20230602 13826 PM 27 1719032149374 photo optimized.jpg | Wikipedeon | https://commons.wikimedia.org/wiki/File:Dji_fly_20230602_13826_PM_27_1719032149374_photo_optimized.jpg | CC BY-SA 4.0 |
+| how/h16-canal-lock | Lock and cottage on Aylesbury Arm of Grand Union - geograph.org.uk - 112420.jpg | George Mahoney | https://commons.wikimedia.org/wiki/File:Lock_and_cottage_on_Aylesbury_Arm_of_Grand_Union_-_geograph.org.uk_-_112420.jpg | CC BY-SA 2.0 |
+| how/h16-water-filter | History and Institutions- with illustrations and sketches of banking, wholesale manufacturing and professional interests of Toledo, Ohio - DPLA - 92f742d33d4dcde003ea49375198e699 (page 83) (cropped).jpg | Published by Toledo Commercial | https://commons.wikimedia.org/wiki/File:History_and_Institutions-_with_illustrations_and_sketches_of_banking,_wholesale_manufacturing_and_professional_interests_of_Toledo,_Ohio_-_DPLA_-_92f742d33d4dcde003ea49375198e699_(page_83)_(cropped).jpg | Public domain |
+| how/h16-fire-hydrant | Downtown Charlottesville fire hydrant.jpg | Ben Schumin | https://commons.wikimedia.org/wiki/File:Downtown_Charlottesville_fire_hydrant.jpg | CC BY-SA 2.5 |
+| how/h16-desalination | Reverse osmosis desalination plant.JPG | James Grellier | https://commons.wikimedia.org/wiki/File:Reverse_osmosis_desalination_plant.JPG | CC BY-SA 3.0 |
+| how/h16-wireless-charger | Inductive charging.svg | Egmason | https://commons.wikimedia.org/wiki/File:Inductive_charging.svg | CC BY-SA 3.0 |
+| how/h16-diesel-generator | Cumminspower.jpg | Frobles | https://commons.wikimedia.org/wiki/File:Cumminspower.jpg | CC BY-SA 3.0 |
+| how/h16-tidal-power | Sihwatidal.jpg | Kimhs5400 | https://commons.wikimedia.org/wiki/File:Sihwatidal.jpg | CC BY 4.0 |
+| how/h16-gas-pump | WaynePump-sm.jpg | Aaron Lawrence at English Wikipedia | https://commons.wikimedia.org/wiki/File:WaynePump-sm.jpg | CC BY-SA 3.0 |
+| how/h16-oil-rig | LUN-A.jpg | Russian.dissident | https://commons.wikimedia.org/wiki/File:LUN-A.jpg | CC0 |
+| how/h16-ev-charger | Model S charging at a Tesla station cropped.jpg | Model S charging at a Tesla station.jpg: Jakob Härter
+derivative work: Mariordo (Mario Roberto Durán Ortiz) | https://commons.wikimedia.org/wiki/File:Model_S_charging_at_a_Tesla_station_cropped.jpg | CC BY-SA 2.0 |
+| how/h16-fuel-cell | Fuel cell NASA p48600ac.jpg | ? | https://commons.wikimedia.org/wiki/File:Fuel_cell_NASA_p48600ac.jpg | Public domain |
+| how/h16-aa-battery | AA matchstick-1.jpg | Lead holder | https://commons.wikimedia.org/wiki/File:AA_matchstick-1.jpg | CC BY-SA 3.0 |
+| how/h16-induction-cooktop | Kookplaat inductie.JPG | Erik1980 at Dutch Wikipedia | https://commons.wikimedia.org/wiki/File:Kookplaat_inductie.JPG | CC BY-SA 3.0 |
+| how/h16-solar-water-heater | Calefon solar termosifonico compacto.jpg | Cachogaray | https://commons.wikimedia.org/wiki/File:Calefon_solar_termosifonico_compacto.jpg | CC BY-SA 4.0 |
+| how/h16-coal-power-plant | Belchatow-elektrownia.jpg | Pibwl | https://commons.wikimedia.org/wiki/File:Belchatow-elektrownia.jpg | CC BY-SA 3.0 |
+| how/h16-pumped-storage | Raccoon Mountain Pumped-Storage Plant.svg | Funkjoker23 | https://commons.wikimedia.org/wiki/File:Raccoon_Mountain_Pumped-Storage_Plant.svg | Public domain |
+| how/h17-golden-gate | Golden Gate Bridge as seen from Battery East.jpg | Frank Schulenburg | https://commons.wikimedia.org/wiki/File:Golden_Gate_Bridge_as_seen_from_Battery_East.jpg | CC BY-SA 4.0 |
+| how/h16-biogas | Biogas plant.svg | Tkarcher | https://commons.wikimedia.org/wiki/File:Biogas_plant.svg | CC BY-SA 4.0 |
+| how/h16-birds-on-wires | Electricity pylons 330kV in Ukraine.png | Novoklimov | https://commons.wikimedia.org/wiki/File:Electricity_pylons_330kV_in_Ukraine.png | CC BY-SA 4.0 |
+| how/h17-tower-crane | Crane machine slewing platform.svg | Wilfredo R. Rodriguez H. edited by Gregory David Harington | https://commons.wikimedia.org/wiki/File:Crane_machine_slewing_platform.svg | CC BY-SA 3.0 |
+| how/h17-base-isolation | Base isolators under the Utah State Capitol.jpg | Mike Renlund | https://commons.wikimedia.org/wiki/File:Base_isolators_under_the_Utah_State_Capitol.jpg | CC BY 2.0 |
+| how/h16-thermostat | Lux Products TX9600TS Thermostat.jpg | Dennis Murphy | https://commons.wikimedia.org/wiki/File:Lux_Products_TX9600TS_Thermostat.jpg | GFDL |
+| how/h17-tunnel-boring | A déli pajzs a keresztezőkamrában.jpg | The original uploader was Tambo at Hungarian Wikipedia. | https://commons.wikimedia.org/wiki/File:A_d%C3%A9li_pajzs_a_keresztez%C5%91kamr%C3%A1ban.jpg | CC BY-SA 3.0 |
+| how/h17-skyscraper | Skyscraper Los Angeles Downtown 2013.jpg | Tuxyso | https://commons.wikimedia.org/wiki/File:Skyscraper_Los_Angeles_Downtown_2013.jpg | CC BY-SA 3.0 |
+| how/h17-dome | Pantheon (Rome) - Right side and front.jpg | NikonZ7II | https://commons.wikimedia.org/wiki/File:Pantheon_(Rome)_-_Right_side_and_front.jpg | CC BY-SA 4.0 |
+| how/h17-arch | NagasakiMeganebashi.jpg | Fg2 at English Wikipedia | https://commons.wikimedia.org/wiki/File:NagasakiMeganebashi.jpg | Public domain |
+| how/h17-insulation | Hallway insulation.jpg | Achim Hering | https://commons.wikimedia.org/wiki/File:Hallway_insulation.jpg | Public domain |
+| how/h17-double-glazing | Double Glazed Fixed Window Diagram.png | NcLean | https://commons.wikimedia.org/wiki/File:Double_Glazed_Fixed_Window_Diagram.png | CC BY-SA 3.0 |
+| how/h17-roof | Tak - Ystad-2022.jpg | Foto: Jonn Leffmann | https://commons.wikimedia.org/wiki/File:Tak_-_Ystad-2022.jpg | CC BY 3.0 |
+| how/h17-hoover-dam | 2017 Aerial view Hoover Dam 4774.jpg | Mariordo (Mario Roberto Durán Ortiz) | https://commons.wikimedia.org/wiki/File:2017_Aerial_view_Hoover_Dam_4774.jpg | CC BY-SA 4.0 |
+| how/h17-revolving-door | Revolving Door.jpg | No machine-readable author provided. Moberg assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Revolving_Door.jpg | Public domain |
+| how/h17-cantilever | Cantilever examples.svg | Mecanismo
+
+Original uploader was Mecanismo at en.wikipedia | https://commons.wikimedia.org/wiki/File:Cantilever_examples.svg | CC BY-SA 3.0 |
+| how/h17-truss | RRTrussBridgeSideView.jpg | Image by en:User:Leonard G. | https://commons.wikimedia.org/wiki/File:RRTrussBridgeSideView.jpg | Public domain |
+| how/h17-cable-stayed | Changtai Yangtze River Bridge1.JPG | Glabb | https://commons.wikimedia.org/wiki/File:Changtai_Yangtze_River_Bridge1.JPG | CC BY-SA 3.0 |
+| how/h17-foundation | Mock foundations for House and Apartment.png | http://en.wikipedia.org/wiki/User:Blacklemon67 | https://commons.wikimedia.org/wiki/File:Mock_foundations_for_House_and_Apartment.png | Public domain |
+| how/h17-pisa | Italy - Pisa - Leaning Tower.jpg | Arne Müseler | https://commons.wikimedia.org/wiki/File:Italy_-_Pisa_-_Leaning_Tower.jpg | CC BY-SA 3.0 de |
+| how/h17-i-beam | I-Beam 002.JPG | Todd Murray | https://commons.wikimedia.org/wiki/File:I-Beam_002.JPG | CC BY-SA 3.0 |
+| how/h17-chimney | Blasting of a chimney at the former Henninger Brewery in Frankfurt am Main, Germany.jpg | Heptagon | https://commons.wikimedia.org/wiki/File:Blasting_of_a_chimney_at_the_former_Henninger_Brewery_in_Frankfurt_am_Main,_Germany.jpg | CC BY-SA 3.0 |
+| how/h17-sprinkler | Fire sprinkler roof mount side view.jpg | Brandon Leon | https://commons.wikimedia.org/wiki/File:Fire_sprinkler_roof_mount_side_view.jpg | CC BY-SA 2.0 |
+| how/h17-drawbridge | Wells Street Bridge 070512.jpg | User:JeremyA | https://commons.wikimedia.org/wiki/File:Wells_Street_Bridge_070512.jpg | CC BY-SA 2.5 |
+| how/h17-excavator | Excavator Postiguet Beach 2.jpg | kallerna | https://commons.wikimedia.org/wiki/File:Excavator_Postiguet_Beach_2.jpg | CC BY-SA 4.0 |
+| how/h17-aqueduct | Pont du Gard BLS.jpg | Benh LIEU SONG (Flickr) | https://commons.wikimedia.org/wiki/File:Pont_du_Gard_BLS.jpg | CC BY-SA 3.0 |
+| how/h17-geodesic-dome | Mtl. Biosphere in Sept. 2004.jpg | Eberhard von Nellenburg | https://commons.wikimedia.org/wiki/File:Mtl._Biosphere_in_Sept._2004.jpg | CC BY-SA 3.0 |
+| how/h17-venice | Venezia aerial view.jpg | kallerna | https://commons.wikimedia.org/wiki/File:Venezia_aerial_view.jpg | CC BY-SA 4.0 |
+| how/h17-pile-driver | Caterpillar 385C L with Junttan pile driver (owner Cofra) p3.JPG | AlfvanBeem | https://commons.wikimedia.org/wiki/File:Caterpillar_385C_L_with_Junttan_pile_driver_(owner_Cofra)_p3.JPG | CC0 |
+| how/h17-pontoon-bridge | US Army crossing the Rhine on heavy ponton bridge at Worms, March, 1945.png | Unknown photographer | https://commons.wikimedia.org/wiki/File:US_Army_crossing_the_Rhine_on_heavy_ponton_bridge_at_Worms,_March,_1945.png | Public domain |
+| how/h17-scaffolding | Andamio de tres cuerpos de Aneur.jpg | Felalo | https://commons.wikimedia.org/wiki/File:Andamio_de_tres_cuerpos_de_Aneur.jpg | CC BY-SA 4.0 |
+| how/h17-jackhammer | Pneumatic drill.jpeg | Anthony Appleyard at English Wikipedia | https://commons.wikimedia.org/wiki/File:Pneumatic_drill.jpeg | CC BY-SA 3.0 |
+| how/h17-greenhouse | Botanical Garden V.L. Komarov Botanical Institute.jpg | User:Владимир Иванов | https://commons.wikimedia.org/wiki/File:Botanical_Garden_V.L._Komarov_Botanical_Institute.jpg | Public domain |
+| how/h17-igloo | Igloos.jpg | Drawn by unknown artist based on sketches by C.F. Hall and photographed from the book by User:Finetooth | https://commons.wikimedia.org/wiki/File:Igloos.jpg | Public domain |
+| how/h17-prestressed-concrete | PrestressedConcrete-en1.png | Knulclunk;user:Benherz | https://commons.wikimedia.org/wiki/File:PrestressedConcrete-en1.png | CC BY-SA 3.0 |
+| how/h17-heat-pump | Heat pump unit.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:Heat_pump_unit.webp | CC0 |
+| how/h17-expansion-joint | BridgeExpansionJoint.jpg | This image or media was taken or created by Matt H. Wade. To see his entire portfolio, click here.@thatmattwade
+
+ This image is protected by copyright! If you would like to use it, please read this first. | https://commons.wikimedia.org/wiki/File:BridgeExpansionJoint.jpg | CC BY-SA 3.0 |
+| how/h17-spiral-stairs | At Victoria and Albert Museum 2025 018.jpg | Photograph by Mike Peel (www.mikepeel.net). | https://commons.wikimedia.org/wiki/File:At_Victoria_and_Albert_Museum_2025_018.jpg | CC BY-SA 4.0 |
+| how/h17-manhole-cover | Open Manhole and Cover Mid-City New Orleans.jpg | Bart Everson | https://commons.wikimedia.org/wiki/File:Open_Manhole_and_Cover_Mid-City_New_Orleans.jpg | CC BY 2.0 |
+| how/h17-plywood | Spruce plywood.JPG | Bystander | https://commons.wikimedia.org/wiki/File:Spruce_plywood.JPG | CC BY-SA 3.0 |
+| how/h17-fire-door | Durasteel fire door stainless.jpg | Achim Hering | https://commons.wikimedia.org/wiki/File:Durasteel_fire_door_stainless.jpg | CC BY 3.0 |
+| how/h17-water-well | Traditional Well-Kerala.JPG | MANOJTV at English Wikipedia | https://commons.wikimedia.org/wiki/File:Traditional_Well-Kerala.JPG | CC BY-SA 3.0 |
+| how/h17-curtain-wall | Partially completed buildings in Wuhan.jpg | Hawyih | https://commons.wikimedia.org/wiki/File:Partially_completed_buildings_in_Wuhan.jpg | Public domain |
+| how/h17-breakwater | Breakwater break1 new(USGS).jpg | ? | https://commons.wikimedia.org/wiki/File:Breakwater_break1_new(USGS).jpg | Public domain |
+| how/h17-thames-barrier | Thames Barrier 03.jpg | Andy Roberts from East London, England | https://commons.wikimedia.org/wiki/File:Thames_Barrier_03.jpg | CC BY 2.0 |
+| how/h17-concrete-mixer | GH-SA.jpg | GH SA | https://commons.wikimedia.org/wiki/File:GH-SA.jpg | CC BY-SA 4.0 |
+| how/h17-soundproofing | Consumer Reports - product testing - headphones in anechoic chamber.tif | Consumer Reports | https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_product_testing_-_headphones_in_anechoic_chamber.tif | CC BY-SA 4.0 |
+| how/h17-great-pyramid | Great Pyramid of Giza - Pyramid of Khufu.jpg | Douwe C. van der Zee | https://commons.wikimedia.org/wiki/File:Great_Pyramid_of_Giza_-_Pyramid_of_Khufu.jpg | CC BY-SA 4.0 |
+| how/h17-spirit-level | DetalleNivelDeBurbuja.jpg | aTarom | https://commons.wikimedia.org/wiki/File:DetalleNivelDeBurbuja.jpg | Public domain |
+| how/h18-fridge-magnet | Big neodymium magnet.jpg | Saimon (Researcher) | https://commons.wikimedia.org/wiki/File:Big_neodymium_magnet.jpg | CC BY-SA 4.0 |
+| how/h17-pulley | Block-and-tackle-in-use.svg | Themightyquill | https://commons.wikimedia.org/wiki/File:Block-and-tackle-in-use.svg | CC BY-SA 4.0 |
+| how/h17-flying-buttress | Lübeck Marienkirche Strebebögen.jpg | Photo: Andreas Praefcke | https://commons.wikimedia.org/wiki/File:L%C3%BCbeck_Marienkirche_Strebeb%C3%B6gen.jpg | CC BY 3.0 |
+| how/h17-hard-hat | Cologne Germany Industrial-work-with-Personal-Protective-Equipment-04.jpg | CEphoto, Uwe Aranas | https://commons.wikimedia.org/wiki/File:Cologne_Germany_Industrial-work-with-Personal-Protective-Equipment-04.jpg | CC BY-SA 3.0 |
+| how/h18-candle-flame | Candle light projected through a glass orb.jpg | W.carter | https://commons.wikimedia.org/wiki/File:Candle_light_projected_through_a_glass_orb.jpg | CC BY-SA 4.0 |
+| how/h18-soap | A lipid micelle.png | Stephen Gilbert | https://commons.wikimedia.org/wiki/File:A_lipid_micelle.png | CC BY-SA 3.0 |
+| how/h18-rust | Rust Bolt.JPG | Thester11 | https://commons.wikimedia.org/wiki/File:Rust_Bolt.JPG | CC BY-SA 3.0 |
+| how/h18-static-shock | Static on the playground (48616367).jpg | Chris Darling from Portland, USA | https://commons.wikimedia.org/wiki/File:Static_on_the_playground_(48616367).jpg | CC BY 2.0 |
+| how/h18-cd-rainbow | Compact Disc.png | liamz2r | https://commons.wikimedia.org/wiki/File:Compact_Disc.png | Public domain |
+| how/h18-mirror | Reflection angles.svg | No machine-readable author provided. Arvelius assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Reflection_angles.svg | CC BY-SA 3.0 |
+| how/h18-battery | Alkali battery 5.jpg | Aney | https://commons.wikimedia.org/wiki/File:Alkali_battery_5.jpg | CC BY-SA 3.0 |
+| how/h18-ice-floats | Ice Block, Canal Park, Duluth (32752478892).jpg | Sharon Mollerus | https://commons.wikimedia.org/wiki/File:Ice_Block,_Canal_Park,_Duluth_(32752478892).jpg | CC BY 2.0 |
+| how/h18-superconductor-levitation | Stickstoff gekühlter Supraleiter schwebt über Dauermagneten 2009-06-21.jpg | Henry Mühlpfordt | https://commons.wikimedia.org/wiki/File:Stickstoff_gek%C3%BChlter_Supraleiter_schwebt_%C3%BCber_Dauermagneten_2009-06-21.jpg | CC BY-SA 3.0 |
+| how/h18-geiger-counter | Geiger counter.jpg | Boffy b | https://commons.wikimedia.org/wiki/File:Geiger_counter.jpg | CC BY-SA 3.0 |
+| how/h18-soap-bubble | Reflection in a soap bubble edit.jpg | Brocken Inaglory. The image was edited by user:Alvesgaspar | https://commons.wikimedia.org/wiki/File:Reflection_in_a_soap_bubble_edit.jpg | CC BY-SA 3.0 |
+| how/h18-laser-pointer | Laser Pointers.jpg | Pang Kakit | https://commons.wikimedia.org/wiki/File:Laser_Pointers.jpg | CC BY-SA 3.0 |
+| how/h18-why-colours | Colouring pencils.jpg | MichaelMaggs | https://commons.wikimedia.org/wiki/File:Colouring_pencils.jpg | CC BY-SA 3.0 |
+| how/h18-hot-black-car | White Toyota Corolla sedan in San Jose California dllu.jpg | Daniel Lu (User:dllu) | https://commons.wikimedia.org/wiki/File:White_Toyota_Corolla_sedan_in_San_Jose_California_dllu.jpg | CC BY-SA 4.0 |
+| how/h18-invisible-ink | ArnoldCipherLetter.jpeg | Benedict Arnold; Peggy Shippen Arnold | https://commons.wikimedia.org/wiki/File:ArnoldCipherLetter.jpeg | Public domain |
+| how/h18-salt-on-ice | Econ Salt Spreader.jpg | Tench1970 | https://commons.wikimedia.org/wiki/File:Econ_Salt_Spreader.jpg | CC BY-SA 3.0 |
+| how/h18-pressure-cooker | Pressure cooker.jpg | ? | https://commons.wikimedia.org/wiki/File:Pressure_cooker.jpg | CC BY-SA 3.0 |
+| how/h18-kettle-whistle | Steam phase eruption of Castle Geyser.jpg | Brocken Inaglory | https://commons.wikimedia.org/wiki/File:Steam_phase_eruption_of_Castle_Geyser.jpg | CC BY-SA 3.0 |
+| how/h18-thermos | Thermos.JPG | Denae Bedard | https://commons.wikimedia.org/wiki/File:Thermos.JPG | CC BY-SA 3.0 |
+| how/h18-baking-soda-volcano | SodiumBicarbonate.svg | Nicolás Lichtmaier | https://commons.wikimedia.org/wiki/File:SodiumBicarbonate.svg | Public domain |
+| how/h18-rainbow | Light dispersion conceptual waves.gif | Lucas Vieira | https://commons.wikimedia.org/wiki/File:Light_dispersion_conceptual_waves.gif | Public domain |
+| how/h18-electromagnet-doorbell | 60. Магнетно поле на соленоид.ogg | Deni Ingilizovski | https://commons.wikimedia.org/wiki/File:60._%D0%9C%D0%B0%D0%B3%D0%BD%D0%B5%D1%82%D0%BD%D0%BE_%D0%BF%D0%BE%D0%BB%D0%B5_%D0%BD%D0%B0_%D1%81%D0%BE%D0%BB%D0%B5%D0%BD%D0%BE%D0%B8%D0%B4.ogg | CC BY-SA 4.0 |
+| how/h18-light-bulb | Wolfram evaporated crystals and 1cm3 cube.jpg | Alchemist-hp (talk) (www.pse-mendelejew.de) | https://commons.wikimedia.org/wiki/File:Wolfram_evaporated_crystals_and_1cm3_cube.jpg | FAL |
+| how/h18-fizzy-soda | Drinking glass 00118.gif | Nevit Dilmen (talk) | https://commons.wikimedia.org/wiki/File:Drinking_glass_00118.gif | CC BY-SA 3.0 |
+| how/h18-compass | 2016 Busola.JPG | Jacek Halicki | https://commons.wikimedia.org/wiki/File:2016_Busola.JPG | CC BY-SA 4.0 |
+| how/h18-magnifying-glass | Double-lens burning apparatus, Ehrenfried Walther von Tschirnhaus, Kieslingswalde (today Slawonice, Poland), c. 1690 - Mathematisch-Physikalischer Salon, Dresden - DSC08133.JPG | Daderot | https://commons.wikimedia.org/wiki/File:Double-lens_burning_apparatus,_Ehrenfried_Walther_von_Tschirnhaus,_Kieslingswalde_(today_Slawonice,_Poland),_c._1690_-_Mathematisch-Physikalischer_Salon,_Dresden_-_DSC08133.JPG | Public domain |
+| how/h18-bent-straw | Refraction photo.png | ajizai | https://commons.wikimedia.org/wiki/File:Refraction_photo.png | Public domain |
+| how/h18-dry-ice | Dry Ice 1 (cropped).jpg | KarolinaHalatek | https://commons.wikimedia.org/wiki/File:Dry_Ice_1_(cropped).jpg | CC BY-SA 4.0 |
+| how/h18-uv-sunscreen | Pipefitter welder kutzo.jpg | Brainass | https://commons.wikimedia.org/wiki/File:Pipefitter_welder_kutzo.jpg | CC BY-SA 3.0 |
+| how/h17-asphalt-road | Chiang Kai-shek memorial amk.jpg | AngMoKio | https://commons.wikimedia.org/wiki/File:Chiang_Kai-shek_memorial_amk.jpg | CC BY-SA 3.0 |
+| how/h18-glow-in-dark | 3Dprinting ＃artbycode @babyalmondeyes ＃muse glow in the dark PLA ＃constalation ＃stars (by j bizzie) 2015-01-29.jpg | j bizzie from MINNEAPOLIS, USA | https://commons.wikimedia.org/wiki/File:3Dprinting_%EF%BC%83artbycode_@babyalmondeyes_%EF%BC%83muse_glow_in_the_dark_PLA_%EF%BC%83constalation_%EF%BC%83stars_(by_j_bizzie)_2015-01-29.jpg | CC BY 2.0 |
+| how/h18-helium-balloon | Helium discharge tube.jpg | Alchemist-hp (talk) (www.pse-mendelejew.de) | https://commons.wikimedia.org/wiki/File:Helium_discharge_tube.jpg | GFDL 1.2 |
+| how/h18-hand-warmer | Iron powder.JPG | Anonimski | https://commons.wikimedia.org/wiki/File:Iron_powder.JPG | CC0 |
+| how/h18-lava-lamp | Paraffin.jpg | Gmhofmann | https://commons.wikimedia.org/wiki/File:Paraffin.jpg | CC BY-SA 3.0 |
+| how/h18-fire-extinguisher | Wheeled fire extinguisher.jpg | z22 | https://commons.wikimedia.org/wiki/File:Wheeled_fire_extinguisher.jpg | CC BY-SA 3.0 |
+| how/h18-shadow | The shadow of a musician playing transverse flute.jpg | Lukasz Kobus, European Commission | https://commons.wikimedia.org/wiki/File:The_shadow_of_a_musician_playing_transverse_flute.jpg | CC BY 4.0 |
+| how/h18-striking-match | Friction d'une allumette.jpg | Yann SEGALEN | https://commons.wikimedia.org/wiki/File:Friction_d%27une_allumette.jpg | CC BY-SA 4.0 |
+| how/h18-glow-stick | Glowstick.svg | Pbroks13 | https://commons.wikimedia.org/wiki/File:Glowstick.svg | CC BY 3.0 |
+| how/h18-hydraulic-jack | Open Channel.png | Soroush90gh | https://commons.wikimedia.org/wiki/File:Open_Channel.png | CC BY-SA 3.0 |
+| how/h18-pulley | PulleyShip.JPG | GK Bloemsma | https://commons.wikimedia.org/wiki/File:PulleyShip.JPG | CC BY-SA 3.0 |
+| how/h18-glue | AdhesivesForHouseUse004.jpg | Babi Hijau | https://commons.wikimedia.org/wiki/File:AdhesivesForHouseUse004.jpg | Public domain |
+| how/h18-fireworks | New Year's Eve on Sydney Harbour.jpg | Rob Chandler | https://commons.wikimedia.org/wiki/File:New_Year%27s_Eve_on_Sydney_Harbour.jpg | CC BY-SA 2.0 |
+| how/h18-spring | Federkennlinie.svg | Kolossos | https://commons.wikimedia.org/wiki/File:Federkennlinie.svg | CC BY-SA 3.0 |
+| how/h18-guitar-string | GuitareClassique5.png | User:Martin Möller Talk | https://commons.wikimedia.org/wiki/File:GuitareClassique5.png | CC BY-SA 2.0 de |
+| how/h18-lever | Palanca-ejemplo.jpg | CR at Spanish Wikipedia | https://commons.wikimedia.org/wiki/File:Palanca-ejemplo.jpg | CC BY-SA 3.0 |
+| how/h18-lightning | Cumulonimbus incus over Warsaw, Poland.jpg | Kamil Nowacki | https://commons.wikimedia.org/wiki/File:Cumulonimbus_incus_over_Warsaw,_Poland.jpg | CC BY-SA 4.0 |
+| how/h19-camera-sensor | Leica M (Typ 262) back.jpg | Matthew T Rader | https://commons.wikimedia.org/wiki/File:Leica_M_(Typ_262)_back.jpg | CC BY-SA 4.0 |
+| how/h18-spinning-top | 3D Gyroscope.png | Lucas Vieira | https://commons.wikimedia.org/wiki/File:3D_Gyroscope.png | Public domain |
+| how/h19-film-photo | Undeveloped 35 mm film.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Undeveloped_35_mm_film.jpg | CC0 |
+| how/h19-instant-photo | 0464 Fuji Instax 210 Polaroid 600 Spirit Fuji Cheki (7159344382).jpg | Zebrio | https://commons.wikimedia.org/wiki/File:0464_Fuji_Instax_210_Polaroid_600_Spirit_Fuji_Cheki_(7159344382).jpg | CC BY-SA 2.0 |
+| how/h18-cold-metal | Garlic sauce and vinegar.jpg | E4024 | https://commons.wikimedia.org/wiki/File:Garlic_sauce_and_vinegar.jpg | CC BY-SA 4.0 |
+| how/h18-echo | Echo Canyon - Flickr - brewbooks (3).jpg | brewbooks from near Seattle, USA | https://commons.wikimedia.org/wiki/File:Echo_Canyon_-_Flickr_-_brewbooks_(3).jpg | CC BY-SA 2.0 |
+| how/h19-oled-screen | AMOLED display microphoto 014 back (50814485407).jpg | Jan Helebrant | https://commons.wikimedia.org/wiki/File:AMOLED_display_microphoto_014_back_(50814485407).jpg | CC BY-SA 2.0 |
+| how/h19-lcd-screen | LCD Clock Grey.jpg | Ozguy89 at English Wikipedia | https://commons.wikimedia.org/wiki/File:LCD_Clock_Grey.jpg | Public domain |
+| how/h19-camera-flash | Macrogl Stellat.jpg | Janke | https://commons.wikimedia.org/wiki/File:Macrogl_Stellat.jpg | CC BY-SA 2.5 |
+| how/h19-crt-tv | Mini Star 416 - cathode ray tube with deflection coils-2212.jpg | Raimond Spekking | https://commons.wikimedia.org/wiki/File:Mini_Star_416_-_cathode_ray_tube_with_deflection_coils-2212.jpg | CC BY-SA 4.0 |
+| how/h19-autofocus | Several green focus points using autofocus.jpg | W.carter | https://commons.wikimedia.org/wiki/File:Several_green_focus_points_using_autofocus.jpg | CC0 |
+| how/h19-portrait-blur | Josefina with Bokeh.jpg | carlosluis | https://commons.wikimedia.org/wiki/File:Josefina_with_Bokeh.jpg | CC BY 2.0 |
+| how/h19-e-reader-ink | Amazon Kindle 3.JPG | NotFromUtrecht | https://commons.wikimedia.org/wiki/File:Amazon_Kindle_3.JPG | CC BY-SA 3.0 |
+| how/h19-microphone | Shure mikrofon 55S.jpg | Holger.Ellgaard | https://commons.wikimedia.org/wiki/File:Shure_mikrofon_55S.jpg | CC BY-SA 3.0 |
+| how/h19-noise-cancelling | Interfering surface waves on a lake.jpg | Markus Pössel | https://commons.wikimedia.org/wiki/File:Interfering_surface_waves_on_a_lake.jpg | CC BY 4.0 |
+| how/h19-vinyl-record | Vinilos distintos tamaños.jpg | Banfield | https://commons.wikimedia.org/wiki/File:Vinilos_distintos_tama%C3%B1os.jpg | CC BY-SA 3.0 |
+| how/h19-gramophone | Edison and phonograph edit1.jpg | Levin C. Handy (per http://hdl.loc.gov/loc.pnp/cwpbh.04326) | https://commons.wikimedia.org/wiki/File:Edison_and_phonograph_edit1.jpg | Public domain |
+| how/h19-video-projector | Projektor PGD2870W firmy Sharp.jpg | http://muzyczny.pl | https://commons.wikimedia.org/wiki/File:Projektor_PGD2870W_firmy_Sharp.jpg | CC BY-SA 4.0 |
+| how/h19-remote-control | Nuon-N2000-Remote-Control.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Nuon-N2000-Remote-Control.jpg | Public domain |
+| how/h19-loudspeaker | PAudioChallengerFrontRear.JPG | JJ Harrison (https://www.jjharrison.com.au/) | https://commons.wikimedia.org/wiki/File:PAudioChallengerFrontRear.JPG | CC BY-SA 4.0 |
+| how/h19-auto-tune | Recording-studio control-room.jpg | DavidABalch | https://commons.wikimedia.org/wiki/File:Recording-studio_control-room.jpg | CC BY-SA 3.0 |
+| how/h19-piano | Steinway Vienna 002.JPG | Gryffindor | https://commons.wikimedia.org/wiki/File:Steinway_Vienna_002.JPG | CC BY-SA 3.0 |
+| how/h19-inkjet | HP Laserjet 5 DN 1.jpg | Thiemo Schuff | https://commons.wikimedia.org/wiki/File:HP_Laserjet_5_DN_1.jpg | CC BY-SA 3.0 de |
+| how/h19-laser-printer | Hp laserjet 4200dtns.jpg | Combuchan. Combuchan at en.wikipedia | https://commons.wikimedia.org/wiki/File:Hp_laserjet_4200dtns.jpg | CC BY 2.5 |
+| how/h19-video-streaming | NCDN - CDN.svg | Д.Ильин: vectorization | https://commons.wikimedia.org/wiki/File:NCDN_-_CDN.svg | CC0 |
+| how/h19-photocopier | Fuji Xerox Document Centre 505 and Taiwan Xerox Walk-In 120D at ROC National Central Library 20101211.jpg | Solomon203 | https://commons.wikimedia.org/wiki/File:Fuji_Xerox_Document_Centre_505_and_Taiwan_Xerox_Walk-In_120D_at_ROC_National_Central_Library_20101211.jpg | CC BY-SA 3.0 |
+| how/h19-surround-sound | Sound-10 2.svg | User:Dennitzio, traced by User:Stannered | https://commons.wikimedia.org/wiki/File:Sound-10_2.svg | Public domain |
+| how/h19-movie-projector | Projecteur cinématographique 35mm.jpg | This photo was taken by Roman Bonnefoy (  Romanceor [parlons-en]). Feel free to use my pictures, but please credit me as the author (as required by the license).
+An   email or a message would be welcome.
+More free-licensed pictures on my french Wikipedia account. 
+My website : www.romanceor.net. | https://commons.wikimedia.org/wiki/File:Projecteur_cin%C3%A9matographique_35mm.jpg | CC BY-SA 3.0 |
+| how/h19-radio-waves | Radio towers on Sandia Peak - closeup.jpg | Maveric149 (Daniel Mayer) | https://commons.wikimedia.org/wiki/File:Radio_towers_on_Sandia_Peak_-_closeup.jpg | CC BY-SA 3.0 |
+| how/h19-3d-printer | First replication.jpg | ? | https://commons.wikimedia.org/wiki/File:First_replication.jpg | CC BY-SA 3.0 |
+| how/h19-game-controller | SNES-Controller-in-Hand.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:SNES-Controller-in-Hand.jpg | Public domain |
+| how/h19-vr-headset | Collision 2024 - VR5 3671 (53804364983).jpg | Collision Conf | https://commons.wikimedia.org/wiki/File:Collision_2024_-_VR5_3671_(53804364983).jpg | CC BY 2.0 |
+| how/h19-bluetooth | Słuchawki referencyjne K-701 firmy AKG.jpg | http://muzyczny.pl | https://commons.wikimedia.org/wiki/File:S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg | CC BY-SA 4.0 |
+| how/h19-karaoke | 卡拉OK.jpg | Pokman817 | https://commons.wikimedia.org/wiki/File:%E5%8D%A1%E6%8B%89OK.jpg | CC BY-SA 3.0 |
+| how/h19-compact-disc | Compact Disc wordmark.svg | Sony and Phillips | https://commons.wikimedia.org/wiki/File:Compact_Disc_wordmark.svg | Public domain |
+| how/h19-zoom-lens | Nikkor 28-200 zoom.jpg | The original uploader was Marc Lacoste at English Wikipedia. | https://commons.wikimedia.org/wiki/File:Nikkor_28-200_zoom.jpg | CC BY-SA 2.5 |
+| how/h19-mp3-music | Mp3 format logo.svg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Mp3_format_logo.svg | Public domain |
+| how/h19-green-screen | Green screens compare with Iman Crosson 20110524.png | Iman Crosson | https://commons.wikimedia.org/wiki/File:Green_screens_compare_with_Iman_Crosson_20110524.png | CC BY-SA 3.0 |
+| how/h19-3d-glasses | Circular polarization demonstrated with stereo glasses and iPad.JPG | Pieter Kuiper | https://commons.wikimedia.org/wiki/File:Circular_polarization_demonstrated_with_stereo_glasses_and_iPad.JPG | CC0 |
+| how/h19-theremin | Etherwave Theremin Kit.jpg | Hutschi | https://commons.wikimedia.org/wiki/File:Etherwave_Theremin_Kit.jpg | CC BY-SA 3.0 |
+| how/h19-touchscreen | T-Mobile MDA Touch with WM 6.1.jpg | Frettie | https://commons.wikimedia.org/wiki/File:T-Mobile_MDA_Touch_with_WM_6.1.jpg | CC BY 3.0 |
+| how/h19-electric-guitar | Electric Guitar (Superstrat based on ESP KH - vertical) - with hint lines and numbers.png | Spike78 | https://commons.wikimedia.org/wiki/File:Electric_Guitar_(Superstrat_based_on_ESP_KH_-_vertical)_-_with_hint_lines_and_numbers.png | CC BY-SA 4.0 |
+| how/h19-drum-kit | Drums schematic.svg | Syed Wamiq Ahmed Hashmi
+re-draw SVG FOX 52 | https://commons.wikimedia.org/wiki/File:Drums_schematic.svg | CC BY-SA 3.0 |
+| how/h19-pipe-organ | Neunkirchen am Brand Kirche Orgel-20210411-RM-155230.jpg | Ermell | https://commons.wikimedia.org/wiki/File:Neunkirchen_am_Brand_Kirche_Orgel-20210411-RM-155230.jpg | CC BY-SA 4.0 |
+| how/h19-webcam | Fancy webcam on computer screen.jpg | Peter Placzek | https://commons.wikimedia.org/wiki/File:Fancy_webcam_on_computer_screen.jpg | CC BY-SA 4.0 |
+| how/h19-image-stabilization | Comparison of image stabilisation.svg | Cmglee | https://commons.wikimedia.org/wiki/File:Comparison_of_image_stabilisation.svg | CC BY-SA 4.0 |
+| how/h19-violin | Violin VL100.png | Just plain Bill | https://commons.wikimedia.org/wiki/File:Violin_VL100.png | CC0 |
+| how/h20-curveball | 12-6 Curveball (single frame).gif | AtomicRED | https://commons.wikimedia.org/wiki/File:12-6_Curveball_(single_frame).gif | CC BY-SA 3.0 |
+| how/h20-golf-dimples | Golfball.jpg | Lotus Head from Johannesburg, Gauteng, South Africa | https://commons.wikimedia.org/wiki/File:Golfball.jpg | CC BY-SA 3.0 |
+| how/h20-surfing | Mavericks Surf Contest 2010b.jpg | Shalom Jacobovitz | https://commons.wikimedia.org/wiki/File:Mavericks_Surf_Contest_2010b.jpg | CC BY-SA 3.0 |
+| how/h19-motion-capture | Temporal-Control-and-Hand-Movement-Efficiency-in-Skilled-Music-Performance-pone.0050901.s001.ogv | Goebl W, Palmer C | https://commons.wikimedia.org/wiki/File:Temporal-Control-and-Hand-Movement-Efficiency-in-Skilled-Music-Performance-pone.0050901.s001.ogv | CC BY 2.5 |
+| how/h20-photo-finish | Triple dead-heat.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Triple_dead-heat.jpg | Public domain |
+| how/h20-hawk-eye | Kremlin Cup 2012 - Hawk-Eye cam.JPG | JukoFF | https://commons.wikimedia.org/wiki/File:Kremlin_Cup_2012_-_Hawk-Eye_cam.JPG | CC BY-SA 3.0 |
+| how/h20-lie-detector | Leonarde Keeler 1937.jpg | Agence de presse Meurisse | https://commons.wikimedia.org/wiki/File:Leonarde_Keeler_1937.jpg | Public domain |
+| how/h20-vending-machine | CandiesVendingMachine1952.jpg | Minnesota Historical Society | https://commons.wikimedia.org/wiki/File:CandiesVendingMachine1952.jpg | CC BY-SA 2.0 |
+| how/h20-slot-machine | Las Vegas slot machines.jpg | User:Yamaguchi先生 | https://commons.wikimedia.org/wiki/File:Las_Vegas_slot_machines.jpg | CC BY-SA 3.0 |
+| how/h20-dice | 6sided dice (cropped).jpg | Diacritica | https://commons.wikimedia.org/wiki/File:6sided_dice_(cropped).jpg | CC BY-SA 3.0 |
+| how/h20-chess-computer | Deep Blue.jpg | James the photographer | https://commons.wikimedia.org/wiki/File:Deep_Blue.jpg | CC BY 2.0 |
+| how/h20-cash-register | Old National Cash Register.jpg | Biser Todorov | https://commons.wikimedia.org/wiki/File:Old_National_Cash_Register.jpg | CC BY 4.0 |
+| how/h19-smart-speaker | Harman Kardon Invoke Speaker - aerial.jpg | Jdubman | https://commons.wikimedia.org/wiki/File:Harman_Kardon_Invoke_Speaker_-_aerial.jpg | CC BY-SA 4.0 |
+| how/h20-fitness-tracker | Charge 3 (cropped).jpg | Vemerce | https://commons.wikimedia.org/wiki/File:Charge_3_(cropped).jpg | CC BY-SA 4.0 |
+| how/h20-drone | Spying quadcopter (cropped).jpg | succo | https://commons.wikimedia.org/wiki/File:Spying_quadcopter_(cropped).jpg | CC0 |
+| how/h20-robot-vacuum | Roomba original.jpg | Larry D. Moore | https://commons.wikimedia.org/wiki/File:Roomba_original.jpg | CC BY 4.0 |
+| how/h20-magic-trick | Hieronymus Bosch 051.jpg | Hieronymus Bosch and workshop / Workshop of Hieronymus Bosch / After Hieronymus Bosch | https://commons.wikimedia.org/wiki/File:Hieronymus_Bosch_051.jpg | Public domain |
+| how/h20-roller-coaster | Luna Park Melbourne scenic railway.jpg | Stevage | https://commons.wikimedia.org/wiki/File:Luna_Park_Melbourne_scenic_railway.jpg | CC BY-SA 2.5 |
+| how/h20-trampoline | Hometrampoline.jpg | Ludraman | https://commons.wikimedia.org/wiki/File:Hometrampoline.jpg | Public domain |
+| how/h20-ice-skating | Tubeskate.jpg | Duckhunter6424 | https://commons.wikimedia.org/wiki/File:Tubeskate.jpg | Public domain |
+| how/h19-acoustic-guitar | Man playing an acoustic brazilian guitar (Violão) on Marco Zero Square, Refice, Pernambuco, Brazil.jpg | Wilfredo Rodríguez (Wilfredor) | https://commons.wikimedia.org/wiki/File:Man_playing_an_acoustic_brazilian_guitar_(Viol%C3%A3o)_on_Marco_Zero_Square,_Refice,_Pernambuco,_Brazil.jpg | CC0 |
+| how/h20-boomerang | "Egyptian boomerang" (3210654118).jpg | Tilemahos Efthimiadis from Athens, Greece | https://commons.wikimedia.org/wiki/File:%22Egyptian_boomerang%22_(3210654118).jpg | CC BY 2.0 |
+| how/h20-diving-board | Parabelförmiger Sprungturm - Panoramabad Rüngsdorf 2024 - 02.jpg | HendrixHammer | https://commons.wikimedia.org/wiki/File:Parabelf%C3%B6rmiger_Sprungturm_-_Panoramabad_R%C3%BCngsdorf_2024_-_02.jpg | CC0 |
+| how/h20-skis-gliding | AchenseeWinter01.JPG | friedrich | https://commons.wikimedia.org/wiki/File:AchenseeWinter01.JPG | CC BY-SA 2.5 |
+| how/h20-bicycle-gears | Rohloff-nabe.jpg | ? | https://commons.wikimedia.org/wiki/File:Rohloff-nabe.jpg | CC BY-SA 3.0 |
+| how/h20-pinball | A rebuilt Terminator 2 pinball machine by Wayne Patrick Finn Melbourne Australia. 38.jpg | Wayne Patrick Finn | https://commons.wikimedia.org/wiki/File:A_rebuilt_Terminator_2_pinball_machine_by_Wayne_Patrick_Finn_Melbourne_Australia._38.jpg | CC0 |
+| how/h20-claw-machine | Claw crane in Ustroń, Poland 2017.jpg | MichalPL | https://commons.wikimedia.org/wiki/File:Claw_crane_in_Ustro%C5%84,_Poland_2017.jpg | CC BY-SA 4.0 |
+| how/h20-metal-detector | Beachcomber with metal detector, Oddicombe beach - geograph.org.uk - 2290056.jpg | David Hawgood | https://commons.wikimedia.org/wiki/File:Beachcomber_with_metal_detector,_Oddicombe_beach_-_geograph.org.uk_-_2290056.jpg | CC BY-SA 2.0 |
+| how/h20-game-controller | Nintendo-Switch-Pro-Controller-FL.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Nintendo-Switch-Pro-Controller-FL.jpg | Public domain |
+| how/h20-table-tennis-spin | Mondial Ping - Men's Singles - Round 4 - Kenta Matsudaira-Vladimir Samsonov - 57.jpg | Pierre-Yves Beaudouin | https://commons.wikimedia.org/wiki/File:Mondial_Ping_-_Men%27s_Singles_-_Round_4_-_Kenta_Matsudaira-Vladimir_Samsonov_-_57.jpg | CC BY-SA 3.0 |
+| how/h20-compound-bow | Compound Bow full.jpg | Ewok Slayer at English Wikipedia | https://commons.wikimedia.org/wiki/File:Compound_Bow_full.jpg | CC BY-SA 3.0 |
+| how/h20-parachute | Parachute Descent.jpg | SkydivePhoto | https://commons.wikimedia.org/wiki/File:Parachute_Descent.jpg | CC0 |
+| how/h20-scuba-tank | Diver on the wreck of the Aster PB182648.JPG | Peter Southwood | https://commons.wikimedia.org/wiki/File:Diver_on_the_wreck_of_the_Aster_PB182648.JPG | CC BY-SA 3.0 |
+| how/h19-pixels | Image pixels and screen pixels.jpg | w:user:PlaneMad | https://commons.wikimedia.org/wiki/File:Image_pixels_and_screen_pixels.jpg | CC BY-SA 3.0 |
+| how/h20-atm | Früher Bankautomat von Nixdorf.jpg | photo taken by: de:User:Stahlkocher | https://commons.wikimedia.org/wiki/File:Fr%C3%BCher_Bankautomat_von_Nixdorf.jpg | CC BY-SA 3.0 |
+| how/h20-elevator | Spalding Building, Portland, Oregon (2012) - 15.JPG | Another Believer | https://commons.wikimedia.org/wiki/File:Spalding_Building,_Portland,_Oregon_(2012)_-_15.JPG | CC BY-SA 3.0 |
+| how/h20-escalator | Metro Centrum Nauki Kopernik Schody-AB.jpg | Chepry 💬 (Andrzej Barabasz) 📷 🇵🇱 | https://commons.wikimedia.org/wiki/File:Metro_Centrum_Nauki_Kopernik_Schody-AB.jpg | CC BY-SA 4.0 |
+| how/h20-rubiks-cube | Rubiks cube solved.jpg | Mike Gonzalez (TheCoffee) | https://commons.wikimedia.org/wiki/File:Rubiks_cube_solved.jpg | CC BY-SA 3.0 |
+| how/h20-skateboard-ollie | Julio Pineda with the bowl ollie at Owl's Head Skate Park - October 2019.jpg | Wil540 | https://commons.wikimedia.org/wiki/File:Julio_Pineda_with_the_bowl_ollie_at_Owl%27s_Head_Skate_Park_-_October_2019.jpg | CC BY-SA 4.0 |
+| how/h20-barcode-scanner | UPC-A-036000291452.svg | toguro | https://commons.wikimedia.org/wiki/File:UPC-A-036000291452.svg | CC0 |
+| how/h20-radar-gun | Radar Gun.jpg | Dennis van Zuijlekom from Ermelo, The Netherlands | https://commons.wikimedia.org/wiki/File:Radar_Gun.jpg | CC BY-SA 2.0 |
+| how/h20-treadmill | Exercise Treadmill Convey Motion.jpg | Larry D. Moore | https://commons.wikimedia.org/wiki/File:Exercise_Treadmill_Convey_Motion.jpg | CC BY 4.0 |
+| how/h20-yoyo | Yo-Yo-Plastic-Toy-Green.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Yo-Yo-Plastic-Toy-Green.jpg | Public domain |
+| how/h20-frisbee | Frisbee 090719.jpg | Petey21 | https://commons.wikimedia.org/wiki/File:Frisbee_090719.jpg | Public domain |
+| how/h20-kite | Kitesflying.jpg | Jon Sullivan | https://commons.wikimedia.org/wiki/File:Kitesflying.jpg | Public domain |
+| how/h20-3d-printer | Prusa i3 MK2 printing farm.webm | Josef Prusa | https://commons.wikimedia.org/wiki/File:Prusa_i3_MK2_printing_farm.webm | CC BY 3.0 |
+| how/h20-jukebox | Edison Phonograph in the Phono Museum.jpg | DiscoA340 | https://commons.wikimedia.org/wiki/File:Edison_Phonograph_in_the_Phono_Museum.jpg | CC0 |
+| how/h20-sailboat | Sloop Example.svg | Sloop_Example.jpg: Original uploader was Kevin Murray at en.wikipedia
+derivative work: Malyszkz (talk) | https://commons.wikimedia.org/wiki/File:Sloop_Example.svg | CC BY-SA 3.0 |
+| how/h20-starting-blocks | PressureSensitiveStartingBlocks.jpg | Andrew Hecker | https://commons.wikimedia.org/wiki/File:PressureSensitiveStartingBlocks.jpg | Public domain |
+| how/h20-bowling-hook | 20190103 Bowling ball sizes.png | RCraig09 | https://commons.wikimedia.org/wiki/File:20190103_Bowling_ball_sizes.png | CC BY-SA 4.0 |
+| how/h20-hang-glider | Hang gliding hyner.jpg | Audrey from USA | https://commons.wikimedia.org/wiki/File:Hang_gliding_hyner.jpg | CC BY 2.0 |
+| how/h20-bumper-cars | Bumper Cars 9944 (14762891777).jpg | Robert Taylor from Stirling, ON, Canada | https://commons.wikimedia.org/wiki/File:Bumper_Cars_9944_(14762891777).jpg | CC BY 2.0 |
+| how/h20-carousel | ManègeLR1.jpg | Jebulon | https://commons.wikimedia.org/wiki/File:Man%C3%A8geLR1.jpg | CC BY-SA 3.0 |
+| how/h20-hockey-puck | NLA, Lausanne HC vs. Rapperswil-Jona Lakers, 11th November 2014 03.JPG | Fabien Perissinotto | https://commons.wikimedia.org/wiki/File:NLA,_Lausanne_HC_vs._Rapperswil-Jona_Lakers,_11th_November_2014_03.JPG | CC BY-SA 4.0 |

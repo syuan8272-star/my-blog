@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">doomlearner</string>
+    <string name="title_activity_main">doomlearner</string>
+    <string name="package_name">app.shengyuan.twa</string>
+    <string name="custom_url_scheme">app.shengyuan.twa</string>
+</resources>

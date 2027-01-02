@@ -11,6 +11,15 @@
     "astro": "astro"
   },
   "dependencies": {
+    "@capacitor/android": "^9.2.1",
+    "@capacitor/core": "^9.2.1",
     "astro": "^5.0.0"
+  },
+  "devDependencies": {
+    "@capacitor/cli": "^9.2.1"
+  },
+  "allowScripts": {
+    "esbuild": true,
+    "sharp": true
   }
 }
