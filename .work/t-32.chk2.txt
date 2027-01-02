@@ -1,0 +1,62 @@
+40 lawrence-in-arabia "Promises to the Arabs and the Sykes-Picot deal".x length 138 (want 150-300): Arab fighters thought they were ear
+40 lawrence-in-arabia "The settlement that followed".e length 181 (want 190-340): After Damascus fell in October 1918, Bri
+41 the-last-days-of-the-incas "An empire divided by civil war".x length 136 (want 150-300): The empire arrived at the conquest exhau
+41 the-last-days-of-the-incas "Cajamarca: 168 men and a trap".p length 48 (want 60-170): Pizarro seized the emperor in a surprise
+41 the-last-days-of-the-incas "The ransom and the execution".p length 57 (want 60-170): Atahualpa filled a room with gold, and w
+41 the-last-days-of-the-incas "The ransom and the execution".e length 178 (want 190-340): To buy his freedom, Atahualpa offered to
+41 the-last-days-of-the-incas "Vilcabamba and the fall of Tupac Amaru".e length 179 (want 190-340): From Vilcabamba the Incas raided th
+42 the-fatal-shore "The lash and the convict system".p length 47 (want 60-170): Discipline relied on flogging and forced
+42 the-fatal-shore "The cost to Aboriginal Australians".x length 146 (want 150-300): The land was treated as empty, though it
+43 dark-emu "Harvesting and storing grain".e length 186 (want 190-340): Pascoe describes the harvest and storage
+43 dark-emu "Fish traps and aquaculture".p length 47 (want 60-170): Stone fish traps show planning and engin
+43 dark-emu "Fish traps and aquaculture".e length 189 (want 190-340): Pascoe highlights the Gunditjmara people
+43 dark-emu "Permanent houses and villages".e length 164 (want 190-340): Pascoe cites accounts of villages in wes
+44 the-horse-the-wheel-and-language "The language puzzle".e length 181 (want 190-340): Linguists reconstructed Proto-Indo-Europ
+44 the-horse-the-wheel-and-language "Wagons and the Yamnaya".p length 52 (want 60-170): Heavy wagons let herders exploit the ope
+44 the-horse-the-wheel-and-language "Wagons and the Yamnaya".e length 167 (want 190-340): Around 3300 BCE the Yamnaya people burie
+45 the-fate-of-africa "Ghana's independence and Nkrumah".e length 187 (want 190-340): In March 1957 Kwame Nkrumah led the Gold
+45 the-fate-of-africa "The Congo crisis".p length 58 (want 60-170): Independence came with no preparation, a
+45 the-fate-of-africa "The Congo crisis".x length 148 (want 150-300): Cold War powers, Belgium and the UN all 
+45 the-fate-of-africa "Wars and the Rwandan genocide".e length 152 (want 190-340): In 1994, Hutu extremists in Rwanda kille
+45 the-fate-of-africa "Pockets of success".p length 41 (want 60-170): Not every country followed the same path
+45 the-fate-of-africa "Pockets of success".x length 139 (want 150-300): Good institutions and leaders made the d
+46 the-opium-war "Opium and the silver drain".p length 57 (want 60-170): British traders sold Indian opium to pay
+46 the-opium-war "Opium and the silver drain".e length 174 (want 190-340): By the 1830s British firms such as Jardi
+46 the-opium-war "Commissioner Lin's crackdown".p length 51 (want 60-170): An honest official tried to end the trad
+46 the-opium-war "Commissioner Lin's crackdown".e length 183 (want 190-340): In 1839 Lin Zexu came to Canton, wrote a
+46 the-opium-war "The Nemesis and British firepower".p length 54 (want 60-170): Steam-powered gunboats made Chinese defe
+46 the-opium-war "The Nemesis and British firepower".e length 161 (want 190-340): The iron steamship Nemesis towed ships a
+46 the-opium-war "Treaty of Nanking".p length 46 (want 60-170): China conceded Hong Kong and opened its 
+46 the-opium-war "Treaty of Nanking".e length 181 (want 190-340): The 1842 Treaty of Nanking ceded Hong Ko
+46 the-opium-war "Treaty of Nanking".x length 122 (want 150-300): It began the system of unequal treaties.
+46 the-opium-war "How the war is remembered".x length 144 (want 150-300): Memory shapes policy. In this telling, f
+47 fifth-sun "A people with their own history".p length 57 (want 60-170): The Nahuas kept and wrote their own acco
+47 fifth-sun "Tenochtitlan's rise".x length 136 (want 150-300): Their rule relied on tribute, which crea
+47 fifth-sun "Moctezuma meets Cortes".e length 164 (want 190-340): Hernan Cortes landed in 1519 and marched
+47 fifth-sun "Malintzin and the allies".e length 178 (want 190-340): Malintzin, a Nahua woman given to Cortes
+47 fifth-sun "Malintzin and the allies".x length 116 (want 150-300): The conquest was not Spanish alone. Loca
+47 fifth-sun "The fall of the city".p length 51 (want 60-170): Smallpox, siege and defeat ended the Azt
+47 fifth-sun "The fall of the city".e length 181 (want 190-340): After the Spanish were expelled in the N
+48 osmans-dream "From frontier band to state".e length 184 (want 190-340): Osman, leader of a small group of fronti
+48 osmans-dream "Mehmed II takes Constantinople".p length 50 (want 60-170): The great city fell to a young sultan wi
+48 osmans-dream "Mehmed II takes Constantinople".e length 169 (want 190-340): On May 29, 1453, the twenty-one-year-old
+48 osmans-dream "Mehmed II takes Constantinople".x length 129 (want 150-300): The conquest ended the Byzantine Empire 
+48 osmans-dream "Suleiman and the empire at its height".e length 181 (want 190-340): Under Suleiman the Magnificent (1520-66)
+48 osmans-dream "Janissaries and the devshirme".e length 166 (want 190-340): Through the devshirme, Christian boys fr
+48 osmans-dream "Succession by fratricide and the cage".e length 180 (want 190-340): Mehmed II decreed that a new sultan coul
+48 osmans-dream "Decline, reform and collapse".e length 186 (want 190-340): After the failed siege of Vienna in 1683
+49 stalingrad "Rattenkrieg: rat war".e length 173 (want 190-340): General Vasily Chuikov's 62nd Army clung
+49 stalingrad "Order 227 and Soviet discipline".p length 56 (want 60-170): The Red Army enforced obedience with bru
+49 stalingrad "Order 227 and Soviet discipline".e length 188 (want 190-340): Stalin's July 1942 Order 227, Not One St
+49 stalingrad "Order 227 and Soviet discipline".x length 144 (want 150-300): Fear of execution forced men to fight on
+49 stalingrad "Operation Uranus and the encirclement".e length 183 (want 190-340): On November 19, 1942, Soviet forces laun
+49 stalingrad "Surrender and the long walk".p length 53 (want 60-170): The Sixth Army's collapse was complete i
+49 stalingrad "Surrender and the long walk".e length 179 (want 190-340): Paulus, newly promoted to field marshal,
+49 stalingrad "Surrender and the long walk".x length 147 (want 150-300): Cold, hunger and disease killed most pri
+50 bloodlands hook length 171 (want 40-170): Fourteen million civilians were killed b
+50 bloodlands "The zone between two regimes".x length 139 (want 150-300): Looking at the region rather than each r
+50 bloodlands "The Ukrainian famine".p length 45 (want 60-170): Stalin's policy starved millions of peas
+50 bloodlands "The Ukrainian famine".x length 138 (want 150-300): The regime blamed peasants for hoarding 
+50 bloodlands "The war's final cruelties".p length 57 (want 60-170): Civilians were killed in sieges, reprisa
+50 bloodlands "The war's final cruelties".x length 146 (want 150-300): Starvation, reprisals and abandonment we
+61 PROBLEMS

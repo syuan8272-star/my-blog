@@ -1,0 +1,150 @@
+death-by-meeting	A business fable on fixing dull, ineffective meetings
+organizational-culture-and-leadership	How groups build shared assumptions and how leaders shape them
+the-principles-of-scientific-management	The 1911 case for timing and standardizing work
+the-practice-of-management	What a business is for and how managers run it
+six-thinking-hats	Six colored hats for sharper group thinking
+scrum	A faster way to get complex work done
+making-work-visible	Why busy teams stall and how to unblock them
+project-to-product	Why software needs a new way of managing
+principles-of-product-development-flow	Why full utilization slows teams down
+release-it	How to build software that survives real traffic
+the-visual-display-of-quantitative-information	The principles of honest, elegant statistical graphics
+thinking-with-type	How letters, text and grids work in design
+the-non-designers-design-book	Four simple principles for better looking layouts
+how-charts-lie	How graphs mislead and how to spot it
+the-elements-of-typographic-style	Precise rules for beautiful, readable typography
+show-me-the-numbers	Choosing the right table or graph for your data
+design-for-the-real-world	The moral duty of designers toward society
+understanding-exposure	How aperture, shutter speed and ISO shape photos
+the-photographers-eye	The five qualities behind every strong photograph
+camera-lucida	A meditation on what makes a photograph matter
+learning-to-see-creatively	Training your eye for line, shape and color
+the-decisive-moment	A master photographer on catching life mid-action
+the-visual-story	How filmmakers use image tools to steer emotion
+color-and-light	How painters see light and mix its colors
+picture-this	How simple shapes and colors tell a picture story
+the-architecture-of-happiness	How buildings shape mood and what makes them beautiful
+the-not-so-big-house	Why quality and detail beat extra square footage
+the-little-book-of-hygge	The Danish art of cozy, contented living
+the-poetics-of-space	How cellars, nests and drawers shape our dreams
+the-nature-fix	How time outdoors sharpens the mind and lifts mood
+atmospheres	The ingredients that give a building its mood
+the-eyes-of-the-skin	Why architecture should engage all the senses
+the-ten-books-on-architecture	The oldest surviving Roman guide to building well
+embedded-formative-assessment	Classroom feedback that actually improves student learning
+small-teaching	Small research backed changes that help students remember
+what-the-best-college-teachers-do	What makes unforgettable professors so effective
+building-thinking-classrooms	Getting students to really think in math class
+rosenshines-principles-in-action	Ten research backed principles for effective instruction
+fluent-forever	Learning languages through pictures, sounds and memory
+fluent-in-3-months	Speaking a new language from the very first day
+babel-no-more	Inside the lives of people who master dozens of languages
+remembering-the-kanji	A memory method for learning Japanese characters
+the-power-of-reading	Why pleasure reading builds language skills best
+dont-think-of-an-elephant	How framing wins political debates
+the-art-of-being-right	Thirty eight tricks for winning any argument
+the-elements-of-eloquence	The rhetorical figures behind memorable speech
+the-argument-culture	Why public life treats every issue as a fight
+on-bullshit	A philosopher on indifference to the truth
+the-uses-of-argument	A six part model of how claims are justified
+ted-talks	How to build and deliver a great talk
+moral-politics	How family values explain liberal and conservative views
+win-bigly	How persuasion beats facts in politics
+storycraft	Turning reporting notes into gripping narrative nonfiction
+just-enough-research	Fast, cheap user research for better design
+dreyers-english	Practical style advice from a veteran copy chief
+writing-without-bullshit	How to write clear business messages people read
+proofiness	How fake precision and statistics deceive us
+a-field-guide-to-lies	Spotting bad data and weak claims in the news
+improv-wisdom	Improv rules for handling everyday life
+finite-and-infinite-games	Playing to win versus playing to keep playing
+jokes-and-their-relation-to-the-unconscious	Freud on what jokes reveal about the mind
+laughter	A scientist's look at why humans laugh
+homo-ludens	How play shaped culture, law and war
+the-psychology-of-humor	Four humor styles and how they affect wellbeing
+effortless-mastery	Overcoming fear to play music freely
+the-musicians-way	Deliberate practice and habits for better musicianship
+sweet-anticipation	How expectation and surprise create musical feeling
+mixing-secrets-for-the-small-studio	Getting pro sounding mixes on a modest budget
+writing-better-lyrics	Practical craft for stronger song words
+free-play	Improvisation as the root of all creativity
+how-to-write-one-song	Finishing songs through simple, steady practice
+audition-success	Mental skills for performing under audition pressure
+an-actor-prepares	The foundations of modern method acting
+audition	A casting director's advice for actors in the room
+to-the-actor	Imagination exercises for building a stage character
+acting-the-first-six-lessons	Six conversational lessons in Stanislavski's acting method
+acting-in-film	Screen acting tips from a veteran film star
+the-right-to-speak	Finding a strong, honest voice for speaking
+the-fortune-at-the-bottom-of-the-pyramid	Finding profit by serving the world's poorest buyers
+the-lexus-and-the-olive-tree	Globalization versus tradition in the post Cold War world
+how-asia-works	Why some Asian economies grew rich and others stalled
+kicking-away-the-ladder	How rich nations blocked the paths they once used
+naked-economics	Economic ideas explained without the jargon
+the-logic-of-life	Rational choice behind crime, marriage and addiction
+principles-of-economics	Ten core ideas from a standard economics course
+the-case-against-education	Why schooling is mostly about signaling, not skills
+economics-rules	Why economics works as a toolbox of models
+punished-by-rewards	Why bribes and bonuses backfire on motivation
+the-honest-truth-about-dishonesty	Why ordinary people cheat a little
+skin-in-the-game	Why decision makers must share the risks they take
+the-winners-curse	Puzzles where real behavior defies economic theory
+the-great-divergence	Why Europe industrialized ahead of China
+a-farewell-to-alms	A sweeping history of why some nations got rich
+bourgeois-dignity	How changing ideas about merchants made us wealthy
+the-great-leveler	How violence and catastrophe reduce inequality
+the-great-transformation	How the market economy was built and resisted
+the-birth-of-plenty	The four ingredients behind modern prosperity
+the-great-convergence	How global know how reshaped the world economy
+evicted	Families losing their homes in a poor city
+cities-and-the-wealth-of-nations	Why urban economies drive national growth
+progress-and-poverty	Why progress leaves poverty behind, and land's role
+garden-cities-of-to-morrow	A plan for planned towns ringed by farmland
+the-homevoter-hypothesis	How homeowners drive local politics and zoning
+crabgrass-frontier	How government policy built the American suburb
+cities-of-tomorrow	A century of dreams for the ideal city
+the-bitcoin-standard	The case for Bitcoin as sound money
+lords-of-finance	The central bankers behind the Great Depression
+the-end-of-alchemy	Why banking is fragile and how to fix it
+money-the-unauthorised-biography	What money really is and where it came from
+lombard-street	The classic guide to central banks in a panic
+mastering-bitcoin	A technical guide to how Bitcoin really works
+the-alchemists	Five central bankers who ran the global economy
+when-money-dies	Germany's hyperinflation and the collapse of its currency
+austerity	Why cutting government spending rarely brings growth
+treasure-islands	How offshore havens help the rich avoid tax
+the-value-of-everything	Who creates wealth and who merely extracts it
+end-this-depression-now	Why spending cuts worsen slumps and what to do
+hamiltons-blessing	The role of national debt in American history
+the-price-of-civilization	Why taxes and public investment build a good society
+your-money-and-your-brain	What neuroscience says about investing mistakes
+devil-take-the-hindmost	The long history of financial manias and crashes
+mastering-the-market-cycle	Judging where markets stand in their cycle
+the-alchemy-of-finance	How investor beliefs and prices feed each other
+the-hour-between-dog-and-wolf	How body chemistry drives trading risk and panic
+a-short-history-of-financial-euphoria	Why speculative bubbles keep repeating
+winning-the-losers-game	Why avoiding errors beats stock picking
+win-without-pitching-manifesto	Why creative firms should stop pitching for free
+simple-numbers-straight-talk-big-profits	Four numbers that show how profitable a firm is
+selling-the-invisible	How to market services customers cannot touch
+the-wealthy-barber	Friendly, plain money advice through a barber's stories
+the-barefoot-investor	A simple Australian system for everyday money
+tax-free-wealth	How smart tax planning builds wealth legally
+small-time-operator	A practical guide to starting a small business
+financial-freedom	One man's route from broke to early retirement
+the-soul-of-money	Rethinking our beliefs about scarcity and enough
+the-overspent-american	Why consumers spend to keep up with others
+luxury-fever	Why status spending leaves us no happier
+happiness	What economics says about lasting wellbeing
+technopoly	How technology took over culture's idea of truth
+how-to-do-nothing	Resisting the attention economy by noticing your place
+reclaiming-conversation	How devices erode empathy and face to face talk
+emotional-design	Why attractive products work better and feel better
+automating-inequality	How automated systems punish the poor
+the-whale-and-the-reactor	Whether technology carries politics and values
+the-tyranny-of-metrics	How measuring everything distorts real performance
+race-after-technology	How new tech encodes old racial bias
+tools-for-conviviality	Why tools should serve people, not control them
+computer-power-and-human-reason	An early warning on the limits of computers
+co-intelligence	Practical ways to work alongside AI
+the-fourth-industrial-revolution	How new technology is reshaping economies and society

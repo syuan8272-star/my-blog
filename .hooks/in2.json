@@ -1,0 +1,52 @@
+[
+ {
+  "slug": "20-emperor-norton-san-francisco",
+  "file": "src/data/stories/20-1.jsonl",
+  "old_hook": "A bankrupt San Francisco merchant declared himself Emperor of the United States, and the city played along for 21 years."
+ },
+ {
+  "slug": "21-sydney-hobart-1998-storm",
+  "file": "src/data/stories/21-4.jsonl",
+  "old_hook": "A freak storm in the Bass Strait sank five yachts in the 1998 Sydney to Hobart race, and helicopters plucked dozens of sailors from the waves."
+ },
+ {
+  "slug": "23-baker-street-robbery",
+  "file": "src/data/stories/23-1.jsonl",
+  "old_hook": "A radio ham overheard robbers whispering about a bank vault—and police searched London for hours without ever finding which bank it was."
+ },
+ {
+  "slug": "24-markus-wolf-man-without-a-face",
+  "file": "src/data/stories/24-2.jsonl",
+  "old_hook": "For decades the West did not even know what East Germany's master spy looked like—until one blurry photo in Stockholm in 1978."
+ },
+ {
+  "slug": "24-hellfire-club-dashwood",
+  "file": "src/data/stories/24-3.jsonl",
+  "old_hook": "In an abbey and a cave beneath a Buckinghamshire hill, English aristocrats held mock-religious revels that scandalized Georgian society."
+ },
+ {
+  "slug": "24-golden-dawn-battle-of-blythe-road",
+  "file": "src/data/stories/24-3.jsonl",
+  "old_hook": "Poets and occultists built a secret order from a coded manuscript—then fought over its London vault in a robed showdown."
+ },
+ {
+  "slug": "29-bach-dang-stakes-sink-mongol-fleet",
+  "file": "src/data/stories/29-2.jsonl",
+  "old_hook": "Vietnam trapped the Mongol navy with iron-tipped stakes hidden under a river tide—and an empire that had never lost at sea lost its fleet."
+ },
+ {
+  "slug": "29-olga-of-kiev-drevlian-revenge",
+  "file": "src/data/stories/29-4.jsonl",
+  "old_hook": "After the Drevlians killed her husband, a widowed princess reportedly tricked them again and again—and set a city ablaze with birds."
+ },
+ {
+  "slug": "29-hatfield-mccoy-feud",
+  "file": "src/data/stories/29-4.jsonl",
+  "old_hook": "A dispute over a pig between two mountain families grew into a decades-long feud involving killings, hangings, a governor, and the United States Supreme Court."
+ },
+ {
+  "slug": "30-great-moon-hoax",
+  "file": "src/data/stories/30-1.jsonl",
+  "old_hook": "In 1835, a New York newspaper told readers that a famous astronomer had spotted winged man-bats living on the Moon, and thousands believed it."
+ }
+]

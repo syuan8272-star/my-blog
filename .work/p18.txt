@@ -1,0 +1,35 @@
+a10.txt|A transatlantic banking crisis|x+|Mortgages were the spark, but cross-border borrowing was the fuel, so the damage was never confined to America alone.
+a10.txt|The Fed as lender to the world|x+|Only the Fed could create dollars, so it quietly acted as the world's central bank.
+a10.txt|Europe's rescue failures|x+|Doubts about banks and states fed on each other.
+a10.txt|Draghi's whatever it takes|x+|A promise to act did most of the work.
+a10.txt|Austerity and its costs|x|Cutting government spending during a slump deepens the slump, since incomes fall and tax revenue shrinks with them. The damage to jobs and wages also gave populist parties a growing audience.
+a10.txt|The political aftershocks|e+|Anger at bailouts ran deep.
+a10.txt|The political aftershocks|x+|Economic events turned into a lasting political realignment.
+a10.txt|Friedman's rise|x+|Ideas gain power when a crisis discredits the old ones, which is what happened with 1970s inflation.
+a10.txt|The end of the draft|x+|Counting the cost openly changed the debate.
+a10.txt|Airline deregulation|x+|Benefits were wide, though airline workers lost some pay.
+a10.txt|Volcker and the fight against inflation|x+|It showed that a central bank willing to accept pain could restore the value of money.
+a10.txt|Efficiency over equity|e+|Costs fell on workers.
+a10.txt|Efficiency over equity|x+|What economists could measure got attention, while what they could not was neglected.
+a10.txt|Barbed wire tames the prairie|e+|Fences spread quickly.
+a10.txt|Barbed wire tames the prairie|x+|Cheap protection of property reshaped incentives, land use and conflict across the plains.
+a10.txt|The shipping container|x+|It cut the cost of distance more than many treaties did, and ports and factories were redrawn around it.
+a10.txt|The barcode|x+|Small details of data transform how businesses compete.
+a10.txt|Air conditioning and cities|x+|Heat cuts productivity, so removing it raises output, and climate technology changed where people want to live and work.
+a10.txt|Double-entry bookkeeping|e|Harford traces the method to Italian merchants and to Luca Pacioli's 1494 book, which described it. The system allowed larger firms with outside investors and distant managers to track their accounts.
+a10.txt|Double-entry bookkeeping|x|Reliable records create trust among strangers, since investors can check what a manager reports. Without them, large enterprises with outside owners would never have been financeable at all.
+a10.txt|Limited liability and the corporation|e|Harford discusses how limited liability, widespread by the nineteenth century, let people buy shares without risking all their personal wealth, which in turn financed railroads and factories.
+a10.txt|Limited liability and the corporation|x|Spreading risk across many people encourages investment in ventures too big for one person. The legal innovation proved as important as any machine, though it remains dull to read about.
+a10.txt|Positional arms races|x+|Spending is wasted on the race.
+a10.txt|Hockey helmets and collective rules|x+|A rule that binds everyone removes the pressure to take risks.
+a10.txt|Pollution and Pigovian taxes|e+|Frank sees the tax as a double gain.
+a10.txt|Pollution and Pigovian taxes|x+|A tax prices the harm in, so the market handles the problem.
+a10.txt|A progressive consumption tax|x+|It also raises revenue with less harm to saving.
+a10.txt|Safety and workplace regulation|x+|A collective rule helps everyone.
+a10.txt|The political trilemma|x+|Each historical regime sacrificed one of the three.
+a10.txt|The Bretton Woods compromise|x|A limited form of globalization respected national choices while still expanding trade. The postwar decades that followed were among the most prosperous in history, which Rodrik takes as the lesson.
+a10.txt|The Washington Consensus failure|x|One-size-fits-all rules ignore local conditions, institutions and politics. The countries that grew fastest did so with policies adapted to their own circumstances, not by following the standard prescription.
+a10.txt|China and India's own way|x+|Orthodoxy did not explain their success.
+a10.txt|Hyperglobalization in finance|e+|Many economists were surprised.
+a10.txt|Hyperglobalization in finance|x|Capital can flee suddenly, so open borders for finance can be dangerous. Some controls can protect an economy against runs, which Malaysia's quick recovery suggested.
+a10.txt|A thin globalization|x+|The aim is for markets to serve democratic societies.

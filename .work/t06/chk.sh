@@ -1,0 +1,1 @@
+cd /Users/syuan8272/Desktop/my-blog; node .work/t06/build.cjs >/dev/null; OLD=.work/bk-old node scripts/check-books.mjs .work/t-06.new.jsonl 2>&1 | grep -v "missing original" | cut -c1-130 > .work/t06/chk.txt

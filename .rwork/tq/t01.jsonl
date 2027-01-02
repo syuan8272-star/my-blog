@@ -1,0 +1,150 @@
+{"q": "What is the capital of Australia?", "a": ["Canberra", "Sydney", "Melbourne", "Perth"]}
+{"q": "What is the capital of Canada?", "a": ["Ottawa", "Toronto", "Vancouver", "Montreal"]}
+{"q": "What is the capital of Brazil?", "a": ["Brasilia", "Rio de Janeiro", "Sao Paulo", "Salvador"]}
+{"q": "What is the capital of Japan?", "a": ["Tokyo", "Kyoto", "Osaka", "Nagoya"]}
+{"q": "What is the capital of Turkey?", "a": ["Ankara", "Istanbul", "Izmir", "Antalya"]}
+{"q": "What is the capital of Egypt?", "a": ["Cairo", "Alexandria", "Luxor", "Giza"]}
+{"q": "What is the capital of New Zealand?", "a": ["Wellington", "Auckland", "Christchurch", "Queenstown"]}
+{"q": "What is the capital of Switzerland?", "a": ["Bern", "Zurich", "Geneva", "Basel"]}
+{"q": "What is the capital of India?", "a": ["New Delhi", "Mumbai", "Kolkata", "Chennai"]}
+{"q": "What is the capital of Morocco?", "a": ["Rabat", "Casablanca", "Marrakech", "Fez"]}
+{"q": "What is the capital of Nigeria?", "a": ["Abuja", "Lagos", "Kano", "Ibadan"]}
+{"q": "What is the capital of Kenya?", "a": ["Nairobi", "Mombasa", "Kisumu", "Nakuru"]}
+{"q": "What is the capital of Argentina?", "a": ["Buenos Aires", "Cordoba", "Rosario", "Mendoza"]}
+{"q": "What is the capital of Peru?", "a": ["Lima", "Cusco", "Arequipa", "Quito"]}
+{"q": "What is the capital of Thailand?", "a": ["Bangkok", "Phuket", "Chiang Mai", "Hanoi"]}
+{"q": "What is the capital of Vietnam?", "a": ["Hanoi", "Ho Chi Minh City", "Da Nang", "Hue"]}
+{"q": "What is the capital of Spain?", "a": ["Madrid", "Barcelona", "Seville", "Valencia"]}
+{"q": "What is the capital of Portugal?", "a": ["Lisbon", "Porto", "Faro", "Madrid"]}
+{"q": "What is the capital of Norway?", "a": ["Oslo", "Bergen", "Stockholm", "Helsinki"]}
+{"q": "What is the capital of Greece?", "a": ["Athens", "Sparta", "Thessaloniki", "Rhodes"]}
+{"q": "What is the capital of Cuba?", "a": ["Havana", "Santiago", "Varadero", "Kingston"]}
+{"q": "What is the capital of Iceland?", "a": ["Reykjavik", "Akureyri", "Oslo", "Nuuk"]}
+{"q": "What is the capital of Mongolia?", "a": ["Ulaanbaatar", "Astana", "Beijing", "Bishkek"]}
+{"q": "What is the capital of Poland?", "a": ["Warsaw", "Krakow", "Gdansk", "Prague"]}
+{"q": "What is the capital of Austria?", "a": ["Vienna", "Salzburg", "Budapest", "Graz"]}
+{"q": "What is the capital of Scotland?", "a": ["Edinburgh", "Glasgow", "Aberdeen", "Dundee"]}
+{"q": "What is the capital of Ireland?", "a": ["Dublin", "Cork", "Belfast", "Galway"]}
+{"q": "What is the capital of Mexico?", "a": ["Mexico City", "Guadalajara", "Cancun", "Monterrey"]}
+{"q": "What is the capital of South Korea?", "a": ["Seoul", "Busan", "Incheon", "Pyongyang"]}
+{"q": "What is the capital of Colombia?", "a": ["Bogota", "Medellin", "Cali", "Cartagena"]}
+{"q": "Which is the biggest ocean on Earth?", "a": ["Pacific", "Atlantic", "Indian", "Arctic"]}
+{"q": "Which is the biggest continent by area?", "a": ["Asia", "Africa", "North America", "Europe"]}
+{"q": "Which is the smallest continent?", "a": ["Australia", "Europe", "Antarctica", "South America"]}
+{"q": "Which country is the biggest in the world by area?", "a": ["Russia", "Canada", "China", "USA"]}
+{"q": "Which is the smallest country in the world?", "a": ["Vatican City", "Monaco", "San Marino", "Liechtenstein"]}
+{"q": "Which is the biggest hot desert in the world?", "a": ["Sahara", "Gobi", "Arabian", "Kalahari"]}
+{"q": "Which river flows through Cairo?", "a": ["Nile", "Congo", "Niger", "Zambezi"]}
+{"q": "Which mountain is highest above sea level?", "a": ["Mount Everest", "K2", "Kilimanjaro", "Denali"]}
+{"q": "Which is the tallest mountain in Africa?", "a": ["Kilimanjaro", "Mount Kenya", "Mont Blanc", "Atlas"]}
+{"q": "Which is the biggest island that is not a continent?", "a": ["Greenland", "Madagascar", "Borneo", "New Guinea"]}
+{"q": "Which continent has the most people?", "a": ["Asia", "Africa", "Europe", "North America"]}
+{"q": "Which Great Lake is the biggest by area?", "a": ["Superior", "Michigan", "Huron", "Erie"]}
+{"q": "What is the deepest ocean trench called?", "a": ["Mariana Trench", "Java Trench", "Tonga Trench", "Kuril Trench"]}
+{"q": "Which river is the longest in South America?", "a": ["Amazon", "Orinoco", "Parana", "Sao Francisco"]}
+{"q": "Which is the tallest waterfall in the world?", "a": ["Angel Falls", "Niagara Falls", "Victoria Falls", "Iguazu Falls"]}
+{"q": "Which country is Machu Picchu in?", "a": ["Peru", "Bolivia", "Chile", "Ecuador"]}
+{"q": "Which country is Mount Fuji in?", "a": ["Japan", "China", "South Korea", "Thailand"]}
+{"q": "Which country is the Colosseum in?", "a": ["Italy", "Greece", "Spain", "Turkey"]}
+{"q": "Which country is the Taj Mahal in?", "a": ["India", "Pakistan", "Bangladesh", "Nepal"]}
+{"q": "Which country is the ancient city of Petra in?", "a": ["Jordan", "Egypt", "Israel", "Syria"]}
+{"q": "Which country is Angkor Wat in?", "a": ["Cambodia", "Thailand", "Laos", "Vietnam"]}
+{"q": "The Great Barrier Reef is off the coast of which country?", "a": ["Australia", "Fiji", "Indonesia", "New Zealand"]}
+{"q": "Which country is the city of Timbuktu in?", "a": ["Mali", "Egypt", "Sudan", "Chad"]}
+{"q": "Which country is the city of Marrakech in?", "a": ["Morocco", "Tunisia", "Egypt", "Algeria"]}
+{"q": "Which country is the city of Istanbul in?", "a": ["Turkey", "Greece", "Bulgaria", "Iran"]}
+{"q": "Which country is Mount Kilimanjaro in?", "a": ["Tanzania", "Kenya", "Uganda", "Ethiopia"]}
+{"q": "Victoria Falls sits between which two countries?", "a": ["Zambia and Zimbabwe", "Kenya and Tanzania", "Angola and Namibia", "Chad and Sudan"]}
+{"q": "Which country borders the USA to the south?", "a": ["Mexico", "Cuba", "Brazil", "Guatemala"]}
+{"q": "Which is the only country that shares a land border with Portugal?", "a": ["Spain", "France", "Morocco", "Andorra"]}
+{"q": "Which is the only country that shares a land border with Denmark?", "a": ["Germany", "Sweden", "Norway", "Poland"]}
+{"q": "Which sea lies between Europe and Africa?", "a": ["Mediterranean Sea", "Black Sea", "Red Sea", "Baltic Sea"]}
+{"q": "Which ocean lies between Africa and Australia?", "a": ["Indian Ocean", "Atlantic Ocean", "Pacific Ocean", "Arctic Ocean"]}
+{"q": "Which continent is Egypt mostly in?", "a": ["Africa", "Asia", "Europe", "South America"]}
+{"q": "Which continent has no permanent cities?", "a": ["Antarctica", "South America", "Europe", "Africa"]}
+{"q": "Which river flows through London?", "a": ["Thames", "Seine", "Rhine", "Danube"]}
+{"q": "Which river flows through Paris?", "a": ["Seine", "Loire", "Rhone", "Thames"]}
+{"q": "Which river flows through Baghdad?", "a": ["Tigris", "Euphrates", "Nile", "Jordan"]}
+{"q": "Which river flows through Budapest?", "a": ["Danube", "Rhine", "Elbe", "Volga"]}
+{"q": "Which river carved the Grand Canyon?", "a": ["Colorado River", "Mississippi", "Columbia", "Rio Grande"]}
+{"q": "Which mountains mark the border of Europe and Asia in Russia?", "a": ["Ural Mountains", "Alps", "Andes", "Carpathians"]}
+{"q": "Which mountain range runs down western South America?", "a": ["Andes", "Rockies", "Alps", "Himalayas"]}
+{"q": "Mont Blanc is in which mountain range?", "a": ["Alps", "Pyrenees", "Apennines", "Carpathians"]}
+{"q": "Which desert covers much of Mongolia and northern China?", "a": ["Gobi", "Sahara", "Thar", "Atacama"]}
+{"q": "Which desert is in Chile?", "a": ["Atacama", "Namib", "Mojave", "Sonoran"]}
+{"q": "Which is the biggest country in South America?", "a": ["Brazil", "Argentina", "Peru", "Colombia"]}
+{"q": "Which is the biggest country in Africa by area?", "a": ["Algeria", "Sudan", "Libya", "DR Congo"]}
+{"q": "Which country looks like a boot on the map?", "a": ["Italy", "Greece", "Portugal", "Japan"]}
+{"q": "Which country has around 17,000 islands?", "a": ["Indonesia", "Philippines", "Japan", "Malaysia"]}
+{"q": "Which Hawaiian island is the biggest?", "a": ["Hawaii, the Big Island", "Maui", "Oahu", "Kauai"]}
+{"q": "Bali is part of which country?", "a": ["Indonesia", "Thailand", "Philippines", "Malaysia"]}
+{"q": "Sicily is an island belonging to which country?", "a": ["Italy", "Greece", "Spain", "France"]}
+{"q": "Greenland belongs to which country?", "a": ["Denmark", "Norway", "Iceland", "Canada"]}
+{"q": "Which US state is the biggest by area?", "a": ["Alaska", "Texas", "California", "Montana"]}
+{"q": "Which US state is the smallest by area?", "a": ["Rhode Island", "Delaware", "Connecticut", "Hawaii"]}
+{"q": "How many countries make up the United Kingdom?", "a": ["4", "3", "2", "5"]}
+{"q": "Mount Everest sits on the border of Nepal and which country?", "a": ["China", "India", "Bhutan", "Pakistan"]}
+{"q": "Lake Titicaca is shared by Peru and which country?", "a": ["Bolivia", "Chile", "Ecuador", "Brazil"]}
+{"q": "Which is the biggest city in the USA by population?", "a": ["New York City", "Los Angeles", "Chicago", "Houston"]}
+{"q": "Which country is the city of Dubai in?", "a": ["United Arab Emirates", "Saudi Arabia", "Qatar", "Oman"]}
+{"q": "Which city is the Hollywood sign in?", "a": ["Los Angeles", "San Francisco", "San Diego", "Las Vegas"]}
+{"q": "Which country is the region of Transylvania in?", "a": ["Romania", "Hungary", "Bulgaria", "Ukraine"]}
+{"q": "Which country is the Serengeti National Park in?", "a": ["Tanzania", "Kenya", "South Africa", "Botswana"]}
+{"q": "Which country holds the biggest part of the Amazon rainforest?", "a": ["Brazil", "Peru", "Colombia", "Venezuela"]}
+{"q": "What is the line at 0 degrees latitude called?", "a": ["The Equator", "Prime Meridian", "Tropic of Cancer", "Date Line"]}
+{"q": "What is the line at 0 degrees longitude called?", "a": ["Prime Meridian", "The Equator", "Tropic of Capricorn", "Arctic Circle"]}
+{"q": "Which of these countries has no coastline?", "a": ["Switzerland", "Belgium", "Denmark", "Croatia"]}
+{"q": "Mount Rushmore is in which US state?", "a": ["South Dakota", "Wyoming", "Montana", "Colorado"]}
+{"q": "Which Great Lake is entirely inside the USA?", "a": ["Michigan", "Superior", "Huron", "Erie"]}
+{"q": "Which river flows through Cologne and Rotterdam?", "a": ["Rhine", "Danube", "Elbe", "Seine"]}
+{"q": "Australia is both a country and a continent.", "tf": true}
+{"q": "Africa has more than 50 countries.", "tf": true}
+{"q": "The Nile River flows northward.", "tf": true}
+{"q": "Vatican City is the smallest country in the world by area.", "tf": true}
+{"q": "Canada has the longest coastline of any country.", "tf": true}
+{"q": "Mount Everest is the tallest mountain above sea level.", "tf": true}
+{"q": "You float easily in the Dead Sea because it is so salty.", "tf": true}
+{"q": "Antarctica is technically a desert.", "tf": true}
+{"q": "The city of Istanbul sits on two continents.", "tf": true}
+{"q": "Russia and Alaska are only a few kilometres apart at their closest point.", "tf": true}
+{"q": "Chile is a very long and narrow country.", "tf": true}
+{"q": "Mount Kilimanjaro is a volcano.", "tf": true}
+{"q": "The Pacific Ocean is bigger than all the land on Earth put together.", "tf": true}
+{"q": "Greenland is actually bigger than Mexico.", "tf": true}
+{"q": "Lake Baikal in Russia is the deepest lake in the world.", "tf": true}
+{"q": "Mongolia has no coastline.", "tf": true}
+{"q": "Singapore is both a city and a country.", "tf": true}
+{"q": "The Sahara Desert is bigger than Australia.", "tf": true}
+{"q": "Hawaii is the only US state made entirely of islands.", "tf": true}
+{"q": "The Mississippi River flows into the Gulf of Mexico.", "tf": true}
+{"q": "The Mediterranean Sea touches three continents.", "tf": true}
+{"q": "The equator passes through Ecuador.", "tf": true}
+{"q": "Vatican City is completely surrounded by the city of Rome.", "tf": true}
+{"q": "Spain and Morocco are separated by only a narrow strait.", "tf": true}
+{"q": "Africa is the second biggest continent.", "tf": true}
+{"q": "The capital of Australia is Sydney.", "tf": false}
+{"q": "Mount Everest is in India.", "tf": false}
+{"q": "You can see the Great Wall of China from space with your naked eye.", "tf": false}
+{"q": "The Sahara is the biggest desert in the world.", "tf": false}
+{"q": "The capital of Brazil is Rio de Janeiro.", "tf": false}
+{"q": "The Amazon River is in Africa.", "tf": false}
+{"q": "Africa is one single country.", "tf": false}
+{"q": "Madagascar is in the Atlantic Ocean.", "tf": false}
+{"q": "Toronto is the capital of Canada.", "tf": false}
+{"q": "New Zealand is a part of Australia.", "tf": false}
+{"q": "The Pacific is the smallest ocean.", "tf": false}
+{"q": "Mount Kilimanjaro is in Kenya.", "tf": false}
+{"q": "Venice is the capital of Italy.", "tf": false}
+{"q": "The equator passes through Spain.", "tf": false}
+{"q": "The Atlantic is the biggest ocean on Earth.", "tf": false}
+{"q": "Istanbul is the capital of Turkey.", "tf": false}
+{"q": "Australia is in the Northern Hemisphere.", "tf": false}
+{"q": "Iceland is mostly covered in ice.", "tf": false}
+{"q": "Millions of people live in Antarctica all year round.", "tf": false}
+{"q": "Japan is made up of one single island.", "tf": false}
+{"q": "Mexico is a country in South America.", "tf": false}
+{"q": "Mount Fuji is the tallest mountain in the world.", "tf": false}
+{"q": "Cairo is a city in Asia.", "tf": false}
+{"q": "Portugal shares a land border with France.", "tf": false}
+{"q": "The Danube River flows through Paris.", "tf": false}
+{"q":"Which country is the city of Lagos in?","a":["Nigeria","Ghana","Kenya","Senegal"]}

@@ -1,0 +1,1 @@
+module.exports=[["the-introvert-advantage","Introverts are not simply shy","e","Laney separates the two, noting that some extroverts are shy and some introverts are very at ease in groups. By her estimate, introverts make up roughly 25 to 40 percent of the population, which is a sizable minority.","r"]];

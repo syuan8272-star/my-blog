@@ -1,0 +1,11 @@
+export const S = [
+[`The Holiday Weekend Ransomware Blitz`, `kaseya-revil-ransomware-2021`,
+`On the Friday before a United States holiday weekend in 2021, one poisoned update locked up hundreds of businesses, including a chain of Swedish supermarkets.`,
+`On July 2, 2021, the REvil ransomware group used a flaw in Kaseya's VSA management software to encrypt the systems of up to 1,500 businesses worldwide, and Swedish Coop closed about 800 stores.`,
+`Kaseya VSA ransomware attack`,
+[`On Friday, July 2, 2021, many American offices were closing early for the long Independence Day weekend. At Kaseya, a software company in Miami, alerts began to arrive. Its product VSA was a tool that managed service providers, the small firms that run IT for other businesses, used to control their customers' computers. Someone had found a way to turn it into a weapon.`,
+`The attackers belonged to REvil, a Russian-speaking ransomware gang. They used a previously unknown flaw in VSA to push out a fake software update to the computers of the providers' customers. The encryption spread within hours. Kaseya said that about 50 of its direct customers were hit, and that the total number of businesses downstream was somewhere between 800 and 1,500.`,
+`The effects were strange and scattered. In Sweden, the supermarket chain Coop found that its tills would not work, because the company that ran its payment software had been hit. About 800 stores closed for days. Schools in New Zealand, a railway in Germany and many small offices in the United States were also affected, according to reports.`,
+`REvil demanded 70 million dollars for a universal key. The Dutch Institute for Vulnerability Disclosure said that it had told Kaseya about the flaw weeks earlier, and that a fix was nearly ready. On July 13 the gang's websites abruptly went offline. On July 21, Kaseya said it had received a decryptor from a third party, and it did not say whether it paid.`,
+`In November 2021, the United States charged a Ukrainian man, Yaroslav Vasinskyi, in connection with the attack, and he was later sentenced to more than 13 years in prison. The attack showed how one supplier could carry a crime to a thousand doors. Its masterminds, believed to be in Russia, were never brought to court.`]],
+];

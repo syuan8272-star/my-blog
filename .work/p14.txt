@@ -1,0 +1,38 @@
+a8.txt|Chasing Sam Bankman-Fried|x+|Controls were weak.
+a8.txt|Celebrities and NFTs|x+|Fans trusted the face, not the asset, and the stars were often paid to promote it without saying so, so buyers could not judge the risk.
+a8.txt|Pig butchering in Cambodia|x+|The scams fed on loneliness and greed.
+a8.txt|Number go up as the real product|e+|Few could say.
+a8.txt|Number go up as the real product|x+|An asset whose main appeal is its rising price needs a constant stream of new buyers to survive, and when they stop arriving the logic collapses on itself.
+a8.txt|Regulators and the revolving door|x+|Industry influence delayed oversight, and retail investors bore the losses while insiders sold early and kept the proceeds.
+a8.txt|Chile and the Chicago Boys|x+|Supporters answer that Chile later outgrew neighbors.
+a8.txt|Russia in the 1990s|x+|Her critics blame weak institutions.
+a8.txt|Disaster capitalism after Katrina|x+|Supporters cite later gains in test scores.
+a8.txt|Resistance and recovery|e+|Klein ends on that hopeful note.
+a8.txt|Resistance and recovery|x+|Awareness protects against manipulation in a crisis, since a tactic that people anticipate loses much of its power to surprise.
+a8.txt|Creative destruction|x+|The destruction is not a side effect, since it clears the way for the next growth cycle, and static models of competition miss it entirely.
+a8.txt|Competition that counts|e+|He thought price competition mattered far less.
+a8.txt|Competition that counts|x+|Price cuts bring small gains, while an innovation sweeps incumbents aside, which is why firms invest so heavily in invention.
+a8.txt|The entrepreneur's role|e+|Mere managers do not qualify.
+a8.txt|The entrepreneur's role|x+|Growth comes from people who disrupt routines, and imitators soon erode the profit.
+a8.txt|Big firms and monopoly|x+|The prospect of that reward invites risky investment, and even a dominant firm stays under threat from the next innovator.
+a8.txt|Silk stockings for factory girls|x+|Mass production lowers prices until luxuries become ordinary, and the gains flow mostly to the many, not the few.
+a8.txt|Why capitalism may erode|x+|He predicted a drift towards socialism, which did not come in the form he expected.
+a8.txt|The $27 loan|x+|Repayment showed the poor to be reliable borrowers, which was Yunus's first evidence.
+a8.txt|Credit is a human right|e+|He built a bank that required none.
+a8.txt|Credit is a human right|x+|The problem lay in bank design, not in the poor, so changing the design opened an entire market that had been written off.
+a8.txt|Group lending and trust|e+|Reputation within the group worked as security.
+a8.txt|Group lending and trust|x+|Social ties replaced collateral, since members had a direct interest in one another's success and watched each other's loans closely.
+a8.txt|Lending to women|x+|Women's income improved children's nutrition and schooling, and it shifted power inside households, which Yunus saw as a lasting benefit.
+a8.txt|The Sixteen Decisions|e+|Members recited them weekly.
+a8.txt|The Sixteen Decisions|x+|The bank encouraged habits that supported long-term wellbeing, so the loans came bundled with a social program and shared values.
+a8.txt|Business to solve social problems|e+|Yunus held it up as proof.
+a8.txt|Business to solve social problems|x+|Profit-making methods can serve social goals, though later critics found over-indebtedness in some markets.
+a8.txt|Deregulation and weak oversight|x+|Banks took on more than they could manage.
+a8.txt|Incentives rewarded risk|e+|Few were penalized for failures.
+a8.txt|Incentives rewarded risk|x+|If you gain from success but do not share in failure, you take more risk, so the system pushed everyone towards recklessness.
+a8.txt|The bailout design|e+|Stiglitz found that outrageous.
+a8.txt|The bailout design|x+|The rescue protected creditors and left homeowners to default, so taxpayers took the risk while banks kept the upside.
+a8.txt|Too big to fail|e+|Stiglitz calls it a hidden subsidy.
+a8.txt|Too big to fail|x+|Implicit guarantees remove market discipline, so a bank that expects a rescue will gamble more, and the cost of failure lands on the public.
+a8.txt|Flawed economics|x+|Theories shaped policy, and if models say a bubble cannot exist, regulators will not go looking for one, which is how this one was missed.
+a8.txt|Global imbalances and inequality|x+|Without income growth, spending relied on borrowing, which could not last, so rebalancing is needed for a durable recovery.

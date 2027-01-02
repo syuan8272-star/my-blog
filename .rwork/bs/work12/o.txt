@@ -1,0 +1,150 @@
+the-glass-cage | How automation dulls human skill and attention
+the-technology-trap | Why new technology hurts workers before it helps
+our-final-invention | The risks of building smarter than human AI
+the-creativity-code | Whether algorithms can make real art and music
+nexus | How information networks have shaped power
+robot-proof | Preparing people for a working life with AI
+everybody-lies | What search data reveals about hidden human behavior
+how-to-measure-anything | Putting numbers on things that seem unmeasurable
+moneyball | How statistics let a poor team beat rich ones
+predictive-analytics | How data predicts who will click, buy or quit
+domain-driven-design | Building software around a shared model of the business
+clean-architecture | Keeping business rules apart from frameworks and databases
+staff-engineer | The senior engineering career path beyond management
+an-elegant-puzzle | Running and scaling engineering teams like a system
+working-effectively-with-legacy-code | Safely changing old code that has no tests
+building-microservices | Designing systems from small independent services
+the-making-of-a-manager | A practical guide for first time managers
+the-cathedral-and-the-bazaar | Why open collaborative software beats central planning
+free-culture | How strict copyright chokes creativity and sharing
+the-wealth-of-networks | How the web lets people create without firms
+free-software-free-society | Why software freedom is a moral cause
+the-future-of-the-internet-and-how-to-stop-it | Open versus locked down technology and where it leads
+linked | The science behind networks from cells to the web
+the-information | The history of information from drums to bits
+you-are-not-a-gadget | A warning that the web flattens human experience
+the-challenger-launch-decision | How normal rule bending led to a shuttle disaster
+drift-into-failure | How ordinary decisions slowly push systems to disaster
+success-through-failure | How engineering progress depends on learning from collapse
+stick-and-rudder | What really keeps an airplane flying, for pilots
+the-art-of-doing-science-and-engineering | How to choose important problems and do great work
+how-apollo-flew-to-the-moon | The rocketry and navigation behind the Moon landings
+energy-for-future-presidents | The physics behind energy choices, explained for leaders
+power-to-save-the-world | A skeptic tours nuclear sites and changes her mind
+power-hungry | The physical limits that shape our energy options
+energy-and-civilization | A history of civilization told through energy
+power-density | Why watts per square meter settle energy debates
+the-grid | The aging American electric grid and its future
+electric-universe | How electricity grew into the foundation of modern life
+the-quest | The global contest over oil, gas and power
+taming-the-sun | How solar power can grow beyond its limits
+cod | How one fish shaped trade and then collapsed
+four-fish | The seafood we eat and where it is heading
+the-unnatural-history-of-the-sea | How centuries of fishing emptied the oceans
+the-ocean-of-life | How many pressures together threaten the seas
+the-big-thirst | Why a finite water supply keeps running short
+when-the-rivers-run-dry | How dams and pumping created the global water crisis
+the-death-and-life-of-the-great-lakes | How invaders and farms are rewriting a freshwater giant
+the-water-will-come | How rising seas will redraw coastlines and cities
+water-4-0 | The past and future of city water systems
+the-world-is-blue | Why ocean health decides the fate of people
+dirt-to-soil | A rancher rebuilds his land by copying nature
+the-unsettling-of-america | How industrial farming damages land and community
+farmers-of-forty-centuries | How Asian farms stayed fertile through recycling
+restoration-agriculture | Farming with perennial trees in place of annual crops
+cows-save-the-planet | How healthy soil could cool climate and restore water
+an-agricultural-testament | Why fertile soil is the root of health
+the-market-gardener | Running a profitable small organic vegetable farm
+the-genius-of-birds | The surprising intelligence of birds
+animals-in-translation | How animals think in pictures and details
+the-emotional-lives-of-animals | The science of joy, grief and love in animals
+mamas-last-hug | What primates show about animal feelings
+what-a-fish-knows | The evidence that fish think, feel and remember
+the-age-of-empathy | Why nature favors cooperation over ruthless selfishness
+chimpanzee-politics | Power, alliances and scheming among zoo chimps
+the-botany-of-desire | How plants shaped us by meeting our wants
+what-a-plant-knows | How plants sense light, touch and memory
+bringing-nature-home | Using native plants to support wildlife in yards
+natures-best-hope | Turning private lawns into a national wildlife habitat
+tree-story | How tree rings record climate and human history
+the-triumph-of-seeds | How seeds came to feed and rule the plant world
+finding-the-mother-tree | How forests share resources through underground networks
+the-lives-of-a-cell | Essays on life as a web of cooperating cells
+parasite-rex | Why parasites are powerful drivers of evolution
+microcosm | What one gut bacterium teaches about life itself
+a-planet-of-viruses | A short tour of the viral world around us
+honeybee-democracy | How a swarm of bees makes group decisions
+never-home-alone | The hidden wildlife living inside your house
+an-immense-world | How animals sense what humans cannot
+mycelium-running | How fungal networks could heal soil and water
+extraordinary-insects | Why insects matter to food and nature
+human-errors | The design flaws built into the human body
+livewired | How the brain keeps rewiring itself for life
+the-song-of-the-cell | The story of cells and the medicine they inspire
+the-tell-tale-brain | What unusual patients reveal about how minds work
+power-sex-suicide | How mitochondria shape complex life, aging and death
+the-spark-of-life | How electricity powers every body and thought
+the-story-of-the-human-body | Why bodies built for hunger struggle with modern comfort
+junk-dna | How the supposedly useless genome runs development
+blueprint | The case that genes shape who we become
+who-we-are-and-how-we-got-here | What ancient DNA reveals about human migrations
+the-social-life-of-dna | How genetic ancestry tests affect Black identity
+our-posthuman-future | The dangers of using biotech to change human nature
+the-epigenetics-revolution | How chemical tags decide which genes switch on
+the-violinists-thumb | The history of genetics through its odd characters
+the-genetic-lottery | What genetic luck means for fairness and education
+superior | How race science survived after 1945
+life-at-the-speed-of-light | Building synthetic life and designing new organisms
+the-language-of-life | How reading DNA will reshape medicine and health
+from-eternity-to-here | Why time runs in one direction
+black-holes-and-time-warps | The history of black holes and warped spacetime
+the-black-hole-war | The physics feud over information inside black holes
+reality-is-not-what-it-seems | A poetic tour of space, time and quantum gravity
+time-reborn | The case that time is real and laws evolve
+warped-passages | Hidden dimensions and why gravity is so weak
+the-hidden-reality | Nine theories that our universe is one of many
+until-the-end-of-time | The universe's long decline and what gives life meaning
+relativity | Einstein explains his theories for ordinary readers
+the-universe-in-a-nutshell | An illustrated tour of modern ideas about the cosmos
+the-social-conquest-of-earth | How cooperation made humans and ants dominant
+the-red-queen | Why sex evolved and how it shapes mating
+the-origins-of-virtue | How trust and trade grew from selfish genes
+the-mating-mind | How mate choice may have grown the human brain
+mother-nature | The hard choices and real nature of mothers
+the-descent-of-man | Darwin on human origins and sexual selection
+spent | How shopping works as courtship display
+survival-of-the-prettiest | The science and biology of human beauty
+the-vital-question | Why complex life began only once
+life-ascending | The ten greatest inventions of evolution
+times-arrow-times-cycle | How geologists discovered deep time
+the-ancestors-tale | A journey back through four billion years of ancestry
+snowball-earth | The theory that the planet once froze solid
+symbiotic-planet | How mergers between microbes drive evolution
+the-story-of-earth | How rocks, minerals and life evolved together
+the-dinosaur-heresies | The case for fast, warm blooded dinosaurs
+life-fortey | A rock by rock history of life on Earth
+microbe-hunters | Adventure stories of the first microbiologists
+the-art-of-scientific-investigation | How scientific ideas and discoveries really arise
+conjectures-and-refutations | Why science grows by trying to prove itself wrong
+the-doctors-plague | The doctor who found that handwashing saves mothers
+the-double-helix | A candid insider account of finding the DNA structure
+the-sleepwalkers | How astronomers stumbled toward the modern universe
+the-making-of-the-atomic-bomb | The full story of building the first nuclear weapons
+the-idea-factory | The Bell Labs inventions that built the modern world
+longitude | How a clockmaker solved the problem of sea navigation
+anatomy-of-an-epidemic | Why psychiatric drugs may worsen long term outcomes
+saving-normal | How psychiatry turned ordinary life into diagnoses
+lost-connections | Why depression may come from a disconnected life
+the-myth-of-mental-illness | The argument that mental illness is a metaphor
+the-emperors-new-drugs | The evidence that antidepressants barely beat placebo
+crazy-like-us | How Western ideas of madness spread worldwide
+mind-fixers | Psychiatry's repeated promises to find brain causes
+asylums | How total institutions shape the people inside them
+cracked | How psychiatric diagnoses are made and marketed
+madness-and-civilization | How Europe created the idea of the madman
+ambiguous-loss | Grieving someone who is missing or fading away
+dementia-beyond-drugs | Reading dementia behavior as unmet needs, not symptoms
+dementia-reimagined | Rethinking dementia and aging beyond Alzheimer's plaques
+the-four-things-that-matter-most | The four sentences that matter at life's end
+keep-sharp | Evidence based ways to protect memory and the brain
+creating-moments-of-joy | Bringing small moments of joy to dementia care

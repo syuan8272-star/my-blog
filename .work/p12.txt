@@ -1,0 +1,36 @@
+a7.txt|The cost of waiting|x+|Data on weak loans, not hope, kept him in the trade.
+a7.txt|The follow-up and the limits of genius|x+|One great call does not prove a repeatable skill. Luck and circumstance play a large part in extreme outcomes, so even brilliant investors rarely repeat them.
+a7.txt|Costs are the one certain thing|x+|Cheapest wins on average.
+a7.txt|Own the whole market|x+|Investors need no stock-picking skill at all.
+a7.txt|The three-fund portfolio|e+|The same three pieces serve young and old savers alike.
+a7.txt|The three-fund portfolio|x+|Fewer parts also means fewer fees and fewer chances to err.
+a7.txt|Asset allocation drives risk|e+|Rebalancing keeps the original risk level in place.
+a7.txt|Asset allocation drives risk|x+|Rebalancing is a quiet way to buy low and sell high.
+a7.txt|Stay the course|e+|Those who stayed invested recovered.
+a7.txt|Stay the course|x+|Selling in fear turns a temporary loss into a permanent one.
+a7.txt|A community of ordinary investors|e|The group started on a Morningstar forum and later got its own site and local meetings. Bogle himself took part in discussions and attended gatherings of the members until his death in 2019.
+a7.txt|A community of ordinary investors|x+|Free advice with no products for sale is rare in finance, which is why trust grew.
+a7.txt|Study the past winners|x+|Evidence of what actually happened is a better guide than opinion.
+a7.txt|C and A: current and annual earnings|e+|Stocks without that growth are screened out.
+a7.txt|C and A: current and annual earnings|x+|Accelerating profits also draw in large funds that keep buying.
+a7.txt|N, S, L: new, supply and leaders|e|The book uses examples of companies that broke out on a new product or service, and advises buying the number-one leader of an industry group rather than a laggard that merely looks cheap.
+a7.txt|N, S, L: new, supply and leaders|x|Leaders attract capital first and rise the most, while cheap laggards are usually cheap for a reason. A new product or tight supply of shares adds fuel to an existing earnings story.
+a7.txt|I and M: institutions and market direction|x+|That is why O'Neil insists on reading the trend first.
+a7.txt|Buy on breakouts from the cup with handle|x|A breakout shows buyers overcoming sellers at a price where many holders were previously stuck. Heavy volume confirms the move is backed by real demand and not by a few small trades.
+a7.txt|Cut every loss at seven or eight percent|e+|He allows no exceptions.
+a7.txt|Cut every loss at seven or eight percent|x|The arithmetic of losses is punishing, because bigger losses need ever larger gains to recover. A strict stop makes sure that no single mistake can badly damage the capital you need for the next winner.
+a7.txt|Heuristics lead to biases|x+|Those errors then show up in prices.
+a7.txt|Overconfidence|x+|Trading more does not mean earning more.
+a7.txt|Prospect theory and loss aversion|e|Kahneman and Tversky's 1979 prospect theory, which Shefrin applies to markets, shows that people prefer a sure gain to a gamble but will gamble to avoid a sure loss of the same size.
+a7.txt|Prospect theory and loss aversion|x|The pain of losing makes investors hold losers in the hope of breaking even, while the wish to lock in a gain makes them sell winners early. These feelings distort how they manage money.
+a7.txt|The disposition effect|x+|It also has tax costs.
+a7.txt|Framing and mental accounting|x|Money is fungible, but people do not treat it so. Mental accounts lead to choices that make no financial sense, such as holding costly debt while keeping low-yielding savings in a separate pot.
+a7.txt|Sentiment moves prices|e|Shefrin discusses how investor optimism and pessimism affect asset prices, and how shared mood helps explain bubbles and crashes, including the 1987 crash, beyond what a rational model would predict.
+a7.txt|Sentiment moves prices|x|If errors are shared and persistent, they show up in prices instead of canceling out. Markets may be efficient in speed but not always in value, which leaves room for sustained mispricing.
+a7.txt|Models spread through Wall Street|x+|Imitation soon followed success.
+a7.txt|Leverage magnifies thin edges|e|Funds borrowed several times their capital, so tiny price discrepancies yielded large gains. The strategy assumed positions could always be sold quickly at fair prices, even in a panic.
+a7.txt|Leverage magnifies thin edges|x|Leverage makes a sound strategy dangerous when markets move against it. A thin margin leaves no room for surprises, and the forced selling it triggers pushes prices further against the fund.
+a7.txt|Models fail under stress|e|Patterson describes how risk models assumed normal market conditions would persist. When mortgage losses spread in 2007, forced selling in one area spread to unrelated holdings elsewhere.
+a7.txt|Models fail under stress|x|Past data lacks the rare shock, so a model built on it feels safe until the shock arrives. Systems tuned for normal times fail when everything starts moving together at once.
+a7.txt|Human judgment can't be removed|e|Patterson shows the quants disagreeing over when to cut positions and whether to trust their models in the 2008 crisis, while some firms such as Renaissance continued to prosper.
+a7.txt|Human judgment can't be removed|x|Models are tools, not oracles, since they carry their creators' assumptions. Success depends on knowing their limits and having someone willing to override them when conditions change.

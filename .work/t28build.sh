@@ -1,0 +1,1 @@
+cd /Users/syuan8272/Desktop/my-blog; rm -f .work/t-28.new.jsonl; for f in .work/t28b*.mjs; do node .work/t28add.mjs $(basename $f); done; OLD=.work/bk-old node scripts/check-books.mjs .work/t-28.new.jsonl 2>&1 | grep -v "missing original" | head -${1:-30}

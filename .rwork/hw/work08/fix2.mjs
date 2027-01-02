@@ -1,0 +1,18 @@
+import fs from 'fs';
+const R=(f,a,b)=>{let s=fs.readFileSync(f,'utf8'); if(!s.includes(a)) console.log('MISSING',a); fs.writeFileSync(f,s.replace(a,b));};
+R('c1.mjs','What makes the weather change across the year?','Something must change as the year goes around. What makes the weather change across the year?');
+R('c2.mjs','Where does the frost come from?','It looks like a tiny forest made of ice. Where does the frost come from?');
+R('c3.mjs','in a steady way.','in a steady way.'); 
+R('c3.mjs','the wind flow around the globe, mostly from west to east, rather than straight from warm to cold.','the wind flow around the globe, mostly from west to east, rather than straight from warm to cold. It is like a merry go round pulling a ball sideways.');
+R('c3.mjs','So rain is falling from the warm layer.','So rain is falling from the warm layer, even though it started as snow.');
+R('c3.mjs','The time tells','The time tells');
+R('c3.mjs','A longer wait means the rain is farther away.','A longer wait means the rain is farther away, just like a longer echo means a farther canyon wall.');
+R('c3.mjs','How do those pictures come to us?','How do those pictures get from space to us?');
+R('c4.mjs','A climber who goes up several kilometers meets a huge drop in temperature.','A climber who goes up several kilometers meets a huge drop in temperature, even in summer.');
+R('c4.mjs','"About one degree per hundred"','"Cooling with height"');
+R('c4.mjs','What makes a heat wave?','It feels like the whole sky is stuck on hot. What makes a heat wave?');
+R('c4.mjs','The hot spell keeps going day after day.','The hot spell keeps going day after day, and no cool wind comes to end it.');
+R('c4.mjs','How can we measure how much water the air holds?','How can we measure how much water the air holds? A small gadget can do it.');
+R('c5.mjs','That is why blizzards are so dangerous outdoors.','That is why blizzards are so dangerous to be out in.');
+R('c5.mjs','"Cold bites","The wind also carries heat away from your skin faster, so it feels much colder than the thermometer says.','"Cold bites","The wind also carries heat away from your skin faster, so it feels much colder than the thermometer says, and skin can freeze quickly.');
+R('c5.mjs','As the warm, damp air goes up,','As the warm, damp air goes up into the sky,');

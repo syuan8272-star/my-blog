@@ -1,0 +1,12 @@
+import fs from 'node:fs';
+const f=".work/t-25.new.jsonl";
+const L=fs.readFileSync(f,"utf8").trim().split("\n").map(JSON.parse);
+const z=L.find(b=>b.slug==="am-i-being-too-subtle").concepts.find(c=>c.t.startsWith("Zell's rules"));
+z.t="Taking real estate public";
+z.p="Zell used the REIT structure to turn private property holdings into large, publicly traded companies.";
+z.e="Zell took Manufactured Home Communities and Equity Residential public as REITs in 1993, and Equity Office Properties in 1997, raising billions from stock investors to buy buildings that his private partnerships could not afford alone.";
+z.x="Public money gave him a cheaper, larger pool of capital and a currency, stock, for acquisitions. It is the machine that let him assemble Equity Office, which he later sold for a huge profit.";
+const l=L.find(b=>b.slug==="beating-the-street").concepts.find(c=>c.t==="Look for the story and the numbers");
+l.e='Lynch describes holding Fannie Mae, whose earnings grew steadily while its P/E stayed low relative to that growth. He pairs this with the "two-minute drill", a short story of why he owns a stock, and checks debt before buying.';
+fs.writeFileSync(f,L.map(b=>JSON.stringify(b)).join("\n")+"\n");
+console.log(L.flatMap(b=>b.concepts.filter(c=>/^(He|Lynch|Zell|Olen|Bogle|Stanley|Kotlikoff|Turner|Scott|Ariely|Maggiulli|Moore|Palmer|Forward) (suggests|argues|recommends|urges|says|advises)/.test(c.e)).map(c=>b.slug+": "+c.t)));

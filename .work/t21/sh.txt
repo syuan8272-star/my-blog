@@ -1,0 +1,89 @@
+
+50 built 0 issues
+the-wright | Triumph in Europe | e | Thomas Selfridge.
+the-wright | Triumph in Europe | x | Army contract.
+dreams-fro | A father he barely | e | left Hawaii when his son was two.
+hidden-fig | Sputnik and the ra | e | created NASA in 1958.
+the-man-wh | A prodigy in Kumba | e | S.
+the-man-wh | Failing at everyth | e | He survived on low-paying jobs.
+the-man-wh | The letter to Hard | e | H.
+the-man-wh | The letter to Hard | e | Hardy and J.
+the-man-wh | The letter to Hard | e | E.
+the-man-wh | Intuition versus p | x | Each man needed the other.
+godel-esch | Formal systems and | e | You cannot.
+hawking-br | Is time travel pos | e | No one came.
+hawking-br | Is time travel pos | e | It was a joke with a point.
+lost-in-ma | Cognitive biases i | x | Awareness helps.
+uncle-tung | Evacuation and lon | e | He felt abandoned.
+uncle-tung | The history of che | e | He used old books for guidance.
+alex-adven | The popularity of  | e | Three was next.
+rocket-men | The shadow of Apol | e | Ed White had walked in space.
+rocket-men | Leaving Earth | x | That is why every burn mattered.
+rocket-men | Space sickness and | e | It was an unpleasant moment.
+rocket-men | Earthrise | x | It was an unplanned moment.
+a-mathemat | Two proofs as exam | e | Both go back to ancient Greece.
+failure-is | The 1202 alarm | x | Quick judgment relied on drills.
+failure-is | Lessons from Mercu | e | He insists each is practical.
+caesar-las | The Caesar molecul | x | Kean uses it as a hook.
+caesar-las | Krakatoa and sound | e | Ships heard it too.
+the-radium | Glowing jobs | e | Employers sold radium as healthy.
+the-radium | The mystery illnes | e | Dentists such as Dr.
+the-radium | The mystery illnes | e | Many women suffered.
+the-radium | Dr. Harrison Martl | e | He published in medical journals.
+the-radium | Legacy | e | The cases are still cited in law.
+the-radium | Legacy | x | The cost fell on the women.
+the-alchem | Nitrogen is everyw | e | Chemists struggled to break it.
+the-alchem | Haber's breakthrou | e | BASF saw its potential.
+the-alchem | Bosch scales it up | e | Reactors had to be very strong.
+the-alchem | Bosch scales it up | x | Solving metal failure was key.
+the-alchem | Fate of the chemis | e | They were honored but troubled.
+black-hole | Einstein's predict | e | Eventually he accepted waves.
+black-hole | Weber's false star | e | His reputation suffered.
+black-hole | A trio of personal | e | Their disputes slowed progress.
+helgoland- | Heisenberg on the  | x | Rovelli sees it as radical.
+helgoland- | Einstein and Bohr | x | Rovelli sides partly with Bohr.
+helgoland- | Nagarjuna and empt | e | His ideas are still studied.
+helgoland- | The role of the ob | e | Measurement is just interaction.
+the-day-we | Leavitt's yardstic | x | Her work was little noticed.
+the-day-we | The Great Debate | e | Neither side won clearly.
+the-day-we | Hubble and the And | e | It was the key plate.
+the-day-we | Hubble and the And | x | Our galaxy was one among many.
+the-day-we | Einstein's blunder | e | He was thus convinced.
+the-day-we | Einstein's blunder | x | It illustrates updating beliefs.
+the-day-we | The people behind  | e | Many were overlooked.
+the-man-wh | A life of two suit | e | He often arrived without warning.
+the-man-wh | Amphetamines and a | e | Friends feared for him.
+physics-of | Invisibility | e | It worked for one frequency.
+physics-of | Starships and anti | x | Antimatter is also rare.
+physics-of | Perpetual motion a | x | Kaku is careful.
+the-pluto- | The Rose Center di | e | Tyson directed the planetarium.
+the-pluto- | Pluto was always o | e | It has five known moons.
+the-pluto- | Public love for Pl | e | Some wrote poems.
+moondust-a | A journalist's que | e | Several others talked at length.
+moondust-a | After the Moon, wh | e | He recovered later.
+moondust-a | Charlie Duke's tur | e | He spoke about it often.
+moondust-a | Alan Bean, the pai | e | He painted for decades afterward.
+moondust-a | Gene Cernan, the l | x | He felt the weight of being last.
+moondust-a | The smell of the M | e | They noticed it in the cabin.
+the-immort | The woman behind t | e | She had five children.
+the-immort | Consent was not re | e | This was normal practice.
+the-immort | The family left be | e | They learned only years later.
+the-soul-o | Meeting Athena | e | Staff described her as curious.
+the-soul-o | Intelligence in th | e | Each arm can taste by touch.
+the-beak-o | The 1977 drought | e | Starvation did the sorting.
+the-beak-o | Newcomers and hybr | e | Weiner describes these crossings.
+the-wizard | Two visions of the | e | Mann follows their careers.
+the-wizard | Vogt's warning | e | The islands made him alarmed.
+the-wizard | Why the prophecies | e | Mann reports this.
+the-invent | Nature as a web | e | He published voluminously.
+the-hot-zo | Biosafety levels a | e | The suits are inflated with air.
+the-hot-zo | Why Reston did not | e | No one became sick.
+the-tangle | Darwin's tree | e | It became an icon.
+the-tangle | Antibiotic resista | x | Gene sharing is fast.
+the-tangle | Scientists and the | e | Woese and Mayr clashed in print.
+the-orchid | A man of passing o | e | He once ran a plant nursery too.
+the-forest | Early flowers race | e | They finish before shade falls.
+the-forest | Death feeds life | x | Nothing in the forest is wasted.
+the-forest | Attention as a pra | e | He writes in notebooks.
+the-end-of | Nature is no longe | e | He called it the end of nature.
+the-end-of | Technological fixe | e | He warns of side effects, too.

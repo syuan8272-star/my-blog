@@ -1,0 +1,51 @@
+ALL OK (50 books)
+same order: true
+disputers-of-the-tao | Mencius and Xunzi disagree about human nature
+the-arthashastra | The ruler's happiness lies in the subjects' welfare
+the-arthashastra | The mandala of neighbours
+the-arthashastra | Four methods for winning a dispute
+how-change-happens | Sludge blocks what people want
+private-truths-public-lies | Falsification locks in unwanted systems
+exit-voice-and-loyalty | Costs of entry create loyalty
+the-revolt-of-the-public | The information tsunami
+untangled | Contending with adult authority
+untangled | Caring for herself
+parent-effectiveness-training | The twelve roadblocks
+reviving-ophelia | Strong families and communities protect girls
+1-2-3-magic | Counting to three
+1-2-3-magic | No talking, no emotion
+1-2-3-magic | Starting good habits
+taking-charge-of-adhd | Knowing is not doing
+taking-charge-of-adhd | Heredity, not bad parenting
+taking-charge-of-adhd | Structure and consequences at the point of performance
+expecting-better | Birth choices are trade-offs
+the-philosophical-baby | Pretend play builds possible worlds
+the-philosophical-baby | Lantern consciousness
+the-philosophical-baby | Childhood is a long period of protected learning
+origins | Neither fatalism nor blame
+thirty-million-words | Talk more with words
+dont-shoot-the-dog | Shaping in small steps
+dont-shoot-the-dog | Eight ways to stop unwanted behaviour
+the-other-end-of-the-leash | Direct stares and looming
+the-other-end-of-the-leash | Body language is the main channel
+the-other-end-of-the-leash | Play bows and dog play
+the-other-end-of-the-leash | Voice tone speaks volumes
+culture-clash | Reward-based training and lures
+culture-clash | Management and expectations
+cat-sense | Solitary hunters, not pack animals
+cat-sense | Cats communicate with scent and posture
+cat-sense | Many pet cats are stressed
+total-cat-mojo | The predatory sequence
+total-cat-mojo | Scratching is a need, not a flaw
+total-cat-mojo | Litter box problems have causes
+on-talking-terms-with-dogs | Turning away and avoiding eye contact
+on-talking-terms-with-dogs | Yawns and licks signal stress, not tiredness
+on-talking-terms-with-dogs | Curving and splitting up
+on-talking-terms-with-dogs | Respond to the signals to build trust
+before-and-after-getting-your-puppy | Bite inhibition is the most important lesson
+before-and-after-getting-your-puppy | House training with confinement and schedule
+actionable-gamification | Four phases of the player journey
+game-feel | Polish adds sensation
+man-play-and-games | Alea: chance
+man-play-and-games | Paidia and ludus, and the corruption of games
+weak 48

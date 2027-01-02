@@ -1,0 +1,52 @@
+['slug', 'short', 'author', 'hook', 'desc', 'concepts', 'takeaways', 'action']
+{"slug": "titan", "short": "Titan", "author": "Ron Chernow", "hook": "John D. Rockefeller became America's first billionaire, yet he gave away over half a billion dollars.", "desc": "Chernow's biography of John D. Rockefeller shows how Standard Oil came to control most of America's refining, the methods used and the backlash. You will learn how an austere Baptist bookkeeper built a monopoly and then reinvented himself as a philanthropist.", "concepts": [{"t": "Frugal beginnings", "p": "Rockefeller's early life shaped his thrift and meticulous records.", "e": "He was a Cleveland bookkeeper who kept a ledger of his earnings and gifts from his teens, and his father, a travelling salesman, was often absent.", "x": "His habit of tracking every cent trained him in careful management.", "l": "Keep a ledger of your income and spending for a month."}, {"t": "Betting on refining", "p": "Rockefeller saw that the refining of oil, not the drilling, was the stable part of a wild business.", "e": "After oil was found in Pennsylvania in 1859, he entered refining in Cleveland and founded Standard Oil in 1870.", "x": "Avoiding the boom-and-bust of drilling gave him a sturdier base.", "l": "Look for the stable part of a volatile industry."}, {"t": "Efficiency and consolidation", "p": "Standard Oil drove down costs through scale and by buying out competitors.", "e": "Chernow describes the Cleveland Massacre of 1872, when Rockefeller bought most of his rivals in a short period, and the secret rebates he obtained from railroads.", "x": "Lower costs let him undercut rivals, while rebates gave him an edge that others lacked.", "l": "Study how scale lowers costs, and where the line to unfair advantage lies."}, {"t": "The trust", "p": "In 1882 the company formed the Standard Oil Trust to centralise control legally.", "e": "A trust arrangement let nine trustees control companies across states. Its critics and reporters, notably Ida Tarbell, wrote exposes about its methods.", "x": "Its power provoked public anger and led to antitrust law.", "l": "Expect regulation when a company dominates a market."}, {"t": "Ida Tarbell and public opinion", "p": "Journalist Ida Tarbell's series in McClure's Magazine made Rockefeller a symbol of corporate greed.", "e": "Tarbell's father had been harmed by Standard Oil's tactics, and her 1902–04 series was a landmark in muckraking.", "x": "Rockefeller largely kept silent and later hired a public relations adviser.", "l": "Do not ignore criticism until it becomes a crisis."}, {"t": "Breakup of Standard Oil", "p": "The U.S. Supreme Court ordered Standard Oil dissolved in 1911.", "e": "The company was split into numerous companies, and Rockefeller's wealth actually grew as shares in the successors rose.", "x": "The breakup did not hurt his fortune, though it ended the monopoly.", "l": "Note that regulation can reshape a market without punishing its owner."}, {"t": "Philanthropy", "p": "Rockefeller gave away vast sums, often through institutions designed for lasting impact.", "e": "He funded the University of Chicago, the Rockefeller Institute for Medical Research and the Rockefeller Foundation, and supported efforts to fight hookworm in the American South.", "x": "His giving was systematic, treating charity like a business.", "l": "Give with a plan, and measure what your giving achieves."}], "takeaways": ["Rockefeller's discipline and record keeping were central to his rise.", "He focused on refining rather than drilling.", "Rebates and consolidation gave Standard Oil a ruthless advantage.", "Journalists and courts eventually curbed the company.", "He turned to organised, large-scale philanthropy."], "action": ["Track every expense for one month in a ledger.", "Study the cost structure of your industry and find the stable part.", "Make a written plan for your charitable giving.", "Ask for honest criticism of your work and respond to it.", "Read an excerpt of Ida Tarbell's work."]}
+0 titan | Titan | Ron Chernow | 7
+1 the-wright-brothers | The Wright Brothers | David McCullough | 7
+2 the-autobiography-of-malcolm-x | The Autobiography of Malcolm X | Malcolm X with Alex Haley | 7
+3 dreams-from-my-father | Dreams from My Father | Barack Obama | 7
+4 bossypants | Bossypants | Tina Fey | 7
+5 spare | Spare | Prince Harry, Duke of Sussex | 7
+6 the-diary-of-a-young-girl | The Diary of a Young Girl | Anne Frank | 7
+7 open | Open | Andre Agassi | 7
+8 my-experiments-with-truth | My Experiments with Truth | M. K. Gandhi | 7
+9 madame-curie | Madame Curie | Eve Curie | 7
+10 the-story-of-my-life | The Story of My Life | Helen Keller | 7
+11 surely-you-are-joking-mr-feynman | Surely You're Joking, Mr. Feynman! | Richard P. Feynman | 7
+12 the-right-stuff | The Right Stuff | Tom Wolfe | 7
+13 hidden-figures-nasa | Hidden Figures | Margot Lee Shetterly | 7
+14 carrying-the-fire-apollo | Carrying the Fire | Michael Collins | 7
+15 the-man-who-knew-infinity | The Man Who Knew Infinity | Robert Kanigel | 7
+16 godel-escher-bach-braid | Gödel, Escher, Bach | Douglas R. Hofstadter | 7
+17 hawking-brief-answers | Brief Answers to the Big Questions | Stephen Hawking | 8
+18 lost-in-math-beauty | Lost in Math | Sabine Hossenfelder | 7
+19 uncle-tungsten-sacks | Uncle Tungsten | Oliver Sacks | 7
+20 alex-adventures-in-numberland | Alex's Adventures in Numberland | Alex Bellos | 7
+21 lost-moon-apollo-13 | Lost Moon | Jim Lovell | 7
+22 rocket-men-apollo-8 | Rocket Men | Robert Kurson | 7
+23 a-mathematicians-apology | A Mathematician's Apology | G. H. Hardy | 7
+24 failure-is-not-an-option-kranz | Failure Is Not an Option | Gene Kranz | 7
+25 caesar-last-breath-air | Caesar's Last Breath | Sam Kean | 7
+26 the-radium-girls | The Radium Girls | Kate Moore | 7
+27 the-alchemy-of-air | The Alchemy of Air | Thomas Hager | 7
+28 black-hole-blues-ligo | Black Hole Blues | Janna Levin | 7
+29 helgoland-rovelli | Helgoland | Carlo Rovelli | 7
+30 the-day-we-found-the-universe | The Day We Found the Universe | Marcia Bartusiak | 7
+31 spaceman-massimino | Spaceman | Mike Massimino | 7
+32 the-man-who-loved-only-numbers | The Man Who Loved Only Numbers | Paul Hoffman | 7
+33 physics-of-the-impossible-kaku | Physics of the Impossible | Michio Kaku | 7
+34 the-pluto-files | The Pluto Files | Neil deGrasse Tyson | 7
+35 moondust-andrew-smith | Moondust | Andrew Smith | 7
+36 the-immortal-life-of-henrietta-lacks | The Immortal Life of Henrietta Lacks | Rebecca Skloot | 8
+37 the-soul-of-an-octopus | The Soul of an Octopus | Sy Montgomery | 7
+38 the-beak-of-the-finch | The Beak of the Finch | Jonathan Weiner | 7
+39 the-wizard-and-the-prophet | The Wizard and the Prophet | Charles C. Mann | 7
+40 the-invention-of-nature | The Invention of Nature | Andrea Wulf | 7
+41 the-world-without-us | The World Without Us | Alan Weisman | 7
+42 the-hot-zone | The Hot Zone | Richard Preston | 7
+43 a-life-on-our-planet | A Life on Our Planet | David Attenborough | 7
+44 the-tangled-tree | The Tangled Tree | David Quammen | 7
+45 the-orchid-thief | The Orchid Thief | Susan Orlean | 7
+46 the-forest-unseen | The Forest Unseen | David George Haskell | 7
+47 the-wild-trees | The Wild Trees | Richard Preston | 7
+48 the-end-of-nature | The End of Nature | Bill McKibben | 7
+49 the-greatest-show-on-earth | The Greatest Show on Earth | Richard Dawkins | 7

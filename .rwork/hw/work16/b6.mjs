@@ -1,0 +1,11 @@
+export default [
+["thermostat","How does a little dial keep a whole house at the right heat?","Thermostat","Programmable thermostat",[
+["The dial on the wall","A thermostat is a small box on the wall with a dial or a screen. You set a number, and the house stays near that warmth all day. It does this without you. How does it know when to heat or cool?",""],
+["A feeling for heat","Inside the thermostat is a sensor that feels the air temperature. In older ones it is a coil made of two metals joined together. The coil bends a little more or less as the air warms and cools.","bimetallic thermostat coil"],
+["Your number is the goal","When you set a number on the dial, you tell the thermostat the heat you want. It then compares the room air to that goal, all day long. If the room is colder than the goal, it acts.","thermostat dial"],
+["A switch for the heater","The thermostat controls a switch that is joined to the heater or air conditioner. When the room is too cold, the switch closes and the heater turns on. When the room is warm enough, the switch opens and the heater stops.","wall thermostat wiring"],
+["A small gap on purpose","A thermostat does not switch on and off at exactly the same number. It allows a small gap, a degree or so. If it did not, the heater would click on and off all the time, which would wear it out.","thermostat hysteresis diagram"],
+["Smart ones learn","Newer digital thermostats use a chip and a tiny temperature sensor. They can follow a weekly schedule and turn the heat down when nobody is home. Some can even be controlled with a phone.","smart thermostat"],
+["Where it is placed","A thermostat reads only the air near it. So it should not sit in sunshine, or near a stove or a drafty door. Otherwise it gets fooled, and the rest of the house may be too warm or too cold.","thermostat installed wall"],
+["Putting it all together","A thermostat senses the air with a bending metal coil or a chip, compares it with the number you chose, and closes or opens a switch to the heater or cooler. A small gap keeps it from clicking too much. That is why the heater turns on and off all day, why you hear a click, and why the thermostat should not sit in the sun.",""]]],
+];

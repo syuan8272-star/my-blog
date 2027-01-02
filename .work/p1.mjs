@@ -1,0 +1,9 @@
+export default [
+['dark-territory-cyberwar','Secrecy and Snowden','e',`Kaplan closes with Edward Snowden's 2013 leaks and North Korea's 2014 attack on Sony Pictures. In both, the public learned what Washington could do, or what was being done to it, only after secrets spilled into the news.`],
+['race-against-the-machine-jobs','The second half of the chessboard','x',`Our intuition is linear, so we underrate steady doubling. Early squares look trivial, but the later ones add more than all before, so machines suddenly do tasks that seemed safely human only a decade earlier.`],
+['world-without-mind-big-tech','Amazon against Hachette','e',`In 2014, during a dispute with Hachette over e-book terms, Amazon delayed shipping Hachette titles and removed their pre-order buttons. Authors led by Douglas Preston organized an open letter of protest.`],
+['digital-gold-bitcoin','The ten-thousand-bitcoin pizza','e',`In May 2010 programmer Laszlo Hanyecz offered 10,000 bitcoins on a forum for pizza. A volunteer in England ordered two Papa John's pies delivered to him. At the time, that was worth about forty dollars.`],
+['digital-gold-bitcoin','The ten-thousand-bitcoin pizza','x',`The trade set a first real price and proved a coin could be spent on a physical thing. It later became a cautionary tale as those coins grew vastly more valuable.`],
+['digital-gold-bitcoin','Silk Road','e',`Ross Ulbricht ran Silk Road, a dark-web market for drugs that took only bitcoin. The FBI arrested him in a San Francisco library in October 2013 and seized about 144,000 coins from the site.`],
+['digital-gold-bitcoin','The Winklevoss twins and Wall Street','x',`Famous backers made Bitcoin look like an asset instead of a toy. When people with Harvard names and Wall Street contacts put in money, mainstream capital and regulators started to take it seriously.`],
+];

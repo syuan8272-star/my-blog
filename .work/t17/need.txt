@@ -1,0 +1,9 @@
+
+tribe-of-mentors: 1p+10 1e+11 2x+14 3p+2 3e+11 4p+1 4e+4 4x+18 5e+3 5x+34 
+the-productivity: 0p+2 0x+9 1p+5 1e+33 1x+13 2x+18 3p+9 3e+23 3x+14 4e+20 4x+45 5x+22 
+the-5-choices: 0p+3 1p+2 1e+14 1x+3 2p+8 2e+16 4e+10 4x+5 5x+2 
+perennial-seller: 0x+3 2p+5 2x+9 3p+12 3e+1 3x+6 4p+2 4e+9 4x+41 5e+18 5x+5 
+feel-good-produc: 0x+11 1p+9 1e+23 1x+26 2x+38 3p+8 3e+32 3x+53 4p+4 4e+32 4x+23 5p+13 5e+47 5x+34 
+first-things-fir: 0p+8 0e+22 0x+18 1e+6 1x+25 2p+3 2x+7 3e+14 3x+38 4p+21 4e+11 4x+17 5e+9 5x+25 
+OTHER first-things-first-covey tk3 22 [30,140] Big rocks go in first. 
+OTHER 50 built

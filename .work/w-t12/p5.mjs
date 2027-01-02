@@ -1,0 +1,18 @@
+import {patch} from './patch.mjs';
+const P="parent-effectiveness-training",R="reviving-ophelia",M="1-2-3-magic",D="beyond-behaviors";
+patch([
+[P,"Active listening",{x:"Restating the feeling shows the parent heard it. People who feel heard often calm down and begin to think about solutions without being told, so the child, not the parent, ends up owning the answer."}],
+[P,"The twelve roadblocks",{x:"A child wants understanding, not instructions. When replies convey judgement or pressure, the child stops sharing, which leaves the parent in the dark about problems that were never solved."}],
+[P,"I-messages",{e:"Gordon contrasts 'You are so careless with your toys' with 'I get worried when toys are left on the stairs, because someone might get hurt.' The second states the behaviour, its effect and the parent's own feeling.",x:"You-messages trigger defence and a fight. I-messages give the child information about real consequences without an attack, which makes it much easier for the child to change voluntarily."}],
+[R,"The girl who drowned",{x:"The image captures how a girl's self can vanish when she tries to be what everyone wants. Naming the pattern helps adults see it early, before the withdrawal, depression or risky behaviour appears."}],
+[R,"Self-esteem falls at adolescence",{x:"Such a steep fall in a few years suggests something in the environment, not just hormones. Pipher points at pressure to be thin, pretty and nice as the force that wears confidence down."}],
+[R,"A looks-obsessed culture",{x:"When a girl's value is tied to her body, she turns on it. Pipher sees disordered eating as a response to a toxic cultural message, not a personal failing, which changes what treatment and prevention should target."}],
+[R,"The false self",{x:"Playing a role pleases others but costs the girl her own voice. Over time she may forget what she wants and feel empty, which Pipher links to depression and the loss of the spirited child she was."}],
+[R,"Strong families and communities protect girls",{x:"A girl needs at least one place where she can be herself and be valued for what she does. Support from adults gives her the strength to resist pressure, so she keeps more of her original self."}],
+[M,"The Talk-Persuade-Argue-Yell-Hit syndrome",{x:"Each extra round gives the child attention and a chance to win the debate. Cutting the talk removes the payoff, leaves the parent calmer, and keeps the family from sliding toward yelling."}],
+[M,"The Little Adult Assumption",{x:"Young children are not persuaded by logic; they respond to consistent consequences. Expecting adult reasoning causes frustration for both sides, because the parent feels ignored and the child feels nagged."}],
+[M,"No talking, no emotion",{x:"Attention is a powerful reinforcer, even when it is angry attention. A silent, calm consequence gives the child nothing to push against, so the behaviour fades and the parent keeps authority."}],
+[M,"Starting good habits",{e:"Phelan offers tools for start behaviours such as charting, kitchen timers and 'real fun' with each child. The kitchen timer, for example, sets a clear limit and lets the child race to finish a task like picking up toys."}],
+[D,"Behaviour is the tip of the iceberg",{x:"Rewarding or punishing a symptom does not remove its source. A child who feels unsafe will keep acting out until the stress underneath is addressed, however many stickers are offered."}],
+[D,"The nervous system sets the tone",{x:"Calm adults can help a child's body settle with a soft voice and a steady presence. Only once the nervous system feels safe can the thinking brain get involved, which is why reasoning comes second."}]
+]);

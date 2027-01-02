@@ -1,0 +1,26 @@
+== jar: 
+== technoff: 
+== still-face: 
+== oxygen: 
+== peer: Peer Recognition | Motivation;Peer Review | Science;
+== monitor: Self-Monitoring | Habits;
+== media: False Balance | Media Literacy;Heavy Media Multitasking | Digital Wellb;Hostile Media Effect | Cognitive Bias;In Medias Res | Storytelling;Lateral Reading | Media Literacy;Mean vs. Median | Statistics;SIFT Method | Media Literacy;Streisand Effect | Media;
+== calm: Ataraxia (Inner Calm) | Stoicism;
+== lie: 4-7-8 Breathing | Stress Relief;Antifragility | Resilience;Belief Perseverance | Cognitive Bias;Efficiency vs. Resilience | Systems Thin;Gaman | Resilience;Kintsugi | Resilience;Le Chatelier's Principle | Chemistry;Liebig's Law of the Minimum | Biology;
+== chart: Gantt Chart | Planning;Team Charter | Teamwork;
+== advice: Advice-Seeking Effect | Persuasion;
+== advis: 
+== behaviou?r is: 
+== graduated: 
+== freedom: 
+== risk: Absolute vs. Relative Risk | Statistics;Asymmetric Risk / Barbell Strategy | Ris;Black Swan Theory | Risk;Customer Concentration Risk | Business F;Dread Risk | Risk;Gray Rhino | Risk;Insure the Big Risks, Not the Small | Pe;Martingale Fallacy | Risk;
+== identity: Identity-Based Habits | Habits;Working Identity | Career;
+== family: Differentiation of Self | Family Systems;Family Meeting | Parenting;Mental Load | Family Life;Parentification | Family Systems;Triangulation | Family Systems;
+== dinner: 
+== mission: Mission Creep | Strategy;
+== sandwich: Feedback Sandwich | Feedback;
+== reading: Antilibrary | Reading;Four Levels of Reading | Reading;Lateral Reading | Media Literacy;Mind Reading (Distortion) | Cognitive Di;Speed-Reading Myth | Reading;Subvocalization | Reading;Three-Pass Reading | Reading;
+== conseq: Affirming the Consequent | Logical Falla;Law of Unintended Consequences | Systems;Natural Consequences | Parenting;
+== rope: 
+== choice: Choice Architecture | Behavioural Econom;Choice Blindness | Cognitive Bias;Choice Bracketing | Self-Control;Choice Overload (Paradox of Choice) | De;Choice-Supportive Bias | Cognitive Bias;
+== priorit|battle: Cost of Delay | Prioritisation;Impact-Effort Matrix | Prioritization;Paired Comparison Analysis | Prioritisat;Task Triage | Prioritisation;

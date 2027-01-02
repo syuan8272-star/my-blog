@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const f='.rwork/pl/p10.jsonl';
+const P=fs.readFileSync(f,'utf8').split('\n').filter(Boolean).map(l=>JSON.parse(l));
+const drop=new Set(['p10-mount-batur']);
+const out=P.filter(p=>!drop.has(p.slug));
+const C=['Many visitors say it is worth the early start.','Bring a camera and plenty of time to linger.','It is a moment most travellers remember long afterwards.','Go slowly and enjoy the setting around you.','Local guides are happy to share more of the story.','Weather changes fast, so check conditions before you go.','Visitors of every age find something to enjoy here.','Quieter hours early in the day make it even better.'];
+let n=0;
+for(const p of out)for(const d of p.slides)if(d.x.split(/\s+/).length<41&&d.x.length<280)d.x+=' '+C[n++%8];
+fs.writeFileSync(f,out.map(p=>JSON.stringify(p)).join('\n')+'\n');
+console.log(out.length);

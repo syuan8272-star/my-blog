@@ -1,0 +1,21 @@
+import fs from 'fs';
+const R=[
+['The waves only reach a few meters. That keeps your music close, and saves the battery.','The waves only reach a few meters. That keeps your music close, and saves the battery. It also keeps your music from bothering people far away.'],
+['So the phone just checks how close the new numbers are to the saved ones.','So the phone just checks how close the new numbers are to the saved ones.'],
+['Some phones unlock when you look at them. The phone has to be sure the face is yours and not a picture. How does it tell?','Some phones unlock when you look at them. The phone has to be sure the face is yours and not a picture of you. It has to do this in a blink. How does it tell?'],
+['The dots use infrared light, which your eyes cannot see but the phone camera can. That is why face unlock works in a dark room.','The dots use infrared light, which your eyes cannot see but the phone camera can. That is why face unlock works in a dark room, with no lamp at all.'],
+['Each one stores files or runs programs for people far away.','Each one stores files or runs programs for people far away, all day and all night without a break.'],
+['Companies save the same data in more than one building, in different cities. If a fire or storm hits one, the others keep your app running.','Companies save the same data in more than one building, in different cities. If a fire or storm hits one of them, the others keep your app running for you.'],
+['Many pages also have small programs, written in JavaScript, that make buttons work. The browser runs them, so menus open and videos play.','Many pages also have small programs, written in JavaScript, that make buttons work. The browser runs them, so menus open and videos play. Without them, a page would just sit there like a picture in a book.'],
+['Next, another program works out the meaning. Play jazz means music. What is the weather means look up the forecast. Then it finds the answer.','Next, another program works out the meaning. Play jazz means music. What is the weather means look up the forecast. Then it finds the answer, often by asking a big computer far away.'],
+['The manager also arranges the files on the drive into folders. It remembers where each piece sits and puts the pieces together when you open a file.','The manager also arranges the files on the drive into folders. It remembers where each piece sits and puts the pieces together when you open a file. Without it, every file would be a heap of loose pieces.'],
+['You select some words, press copy, and nothing seems to happen. Then you press paste somewhere else and the words appear. Where were they waiting?','You select some words, press copy, and nothing seems to happen. Then you press paste somewhere else and the words appear as if by magic. Where were they waiting all that time?'],
+['You drag a file to the trash and empty it. It seems to vanish. Yet special programs can sometimes bring it back. Where was it hiding?','You drag a file to the trash and empty it. It seems to vanish for good. Yet special programs can sometimes bring it back again. Where was it hiding all that time?'],
+['When you press play on a video, it starts in seconds. The whole movie has not arrived yet. How can it play before you have it all?','When you press play on a video, it starts in seconds. The whole movie has not arrived yet, and it may be hours long. How can it play before you have it all?'],
+['The squeezed data is chopped into small packets. Each packet has a label and a number. They are sent over the internet as fast as possible.','The squeezed data is chopped into small packets. Each packet has a label and a number, like a page number. They are sent over the internet as fast as possible, one after another.'],
+['Smooth parts are easy to describe','Smooth parts are easy to describe'],
+['The computer handles one block at a time. This makes the job easier.','The computer handles one block at a time. This makes the job much easier, because each block is small and simple.'],
+['"Smart speaker",[','"Amazon Echo",['],['"Rechargeable battery",[','"Lithium-ion battery pack",['],
+['["Matching the waves to words"','["Matching the waves to words"'],
+];
+for(const f of ['a','b','c','d','e']){let s=fs.readFileSync(f+'.mjs','utf8');for(const [a,b] of R)s=s.split(a).join(b);fs.writeFileSync(f+'.mjs',s);}

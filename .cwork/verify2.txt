@@ -1,0 +1,87 @@
+SUPER 01-didius-julianus-bought-rome | Rome's Throne Went to Whoever Paid the Guards Most | most
+NUM-NOTINBODY 01-ashoka-kalinga-remorse | Ashoka Carved His Regret Over 100,000 Deaths in Stone | 100000
+NUM-NOTINBODY 02-ibn-battuta-black-death | One Pilgrimage Took Ibn Battuta 29 Years | 29
+NUM-NOTINBODY 02-william-marshal | A Landless Knight Ended Up Running England at 70 | 70
+NUM-NOTINBODY 03-barentsz-novaya-zemlya-winter | Their Hut Sat Untouched for 274 Years | 274
+NUM-NOTINBODY 03-bering-wreck-steller | Steller Found a Gentle Giant Doomed Within 30 Years | 30
+NUM-NOTINBODY 04-booth-manhunt-garrett-farm | Booth Ran for 12 Days on a Broken Leg | 12
+NUM-NOTINBODY 04-brydon-kabul-retreat | 16,000 Left Kabul in Snow and One Rider Arrived | 16000
+NUM-NOTINBODY 04-perry-black-ships-japan | Perry's Toy Train Helped Crack Japan's 200-Year Isolation | 200
+NUM-NOTINBODY 05-messines-mines-lightning | A Forgotten Mine Waited 38 Years for Lightning | 38
+NUM-NOTINBODY 06-sakai-blind-flight-guadalcanal | Saburo Sakai Flew Home 560 Miles Almost Blind | 560
+SUPER 06-zaitsev-stalingrad-sniper | Zaitsev's Famous Duel May Never Have Happened | never
+NUM-NOTINBODY 10-mawson-far-eastern-party | Mawson Hauled Himself 100 Miles as His Feet Peeled | 100
+SUPER 12-henrietta-lacks-hela-cells | Doctors Took Her Cells and Never Told Her | never
+SUPER 16-dostoevsky-mock-execution | Dostoevsky Faced a Firing Squad That Never Fired | never
+NUM-NOTINBODY 17-apollo-11-low-fuel-landing | A 26-Year-Old Told Apollo 11 to Keep Going | 11
+NUM-NOTINBODY 17-aldrin-felt-pen-switch | A Felt-Tip Pen Got Apollo 11 Off the Moon | 11
+SUPER 17-apollo-12-lightning | Lightning Struck Apollo 12 Twice in the First Minute | first
+NUM-NOTINBODY 19-smoky-war-dog | A Four-Pound Terrier Crawled Through 70 Feet of Pipe | 70
+SUPER 22-ben-saunders-scott-expedition | Scott Never Made It Back. Ben Saunders Tried. | never
+NUM-NOTINBODY 24-john-walker-navy-spy-ring | Walker Sold the Navy's Cipher Keys for 18 Years | 18
+NUM-NOTINBODY 24-schwerer-gustav-railway-gun | Moving One German Cannon Took 4,000 Men | 4000
+NUM-NOTINBODY 25-mary-anning-fossil-hunter | At 12 She Found a Sea Dragon | 12
+NUM-NOTINBODY 27-lost-colony-roanoke | A Carved Word Was All 100 Settlers Left Behind | 100
+NUM-NOTINBODY 27-joyita-ghost-ship | 25 People Vanished From a Ship That Stayed Afloat | 25
+NUM-NOTINBODY 27-agatha-christie-disappearance | Agatha Christie Vanished for 11 Days and Never Explained | 11
+NUM-NOTINBODY 27-uss-cyclops-lost | A 540-Foot Navy Ship Vanished Without a Distress Call | 540
+NUM-NOTINBODY 27-hashima-battleship-island | 5,000 People Lived on One Tiny Concrete Island | 5000
+SUPER 27-oradour-sur-glane | France Vowed Never to Rebuild Oradour-sur-Glane | never
+NUM-NOTINBODY 27-gobekli-tepe | Hunters Raised Giant Pillars 11,000 Years Ago | 11000
+NUM-NOTINBODY 27-san-jose-galleon | San Jose Carried Emeralds, Lost for 307 Years | 307
+NUM-NOTINBODY 28-jeannette-expedition-de-long | Jeannette's Wreckage Drifted 3,000 Miles to Greenland | 3000
+NUM-NOTINBODY 28-endurance-wreck-found | Shackleton's Ship Waited 107 Years, Name Still Readable | 107
+NUM-NOTINBODY 28-lost-city-hydrothermal-field | White Stone Towers Rose 18 Stories From the Seabed | 18
+SUPER 28-sagrada-familia-gaudi | Gaudí Knew He Would Never See It Finished | never
+NUM-NOTINBODY 29-forty-seven-ronin-revenge | 47 Masterless Samurai Played Drunks in Kyoto | 47
+SUPER 29-wild-bill-hickok-dead-mans-hand | Wild Bill Reportedly Held Aces and Eights Last | last
+SUPER 30-feejee-mermaid | Barnum's Mermaid Arrived With a Doctor Who Never Existed | never
+NUM-NOTINBODY 30-lesley-molseed-castree | Stefan Kiszko Lost 16 Years for Another Man's Crime | 16
+SUPER 31-lonesome-george-last-tortoise | George Waited Decades for a Mate That Never Came | never
+SUPER 31-whooping-crane-twenty-one | Searchers Couldn't Find Where the Last 21 Cranes Bred | last
+NUM-NOTINBODY 32-li-ka-shing-plastic-flowers | He Left School at 15 and Made Plastic Flowers | 15
+SUPER 33-steven-bradbury-last-place-gold | Four Skaters Crashed and the Last Man Won Gold | last
+SUPER 33-karen-silkwood-plutonium | Karen Silkwood Never Reached the Reporter | never
+SUPER 42-la-perouse-vanishes-pacific | Botany Bay Was the Last Sighting of La Perouse | last
+SUPER 43-doris-miller-pearl-harbor | Doris Miller Fired a Gun He Never Trained On | never
+NUM-NOTINBODY 44-mallory-irvine-last-sighting | Everest Kept Mallory and Irvine's Secret for 75 Years | 75
+NUM-NOTINBODY 44-manly-death-valley-rescue-1849 | Two Emigrants Walked 250 Miles to Save Stranded Families | 250
+NUM-NOTINBODY 45-pettenkofer-drank-cholera | At 74, He Swallowed Cholera to Spite Robert Koch | 74
+NUM-NOTINBODY 45-mendel-peas-ignored-genius | Nobody Noticed Mendel's Pea Plants for 34 Years | 34
+NUM-NOTINBODY 45-ehrlich-salvarsan-compound-606 | Ehrlich Failed 605 Times Before Compound 606 Worked | 605
+NUM-NOTINBODY 47-nims-purja-14-peaks-six-months | A Gurkha Climbed All 14 Giants in Months | 14
+SUPER 48-arpanet-first-message-lo | Charley Kline Typed LOGIN but Only LO Arrived | only
+SUPER 48-berners-lee-web-free | Tim Berners-Lee Gave Away the Web He Never Patented | never
+SUPER 49-strangelove-lost-pie-fight | Kubrick's Pie Fight Was Filmed, Then Never Seen Again | never
+SUPER 49-suite-francaise-nemirovsky | Her Daughters Kept Her Last Notebook Shut for Decades | last
+NUM-NOTINBODY 49-paganini-refused-burial | Paganini's Body Wandered for 36 Years Without a Grave | 36
+NUM-NOTINBODY 49-watts-towers-simon-rodia | One Man Built Towers Alone for 33 Years | 33
+NUM-NOTINBODY 49-vivian-maier-found-negatives | He Paid 400 Dollars for a Nanny's Negatives | 400
+NUM-NOTINBODY 50-wangari-maathai-green-belt | Paying Women for Seedlings Planted 50 Million Trees | 50
+NUM-NOTINBODY 50-pussy-riot-punk-prayer | A 40-Second Punk Song Got Three Women Jailed | 40
+SUPER 50-peace-pilgrim-walked-25000-miles | She Walked 25,000 Miles With Only Her Pockets | only
+SUPER 50-mosuo-walking-marriage | Among the Mosuo, Lovers Visit Only at Night | only
+SUPER 50-naghol-land-diving-bungee | They Dive Headfirst From Towers With Only a Vine | only
+NUM-NOTINBODY 50-bloody-sunday-selma-bridge | 600 Marchers Crested a Bridge and Saw Troopers Waiting | 600
+NUM-NOTINBODY 51-blood-river-voortrekker-laager | 64 Wagons Held Off Thousands of Zulu Warriors | 64
+SUPER 51-hurrem-sultan-roxelana | A Slave Girl Broke the Sultan's Oldest Harem Rule | oldest
+NUM-NOTINBODY 51-operation-solomon-ethiopian-jews-airlift | Israel Flew 14,000 People Out in 36 Hours | 14000,36
+NUM-NOTINBODY 52-shoichi-yokoi-guam-holdout | He Sewed Clothes From Tree Bark for 28 Years | 28
+NUM-NOTINBODY 52-kate-sheppard-womens-suffrage-petition | A 300-Meter Petition Won New Zealand Women the Vote | 300
+SUPER 53-louis-riel-metis-leader | Elected Three Times, He Never Sat in Parliament | never
+NUM-NOTINBODY 53-san-martin-crossing-the-andes | 10,000 Mules Carried an Army Over the Andes | 10000
+SUPER 53-trail-of-tears-cherokee-removal | Most Cherokee Never Signed the Treaty That Removed Them | most
+SUPER 53-trail-of-tears-cherokee-removal | Most Cherokee Never Signed the Treaty That Removed Them | never
+SUPER 53-ponce-de-leon-names-florida | Ponce de León Never Hunted the Fountain of Youth | never
+NUM-NOTINBODY 53-henri-christophe-citadelle-laferriere | Tradition Says His Mountain Fortress Held 365 Cannon | 365
+SUPER 53-point-du-sable-founder-of-chicago | Chicago's First Settler Was Probably a Black Trader | first
+NUM-NOTINBODY 54-lola-montez-bavarian-king | Fake Spanish Dancer Toppled a King in 16 Months | 16
+NUM-NOTINBODY 54-munster-anabaptist-kingdom-cages | A Tailor Ruled a Besieged City With 16 Wives | 16
+NUM-NOTINBODY 54-le-gentil-missed-transit-of-venus | He Traveled 11 Years for Venus and Saw Nothing | 11
+NUM-NOTINBODY 54-suvorov-alps-1799-crossing | A 69-Year-Old General Marched an Army Across the Alps | 69
+NUM-NOTINBODY 54-spinoza-herem-amsterdam-1656 | At 23 He Was Cursed Out of Amsterdam | 23
+NUM-NOTINBODY 55-mark-felt-deep-throat-revealed | Deep Throat Hid Inside the FBI for 33 Years | 33
+SUPER 55-aung-san-suu-kyi-shwedagon-speech | Suu Kyi Flew Home Only to Nurse Her Mother | only
+SUPER 56-fermi-chicago-pile-one | Fermi Built the First Reactor Under a Football Stadium | first
+SUPER 56-louise-brown-first-ivf-baby | After Nine Years, the First Lab-Conceived Baby Arrived | first
+NUM-NOTINBODY 60-kawah-ijen-blue-fire-miners | Miners Carry 80 Kilograms Out of an Acid Crater | 80

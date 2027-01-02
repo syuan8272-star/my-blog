@@ -1,0 +1,13 @@
+import { writeFileSync, existsSync } from 'node:fs';
+const DROP = new Set(['h05-velcro','h05-zipper','h05-umbrella','h05-contact-lens','h05-sewing-machine']);
+let all = [];
+for (const f of ['p1','p2','p3','p3b','p4','p5']) if (existsSync(`./${f}.mjs`)) all.push(...(await import(`./${f}.mjs`)).default);
+all = all.filter((o) => !DROP.has(o.slug));
+const hw = all.find((o) => o.slug === 'h05-hand-warmer');
+hw.slides.splice(4, 0, { t: 'Why it stays gentle', x: 'The packet never gets as hot as a fire. Air can only seep in slowly through the tiny holes in the fabric. Rusting is fast, but not wild. So the heat comes out steadily, a bit at a time, and stays warm enough for hours.', q: '' });
+const ir = all.find((o) => o.slug === 'h05-clothes-iron');
+ir.slides.splice(4, 0, { t: 'Why heat alone is not enough', x: 'Pressing a cold plate does very little. The links between the chains are strong when the cloth is cool. Only heat makes them let go. That is why a shirt label lists the right heat, since some cloths melt if it is too hot.', q: 'ironing temperature dial' });
+hw.slides.splice(2, 0, { t: 'Salt and charcoal help', x: 'Salt dissolves in the water and helps the iron change faster, like salty air rusts a car faster. The charcoal spreads the heat around and soaks up water. Together they make the packet warm evenly instead of hot in one spot.', q: 'charcoal pieces closeup' });
+ir.slides.splice(2, 0, { t: 'Weight helps a little', x: 'An iron is heavy on purpose. Its weight presses the cloth flat without you pushing hard. The bottom plate is very smooth, so it slides over the cloth without snagging it, the way a sled glides on snow.', q: 'clothes iron soleplate' });
+writeFileSync('../h05.jsonl', all.map((o) => JSON.stringify(o)).join('\n') + '\n');
+console.log(all.length);

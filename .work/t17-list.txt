@@ -1,0 +1,100 @@
+1 travels-of-a-t-shirt-in-the-global-economy | Travels of a T-Shirt in the Global Economy | Pietra Rivoli
+   Follow one product; Cotton and subsidies; A Chinese factory; Textiles as a first rung; Trade quotas and politics; The secondhand afterlife; Neither villains nor saviors
+2 saving-capitalism | Saving Capitalism | Robert B. Reich
+   Rules are always there; The Great Prosperity and the regression; Intellectual property; Bankruptcy and debt; Wall Street and size; Declining worker power; Reforming the rules
+3 the-commanding-heights | The Commanding Heights | Daniel Yergin, Joseph Stanislaw
+   What are the commanding heights; Keynes versus Hayek; The postwar state; Thatcher and Reagan; Developing world reforms; China's path; Russia's shock
+4 adults-in-the-room | Adults in the Room | Yanis Varoufakis
+   Entering government; Extend and pretend; The Eurogroup room; The capital controls; Plan X; The referendum; A one-sided account
+5 the-conscience-of-a-liberal | The Conscience of a Liberal | Paul Krugman
+   The Great Compression; What caused it; High taxes, high growth; The rise of movement conservatism; The Great Divergence; Health care as the test; Politics matters
+6 the-curse-of-bigness | The Curse of Bigness | Tim Wu
+   Brandeis against bigness; Standard Oil and the Sherman Act; The New Deal ambivalence; Lessons from Germany; The Chicago School shift; Breaking up AT&T; Big Tech today
+7 more-from-less | More from Less | Andrew McAfee
+   Peak stuff; Doing more with less; The four horsemen of the optimist; Farms and forests; Pollution declines; Why capitalism helps; Caveats
+8 the-great-reversal | The Great Reversal | Thomas Philippon
+   The reversal; Concentration is rising; Telecom and airlines; Lobbying and campaign money; Weak antitrust; Costs to households; Policy fixes
+9 dream-hoarders | Dream Hoarders | Richard V. Reeves
+   The top fifth; Opportunity hoarding; Exclusionary zoning; College legacies and 529 plans; Internships and networks; A glass floor; What to give up
+10 the-son-also-rises | The Son Also Rises | Gregory Clark
+   Surnames as a tool; Mobility is lower than thought; Same everywhere; Slow regression to the mean; Policies and revolutions; Social competence; Implications
+11 confessions-of-an-economic-hit-man | Confessions of an Economic Hit Man | John Perkins
+   The claim; Inflated forecasts; Debt as leverage; The Saudi arrangement; Jackals; Why critics doubt it; What survives scrutiny
+12 good-boss-bad-boss | Good Boss, Bad Boss | Robert I. Sutton
+   Bosses cast a long shadow; Your understanding of yourself is flawed; Expectations become self-fulfilling; Small things matter a lot; Bad is stronger than good; Be strong and be wise; Shield your people from needless pain
+13 shoe-dog | Shoe Dog | Phil Knight
+   A crazy idea and a trip to Japan; The unusual founding partnership; Growth almost killed the company; A messy break with the supplier; Naming the brand and drawing the swoosh; A team of oddballs and a culture of loyalty; Do not stop until you get there
+14 hit-refresh | Hit Refresh | Satya Nadella
+   Empathy is a business skill; Learn-it-all beats know-it-all; Rediscover the mission; Cloud and mobile as the new center; Culture change is slow and personal; A rocky lesson with Tay; Principles for human-centered AI
+15 primal-leadership | Primal Leadership | Daniel Goleman
+   The primal job of leadership is emotional; Moods are contagious; Resonance and dissonance; Four domains of emotional intelligence; Six leadership styles; The self-awareness gap; Becoming a resonant leader
+16 winning | Winning | Jack Welch
+   Mission and values come first; Candor; Leadership: the four Es and a P; Differentiation, the vitality curve; Hiring is everything; Straightforward strategy; Managing your career
+17 immunity-to-change | Immunity to Change | Robert Kegan
+   The surprising rarity of change; Adaptive versus technical challenges; The immune system metaphor; The four-column immunity map; Hidden competing commitments; Big assumptions; Safe, small tests
+18 radical-focus | Radical Focus | Christina Wodtke
+   A fable to teach OKRs; The objective is a big, inspiring direction; Key results make it measurable; Monday commitments; Friday wins; Confidence checks; Health metrics protect what you already have
+19 business-adventures | Business Adventures | John Brooks
+   Stories over theory; The Fate of the Edsel; Xerox and the long road to the copier; Once in Golconda, the 1929 crash; Human fallibility at the top; Complex systems fail in surprising ways; Why it still resonates
+20 reframing-organizations | Reframing Organizations | Lee G. Bolman
+   Frames as lenses; The structural frame; The human resource frame; The political frame; The symbolic frame; Leadership through each frame; Multiframe thinking
+21 shape-up | Shape Up | Ryan Singer
+   Six-week cycles with a cool-down; Appetite instead of estimates; Shaping the work; Fat marker sketches and breadboards; The betting table; The circuit breaker; Hill charts show progress
+22 the-dichotomy-of-leadership | The Dichotomy of Leadership | Jocko Willink
+   Leadership is a balance of opposites; Own it all, but let others own it too; Be humble, not passive; Be aggressive, not overbearing; Be disciplined, not rigid; Lead and follow; Finding the balance takes judgment
+23 the-advantage | The Advantage | Patrick Lencioni
+   Smart versus healthy; Build a cohesive leadership team; Create clarity with six questions; Overcommunicate clarity; Reinforce clarity with systems; Better meetings; The thematic goal
+24 who-says-elephants-cant-dance | Who Says Elephants Can't Dance? | Louis V. Gerstner
+   Arrive in a crisis; Do not break up the company; The last thing we need is a vision; Focus on customers; Culture is the game; Change through principles and incentives; The new strategy: services and the internet
+25 simple-rules | Simple Rules | Donald Sull
+   Complexity needs simplicity; The flocking example; Types of rules; Markowitz and 1/N; Good rules are tailored and few; Stopping rules prevent sunk-cost traps; Revise rules as conditions change
+26 onward | Onward | Howard Schultz
+   Coming back to a company in trouble; The three-hour store closure; The New Orleans leadership conference; Painful cuts and closures; Staying close to the product and customer; Using technology and community; Leading with humility during crisis
+27 leadership-in-turbulent-times | Leadership in Turbulent Times | Doris Kearns Goodwin
+   Leaders are shaped before they lead; Lincoln's team of rivals; Lincoln's unsent letters; Theodore Roosevelt and the coal strike; Franklin Roosevelt and the transformation from polio; Communicating in crisis; Lyndon Johnson and the Civil Rights acts
+28 who-moved-my-cheese | Who Moved My Cheese? | Spencer Johnson
+   A story about change in a maze; Sniff and Scurry: simple and fast; Hem and Haw: comfort and denial; Fear is the main obstacle; Let go of the old cheese; Imagine the new cheese; Smell the cheese often
+29 our-iceberg-is-melting | Our Iceberg Is Melting | John P. Kotter
+   A fable about a real threat; Step one: create urgency; Step two: pull together the guiding team; Step three: develop a vision and strategy; Step four: communicate for buy-in; Step five and six: empower action and win early; Step seven and eight: do not let up, and make it stick
+30 the-ceo-next-door | The CEO Next Door | Elena Botelho
+   The CEO Genome Project; Myths about CEOs; Decide with speed and conviction; Engage for impact; Adapt proactively; Deliver reliably; Imperfect paths and learning from mistakes
+31 eleven-rings | Eleven Rings | Phil Jackson
+   Leadership from the heart; The wolf and the pack; Mindfulness and silence; The triangle offense; Managing superstars; Themes and symbols for a season; Letting go of control
+32 the-essential-drucker | The Essential Drucker | Peter F. Drucker
+   Management is a liberal art; What is our business?; Management by objectives and self-control; The effective executive; Knowledge worker productivity; Innovation and planned abandonment; The social sector and responsibility
+33 hard-facts-dangerous-half-truths-and-total-nonsense | Hard Facts, Dangerous Half-Truths, and Total Nonsense | Jeffrey Pfeffer
+   Evidence-based management; The problem with fads and copying; Half-truths that sound wise; Be wary of success stories; Treat your company as a work in progress; Confront the brutal facts; Use logic and think about second-order effects
+34 the-knowing-doing-gap | The Knowing-Doing Gap | Jeffrey Pfeffer
+   The gap is real and common; When talk substitutes for action; When memory substitutes for thinking; When fear prevents acting; When measurement gets in the way; When internal competition turns friends into enemies; Learning by doing
+35 straight-from-the-gut | Straight from the Gut | Jack Welch
+   A scrappy start; Learning from an early failure; Number one or number two; The restructuring and its costs; Work-Out; Boundaryless organization; Candor, speed and simplicity
+36 the-21-irrefutable-laws-of-leadership | The 21 Irrefutable Laws of Leadership | John C. Maxwell
+   The Law of the Lid; The Law of Influence; The Law of Process; The Law of Navigation; The Law of the Inner Circle; The Law of Buy-In; The Law of Empowerment; The Law of Legacy
+37 the-miracle-morning | The Miracle Morning | Hal Elrod
+   Rock bottom as a teacher; Personal development drives success; The six SAVERS; Wake up on purpose; 30 days to a habit; Levels of success; Visualization and affirmations
+38 cant-hurt-me-goggins | Can't Hurt Me | David Goggins
+   A hard start; The accountability mirror; The 40 percent rule; Callousing the mind; The cookie jar; Taking souls; Armored mind and the cover story
+39 your-brain-at-work-rock | Your Brain at Work | David Rock
+   The stage in your head; Prioritizing is expensive; The braking system; Labeling emotions; SCARF; Insights need quiet; ARIA and self-awareness
+40 free-to-focus-hyatt | Free to Focus | Michael Hyatt
+   Redefine productivity; The three steps: stop, cut, act; The Freedom Compass; Eliminate, automate, delegate; The ideal week; The daily big three; Rest is part of productivity
+41 limitless-kwik | Limitless | Jim Kwik
+   The broken brain story; Mindset, motivation, methods; The four digital Ds; Motivation formula; FASTER learning; Memory by association; Speed reading basics
+42 daily-rituals-currey | Daily Rituals | Mason Currey
+   Routine over inspiration; Beethoven's coffee; Work around the day job; Darwin's focused sessions; Maya Angelou's hotel room; Exercise and walking; Stimulants and sleep
+43 the-creative-habit | The Creative Habit | Twyla Tharp
+   Creativity is a habit; Rituals of preparation; Scratching for ideas; The box; The spine; Your own skill and memory; Failure and a creative life
+44 tools-of-titans-ferriss | Tools of Titans | Timothy Ferriss
+   Test, don't believe; Three sections; Morning routines; Jocko Willink and discipline; Fear-setting; Asking better questions; Habits of attention and learning
+45 tribe-of-mentors-ferriss | Tribe of Mentors | Timothy Ferriss
+   Same questions, many answers; Books as gifts; What to do when overwhelmed; Changing your mind; Favorite failure; Small habits and morning routines; The power of saying no
+46 the-productivity-project | The Productivity Project | Chris Bailey
+   A year of experiments; Time, attention and energy; Define productivity; The rule of three; Biological prime time; Cut and protect attention; Procrastination and rest
+47 the-5-choices | The 5 Choices | Kory Kogon
+   Act on the important; Go for extraordinary; Schedule the big rocks; Rule your technology; Fuel your fire; The brain's decision center; Make it a system
+48 perennial-seller-holiday | Perennial Seller | Ryan Holiday
+   Aim for lasting work; Make it great; Positioning; Marketing is your job; Build a platform; The launch; Keep going
+49 feel-good-productivity-abdaal | Feel-Good Productivity | Ali Abdaal
+   Feel good first; Energise; Unblock; Sustain; Play and curiosity; Working with others; Small steps and certainty
+50 first-things-first-covey | First Things First | Stephen R. Covey
+   Clock versus compass; Four generations of time management; The urgent-important matrix; Four human needs; Big rocks; Weekly planning in Quadrant II; Integrity in the moment of choice

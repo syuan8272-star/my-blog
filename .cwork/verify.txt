@@ -1,0 +1,53 @@
+SUPER 02-fall-of-constantinople-1453 | The Last 53 Days of Constantinople | last
+SUPER 03-henry-hudson-mutiny-1611 | Henry Hudson's Last Winter in James Bay | last
+SUPER 04-vertieres-haiti-final-battle | The Last Battle of Vertières | last
+SUPER 04-nelson-trafalgar-brandy | Nelson's Last Three Hours at Trafalgar | last
+NUM-NOTINBODY 05-messines-mines-lightning | The Messines Mine That Waited 38 Years | 38
+NUM-NOTINBODY 06-onoda-jungle-holdout | Lieutenant Onoda's 29 Year War | 29
+SUPER 07-operation-mincemeat | Operation Mincemeat and the Man Who Never Was | never
+SUPER 09-hindenburg-fire | Last Landing of the Hindenburg | last
+SUPER 09-air-transat-236-azores | Air Transat 236 Never Reached Lisbon | never
+SUPER 15-munich-1972-basketball-final | The Last Three Seconds in Munich | last
+SUPER 16-kafka-brod-betrayal | Kafka's Last Request to Max Brod | last
+SUPER 18-claudette-colvin | The Teenager Who Refused First | first
+SUPER 24-william-friedman-purple-cipher | The Machine William Friedman Never Saw | never
+NUM-NOWHERE 25-ariane-5-flight-501 | The 37 Seconds of Ariane 5 Flight 501 | 501
+SUPER 26-frances-kelsey-thalidomide | Frances Kelsey's First Month at the FDA | first
+NUM-NOWHERE 26-yamamoto-operation-vengeance | How 16 Fighters Hunted Admiral Yamamoto | 16
+SUPER 27-whydah-gally-pirate-ship | Black Sam Bellamy's Last Storm | last
+NUM-NOTINBODY 28-sagrada-familia-gaudi | Gaudí's 140-Year Construction Site | 140
+SUPER 29-ayacucho-sucre-final-battle | Sucre's Last Campaign in Peru | last
+SUPER 29-ned-kelly-iron-armour | Ned Kelly's Last Stand at Glenrowan | last
+NUM-NOTINBODY 29-forty-seven-ronin-revenge | The Patient Revenge of the 47 Ronin | 47
+SUPER 33-karen-silkwood-plutonium | Karen Silkwood's Last Drive | last
+NUM-NOTINBODY 33-francis-johnson-ball-of-twine | 29 Years of Twine in Darwin | 29
+SUPER 41-dan-no-ura-child-emperor-drowns | The Last Battle at Dan-no-ura | last
+NUM-NOTINBODY 42-iwakura-mission-world-tour | 22 Months Abroad With the Iwakura Mission | 22
+SUPER 42-lavoisier-guillotine-1794 | The Last Days of Lavoisier | last
+SUPER 43-rudolf-anderson-u2-cuba | The Last Flight of Rudolf Anderson | last
+SUPER 44-edmund-fitzgerald-lake-superior | The Last Radio Call of the Edmund Fitzgerald | last
+NUM-NOWHERE 45-mullis-pcr-highway-128 | The Idea on Highway 128 | 128
+SUPER 46-bonnie-clyde-ambush-1934 | The Last Ride of Bonnie and Clyde | last
+SUPER 47-isner-mahut-11-hour-match | Court 18 and the Match That Never Ended | never
+NUM-NOTINBODY 47-nims-purja-14-peaks-six-months | Project Possible and the 14 Peaks | 14
+SUPER 47-dan-jansen-lillehammer-1994 | Dan Jansen's Last Olympic Race | last
+SUPER 49-suite-francaise-nemirovsky | Denise Némirovsky and the Notebook She Never Opened | never
+NUM-NOWHERE 49-salvator-mundi-450-million | The $450,000,000 Salvator Mundi | 450000000
+NUM-NOTINBODY 49-paganini-refused-burial | 36 Years Without a Grave for Paganini | 36
+NUM-NOTINBODY 49-watts-towers-simon-rodia | One Man, 33 Years and the Watts Towers | 33
+SUPER 49-spiderman-turn-off-the-dark | Broadway's Most Dangerous Musical | most
+SUPER 50-wisdom-albatross-oldest-bird | Wisdom, the Albatross Older Than Most Scientists | most
+SUPER 52-mishima-ichigaya-coup-attempt | Mishima's Last Speech at Ichigaya | last
+NUM-NOTINBODY 52-shoichi-yokoi-guam-holdout | 28 Years in a Guam Cave | 28
+SUPER 52-jose-rizal-last-farewell | Jose Rizal's Last Night | last
+SUPER 53-cuauhtemoc-last-aztec-emperor | Cuauhtémoc's Last Stand at Tenochtitlan | last
+SUPER 53-trail-of-tears-cherokee-removal | The Treaty Most Cherokee Never Signed | most
+SUPER 53-trail-of-tears-cherokee-removal | The Treaty Most Cherokee Never Signed | never
+SUPER 53-ponce-de-leon-names-florida | What Ponce de León Never Searched For | never
+SUPER 54-cagliostro-count-who-was-not | The Count Who Was Never a Count | never
+SUPER 54-byron-missolonghi-greek-hero | Lord Byron's Last Months in Missolonghi | last
+SUPER 56-r101-airship-crash | The Last Flight of the R101 | last
+NUM-NOWHERE 58-elizabeth-holmes-theranos-fraud | The $9,000,000,000 Blood Test | 9000000000
+SUPER 59-pringles-fredric-baur-ashes-can | Last Wish of Fredric Baur | last
+SUPER 60-chang-and-eng-bunker | Chang and Eng, the Brothers Who Never Parted | never
+SUPER 60-matthew-henson-north-pole | Who Really Reached the North Pole First | first

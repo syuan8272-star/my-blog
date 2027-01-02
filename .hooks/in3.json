@@ -1,0 +1,52 @@
+[
+ {
+  "slug": "32-bradford-sweets-poisoning-1858",
+  "file": "src/data/stories/32-4.jsonl",
+  "old_hook": "A candy seller accidentally filled peppermint lozenges with arsenic, poisoning a whole English town."
+ },
+ {
+  "slug": "33-cynthia-cooper-worldcom",
+  "file": "src/data/stories/33-3.jsonl",
+  "old_hook": "She and a small team secretly audited at night to expose the biggest accounting fraud in U.S. history—while the CFO told her to wait."
+ },
+ {
+  "slug": "33-thomas-phillipps-book-collector",
+  "file": "src/data/stories/33-4.jsonl",
+  "old_hook": "He tried to own one copy of every book in the world, spent his entire fortune on it, and left a collection so vast it took until 2006 to sell off."
+ },
+ {
+  "slug": "33-walter-rothschild-zebra-carriage",
+  "file": "src/data/stories/33-5.jsonl",
+  "old_hook": "A banker's heir drove a carriage pulled by zebras to Buckingham Palace, and built a private museum holding millions of specimens."
+ },
+ {
+  "slug": "41-subutai-mongol-master-general",
+  "file": "src/data/stories/n5-01.jsonl",
+  "old_hook": "A blacksmith's son planned two armies' attacks on opposite ends of Europe—and they won within 48 hours of each other."
+ },
+ {
+  "slug": "44-filchner-deutschland-weddell-drift",
+  "file": "src/data/stories/n5-04.jsonl",
+  "old_hook": "A German ship was frozen into Antarctic ice for nine months in 1912, two years before the more famous Endurance did the same."
+ },
+ {
+  "slug": "44-mcclure-investigator-northwest-passage",
+  "file": "src/data/stories/n5-04.jsonl",
+  "old_hook": "Starving and ready to abandon ship, his crew was saved when a stranger from another ship walked across the Arctic ice and knocked on their hull."
+ },
+ {
+  "slug": "45-st-francis-dam-mulholland",
+  "file": "src/data/stories/n5-05.jsonl",
+  "old_hook": "The night after he declared a leaking dam safe, a California water chief's masterpiece collapsed and unleashed a flood that killed over 400 people."
+ },
+ {
+  "slug": "45-walter-freeman-lobotomobile",
+  "file": "src/data/stories/n5-05.jsonl",
+  "old_hook": "A doctor drove across America in a van he called the lobotomobile, performing ice-pick lobotomies in minutes on thousands of patients."
+ },
+ {
+  "slug": "46-crippen-caught-by-wireless",
+  "file": "src/data/stories/n5-06.jsonl",
+  "old_hook": "Dr. Crippen fled across the Atlantic disguising his companion as a boy, but a sharp-eyed ship captain used wireless to bring Scotland Yard to the dock."
+ }
+]

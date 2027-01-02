@@ -1,0 +1,9 @@
+export default [
+["the-last-days-of-the-incas","The ransom and the execution","e","To buy his freedom, Atahualpa offered to fill a room once with gold and twice with silver. After the treasure arrived, the Spaniards put him on trial for treason and had him garrotted in July 1533 at Cajamarca."],
+["the-fate-of-africa","Wars and the Rwandan genocide","e","In 1994, Hutu extremists in Rwanda killed roughly 800,000 people, mostly Tutsi, in about 100 days, while the UN and the major powers withdrew most peacekeepers and did not act to stop the killing."],
+["the-opium-war","Commissioner Lin's crackdown","e","In 1839 Lin Zexu came to Canton, wrote a moral appeal to Queen Victoria, and forced foreign traders to surrender over twenty thousand chests of opium, which he had dissolved and destroyed at Humen."],
+["the-opium-war","The Nemesis and British firepower","e","The iron steamship Nemesis towed ships and shelled forts along the Pearl River and the Yangtze, and Chinese war junks and coastal batteries could not match British guns, shallow-draft steam power and discipline."],
+["fifth-sun","Moctezuma meets Cortes","e","Hernan Cortes landed in 1519 and marched inland with a few hundred men, and Moctezuma admitted him to Tenochtitlan in November, where the Spaniards soon held the ruler as a captive in his own palace."],
+["fifth-sun","The fall of the city","e","After the Spanish were expelled in the Noche Triste of 1520, smallpox ravaged Tenochtitlan, and in August 1521 the city fell after a long siege, when its last ruler Cuauhtemoc surrendered on August 13."],
+["osmans-dream","Mehmed II takes Constantinople","e","On May 29, 1453, the twenty-one-year-old Mehmed II captured Constantinople after a siege of about seven weeks, using huge cannon and a fleet that his men dragged overland into the Golden Horn."],
+];

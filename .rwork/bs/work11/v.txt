@@ -1,0 +1,150 @@
+1: death-by-meeting | Meetings are boring because they lack conflict, and the cure is to treat them as movies, not memos. Lencioni's
+2: organizational-culture-and-leadership | Culture is what a group learned to survive, and it works below awareness. Schein shows how to read it and how 
+3: the-principles-of-scientific-management | A shovel-load of the right size made workers four times more productive. Taylor's 1911 book started the scienc
+4: the-practice-of-management | Profit is not a business's purpose, Drucker says. Its purpose is to create a customer, and everything follows 
+5: six-thinking-hats | Argue less, think more: de Bono gave meetings six colored hats that separate facts, feelings, caution, optimis
+6: scrum | The FBI spent years and over a hundred million dollars on software that failed. Then it tried Scrum, and finis
+7: making-work-visible | Your team is busy, yet nothing finishes. DeGrandis names the five thieves that steal your time, and shows how 
+8: project-to-product | Software won the world, but most companies still manage it like a construction project. Kersten shows why that
+9: principles-of-product-development-flow | Most product teams run at 100 percent utilization, and Reinertsen shows the math: it is the surest way to make
+10: release-it | Your code passes every test and still falls over on launch day. Nygard shows how production systems really fai
+11: the-visual-display-of-quantitative-information | One 1869 map shows an army shrinking from 422,000 men to 10,000. Tufte calls it perhaps the best statistical g
+12: thinking-with-type | Every letter you read was designed. Ellen Lupton shows how type works, from the shape of a letter to the grid 
+13: the-non-designers-design-book | Four principles, nicknamed CRAP, turn amateur layouts into professional ones. Williams makes design learnable 
+14: how-charts-lie | A chart can be accurate and still lie. Cairo shows how axes, maps and cherry-picked data steer what we believe
+15: the-elements-of-typographic-style | A typographer who is also a poet argues that type should honor the content, and gives rules as precise as a mu
+16: show-me-the-numbers | Most business charts waste your eyes. Stephen Few explains which display fits which message, and which to thro
+17: design-for-the-real-world | Designers, Papanek wrote in 1971, can do more harm than almost any other profession. His book asked them to de
+18: understanding-exposure | Three settings control every photograph you take. Peterson explains how aperture, shutter speed and ISO work a
+19: the-photographers-eye | Szarkowski says photography has its own language of five qualities. Learn them and you can read any photograph
+20: camera-lucida | Barthes searched for one photograph of his dead mother, and found the essence of photography: that this has be
+21: learning-to-see-creatively | Peterson says cameras do not make creative photographers, vision does. His book trains you to see lines, shape
+22: the-decisive-moment | A man leaping a puddle behind a Paris station, captured mid-air. Cartier-Bresson says photography is the insta
+23: the-visual-story | Film directors control a handful of visual tools to shape how you feel. Block names them: space, line, shape, 
+24: color-and-light | Why do shadows look blue and sunlit surfaces yellow? James Gurney explains how painters see light and mix its 
+25: picture-this | A red triangle, a black wolf and a few paper cut-outs can make you feel dread. Molly Bang shows exactly how. B
+26: the-architecture-of-happiness | Why does a Georgian terrace lift your mood and an airport hotel flatten it? De Botton says buildings speak to 
+27: the-not-so-big-house | Build better, not bigger: why spending on detail beats adding square feet. Susanka argues that a smaller, well
+28: the-little-book-of-hygge | Why do the Danes, among the happiest people on earth, light candles and call it a lifestyle? Meik Wiking, who 
+29: the-poetics-of-space | A cellar, a nest, a drawer: Bachelard argues the places we inhabit shape the way we dream. Bachelard turns phi
+30: the-nature-fix | Doctors in Japan prescribe forest walks, and hospital patients with a tree view went home sooner. Why does gre
+31: atmospheres | A Pritzker-winning architect says the strongest thing a building does is create a mood, and names the ingredie
+32: the-eyes-of-the-skin | Why do glossy modern buildings look stunning in photos and feel strangely empty in person? Pallasmaa argues mo
+33: the-ten-books-on-architecture | A Roman engineer wrote the oldest surviving architecture manual, and its three-word test for a good building s
+34: embedded-formative-assessment | Teachers wrote helpful comments on essays, and students ignored them once a grade appeared beside the words. D
+35: small-teaching | Tiny, research-backed changes of five minutes or less can reshape how much students actually remember. James L
+36: what-the-best-college-teachers-do | Ken Bain studied the professors students never forget and found their secret is not charisma. After years stud
+37: building-thinking-classrooms | Liljedahl found most students are only pretending to think, and changing three small things made them actually
+38: rosenshines-principles-in-action | Ten teaching principles drawn from master teachers and cognitive science, turned into classroom practice. Tom 
+39: fluent-forever | A singer-turned-polyglot says you can learn a language by building pictures and sounds, not translating words.
+40: fluent-in-3-months | A man who failed languages at school says you should speak from day one, and that fluency in three months is r
+41: babel-no-more | Some people really do speak dozens of languages, and the secrets of these hyperpolyglots are stranger and humb
+42: remembering-the-kanji | A way to learn the writing of about two thousand Japanese characters, by ignoring how they sound until later. 
+43: the-power-of-reading | Does pleasure reading do more for language than hours of vocabulary drills? Krashen assembles the studies to s
+44: dont-think-of-an-elephant | Tell people not to think of an elephant and they will. Lakoff says that one quirk of the mind decides election
+45: the-art-of-being-right | Schopenhauer wrote 38 ways to win an argument without being right, and admitted the last one is the dirtiest. 
+46: the-elements-of-eloquence | Why does Lincoln's speech sound like a bell? Forsyth shows the 39 rhetorical figures hiding behind every great
+47: the-argument-culture | Why does every public question become a fight with two sides? Deborah Tannen blames our habit of treating deba
+48: on-bullshit | A liar at least respects the truth enough to hide it. Frankfurt says the bullshitter does not even care. In a 
+49: the-uses-of-argument | Real arguments are not syllogisms. Toulmin's six-part model explains how we actually justify claims. Stephen T
+50: ted-talks | The curator of TED says a great talk is one idea, built in a listener's mind with care, and reveals how speake
+51: moral-politics | Why do the same two people disagree on taxes, guns and the environment? Lakoff says the answer is family. Geor
+52: win-bigly | The Dilbert creator predicted a Trump win in 2015 and said the secret was persuasion, not policy. Cartoonist a
+53: storycraft | How does a newspaper reporter turn a pile of notes into a story readers cannot put down? Longtime Oregonian ed
+54: just-enough-research | Most design failures come from guessing what people want. Erika Hall says research can be quick, cheap and hon
+55: dreyers-english | The copy chief at Random House says you can end a sentence with a preposition and nobody will die. Benjamin Dr
+56: writing-without-bullshit | Your boss reads your email in seconds and decides you are either clear or a waste of time. Bernoff says be on 
+57: proofiness | Florida 2000 came down to 537 votes, yet no count can be that exact. Charles Seife explains how fake precision
+58: a-field-guide-to-lies | In 1936 a magazine polled two million people and still predicted the wrong president. Levitin teaches how to s
+59: improv-wisdom | The first rule of improvisation is not to be funny. Madson says the same rules can run a good day. Patricia Ry
+60: finite-and-infinite-games | There are two kinds of games, Carse says: one played to win, and one played to keep playing. Most of us mix th
+61: jokes-and-their-relation-to-the-unconscious | Freud took jokes seriously and found a famous one: a man so close to Rothschild, he was treated quite famillio
+62: laughter | Only about one laugh in five follows a joke. Robert Provine counted, and found what we laugh at is each other.
+63: homo-ludens | Huizinga argued that play is older than culture, and that law, war and poetry all grew from it. Dutch historia
+64: the-psychology-of-humor | Not all humour is healthy. Rod Martin separates four styles, two that help you and two that may hurt. Psycholo
+65: effortless-mastery | The jazz pianist who taught thousands says the only thing between you and music is fear, not talent. Kenny Wer
+66: the-musicians-way | Why do the best violinists practise less per session but more in total? Klickstein turns deliberate practice i
+67: sweet-anticipation | Why does a song's surprise give you chills? David Huron says music is a machine for playing with expectation. 
+68: mixing-secrets-for-the-small-studio | You cannot fix a mix you cannot hear. Mike Senior says start with your speakers and your room. Mike Senior, a 
+69: writing-better-lyrics | Berklee's lyric professor says better songs start with ten minutes of writing about a chair. Pat Pattison of B
+70: free-play | A violinist argues that improvising is not a special talent but the way all creativity works, once fear gets o
+71: how-to-write-one-song | The frontman of Wilco says you do not need talent to write a song, only to write one and then another. Jeff Tw
+72: audition-success | The coach who trained Olympic divers says a nervous audition is a skill problem, and a trainable one. Performa
+73: an-actor-prepares | Konstantin Stanislavski changed acting by asking one question: what would you really do if this were true? In 
+74: audition | A Broadway casting director reveals what actors do wrong in the room, and why playing a mood is the worst of i
+75: to-the-actor | Chekhov claimed an actor can grow a second body, a second centre and a room's mood out of pure imagination. Mi
+76: acting-the-first-six-lessons | Six lessons in conversation form that taught a generation of New York actors how Moscow's best ones worked. Ri
+77: acting-in-film | Michael Caine says the camera sees thought, so the best screen acting is often doing almost nothing. Michael C
+78: the-right-to-speak | Patsy Rodenburg says most of us speak from the wrong energy, either hiding from people or pushing at them. Pat
+79: the-fortune-at-the-bottom-of-the-pyramid | Four billion people earn under a few dollars a day, and Prahalad says they are the largest untapped market on 
+80: the-lexus-and-the-olive-tree | Friedman watched a robot plant make Lexuses, then read about a war over olive trees, and saw the world's two f
+81: how-asia-works | Why did Korea and Taiwan get rich while the Philippines and Thailand stalled? Studwell says it began with the 
+82: kicking-away-the-ladder | Rich countries climbed up using tariffs, subsidies and copying, then told poor countries to throw those tools 
+83: naked-economics | No one is in charge of feeding Paris, yet every morning the bakeries are full. Wheelan makes economics feel ob
+84: the-logic-of-life | Tim Harford claims even gangs, marriages and addiction follow the cold logic of rational choice, and shows how
+85: principles-of-economics | Mankiw's standard university text boils the whole subject down to ten ideas, and explains why they apply to ev
+86: the-case-against-education | Caplan argues students do not go to college to learn, but to prove they are worth hiring. Most of it is a show
+87: economics-rules | Dani Rodrik says economics is not one theory but a library of models, and the skill is knowing which to pick. 
+88: punished-by-rewards | Pay a child to draw and they draw less later. Kohn gathers decades of studies suggesting bribes kill the thing
+89: the-honest-truth-about-dishonesty | Ariely found that most of us cheat a little, and almost never a lot, because we want to feel honest while we d
+90: skin-in-the-game | Taleb says four thousand years ago Hammurabi understood what modern risk managers forgot: make the decider pay
+91: the-winners-curse | The winner of an auction often loses: Thaler gathers the puzzles where real people break economic theory. Rich
+92: the-great-divergence | Around 1750 the richest parts of China and England looked alike. Pomeranz asks why only one industrialised. Ke
+93: a-farewell-to-alms | Gregory Clark argues that until 1800 the average person lived no better than a hunter-gatherer, and then escap
+94: bourgeois-dignity | McCloskey says the modern world was made by ideas about merchants, not by money, machines or exploitation. Dei
+95: the-great-leveler | For ten thousand years, only catastrophe has cut inequality: war, revolution, state collapse and plague. Schei
+96: the-great-transformation | Polanyi argued the free market was not natural but built by the state, and that society fought back, with fasc
+97: the-birth-of-plenty | For most of history, income per person did not change. Bernstein explains the four things that suddenly change
+98: the-great-convergence | Richard Baldwin says globalisation changed not when goods began to cross borders but when know-how started to.
+99: evicted | In Milwaukee, Desmond followed eight families as they lost their homes, and found eviction is a cause of pover
+100: cities-and-the-wealth-of-nations | Jane Jacobs says nations are the wrong unit of economics. Cities do the growing, and the countries just carry 
+101: progress-and-poverty | Henry George asked why poverty deepens just as a society gets richer, and blamed the price of land. Henry Geor
+102: garden-cities-of-to-morrow | Howard's answer to slums and empty villages was a third kind of place: a planned town ringed by farmland. Eben
+103: the-homevoter-hypothesis | Fischel says local politics makes sense once you notice voters are mostly homeowners guarding their biggest in
+104: crabgrass-frontier | Kenneth Jackson shows America's suburbs were not simply chosen by the market. Washington built them, and who g
+105: cities-of-tomorrow | Peter Hall traces how a century of planners dreamed up the ideal city, from garden suburbs to tower blocks to 
+106: the-bitcoin-standard | Ammous argues money has always drifted toward whatever is hardest to produce more of, and that now means Bitco
+107: lords-of-finance | Four central bankers, each trusted with the gold standard, helped steer the world into the Great Depression. L
+108: the-end-of-alchemy | Mervyn King, who ran the Bank of England through 2008, says banks turn short-term promises into long-term loan
+109: money-the-unauthorised-biography | On the Pacific island of Yap, a stone that sank in the sea still counted as money. Martin uses it to rethink w
+110: lombard-street | Bagehot wrote the rule every central banker still quotes: in a panic, lend freely, at a high rate, against goo
+111: mastering-bitcoin | Antonopoulos shows that Bitcoin is not stored in your wallet at all, only secret keys that let you move coins 
+112: the-alchemists | Neil Irwin shows how five central bankers, each improvising in a crisis, ended up running the global economy. 
+113: when-money-dies | In 1923 a Berlin worker carried his wages home in a wheelbarrow, and a loaf of bread cost hundreds of billions
+114: austerity | Mark Blyth argues the idea that cutting spending produces growth is a dangerous fallacy, and Europe paid for b
+115: treasure-islands | Shaxson says tax havens are not remote islands but a service run from London and New York to help the rich esc
+116: the-value-of-everything | Mazzucato asks who really creates wealth, and says some of today's richest are mainly extracting it from other
+117: end-this-depression-now | A babysitting co-op that fell into recession is Krugman's parable for why whole economies stall when spending 
+118: hamiltons-blessing | The United States paid off its debt entirely once, in 1835. Gordon tells how debt shaped the nation, for bette
+119: the-price-of-civilization | Jeffrey Sachs says America has been run on the myth that low taxes make a rich society, and the bill has come 
+120: your-money-and-your-brain | Your brain is wired to chase gains and flee losses, and Jason Zweig shows how scanners reveal it at work in in
+121: devil-take-the-hindmost | From tulips to South Sea shares, Chancellor shows that every bubble is a game of musical chairs among greater 
+122: mastering-the-market-cycle | Howard Marks says you cannot predict markets, but you can know where in the cycle you stand, and that is enoug
+123: the-alchemy-of-finance | Soros argues that markets do not just reflect reality, they change it, and that feedback loop is what makes bo
+124: the-hour-between-dog-and-wolf | A former Wall Street trader turned neuroscientist found that testosterone and cortisol may help inflate and cr
+125: a-short-history-of-financial-euphoria | Every bubble in history was sure it was different. Galbraith shows why that belief never dies. John Kenneth Ga
+126: winning-the-losers-game | You can't win by being brilliant. You win by making fewer mistakes than everyone else. Charles Ellis argues th
+127: win-without-pitching-manifesto | Never pitch for free again. Blair Enns says the pitch itself is why creative firms stay poor. Blair Enns argue
+128: simple-numbers-straight-talk-big-profits | Your revenue means nothing until you know what each dollar of labor produces. Greg Crabtree, a CPA who works w
+129: selling-the-invisible | Services can't be touched, so customers judge them on clues. Beckwith explains which clues count. Harry Beckwi
+130: the-wealthy-barber | A barber who cuts hair for 25 years turns out to know more about money than most advisers. David Chilton teach
+131: the-barefoot-investor | One bank-account system, one fire extinguisher and one rule of thumb: the Australian plan that sold millions. 
+132: tax-free-wealth | The tax code is a set of rewards. Wheelwright argues the wealthy simply follow the instructions. CPA Tom Wheel
+133: small-time-operator | The how-to manual for starting a business without drowning in paperwork, written by a CPA who did it. Bernard 
+134: financial-freedom | He had $2.26 in the bank at 25, and a million dollars by 30. Here is how he says that works. Grant Sabatier re
+135: the-soul-of-money | After decades of fundraising, Lynne Twist found one belief poisons our relationship with money: 'there's never
+136: the-overspent-american | Americans earn more than ever and feel poorer, because they now compare themselves to the people on TV. Econom
+137: luxury-fever | Why does a bigger house make you no happier? Robert Frank says because your neighbor just built a bigger one. 
+138: happiness | We are three times richer than in the 1950s, and no happier. Layard asks what we should do about it. Lord Rich
+139: technopoly | A culture that lets machines define what counts as truth, Postman warned, has surrendered to technology. Neil 
+140: how-to-do-nothing | Jenny Odell's radical act of resistance is paying attention to a crow, a rose bush, the place you stand. Artis
+141: reclaiming-conversation | Phones don't just distract us. Turkle shows that merely having one on the table changes what we talk about. MI
+142: emotional-design | A lemon squeezer that doesn't work well, and everyone loves it. Don Norman explains why beauty matters. Don No
+143: automating-inequality | A computer can cut your food assistance because you missed a phone call, and has. Eubanks investigates. Virgin
+144: the-whale-and-the-reactor | Do bridges have politics? Langdon Winner says some do, and tells the story of Robert Moses's low overpasses. L
+145: the-tyranny-of-metrics | When the measure becomes the target, people game it. Muller shows how metrics wreck schools, hospitals and pol
+146: race-after-technology | A beauty contest judged by AI picked almost no dark-skinned winners. Ruha Benjamin says that's no glitch. Soci
+147: tools-for-conviviality | At 3.75 mph, the average American spends 1,600 hours a year to move 6,000 miles. Illich asks who gains from th
+148: computer-power-and-human-reason | Joseph Weizenbaum built a chatbot in 1966, watched people confide in it, and spent his life warning us. Comput
+149: co-intelligence | Treat AI like a very capable intern who sometimes lies. Ethan Mollick explains how to work with it. Wharton pr
+150: the-fourth-industrial-revolution | Velocity, scope, and systems impact: Klaus Schwab says today's change is a new revolution, not an extension of

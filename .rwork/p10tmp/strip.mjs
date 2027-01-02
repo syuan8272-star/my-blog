@@ -1,0 +1,10 @@
+import fs from 'node:fs';
+const f='.rwork/pl/p10.jsonl';
+const C=['Many visitors say it is worth the early start.','Bring a camera and plenty of time to linger.','It is a moment most travellers remember long afterwards.','Go slowly and enjoy the setting around you.','Local guides are happy to share more of the story.','Weather changes fast, so check conditions before you go.','Visitors of every age find something to enjoy here.','Quieter hours early in the day make it even better.'];
+const P=fs.readFileSync(f,'utf8').split('\n').filter(Boolean).map(l=>JSON.parse(l));
+P.forEach(p=>p.slides.forEach(d=>{for(const c of C)d.x=d.x.replace(' '+c,'');}));
+const bad=new Set(['mount-rushmore'].map(s=>'p10-'+s));
+fs.writeFileSync(f,P.filter(p=>!bad.has(p.slug)).map(p=>JSON.stringify(p)).join('\n')+'\n');
+let out=[];
+P.filter(p=>!bad.has(p.slug)).forEach(p=>p.slides.forEach((d,i)=>{const w=d.x.split(/\s+/).length;if(w<40)out.push(`${p.slug.slice(4)}#${i+1} (${w}) ${d.t} | ${d.x.slice(0,70)}`)}));
+console.log(out.length);console.log(out.join('\n'));

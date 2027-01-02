@@ -1,0 +1,29 @@
+a4.txt|The management buyout opens the bidding|x+|Outsiders read the low price as an open invitation.
+a4.txt|KKR enters and the price climbs|x+|The winner was whoever feared losing most.
+a4.txt|The board's special committee decides|x+|A bid with less risk of failure was worth more than a few extra dollars.
+a4.txt|Fees and bankers' conflicts|x+|The more expensive the deal, the larger the bill for the banks.
+a4.txt|The aftermath of the leveraged buyout|e|After the buyout, RJR Nabisco carried billions of dollars of debt that it later struggled to service. The authors frame the deal as the high point of 1980s excess, which ended soon after in the 1989 market jolt.
+a4.txt|The aftermath of the leveraged buyout|x+|The deal showed where borrowing fuelled by pride ends up.
+a4.txt|Front-running by high-frequency traders|x+|Millions of such tiny charges added up to huge profits for the fast firms.
+a4.txt|Thor and the timing fix|x|The fix confirmed the diagnosis: if delay was the cause, removing it should help, and it did. Once the gap in arrival times was gone, there was no window left for a faster trader to jump in front.
+a4.txt|IEX and the speed bump|x+|Instead of racing, IEX simply made the race pointless.
+a4.txt|Who defended the status quo|x+|Fixing the problem meant cutting off their own revenue.
+a4.txt|The margin of safety|x+|It is the same principle as building a bridge for loads far heavier than traffic.
+a4.txt|Net current asset value|x+|Graham treated it as the least risky kind of cheap stock.
+a4.txt|Analyze the whole balance sheet|e|Graham and Dodd dissect how companies of the 1930s flattered earnings through depreciation choices and one-time write-offs, and teach readers to check the balance sheet and debts, not just the income statement.
+a4.txt|Analyze the whole balance sheet|x+|Only the full accounts show what the headline number hides.
+a4.txt|Bonds and preferred stocks as analysis|e|The authors set tests that fixed charges must be covered several times by earnings, averaged over many years, and show how bonds sold on a famous name could become unsafe in a downturn like the early 1930s.
+a4.txt|Bonds and preferred stocks as analysis|x|Safety is measured by how far earnings could fall before payments fail, not by how well known the issuer is. The same discipline of testing for downside carries over to the analysis of common stocks.
+a4.txt|From codebreaker to hedge fund|x+|Treating markets as a code was a natural next step.
+a4.txt|Hire scientists, not Wall Street|x+|Fresh eyes spotted what finance veterans took for granted.
+a4.txt|Let the data find the signals|x+|The firm kept only signals that kept working.
+a4.txt|Trade often with tiny edges|e|The fund reportedly returned about 66 percent a year before fees, or around 39 percent after, from 1988 to 2018, and did well in 2008 when others lost. Its average edge on any single trade was tiny, just over half.
+a4.txt|Trade often with tiny edges|x+|Winning slightly more than half the time is enough.
+a4.txt|Control costs and capacity|x|A strategy that trades in size erodes its own edge, because the buying and selling moves the very prices it relies on. Staying small, and closing to outsiders, kept the profits high for the people who could use them.
+a4.txt|Secrecy and internal conflict|e|Robert Mercer's political donations, including to Donald Trump's 2016 campaign, caused public backlash and internal disputes at the firm, and Mercer later stepped down as co-CEO under that pressure.
+a4.txt|Secrecy and internal conflict|x+|Great performance did not protect the firm from human disagreement.
+a4.txt|Levine flips on Boesky|e|After his arrest, Levine cooperated and told investigators he had passed tips to Ivan Boesky. Boesky then became an informant himself and recorded conversations with other traders for the government.
+a4.txt|Levine flips on Boesky|x+|The ring collapsed from the inside, like dominoes.
+a4.txt|Boesky's greed|x+|It also showed how hidden the crime was beneath success.
+a4.txt|Milken and the junk bond machine|x+|The same openness made the system easy to abuse.
+a4.txt|Prosecutors pursue the case|x+|The fear of losing everything made cooperation likely.

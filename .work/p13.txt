@@ -1,0 +1,5 @@
+a7.txt|N, S, L: new, supply and leaders|e+|Laggards rarely lead.
+a7.txt|Prospect theory and loss aversion|e+|Shefrin shows how this plays out in portfolios.
+a7.txt|Leverage magnifies thin edges|e+|Margin calls made it worse.
+a7.txt|Models fail under stress|e+|Diversification vanished.
+a7.txt|Human judgment can't be removed|e+|Models alone did not decide.

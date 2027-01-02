@@ -1,0 +1,7 @@
+t-18.new.jsonl:7 discipline-equals-freedom-willink concept.t length 4 (want 5-60): Good
+t-18.new.jsonl:8 relentless-grover "Trust your instincts".e length 182 (want 190-340): Grover recalls Jordan's 1997 NBA Finals 
+t-18.new.jsonl:9 a-whole-new-mind-pink "Design".e length 189 (want 190-340): Pink describes how architect Michael Gra
+t-18.new.jsonl:9 a-whole-new-mind-pink concept.t length 4 (want 5-60): Play
+t-18.new.jsonl:9 a-whole-new-mind-pink "Meaning".e length 178 (want 190-340): Pink points to the growth of practices l
+t-18.new.jsonl:10 procrastinate-on-purpose-vaden "Priority versus significance".e length 189 (want 190-340): Vaden argues that people pile up tasks b
+6 PROBLEMS

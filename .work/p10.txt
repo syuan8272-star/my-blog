@@ -1,0 +1,25 @@
+a6.txt|Debt as a mirror of character|x+|Understanding a society's weak points shows where the next crisis will come from.
+a6.txt|The Bitcoin arbitrage|x+|A small team willing to move money fast captured it before others did.
+a6.txt|Alameda's chaos|e+|Staff joked about it.
+a6.txt|FTX takes off|e+|Famous endorsers added to the shine.
+a6.txt|FTX takes off|x+|Few asked where customers' money actually sat, because growth looked so impressive.
+a6.txt|The hole in the books|e+|Depositors were told their money was safe.
+a6.txt|The hole in the books|x+|A run on any such firm exposes the gap between owed and held at once.
+a6.txt|Lewis's blind spot|e+|Lewis admitted his misjudgment later.
+a6.txt|Lewis's blind spot|x+|Access creates sympathy, and sympathy can crowd out hard questions about where the money went.
+a6.txt|BISTRO and synthetic CDOs|x+|That made credit risk look almost free to hold, which helped the idea spread.
+a6.txt|Why JPMorgan stepped back|x+|Copying without understanding is how risk spreads.
+a6.txt|The rest of the street piled in|x+|The success of the original idea lent it prestige it did not deserve.
+a6.txt|Silos and social silence|e+|Each group saw only its own piece of the system.
+a6.txt|Silos and social silence|x|Specialization creates blind spots, because each group trusts the others to have checked what lies outside its own view. A system that no one sees in full can hide its own dangers for years.
+a6.txt|Innovation turned against its inventors|x+|The original creators lost control of what they had built.
+a6.txt|Stocks have returned about 7 percent real|x+|Siegel treats the stability as the key finding.
+a6.txt|Bonds, gold and cash lag|e+|Stocks outpaced every one of them.
+a6.txt|Time reduces the risk of stocks|x+|Time is what turns a risky asset into a dependable one.
+a6.txt|Dividends and reinvestment do the work|e+|Dividends are most of the story over decades.
+a6.txt|Dividends and reinvestment do the work|x+|Low prices make reinvestment buy even more shares.
+a6.txt|Bubbles and the Nifty Fifty|x+|Even the best business cannot rescue a very high entry price.
+a6.txt|Diversify and keep costs low|x+|Indexing also spares investors the burden of stock-picking.
+a6.txt|The pump and dump|x+|Later buyers are left holding falling shares.
+a6.txt|Excess as management|e+|It was a culture built on spectacle.
+a6.txt|Hiding the money|x+|The people who helped him hide it later became witnesses.

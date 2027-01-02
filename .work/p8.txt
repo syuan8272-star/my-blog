@@ -1,0 +1,30 @@
+a5.txt|The California energy crisis games|x+|Rules were treated as obstacles to route around.
+a5.txt|Mortgage bonds begin at Salomon|x+|Nobody in the chain held the loan to maturity.
+a5.txt|Countrywide and the lending frenzy|x|Pay tied to volume rewarded the riskiest loans, because they were the easiest to sell. Countrywide never held the risk for long, so it kept pushing loans out the door to Wall Street buyers.
+a5.txt|Rating agencies and the AAA machine|x+|Investors then relied on labels they could not check.
+a5.txt|Wall Street feeds on its own product|e|The book recounts how firms like Merrill Lynch under Stan O'Neal kept CDO tranches on their own books while booking fees on creating them. When housing turned in 2007, they were left with enormous losses.
+a5.txt|Wall Street feeds on its own product|x|They had become both seller and buyer, so a single turn in the market ruined them. Rewards were paid out up front as bonuses while the risks arrived years later.
+a5.txt|AIG insured the wreckage|x+|The promises came due all at once.
+a5.txt|The customers' yachts|x+|The client's result is someone else's concern.
+a5.txt|Speculation as a gamble|e|He describes ordinary people who lost money in the 1929 boom and its collapse by assuming that rising prices would last indefinitely. The book mixes anecdotes of lost fortunes with a weary, dry humor.
+a5.txt|Speculation as a gamble|x+|Winners talk and losers stay quiet.
+a5.txt|Fashions repeat|e|Schwed writes of the investment trusts, heavy leverage and new-era theories of the late 1920s, and shows how similar arguments reappear under different names after every crash and then fade.
+a5.txt|Fashions repeat|x|Human enthusiasm is constant while the rationalizations change with the decade. Seeing the pattern in the past helps a reader doubt the story that sounds new and convincing in the present.
+a5.txt|The humility of the market|e|Schwed tells how respected brokers and wealthy investors lost everything in the crash, and how many of them admitted afterwards that they had no real idea what the market would do next.
+a5.txt|The humility of the market|x|Direct pain teaches caution better than advice does. Schwed wants readers to learn from others' losses instead of paying for their own, and to treat certainty about prices as a warning sign.
+a5.txt|Wall Street's own incentives|e|Schwed shows underwriters selling new stocks into rising markets because demand was high, and customers buying them at the top. Brokers earned their fees on every trade whichever way the price then moved.
+a5.txt|Wall Street's own incentives|x|Sellers sell when buyers are keen, which is exactly when prices are highest. The timing of supply tells the reader something about value that the sales pitch will not mention.
+a5.txt|Cut losses short|x+|Survivors plan for being wrong.
+a5.txt|Risk a small fraction on each trade|e|Larry Hite of Mint Management told Schwager that he risks only about 1 percent of capital on each trade and calls survival the first goal. A string of losses then cannot come close to wiping him out.
+a5.txt|Risk a small fraction on each trade|x|Position size controls how long a trader can survive bad luck. Because no one knows which trade will win, small stakes keep him in the game long enough for his edge to show up.
+a5.txt|Jones and the 1987 crash|e|Jones noticed that the 1987 chart closely resembled the 1929 chart and shorted heavily before the October crash. He made huge gains that month and strongly outperformed the market over the year.
+a5.txt|Jones and the 1987 crash|x|Jones followed a pattern and not an opinion, and he set exit points in advance. If the comparison had been wrong, he would have lost little, so the bet had large upside and small downside.
+a5.txt|Richard Dennis and the Turtles|x|If novices could do well using his rules, then success came from system and discipline rather than a special gift. Following written rules also removed the emotional second-guessing that ruins most traders.
+a5.txt|Find a method that fits you|x|There is no single winning style, since both patient trend followers and quick scalpers made fortunes. The common feature is a method the trader can stick to when it is painful and others are doubting it.
+a5.txt|Losses and psychology|x+|Rules set in calm moments hold when panic arrives.
+a5.txt|Debt cycles follow a pattern|x+|Knowing the stage tells you what to expect.
+a5.txt|Deflationary versus inflationary|x+|Each path hurts a different group.
+a5.txt|Four levers to deleverage|x+|Balance is the whole art.
+a5.txt|The Great Depression's policy errors|x+|The crash became a depression through policy.
+a5.txt|Weimar's hyperinflation|x+|Savers were wiped out as cash lost its worth.
+a5.txt|2008 and the Fed's response|x+|The mix avoided both depression and inflation.

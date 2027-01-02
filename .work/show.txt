@@ -1,0 +1,18 @@
+47 no-place-to-hide-snowden 
+H: Snowden first contacted Greenwald as 'Cincinnatus' and insisted on encryption that the journalist had never bothered to install. 
+D: Journalist Glenn Greenwald tells the story of the 2013 Snowden leaks from his side: the secret meetings in Hong Kong, the documents and what they showed. You will learn how mass surveillance works and why 'nothing to hide' is a weak defence. 
+C: An anonymous approach / Hong Kong / The first story / The scale of the programmes / The 'nothing to hide' fallacy / The media and power / Retaliation / The global fallout 
+T: Mass surveillance collected data on ordinary people. | Metadata can reveal intimate details of life. | The 'nothing to hide' argument ignores how surveillance changes behaviour. | Adversarial journalism is vital. | Disclosures pushed companies toward encryption. 
+
+48 an-ugly-truth-facebook 
+H: After the Cambridge Analytica scandal, Facebook hired a Republican PR firm that pushed stories about George Soros to deflect critics. 
+D: New York Times reporters Sheera Frenkel and Cecilia Kang reconstruct how Facebook's leaders reacted to a string of crises between 2016 and 2020. You will learn how growth goals, politics and denial shaped decisions about misinformation, privacy and power. 
+C: Growth over safety / Russia and the 2016 election / Cambridge Analytica / The Definers campaign / Politics and the Kaplan factor / Myanmar and global harm / Trump and the line between speech and harm / Concentrated power 
+T: Metrics reward engagement, so safety loses by default. | Delayed disclosure of problems turns crises into scandals. | Attacking critics can backfire. | Expansion abroad can harm where moderation is thin. | Concentrated control limits internal accountability. 
+
+49 careless-people-meta 
+H: A former Facebook policy director describes a company whose leaders, in her telling, chased growth while ignoring danger. 
+D: Sarah Wynn-Williams, who worked at Facebook from 2011 to 2017, gives a memoir of the company's inner circle and global expansion. Meta disputes her account. You will learn her claims about governments, elections and leadership. 
+C: Joining a young company / The expansion to emerging markets / Myanmar / The 2016 election / Leaders and their circle / China and censorship / Targeting teens' emotions / The gag order 
+T: This is a memoir whose claims Meta disputes. | Growth ambitions shaped how Facebook entered new markets. | Platforms and political campaigns are closely linked via ads. | Emotional data raises ethical questions. | Insider accounts need corroboration. 
+

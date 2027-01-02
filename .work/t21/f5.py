@@ -1,0 +1,66 @@
+F={}
+def a(s,t,**k):
+    for key,v in k.items(): F[(s,t,key)]='+'+v
+S='the-world-without-us'
+a(S,"The last primeval forest",e=" Weisman walks among trees centuries old.")
+a(S,"The danger of industrial sites",x=" Weisman says the cleanup would take years of rain and time.")
+S='the-hot-zone'
+a(S,"Kitum Cave",e=" Preston describes the cave's rock walls and the guano.",x=" Preston uses the setting to build dread.")
+a(S,"Reston, Virginia, 1989",e=" The facility was just outside Washington.",x=" Suddenly an exotic disease was in a suburban office park, so health officials had to act fast on partial information.")
+a(S,"The Army team",p=" from USAMRIID.",x=" Planning and training let them enter a contaminated building without exposing themselves or others.")
+a(S,"Biosafety levels and the spacesuit",p=" for researchers.",e=" The suits are inflated with air.",x=" The design means any leak pushes air out instead of letting virus in, so the suit itself acts as a barrier.")
+a(S,"Why Reston did not spread to humans",p=" and no one died.",e=" No one became sick.",x=" The Reston strain's low risk to humans was a matter of luck, which shows how close we may come to disasters.")
+S='a-life-on-our-planet'
+a(S,"A witness statement",x=" That is why he calls it his witness statement.")
+a(S,"Wilderness shrank",p=" over his lifetime.",e=" The change took place within one human life.",x=" Losing wild land cuts the biodiversity that stabilizes the climate and soils.")
+a(S,"Pripyat shows recovery",p=" when people leave and let it.",e=" Wolves, boar and deer now roam the abandoned town, and trees have overgrown streets.",x=" Even after a nuclear accident, the absence of people let life return, which Attenborough takes as a sign that recovery is possible.")
+a(S,"Deforestation in Borneo",p=" in Borneo.",e=" Orangutans lose both trees and food.",x=" The forest stores carbon and shelters thousands of species, so its loss is felt far beyond the island.")
+a(S,"Life in the oceans",p=" from overfishing and warming.",e=" Many fisheries have collapsed.",x=" Fish stocks fall as boats travel further, and warming oceans bleach corals that shelter young fish, harming the base of marine life.")
+a(S,"A plan to rewild",p=" in his proposal.",x=" Giving nature room to regrow and adopting cleaner energy let the ecosystems stabilize, and Costa Rica shows it works.")
+a(S,"Hope grounded in action",p=" in his closing message to readers.",e=" He also notes that renewable power is growing.",x=" The point is that evidence of real change gives grounds for hope.")
+S='the-tangled-tree'
+a(S,"Darwin's tree",p=" of descent with branches.",e=" It became an icon.",x=" Quammen uses it as the starting point for the book's argument.")
+a(S,"Carl Woese and the third domain",e=" Archaea include microbes living in hot springs.",x=" Bacteria and archaea look alike under a microscope but differ deeply in their chemistry, which only gene sequencing could reveal.")
+a(S,"Horizontal gene transfer",p=" and moves genes sideways.",x=" The pneumococcus experiment suggested that a trait could be transferred from dead cells to living ones, which is hard to square with a simple tree.")
+a(S,"Antibiotic resistance spreads fast",p=" among them.")
+a(S,"Symbiosis and Lynn Margulis",p=" in a cell.",x=" Her idea reframed evolution as including mergers.")
+a(S,"Viral DNA in our genome",p=" in human DNA.",e=" Such genes are about eight percent of the genome.",x=" Evidence shows ancient infections left genes that our bodies later put to use, making a viral gene part of normal reproduction.")
+a(S,"Scientists and their quarrels",p=" in science.",e=" Woese and Mayr clashed in print.",x=" Quammen shows that science is done by people with egos and rivalries, so progress depends on persistence as well as on evidence.")
+S='the-orchid-thief'
+a(S,"The arrest in Fakahatchee",p=" in Florida.",x=" Laroche argued that the Seminoles had rights to take the plants.")
+a(S,"A man of passing obsessions",p=" in turn.",e=" He once ran a nursery.",x=" His intensity fascinated her, and she writes that she envied how fully he committed to whatever he studied, even if only briefly.")
+a(S,"The ghost orchid",e=" It blooms only briefly, and almost nobody has seen it in the wild.",x=" Rarity made it valuable to collectors, and Orlean uses it to explore why people long for what they cannot easily have or keep.")
+a(S,"A history of orchid mania",e=" Many collectors were willing to pay for a single plant.",x=" The frenzy shows how desire can inflate value, and it places Laroche in a long line of obsessive collectors who risk everything.")
+a(S,"Tissue culture as a business idea",p=" for profit.",e=" Cloning promised endless plants from one.",x=" The plan mixed science, law and profit, and put legal rules about plants and tribal rights at the center of the case.")
+a(S,"Orlean's own longing",p=" for passion.",e=" She tramps through swamps beside him.",x=" Her search turns the book into a meditation on desire, suggesting that what people love defines them and gives their lives shape.")
+S='the-forest-unseen'
+a(S,"The mandala",p=" in Tennessee.",e=" The forest is part of the Cumberland Plateau.",x=" Looking closely at a small place reveals vast complexity, and the patch becomes a window on the whole forest and its history.")
+a(S,"The year as a story",p=" in the woods.",e=" Each chapter takes a date.",x=" The calendar frame shows how time shapes ecosystems, and that life in the forest follows cycles that humans rarely notice.")
+a(S,"Early flowers race the canopy",p=" each year.",x=" These plants use a short window to gather the energy they need for the year, before shade ends their growth, so timing is their survival strategy.")
+a(S,"Small animals matter",e=" Many live in a thimbleful of soil.",x=" Their work recycles nutrients that plants need, so the forest depends on small animals as much as on big trees, though they are rarely seen.")
+a(S,"Fungi and trees underground",p=" and exchange food.",e=" Each tree may be linked to many fungi.",x=" The unseen network shows that trees are connected, so the forest is better understood as a community than as a collection of individuals.")
+a(S,"Death feeds life",p=" in the forest.",e=" Mushrooms and beetles then move in.",x=" Death is part of the cycle that sustains life, and nothing in the forest is wasted, since each loss becomes a resource for other organisms and later plants.")
+a(S,"Attention as a practice",p=" and respect.",e=" He writes in notebooks.",x=" The book argues that attention is a form of respect, and that even a small patch can teach a great deal if one is patient and still.")
+S='the-wild-trees'
+a(S,"Coast redwoods, the tallest trees",e=" They live for more than a thousand years.",x=" Redwoods grow in a narrow band of foggy coast, and the scale of the trees makes them a natural wonder and a hard place to explore.")
+a(S,"Exploring the canopy",e=" The ropes held them hundreds of feet up.",x=" The method let scientists reach places no one had seen, and it turned climbing into a way to do real research in the crowns.")
+a(S,"A hidden world in the sky",p=" of redwoods.",e=" They also found small trees and huckleberry bushes growing there.",x=" The tree top is a separate habitat that had never been studied, and the finds show how much remained unknown even in famous forests.")
+a(S,"Finding Hyperion",e=" Hyperion's height was checked by climbers with tape.",x=" Measuring such a tree needs skill, because even climbers can misjudge height, and the secrecy shows the tension between discovery and preservation.")
+a(S,"Obsession and risk",e=" Preston also climbs, afraid, with them.",x=" The danger is part of the attraction, and it shows how strongly a discovery can capture people and shape their choices and friendships.")
+a(S,"Why the canopy matters",e=" Redwoods also store large amounts of carbon.",x=" Knowing what lives in the canopy strengthens the argument for saving the trees, so the story links curiosity and conservation in one narrative.")
+S='the-end-of-nature'
+a(S,"Nature is no longer separate",e=" He called it the end of nature.",x=" The idea of wild nature, untouched by people, can no longer hold, and McKibben sees this as a deep change in how we should think about our place.")
+a(S,"The greenhouse effect explained",x=" The data showed a clear and growing trend, and McKibben explains the science in simple terms so readers can follow his warning without a background.")
+a(S,"A personal meaning of nature",e=" He felt something had been lost there.",x=" The personal angle makes the argument emotional as well as scientific, so that readers feel the loss and not just understand it.")
+a(S,"Why the change feels like a loss",e=" Weather itself now carries human fingerprints.",x=" The wild once seemed beyond human control, so losing that independence gives a sense of diminished awe, which he regards as a real cost.")
+a(S,"Technological fixes will not be enough",p=" to the problem.",e=" He warns of side effects.",x=" He sees such fixes as treating symptoms, and believes the root problem is the scale of human consumption and our wish to control everything.")
+a(S,"A call for restraint",p=" in daily life.",e=" He argues for a humbler approach to the world.",x=" Restraint is a choice that preserves some independence for nature, and he presents it as a moral responsibility that falls on ordinary people.")
+a(S,"An early warning",e=" Few people were then discussing it.",x=" Its predictions have largely proved right, and it stands as an example of how early warnings can go unheeded for decades.")
+S='the-greatest-show-on-earth'
+a(S,"Evolution as fact, not just theory",x=" He wants readers to see that the case rests on many independent lines of evidence.")
+a(S,"Artificial selection as a model",e=" Dogs vary from the Chihuahua to the Great Dane.",x=" If human choices can change organisms so much, natural selection over millions of years can do far more, and the difference is only who selects.")
+a(S,"Evolution in the lab",x=" Dawkins calls this lab experiment a vivid example of evolution unfolding before our eyes.")
+a(S,"Guppies and predators",e=" They compared the fish after years.",x=" Where predators were present, guppies matured earlier and had duller colors, and the change within a human lifetime shows selection at work.")
+a(S,"Dating the past",p=" for rocks and fossils.",e=" The half-lives run from thousands to billions of years.",x=" The agreement among independent methods gives confidence in the result, and it shows that there was enough time for evolution to produce the diversity we see.")
+a(S,"Fossils and the whale story",p=" who walked on land.",e=" Each fossil has a more streamlined body than the last.",x=" The fossils appear in the predicted order, and they show intermediate forms that some people once insisted did not exist.")
+a(S,"Bodies as evidence",p=" and its history.",e=" The same nerve loops around an artery in many animals.",x=" A designer would hardly do this, but history explains it, since animals were modified from earlier forms and not built from scratch.")

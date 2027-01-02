@@ -1,0 +1,18 @@
+export default [
+["uberland","The independent contractor bargain","p","Uber sold drivers freedom and flexibility while managing nearly every part of their work."],
+["uberland","Earnings claims versus what drivers made","p","Uber's pay promises drew recruits in, but drivers' actual take-home income often fell short."],
+["uberland","Ratings as discipline","p","Customer star ratings work as invisible management that drivers cannot easily contest."],
+["uberland","Information asymmetry","p","The company sees demand, routes and fares in full, while drivers see only fragments."],
+["uberland","Information asymmetry","e","Rosenblat shows that Uber knew rider demand and destinations in advance and often withheld them, so a driver could not tell why a trip paid poorly or exactly when a change in pay rates applied."],
+["uberland","Courts and regulators push back","p","Drivers fought to be classed as workers rather than contractors, and in some places they won."],
+["trade-wars-are-class-wars","Germany's wage restraint","p","German labor reforms held down worker pay and handed the country a large export advantage."],
+["trade-wars-are-class-wars","Germany's wage restraint","e","The book points to the early-2000s Hartz labor reforms under Chancellor Gerhard Schroeder, which kept German wage growth low for years and helped the country build very large trade surpluses within the euro area."],
+["empire-of-cotton","War capitalism before the factories","p","Early cotton wealth rested on violence and theft of land and labor, not on free exchange."],
+["empire-of-cotton","Manchester and the factory revolution","p","Mechanization in Lancashire created a new kind of work, run by steam and clocks."],
+["empire-of-cotton","The American South supplies the fiber","e","Beckert notes that after the 1790s US cotton output exploded, and by the eve of the Civil War roughly four million enslaved people worked a crop that made up well over half of all US exports to the world."],
+["empire-of-cotton","The cotton famine and the search for new sources","e","Beckert describes how the Union blockade and the war from 1861 starved Lancashire mills of cotton, leaving many workers jobless, and pushed Britain to expand cotton growing in India and in Egypt."],
+["the-moral-consequences-of-economic-growth","The 1920s and the immigration law","p","Slow, uncertain growth after World War I fed nativism and closed the door to newcomers."],
+["the-moral-consequences-of-economic-growth","Postwar boom and civil rights","e","Friedman links the sustained prosperity of the 1950s and 1960s to the civil rights laws of the mid-1960s and the 1965 Immigration Act, which ended the older national-origins quotas that had favored northern Europeans."],
+["the-moral-consequences-of-economic-growth","Weimar Germany and the Great Depression","p","Economic collapse can destroy a democracy by making citizens desperate for order."],
+["the-moral-consequences-of-economic-growth","Stagnant incomes today","e","Friedman notes that for most Americans real incomes have grown slowly since the early 1970s, with gains going mostly to the top, and he warns that this stagnation could eventually erode the openness earlier growth helped create."],
+];

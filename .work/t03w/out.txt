@@ -1,0 +1,5 @@
+t-03.new.jsonl:48 everybody-writes "Orwell's rules".p length 45 (want 60-170): Plain, short words beat jargon and pompo
+t-03.new.jsonl:49 they-ask-you-answer "The Big 5 topics".p length 52 (want 60-170): Five kinds of questions drive most buyin
+t-03.new.jsonl:50 cashvertising "Social proof".p length 51 (want 60-170): People follow what many others like them
+t-03.new.jsonl:50 cashvertising "Scarcity".p length 58 (want 60-170): Limited supply makes things seem more de
+4 PROBLEMS

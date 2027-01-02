@@ -1,0 +1,15 @@
+export default [
+["winner-take-all-politics","Business organizes in the 1970s","p","Corporate interests built a powerful, well-funded lobbying machine in Washington."],
+["winner-take-all-politics","Drift: letting rules go stale","p","Inequality grew as lawmakers declined to update old rules for a changed economy."],
+["the-race-between-education-and-technology","The race idea","e","Goldin and Katz show that in the decades when American schools expanded faster than technology raised the demand for skill, the college wage premium shrank, and when schooling growth slowed, the premium grew."],
+["the-race-between-education-and-technology","The high school movement","e","Goldin's research shows that high school graduation among American youth rose from under ten percent in 1910 to about half by 1940, driven by local communities building free, open public high schools."],
+["the-race-between-education-and-technology","The GI Bill and the postwar college boom","e","After the Servicemen's Readjustment Act of 1944, veterans flooded into American colleges, and by 1947 they made up about half of all admissions, filling campuses that had been far smaller before the war."],
+["exorbitant-privilege","Sterling gives way to the dollar","e","Eichengreen shows that the dollar overtook the pound as the leading reserve currency in the mid-1920s, even though London was still the financial center, and that the pound's 1956 Suez crisis later hammered sterling further."],
+["exorbitant-privilege","De Gaulle's challenge in the 1960s","e","Charles de Gaulle's France in the mid-1960s demanded gold in exchange for dollars it held, challenging the Bretton Woods system and voicing irritation at the privilege America enjoyed as issuer of the world's money."],
+["exorbitant-privilege","Euro and renminbi as challengers","e","The euro lacks a common treasury and a unified government bond market, as the eurozone debt crisis showed, while China's renminbi is held back by capital controls, so neither yet offers the dollar's openness."],
+["the-great-risk-shift","From pensions to 401(k)s","p","Retirement security moved from employers to individual workers and their investment choices."],
+["the-great-risk-shift","Job security eroded","p","Layoffs spread to the middle class and to white-collar workers once thought safe."],
+["the-great-risk-shift","Job security eroded","e","Hacker describes how, from the 1980s on, corporate downsizing ended the unspoken promise of lifetime employment even for professionals, as large companies cut jobs to satisfy investors and raise profits."],
+["the-fissured-workplace","Why firms fissure","e","Weil argues that since the 1980s, financial markets rewarded firms for shedding assets and employees to lift returns, while information technology made it easier to monitor far-flung contractors and franchisees."],
+["the-fissured-workplace","Enforcing at the top","p","Hold the lead firm accountable, and compliance can flow down through the network."],
+];

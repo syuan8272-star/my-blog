@@ -1,0 +1,27 @@
+import fs from 'node:fs';
+const R=[
+["'ambulance'],\n['Staying","'ambulance arriving scene'],\n['Staying"],
+["'Barcode',[","'Universal Product Code',["],
+["['Bales',","['Tied in bales',"],
+["Only healthy people give, so the gift is safe.","x"],
+["They catch sticks, leaves, and trash, like a big kitchen strainer. Only small bits get through to the next step.","They catch sticks, leaves, and trash, like a big kitchen strainer. Only small bits get through to the next step."],
+["'Electrical grid',[","'Electric power transmission',["],
+["['A big push for a long trip',","['A big push, a long trip',"],
+["'Sewage treatment',[","'Wastewater treatment',["],
+["'Air traffic control',[","'Air traffic controller',["],
+["'Traffic light',[","'Road traffic control',["],
+["'Banknote',[","'Security printing',["],
+["'Coin',[","'Mint (facility)',["],
+["'Automated teller machine',[","'Cash machine',["],
+["'Lottery',[","'Lottery machine',["],
+["'Fingerprint',[","'Fingerprint recognition',["],
+["'Photo finish',[","'Finish line',["],
+["'How can a camera tell who won a very close race?'","'What lets a camera pick the winner of a tight race?'"],
+["['A later visit from the real germ',","['When the real germ comes',"],
+["['Boosters',","['Booster shots',"],
+["['Matching',","['Making a match',"],
+["['Monitors',","['Watching the numbers',"],
+["'supercomputer'],","'supercomputer room'],"],
+["'Water treatment',[","'Water purification',["],
+];
+for(const f of ['b1','b2','b3','b4','b5']){let s=fs.readFileSync(f+'.mjs','utf8');for(const [a,b] of R)if(b!=='x')s=s.split(a).join(b);fs.writeFileSync(f+'.mjs',s);}

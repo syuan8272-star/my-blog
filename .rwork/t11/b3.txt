@@ -1,0 +1,119 @@
+r11-rust-shooting-halyna-hutchins-2021
+Rust shooting incident
+The Prop Gun That Was Supposed to Be Safe
+A rehearsal on a New Mexico western set ended with a cinematographer dead and a movie star facing a criminal trial.
+On October 21, 2021, cinematographer Halyna Hutchins was fatally shot on the set of the film Rust near Santa Fe, New Mexico, when a prop revolver held by Alec Baldwin discharged a live round.
+The western Rust was being shot at the Bonanza Creek Ranch, outside Santa Fe, New Mexico, in October 2021. On the afternoon of Thursday, October 21, the crew was in a small church set, preparing a scene in which Alec Baldwin's character draws a revolver. Baldwin, who was also a producer, was rehearsing with a Pietta replica of an 1873 Colt.
+
+The assistant director, Dave Halls, picked up the gun from a cart and handed it to Baldwin, calling it a cold gun, meaning it held no live rounds, according to the sheriff's report. It went off. The bullet struck Halyna Hutchins, the 42-year-old director of photography, and passed through her body to hit the director, Joel Souza, in the shoulder. Hutchins was flown to a hospital in Albuquerque and died.
+
+Investigators found that live ammunition had been on the set. The armorer, Hannah Gutierrez-Reed, aged 24 and working on only her second major film, became the focus of the inquiry. The New Mexico workplace safety agency fined the production company and cited serious lapses. Halls later agreed to a plea deal for negligent use of a deadly weapon, and received a suspended sentence.
+
+Gutierrez-Reed was convicted of involuntary manslaughter in March 2024 and sentenced to 18 months in prison. Baldwin was charged in January 2024, and he said he had not pulled the trigger. His trial began in July 2024 but a judge dismissed the case after finding that prosecutors had failed to disclose evidence about the ammunition. Hutchins's husband settled a lawsuit, and the film was completed with him as an executive producer.
+
+The case pushed some productions to ban real firearms on set, and it left open how far responsibility reaches up the chain.
+=====
+r11-hollywood-double-strike-2023
+2023 Writers Guild of America strike
+Hollywood Went Dark for Almost Half a Year
+Writers and then actors walked out together in 2023 over streaming pay and artificial intelligence, the first double strike since 1960.
+In 2023 the Writers Guild of America struck from May 2 to September 27, and SAG-AFTRA struck from July 14 to November 9, shutting down most of Hollywood's film and television production.
+On May 2, 2023, about 11,500 screenwriters in the Writers Guild of America stopped work. They said that streaming had cut their income. Residuals, the payments writers receive when shows are rerun, had shrunk, and smaller writing teams and shorter seasons had left many writers with less work. They also demanded limits on studios using artificial intelligence to write or rewrite scripts.
+
+On July 14, the actors' union, SAG-AFTRA, with about 160,000 members, joined them after its talks with the studios collapsed. It was the first time since 1960 that both unions struck at once, when Ronald Reagan led the actors' guild. Stars including Fran Drescher, the union's president, walked picket lines in New York and Los Angeles.
+
+The effects spread fast. Late-night and talk shows went dark, film releases were postponed, and the actors could not promote the summer's big films. The cast of Oppenheimer walked out of its London premiere as the strike began, though both that film and Barbie did well in cinemas. Studios and the union argued about whether a digital double of an actor could be used without payment.
+
+The writers reached a deal on September 24, and the strike ended on September 27 after 148 days, with minimum staffing rules and limits on AI use. The actors settled on November 9, after 118 days, winning a bonus tied to streaming success and consent rules for digital replicas.
+
+The Milken Institute estimated the losses to the California economy at about 6.5 billion dollars. The deals left open the question of how much of Hollywood would be automated, and whether the contracts had kept pace with the technology.
+=====
+r11-elena-ferrante-unmasked-2016
+Elena Ferrante
+The Man Who Tried to Unmask Elena Ferrante
+In 2016 an Italian reporter followed the money to claim the identity of the author who had hidden for 25 years.
+On October 2, 2016, journalist Claudio Gatti published an article naming a Rome translator as the likely author behind the pen name Elena Ferrante. The claim drew angry criticism.
+Elena Ferrante published her first novel, Troubling Love, in 1992, and she refused to do interviews or appear in public. In a letter to her publishers, she wrote that books, once written, have no need of their authors. Her Neapolitan Novels, beginning with My Brilliant Friend in 2011, sold millions of copies and made her one of the most admired novelists in the world.
+
+On October 2, 2016, the investigative journalist Claudio Gatti published an article in Italy's Il Sole 24 Ore and in the New York Review of Books, and in the German and French press. He had examined property records and the payments made by Ferrante's publishing house, Edizioni E/O. He said that the money suggested that the author was Anita Raja, a Rome-based translator of German literature and the wife of the novelist Domenico Starnone.
+
+The reaction was loud. Many writers and readers said that Gatti had invaded her privacy and that the article was about money and not about books. Others said a public figure had no right to hide. Neither the translator nor Starnone publicly confirmed the claim.
+
+Ferrante had told interviewers years before, by email, that anonymity gave her freedom. A computer analysis of writing style by Italian researchers also pointed toward Starnone, but the results stayed contested.
+
+Ferrante's books were made into an HBO series in 2018. Her identity has never been confirmed, and the debate about whether a reader is owed an author's name is still open.
+=====
+r11-fifty-shades-fanfiction-bestseller-2012
+Fifty Shades of Grey
+How Twilight Fan Fiction Sold 100 Million Copies
+A London television executive wrote a romance online under a pen name, and a small Australian press turned it into the fastest-selling paperback in history.
+E. L. James began Fifty Shades of Grey as online fan fiction in 2009. Published as a book in 2011 and 2012, the trilogy sold more than 100 million copies worldwide by 2015.
+Erika Leonard was a television executive in West London, a mother of two, when she began writing fan fiction inspired by Stephenie Meyer's Twilight vampire series. She posted it online in 2009 as Master of the Universe, under the pen name Snowqueens Icedragon. She said that she had been encouraged by readers who wrote in with comments.
+
+She revised the story, removed the Twilight characters and renamed it Fifty Shades of Grey, writing as E. L. James. In 2011 a small Australian publisher, The Writers' Coffee Shop, brought it out as an e-book and print-on-demand paperback. Word of mouth on blogs and book clubs, as well as e-readers that allowed readers to buy privately, helped it spread.
+
+In March 2012 Vintage Books, part of Random House in the United States, bought the rights and published the trilogy in mass-market editions. It reached number one on the New York Times bestseller list, and the series was said to have passed Harry Potter as the fastest-selling paperback in British history, according to the book sales tracker Nielsen BookScan. The story of a college graduate and a rich, controlling businessman split critics, with some calling it poorly written and others saying it got women talking about desire.
+
+By 2015, the trilogy had sold more than 100 million copies, according to its publisher, and had been translated into 50 languages. A film with Dakota Johnson and Jamie Dornan opened in February 2015 and earned more than 570 million dollars worldwide. Sales of sex toys and bondage gear were reported to have risen, and libraries in some places pulled the books.
+
+The book's rise showed that publishers had underrated a huge market, and that self-published writing could outrun traditional marketing.
+=====
+r11-banana-duct-tape-art-basel-2019
+Comedian (artwork)
+The Banana Taped to a Wall That Sold for 120000 Dollars
+A fruit stuck up with duct tape drew crowds at Art Basel Miami Beach in 2019, and then a performance artist ate it.
+In December 2019, at Art Basel Miami Beach, Maurizio Cattelan showed Comedian, a banana duct-taped to a wall. Two editions sold for 120,000 dollars each, and a visitor ate the fruit.
+The Italian artist Maurizio Cattelan had a reputation for pranks. He had made a solid gold toilet for the Guggenheim and a sculpture of the Pope struck by a meteorite. At Art Basel Miami Beach in December 2019, the Perrotin gallery exhibited his latest work, Comedian. It was a real banana attached to a wall with a piece of silver duct tape.
+
+The work came in an edition of three plus two artist's proofs. The first two editions sold for 120,000 dollars each, and a third was priced at 150,000 dollars. The purchaser received a certificate of authenticity, with instructions: the banana could be replaced when it rotted, and the tape should be put up at a set height. The gallery said it sold out quickly, and crowds queued to take photos.
+
+On the last day of the fair, December 7, the performance artist David Datuna walked up, pulled the banana off the wall and ate it in front of the crowd. He called his act Hungry Artist. The gallery replaced the fruit, and Datuna was not charged, though the gallery took the work down that day because of the crowds.
+
+Comedian returned to the news in November 2024, when the third edition was sold at Sotheby's in New York for 6.24 million dollars to the cryptocurrency entrepreneur Justin Sun. Sun said that he would eat the banana, and on November 29 he did it at a press event in Hong Kong, calling it more delicious than other bananas.
+
+Critics have argued about whether the work is a joke about the art market or a symbol for it. The fruit is what is sold, and the idea is what is owned.
+=====
+r11-floating-piers-lake-iseo-2016
+The Floating Piers
+The Golden Path That Let 1.2 Million People Walk on Water
+Christo's yellow walkway over an Italian lake took 46 years to realise and drew huge crowds in just two weeks.
+From June 18 to July 3, 2016, The Floating Piers let visitors walk on a saffron-coloured fabric path over Lake Iseo in northern Italy. About 1.2 million people came, and entry was free.
+Christo Vladimirov Javacheff first dreamed of walking on water in 1970, when he and his wife Jeanne-Claude proposed a walkway across the Rio de la Plata in South America. The plan failed, and so did a second in Japan. It was finally built in 2016 on Lake Iseo in Lombardy, northern Italy, after Christo, then 80, sought a new site.
+
+The installation was about 3 kilometres long. It used 220,000 high-density polyethylene cubes, attached to each other to make floating docks, covered with 70,000 square metres of shimmering yellow fabric. Walkways joined the shore at Sulzano with the island of Monte Isola and then the small island of San Paolo. The fabric changed colour in the light, from gold to orange to red.
+
+It opened on June 18, 2016, and stayed open day and night at no charge. Visitors were invited to take off their shoes, and many did. The first weekend, so many people came that authorities closed access for hours, and trains and roads were jammed. The town of Sulzano, with fewer than 2,000 residents, received tens of thousands of visitors a day.
+
+By July 3 about 1.2 million had crossed. The artist said that the project would be paid by selling his drawings, as all of his works were, and that he took no sponsorship. Afterwards the materials were recycled. Critics described it as being as much about the crowd as the lake.
+
+Jeanne-Claude had died in 2009, and Christo died in May 2020, so the project was one of the last they had conceived together. What remained afterwards was a memory: the fabric warm underfoot and the water swaying beneath it.
+=====
+r11-slumdog-millionaire-oscars-2009
+Slumdog Millionaire
+A 15 Million Dollar Film Shot in Mumbai Swept the Oscars
+A British director and an Indian composer won eight Academy Awards for a game show story set in the slums of Mumbai.
+At the 81st Academy Awards on February 22, 2009, Slumdog Millionaire won eight Oscars, including Best Picture and Best Director for Danny Boyle. A. R. Rahman won two for its music.
+Slumdog Millionaire was based on Q and A, a 2005 novel by the Indian diplomat Vikas Swarup. Screenwriter Simon Beaufoy turned it into the story of Jamal Malik, an orphan from a Mumbai slum who is one question away from winning the Indian version of Who Wants to Be a Millionaire. The police suspect him of cheating, and he explains how each answer came from his life.
+
+The director was Danny Boyle, who shot it in Mumbai in 2007 on a budget of about 15 million dollars. Loveleen Tandan served as co-director for India, and much of the cast was made up of children from Mumbai's slums, including Azharuddin Ismail and Rubina Ali. Warner Independent Pictures planned to release it directly on DVD, but Fox Searchlight took it to the cinemas in November 2008.
+
+The film did well in the festivals and then in cinemas. It grossed about 378 million dollars around the world. At the Academy Awards on February 22, 2009, it won Best Picture, Best Director, Best Adapted Screenplay, Best Cinematography, Best Film Editing, Best Sound Mixing, Best Original Score and Best Original Song.
+
+A. R. Rahman, who wrote the music, won two awards, for the score and for the song Jai Ho, which he shared with the lyricist Gulzar. He said in his acceptance speech that he had chosen love over hate. The film's success came from a British crew, an Indian composer and a Mumbai cast.
+
+The response in India was mixed. Some critics felt that it showed poverty as spectacle, and others objected to the title. The child actors' living conditions drew press attention, and the producers said they had put money in a trust for them.
+=====
+r11-naatu-naatu-oscar-2023
+Naatu Naatu
+The Dance Filmed in a Ukrainian Palace Months Before the War
+An Indian film shot its most famous number in Kyiv in 2021, and two years later that song won an Oscar.
+On March 12, 2023, Naatu Naatu from the Telugu film RRR won the Oscar for Best Original Song, the first song from an Indian feature film to win. Its dance scene was filmed in Kyiv in 2021.
+RRR, a Telugu-language action epic set in 1920s British India, was directed by S. S. Rajamouli. It followed two fictional revolutionaries played by N. T. Rama Rao Jr. and Ram Charan, and its budget was reported to be about 72 million dollars. The film opened in March 2022 and grossed more than 150 million dollars around the world, with a notable run in Japan and the United States.
+
+The most talked about scene was Naatu Naatu, a dance number set at a party where the two heroes outdance two British men. The composer M. M. Keeravani wrote the music, Chandrabose the lyrics in Telugu, and Prem Rakshith choreographed it. The two actors danced in sync for more than four minutes, and the steps, including a hook step where they grip each other's shoulders, were copied online.
+
+The scene was filmed in August 2021 outside the Mariinskyi Palace in Kyiv, where the Ukrainian government had given permission. According to reports, the shoot took nearly 20 days and was completed during a lull in the pandemic. In February 2022, less than six months afterwards, Russia invaded Ukraine, and the filmmakers spoke of their concern for the local crew.
+
+The song won a Golden Globe in January 2023, and then on March 12 at the 95th Academy Awards it won Best Original Song, beating entries that included one by Lady Gaga and another by Rihanna. Keeravani and Chandrabose accepted the award. The same night, The Elephant Whisperers won the documentary short award, giving India two Oscars.
+
+The win made the Telugu film industry better known abroad, and it raised questions about why a huge film industry had waited so long for recognition.

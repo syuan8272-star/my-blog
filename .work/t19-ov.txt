@@ -1,0 +1,55 @@
+40|The oracle misread|e|+Herodotus tells it with the Greek reader in mind, who knew how Delphi's answers could cut both ways.
+40|The oracle misread|x|+Croesus never asked which empire the oracle meant, and the same wish that led him to cross the river kept him from checking.
+41|Messina, 1347|e|+Chroniclers said the sickness spread within weeks.
+41|Messina, 1347|x|+Quarantine laws appeared in several Italian cities soon after, a lesson learned at great cost.
+41|Florence, 1348|e|+He wrote that some citizens locked themselves away while others drank and joked.
+41|Florence, 1348|x|+Fear, not only disease, dissolved the family and civic duties that normally hold a city together.
+41|Scapegoats|x|+Fear looks for someone to blame, and the rumours of well-poisoning spread faster than any facts could correct them. Even a pope's public protest could not stop the killing.
+41|Labor shortage|x|=The plague shifted the balance between lord and peasant, and the higher pay and mobility won by workers contributed to long-term changes in the social order.
+42|An outcast's start|x|=Hardship taught him to build loyalty on merit and on shared risk, not on birth, and Weatherford sees the same mix of ruthlessness and loyalty running through his whole career.
+42|Breaking up the tribes|e|+These units became the building blocks of his army.
+42|Breaking up the tribes|x|=Mixing tribes weakened old rivalries and tied soldiers to the Khan and to their unit. Advancement by merit gave talented outsiders strong reasons to serve him loyally.
+42|Law and tolerance|e|+Weatherford says the same openness drew in scribes, translators and engineers from conquered lands.
+42|Law and tolerance|x|+Tolerance reduced resistance and attracted skilled people of every faith. It made the empire easier to run, and let ideas pass between traditions.
+42|The Mongol exchange|x|+Safe roads and common rules lowered the cost and risk of trade. Knowledge spread alongside goods, feeding developments in Europe, the Middle East and beyond.
+42|Retaliation at Otrar|e|+The killing of an envoy was an offence the Mongols treated as unforgivable.
+43|The Gracchi|x|=Once rivals could be killed with impunity, the old restraint in Roman politics lost its hold. Holland treats this as the opening of a long slide into civil war.
+43|Sulla marches on Rome|e|+The Senate and people were stunned by the sight of armed legions in the city.
+43|Sulla marches on Rome|x|+The precedent showed that armies loyal to their generals could overrule the Senate. After Sulla, ambitious men had a model for seizing power by force.
+43|The proscriptions|e|+Among the victims were men killed merely for owning property that others wanted.
+43|The proscriptions|x|=Legalised murder turned politics into a matter of life and death. Holland shows how terror and greed fed each other and left a legacy of fear in the Republic.
+43|Pompey and Crassus|x|=Their combined money, armies and popularity overshadowed the Senate. When the alliance broke down, two of the three men were set against each other in civil war.
+43|Crossing the Rubicon|e|+Crossing the boundary with an army was a crime under Roman law.
+44|Cyrus builds an empire|x|+Respecting local customs and gods made rule easier than constant repression. Persia's mix of power and tolerance made it a model empire in the eyes of the Greeks.
+44|The Ionian revolt|x|+The burning of Sardis gave Persia a motive to punish Athens. A provincial rebellion thus grew into a war between the great empire and the Greek mainland.
+44|Marathon|e|+Persian losses were counted in the thousands, according to Herodotus, who gives about 6,400.
+44|Thermopylae|e|+The Greeks delayed the advance of Xerxes for several days.
+44|Thermopylae|x|+The delay allowed the Greek fleet to prepare and made the Spartan stand legendary. Holland dwells on the courage of the men and on the cost of that last stand.
+44|Salamis|x|+Cramped waters cancelled out Persia's superior numbers. The victory saved Greece and set Athens on the path to naval power and empire, as Holland shows.
+45|The meeting at Tarsus|e|+Plutarch says the city seemed to empty as people crowded to the river bank.
+45|The meeting at Tarsus|x|+The display was diplomacy as theatre. By staging a spectacle she showed Egypt's wealth and set the terms of the alliance before the first word was spoken.
+45|The Donations of Alexandria|x|+The gesture secured her position, but it also alarmed Rome. Octavian turned the proclamation into propaganda that helped start the war.
+45|Actium and the end|x|+The victors wrote the history, so Roman writers cast her as a seductress and a threat. Schiff reminds us that most surviving accounts come from her enemies.
+46|Cannae and the fall of Carthage|x|+Rome's recovery from total defeat is Polybius's proof of its system, and Scipio's tears show he understood that every empire, Rome included, eventually falls.
+47|The real Martin returns|e|+The village had been fooled for three years.
+48|The prison book|e|+Marco had returned to Venice only three years before his capture.
+48|Paper money|e|+The system impressed him as a kind of alchemy.
+48|Black stones that burn|e|+He seems to find the habit worth recording.
+48|Black stones that burn|x|+To a Venetian used to wood, coal was a novelty worth a paragraph. Such small, checkable details are among the book's most reliable evidence of what he actually saw.
+48|Quinsai|x|+His awe gave Europeans a sense of the scale of Chinese cities. Skeptics note that he omits tea and the Great Wall, which keeps the debate over his visit alive.
+49|Mehmed's ambition|x|=Controlling the strait tightened the noose before the siege even began. Crowley shows a ruler who planned for years and understood that supply and sea power mattered as much as guns.
+49|Orban's cannon|e|+It needed dozens of oxen to move.
+49|The chain and the greased logs|x|=The move forced the defenders to stretch their thin forces along the harbour walls as well. It showed Mehmed's imagination and willingness to improvise to beat a fixed defence.
+49|Giustiniani and the defenders|x|=Skilled leaders and strong walls let the few hold off the many for weeks. When Giustiniani was wounded in the final assault, the defence faltered and the line began to break.
+49|The final assault|x|+The fall ended the Byzantine Empire and made the city the Ottoman capital. Crowley presents the last hours as a mixture of courage, chaos and fatal luck.
+50|A dome without centering|x|+Each ring supported the next while the mortar set, so no wooden framework was needed. The method saved huge amounts of timber and made the impossible dome buildable.
+50|The ox-hoist|e|+The hoist was admired across Italy.
+50|The ox-hoist|x|+Building a dome required logistics as much as design. The hoist let work proceed quickly and safely, and it became an inspiration for later engineers.
+41|Florence, 1348|p|=Boccaccio's eyewitness account of Florence shows how fear of the plague broke ordinary social ties.
+42|An outcast's start|p|=Temujin's harsh youth, abandoned by his clan on the steppe, shaped the leader he later became.
+43|Sulla marches on Rome|p|=In 88 BC a Roman general turned his army against the city itself, and set a lasting precedent.
+45|The bed sack|p|=In 48 BC Cleopatra reached Julius Caesar by an unusual and very risky route.
+45|The meeting at Tarsus|p|=In 41 BC Cleopatra arrived to meet Mark Antony in a carefully staged diplomatic spectacle.
+46|Funerals and ambition|p|=Roman customs turned family honour into a spur for public service and courage in war.
+48|Black stones that burn|p|=Marco noticed that people in northern China burned a black rock, coal, for heat and for bathing.
+49|The final assault|p|=On 29 May 1453 the city fell after a long night of attack by the sultan's army.

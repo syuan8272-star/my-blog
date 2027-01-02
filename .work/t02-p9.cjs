@@ -1,0 +1,22 @@
+module.exports=[
+["the-introvert-advantage","Introversion is about energy","x","Her advice is to schedule recovery time."],
+["the-introvert-advantage","Introverts are not simply shy","e","Laney separates the two, noting that some extroverts are shy and some introverts are very at ease in groups. By her estimate introverts make up roughly 25 to 40 percent of people.","r"],
+["the-introvert-advantage","Arousal and the stimulation sweet spot","e","Eysenck's idea, from the 1960s, links this to the brain's arousal system, which she uses to explain why introverts retreat from busy rooms."],
+["the-introvert-advantage","Make introversion work in relationships","e","She suggests agreeing on a signal or a set quiet period, so that the introvert returns to the conversation afterward."],
+["the-introvert-advantage","Make introversion work in relationships","x","Explaining it plainly turns withdrawal into a predictable, harmless pattern and protects both people's feelings."],
+["overcoming-dyslexia","Unexpected reading difficulty","x","Seeing that gap early points to a specific, treatable reading problem instead of a character flaw."],
+["overcoming-dyslexia","It is a sound problem, not a vision problem","x","Seeing letters backward is not the issue, so training the eyes does not help; training sound awareness does."],
+["overcoming-dyslexia","It does not go away","e","Many of those students became accurate readers only with great effort, and they stayed slow compared with peers."],
+["overcoming-dyslexia","It does not go away","x","Early identification matters more than hoping the problem will fade, and slow reading in adulthood is the usual leftover sign."],
+["overcoming-dyslexia","Teach it explicitly","e","The children, aged six to nine, were tested again a year later, and the changes lasted."],
+["overcoming-dyslexia","Time is the dyslexic's enemy","e","She notes that students such as medical and law students often need extra time on exams because reading speed, not knowledge, holds them back."],
+["overcoming-dyslexia","Time is the dyslexic's enemy","x","Timed tests measure reading speed on top of understanding. Extra time removes that unfair factor, so the score shows what the student knows."],
+["the-out-of-sync-child","Sensory integration","x","A child who seems disobedient may simply be overwhelmed, and the fix is to adjust the environment, not to punish."],
+["the-out-of-sync-child","The hidden senses","x","A child who slumps, spins or crashes may be trying to feel where the body is, and a lack of that signal makes sitting still hard."],
+["the-out-of-sync-child","Under-responsive and sensory-seeking children","e","She says such children may also seem tired, unresponsive or very active."],
+["the-out-of-sync-child","Under-responsive and sensory-seeking children","x","If the brain needs more signal to feel the body, the child makes more of it, so the behavior is a search for sensation and not defiance or carelessness."],
+["the-out-of-sync-child","Praxis and motor planning","x","Planning a movement depends on a good body map. When the map is poor, even simple tasks take much conscious effort, so the child may avoid them or tire quickly."],
+["the-out-of-sync-child","The sensory diet","x","Just as meals keep the body fed, regular input keeps the nervous system regulated. Scheduling it ahead avoids the build-up that ends in a meltdown."],
+["the-pattern-seekers","Many kinds of systems","e","He adds that the same drive explains why some people love grammar rules, repair engines, or arrange collections in strict order."],
+["the-pattern-seekers","Disability and difference","x","A trait that disables in one setting may be an asset in another. Adjusting environments helps people use their strengths, which benefits everyone."]
+];

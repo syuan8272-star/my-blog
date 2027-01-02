@@ -1,0 +1,18 @@
+import fs from 'fs';
+const R=(f,a,b)=>{let s=fs.readFileSync(f,'utf8'); if(!s.includes(a)) console.log('MISSING',a); fs.writeFileSync(f,s.replace(a,b));};
+R('c1.mjs','"Seasons","Season"','"Seasons","Axial tilt"');
+R('c1.mjs','"Weather forecasting"','"Numerical weather prediction"');
+R('c1.mjs','"supercomputer"','"supercomputer room"');
+R('c1.mjs','"Every year brings','"Every year brings');
+R('c1.mjs','Each year brings warm summers','Each year brings warm summers');
+R('c1.mjs','"Not about distance","Many people think summer is when we are closer to the sun, but that is not it.','"Not about distance","Many people think summer is when we are closer to the sun, but that is not it at all.');
+R('c2.mjs','"Northern lights","Aurora"','"Northern lights","Aurora borealis"');
+R('c2.mjs','"Thermometer","Thermometer"','"Thermometer","Mercury-in-glass thermometer"');
+R('c2.mjs','"Lightning rod","Lightning rod"','"Lightning rod","Lightning protection system"');
+R('c2.mjs','Most of the time you can\'t see it. The vapor floats along with the rest of the air.','Most of the time you can\'t see it. The vapor floats along with the rest of the air, mixed in like sugar in tea.');
+R('c3.mjs','"radiosonde"','"radiosonde instrument"');
+R('c3.mjs','Between one','Between one');
+R('c4.mjs','"Contrail","Contrail"','"Contrail","Condensation trail"');
+R('c4.mjs','"Why they look like they fan out"','"Why they seem to fan out"');
+R('c4.mjs','"Cloud at the top of each wave"','"Clouds on the wave crest"');
+R('c5.mjs','"Whiteout","Snow in the air','"A whiteout","Snow in the air');

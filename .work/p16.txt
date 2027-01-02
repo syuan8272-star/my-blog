@@ -1,0 +1,40 @@
+a9.txt|Statistical categories are not people|x+|Averages hide the movement.
+a9.txt|Housing costs and land restrictions|e+|Sowell blames the laws, not developers.
+a9.txt|Housing costs and land restrictions|x+|Limiting supply while demand grows raises prices, and blaming speculators misses the legal barriers that created the scarcity in the first place.
+a9.txt|Rent control and shortages|x+|Price is a signal to suppliers, and a ceiling silences it, so owners stop maintaining or building.
+a9.txt|Disparities don't prove discrimination|x+|Treating every gap as proof of bias overlooks other causes.
+a9.txt|Geography and economic outcomes|x+|Poverty is often blamed on exploitation when the map explains more.
+a9.txt|Prices measure scarcity|x+|Higher prices trigger searches for new supplies.
+a9.txt|People are the ultimate resource|x+|Substitution turns apparent scarcities into non-problems.
+a9.txt|Food and famine fears|e+|Hunger fell as well.
+a9.txt|Food and famine fears|x+|Farmers respond to incentives with better techniques, and forecasts based on fixed yields ignored that response entirely.
+a9.txt|Pollution and health trends|e+|Simon saw this as progress.
+a9.txt|Pollution and health trends|x+|Wealth lets people afford cleaner technology, so trends in the data contradict the story that everything is getting worse.
+a9.txt|Freedom and institutions|e+|The difference showed in output.
+a9.txt|Freedom and institutions|x+|Resources are not enough by themselves, and institutions that reward invention make the human resource productive.
+a9.txt|Conventional wisdom|x+|Familiar ideas shape policy long after conditions change.
+a9.txt|Private affluence, public squalor|x+|The balance between private and public spending is wrong.
+a9.txt|The dependence effect|x+|Producing more to satisfy such wants does not necessarily raise welfare.
+a9.txt|Social balance|e+|Roads were his example.
+a9.txt|Social balance|x+|Public investment supports private life, and underfunding it limits the benefits of private wealth.
+a9.txt|Producing for its own sake|e+|Galbraith pressed the point.
+a9.txt|Producing for its own sake|x+|Goals that suit a poor society fit a rich one less, so the measure of success needs to change.
+a9.txt|Insecurity and income support|e|Galbraith discussed guaranteed minimum incomes and unemployment benefits, arguing that an affluent society could afford them and thereby remove the fear of destitution that keeps people from taking risks.
+a9.txt|Insecurity and income support|x+|A society wealthy enough to avoid hunger can do so, and security lets freedom and productivity coexist.
+a9.txt|Paying to skip the line|x+|Selling places changes what the hearing means.
+a9.txt|The fairness objection|e+|Poverty shapes the choice.
+a9.txt|The fairness objection|x+|The choice may look voluntary but be driven by need.
+a9.txt|The corruption objection|e+|A bought honor is no honor.
+a9.txt|The corruption objection|x+|Selling something can destroy the very value that made it worth having.
+a9.txt|The Haifa day-care fine|x+|Even removing the fine later did not bring parents back.
+a9.txt|Hunting permits and incentives|x+|It poses the question of what we gain and what we lose.
+a9.txt|What we want a society to be|e+|Such debates are rare.
+a9.txt|What we want a society to be|x+|Choosing where markets belong is a matter of values, not only of efficiency.
+a9.txt|The phishing equilibrium|x+|Honest firms lose to dishonest ones, so deceit spreads.
+a9.txt|The Cinnabon smell|e+|It works on appetite directly.
+a9.txt|The Cinnabon smell|x+|A customer who came for something else leaves with some.
+a9.txt|Credit cards and advertising|e+|Fine print hides costs.
+a9.txt|Credit cards and advertising|x+|Consumers cannot evaluate every offer, and sellers profit from that.
+a9.txt|The savings and loan fiasco|x+|The owners had every reason to take risk and few to be prudent.
+a9.txt|Rating agencies and 2008|x+|Trust in labels was exploited by those meant to verify them.
+a9.txt|Stories and the limits of reason|x+|Skepticism is therefore valuable but costly to practice.

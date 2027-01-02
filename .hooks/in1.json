@@ -1,0 +1,52 @@
+[
+ {
+  "slug": "01-spartacus-vesuvius-escape",
+  "file": "src/data/stories/01-1.jsonl",
+  "old_hook": "Surrounded on a volcano with only one path down, rebel gladiators wove ropes from vines and slid down cliffs to ambush the Roman army from behind."
+ },
+ {
+  "slug": "01-kadesh-ramesses-ambush",
+  "file": "src/data/stories/01-2.jsonl",
+  "old_hook": "Fed false news by two spies, Ramesses II marched into a Hittite trap and nearly lost his army—then carved the battle as his greatest victory."
+ },
+ {
+  "slug": "02-mansa-musa-hajj",
+  "file": "src/data/stories/02-1.jsonl",
+  "old_hook": "A West African king's pilgrimage to Mecca reportedly dumped so much gold in Cairo that prices were still wrecked a dozen years later."
+ },
+ {
+  "slug": "02-anne-boleyn-swordsman",
+  "file": "src/data/stories/02-3.jsonl",
+  "old_hook": "Anne Boleyn was executed with a sword, not an axe, because the king arranged a special French swordsman for her."
+ },
+ {
+  "slug": "03-vasa-maiden-voyage",
+  "file": "src/data/stories/03-2.jsonl",
+  "old_hook": "Sweden's mightiest warship sailed for barely a mile before a gust of wind sent her to the bottom, in front of a cheering crowd."
+ },
+ {
+  "slug": "08-antwerp-diamond-heist",
+  "file": "src/data/stories/08-1.jsonl",
+  "old_hook": "Thieves emptied 123 vault boxes in the world's diamond capital and were caught because one dumped a sandwich."
+ },
+ {
+  "slug": "10-oates-just-going-outside",
+  "file": "src/data/stories/10-1.jsonl",
+  "old_hook": "Knowing his frozen feet were dooming his friends, Captain Oates stepped out into an Antarctic blizzard on his birthday and never came back."
+ },
+ {
+  "slug": "11-carpathia-rostron-race",
+  "file": "src/data/stories/11-1.jsonl",
+  "old_hook": "A captain ordered his ship's heat and hot water cut to feed the boilers, then raced through ice fields at night to reach the Titanic's lifeboats."
+ },
+ {
+  "slug": "12-banting-insulin-leonard-thompson",
+  "file": "src/data/stories/12-1.jsonl",
+  "old_hook": "A dying 14-year-old got a shot of dog-pancreas-derived extract in 1922—and stepped back from the brink of death."
+ },
+ {
+  "slug": "14-galveston-orphanage-sisters",
+  "file": "src/data/stories/14-1.jsonl",
+  "old_hook": "Ten nuns tied ninety children to themselves with clothesline as the sea rose, and only three boys survived the 1900 hurricane."
+ }
+]

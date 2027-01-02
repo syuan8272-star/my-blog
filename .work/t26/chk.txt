@@ -1,0 +1,51 @@
+t-26.new.jsonl:44 memories-dreams-reflections "A childhood of inner life".x length 142 (want 150-300): These private rituals gave him a sense o
+t-26.new.jsonl:44 memories-dreams-reflections "Meeting and leaving Freud".e length 186 (want 190-340): The two met in Vienna in 1907 and report
+t-26.new.jsonl:44 memories-dreams-reflections "The confrontation with the unconscious".x length 140 (want 150-300): By treating inner images as meaningful, 
+t-26.new.jsonl:44 memories-dreams-reflections "The Tower at Bollingen".e length 170 (want 190-340): Starting in 1923, he built a stone tower
+t-26.new.jsonl:44 memories-dreams-reflections "A vision near death".x length 138 (want 150-300): The experience convinced him that life c
+t-26.new.jsonl:45 a-beautiful-mind "A strange young genius".e length 189 (want 190-340): Born in Bluefield, West Virginia, in 192
+t-26.new.jsonl:45 a-beautiful-mind "A strange young genius".x length 140 (want 150-300): His oddness was tolerated because of his
+t-26.new.jsonl:45 a-beautiful-mind "Cold War mathematics".e length 167 (want 190-340): In the early 1950s he consulted at the R
+t-26.new.jsonl:45 a-beautiful-mind "Cold War mathematics".x length 131 (want 150-300): Game theory seemed ideal for analyzing s
+t-26.new.jsonl:45 a-beautiful-mind "The collapse into schizophrenia".x length 134 (want 150-300): The illness arrived at the peak of his c
+t-26.new.jsonl:45 a-beautiful-mind "Recovery and the Nobel Prize".e length 186 (want 190-340): Nash lived in Princeton, supported by Al
+t-26.new.jsonl:46 it-didnt-start-with-you "Inherited family trauma".e length 168 (want 190-340): He describes clients whose lifelong fear
+t-26.new.jsonl:46 it-didnt-start-with-you "Inherited family trauma".x length 137 (want 150-300): If trauma can echo across generations, t
+t-26.new.jsonl:46 it-didnt-start-with-you "Research on Holocaust survivors".e length 185 (want 190-340): Psychologist Rachel Yehuda found that of
+t-26.new.jsonl:46 it-didnt-start-with-you "Research on Holocaust survivors".x length 133 (want 150-300): Altered stress hormones may make a perso
+t-26.new.jsonl:46 it-didnt-start-with-you "Fear passed in mice".x length 139 (want 150-300): The result suggests that chemical marks 
+t-26.new.jsonl:46 it-didnt-start-with-you "The Dutch Hunger Winter".x length 129 (want 150-300): Conditions during early development can 
+t-26.new.jsonl:46 it-didnt-start-with-you "Core language and healing".x length 139 (want 150-300): Putting precise words to the feeling lin
+t-26.new.jsonl:47 the-deepest-well "The ACE study".x length 149 (want 150-300): The more adversity in childhood, the hig
+t-26.new.jsonl:47 the-deepest-well "A doctor's discovery".x length 136 (want 150-300): Seeing the pattern in her patients, she 
+t-26.new.jsonl:47 the-deepest-well "Toxic stress in the body".e length 188 (want 190-340): She explains that constant fear keeps th
+t-26.new.jsonl:47 the-deepest-well "Toxic stress in the body".x length 131 (want 150-300): A short stress burst is normal. When it 
+t-26.new.jsonl:47 the-deepest-well "Screening and the clinic".x length 113 (want 150-300): Early detection allows care before disea
+t-26.new.jsonl:47 the-deepest-well "Buffering with relationships".e length 166 (want 190-340): Burke Harris describes treatments such a
+t-26.new.jsonl:47 the-deepest-well "Buffering with relationships".x length 114 (want 150-300): Safe relationships tell the body it is n
+t-26.new.jsonl:48 my-grandmothers-hands "Racism as trauma in the body".e length 169 (want 190-340): As a Minneapolis therapist, he describes
+t-26.new.jsonl:48 my-grandmothers-hands "Racism as trauma in the body".x length 136 (want 150-300): If trauma lives in the nervous system, a
+t-26.new.jsonl:48 my-grandmothers-hands "White-body supremacy".e length 170 (want 190-340): Menakem traces violence in Europe, such 
+t-26.new.jsonl:48 my-grandmothers-hands "White-body supremacy".x length 117 (want 150-300): Traumatized people often seek someone to
+t-26.new.jsonl:48 my-grandmothers-hands "Clean pain and dirty pain".e length 156 (want 190-340): He calls the pain that comes from confro
+t-26.new.jsonl:48 my-grandmothers-hands "Clean pain and dirty pain".x length 122 (want 150-300): Facing difficult feelings with courage r
+t-26.new.jsonl:48 my-grandmothers-hands "Settling the body".e length 167 (want 190-340): Menakem describes exercises like noticin
+t-26.new.jsonl:48 my-grandmothers-hands "Settling the body".x length 127 (want 150-300): A settled body can stay present in tough
+t-26.new.jsonl:48 my-grandmothers-hands "Policing and community".e length 141 (want 190-340): He argues that officers and communities 
+t-26.new.jsonl:48 my-grandmothers-hands "Policing and community".x length 113 (want 150-300): Traumatic reactions can escalate encount
+t-26.new.jsonl:49 beautiful-boy "A bright boy and the first drug".x length 133 (want 150-300): Early drug use can escalate fast, especi
+t-26.new.jsonl:49 beautiful-boy "Denial inside the family".e length 189 (want 190-340): David Sheff describes excusing lies and 
+t-26.new.jsonl:49 beautiful-boy "Denial inside the family".x length 123 (want 150-300): Denial protects parents from fear, but i
+t-26.new.jsonl:49 beautiful-boy "Relapse is part of the story".e length 186 (want 190-340): Nic went through multiple rehab programs
+t-26.new.jsonl:49 beautiful-boy "A broken treatment system".x length 132 (want 150-300): Without clear standards, families rely o
+t-26.new.jsonl:49 beautiful-boy "Learning to let go".e length 170 (want 190-340): He joined family support groups and came
+t-26.new.jsonl:49 beautiful-boy "Learning to let go".x length 117 (want 150-300): Trying to control another person's addic
+t-26.new.jsonl:50 alcoholics-anonymous "Alcoholism as body and mind".x length 148 (want 150-300): If the body reacts abnormally and the mi
+t-26.new.jsonl:50 alcoholics-anonymous "Bill's story".x length 106 (want 150-300): The visit showed Bill that one alcoholic
+t-26.new.jsonl:50 alcoholics-anonymous "Powerlessness and surrender".e length 185 (want 190-340): Step One reads that the members 'admitte
+t-26.new.jsonl:50 alcoholics-anonymous "Powerlessness and surrender".x length 122 (want 150-300): Admitting defeat ends the cycle of promi
+t-26.new.jsonl:50 alcoholics-anonymous "The Twelve Steps".e length 166 (want 190-340): They guide members to make a searching m
+t-26.new.jsonl:50 alcoholics-anonymous "The Twelve Steps".x length 120 (want 150-300): Resentment and guilt drive many people b
+t-26.new.jsonl:50 alcoholics-anonymous "Helping others and the first meetings".e length 157 (want 190-340): In June 1935 in Akron, Ohio, Bill met Dr
+t-26.new.jsonl:50 alcoholics-anonymous "Helping others and the first meetings".x length 131 (want 150-300): Helping another drinker keeps one's own 
+50 PROBLEMS

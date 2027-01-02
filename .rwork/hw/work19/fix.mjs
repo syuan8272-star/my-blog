@@ -1,0 +1,32 @@
+import fs from 'fs';let s=fs.readFileSync('a.mjs','utf8');
+const R=[
+['The sensor is a field of buckets','The sensor, a field of buckets'],
+['A lens that finds the sharp spot','A lens that finds sharp'],
+['"OLED",[','"AMOLED",['],
+['"Touchscreen",[','"Capacitive sensing",['],
+['"Remote control",[','"Infrared",['],
+['A wand that talks to the TV','A wand that talks'],
+['"Loudspeaker",[','"Speaker driver",['],
+['A drum that is pushed by electricity','A drum pushed by electricity'],
+['Sound is a wiggle in the air','Sound, a wiggle in air'],
+['"Microphone",[','"Condenser microphone",['],
+['"Noise-cancelling headphones",[','"Active noise control",['],
+['A sound wave goes up and down','A wave goes up and down'],
+['A thin sheet to pass it on','A thin sheet passes it on'],
+['A string that is too quiet alone','A string too quiet alone'],
+['Pitch is how high a sound is','Pitch means how high'],
+['"Streaming media",[','"Content delivery network",['],
+['"Inkjet printing",[','"Printer (computing)",['],
+['"3D printing",[','"Fused filament fabrication",['],
+['["Rumble"','["A shaking motor"'],
+['A world inside a pair of goggles','A world inside goggles'],
+['"Bluetooth",[','"Earphones",['],
+['["Pairing"','["Pairing up the two"'],
+['Sound is a long list of numbers','Sound, a long list'],
+['An instrument as big as a house','An instrument big as a house'],
+['"Webcam",[','"Videotelephony",['],
+['"Smart speaker",[','"Virtual assistant",['],
+['"Pixel",[','"Raster graphics",['],
+];
+for(const [a,b] of R){if(!s.includes(a))console.log('miss',a);s=s.replace(a,b)}
+fs.writeFileSync('a.mjs',s);

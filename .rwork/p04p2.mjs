@@ -1,0 +1,98 @@
+export default {
+"church-of-the-holy-sepulchre":[
+"Under a small chapel called the Edicule lies the tomb where tradition says Jesus was laid. Pilgrims queue to enter the tiny space. It was restored in 2016 for the first time in centuries, and the marble slab was uncovered.",
+"Just inside the entrance, pilgrims kneel and touch a polished slab, traditionally the place where Jesus's body was prepared for burial. Incense and lamps hang above it. Many visitors find the moment quiet and very moving.",
+"A stairway leads up to Golgotha, where an altar marks the spot believed to be the crucifixion site. Gold mosaics gleam overhead. You can touch the rock beneath the altar through a small opening in the glass.",
+"Two Muslim families have kept the keys to the church's doors since the 12th century, opening and closing them each day. The ladder on the facade ledge is a famous relic of old disputes between the denominations.",
+"The church lies in the Christian Quarter of the Old City. Winding alleys lead to markets selling spices, sweets and olive wood carvings. Try fresh falafel or a sweet, cheesy knafeh in the lanes nearby."],
+"church-of-the-nativity":[
+"Beneath the church, in the Grotto of the Nativity, a 14-pointed silver star on the floor marks the spot where tradition says Jesus was born. Pilgrims kneel to touch it. The cave is small and lit by hanging lamps.",
+"The entrance is a very low doorway, about 1.2 metres high, so everyone must bow to enter. It was made small to keep horsemen out. Many say it suits the spirit of the place, and it slows the crowd.",
+"The basilica dates to the 6th century, and parts of its floor go back to a 4th century church. Mosaics from the Crusader era adorn the walls. Rows of red limestone columns line the nave like a forest.",
+"The square in front is the heart of Bethlehem, with cafes, shops and a big Christmas tree in December. Midnight Mass on Christmas Eve draws worshippers from around the world, and is broadcast to many countries.",
+"Local craftsmen carve nativity scenes and crosses from olive wood, a tradition going back for centuries. Workshops near the church welcome visitors, and buying directly supports families who have practised the craft for generations."],
+"church-of-saint-sava":[
+"The central dome is about 70 metres high, with a gilded cross on top, and the church can hold thousands of worshippers. It stands on a hill and can be seen from much of Belgrade. The scale is impressive.",
+"The interior is being decorated with gold mosaics covering the huge dome and walls. The central dome shows a giant Christ Pantocrator, about 12 metres across. Work has gone on for years, and new parts are revealed in stages.",
+"It stands near where the relics of St. Sava were reportedly burned by the Ottomans in 1594. Construction began in 1935, paused for decades under communism, and is still being completed. It is a symbol of resilience.",
+"Below the church lies a richly decorated crypt with gilded mosaics in bright colors, including the treasury. It is a smaller, intimate space, in contrast with the vast upper level. Visitors often find it a highlight of the visit.",
+"Nearby, the Kalemegdan fortress overlooks the meeting of the Danube and Sava rivers. Its walls, parks and old gates are a lovely place to walk, with fine views over the water at sunset, and a military museum."],
+"alexander-nevsky-cathedral-sofia":[
+"The central dome is covered in gold leaf, and the cathedral stands about 45 metres high. It was finished in 1912 and is among the largest Orthodox cathedrals in the Balkans. It gleams in the sun above the square.",
+"It was built to honour Russian soldiers who died in the war that freed Bulgaria from Ottoman rule in 1877 and 1878. Its name recalls a medieval Russian saint. The story is well known to Bulgarians, and marked by a monument.",
+"Italian marble, Brazilian onyx and Bavarian stone are used inside, and paintings by Russian and Bulgarian artists cover the walls. The interior is dark and majestic, with candles flickering in front of the icons.",
+"In the crypt, the National Museum of Icons displays hundreds of works, some dating to the Middle Ages. Colors remain rich and detailed, and gold leaf catches the light. It is a good introduction to Bulgarian religious art.",
+"Next to the cathedral, a popular open-air market sells antiques, old coins, books and handmade crafts. It is a lively place to browse on weekends, with a pleasant local feel and stallholders happy to chat."],
+"gergeti-trinity-church":[
+"The church sits at about 2,170 metres, directly below the peak of Mount Kazbek, which rises to about 5,054 metres. On a clear morning, the snowy summit seems to float above the small stone church.",
+"A trail from the village of Stepantsminda climbs about 500 metres through meadows and forest. It takes roughly two hours. You can also go by 4x4 taxi, though the walk is part of the joy, and the views open gradually.",
+"Built in the 14th century, the church is said to have sheltered sacred relics during invasions, including the cross of St. Nino. Its stone walls are plain and sturdy, a perfect match for the mountain setting and the wind.",
+"Getting here means travelling the Georgian Military Road, a scenic highway through the Caucasus that climbs past ancient towers, ski slopes and rivers. Many stops offer fine views, and the pass is usually snowy into spring.",
+"Back in the village, try khinkali, soup-filled dumplings, and khachapuri, cheese-filled bread. Guesthouses serve them warm with local wine. It is the perfect reward after a mountain hike, and the portions are generous."],
+"sedlec-ossuary":[
+"A huge chandelier hangs from the ceiling, said to contain at least one of every bone in the human body. Skulls, ribs and arms are arranged into garlands. It is both macabre and strangely beautiful to see up close.",
+"In about 1278 an abbot brought soil from Golgotha and sprinkled it on the cemetery. People wanted to be buried here. Plague and war added to the count, and the chapel holds the remains of perhaps 40,000 people.",
+"In 1870, a woodcarver named Frantisek Rint arranged the bones into the coat of arms of the Schwarzenberg family, including ravens pecking at a skull. It is carefully made and remarkably detailed, and signed by Rint himself.",
+"Kutna Hora grew rich from silver in the Middle Ages, and the nearby Cathedral of St. Barbara, a UNESCO site, rivals Prague's great churches. A day trip from Prague takes about an hour by train from the main station.",
+"Many visitors describe a peaceful, thoughtful atmosphere inside. The chapel is small, so visits are short, and it gives a fascinating look at how people thought about death in the Middle Ages, and the meaning of memento mori."],
+"nidaros-cathedral":[
+"The cathedral stands over the grave of King Olav II, who died in battle in 1030 and was later made a saint. Pilgrims have walked here for nearly a thousand years, and many still do, along routes from Oslo and Sweden.",
+"The west facade is covered in statues of saints, kings and bishops, most of them carved in the 20th century to replace lost originals. It is a gallery of about 50 figures that repays a close look from the lawn.",
+"A large rose window on the west front glows in colors of blue and red on sunny afternoons. It was made in the 1930s. The view from inside is especially beautiful during an organ concert, when the colors fill the nave.",
+"The Norwegian crown jewels are displayed in the cathedral's museum, and Norwegian monarchs have been blessed here since the 1800s. The museum also displays medieval stone carvings. It is a compact, well-organised exhibit next door.",
+"A short walk away, the Old Town Bridge crosses the river Nidelva, with colorful wooden warehouses on stilts. The view from the bridge back toward the cathedral is a favourite of photographers, especially in the evening."],
+"kizhi-pogost":[
+"The Church of the Transfiguration, built in 1714, has 22 domes covered in shingles of aspen wood that shine silver in the sun. It is about 37 metres tall and looks like a fairy tale castle made of timber.",
+"According to legend, the builder used only an axe, and threw it into the lake after finishing. The church stands as a feat of wooden carpentry, although repairs over the centuries used some modern methods and metal fixings.",
+"Other wooden buildings from across Karelia have been moved to the island, including windmills, chapels and farmhouses. You can walk among them and step inside some. It feels like a village from the distant past, with interiors set up.",
+"In summer, hydrofoils travel from Petrozavodsk across Lake Onega in about an hour. The crossing is part of the adventure. In winter, ice roads and special services can also reach the island when the lake freezes.",
+"In June, the sun barely sets this far north, and the white nights give an eerie, long evening glow. The silver domes shimmer in the soft light and the lake turns pink. It is a magical time to visit."],
+"saint-isaacs-cathedral":[
+"It took from 1818 to 1858 to build, and was designed by Auguste de Montferrand. The dome is covered with about 100 kilograms of gold. It remains one of the largest cathedrals in Russia and can hold thousands.",
+"About 260 steps lead up to the colonnade around the dome, with an open-air view of the city's rooftops, the Neva and the Admiralty spire. It is one of the best panoramas in Saint Petersburg, and open in the evening.",
+"The 48 huge granite columns outside, each about 17 metres tall, were hauled from Finland and raised with cranes and ropes. It was a remarkable feat of engineering at the time, and took an army of workers.",
+"Inside, the walls are decorated with marble, malachite and lapis lazuli, with mosaics and paintings. The central dome is covered with a huge painting of the Virgin. It is rich and dazzling, with gilded details everywhere.",
+"Across the square, the statue of Peter the Great on horseback rests on a huge rock hauled from Finland. It is the most famous monument in the city and was made famous by Pushkin's poem. It is a short walk away."],
+"las-lajas-sanctuary":[
+"The church rests on a stone bridge across the Guaitara River canyon, with its back built into the cliff. The drop below is about 100 metres. It looks like a Gothic castle from a storybook, rising from the gorge.",
+"Legend says that in the 18th century, a mute girl and her mother took shelter in a cave during a storm, and the Virgin appeared on the rock, and the girl spoke. The painted image is still part of the rock behind the altar.",
+"The path down to the church is lined with stone plaques, left by pilgrims to thank the Virgin for answered prayers. They are in many languages and bring a human feel to the walk, with dates from the 1800s onward.",
+"Construction started in 1916 and took about 33 years to finish. The builders used local stone and worked in difficult terrain on the steep valley side, and the result is a remarkable piece of engineering and faith.",
+"A cable car near the sanctuary offers a fine view of the canyon and church from above. The misty weather often adds atmosphere. Mornings tend to be the clearest, before fog rolls in over the hills in the afternoon."],
+"salt-cathedral-of-zipaquira":[
+"Carved from a salt mine about 200 metres below ground, the modern cathedral was opened in 1995. It can hold about 8,400 people. Walking in through a long tunnel is part of the experience, and the air feels cool and dry.",
+"The main nave has a huge cross, about 16 metres high, carved into the wall of salt. It is lit in blue light, creating a calm and moody effect. The nave is quiet and very large, with a high vaulted ceiling.",
+"A series of chapels along the path mark the stations of the cross, each with a cross and a shape carved in the rock. Coloured lights change the mood from one to the next, a gentle guide into the mountain.",
+"Miners first made a small shrine here in the 1930s, asking for protection underground. The present cathedral replaced an earlier one that was closed for safety in the 1990s. Today the mine still produces salt.",
+"Above ground, the town of Zipaquira has a charming colonial plaza. Try local treats such as tamales and arepas, and take the short trip from Bogota, about 50 kilometres away, by car, bus or the tourist train."],
+"san-agustin-church-manila":[
+"The ceiling and walls are covered with trompe l'oeil paintings that look like carved stone coffers and moldings, but are flat. They were painted by Italian artists in the 1870s, and the effect truly fools the eye.",
+"Completed in 1607, the church has survived earthquakes, fires and the destruction of Manila in 1945. Its thick walls and sturdy buttresses have helped it endure. It is now a UNESCO World Heritage site, and the oldest stone church.",
+"The main doors are richly carved wood with medallions, and were made in the 1600s. Stone lions stand guard outside. Visitors often stop here before they go inside to admire the craftsmanship and the weathered lions.",
+"A museum next to the church displays religious art and relics, with silver, vestments and paintings. A courtyard garden offers a quiet break from the city heat. It tells the story of centuries of Spanish colonial history.",
+"The church is within Intramuros, the old walled city. You can stroll the cobbled streets, or hire a horse-drawn carriage, and visit Fort Santiago nearby. Evenings are pleasantly cool, and the walls glow in the lamplight."],
+"mexico-city-metropolitan-cathedral":[
+"The cathedral lies beside the ruins of the Templo Mayor, and its builders reused stones from Aztec temples. It was built over nearly 250 years, starting in 1573. The Zocalo in front is one of the largest squares in the world.",
+"The soft lake bed beneath it caused uneven sinking, and the building tilted. In the 1990s, engineers reinforced it, and a plumb line inside shows how much it still leans. It is a rare sight for visitors.",
+"Behind the main altar, the Altar of the Kings is a towering gilded work of the early 18th century. It covers the whole wall with carved saints and columns, glittering with gold leaf and reflecting candlelight.",
+"The two bell towers rise about 67 metres and house 25 bells. Some tours go up to the roof for a view over the Zocalo and the city. The panorama includes the National Palace and its Diego Rivera murals.",
+"Just beside the cathedral, the excavated ruins of the Aztec Templo Mayor and a museum show what the city was like before the Spanish arrived in 1521. It is a short, fascinating walk and a good pairing."],
+"basilica-of-bom-jesus":[
+"The silver casket of the missionary St. Francis Xavier, who died in 1552, lies inside on a marble tomb. His body is said to be remarkably preserved, and is displayed publicly only rarely, about once a decade.",
+"The exterior was left unplastered, showing the dark reddish laterite stone of Goa. Many other churches were whitewashed, so Bom Jesus stands out. It was finished in 1605 and is one of the oldest in Goa.",
+"The main altar is covered in gilded carvings. The interior is a mix of Corinthian and Doric columns and lavish ornament, built in the Portuguese colonial style. Candle smoke and soft light add to the mood.",
+"Nearby, the huge Se Cathedral and other churches form a UNESCO World Heritage group. Walking among them gives a sense of Goa's Portuguese past, with palm trees and open lawns around, and a small museum with paintings.",
+"After visiting, many travellers head to Goa's beaches or tour spice plantations inland, where guides show pepper, vanilla and cardamom growing. Fresh seafood curry with coconut is a much-loved local dish, served at small shacks."],
+"st-marys-basilica-krakow":[
+"Every hour, a trumpeter plays the Hejnal from the taller tower, stopping mid-note. Legend says it commemorates a watchman shot in the throat by a Tatar arrow while warning of an attack in the 13th century.",
+"The altarpiece by Veit Stoss, carved in the 1480s, is the largest Gothic wooden altar in the world, with figures about 2.7 metres tall. It glows with gilding when the wings are opened each day at midday.",
+"The interior is painted in blue and gold with stars, and bright stained glass. It was decorated by Jan Matejko in the 19th century. The color is a surprise after the plain brick outside the basilica.",
+"The towers differ in height, about 69 and 81 metres. Local legend says two brothers built them, and one killed the other out of jealousy. The taller tower can be climbed in summer for a view of the square.",
+"The basilica overlooks one of Europe's largest medieval squares, with the Cloth Hall, cafes and horse-drawn carriages. Try an obwarzanek, the local ring-shaped bread, sold from street carts, or a warm pretzel with poppy seeds."],
+"hallgrimskirkja":[
+"The stepped concrete facade resembles the basalt lava columns seen around Iceland. Architect Guðjón Samúelsson designed it, and it took from 1945 to 1986 to build. It is the tallest church in Iceland at about 74 metres.",
+"An elevator takes you to the tower's top, where you look across Reykjavik's colorful roofs to the bay and mountains. It is one of the best views in the city, especially on a clear day with light snow.",
+"The huge organ, with more than 5,000 pipes, was installed in 1992. Summer concerts let you hear it fill the airy, plain white interior. Its sound is remarkable, and the bare concrete walls carry every note.",
+"In front of the church stands a statue of Leif Eriksson, a gift from the United States in 1930 for the 1,000th anniversary of Iceland's parliament. It reminds visitors that Vikings reached North America around the year 1000.",
+"In winter, the illuminated church is a striking backdrop for photos when the aurora appears over the city. Dark skies are easier outside town, but the church is a fine foreground for the green and violet lights."],
+};

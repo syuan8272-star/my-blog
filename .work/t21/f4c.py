@@ -1,0 +1,4 @@
+F={}
+F[('black-hole-blues-ligo',"Two giant detectors",'e')]="The detectors in Hanford, Washington and Livingston, Louisiana have arms four kilometers long, each housing a vacuum tube. They can sense changes thousands of times smaller than a proton, in quiet, remote places."
+F[('the-pluto-files',"Science and change",'e')]="Tyson notes that Ceres, discovered in 1801, was counted as a planet for decades before it was reclassified as an asteroid. Changing the label did not change the object itself, and textbooks simply adjusted."
+F[('rocket-men-apollo-8',"Three men and their families",'e')]="Frank Borman, Jim Lovell and Bill Anders were backed by wives Susan Borman, Marilyn Lovell and Valerie Anders. The wives waited at home through the flight, knowing that the odds of a crash were not small."

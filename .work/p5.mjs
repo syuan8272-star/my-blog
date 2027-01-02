@@ -1,0 +1,12 @@
+export default [
+['the-abolition-of-man','The Tao','x',`The overlap shows that values are not local fashion. Lewis argues that every critic of tradition quietly borrows from the Tao, so no one can step fully outside it to judge it from nowhere.`],
+['a-grief-observed','The door slammed in his face','x',`He is testing the belief he once taught to others. The silence challenges the idea that faith makes loss easier, and he refuses to pretend otherwise, which is what gives the notebooks their credibility.`],
+['a-grief-observed','The cosmic sadist','e',`Lewis considers the thought that God is a Cosmic Sadist, an eternal vivisector who tortures people for his own ends. He writes that the real danger is not ceasing to believe in God, but coming to believe awful things about Him.`],
+['a-grief-observed','The house of cards','x',`Grief becomes a test of faith. By treating the collapse of shaky beliefs as a lesson rather than an insult, he turns his pain into clearer understanding of what he actually trusts and what he only imagined.`],
+['the-power-of-the-powerless','The greengrocer','e',`Havel imagines a greengrocer who puts a sign reading 'Workers of the world, unite!' among his onions and carrots. He does not believe it; he displays it to be left alone, as his neighbors and the whole street do.`],
+['the-power-of-the-powerless','Living within the lie','x',`Since power depends on cooperation, the lie is a form of consent. Havel argues that anyone who stops pretending removes a brick from the wall, and that the regime knows this, which is why it fears honesty.`],
+['the-power-of-the-powerless','The Plastic People trial','p',`Persecuting an underground rock band turned scattered artists and writers into a movement.`],
+['the-power-of-the-powerless','Living in truth','x',`The cost is high, but the effect spreads, since others see it can be done. Truth acts as a threat because the whole order rests on appearance, and one visible refusal breaks the appearance of unity.`],
+['the-human-condition','The polis and the public realm','x',`A person is revealed in action and speech before others. When politics withdraws or becomes mere administration, we lose the arena where freedom appears and individuals show who they are.`],
+['the-human-condition','Natality','e',`Arendt says the miracle that saves the world is natality, the birth of new people who are able to act. She quotes Augustine's line, 'that there be a beginning, man was created', as the root of human freedom.`],
+];

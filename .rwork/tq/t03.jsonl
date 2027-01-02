@@ -1,0 +1,150 @@
+{"q": "Which planet is closest to the Sun?", "a": ["Mercury", "Venus", "Mars", "Earth"]}
+{"q": "Which planet is known as the Red Planet?", "a": ["Mars", "Jupiter", "Venus", "Mercury"]}
+{"q": "What is the largest planet in our solar system?", "a": ["Jupiter", "Saturn", "Neptune", "Earth"]}
+{"q": "Which planet has the most famous rings?", "a": ["Saturn", "Mars", "Mercury", "Venus"]}
+{"q": "How many planets are in our solar system?", "a": ["8", "9", "7", "10"]}
+{"q": "Which planet is the hottest in our solar system?", "a": ["Venus", "Mercury", "Mars", "Jupiter"]}
+{"q": "Who was the first person to walk on the Moon?", "a": ["Neil Armstrong", "Buzz Aldrin", "Yuri Gagarin", "John Glenn"]}
+{"q": "In which year did humans first land on the Moon?", "a": ["1969", "1959", "1975", "1981"]}
+{"q": "Who was the first human in space?", "a": ["Yuri Gagarin", "Neil Armstrong", "Alan Shepard", "Buzz Aldrin"]}
+{"q": "What is the name of the galaxy we live in?", "a": ["Milky Way", "Andromeda", "Whirlpool", "Sombrero"]}
+{"q": "What is the chemical symbol for gold?", "a": ["Au", "Ag", "Go", "Gd"]}
+{"q": "What is the chemical symbol for silver?", "a": ["Ag", "Au", "Si", "Sv"]}
+{"q": "What is the chemical symbol for iron?", "a": ["Fe", "Ir", "In", "I"]}
+{"q": "What is the chemical symbol for sodium?", "a": ["Na", "So", "S", "Sd"]}
+{"q": "What is the chemical symbol for oxygen?", "a": ["O", "Ox", "Og", "Om"]}
+{"q": "What is the lightest element in the universe?", "a": ["Hydrogen", "Helium", "Oxygen", "Carbon"]}
+{"q": "Which gas do plants take in from the air?", "a": ["Carbon dioxide", "Oxygen", "Nitrogen", "Hydrogen"]}
+{"q": "Which gas makes up most of the air we breathe?", "a": ["Nitrogen", "Oxygen", "Carbon dioxide", "Hydrogen"]}
+{"q": "What is the chemical formula for water?", "a": ["H2O", "CO2", "O2", "NaCl"]}
+{"q": "What is table salt made of, chemically?", "a": ["Sodium chloride", "Calcium carbonate", "Potassium iodide", "Sodium sulfate"]}
+{"q": "Which metal is liquid at room temperature?", "a": ["Mercury", "Iron", "Lead", "Copper"]}
+{"q": "What is the hardest natural material on Earth?", "a": ["Diamond", "Steel", "Quartz", "Granite"]}
+{"q": "Which element has the atomic number 1?", "a": ["Hydrogen", "Helium", "Lithium", "Carbon"]}
+{"q": "Which noble gas is used to fill party balloons so they float?", "a": ["Helium", "Neon", "Argon", "Radon"]}
+{"q": "Which gas do we breathe out?", "a": ["Carbon dioxide", "Oxygen", "Helium", "Methane"]}
+{"q": "What is the pH of pure water?", "a": ["7", "0", "1", "14"]}
+{"q": "What force keeps us on the ground?", "a": ["Gravity", "Magnetism", "Friction", "Inertia"]}
+{"q": "Who is famous for discovering gravity after an apple fell?", "a": ["Isaac Newton", "Albert Einstein", "Galileo", "Charles Darwin"]}
+{"q": "Who came up with the theory of relativity?", "a": ["Albert Einstein", "Isaac Newton", "Nikola Tesla", "Stephen Hawking"]}
+{"q": "What is the unit for measuring electric current?", "a": ["Ampere", "Volt", "Watt", "Ohm"]}
+{"q": "What unit do we use to measure electric power?", "a": ["Watt", "Newton", "Pascal", "Joule"]}
+{"q": "At what temperature in Celsius does water boil at sea level?", "a": ["100", "90", "212", "50"]}
+{"q": "At what temperature in Celsius does water freeze?", "a": ["0", "32", "10", "100"]}
+{"q": "What colour do you get when you mix blue and yellow paint?", "a": ["Green", "Purple", "Orange", "Brown"]}
+{"q": "Which travels faster, light or sound?", "a": ["Light", "Sound", "They are equal", "It depends on the wind"]}
+{"q": "What do we call a scientist who studies rocks?", "a": ["Geologist", "Biologist", "Astronomer", "Chemist"]}
+{"q": "What do we call a scientist who studies the weather?", "a": ["Meteorologist", "Geologist", "Biologist", "Zoologist"]}
+{"q": "What is the name of the scale used to measure earthquakes' size?", "a": ["Richter scale", "Beaufort scale", "Kelvin scale", "Mohs scale"]}
+{"q": "What is a rainbow made of?", "a": ["Sunlight and water drops", "Clouds and wind", "Lightning and rain", "Ice and fog"]}
+{"q": "How many colours are traditionally listed in a rainbow?", "a": ["7", "5", "6", "9"]}
+{"q": "Which comes first, lightning or thunder?", "a": ["Lightning", "Thunder", "They arrive together", "It varies every time"]}
+{"q": "What is a tornado at sea called?", "a": ["Waterspout", "Typhoon", "Whirlpool", "Monsoon"]}
+{"q": "What do we call a powerful storm with winds over 119 km/h in the Atlantic?", "a": ["Hurricane", "Blizzard", "Drought", "Monsoon"]}
+{"q": "What is frozen rain falling as balls of ice called?", "a": ["Hail", "Sleet", "Snow", "Mist"]}
+{"q": "Which type of cloud is tall, dark and brings thunderstorms?", "a": ["Cumulonimbus", "Cirrus", "Stratus", "Altocumulus"]}
+{"q": "What instrument measures air pressure?", "a": ["Barometer", "Thermometer", "Hygrometer", "Anemometer"]}
+{"q": "What instrument measures temperature?", "a": ["Thermometer", "Barometer", "Compass", "Telescope"]}
+{"q": "Which energy source comes from the Sun?", "a": ["Solar", "Geothermal", "Nuclear", "Tidal"]}
+{"q": "Which of these is a fossil fuel?", "a": ["Coal", "Wind", "Solar", "Hydro"]}
+{"q": "Which type of power plant uses falling water to make electricity?", "a": ["Hydroelectric", "Nuclear", "Coal", "Solar"]}
+{"q": "What gas is burned in a typical household gas cooker?", "a": ["Natural gas", "Helium", "Oxygen", "Chlorine"]}
+{"q": "What metal is most often used in electrical wires?", "a": ["Copper", "Lead", "Tin", "Gold"]}
+{"q": "What do wind turbines turn to make electricity?", "a": ["Blades", "Mirrors", "Tanks", "Batteries"]}
+{"q": "Who invented the telephone?", "a": ["Alexander Graham Bell", "Thomas Edison", "Nikola Tesla", "Guglielmo Marconi"]}
+{"q": "Who is credited with inventing the practical light bulb?", "a": ["Thomas Edison", "Benjamin Franklin", "Isaac Newton", "Henry Ford"]}
+{"q": "Who invented the first successful airplane, with his brother?", "a": ["Orville Wright", "Louis Bleriot", "Charles Lindbergh", "Henry Ford"]}
+{"q": "Who invented the printing press in Europe around 1440?", "a": ["Johannes Gutenberg", "Leonardo da Vinci", "Galileo", "Marco Polo"]}
+{"q": "Who discovered penicillin?", "a": ["Alexander Fleming", "Louis Pasteur", "Marie Curie", "Jonas Salk"]}
+{"q": "Who developed the first polio vaccine?", "a": ["Jonas Salk", "Louis Pasteur", "Edward Jenner", "Alexander Fleming"]}
+{"q": "Who discovered radium and polonium?", "a": ["Marie Curie", "Rosalind Franklin", "Ada Lovelace", "Lise Meitner"]}
+{"q": "Who is often called the first computer programmer?", "a": ["Ada Lovelace", "Marie Curie", "Grace Hopper", "Hedy Lamarr"]}
+{"q": "Who founded Microsoft with Paul Allen?", "a": ["Bill Gates", "Steve Jobs", "Mark Zuckerberg", "Elon Musk"]}
+{"q": "Who co-founded Apple with Steve Wozniak?", "a": ["Steve Jobs", "Bill Gates", "Larry Page", "Jeff Bezos"]}
+{"q": "Who created Facebook?", "a": ["Mark Zuckerberg", "Jack Dorsey", "Larry Page", "Evan Spiegel"]}
+{"q": "Who invented the World Wide Web?", "a": ["Tim Berners-Lee", "Bill Gates", "Steve Jobs", "Alan Turing"]}
+{"q": "What does WWW stand for?", "a": ["World Wide Web", "World Wide Wire", "Wide World Web", "Web Wide World"]}
+{"q": "What does CPU stand for?", "a": ["Central Processing Unit", "Computer Power Unit", "Central Program Usage", "Core Personal Unit"]}
+{"q": "What does USB stand for?", "a": ["Universal Serial Bus", "United System Box", "Unified Storage Base", "Universal Signal Bridge"]}
+{"q": "What does HTML help you build?", "a": ["Web pages", "Spreadsheets", "Video games", "Antivirus software"]}
+{"q": "How many bits are in a byte?", "a": ["8", "4", "10", "16"]}
+{"q": "What is the @ symbol in an email address called in English?", "a": ["At sign", "Hash", "Ampersand", "Asterisk"]}
+{"q": "What do we call a program that lets you browse the internet?", "a": ["Browser", "Router", "Compiler", "Firewall"]}
+{"q": "Which device sends your internet signal around your home?", "a": ["Router", "Monitor", "Printer", "Scanner"]}
+{"q": "What does GPS stand for?", "a": ["Global Positioning System", "General Phone Service", "Global Power Supply", "Geographic Program Setup"]}
+{"q": "What does AI stand for in tech?", "a": ["Artificial Intelligence", "Automatic Internet", "Advanced Input", "Applied Interface"]}
+{"q": "What does PDF stand for?", "a": ["Portable Document Format", "Printed Data File", "Personal Disk Folder", "Public Display Format"]}
+{"q": "Which company makes the PlayStation?", "a": ["Sony", "Nintendo", "Microsoft", "Sega"]}
+{"q": "Which company makes the iPhone?", "a": ["Apple", "Samsung", "Google", "Nokia"]}
+{"q": "Which programming language is named after a snake?", "a": ["Python", "Java", "Ruby", "Swift"]}
+{"q": "Which planet is known for the Great Red Spot storm?", "a": ["Jupiter", "Mars", "Saturn", "Neptune"]}
+{"q": "Which planet spins on its side and is tilted almost 90 degrees?", "a": ["Uranus", "Neptune", "Jupiter", "Venus"]}
+{"q": "What is the name of Earth's only natural satellite?", "a": ["The Moon", "Phobos", "Titan", "Europa"]}
+{"q": "What is the name of the force of a rocket pushing upward?", "a": ["Thrust", "Drag", "Friction", "Lift"]}
+{"q": "What is the closest star to Earth?", "a": ["The Sun", "Alpha Centauri", "Sirius", "Polaris"]}
+{"q": "What is the name of the first artificial satellite launched in 1957?", "a": ["Sputnik", "Apollo", "Voyager", "Explorer"]}
+{"q": "Which animal was the first to orbit Earth in 1957 aboard Sputnik 2?", "a": ["A dog", "A monkey", "A mouse", "A cat"]}
+{"q": "What is the name of the telescope launched in 1990 that orbits Earth?", "a": ["Hubble", "Kepler", "Webb", "Galileo"]}
+{"q": "In which country is NASA based?", "a": ["United States", "Russia", "China", "Canada"]}
+{"q": "What do we call the path a planet takes around the Sun?", "a": ["Orbit", "Axis", "Eclipse", "Crater"]}
+{"q": "What is it called when the Moon passes between the Sun and Earth?", "a": ["Solar eclipse", "Lunar eclipse", "Equinox", "Meteor shower"]}
+{"q": "How long does Earth take to go around the Sun?", "a": ["365 days", "30 days", "24 hours", "7 days"]}
+{"q": "What is the name of the largest moon of Saturn?", "a": ["Titan", "Europa", "Ganymede", "Io"]}
+{"q": "How many bones are in an adult human body?", "a": ["206", "106", "306", "412"]}
+{"q": "Which part of the atom has a negative charge?", "a": ["Electron", "Proton", "Neutron", "Nucleus"]}
+{"q": "What is the centre of an atom called?", "a": ["Nucleus", "Cell", "Core shell", "Orbit"]}
+{"q": "What is the Sun mostly made of?", "a": ["Hydrogen", "Iron", "Oxygen", "Lava"]}
+{"q": "Which scientist is famous for the laws of motion?", "a": ["Isaac Newton", "Galileo", "Darwin", "Edison"]}
+{"q": "Which scientist said \"Eureka\" in the bath?", "a": ["Archimedes", "Pythagoras", "Aristotle", "Euclid"]}
+{"q": "What do magnets attract most strongly?", "a": ["Iron", "Wood", "Plastic", "Glass"]}
+{"q": "What is the boiling point of water in Fahrenheit?", "a": ["212", "100", "180", "273"]}
+{"q": "The Great Wall of China is visible from the Moon with the naked eye.", "tf": false}
+{"q": "Lightning never strikes the same place twice.", "tf": false}
+{"q": "The Sun is a star.", "tf": true}
+{"q": "Venus is hotter than Mercury.", "tf": true}
+{"q": "There is no sound in space.", "tf": true}
+{"q": "The Moon makes its own light.", "tf": false}
+{"q": "Humans only use ten percent of their brains.", "tf": false}
+{"q": "Lightning can strike the same tall building many times.", "tf": true}
+{"q": "Glass is a slow flowing liquid.", "tf": false}
+{"q": "Hot water can sometimes freeze faster than cold water.", "tf": true}
+{"q": "A day on Venus is longer than a year on Venus.", "tf": true}
+{"q": "Jupiter is bigger than all the other planets combined.", "tf": true}
+{"q": "Saturn could float in water if you had a big enough bath.", "tf": true}
+{"q": "Pluto is officially classed as a dwarf planet.", "tf": true}
+{"q": "The Sun orbits the Earth.", "tf": false}
+{"q": "Astronauts float in the space station because there is no gravity there.", "tf": false}
+{"q": "Lightning is hotter than the surface of the Sun.", "tf": true}
+{"q": "Diamonds are made from compressed coal.", "tf": false}
+{"q": "Water expands when it freezes.", "tf": true}
+{"q": "Sound travels faster in water than in air.", "tf": true}
+{"q": "Heavier objects fall faster than lighter ones in a vacuum.", "tf": false}
+{"q": "Gold is magnetic.", "tf": false}
+{"q": "Helium is lighter than air.", "tf": true}
+{"q": "Oxygen is the most common gas in Earth's atmosphere.", "tf": false}
+{"q": "Bananas are slightly radioactive.", "tf": true}
+{"q": "The Moon is slowly drifting away from Earth.", "tf": true}
+{"q": "Thomas Edison invented the very first electric light.", "tf": false}
+{"q": "The internet and the World Wide Web are exactly the same thing.", "tf": false}
+{"q": "The first email was sent before the World Wide Web existed.", "tf": true}
+{"q": "Bluetooth is named after a medieval king.", "tf": true}
+{"q": "A computer bug was once a real moth stuck in a machine.", "tf": true}
+{"q": "Ada Lovelace wrote programs before modern computers existed.", "tf": true}
+{"q": "Electricity travels through copper wire at the speed of light in a vacuum.", "tf": false}
+{"q": "Solar panels cannot produce any power on cloudy days.", "tf": false}
+{"q": "Tomatoes grown in space have never been possible.", "tf": false}
+{"q": "Thunder is the sound made by lightning heating the air.", "tf": true}
+{"q": "Snowflakes always have six sides.", "tf": true}
+{"q": "The Earth is perfectly round like a ball.", "tf": false}
+{"q": "A blue whale's heart is the size of a car.", "tf": false}
+{"q": "Mars has the tallest volcano in the solar system.", "tf": true}
+{"q": "Neptune is the farthest planet from the Sun.", "tf": true}
+{"q": "Seasons happen because Earth is closer to the Sun in summer.", "tf": false}
+{"q": "Spiders are insects.", "tf": false}
+{"q": "Light from the Sun takes about 8 minutes to reach Earth.", "tf": true}
+{"q": "Hydrogen is the most abundant element in the universe.", "tf": true}
+{"q": "Water is a good conductor of electricity only when it contains dissolved minerals.", "tf": true}
+{"q": "You can see stars during a total solar eclipse.", "tf": true}
+{"q": "A compass needle points toward the geographic North Pole exactly.", "tf": false}
+{"q": "A lightning rod attracts lightning to the building to protect it.", "tf": true}
+{"q": "Humans have been to Mars.", "tf": false}

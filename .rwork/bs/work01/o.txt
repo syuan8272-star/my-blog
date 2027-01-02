@@ -1,0 +1,149 @@
+zero-to-one | Why the best startups avoid competition
+blue-ocean-strategy | Finding uncontested markets instead of fighting rivals
+built-to-last | What makes visionary companies endure for generations
+never-split-the-difference | Negotiation lessons from an FBI hostage negotiator
+crucial-conversations | Speaking up when stakes and emotions run high
+getting-to-yes | Negotiating agreements without haggling or damaged relationships
+made-to-stick | Why some ideas are remembered and others fade
+attached | How early bonds shape your adult love life
+the-daily-stoic | A year of short daily readings on Stoic wisdom
+the-art-of-happiness | Training the mind for lasting happiness
+noise | The hidden randomness in expert judgment
+decisive | Avoiding the mental traps behind bad decisions
+scarcity | How having too little narrows the mind
+superforecasting | How ordinary people learn to predict world events
+the-scout-mindset | Seeing things as they are, not as you wish
+mistakes-were-made-but-not-by-me | Why smart people justify their own errors
+hardwiring-happiness | Training your brain to hold on to good experiences
+positivity | How positive emotions help people flourish
+mind-over-mood | A hands on workbook for changing anxious and low moods
+the-mindful-way-through-depression | An eight week mindfulness plan against relapse
+complex-ptsd | Recovering from childhood trauma and emotional flashbacks
+running-on-empty | The lasting damage of childhood emotional neglect
+gifts-differing | The thinking behind the world's best known personality test
+the-road-back-to-you | A guide to the nine personality types
+cybersecurity-and-cyberwar | How the internet is attacked and defended
+how-to-talk-so-kids-will-listen | Practical ways to communicate with children about feelings
+the-whole-brain-child | Calming meltdowns by understanding how kids' brains work
+simplicity-parenting | Calmer childhoods through fewer toys and less overload
+nurtureshock | Surprising research that upends common parenting advice
+the-self-driven-child | Raising motivated kids by giving them more control
+creative-schools | Why education needs to grow creativity, not factories
+hold-on-to-your-kids | Why children need parents more than their friends
+the-seven-principles-for-making-marriage-work | Research based habits of couples who stay together
+the-art-of-loving | Love as a skill you can practice
+modern-romance | Dating in the age of apps and texts
+loneliness | Why social pain hurts and how to reconnect
+never-eat-alone | Building a career through generous relationships
+connected | How habits and moods spread through social networks
+platonic | Learnable habits for making and keeping close friends
+lifespan | Why we age and how it might be slowed
+the-telomere-effect | How stress ages cells and how to slow it
+why-we-get-sick | An evolutionary view of disease and bodily defenses
+the-omnivores-dilemma | Tracing four meals back to where food comes from
+intuitive-eating | Trusting your hunger instead of dieting
+the-china-study | A case for whole food plant based eating
+becoming-a-supple-leopard | Fixing your own aches through better posture and movement
+body-by-science | Building strength with one short workout weekly
+convict-conditioning | Bodyweight strength training with no equipment needed
+phantoms-in-the-brain | Strange neurological cases that reveal how the brain works
+on-intelligence | A theory that the brain is a prediction machine
+how-to-read-a-book | Four levels of reading for real understanding
+creative-confidence | Overcoming the fear that blocks your creativity
+creativity-inc | Building a culture where candor and creativity thrive
+drawing-on-the-right-side-of-the-brain | Learning to draw by learning to see
+the-great-mental-models | Simple thinking tools for making better decisions
+algorithms-to-live-by | What computer science teaches about everyday choices
+make-time | Finding room for what matters in busy days
+minimalism-live-a-meaningful-life | Owning less to focus on what matters
+radical-acceptance | Escaping the belief that something is wrong with you
+mindfulness-finding-peace-in-a-frantic-world | A twenty minute daily plan for calm and lifted mood
+altered-traits | Separating meditation hype from lasting change
+the-sacred-and-the-profane | How religious people experience place, time and the world
+money-master-the-game | Seven steps to financial freedom from top investors
+the-index-card | Personal finance simplified into a handful of rules
+one-up-on-wall-street | Spotting winning stocks from your everyday life
+manias-panics-and-crashes | The recurring stages of financial bubbles through history
+debt-the-first-5000-years | The long history of credit, money and moral obligation
+this-time-is-different | Eight centuries of financial crises and their patterns
+poor-economics | How poor families really make economic choices
+why-nations-fail | Why institutions decide which countries get rich
+traction | Nineteen ways for startups to win customers
+venture-deals | Understanding term sheets and raising money as a founder
+blitzscaling | Growing a company at breakneck speed
+sprint | Testing big ideas with a prototype in five days
+business-model-generation | A visual tool for designing how companies make money
+lean-analytics | Picking the numbers that matter for your startup
+positioning | Winning a distinct place in the customer's mind
+the-22-immutable-laws-of-marketing | Twenty two rules that govern marketing success
+ogilvy-on-advertising | Practical lessons from a legendary ad man
+the-challenger-sale | Why sales reps who teach and push win
+predictable-revenue | An outbound system for building a reliable sales pipeline
+the-jolt-effect | Overcoming customer indecision to close more deals
+the-design-of-everyday-things | Why good design makes objects easy to use
+designing-your-life | Using design thinking to shape your career
+competing-against-luck | Innovation through the jobs customers hire products for
+who | A four step method for hiring the right people
+no-rules-rules | How Netflix runs on freedom and candor
+team-of-teams | Making a large organization work like a network
+first-break-all-the-rules | What great managers do differently from the rest
+platform-revolution | How network effects let platforms beat giants
+playing-to-win | Strategy as a series of five clear choices
+the-art-of-strategy | Game theory for business and everyday life
+play-bigger | Winning by inventing and owning a new category
+competitive-advantage | Finding an edge through the value chain
+lean-thinking | Cutting waste to deliver more customer value
+accelerate | What makes software teams fast and stable
+peopleware | Why software projects depend on people and environment
+difficult-conversations | Handling hard talks with less conflict and stress
+thanks-for-the-feedback | The skill of receiving criticism well
+dealing-with-people-you-cant-stand | Ten types of difficult people and how to handle them
+pitch-anything | Winning over investors by working with their instincts
+lean-in | Women, work and the push for leadership
+the-start-up-of-you | Running your career like a growing business
+the-second-machine-age | How exponential technology is reshaping jobs and the economy
+prediction-machines | The economics of artificial intelligence as cheap prediction
+rework | A calmer, smaller way to run a profitable business
+remote-office-not-required | The case for letting teams work from anywhere
+information-rules | The economics of digital products and networks
+machine-platform-crowd | How AI, platforms and crowds are reshaping business
+the-age-of-ai | How artificial intelligence changes knowledge, power and war
+the-coming-wave | Containing the risks of AI and synthetic biology
+rebooting-ai | Why today's AI lacks common sense and how to fix it
+the-pragmatic-programmer | Habits and craft for writing flexible, lasting code
+design-patterns | A catalog of reusable solutions to software design problems
+calling-bullshit | Spotting misleading claims in data, charts and algorithms
+seven-brief-lessons-on-physics | A short tour of modern physics
+the-order-of-time | Why time is not what we think
+the-grand-design | Big questions of existence answered by modern physics
+napoleons-buttons | How seventeen molecules shaped the course of history
+cradle-to-cradle | Designing products that are reusable and good for nature
+your-inner-fish | How human bodies trace back to ancient creatures
+a-crack-in-creation | The gene editing technology that could rewrite life
+silent-spring | How pesticides poisoned nature and sparked environmentalism
+the-hidden-life-of-trees | The social world of forests and their trees
+drawdown | One hundred real solutions to reverse global warming
+merchants-of-doubt | How scientists were used to sow public doubt
+the-origin-of-continents-and-oceans | The original theory that continents move
+rare-earth | Why complex animal life may be extremely rare
+overdiagnosed | How finding disease early can cause harm
+the-spirit-level | How income gaps damage health and social trust
+the-social-animal | The psychology of conformity, persuasion and attraction
+the-sociological-imagination | Seeing personal troubles as public problems
+discipline-and-punish | How punishment shifted from spectacle to surveillance
+the-dawn-of-everything | A new account of early human societies
+grooming-gossip-and-the-evolution-of-language | How talk replaced picking fleas off friends
+civilization | Six reasons the West pulled ahead of the world
+essence-of-decision | Three lenses for understanding the Cuban missile crisis
+thinking-in-time | How leaders can use history to decide better
+the-march-of-folly | Why governments keep pursuing self defeating policies
+the-coddling-of-the-american-mind | How overprotection is shaping a fragile generation
+free-to-choose | The case for markets and personal freedom
+democracy-for-realists | Why voters don't choose the way we imagine
+how-democracies-die | How elected leaders slowly erode democracy from within
+the-dictators-handbook | The arithmetic of power behind how rulers behave
+a-theory-of-justice | What a fair society would look like
+the-rule-of-law | Eight principles that keep government answerable to law
+the-concept-of-law | What law is and how it differs from force
+actual-innocence | How DNA exposed wrongful convictions in the justice system
+manufacturing-consent | How media quietly serves those in power

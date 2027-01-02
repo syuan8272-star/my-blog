@@ -1,0 +1,29 @@
+a3.txt|Outbound interruption is dying|e+|Each tool lets buyers filter out the pitch before it arrives.
+a3.txt|Outbound interruption is dying|x+|Attention has to be earned, not bought.
+a3.txt|Get found where buyers search|e+|Each article was written to answer a real question.
+a3.txt|Get found where buyers search|x+|Each page that ranks keeps working for years after publication.
+a3.txt|Free tools convert visitors into leads|x+|Everyone who ran the tool revealed their business and their need.
+a3.txt|Measure everything and delight customers|x|Numbers show which effort pays and which to drop, so budget moves to what works. Delighted customers then spread word of mouth, which no ad can match and which feeds the next round of leads.
+a3.txt|Learn from the bucket shops|x+|Price was his teacher.
+a3.txt|Sit tight and let winners run|x+|Few have the patience to wait.
+a3.txt|Wait for the line of least resistance|e+|If it does not move as planned, he treats it as a warning.
+a3.txt|Wait for the line of least resistance|x+|It is a cheap test before big money goes in.
+a3.txt|Cut losses fast, never average down|e+|His losses taught him the rule that stuck.
+a3.txt|Cut losses fast, never average down|x+|Capital kept is capital that can win later.
+a3.txt|Tips and tape-watching versus opinion|x+|Evidence beats hearsay every time.
+a3.txt|Ego and rules broken lead to ruin|x+|Rules matter most when winning makes them feel optional.
+a3.txt|Michael Burry reads the loan files|x+|He acted on the documents, not on the reputation of the issuer.
+a3.txt|Cornwall Capital's cheap bets|e+|The same trade by a big fund would have moved the price.
+a3.txt|Why the market was so wrong|x+|Doubting would have cost them their bonuses.
+a3.txt|The short sellers' stress|e+|Time was against him until the defaults arrived.
+a3.txt|The short sellers' stress|x+|A bet that costs money every month needs a strong stomach.
+a3.txt|Lehman Brothers fails|x+|One missing deal turned a private failure into a global panic.
+a3.txt|The TARP bailout|x|Politicians had to approve a rescue of banks that voters hated, which was close to impossible in an election season. Only fear of a total collapse finally brought enough votes to pass the bill.
+a3.txt|Equity injections replace asset purchases|e+|Paulson told them that they would all take it.
+a3.txt|Fear and personalities drive decisions|x+|Fear sped everything up and shortened the time to think.
+a3.txt|A team of stars|x+|Few investors questioned a fund run by Nobel winners.
+a3.txt|Models ignore fat tails|e+|Losses came faster than any model had predicted.
+a3.txt|Everyone had the same trades|e+|Its own selling made things worse.
+a3.txt|Everyone had the same trades|x+|Liquidity disappears exactly when it is needed most.
+a3.txt|The Fed brokers a rescue|e+|The Fed itself provided no money.
+a3.txt|Arrogance and the lesson for later crises|x+|Leverage leaves no room for being wrong.

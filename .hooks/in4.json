@@ -1,0 +1,52 @@
+[
+ {
+  "slug": "48-nintendo-hanafuda-origins",
+  "file": "src/data/stories/n5-08.jsonl",
+  "old_hook": "Nintendo began in 1889 as a Kyoto maker of playing cards, and later tried taxis, instant rice and a love hotel before it found video games."
+ },
+ {
+  "slug": "48-webvan-grocery-bust",
+  "file": "src/data/stories/n5-08.jsonl",
+  "old_hook": "Webvan raised more than 800 million dollars to deliver groceries to your door within 30 minutes, and went bankrupt in July 2001."
+ },
+ {
+  "slug": "49-pruitt-igoe-demolition",
+  "file": "src/data/stories/n5-09.jsonl",
+  "old_hook": "According to one famous critic, modern architecture died at 3:32 pm in 1972, when St Louis dynamited a housing project."
+ },
+ {
+  "slug": "49-beau-brummell-dandy",
+  "file": "src/data/stories/n5-09.jsonl",
+  "old_hook": "A commoner with no money ruled British fashion by spending hours over his dress, and died penniless and insane after insulting a prince."
+ },
+ {
+  "slug": "50-chipko-tree-huggers",
+  "file": "src/data/stories/n5-10.jsonl",
+  "old_hook": "When loggers came for the ash trees, Himalayan village women simply wrapped their arms around the trunks—and forced India to ban the felling."
+ },
+ {
+  "slug": "51-ibn-saud-seizes-riyadh-1902",
+  "file": "src/data/stories/n7-01.jsonl",
+  "old_hook": "A young exile climbed over a wall at night with a few dozen men, and by dawn a fortress and a future kingdom were his."
+ },
+ {
+  "slug": "53-sor-juana-inez-de-la-cruz",
+  "file": "src/data/stories/n7-03.jsonl",
+  "old_hook": "A self-taught girl in colonial Mexico passed an exam by forty professors, then became one of the greatest poets in Spanish."
+ },
+ {
+  "slug": "54-lola-montez-bavarian-king",
+  "file": "src/data/stories/n7-04.jsonl",
+  "old_hook": "An Irish-born dancer posing as a Spanish noblewoman became a countess and toppled the king of Bavaria within 16 months."
+ },
+ {
+  "slug": "54-munster-anabaptist-kingdom-cages",
+  "file": "src/data/stories/n7-04.jsonl",
+  "old_hook": "A tailor became king of a besieged German city, took 16 wives, and after his fall his body was hung in an iron cage that still hangs today."
+ },
+ {
+  "slug": "60-charles-byrne-irish-giant",
+  "file": "src/data/stories/n7-10.jsonl",
+  "old_hook": "He begged to be buried at sea so surgeons could not take his body—but an anatomist reportedly paid to steal it, and his bones are still in London."
+ }
+]

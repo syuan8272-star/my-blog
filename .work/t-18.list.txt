@@ -1,0 +1,50 @@
+0 turning-pro-pressfield | Turning Pro | Steven Pressfield
+1 the-pomodoro-technique-cirillo | The Pomodoro Technique | Francesco Cirillo
+2 the-mamba-mentality-bryant | The Mamba Mentality | Kobe Bryant
+3 the-little-book-of-talent-coyle | The Little Book of Talent | Daniel Coyle
+4 in-praise-of-slow-honore | In Praise of Slow | Carl Honoré
+5 the-power-of-less-babauta | The Power of Less | Leo Babauta
+6 discipline-equals-freedom-willink | Discipline Equals Freedom | Jocko Willink
+7 relentless-grover | Relentless | Tim S. Grover
+8 a-whole-new-mind-pink | A Whole New Mind | Daniel H. Pink
+9 procrastinate-on-purpose-vaden | Procrastinate on Purpose | Rory Vaden
+10 do-the-work-pressfield | Do the Work | Steven Pressfield
+11 born-to-be-good | Born to Be Good | Dacher Keltner
+12 being-wrong | Being Wrong | Kathryn Schulz
+13 the-psychopath-test | The Psychopath Test | Jon Ronson
+14 so-youve-been-publicly-shamed | So You've Been Publicly Shamed | Jon Ronson
+15 the-undoing-project | The Undoing Project | Michael Lewis
+16 the-narcissism-epidemic | The Narcissism Epidemic | Jean M. Twenge
+17 braving-the-wilderness | Braving the Wilderness | Brené Brown
+18 the-optimism-bias | The Optimism Bias | Tali Sharot
+19 chatter | Chatter | Ethan Kross
+20 emotions-revealed | Emotions Revealed | Paul Ekman
+21 the-power-paradox | The Power Paradox | Dacher Keltner
+22 the-great-pretender | The Great Pretender | Susannah Cahalan
+23 the-wisdom-of-insecurity | The Wisdom of Insecurity | Alan W. Watts
+24 why-does-he-do-that | Why Does He Do That? | Lundy Bancroft
+25 the-sociopath-next-door | The Sociopath Next Door | Martha Stout
+26 the-upside-of-irrationality | The Upside of Irrationality | Dan Ariely
+27 the-confidence-game | The Confidence Game | Maria Konnikova
+28 cultish | Cultish | Amanda Montell
+29 frames-of-mind | Frames of Mind | Howard Gardner
+30 mastermind | Mastermind | Maria Konnikova
+31 buddhas-brain | Buddha's Brain | Rick Hanson
+32 how-pleasure-works | How Pleasure Works | Paul Bloom
+33 just-babies | Just Babies | Paul Bloom
+34 drunk-tank-pink | Drunk Tank Pink | Adam Alter
+35 a-mind-of-its-own | A Mind of Its Own | Cordelia Fine
+36 proust-was-a-neuroscientist | Proust Was a Neuroscientist | Jonah Lehrer
+37 awakenings | Awakenings | Oliver Sacks
+38 an-anthropologist-on-mars | An Anthropologist on Mars | Oliver Sacks
+39 hallucinations | Hallucinations | Oliver Sacks
+40 my-stroke-of-insight | My Stroke of Insight | Jill Bolte Taylor
+41 reading-in-the-brain | Reading in the Brain | Stanislas Dehaene
+42 seven-and-a-half-lessons-about-the-brain | Seven and a Half Lessons About the Brain | Lisa Feldman Barrett
+43 the-emotional-brain | The Emotional Brain | Joseph LeDoux
+44 the-seven-sins-of-memory | The Seven Sins of Memory | Daniel L. Schacter
+45 permanent-present-tense | Permanent Present Tense | Suzanne Corkin
+46 a-thousand-brains | A Thousand Brains | Jeff Hawkins
+47 focus | Focus | Daniel Goleman
+48 the-memory-illusion | The Memory Illusion | Julia Shaw
+49 remember | Remember | Lisa Genova

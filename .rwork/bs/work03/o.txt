@@ -1,0 +1,150 @@
+hacking-growth | Running rapid experiments to scale a product
+working-backwards | How Amazon builds products from the customer back
+value-proposition-design | Building products customers actually want to buy
+testing-business-ideas | Cheap experiments that prove an idea before you build
+lean-ux | Designing products by learning fast, not documenting
+the-effortless-experience | Why reducing customer effort beats delighting them
+the-experience-economy | Why businesses now sell memorable events, not goods
+the-ultimate-question-2-0 | Measuring loyalty with a single survey question
+be-our-guest | Disney's service lessons for any business
+fish | Making dull work fun with four simple ideas
+the-nordstrom-way | How one retailer built legendary customer service
+customers-for-life | Turning one sale into a lifetime of business
+competition-demystified | Cutting through the noise of business strategy
+subscribed | Why selling ongoing access beats selling products
+capitalism-without-capital | How ideas and software replaced factories as assets
+the-strategy-and-tactics-of-pricing | Setting prices that raise profit without losing buyers
+financial-intelligence | Reading the numbers behind a company without being an accountant
+financial-shenanigans | Spotting accounting tricks before a company collapses
+the-interpretation-of-financial-statements | Reading company accounts like a value investor
+expectations-investing | Reading what the market already expects from a stock
+the-essays-of-warren-buffett | Investing and governance lessons from his shareholder letters
+warren-buffett-and-the-interpretation-of-financial-statements | Picking great companies from their accounts
+private-equity-at-work | How buyout firms profit and what workers lose
+principles-of-corporate-finance | The core theory of how companies value and fund projects
+value-investing-from-graham-to-buffett-and-beyond | Finding undervalued stocks the Columbia way
+investment-banking | Valuation, deals and buyout math for finance careers
+the-innovators-solution | How established firms can grow through disruptive ideas
+innovation-and-entrepreneurship | Turning new ideas into a repeatable discipline
+how-google-works | Running a company built around smart creatives
+strategy-safari | A guided tour of ten schools of strategy
+execution | Closing the gap between strategy and results
+competing-for-the-future | Building tomorrow's industries before rivals do
+poor-charlies-almanack | Mental models and wisdom from Buffett's partner
+generation-to-generation | Understanding how family businesses grow and pass on
+family-wealth-keeping-it-in-the-family | Why family fortunes fade and how to preserve them
+it-doesnt-have-to-be-crazy-at-work | A calmer, saner way to run a profitable company
+marketing-warfare | Competitive tactics for fighting for market share
+trading-up | Why shoppers pay more for affordable luxuries
+victims-of-groupthink | How cohesive groups make disastrous policy decisions
+the-wisdom-of-teams | What separates real teams from ordinary work groups
+images-of-organization | Seeing companies through eight powerful metaphors
+tribal-leadership | Five stages of workplace culture and how to climb them
+team-topologies | Organising software teams for fast, smooth delivery
+continuous-delivery | Releasing software reliably through automated pipelines
+the-devops-handbook | Making software delivery fast, safe and dependable
+extreme-programming-explained | A lightweight way for small teams to build software
+site-reliability-engineering | How Google keeps large systems running
+interaction-of-color | How colors change each other in art
+universal-principles-of-design | A compact reference of 125 design rules
+grid-systems-in-graphic-design | Using grids to bring order to layouts
+light-science-and-magic | The physics of lighting a photograph well
+the-negative | Ansel Adams on exposure and developing film
+home-a-short-history-of-an-idea | How the modern idea of comfort was invented
+the-social-life-of-small-urban-spaces | What makes people gather in city plazas
+understanding-by-design | Planning lessons by starting with the end goal
+how-learning-works | Seven research based principles for better teaching
+powerful-teaching | Using retrieval practice to help students remember
+the-writing-revolution | Teaching students clear writing one sentence at a time
+make-just-one-change | Teaching students to ask their own questions
+the-bilingual-brain | What speaking two languages does to thinking
+bilingual-life-and-reality | How people live with two languages every day
+how-languages-are-learned | What research says about picking up a second tongue
+principles-and-practice-in-second-language-acquisition | Why input you understand drives learning another tongue
+polyglot-how-i-learn-languages | An interpreter's practical habits for mastering many tongues
+yes-50-scientifically-proven-ways-to-be-persuasive | Small research backed tweaks that win people over
+the-elements-of-journalism | What the public should expect from the news
+the-craft-of-research | Turning a topic into a solid research argument
+style | Writing clearly by making actors and actions plain
+they-say-i-say | Templates for joining academic arguments with confidence
+truth-in-comedy | Improvisation methods built on listening and honesty
+play | Why play keeps adults healthy and creative
+the-humor-code | Hunting for the science of what makes things funny
+laughter-an-essay-on-the-comic | A philosopher's theory of why we laugh
+inner-game-of-music | Quieting self doubt to perform at your best
+the-creative-act | A producer's view of making art and living creatively
+respect-for-acting | Nine practical questions for truthful stage acting
+the-empty-space | Four kinds of theatre and what makes one alive
+sanford-meisner-on-acting | Learning to act by responding honestly to a partner
+reverse-innovation | Designing cheap products in poor markets for the world
+hidden-champions-of-the-21st-century | Obscure mid sized firms that quietly lead global markets
+riding-the-waves-of-culture | Working across cultures without clashes or confusion
+jugaad-innovation | Doing more with less through frugal, flexible thinking
+good-economics-for-hard-times | What evidence says about migration, trade and inequality
+winning-in-emerging-markets | Reading missing institutions as a chance to grow
+smart-choices | A practical method for making better decisions
+power-and-progress | Who really gains from new technology over the centuries
+the-narrow-corridor | How states and societies balance to protect liberty
+the-origins-of-political-order | How states first formed, from tribes to law
+the-rent-is-too-damn-high | Why housing costs so much and how to fix it
+house-of-debt | How household borrowing caused the Great Recession
+the-age-of-cryptocurrency | How Bitcoin began and where digital money may go
+the-truth-machine | What blockchains could mean for trust and institutions
+blockchain-revolution | How distributed ledgers may reshape business and society
+triumph-of-injustice | How the rich came to pay lower tax rates
+money-mischief | The history and behavior of money and inflation
+taxing-the-rich | Six centuries of fights over taxing the wealthy
+the-misbehavior-of-markets | Why markets swing wilder than standard finance predicts
+why-smart-people-make-big-money-mistakes | The psychology behind common financial blunders
+radical-uncertainty | Why forecasts fail when the future cannot be known
+the-cash-flow-quadrant | Four ways to earn money and which one frees you
+the-tax-and-legal-playbook | Cutting taxes and shielding assets for small owners
+happy-money | Spending money in ways that truly raise happiness
+the-paradox-of-generosity | Why giving more away tends to enrich your life
+quit-like-a-millionaire | Retiring early with index funds and frugal living
+time-smart | Buying back hours to feel happier
+the-age-of-em | A future economy of emulated human minds
+bold | How entrepreneurs use technology to solve huge problems
+data-science-for-business | Data mining ideas that help managers make decisions
+competing-on-analytics | How companies win by making data their advantage
+trustworthy-online-controlled-experiments | Running reliable A/B tests on websites and apps
+big-data | How huge datasets are changing how we understand things
+scorecasting | What hard numbers reveal about sports myths
+the-numbers-game | How statistics changed the way football is understood
+systemantics | Why complex systems fail in predictable ways
+fundamentals-of-software-architecture | Choosing structures and trade offs for software systems
+software-engineering-at-google | How Google builds and maintains code at huge scale
+code-and-other-laws-of-cyberspace | How software shapes freedom and regulation online
+the-cluetrain-manifesto | Why markets became conversations between real people
+the-case-for-mars | A practical plan for sending humans to the red planet
+skunk-works | Secret aircraft projects from a famous Lockheed lab
+engineering-a-safer-world | Preventing accidents by designing safety into whole systems
+why-buildings-fall-down | Structural failures and the lessons engineers learned
+energy-and-the-wealth-of-nations | How energy supplies drive economies and growth
+the-soil-will-save-us | How healthy soil could help cool the climate
+holistic-management | Restoring grasslands through planned animal grazing
+the-hidden-half-of-nature | How microbes link soil health to human health
+inside-of-a-dog | What the world looks and smells like to dogs
+the-genius-of-dogs | How dogs evolved to read and understand people
+wild-justice | Evidence that animals have fairness and empathy
+the-light-eaters | The surprising senses and intelligence of plants
+brilliant-green | The case that plants can think and feel
+forest-bathing | Using time among trees to improve health
+journey-to-the-ants | Inside the astonishing societies of ant colonies
+welcome-to-your-brain | Busting common myths about how the brain works
+zoobiquity | What doctors can learn from animal medicine
+the-evolution-of-desire | Why humans choose the partners they do
+sex-at-dawn | Rethinking the origins of human mating habits
+when-life-nearly-died | The greatest mass extinction of all time
+complications | A surgeon's honest notes on medicine's flaws
+the-36-hour-day | Caring for a loved one with dementia
+final-gifts | Understanding what dying people are trying to say
+elderhood | Rethinking old age and how medicine treats it
+the-wretched-of-the-earth | The case against colonialism from the Algerian War
+how-europe-underdeveloped-africa | How colonial rule held back African economies
+principles-for-dealing-with-the-changing-world-order | How empires rise and fall through repeating cycles
+this-is-an-uprising | How nonviolent movements win real change
+poor-peoples-movements | How the poor win gains through disruption
+pearl-harbor-warning-and-decision | Why America missed the signs before the attack
+military-misfortunes | Why armies fail in patterns that repeat
+bombing-to-win | Whether air power can force enemies to surrender

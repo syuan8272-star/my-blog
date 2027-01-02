@@ -1,0 +1,226 @@
+matterhorn#4 (35) Car Free Village Life
+matterhorn#5 (35) The Gornergrat Railway
+mount-fuji#1 (38) The Summer Climb
+mount-fuji#3 (39) Fuji Over the Lake
+mount-fuji#4 (38) The Pagoda View
+mount-fuji#5 (38) Hot Spring After the Hike
+kilimanjaro#1 (39) Roof of Africa
+kilimanjaro#2 (36) Five Climates in One Walk
+kilimanjaro#3 (38) Porters and Pace
+kilimanjaro#5 (35) Safari at the Foot
+denali#1 (36) The Tallest in North America
+denali#2 (37) The Park Road Bus Ride
+denali#3 (35) Wildlife Watching
+denali#4 (37) The Mountain Comes Out
+denali#5 (37) Flightseeing from Talkeetna
+mount-rainier#1 (36) The Mountain on the Skyline
+mount-rainier#3 (37) Glaciers Everywhere
+mount-rainier#4 (33) The Wonderland Trail
+mount-rainier#5 (36) Reflection Lakes
+aoraki-mount-cook#1 (34) Highest in the Land
+aoraki-mount-cook#2 (36) The Ngai Tahu Story
+aoraki-mount-cook#3 (39) Hooker Valley Walk
+aoraki-mount-cook#4 (36) Stargazing in a Dark Sky
+aoraki-mount-cook#5 (38) Blue Lake Tasman
+table-mountain#2 (38) The Tablecloth Cloud
+table-mountain#3 (35) A Garden of Fynbos
+table-mountain#4 (36) Hiking Up Platteklip Gorge
+table-mountain#5 (38) Sundowners at Sunset
+mount-vesuvius#1 (39) The Day Pompeii Vanished
+mount-vesuvius#2 (38) Walk to the Crater
+mount-vesuvius#3 (37) Bay of Naples Views
+mount-vesuvius#4 (36) Vineyards on Volcanic Soil
+mount-vesuvius#5 (35) An Active Sleeping Giant
+mount-etna#1 (37) Europe's Tallest Volcano
+mount-etna#2 (36) Walking the Craters
+mount-etna#4 (32) Wine in Volcanic Soil
+mount-etna#5 (36) Lava Caves and Snow
+mount-roraima#1 (36) The Lost World Plateau
+mount-roraima#2 (35) Plants Found Nowhere Else
+mount-roraima#3 (34) A Moonscape on Top
+mount-roraima#4 (37) The Multi Day Trek
+mount-roraima#5 (37) Three Countries Meet
+mount-everest#1 (34) Top of the World
+mount-everest#2 (34) The Base Camp Trek
+mount-everest#3 (33) Tea Houses and Sherpa Culture
+mount-everest#4 (37) Kala Patthar Sunrise
+mount-everest#5 (35) Tengboche Monastery
+tre-cime-di-lavaredo#1 (37) Three Giant Towers
+tre-cime-di-lavaredo#2 (35) The Classic Loop Walk
+tre-cime-di-lavaredo#3 (37) Enrosadira Glow
+tre-cime-di-lavaredo#4 (36) Mountain Hut Lunch
+tre-cime-di-lavaredo#5 (33) Wartime Tunnels
+mount-olympus#1 (36) Home of the Twelve Gods
+mount-olympus#2 (35) The Highest Summit
+mount-olympus#3 (39) From Litochoro Village
+mount-olympus#4 (33) A Gorge and a Monastery
+mount-olympus#5 (35) Ancient Dion Nearby
+mount-sinai#1 (36) The Mountain of Moses
+mount-sinai#2 (37) The Night Climb
+mount-sinai#3 (36) Sunrise on the Summit
+mount-sinai#4 (37) Saint Catherine's Monastery
+mount-sinai#5 (34) Bedouin Hospitality
+mount-kailash#1 (37) Sacred to Four Faiths
+mount-kailash#2 (34) The Kora Circuit
+mount-kailash#3 (35) Never Climbed
+mount-kailash#4 (34) The Lakes Below
+mount-kailash#5 (36) Source of Great Rivers
+huashan#1 (37) The Plank Walk in the Sky
+huashan#2 (33) One of the Five Great Mountains
+huashan#3 (34) Five Peaks and a Sunrise
+huashan#4 (36) Cable Car or Steps
+huashan#5 (34) Xi'an Food on the Way
+adams-peak#1 (34) A Footprint in Stone
+adams-peak#2 (35) The Lantern Stairway
+adams-peak#3 (34) The Shadow Pyramid
+adams-peak#4 (35) Pilgrim Season
+adams-peak#5 (32) Tea Country Below
+mount-bromo#1 (35) Sunrise from Penanjakan
+mount-bromo#2 (39) Walking the Sea of Sand
+mount-bromo#3 (36) Steps to the Rim
+mount-bromo#4 (34) The Tengger People
+mount-bromo#5 (35) Hindu Temple in the Ash
+ijen-crater#1 (35) Blue Fire at Night
+ijen-crater#2 (36) The Turquoise Lake
+ijen-crater#3 (35) Sulphur Miners at Work
+ijen-crater#4 (36) The Moderate Hike
+ijen-crater#5 (35) Waterfall on the Way Back
+mount-kinabalu#1 (30) The Rooftop of Borneo
+mount-kinabalu#2 (36) The Two Day Climb
+mount-kinabalu#3 (34) A Hotspot of Plants
+mount-kinabalu#4 (34) Via Ferrata in the Sky
+mount-kinabalu#5 (33) Poring Hot Springs
+mount-ararat#1 (32) The Giant Above the Plain
+mount-ararat#2 (35) The Ark Story
+mount-ararat#3 (34) Ishak Pasha Palace
+mount-ararat#4 (33) Climbing Permits
+mount-ararat#5 (33) Armenia's Symbol
+mount-elbrus#1 (33) Europe's Highest Summit
+mount-elbrus#2 (35) Cable Cars Up the Slope
+mount-elbrus#3 (34) A Volcano in Sleep
+mount-elbrus#4 (39) Skiing and Snowcats
+mount-elbrus#5 (32) Valleys of the Caucasus
+triglav#1 (36) The Peak on the Flag
+triglav#2 (35) A Climbing Tradition
+triglav#3 (37) Via Ferrata Routes
+triglav#4 (36) Lake Bohinj Nearby
+teide#1 (35) Spain's Highest Point
+teide#2 (38) Cable Car to the Crater
+teide#3 (34) A Landscape Like the Moon
+teide#4 (34) The Stars at Night
+teide#5 (35) Teide in Spring Bloom
+kirkjufell#1 (34) The Church Mountain
+kirkjufell#2 (33) Waterfalls in Front
+kirkjufell#3 (32) Northern Lights Above
+kirkjufell#4 (30) The Snaefellsnes Peninsula
+kirkjufell#5 (34) Game of Thrones Fame
+mount-st-helens#1 (35) The 1980 Eruption
+mount-st-helens#2 (35) Johnston Ridge View
+mount-st-helens#3 (36) Recovering Landscape
+mount-st-helens#4 (37) Climbing to the Rim
+mount-st-helens#5 (36) Lava Tubes at Ape Cave
+fitz-roy#1 (39) Spires at Sunrise
+fitz-roy#3 (38) Hiking from El Chalten
+fitz-roy#4 (36) Birds and Beech Forest
+fitz-roy#5 (34) Cerro Torre Nearby
+huayna-picchu#1 (36) The Peak Behind the Postcard
+huayna-picchu#2 (39) A Steep Stone Stairway
+huayna-picchu#3 (37) Limited Daily Tickets
+huayna-picchu#4 (34) The View from the Top
+huayna-picchu#5 (36) Temple of the Moon
+vinicunca-rainbow-mountain#1 (34) Stripes of Colour
+vinicunca-rainbow-mountain#2 (34) Walking in the High Andes
+vinicunca-rainbow-mountain#3 (33) Llamas and Alpacas
+vinicunca-rainbow-mountain#4 (39) The Red Valley
+vinicunca-rainbow-mountain#5 (32) Villages of the Ausangate
+aconcagua#1 (33) Roof of the Americas
+aconcagua#2 (39) The Horcones Valley Walk
+aconcagua#3 (33) The Puente del Inca
+aconcagua#4 (31) Malbec Country Below
+aconcagua#5 (32) Expedition Season
+mount-taranaki#1 (38) A Perfect Cone
+mount-taranaki#2 (35) Fuji on Screen
+mount-taranaki#4 (36) Maori Story of the Mountain
+mount-taranaki#5 (32) Dawson Falls and Rainforest
+mount-yasur#1 (37) Explosions at the Rim
+mount-yasur#2 (36) Best After Dark
+mount-yasur#3 (35) Ash Plains and Tanna Life
+mount-yasur#4 (37) Kastom Villages
+mount-yasur#5 (33) Blue Cave and Coast
+erta-ale#1 (39) The Smoking Mountain
+erta-ale#2 (36) A Lava Lake at Dusk
+erta-ale#3 (35) The Afar People
+erta-ale#4 (33) Dallol Colours
+erta-ale#5 (37) Salt Caravans
+ol-doinyo-lengai#1 (36) Mountain of God
+ol-doinyo-lengai#2 (35) Strange Black and White Lava
+ol-doinyo-lengai#3 (38) The Night Climb
+ol-doinyo-lengai#4 (37) Lake Natron Flamingos
+ol-doinyo-lengai#5 (34) Maasai Culture
+mount-assiniboine#1 (31) The Matterhorn of the Rockies
+mount-assiniboine#2 (39) Lake Magog Reflection
+mount-assiniboine#3 (34) Hike or Helicopter
+mount-assiniboine#4 (32) Alpine Meadows and Larches
+mount-assiniboine#5 (32) Wilderness Lodge Stay
+grossglockner#1 (35) Austria's Highest Peak
+grossglockner#2 (34) The High Alpine Road
+grossglockner#3 (33) Kaiser Franz Josef Height
+grossglockner#4 (34) Marmots and Ibex
+grossglockner#5 (37) Heiligenblut Church
+zugspitze#1 (36) Germany's Highest Summit
+zugspitze#3 (36) The Eibsee Lake
+zugspitze#4 (33) Germany's Highest Ski Area
+zugspitze#5 (35) Partnach Gorge Walk
+mont-blanc#1 (37) Roof of the Alps
+mont-blanc#3 (39) The Mer de Glace
+mont-blanc#4 (34) The First Ascent
+mont-blanc#5 (34) Tour du Mont Blanc
+preikestolen#1 (35) Pulpit Rock
+preikestolen#2 (35) The Hike Up
+preikestolen#3 (33) Fjord Views
+preikestolen#4 (35) Cruise on Lysefjord
+preikestolen#5 (35) Stavanger Streets
+mount-pilatus#1 (35) The Steepest Cogwheel Railway
+mount-pilatus#2 (35) The Golden Round Trip
+mount-pilatus#3 (38) Dragon Legends
+mount-pilatus#4 (38) Summit Trails
+mount-pilatus#5 (34) Toboggan and Rope Park
+hallasan#1 (35) Korea's Highest Peak
+hallasan#2 (35) The Baengnokdam Crater Lake
+hallasan#3 (36) Two Summit Trails
+hallasan#4 (30) Snow Flowers and Azaleas
+hallasan#5 (32) Island of Haenyeo
+victoria-peak#1 (36) The Peak Tram Ride
+victoria-peak#2 (32) The Skyline Night View
+victoria-peak#3 (36) Lugard Road Walk
+victoria-peak#4 (33) Green Walks and Birds
+victoria-peak#5 (39) Dim Sum and Street Food
+mount-batur#5 (39) Black Lava Fields
+mount-kenya#2 (36) Trek to Point Lenana
+mount-kenya#3 (38) Giant Plants of the Moorland
+mount-kenya#4 (34) Lakes and Valleys
+mount-kenya#5 (33) Sacred to the Kikuyu
+mount-hood#1 (39) Portland's Mountain
+mount-hood#2 (38) Timberline Lodge
+mount-hood#3 (33) Skiing in Summer
+mount-hood#4 (37) Lost Lake Reflection
+mount-hood#5 (37) Fruit Loop Orchards
+pico-de-orizaba#1 (37) Mexico's Highest Peak
+pico-de-orizaba#3 (39) The Climbing Route
+pico-de-orizaba#4 (34) Forest and Villages
+pico-de-orizaba#5 (38) Orizaba City Below
+jungfraujoch#1 (38) Top of Europe
+jungfraujoch#2 (37) The Aletsch Glacier
+jungfraujoch#3 (37) The Ice Palace
+jungfraujoch#4 (35) Snow Fun on Top
+jungfraujoch#5 (33) Swiss Chocolate and Views
+piton-de-la-fournaise#1 (35) An Active Furnace
+piton-de-la-fournaise#2 (34) Walk to the Crater
+piton-de-la-fournaise#3 (34) Plain of Sands
+piton-de-la-fournaise#4 (34) Lava Meets the Sea
+piton-de-la-fournaise#5 (32) Creole Food on the Island
+mount-tai#1 (37) The Emperors' Mountain
+mount-tai#2 (36) The Stairway to Heaven
+mount-tai#3 (34) Carved Inscriptions
+mount-tai#4 (36) Sunrise Above the Clouds
+mount-tai#5 (35) Dai Temple at the Foot
