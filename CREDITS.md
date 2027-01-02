@@ -10665,3 +10665,47 @@ Photographer: undetermined | https://commons.wikimedia.org/wiki/File:Bamiyan,_Ca
 | places/p08-great-zimbabwe-4 | The Great Zimbabwe Hill Complex.jpg | Andrew Moore | https://commons.wikimedia.org/wiki/File:The_Great_Zimbabwe_Hill_Complex.jpg | CC BY-SA 2.0 |
 | places/p08-volubilis | Volubilis Longshot II.jpg | Subhros | https://commons.wikimedia.org/wiki/File:Volubilis_Longshot_II.jpg | CC BY-SA 3.0 |
 | places/p08-volubilis-1 | The Roman Ruins of Volubilis - Morocco.jpg | Mustang Joe | https://commons.wikimedia.org/wiki/File:The_Roman_Ruins_of_Volubilis_-_Morocco.jpg | CC0 |
+| places/p08-mogao-caves-4 | Mogao Caves (23675391910).jpg | Laika ac from UK | https://commons.wikimedia.org/wiki/File:Mogao_Caves_(23675391910).jpg | CC BY-SA 2.0 |
+| places/p08-leptis-magna-2 | Leptis Magna Arch of Septimius Severus.jpg | Daviegunn | https://commons.wikimedia.org/wiki/File:Leptis_Magna_Arch_of_Septimius_Severus.jpg | Public domain |
+| places/p08-volubilis-2 | The Orpheus Mosaic Volubilis Morocco - panoramio.jpg | Hiroki Ogawa | https://commons.wikimedia.org/wiki/File:The_Orpheus_Mosaic_Volubilis_Morocco_-_panoramio.jpg | CC BY 3.0 |
+| places/p08-leptis-magna-3 | Theatre, Leptis Magna, Libya.jpg | bobrayner | https://commons.wikimedia.org/wiki/File:Theatre,_Leptis_Magna,_Libya.jpg | CC BY 2.0 |
+| places/p08-volubilis-3 | Volubilis Arch of Caracalla south side.jpg | Prioryman | https://commons.wikimedia.org/wiki/File:Volubilis_Arch_of_Caracalla_south_side.jpg | CC BY-SA 3.0 |
+| places/p08-obelisk-of-axum-3 | The Great Obelisk, Axum (2812691618).jpg | A. Davey from Where I Live Now: Pacific Northwest | https://commons.wikimedia.org/wiki/File:The_Great_Obelisk,_Axum_(2812691618).jpg | CC BY 2.0 |
+| places/p08-leptis-magna-4 | Forum Leptis Magna 04.JPG | SashaCoachman | https://commons.wikimedia.org/wiki/File:Forum_Leptis_Magna_04.JPG | CC BY-SA 3.0 |
+| places/p08-volubilis-4 | 20151117 Morocco 2381 Volubilis sRGB (23855627514).jpg | Dan Lundberg | https://commons.wikimedia.org/wiki/File:20151117_Morocco_2381_Volubilis_sRGB_(23855627514).jpg | CC BY-SA 2.0 |
+| places/p08-obelisk-of-axum-4 | Symbol of Aksum (c. 4th century).jpg | Havenzeye | https://commons.wikimedia.org/wiki/File:Symbol_of_Aksum_(c._4th_century).jpg | CC0 |
+| how/h01-wirelesscharge | Inductive charging of LG smartphone (2).jpg | LG전자 | https://commons.wikimedia.org/wiki/File:Inductive_charging_of_LG_smartphone_(2).jpg | CC BY 2.0 |
+| how/h01-airplanemode | Smartphone display screen.jpg | Skitterphoto | https://commons.wikimedia.org/wiki/File:Smartphone_display_screen.jpg | CC0 |
+| how/h01-simcard | SIM-Karte von Telefónica O2 Europe - Standard und Micro.jpg | Telefónica O₂ Europe
+
+Scan by User:Mattes | https://commons.wikimedia.org/wiki/File:SIM-Karte_von_Telef%C3%B3nica_O2_Europe_-_Standard_und_Micro.jpg | Public domain |
+| how/h01-faceunlock | Customer cleared to board flight (46092017161).jpg | Delta News Hub | https://commons.wikimedia.org/wiki/File:Customer_cleared_to_board_flight_(46092017161).jpg | CC BY 2.0 |
+| how/h01-simcard-2 | SIM card chip sizes.jpg | quailstorm | https://commons.wikimedia.org/wiki/File:SIM_card_chip_sizes.jpg | CC BY-SA 4.0 |
+| how/h01-faceunlock-2 | 3D LIDAR scan Face-ID.png | Nodin Cutfeet | https://commons.wikimedia.org/wiki/File:3D_LIDAR_scan_Face-ID.png | CC BY-SA 4.0 |
+| how/h01-faceunlock-3 | Apple Face ID infrared dot projector.jpg | Phiarc | https://commons.wikimedia.org/wiki/File:Apple_Face_ID_infrared_dot_projector.jpg | CC BY-SA 4.0 |
+| how/h01-simcard-5 | Micro SIM and Nano SIM card and trays.jpg | Tony Webster | https://commons.wikimedia.org/wiki/File:Micro_SIM_and_Nano_SIM_card_and_trays.jpg | CC BY-SA 3.0 |
+| how/h01-earbuds | Słuchawki referencyjne K-701 firmy AKG.jpg | http://muzyczny.pl | https://commons.wikimedia.org/wiki/File:S%C5%82uchawki_referencyjne_K-701_firmy_AKG.jpg | CC BY-SA 4.0 |
+| how/h01-wirelesscharge-2 | Wireless charging coil (49773031533).jpg | Oak Ridge National Laboratory | https://commons.wikimedia.org/wiki/File:Wireless_charging_coil_(49773031533).jpg | CC BY 2.0 |
+| how/h01-qrcode | QR code for mobile English Wikipedia.svg | Brdall | https://commons.wikimedia.org/wiki/File:QR_code_for_mobile_English_Wikipedia.svg | Public domain |
+| how/h01-qrcode-2 | Real QR Code with experimental data that shows its structure.png | Tim2007viatge | https://commons.wikimedia.org/wiki/File:Real_QR_Code_with_experimental_data_that_shows_its_structure.png | CC BY-SA 4.0 |
+| how/h01-wirelesscharge-3 | EB1911 - Induction Coil - Fig. 4.jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:EB1911_-_Induction_Coil_-_Fig._4.jpg | Public domain |
+| how/h01-noisecancel | Active Noise Reduction.svg | Marekich | https://commons.wikimedia.org/wiki/File:Active_Noise_Reduction.svg | CC BY-SA 3.0 |
+| how/h01-fingerprint | Fingerprintforcriminologystubs.jpg | Cyrillic at English Wikipedia | https://commons.wikimedia.org/wiki/File:Fingerprintforcriminologystubs.jpg | CC BY-SA 3.0 |
+| how/h01-qrcode-3 | Rectangular Micro QR Code Finder Corner Patterns.png | Alexandr.gavriluk | https://commons.wikimedia.org/wiki/File:Rectangular_Micro_QR_Code_Finder_Corner_Patterns.png | CC0 |
+| how/h01-qrcode-5 | QR code format 1-L damaged not yet.png | Tim2007viatge | https://commons.wikimedia.org/wiki/File:QR_code_format_1-L_damaged_not_yet.png | CC BY-SA 4.0 |
+| how/h01-smartspeaker | Amazon Echo (49383182891).jpg | bfishadow from Beijing, China | https://commons.wikimedia.org/wiki/File:Amazon_Echo_(49383182891).jpg | CC BY 2.0 |
+| how/h01-smartspeaker-2 | HOT Watch Smart Watch from Kickstarter 01.JPG | Orangeboxes2 | https://commons.wikimedia.org/wiki/File:HOT_Watch_Smart_Watch_from_Kickstarter_01.JPG | CC0 |
+| how/h01-earbuds-2 | Sound wave diagram Tamil.svg | Pavanamoorthy | https://commons.wikimedia.org/wiki/File:Sound_wave_diagram_Tamil.svg | CC BY-SA 4.0 |
+| how/h01-noisecancel-4 | Headphone Microphone Madrid (Unsplash).jpg | WillSpirit SBLN willspirit | https://commons.wikimedia.org/wiki/File:Headphone_Microphone_Madrid_(Unsplash).jpg | CC0 |
+| how/h01-celltower | Cell tower aerial.jpg | Wikideas1 | https://commons.wikimedia.org/wiki/File:Cell_tower_aerial.jpg | CC0 |
+| how/h01-celltower-2 | Systems Biology - Networks.jpg | Martip03 | https://commons.wikimedia.org/wiki/File:Systems_Biology_-_Networks.jpg | CC0 |
+| how/h01-smartspeaker-4 | BalticServers data center.jpg | BalticServers.com | https://commons.wikimedia.org/wiki/File:BalticServers_data_center.jpg | CC BY-SA 3.0 |
+| how/h01-sms | Party SMS.jpg | Thomas van de Weerd from Utrecht, The Netherlands | https://commons.wikimedia.org/wiki/File:Party_SMS.jpg | CC BY 2.0 |
+| how/h01-fingerprint-2 | JfHands0004aPalmsfvf.JPG | Judgefloro | https://commons.wikimedia.org/wiki/File:JfHands0004aPalmsfvf.JPG | CC BY-SA 4.0 |
+| how/h01-celltower-3 | Cell Tower Ciudad del Carmen2020.jpg | Cvmontuy | https://commons.wikimedia.org/wiki/File:Cell_Tower_Ciudad_del_Carmen2020.jpg | CC BY-SA 4.0 |
+| how/h01-airplanemode-4 | NC8407 Ford 4-AT Tri-Motor MD1.jpg | Acroterion | https://commons.wikimedia.org/wiki/File:NC8407_Ford_4-AT_Tri-Motor_MD1.jpg | CC BY-SA 4.0 |
+| how/h01-cameraphone | Handyaufnahme des Sonnenuntergangs als Zeitraffer 20200909 DSC3277.jpg | PantheraLeo1359531 | https://commons.wikimedia.org/wiki/File:Handyaufnahme_des_Sonnenuntergangs_als_Zeitraffer_20200909_DSC3277.jpg | CC BY 4.0 |
+| how/h01-touchscreen-4 | Schachfiguren, Bauern -- 2022 -- 0022 (bw).jpg | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:Schachfiguren,_Bauern_--_2022_--_0022_(bw).jpg | CC BY-SA 4.0 |
+| how/h01-touchscreen-5 | Isotoner touch gloves BB E86 jeh.jpg | Jim.henderson | https://commons.wikimedia.org/wiki/File:Isotoner_touch_gloves_BB_E86_jeh.jpg | CC0 |
+| how/h01-touchscreen-7 | Smartphone cracked screen.jpg | Sygmoral | https://commons.wikimedia.org/wiki/File:Smartphone_cracked_screen.jpg | CC BY-SA 4.0 |
+| how/h01-haptic | Chief Master Sgt. Mark Umfleet, 317th Airlift Wing command chief, tests HaptX Gloves Development Kit 2 at Dyess Air Force Base, Texas, May 10, 2021.jpg | Airman 1st Class Colin Hollowell | https://commons.wikimedia.org/wiki/File:Chief_Master_Sgt._Mark_Umfleet,_317th_Airlift_Wing_command_chief,_tests_HaptX_Gloves_Development_Kit_2_at_Dyess_Air_Force_Base,_Texas,_May_10,_2021.jpg | Public domain |
