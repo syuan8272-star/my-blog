@@ -10709,3 +10709,47 @@ Scan by User:Mattes | https://commons.wikimedia.org/wiki/File:SIM-Karte_von_Tele
 | how/h01-touchscreen-5 | Isotoner touch gloves BB E86 jeh.jpg | Jim.henderson | https://commons.wikimedia.org/wiki/File:Isotoner_touch_gloves_BB_E86_jeh.jpg | CC0 |
 | how/h01-touchscreen-7 | Smartphone cracked screen.jpg | Sygmoral | https://commons.wikimedia.org/wiki/File:Smartphone_cracked_screen.jpg | CC BY-SA 4.0 |
 | how/h01-haptic | Chief Master Sgt. Mark Umfleet, 317th Airlift Wing command chief, tests HaptX Gloves Development Kit 2 at Dyess Air Force Base, Texas, May 10, 2021.jpg | Airman 1st Class Colin Hollowell | https://commons.wikimedia.org/wiki/File:Chief_Master_Sgt._Mark_Umfleet,_317th_Airlift_Wing_command_chief,_tests_HaptX_Gloves_Development_Kit_2_at_Dyess_Air_Force_Base,_Texas,_May_10,_2021.jpg | Public domain |
+| how/h01-earbuds-5 | Urbanears Boo tip.jpg | Kent Madsen | https://commons.wikimedia.org/wiki/File:Urbanears_Boo_tip.jpg | CC BY-SA 2.0 |
+| how/h01-accelerometer | Acelerometro 1.JPG | Jf268 | https://commons.wikimedia.org/wiki/File:Acelerometro_1.JPG | CC BY-SA 3.0 |
+| how/h01-accelerometer-2 | FreescaleSemiconductor 3-Axis-MEMS-Accelerometer MMA8452Q 10953-01b.jpg | SparkFun | https://commons.wikimedia.org/wiki/File:FreescaleSemiconductor_3-Axis-MEMS-Accelerometer_MMA8452Q_10953-01b.jpg | CC BY 2.0 |
+| how/h01-fingerprint-3 | Fingerprint reader 2.jpg | Flanoz | https://commons.wikimedia.org/wiki/File:Fingerprint_reader_2.jpg | CC0 |
+| how/h01-cameraphone-2 | Eye-diagram no circles border.svg | Chabacano | https://commons.wikimedia.org/wiki/File:Eye-diagram_no_circles_border.svg | CC BY-SA 3.0 |
+| how/h01-accelerometer-4 | 3-axes seismometer.svg | Carie Frantz (Carie027) | https://commons.wikimedia.org/wiki/File:3-axes_seismometer.svg | CC BY-SA 4.0 |
+| how/h01-microphone | MEMS Microcantilever in Resonance.png | Patrick C. Fletcher (talk) 17:48, 20 May 2008 (UTC) | https://commons.wikimedia.org/wiki/File:MEMS_Microcantilever_in_Resonance.png | CC BY-SA 3.0 |
+| how/h01-loudspeaker | PAudioChallengerFrontRear.JPG | JJ Harrison (https://www.jjharrison.com.au/) | https://commons.wikimedia.org/wiki/File:PAudioChallengerFrontRear.JPG | CC BY-SA 4.0 |
+| how/h01-microphone-2 | Norton Sound, Alaska magnitude 3.6 earthquake (8-47 PM, 26 January 2022).jpg | James St. John | https://commons.wikimedia.org/wiki/File:Norton_Sound,_Alaska_magnitude_3.6_earthquake_(8-47_PM,_26_January_2022).jpg | CC BY 2.0 |
+| how/h01-sms-2 | Telephone Exchange, Hither Green (Southeast View - 01).jpg | Doyle of London | https://commons.wikimedia.org/wiki/File:Telephone_Exchange,_Hither_Green_(Southeast_View_-_01).jpg | CC BY-SA 4.0 |
+| how/h01-loudspeaker-2 | Reflex horn loudspeaker drawing.svg | Chetvorno | https://commons.wikimedia.org/wiki/File:Reflex_horn_loudspeaker_drawing.svg | CC0 |
+| how/h01-sms-4 | Mobile phone mast on Mammie - geograph.org.uk - 779566.jpg | Nigel Corby | https://commons.wikimedia.org/wiki/File:Mobile_phone_mast_on_Mammie_-_geograph.org.uk_-_779566.jpg | CC BY-SA 2.0 |
+| how/h01-celltower-7 | Phone signal strength four bars (half) icon.svg | DraftSaturn15 | https://commons.wikimedia.org/wiki/File:Phone_signal_strength_four_bars_(half)_icon.svg | CC0 |
+| how/h01-fastcharge | Car Battery Charger.jpg | Tatu Kosonen | https://commons.wikimedia.org/wiki/File:Car_Battery_Charger.jpg | CC BY-SA 4.0 |
+| how/h01-liion | Datacenter Backup Batteries.jpg | Jelson25 | https://commons.wikimedia.org/wiki/File:Datacenter_Backup_Batteries.jpg | CC BY 3.0 |
+| how/h01-microphone-3 | Amazon Echo Dot (RS03QR) - LED and microphone board-0548.jpg | Raimond Spekking | https://commons.wikimedia.org/wiki/File:Amazon_Echo_Dot_(RS03QR)_-_LED_and_microphone_board-0548.jpg | CC BY-SA 4.0 |
+| how/h01-autobrightness | Fotodio.jpg | Ulfbastel 16:23, 28. Dez 2005 (CET) | https://commons.wikimedia.org/wiki/File:Fotodio.jpg | CC BY-SA 3.0 |
+| how/h01-liion-2 | Lithium ion battery.png | Walter Davison | https://commons.wikimedia.org/wiki/File:Lithium_ion_battery.png | CC BY-SA 4.0 |
+| how/h01-cameraphone-4 | Colour Sensor Macro.jpg | Prosthetic Head | https://commons.wikimedia.org/wiki/File:Colour_Sensor_Macro.jpg | CC BY-SA 4.0 |
+| how/h01-cameraphone-5 | US03971065 Bayer Front.png | Bryce E. Bayer | https://commons.wikimedia.org/wiki/File:US03971065_Bayer_Front.png | Public domain |
+| how/h01-fastcharge-2 | Melnor Garden Hose Water Nozzle 5 LR.jpg | PumpkinSky | https://commons.wikimedia.org/wiki/File:Melnor_Garden_Hose_Water_Nozzle_5_LR.jpg | CC BY-SA 4.0 |
+| how/h01-fastcharge-4 | USB‑C PD trigger modules and 7.9×5.5 mm adapters.jpg | Siarhei V | https://commons.wikimedia.org/wiki/File:USB%E2%80%91C_PD_trigger_modules_and_7.9%C3%975.5_mm_adapters.jpg | CC BY-SA 4.0 |
+| how/h01-oled | Samsung OLED TV.jpg | Samsung Belgium | https://commons.wikimedia.org/wiki/File:Samsung_OLED_TV.jpg | CC BY 2.0 |
+| how/h01-assistant | Android Assistant on the Google Pixel XL smartphone (29526761674).jpg | Maurizio Pesce from Milan, Italia | https://commons.wikimedia.org/wiki/File:Android_Assistant_on_the_Google_Pixel_XL_smartphone_(29526761674).jpg | CC BY-SA 4.0 |
+| how/h01-autobrightness-5 | Proximity sensor on iPhone 5 front.png | Hyderabaduser | https://commons.wikimedia.org/wiki/File:Proximity_sensor_on_iPhone_5_front.png | CC BY-SA 4.0 |
+| how/h01-oled-2 | Broken glass screen Huawei P7.jpg | Pieceofmetalwork | https://commons.wikimedia.org/wiki/File:Broken_glass_screen_Huawei_P7.jpg | CC BY-SA 4.0 |
+| how/h01-oled-3 | OLED spin statistics.png | Umo73 | https://commons.wikimedia.org/wiki/File:OLED_spin_statistics.png | CC BY-SA 4.0 |
+| how/h01-oled-4 | Subpixel Rendering LCD photo 3is composite.jpg | ALexL33 | https://commons.wikimedia.org/wiki/File:Subpixel_Rendering_LCD_photo_3is_composite.jpg | CC BY-SA 3.0 |
+| how/h01-compass | 2016 Busola.JPG | Jacek Halicki | https://commons.wikimedia.org/wiki/File:2016_Busola.JPG | CC BY-SA 4.0 |
+| how/h01-proximity | Sharp GP2Y0A21YK IR proximity sensor cropped.jpg | Sharp_GP2Y0A21YK_IR_proximity_sensor.jpg: oomlout
+derivative work: Bomazi | https://commons.wikimedia.org/wiki/File:Sharp_GP2Y0A21YK_IR_proximity_sensor_cropped.jpg | CC BY-SA 2.0 |
+| how/h01-loudspeaker-5 | Subwoofer 3.jpg | fuchs1978 | https://commons.wikimedia.org/wiki/File:Subwoofer_3.jpg | CC BY-SA 3.0 |
+| how/h01-videocall | Teliris VL Modular.JPG | Fuelrefuel | https://commons.wikimedia.org/wiki/File:Teliris_VL_Modular.JPG | CC BY-SA 3.0 |
+| how/h01-assistant-4 | Duga-1 radar data center inside empty server racks 2018.jpg | Joël van der Loo | https://commons.wikimedia.org/wiki/File:Duga-1_radar_data_center_inside_empty_server_racks_2018.jpg | CC BY-SA 4.0 |
+| how/h01-hotspot | Phone tethering on laptop.jpg | Picture: Paowee (talk · contribs)
+Wikipedia: Wikimedia Foundation
+OS on PC: Canonical Ltd.
+OS on phone: Google LLC.
+
+Browser: Mozilla Corporation | https://commons.wikimedia.org/wiki/File:Phone_tethering_on_laptop.jpg | CC BY-SA 4.0 |
+| how/h01-hotspot-2 | Cell Tower Ciudad del Carmen2020.jpg | Cvmontuy | https://commons.wikimedia.org/wiki/File:Cell_Tower_Ciudad_del_Carmen2020.jpg | CC BY-SA 4.0 |
+| how/h01-autocorrect | Mara Keyboard phone layout (unshifted).png | Laitei | https://commons.wikimedia.org/wiki/File:Mara_Keyboard_phone_layout_(unshifted).png | MIT |
+| how/h01-videocall-2 | Make Your Pony sample.png | JayPasta | https://commons.wikimedia.org/wiki/File:Make_Your_Pony_sample.png | CC BY 4.0 |
+| how/h01-roaming | T-Mobile roaming welcome message - Redvers.jpg | User:Redvers | https://commons.wikimedia.org/wiki/File:T-Mobile_roaming_welcome_message_-_Redvers.jpg | CC BY-SA 3.0 |

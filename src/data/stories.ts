@@ -1,5 +1,5 @@
 // Stories live in src/data/stories/*.jsonl: {slug, hook, title?, desc, wiki, body}; title = cover title (fern/LEMMiNO style), hook = caption. Image: /assets/stories/<slug>.jpg (scripts/stories-images.mjs).
-export type Story = { slug: string; hook: string; title?: string; desc: string; wiki: string; body: string };
+export type Story = { slug: string; hook: string; title?: string; desc: string; wiki: string; body: string; st?: string[] };
 const files = import.meta.glob('./stories/*.jsonl', { query: '?raw', import: 'default', eager: true }) as Record<string, string>;
 import { existsSync } from 'node:fs';
 const hash = (s: string) => { let h = 5381; for (const c of s) h = (h * 33) ^ c.charCodeAt(0); return h >>> 0; };
