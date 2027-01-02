@@ -11177,3 +11177,32 @@ derivative work: Bobek | https://commons.wikimedia.org/wiki/File:Kaleidoscope_tu
 | how/h04-light-switch | Switches-electrical.agr.jpg | en:User:ArnoldReinhold | https://commons.wikimedia.org/wiki/File:Switches-electrical.agr.jpg | CC BY-SA 3.0 |
 | how/h04-stapler | 2017 Zszywacz biurowy.jpg | Jacek Halicki | https://commons.wikimedia.org/wiki/File:2017_Zszywacz_biurowy.jpg | CC BY-SA 4.0 |
 | how/h05-wool-sweater | Royal Winter Fair Wool 2.jpg | Rob | https://commons.wikimedia.org/wiki/File:Royal_Winter_Fair_Wool_2.jpg | CC BY 2.0 |
+| how/h05-jeans | Jeans.jpg | uploaded by Juanmak | https://commons.wikimedia.org/wiki/File:Jeans.jpg | Public domain |
+| how/h05-goretex | Early Gore-Tex hooded rain jacket.jpg | Joe Mabel | https://commons.wikimedia.org/wiki/File:Early_Gore-Tex_hooded_rain_jacket.jpg | CC BY-SA 4.0 |
+| how/h05-sunscreen | Zinc oxide.jpg | w:User:Walkerma | https://commons.wikimedia.org/wiki/File:Zinc_oxide.jpg | Public domain |
+| how/h05-dye | 2019-11-22 Some of the dyes made at De Kat.jpg | Brian Jeffery Beggerly | https://commons.wikimedia.org/wiki/File:2019-11-22_Some_of_the_dyes_made_at_De_Kat.jpg | CC BY 2.0 |
+| how/h05-leather | Leathertools.jpg | Scott Bauer | https://commons.wikimedia.org/wiki/File:Leathertools.jpg | Public domain |
+| how/h05-polyester | Definition polyester ester group.svg | Minihaa | https://commons.wikimedia.org/wiki/File:Definition_polyester_ester_group.svg | CC0 |
+| how/h05-down-jacket | Adidas Helionic Down Jacket.jpg | Adenosine Triphosphate | https://commons.wikimedia.org/wiki/File:Adidas_Helionic_Down_Jacket.jpg | CC BY-SA 4.0 |
+| how/h05-sneakers | Air Jordan 1 Banned.jpg | HI 622 | https://commons.wikimedia.org/wiki/File:Air_Jordan_1_Banned.jpg | CC BY-SA 4.0 |
+| how/h05-rubber | Caoutchouc naturel.jpg | Gradstudentscholar | https://commons.wikimedia.org/wiki/File:Caoutchouc_naturel.jpg | CC BY-SA 4.0 |
+| how/h05-high-heels | High-heeled shoes on display in Huangpu, Shanghai (20180211145140).jpg | N509FZ | https://commons.wikimedia.org/wiki/File:High-heeled_shoes_on_display_in_Huangpu,_Shanghai_(20180211145140).jpg | CC BY-SA 4.0 |
+| how/h05-raincoat | David Julian Kirchner (cropped).jpg | Donni Schoenemond | https://commons.wikimedia.org/wiki/File:David_Julian_Kirchner_(cropped).jpg | CC BY-SA 4.0 |
+| how/h05-cotton-fabric | CottonPlant.JPG | ? | https://commons.wikimedia.org/wiki/File:CottonPlant.JPG | Public domain |
+| how/h05-silk | Silk raw 01a.jpg | Kuebi = Armin Kübelbeck | https://commons.wikimedia.org/wiki/File:Silk_raw_01a.jpg | CC BY-SA 3.0 |
+| how/h05-bulletproof-vest | MultiCam IOTV.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:MultiCam_IOTV.jpg | Public domain |
+| how/h05-concrete | Bloczek betonowy.jpg | Ablazejo | https://commons.wikimedia.org/wiki/File:Bloczek_betonowy.jpg | CC BY-SA 3.0 |
+| how/h05-plastic | Plastic household items.jpg | ImGz | https://commons.wikimedia.org/wiki/File:Plastic_household_items.jpg | CC BY-SA 3.0 |
+| how/h05-paper | Various products made from paper.JPG | Meganbeckett27 | https://commons.wikimedia.org/wiki/File:Various_products_made_from_paper.JPG | CC BY-SA 3.0 |
+| how/h05-nylon | Nylon 6 and Nylon 6-6.svg | User:Innerstream | https://commons.wikimedia.org/wiki/File:Nylon_6_and_Nylon_6-6.svg | Public domain |
+| how/h05-glass | Fassade Wilhelmstrasse 65, Berlin-Mitte, 160417, ako.jpg | Ansgar Koreng | https://commons.wikimedia.org/wiki/File:Fassade_Wilhelmstrasse_65,_Berlin-Mitte,_160417,_ako.jpg | CC BY 3.0 de |
+| how/h05-steel | Арматурный прокат.jpg | ArcelorMittal Kryvyi Rih | https://commons.wikimedia.org/wiki/File:%D0%90%D1%80%D0%BC%D0%B0%D1%82%D1%83%D1%80%D0%BD%D1%8B%D0%B9_%D0%BF%D1%80%D0%BE%D0%BA%D0%B0%D1%82.jpg | CC BY-SA 4.0 |
+| how/h05-fleece | Antron Fleece.jpg | iPowahFX Studio | https://commons.wikimedia.org/wiki/File:Antron_Fleece.jpg | Public domain |
+| how/h05-spandex | Cycling kit full body alt 3 (cropped).jpg | Adenosine Triphosphate | https://commons.wikimedia.org/wiki/File:Cycling_kit_full_body_alt_3_(cropped).jpg | CC BY-SA 4.0 |
+| how/h05-tempered-glass | Broken phone box.jpg | Edward | https://commons.wikimedia.org/wiki/File:Broken_phone_box.jpg | Public domain |
+| how/h05-microfiber-cloth | Microfibre cloth.jpg | Polyesterchen | https://commons.wikimedia.org/wiki/File:Microfibre_cloth.jpg | Public domain |
+| how/h05-stainless-steel | Sink and taps in the men's locker room 3 BW.jpg | W.carter | https://commons.wikimedia.org/wiki/File:Sink_and_taps_in_the_men%27s_locker_room_3_BW.jpg | CC BY-SA 4.0 |
+| how/h05-shoelace-knot | Shoelaces 20050719 001.jpg | Jonas Bergsten | https://commons.wikimedia.org/wiki/File:Shoelaces_20050719_001.jpg | Public domain |
+| how/h05-cashmere | Kaschmirschal 1.jpg | Ryj | https://commons.wikimedia.org/wiki/File:Kaschmirschal_1.jpg | Public domain |
+| how/h05-snap-button | Druckknopf.jpg | Grkauls | https://commons.wikimedia.org/wiki/File:Druckknopf.jpg | Public domain |
+| how/h05-bubble-wrap | Bubble Wrap.jpg | User Consequencefree on en.wikipedia | https://commons.wikimedia.org/wiki/File:Bubble_Wrap.jpg | CC BY-SA 3.0 |
