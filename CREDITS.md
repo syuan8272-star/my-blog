@@ -11132,3 +11132,48 @@ Kleine Anpassungen (wie Auflösung)+Rendering: PantheraLeo1359531 😺 (talk) | 
 | how/h04-candle | LA2 Skultuna kontorsljusstake.jpg | LA2 | https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg | CC BY-SA 3.0 |
 | how/h04-umbrella | M0354 000727-005 1.jpg | MONNIN Jacques | https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg | CC BY-SA 3.0 |
 | how/h04-safety-pin | Safety Pin.jpg | Haragayato | https://commons.wikimedia.org/wiki/File:Safety_Pin.jpg | CC BY-SA 3.0 |
+| how/h04-pendulum-clock | Galileo Pendulum Clock.jpg | Vincenzo Viviani | https://commons.wikimedia.org/wiki/File:Galileo_Pendulum_Clock.jpg | Public domain |
+| how/h04-mirror | Mirror.jpg | Cgs | https://commons.wikimedia.org/wiki/File:Mirror.jpg | CC BY-SA 3.0 |
+| how/h04-glasses | 2023 Okulary korekcyjne.jpg | Jacek Halicki | https://commons.wikimedia.org/wiki/File:2023_Okulary_korekcyjne.jpg | CC BY-SA 4.0 |
+| how/h04-contact-lens | Contactlenzen Confortissimo.JPG | ? | https://commons.wikimedia.org/wiki/File:Contactlenzen_Confortissimo.JPG | CC BY-SA 3.0 |
+| how/h04-thermometer | Mercury Thermometer.jpg | Anonimski | https://commons.wikimedia.org/wiki/File:Mercury_Thermometer.jpg | CC BY-SA 3.0 |
+| how/h04-fridge-magnet | Colección de imanes de frigorífico (RPS 28-06-2015).png | Raimundo Pastor | https://commons.wikimedia.org/wiki/File:Colecci%C3%B3n_de_imanes_de_frigor%C3%ADfico_(RPS_28-06-2015).png | CC BY-SA 4.0 |
+| how/h04-can-opener | Kitchen-Modern-Can-Opener.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Kitchen-Modern-Can-Opener.jpg | Public domain |
+| how/h04-toaster | Toast-3.jpg | Rainer Z ... | https://commons.wikimedia.org/wiki/File:Toast-3.jpg | CC BY-SA 3.0 |
+| how/h04-match | Friction d'une allumette.jpg | Yann SEGALEN | https://commons.wikimedia.org/wiki/File:Friction_d%27une_allumette.jpg | CC BY-SA 4.0 |
+| how/h04-lighter | White lighter with flame.JPG | Kimmo Palosaari | https://commons.wikimedia.org/wiki/File:White_lighter_with_flame.JPG | Public domain |
+| how/h04-hearing-aid | Hearing aid 20080620.jpg | Jonas Bergsten | https://commons.wikimedia.org/wiki/File:Hearing_aid_20080620.jpg | Public domain |
+| how/h04-flashlight | LED Flashlights.jpg | Brownse10 | https://commons.wikimedia.org/wiki/File:LED_Flashlights.jpg | CC BY-SA 4.0 |
+| how/h04-straw | Eight drinking straws (4273846588).jpg | Horia Varlan from Bucharest, Romania | https://commons.wikimedia.org/wiki/File:Eight_drinking_straws_(4273846588).jpg | CC BY 2.0 |
+| how/h04-thermos | Thermos.JPG | Denae Bedard | https://commons.wikimedia.org/wiki/File:Thermos.JPG | CC BY-SA 3.0 |
+| how/h03-razor | Philips Norelco 9700 Rotary Electric Shaver (30973817280).jpg | moo.review | https://commons.wikimedia.org/wiki/File:Philips_Norelco_9700_Rotary_Electric_Shaver_(30973817280).jpg | CC BY 2.0 |
+| how/h04-soap | Handmade soap cropped and simplified.jpg | Malene Thyssen, simplified by HLHJ | https://commons.wikimedia.org/wiki/File:Handmade_soap_cropped_and_simplified.jpg | CC BY 2.5 |
+| how/h04-magnifier | Mag glass request.jpg | WolfenSilva | https://commons.wikimedia.org/wiki/File:Mag_glass_request.jpg | CC BY-SA 3.0 |
+| how/h04-hourglass | Half-hour sand glass MET ES268.jpg | ? | https://commons.wikimedia.org/wiki/File:Half-hour_sand_glass_MET_ES268.jpg | CC0 |
+| how/h03-waterfilter | Neutral density filter demonstration.jpg | Robert Emperley from Strasbourg, Alsace, France | https://commons.wikimedia.org/wiki/File:Neutral_density_filter_demonstration.jpg | CC BY-SA 2.0 |
+| how/h04-quartz-watch | Circuitboard from chronograph-watch.jpg | Chribbe76 | https://commons.wikimedia.org/wiki/File:Circuitboard_from_chronograph-watch.jpg | Public domain |
+| how/h04-sticky-note | Post-it-2020.svg | Post-it | https://commons.wikimedia.org/wiki/File:Post-it-2020.svg | Public domain |
+| how/h04-battery | Batteries.jpg | en:User:Brianiac | https://commons.wikimedia.org/wiki/File:Batteries.jpg | Public domain |
+| how/h04-doorbell | Chetham's Library 2015 28.jpg | Photograph by Mike Peel (www.mikepeel.net). | https://commons.wikimedia.org/wiki/File:Chetham%27s_Library_2015_28.jpg | CC BY-SA 4.0 |
+| how/h04-sundial | MootHallSundial.JPG | Wilson44691 | https://commons.wikimedia.org/wiki/File:MootHallSundial.JPG | Public domain |
+| how/h04-plunger | Plopper.jpg | M.Minderhoud | https://commons.wikimedia.org/wiki/File:Plopper.jpg | CC BY-SA 3.0 |
+| how/h04-combo-lock | 5-digit Wordlock locked with combination Basin and hardened shackle.jpg | User:Mysid | https://commons.wikimedia.org/wiki/File:5-digit_Wordlock_locked_with_combination_Basin_and_hardened_shackle.jpg | Public domain |
+| how/h04-eraser | Office-pink-erasers.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Office-pink-erasers.jpg | Public domain |
+| how/h04-pencil | Pencils hb.jpg | Original uploader was Dmgerman at en.wikipedia | https://commons.wikimedia.org/wiki/File:Pencils_hb.jpg | CC BY 3.0 |
+| how/h04-spray-bottle | Action photo of nasal spray on a black background.jpg | robin_24 | https://commons.wikimedia.org/wiki/File:Action_photo_of_nasal_spray_on_a_black_background.jpg | CC BY 2.0 |
+| how/h04-tape | Adhesive tapes clear.JPG | BarberJP | https://commons.wikimedia.org/wiki/File:Adhesive_tapes_clear.JPG | Public domain |
+| how/h04-faucet | Wasserhahn.jpg | Matthew Bowden www.digitallyrefreshing.com | https://commons.wikimedia.org/wiki/File:Wasserhahn.jpg | Attribution |
+| how/h04-button | Reserveknapper til Hans' uniform.jpg | Europeana staff photographer | https://commons.wikimedia.org/wiki/File:Reserveknapper_til_Hans%27_uniform.jpg | Public domain |
+| how/h04-rubber-band | Rubber bands.jpg | FML | https://commons.wikimedia.org/wiki/File:Rubber_bands.jpg | CC BY-SA 2.5 |
+| how/h04-iron | Teal and white electric steam iron - side view.jpg | Sokolikmawwer0 | https://commons.wikimedia.org/wiki/File:Teal_and_white_electric_steam_iron_-_side_view.jpg | CC BY-SA 3.0 |
+| how/h04-whistle | Pea Whistle.jpg | Zephyris at English Wikipedia | https://commons.wikimedia.org/wiki/File:Pea_Whistle.jpg | CC BY-SA 3.0 |
+| how/h03-airpurifier | Air Purifier (Levoit LV-H133) (49317867758).jpg | Home Air Quality Guides | https://commons.wikimedia.org/wiki/File:Air_Purifier_(Levoit_LV-H133)_(49317867758).jpg | CC BY-SA 2.0 |
+| how/h04-clothespin | Clothes pegs 2016-05-25 02.jpg | Santeri Viinamäki | https://commons.wikimedia.org/wiki/File:Clothes_pegs_2016-05-25_02.jpg | CC BY-SA 4.0 |
+| how/h04-door-handle | Paris 4e Hôtel Lambert Heurtoir 313.jpg | GFreihalter | https://commons.wikimedia.org/wiki/File:Paris_4e_H%C3%B4tel_Lambert_Heurtoir_313.jpg | CC BY-SA 3.0 |
+| how/h05-trench-coat | WWITrenchcoat.jpeg | Hephaestos | https://commons.wikimedia.org/wiki/File:WWITrenchcoat.jpeg | Public domain |
+| how/h04-bike-bell | Silver Bicycle bell on bicycle.jpg | Peachyeung316 | https://commons.wikimedia.org/wiki/File:Silver_Bicycle_bell_on_bicycle.jpg | CC BY-SA 4.0 |
+| how/h04-kaleidoscope | Kaleidoscope tube 1.jpg | Kaleidoscope_tube.jpg: BetacommandBot
+derivative work: Bobek | https://commons.wikimedia.org/wiki/File:Kaleidoscope_tube_1.jpg | CC BY-SA 3.0 |
+| how/h04-light-switch | Switches-electrical.agr.jpg | en:User:ArnoldReinhold | https://commons.wikimedia.org/wiki/File:Switches-electrical.agr.jpg | CC BY-SA 3.0 |
+| how/h04-stapler | 2017 Zszywacz biurowy.jpg | Jacek Halicki | https://commons.wikimedia.org/wiki/File:2017_Zszywacz_biurowy.jpg | CC BY-SA 4.0 |
+| how/h05-wool-sweater | Royal Winter Fair Wool 2.jpg | Rob | https://commons.wikimedia.org/wiki/File:Royal_Winter_Fair_Wool_2.jpg | CC BY 2.0 |
