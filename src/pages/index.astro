@@ -249,7 +249,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         <div class="ph"><img class="av" src="${it.img}" alt="" loading="lazy" /><b>${esc(it.user)}</b><span class="dim">• ${ago(it)}h</span><button class="ib mr" aria-label="More">${ICONS.dots}</button></div>
         <div class="carw"><div class="car">
           ${`<div class="sl cov${it.k === 'p' ? ' pc' : it.k === 'b' ? ' bc' : it.k === 's' ? ' sc' : ''}"><h3>${esc(it.k === 's' ? it.title || it.hook : it.k === 'p' ? it.hook : it.short!)}</h3>${it.k === 's' || it.k === 'h' || (it.k === 'b' && !it.sub) ? '' : `<p>${esc(it.k === 'p' || it.k === 'l' ? it.desc : it.k === 'b' ? it.sub! : it.hook)}</p>`}<img src="${it.img}" alt="" loading="lazy" /></div>`}
-          ${sl.map((s) => `<div class="sl txt${it.k === 'c' ? ' cc' : it.k === 'p' ? ' pp' : it.k === 'l' || it.k === 'h' ? ' pl' : ''}${s.c ? ' ctr' : ''}">${slideHtml(s)}</div>`).join('')}
+          ${sl.map((s) => `<div class="sl txt${it.k === 'c' ? ' cc' : it.k === 'p' ? ' pp' : it.k === 'l' ? ' pl' : ''}${s.c ? ' ctr' : ''}">${slideHtml(s)}</div>`).join('')}
         </div><button class="arr l" hidden aria-label="Previous">${ICONS.l}</button><button class="arr r" aria-label="Next">${ICONS.r}</button></div>
         <div class="act">
           <button class="ib like ${liked.has(it.id) ? 'on' : ''}" aria-label="Like">${ICONS.heart}</button>
