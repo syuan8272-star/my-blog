@@ -11206,3 +11206,47 @@ derivative work: Bobek | https://commons.wikimedia.org/wiki/File:Kaleidoscope_tu
 | how/h05-cashmere | Kaschmirschal 1.jpg | Ryj | https://commons.wikimedia.org/wiki/File:Kaschmirschal_1.jpg | Public domain |
 | how/h05-snap-button | Druckknopf.jpg | Grkauls | https://commons.wikimedia.org/wiki/File:Druckknopf.jpg | Public domain |
 | how/h05-bubble-wrap | Bubble Wrap.jpg | User Consequencefree on en.wikipedia | https://commons.wikimedia.org/wiki/File:Bubble_Wrap.jpg | CC BY-SA 3.0 |
+| how/h05-life-jacket | Two young women wearing ear protection are driven to their volunteer destination via an air boat.jpg | Hillebrand Steve, U.S. Fish and Wildlife Service | https://commons.wikimedia.org/wiki/File:Two_young_women_wearing_ear_protection_are_driven_to_their_volunteer_destination_via_an_air_boat.jpg | Public domain |
+| how/h05-wetsuit | Wetsuit0806 crop.jpg | David Corby | https://commons.wikimedia.org/wiki/File:Wetsuit0806_crop.jpg | CC BY-SA 3.0 |
+| how/h05-sunglasses | Allef Vinicius 2016-10-20 (Unsplash) (cropped).jpg | Allef Vinicius seteales | https://commons.wikimedia.org/wiki/File:Allef_Vinicius_2016-10-20_(Unsplash)_(cropped).jpg | CC0 |
+| how/h05-pottery | Traditional pottery in Nigeria (Ikpu ite) 19.jpg | Chukwukajustice | https://commons.wikimedia.org/wiki/File:Traditional_pottery_in_Nigeria_(Ikpu_ite)_19.jpg | CC BY-SA 4.0 |
+| how/h05-brick | King's Cross Central development Coal Drops Yard wall, London, England.jpg | Acabashi | https://commons.wikimedia.org/wiki/File:King%27s_Cross_Central_development_Coal_Drops_Yard_wall,_London,_England.jpg | CC BY-SA 4.0 |
+| how/h05-styrofoam | Polystyrene.svg | Yikrazuul | https://commons.wikimedia.org/wiki/File:Polystyrene.svg | Public domain |
+| how/h05-nonstick-pan | Pfanne (Edelstahl).jpg | ? | https://commons.wikimedia.org/wiki/File:Pfanne_(Edelstahl).jpg | Public domain |
+| how/h05-aluminum-foil | Aluminio.jpg | MdeVicente | https://commons.wikimedia.org/wiki/File:Aluminio.jpg | CC0 |
+| how/h05-laundry-detergent | Pralni prašek.JPG | Uncy at Slovenian Wikipedia | https://commons.wikimedia.org/wiki/File:Pralni_pra%C5%A1ek.JPG | Public domain |
+| how/h05-memory-foam | MemoryFoam-fast.jpg | Johan | https://commons.wikimedia.org/wiki/File:MemoryFoam-fast.jpg | CC BY-SA 3.0 |
+| how/h05-linen | Handkerchief.jpg | No machine-readable author provided. PKM assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Handkerchief.jpg | Public domain |
+| how/h05-soap | Bar of Castile soap.jpg | Surv1v4l1st | https://commons.wikimedia.org/wiki/File:Bar_of_Castile_soap.jpg | CC BY-SA 3.0 |
+| how/h05-hand-warmer | Activated Carbon.jpg | Ravedave (talk) | https://commons.wikimedia.org/wiki/File:Activated_Carbon.jpg | CC BY 2.5 |
+| how/h05-tie-dye | TieDyeShirtMpegMan.jpg | The original uploader was MpegMan at English Wikipedia. | https://commons.wikimedia.org/wiki/File:TieDyeShirtMpegMan.jpg | CC BY-SA 3.0 |
+| how/h05-clothes-iron | Teal and white electric steam iron - side view.jpg | Sokolikmawwer0 | https://commons.wikimedia.org/wiki/File:Teal_and_white_electric_steam_iron_-_side_view.jpg | CC BY-SA 3.0 |
+| how/h05-hair-dye | Pink hair in Harajuku.jpg | Jacob Ehnmark | https://commons.wikimedia.org/wiki/File:Pink_hair_in_Harajuku.jpg | CC BY 2.0 |
+| how/h05-firefighter-suit | TFS Nomex Hood.JPG | The original uploader was Sherurcij at English Wikipedia. | https://commons.wikimedia.org/wiki/File:TFS_Nomex_Hood.JPG | Attribution |
+| how/h05-glow-in-dark | Zinc sulfide-edit.jpg | 0m9Ep | https://commons.wikimedia.org/wiki/File:Zinc_sulfide-edit.jpg | CC0 |
+| how/h06-hybrid-car | 1998 Toyota Prius NHW10 Silver Strara Metallic (front).jpg | Damian B Oh | https://commons.wikimedia.org/wiki/File:1998_Toyota_Prius_NHW10_Silver_Strara_Metallic_(front).jpg | CC BY-SA 4.0 |
+| how/h06-disc-brakes | Disk brake dsc03682.jpg | ? | https://commons.wikimedia.org/wiki/File:Disk_brake_dsc03682.jpg | CC BY-SA 3.0 |
+| how/h06-petrol-engine | Four stroke engine diagram.jpg | User:Wapcaplet | https://commons.wikimedia.org/wiki/File:Four_stroke_engine_diagram.jpg | CC BY-SA 3.0 |
+| how/h06-diesel-engine | The Diesel Story.ogv | Shell | https://commons.wikimedia.org/wiki/File:The_Diesel_Story.ogv | Public domain |
+| how/h06-seat-belt | Female driver buckling seatbelt.jpg | State Farm | https://commons.wikimedia.org/wiki/File:Female_driver_buckling_seatbelt.jpg | CC BY 2.0 |
+| how/h06-manual-gearbox | M5OD transmission.jpg | J.C. Fields (Talk) (Uploads) | https://commons.wikimedia.org/wiki/File:M5OD_transmission.jpg | CC BY-SA 3.0 |
+| how/h06-electric-car | IBMTorontoSoftwareLabEVChargers4.jpg | Raysonho @ Open Grid Scheduler / Scalable Grid Engine | https://commons.wikimedia.org/wiki/File:IBMTorontoSoftwareLabEVChargers4.jpg | CC0 |
+| how/h06-abs-brakes | Antilock Braking System.svg | Chris828 | https://commons.wikimedia.org/wiki/File:Antilock_Braking_System.svg | Public domain |
+| how/h06-car-airbag | Peugeot 306 airbags deployed.jpg | Janipewter at English Wikipedia | https://commons.wikimedia.org/wiki/File:Peugeot_306_airbags_deployed.jpg | CC BY-SA 3.0 |
+| how/h06-catalytic-converter | DodgeCatCon.jpg | Ahanix1989 at English Wikipedia | https://commons.wikimedia.org/wiki/File:DodgeCatCon.jpg | Public domain |
+| how/h06-speed-camera | Gatso Camera.jpg | ? | https://commons.wikimedia.org/wiki/File:Gatso_Camera.jpg | CC BY-SA 2.0 |
+| how/h06-motorbike | Istockphoto-114285168-612x612.jpg | Devanand.j | https://commons.wikimedia.org/wiki/File:Istockphoto-114285168-612x612.jpg | CC BY-SA 4.0 |
+| how/h06-bicycle-gears | 14-06-20-shimano-600-RalfR-N3S 7903-05.jpg | Ralf Roletschek | https://commons.wikimedia.org/wiki/File:14-06-20-shimano-600-RalfR-N3S_7903-05.jpg | GFDL 1.2 |
+| how/h06-turbocharger | Turbocharger Animation by Tyroola.gif | PatriciaWrites | https://commons.wikimedia.org/wiki/File:Turbocharger_Animation_by_Tyroola.gif | CC BY-SA 4.0 |
+| how/h06-automatic-gearbox | Automatic transmission cut.jpg | Silverxxx (talk) 04:33, 1 March 2009 (UTC) | https://commons.wikimedia.org/wiki/File:Automatic_transmission_cut.jpg | CC BY-SA 3.0 |
+| how/h06-traffic-light | Modern British LED Traffic Light.jpg | Unisouth | https://commons.wikimedia.org/wiki/File:Modern_British_LED_Traffic_Light.jpg | CC BY 3.0 |
+| how/h06-cruise-control | Cruise Control.svg | Nominal Two-Two | https://commons.wikimedia.org/wiki/File:Cruise_Control.svg | CC BY-SA 4.0 |
+| how/h06-self-driving-car | Zoox Self Driving Car Brickell, Miami April 2026.jpg | Phillip Pessar | https://commons.wikimedia.org/wiki/File:Zoox_Self_Driving_Car_Brickell,_Miami_April_2026.jpg | CC BY 4.0 |
+| how/h06-car-tyre | Large tyre.jpg | Anselm Schüler | https://commons.wikimedia.org/wiki/File:Large_tyre.jpg | CC BY-SA 4.0 |
+| how/h06-engine-cooling | Automobile radiator.jpg | ? | https://commons.wikimedia.org/wiki/File:Automobile_radiator.jpg | Public domain |
+| how/h06-car-differential | BAUMA 2004 ZF Differentialgetriebe.jpg | Aconcagua (talk) | https://commons.wikimedia.org/wiki/File:BAUMA_2004_ZF_Differentialgetriebe.jpg | CC BY-SA 3.0 |
+| how/h06-car-battery | Photo-CarBattery.jpg | No machine-readable author provided. Shaddack assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Photo-CarBattery.jpg | Public domain |
+| how/h06-spark-plug | Bujía Bosch Yttrium Super Plus.JPG | Schumi4ever | https://commons.wikimedia.org/wiki/File:Buj%C3%ADa_Bosch_Yttrium_Super_Plus.JPG | CC BY-SA 4.0 |
+| how/h06-speedometer | Toyota Corolla 2016 speedometer.jpg | Kskhh | https://commons.wikimedia.org/wiki/File:Toyota_Corolla_2016_speedometer.jpg | CC BY-SA 4.0 |
+| how/h06-power-steering | Chrysler PT Cruiser Steering Wheel at 2005 Chicago car show.jpg | Derek Kaczmarczyk from Naperville, US | https://commons.wikimedia.org/wiki/File:Chrysler_PT_Cruiser_Steering_Wheel_at_2005_Chicago_car_show.jpg | CC BY 2.0 |
+| how/h06-fuel-injection | PetrolDirectInjectionBMW.JPG | Ton1~commonswiki | https://commons.wikimedia.org/wiki/File:PetrolDirectInjectionBMW.JPG | CC BY-SA 3.0 |
