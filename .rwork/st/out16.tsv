@@ -20,8 +20,8 @@ r06-mars-express-subglacial-lake-2018	Radar Around Mars	A Bright Echo	A Brine La
 r06-titanoboa-colombia-fossil-2009	The Cerrejon Coal Mine	Vertebrae Too Big	A Snake Thirteen Meters Long	A Hotter Rainforest	The Skull Arrives
 r06-fermi-bubbles-milky-way-2010	Fermi Scans the Sky	Subtracting the Glare	Hourglass in Gamma Rays	Black Hole or Starburst	A Fossil of Violence
 r06-eris-discovery-pluto-2005	Palomar Photographs the Sky	Trujillo Spots Xena	Bigger Than Pluto	The Prague Vote	A Definition Still Disputed
-r06-stardust-comet-sample-return-2006	Catching a Comet	The Aerogel Racket	Wild 2 Flyby	Hot Minerals in a Cold Comet	Contamination Doubts
-r06-kilogram-redefinition-2019	Le Grand K in Its Vault	Fifty Micrograms of Drift	The Kibble Balance	The Versailles Vote	The Cylinder Retires
+r06-stardust-comet-sample-return-2006	Catching a Comet	The Aerogel Racket	Wild 2 Flyby	Hot Minerals Found	Contamination Doubts
+r06-kilogram-redefinition-2019	Le Grand K	Fifty Micrograms of Drift	The Kibble Balance	The Versailles Vote	The Cylinder Retires
 r06-sahelanthropus-toumai-skull-2001	Brunet in the Djurab Desert	The Skull on the Sand	Toumai Announced	Ape or Ancestor	A Leg Bone Argument
 r06-tutankhamun-dna-study-2010	The Unsolved Boy King	Sixteen Mummies Sampled	Akhenaten and His Sister	Malaria and a Broken Leg	Critics Push Back
 r07-human-genome-draft-2000	The White House Truce	Shotgun Against Method	Thirty Thousand Genes	Gaps in the Map	The Gapless Genome
@@ -50,9 +50,9 @@ r07-semaglutide-ozempic-wegovy	Stretching a Gut Hormone	Fifteen Percent Weight L
 r07-lenacapavir-prep-2025	The Daily Pill Problem	A Capsid Blocker	Zero Infections in PURPOSE 1	Yeztugo Approved	Access Decides Everything
 r07-fiona-wood-bali-burns-2002	The Kuta Bombings	Spray-On Skin	Twenty Eight Patients in Perth	Lessons for Mass Burns
 r07-zimbabwe-cholera-2008	Harare Without Clean Water	Hospitals Close	Spreading Across Borders	Ninety Eight Thousand Cases	Cholera Comes Back
-r07-yemen-cholera-2016	War Breaks the Water System	The Second Wave	Volunteers Keep Deaths Low	Two and a Half Million Cases
+r07-yemen-cholera-2016	War Breaks the Water System	The Second Wave	Volunteers Keep Deaths Low	Millions of Cases
 r07-dengvaxia-philippines-2017	Vaccinating Schoolchildren	Sanofi's Warning	Hearings and Panic	Measles and Polio Return
-r07-wolbachia-yogyakarta-2021	Borrowed Bacteria	Releases in Queensland	Buckets of Eggs in Yogyakarta	Seventy Seven Percent Fewer Cases
+r07-wolbachia-yogyakarta-2021	Borrowed Bacteria	Releases in Queensland	Buckets of Eggs in Yogyakarta	Dengue Falls 77 Percent
 r07-sarah-gilbert-oxford-vaccine-2020	Reading the Sequence	Design Before Lockdown	The AstraZeneca Deal	First Shot Outside a Trial	Clots and Withdrawal
 r07-pig-heart-transplant-2022	David Bennett's Last Option	Ten Gene Changes	Seven January Surgery	A Hidden Pig Virus
 r07-mpox-outbreak-2022	Copenhagen Monkeys	The Nigeria Traveler	Emergency Declared	Renamed Mpox	A Deadlier Lineage
@@ -60,7 +60,7 @@ r07-casgevy-sickle-cell-2023	A Life in Hospitals	Editing the BCL11A Switch	The A
 r07-r21-malaria-vaccine-2023	A Century of Failure	Oxford's Matrix-M Vaccine	Serum Institute Steps In	Not the Full Answer
 r07-lecanemab-alzheimers-2023	A List of Failures	Clearing Amyloid	The Clarity AD Result	Brain Swelling Risks	Approved Abroad Too
 r07-yamanaka-ips-cells-2006	A Clumsy Surgeon	Twenty Four Candidate Genes	Human Cells Follow	Nobel and the Kobe Trial	Slow Clinical Progress
-r07-korea-mers-2015	Return From Bahrain	Patient 14 in Seoul	Schools Closed and Names Released	One Hundred Eighty Six Cases
+r07-korea-mers-2015	Return From Bahrain	Patient 14 in Seoul	Names Released Schools Shut	One Hundred Eighty Six Cases
 r07-germany-ecoli-2011	Bloody Diarrhea in Hamburg	The Cucumber Accusation	Spain Demands an Apology	The Sprouts From Bienenbuttel	Fenugreek From Egypt
 r07-menafrivac-burkina-faso-2010	The Meningitis Belt	A Fifty Cent Target	Ouagadougou Campaign	Type A Vanishes	Other Strains Remain
 r07-swine-flu-pandemic-2009	Pneumonia in Mexico City	A Mixture of Flu Genes	First Pandemic in 41 Years	The Death Toll Estimates	An Overreaction Debate
@@ -73,11 +73,76 @@ r07-xdr-tb-tugela-ferry-2006	Drug Resistance Grows	Fifty Two of Fifty Three	The 
 r07-madagascar-plague-2017	The Plague Country	Pneumonic Plague by Taxi	Tents and Antibiotics	Reburying the Dead	Plague in Modern Times
 r07-ashya-king-2014	A Brain Tumor Diagnosis	Leaving the Hospital	Arrest in Malaga	Proton Therapy in Prague
 r07-africa-wild-polio-free-2020	The Global Eradication Push	Nigeria's Last Stronghold	Escorts Into Borno	Certification Day	A Vaccine Derived Strain
-r07-kizzmekia-corbett-moderna-2020	From North Carolina to the NIH	Two Prolines Lock the Spike	A Design in Days	Moderna's Ninety Four Percent	Speaking on Hesitancy
+r07-kizzmekia-corbett-moderna-2020	Corbett at the NIH	Two Prolines Lock the Spike	A Design in Days	Moderna's Ninety Four Percent	Speaking on Hesitancy
 r08-leicester-city-title-2016	Champions on a Sofa	A Relegation Escape	Ranieri's Pizza Promise	Ten Points Clear	The Fairy Tale Ends
 r08-greece-euro-2004	King Otto's Underdogs	Discipline Over Flair	Charisteas Beats France	The Lisbon Final	The Largest Upset
 r08-lance-armstrong-doping-2012	Cancer and Seven Tours	Landis Talks	The USADA Report	Stripped and Dropped	The Wider Damage
 r08-zidane-headbutt-2006	The Last Match	Italy Equalizes	The Headbutt	A Lost Shootout	A Statue in Paris
 r08-marion-jones-medals-2007	Sydney Gold	The Hunter Positive Test	BALCO and a Grand Jury	Five Medals Annulled	Lost Podiums
 r08-brazil-germany-7-1-2014	Neymar Missing	Four Goals in Six Minutes	Crying at Halftime	Brazil's Worst Loss	The Mineirazo
-r08-liverpool-istanbul-2005	Three Goals Down	Six Minutes of Madness	Dudek's Double Save	The Shootout
+r08-liverpool-istanbul-2005	Three Goals Down	Six Minutes of Madness	Dudek's Double Save	The Penalty Shootout	A Fifth European Cup
+r08-michael-phelps-beijing-2008	Chasing Spitz's Seven	Lezak Catches Bernard	One Hundredth of a Second	Swimming Blind	Beijing's Lasting Argument
+r08-usain-bolt-berlin-2009	Berlin Final Night	A Slow Start	A Huge Margin	The 200 Meter Record	Bolt Retires
+r08-federer-nadal-wimbledon-2008	Federer's Grass Streak	Two Sets and Rain	The Fifth Set in Gloom	Nadal Climbs Into the Stands	The Roof Arrives
+r08-russian-doping-sochi-2014	Rodchenkov Speaks Out	The Hole in the Wall	The McLaren Reports	Flagless in Pyeongchang	Sochi Medals in Question
+r08-fifa-corruption-arrests-2015	Dawn Raid in Zurich	The Indictment	Blatter Resigns	Guilty Pleas and Acquittals	Reform Under Infantino
+r08-bloodgate-harlequins-2009	A Kicker on the Bench	The Joke Shop Capsule	The Scalpel Cut	Bans and Fines	Tighter Blood Rules
+r08-deflategate-2015	The Soft Colts Ball	Eleven Underinflated Footballs	The Wells Report	Brady Serves the Ban	A Disputed Physics
+r08-astros-sign-stealing-2017	Fiers Goes Public	Trash Can Signals	Manfred's Report	Firings and Fines	No Title Stripped
+r08-eric-moussambani-sydney-2000	A Wild Card Swimmer	A Hotel Pool in Malabo	Flailing to the Wall	Eric the Eel	A Proper Pool at Home
+r08-cathy-freeman-sydney-2000	Lighting the Cauldron	Two Flags in 1994	The 400 Meter Final	Sitting on the Track	A Foundation for Children
+r08-oscar-pistorius-2013	The Blade Runner	Shots Through the Door	The Masipa Verdict	Appeal Brings Murder	Steenkamp's Family
+r08-tiger-woods-masters-2019	A Career Nearly Over	The Quiet Comeback	Molinari in the Water	Embracing His Children	The Car Crash Afterward
+r08-red-sox-alcs-2004	Three Outs From Ending	Roberts Steals Second	Schilling's Bloody Sock	The Game 7 Rout	Folklore and Doubts
+r08-malice-at-the-palace-2004	The Shove on Wallace	Fists in the Stands	Artest Suspended	Charges and Bans	A Damaged Pacers Team
+r08-henry-handball-2009	A Playoff Decided Late	Two Touches in the Box	Henry's Apology	Assistant Referees Added	The Road to VAR
+r08-calciopoli-2006	Wiretaps Leak	Swiss SIM Cards	Relegated to Serie B	Buffon and Del Piero Stay	Moggi Convicted
+r08-chapecoense-plane-crash-2016	A Small Club's Final	Fuel Emergency Over Medellin	Six Survivors	The Investigation	A Trophy Given Away
+r08-simone-biles-tokyo-2021	The Overwhelming Favorite	The Vault Mistake	Explaining the Twisties	Bronze on Beam	A Divided Reaction
+r08-larry-nassar-sentencing-2018	Denhollander Speaks First	A Decades Long Doctor	Seven Days of Statements	Resignations and Settlements	Unanswered Failures
+r08-caster-semenya-2009	Berlin Gold and a Test	Cleared to Run Again	The Testosterone Rule	The Court Battle	A Divided Debate
+r08-kipchoge-sub-two-2019	The Two Hour Barrier	A Flat Course in Vienna	Pacers and a Laser	Not an Official Record	The Shoe Argument
+r08-christian-eriksen-collapse-2021	A Fall in Copenhagen	Kjaer Takes Charge	The Match Resumes	An Implanted Defibrillator	Defibrillators at Every Ground
+r08-iceland-england-euro-2016	The Dentist Coach	Austria in the 94th Minute	Two Goals in Nice	The Viking Clap	Tourism and Doubts
+r08-holly-holm-rousey-ufc-193	A Record Melbourne Crowd	Holm's Game Plan	The Second Round Rush	The Head Kick	Rousey Steps Away
+r08-hansie-cronje-match-fixing-2000	Delhi Police Listen In	From Denial to Confession	The King Commission	Bans and Investigations	The Cargo Plane Crash
+r08-cricket-world-cup-final-2019	Stokes and Buttler Rebuild	Six From an Overthrow	A Tied Match	A Tied Super Over	Boundary Count Rule
+r08-sandpapergate-2018	Cameras Catch Bancroft	Smith Admits It	Twelve Month Bans	A Win at All Costs	The Return and Remorse
+r08-japan-south-africa-rugby-2015	One Win in Twenty Four	Goromaru Keeps It Close	Leitch Chooses the Scrum	Hesketh Dives In	A Rise Unfinished
+r08-isner-mahut-wimbledon-2010	Court 18 Opening	Darkness Halts Play	A Broken Scoreboard	Seventy to Sixty Eight	The Tiebreak Rule Change
+r08-emma-raducanu-us-open-2021	A Wimbledon Retirement	Through Qualifying	Ten Straight Matches	A First for Qualifiers	Fame as a Weight
+r08-barshim-tamberi-shared-gold-2021	Level After Two Clearances	The Question of Two Golds	The Official Says Yes	Two Broken Ankles	First Shared Gold Since 1912
+r08-ryan-lochte-rio-robbery-2016	The Robbery Story	A Gun to the Forehead	The Gas Station Footage	Apologies and Lost Sponsors	A Ten Month Suspension
+r08-steven-bradbury-2002	A Career of Injuries	Lucky Rounds	Last in the Final	The Pile Up	Australia's First Winter Gold
+r08-nodar-kumaritashvili-2010	The Final Practice Run	Curve 16	Changes to the Track	Black Armbands	How Fast Is Too Fast
+r08-jonny-wilkinson-drop-goal-2003	The Sydney Final	Level at Seventeen	Dawson to Wilkinson	Champions of the North	The Lingering Drought
+r08-sumo-match-fixing-2011	Messages on a Phone	Denials and Rumors	The Osaka Cancellation	Wrestlers Forced Out	Ritual and Ratings
+r08-india-t20-world-cup-2007	A Young Squad Under Dhoni	The Bowl Out	The Wanderers Final	Sreesanth Takes the Catch	The Birth of the IPL
+r08-lahore-attack-sri-lanka-cricket-2009	Gunmen at Liberty Roundabout	The Driver Keeps Going	Wounded Stars	Touring Stops	Cricket Returns to Pakistan
+r08-liu-xiang-beijing-2008	Athens Gold	The Bird's Nest Hurdles	Limping Away	Coach in Tears	The London Fall
+r08-argentina-france-world-cup-final-2022	Messi's Last Chance	Eighty Minutes of Dominance	Ninety Seven Seconds	The Shootout in Lusail	Celebration and Controversy
+r08-morocco-world-cup-2022	A Coach Fired in August	Bono Beats Spain	En-Nesyri Sinks Portugal	France Ends the Run	A Bid for 2030
+r08-super-bowl-li-2017	Twenty Five Points Down	The Turnaround Begins	Edelman's Diving Catch	First Overtime Ever	Falcons Second Guessed
+r08-cavaliers-2016-nba-finals	The Seventy Three Win Warriors	Two Forty One Point Games	The Block on Iguodala	Irving's Three Pointer	Durant Joins Golden State
+r09-arthur-andersen-shredding-2002	Shredders in Houston	Enron's Auditor	The Obstruction Verdict	Twenty Eight Thousand Jobs	From Big Five to Four
+r09-worldcom-fraud-2002	Night Work in Mississippi	Capitalizing Line Costs	Sullivan Fired	Ebbers Goes to Prison
+r09-olympus-scandal-2011	Fired After Two Weeks	The Facta Story	Woodford Goes to the SFO	A Rare Exposure
+r09-toshiba-accounting-scandal-2015	The Watchdog Visits	Challenges From the Top	Tanaka Resigns	Westinghouse and Delisting	Governance Rewritten
+r09-luckin-coffee-fraud-2020	Coffee Faster Than Starbucks	The Muddy Waters Report	Fabricated Sales Admitted	Fines and a Comeback	What Was Real
+r09-carillion-collapse-2018	Liquidation Day	Profit Warning and Dividends	Unpaid Subcontractors	Recklessness Hubris and Greed	Unresolved Questions
+r09-wells-fargo-fake-accounts-2016	Eight Is Great	Gaming the System	The 185 Million Fine	Stumpf Resigns	The Asset Cap	Incentives as Crime
+r09-takata-airbag-recall-2017	The Oklahoma Death	A Cheaper Propellant	A Hundred Million Recalls	Guilty Plea and Bankruptcy
+r09-swissair-grounding-2001	The Grounded Fleet	The Hunter Strategy	The Rescue Package	Swiss Trauma
+r09-kobe-steel-data-fraud-2017	The Press Conference	Parts in Every Industry	A Habit of Falsifying	Chairman Steps Down
+r09-thomas-cook-collapse-2019	The Failed Rescue	A Railway Excursion in 1841	A Weight of Debt	Operation Matterhorn	The Brand Relaunched
+r09-tesco-accounting-scandal-2014	The 250 Million Announcement	Supplier Income Booked Early	Investigations Begin	Deferred Prosecution Agreement	Lewis Turns It Around
+r09-greensill-capital-collapse-2021	Invoices Bundled as Securities	Cameron's Texts	The Insurer Pulls Out	The Boardman Review	Credit Suisse Pays
+r09-credit-suisse-ubs-rescue-2023	Absolutely Not	A Bank Already Weak	UBS Buys in a Weekend	Bondholders Wiped Out	A Bank Too Big
+r09-hanjin-shipping-bankruptcy-2016	Receivership in Seoul	Ships Stuck Offshore	Legal Shields From Ports	A Glut of Ships	Fragile Supply Chains
+r09-hih-insurance-collapse-2001	Builders Without Warranties	The FAI Purchase	A Multibillion Shortfall	The Owen Royal Commission	Williams and Adler Jailed
+r09-steinhoff-accounting-scandal-2017	Jooste Resigns	A Furniture Empire	The PwC Report	Fines and a Death
+r09-sino-forest-fraud-2011	Toronto's Chinese Timber Firm	Block's Short Report	Trading Halted	Ernst and Young Settles	A Short Seller's Power
+r09-northvolt-bankruptcy-2025	Two Ex-Tesla Founders	Billions in Backing	BMW Cancels Its Order	Sweden Declares Bankruptcy	Limits of Scale
+r09-bankia-rescue-2012	Rato Resigns	Seven Savings Banks Merged	A Twenty Billion Bailout	Rato in Court	Savers Go to Court
+r09-anglo-irish-bank-collapse-2008	The Blanket Guarantee	FitzPatrick's Hidden Loans	Back to Back Deposits	The EU and IMF Bailout	Who Was Responsible
+r09-nirav-modi-pnb-fraud-2018	The Brady House Branch	Letters of Undertaking	Modi Flees India	Arrested in London	Tighter Messaging Rules

@@ -10753,3 +10753,281 @@ Browser: Mozilla Corporation | https://commons.wikimedia.org/wiki/File:Phone_tet
 | how/h01-autocorrect | Mara Keyboard phone layout (unshifted).png | Laitei | https://commons.wikimedia.org/wiki/File:Mara_Keyboard_phone_layout_(unshifted).png | MIT |
 | how/h01-videocall-2 | Make Your Pony sample.png | JayPasta | https://commons.wikimedia.org/wiki/File:Make_Your_Pony_sample.png | CC BY 4.0 |
 | how/h01-roaming | T-Mobile roaming welcome message - Redvers.jpg | User:Redvers | https://commons.wikimedia.org/wiki/File:T-Mobile_roaming_welcome_message_-_Redvers.jpg | CC BY-SA 3.0 |
+| how/h01-roaming-3 | Cell Tower Ciudad del Carmen2020.jpg | Cvmontuy | https://commons.wikimedia.org/wiki/File:Cell_Tower_Ciudad_del_Carmen2020.jpg | CC BY-SA 4.0 |
+| how/h01-compass-2 | Dynamo Theory - Outer core convection and magnetic field generation.svg | Andrew Z. Colvin | https://commons.wikimedia.org/wiki/File:Dynamo_Theory_-_Outer_core_convection_and_magnetic_field_generation.svg | CC BY-SA 4.0 |
+| how/h01-proximity-2 | Remote infrared.jpg | Peter Hebels | https://commons.wikimedia.org/wiki/File:Remote_infrared.jpg | Public domain |
+| how/h01-roaming-5 | World Map 1689.JPG | Gerard van Schagen | https://commons.wikimedia.org/wiki/File:World_Map_1689.JPG | Public domain |
+| how/h01-autocorrect-2 | Dictionary indents headon.jpg | Till Niermann | https://commons.wikimedia.org/wiki/File:Dictionary_indents_headon.jpg | CC BY-SA 3.0 |
+| how/h01-hotspot-4 | Yagi-Uda antenna for Wi-Fi on Router.jpg | LordOider | https://commons.wikimedia.org/wiki/File:Yagi-Uda_antenna_for_Wi-Fi_on_Router.jpg | CC0 |
+| how/h01-rfid | RFID - Tag laverie avec EPC imprimé.png | Nicolas Eynaud | https://commons.wikimedia.org/wiki/File:RFID_-_Tag_laverie_avec_EPC_imprim%C3%A9.png | CC BY 4.0 |
+| how/h01-compass-3 | Needle in compass.jpg | Gabriel Fredrick Sindahnai | https://commons.wikimedia.org/wiki/File:Needle_in_compass.jpg | CC BY 4.0 |
+| how/h01-rfid-2 | RFID tag in textile label disassembled.jpg | Boevaya mashina | https://commons.wikimedia.org/wiki/File:RFID_tag_in_textile_label_disassembled.jpg | CC BY-SA 4.0 |
+| how/h01-rfid-3 | Rfid-reader(portal).JPG | Wikipeder | https://commons.wikimedia.org/wiki/File:Rfid-reader(portal).JPG | Public domain |
+| how/h01-autocorrect-4 | Mara Keyboard phone layout (shift).png | Laitei | https://commons.wikimedia.org/wiki/File:Mara_Keyboard_phone_layout_(shift).png | MIT |
+| how/h01-keyfob | Remote central locking.jpg | James086 | https://commons.wikimedia.org/wiki/File:Remote_central_locking.jpg | CC BY-SA 4.0 |
+| how/h01-rfid-5 | Mirror reflecting light waves.png | Zaereth | https://commons.wikimedia.org/wiki/File:Mirror_reflecting_light_waves.png | CC BY-SA 4.0 |
+| how/h01-keyfob-2 | 2020 Ford key fob inside look.jpg | Benbur121 | https://commons.wikimedia.org/wiki/File:2020_Ford_key_fob_inside_look.jpg | CC BY-SA 4.0 |
+| how/h01-remote | Ir girl.png | ? | https://commons.wikimedia.org/wiki/File:Ir_girl.png | CC BY-SA 3.0 |
+| how/h01-remote-2 | Infrared LEDs on Remote.jpg | Damien Ramon Naidoo | https://commons.wikimedia.org/wiki/File:Infrared_LEDs_on_Remote.jpg | CC BY-SA 3.0 |
+| how/h01-remote-4 | TV tuner Card WinTV-soloHD Electronic.JPG | wdwd | https://commons.wikimedia.org/wiki/File:TV_tuner_Card_WinTV-soloHD_Electronic.JPG | CC BY-SA 4.0 |
+| how/h01-smartwatch | Samsung Galaxy Watch.jpg | User natchayapong from Pixabay.com | https://commons.wikimedia.org/wiki/File:Samsung_Galaxy_Watch.jpg | CC0 |
+| how/h01-proximity-4 | IPhone 3GS - Proximity Sensor 821-0841-A-9933.jpg | Raimond Spekking | https://commons.wikimedia.org/wiki/File:IPhone_3GS_-_Proximity_Sensor_821-0841-A-9933.jpg | CC BY-SA 4.0 |
+| how/h01-pedometer | Omron HJ112.jpg | Arthbkins at English Wikipedia | https://commons.wikimedia.org/wiki/File:Omron_HJ112.jpg | Public domain |
+| how/h01-keyfob-4 | Yellow-green combination lock.jpg | Fumikas Sagisavas | https://commons.wikimedia.org/wiki/File:Yellow-green_combination_lock.jpg | CC0 |
+| how/h01-pedometer-2 | Walking in Their Footsteps DVIDS271450.jpg | Officer Candidate Micah Barnes | https://commons.wikimedia.org/wiki/File:Walking_in_Their_Footsteps_DVIDS271450.jpg | Public domain |
+| how/h01-callerid-2 | Telephone Exchange, Hither Green (Southeast View - 01).jpg | Doyle of London | https://commons.wikimedia.org/wiki/File:Telephone_Exchange,_Hither_Green_(Southeast_View_-_01).jpg | CC BY-SA 4.0 |
+| how/h01-tracker | Defence & Aerospace SES 2025, Bangalore International Exhibition Centre 36.jpg | Gpkp | https://commons.wikimedia.org/wiki/File:Defence_%26_Aerospace_SES_2025,_Bangalore_International_Exhibition_Centre_36.jpg | CC BY-SA 4.0 |
+| how/h01-compass-4 | NMR on a Chip (5941061558).jpg | National Institute of Standards and Technology | https://commons.wikimedia.org/wiki/File:NMR_on_a_Chip_(5941061558).jpg | Public domain |
+| how/h01-walkietalkie | Recreational Walkie Talkies.jpg | Wtshymanski at English Wikipedia | https://commons.wikimedia.org/wiki/File:Recreational_Walkie_Talkies.jpg | Public domain |
+| how/h01-walkietalkie-2 | 5W Radio PTT and Antenna (2).jpg | Suyash Dwivedi | https://commons.wikimedia.org/wiki/File:5W_Radio_PTT_and_Antenna_(2).jpg | CC BY-SA 4.0 |
+| how/h01-radio | Icom IC-R7000 radio receiver.jpg | Mspecht | https://commons.wikimedia.org/wiki/File:Icom_IC-R7000_radio_receiver.jpg | CC BY-SA 3.0 |
+| how/h01-radio-2 | A radio transmitter on Bemersyde Hill - geograph.org.uk - 1625964.jpg | Walter Baxter | https://commons.wikimedia.org/wiki/File:A_radio_transmitter_on_Bemersyde_Hill_-_geograph.org.uk_-_1625964.jpg | CC BY-SA 2.0 |
+| how/h01-callerid-3 | Xiaomi Mi A3, Android One, Not just Blue, Smartphone 1.jpg | This image is a work by Wikipedia and Wikimedia Commons user C.Suthorn. When reusing, credit me as described in the Licensing information below.  I would appreciate being notified (wikimail, talk page, email, Social Media) if you use my work outside Wikimedia.
+Do not copy this image illegally by ignoring the terms of the license below, as it is not in the public domain. If you would like special permission to use, license, or purchase the image please contact me to negotiate terms.
+
+More of my work can be found in my personal gallery or at my Peertube channel.
+
+
+
+
+A prepared attribution especially for use in Social Media and Print (newspapers, flyers, books, murals, mousepads, mugs, posters, t-shirts) can be copied here | https://commons.wikimedia.org/wiki/File:Xiaomi_Mi_A3,_Android_One,_Not_just_Blue,_Smartphone_1.jpg | CC BY-SA 4.0 |
+| how/h01-satphone | Iridium Satellite Phone.jpg | Sanjay Acharya | https://commons.wikimedia.org/wiki/File:Iridium_Satellite_Phone.jpg | CC BY-SA 4.0 |
+| how/h01-satphone-2 | Stamp of Indonesia - 1983 - Colnect 256002 - Launch of Palapa B Communications Satellite.jpeg | Post of Indonesia | https://commons.wikimedia.org/wiki/File:Stamp_of_Indonesia_-_1983_-_Colnect_256002_-_Launch_of_Palapa_B_Communications_Satellite.jpeg | Public domain |
+| how/h01-tracker-2 | LR44 button cell battery-0147.jpg | Raimond Spekking | https://commons.wikimedia.org/wiki/File:LR44_button_cell_battery-0147.jpg | CC BY-SA 4.0 |
+| how/h01-smartwatch-2 | Casio G-Shock 4 2026-08-11 Gpr-H1000-9Dr 04.jpg | P1898 | https://commons.wikimedia.org/wiki/File:Casio_G-Shock_4_2026-08-11_Gpr-H1000-9Dr_04.jpg | CC BY 4.0 |
+| how/h01-satphone-3 | Water tower, satellite dishes and mobile phone mast - geograph.org.uk - 3223008.jpg | Bikeboy | https://commons.wikimedia.org/wiki/File:Water_tower,_satellite_dishes_and_mobile_phone_mast_-_geograph.org.uk_-_3223008.jpg | CC BY-SA 2.0 |
+| how/h01-antenna | A television antenna in Kakinada.JPG | Adityamadhav83 | https://commons.wikimedia.org/wiki/File:A_television_antenna_in_Kakinada.JPG | CC BY-SA 4.0 |
+| how/h01-ethernet | Ethernet connector.webp | Wikideas1 | https://commons.wikimedia.org/wiki/File:Ethernet_connector.webp | CC0 |
+| how/h01-ethernet-2 | CAT8 Ethernet Cable-5837.jpg | Raimond Spekking | https://commons.wikimedia.org/wiki/File:CAT8_Ethernet_Cable-5837.jpg | CC BY-SA 4.0 |
+| how/h01-ethernet-4 | RJ45-Stecker-ISDN.jpg | Uwe Schwöbel | https://commons.wikimedia.org/wiki/File:RJ45-Stecker-ISDN.jpg | CC BY-SA 3.0 |
+| how/h01-radio-4 | Nakamichi 630 tuning dial drawing.svg | Retired electrician | https://commons.wikimedia.org/wiki/File:Nakamichi_630_tuning_dial_drawing.svg | CC0 |
+| how/h01-usb | USB-C plug, focus stacked.jpg | Tomato86 | https://commons.wikimedia.org/wiki/File:USB-C_plug,_focus_stacked.jpg | CC BY-SA 4.0 |
+| how/h01-usb-2 | Two USB-C connectors being held.jpg | Logant547 | https://commons.wikimedia.org/wiki/File:Two_USB-C_connectors_being_held.jpg | CC BY 4.0 |
+| how/h01-usb-4 | 2023 Pendrive'y Verbatim Store ‘n’ Click 16 GB (1).jpg | Jacek Halicki | https://commons.wikimedia.org/wiki/File:2023_Pendrive%27y_Verbatim_Store_%E2%80%98n%E2%80%99_Click_16_GB_(1).jpg | CC BY-SA 4.0 |
+| how/h01-ethernet-6 | Home Gateway and Wi-Fi Router.jpg | Project Kei | https://commons.wikimedia.org/wiki/File:Home_Gateway_and_Wi-Fi_Router.jpg | CC BY-SA 4.0 |
+| how/h01-fiber | Fibreoptic.jpg | BigRiz | https://commons.wikimedia.org/wiki/File:Fibreoptic.jpg | CC BY-SA 3.0 |
+| how/h01-smartwatch-4 | Pulse Oximeter Blue Colour.jpg | ParasharSarthak | https://commons.wikimedia.org/wiki/File:Pulse_Oximeter_Blue_Colour.jpg | CC BY-SA 4.0 |
+| how/h01-fiber-2 | Submarine cable cross-section-fr.svg | Translation: historicair 21:54, 13 August 2007 (UTC) | https://commons.wikimedia.org/wiki/File:Submarine_cable_cross-section-fr.svg | Public domain |
+| how/h01-smartwatch-5 | SparkFun 9DoF-IMU-Breakout LSM9DS1 13284-03.jpg | SparkFun | https://commons.wikimedia.org/wiki/File:SparkFun_9DoF-IMU-Breakout_LSM9DS1_13284-03.jpg | CC BY 2.0 |
+| how/h01-walkietalkie-4 | Nakamichi 630 tuning dial drawing.svg | Retired electrician | https://commons.wikimedia.org/wiki/File:Nakamichi_630_tuning_dial_drawing.svg | CC0 |
+| how/h01-cloud | Virginia Tech - data center.jpg | Christopher Bowns | https://commons.wikimedia.org/wiki/File:Virginia_Tech_-_data_center.jpg | CC BY-SA 2.0 |
+| how/h01-usb-5 | USB-C connector on a laptop.jpg | Logant547 | https://commons.wikimedia.org/wiki/File:USB-C_connector_on_a_laptop.jpg | CC BY 4.0 |
+| how/h01-dns | An annotated example of a domain name.png | ComputerUserUser | https://commons.wikimedia.org/wiki/File:An_annotated_example_of_a_domain_name.png | CC0 |
+| how/h01-https | HTTP logo.svg | IETF HTTP Working Group (HTTPbis) | https://commons.wikimedia.org/wiki/File:HTTP_logo.svg | Public domain |
+| how/h01-dns-2 | Funchal (Madeira, Portugal), Rua de Santa Maria 39 -- 2025 -- 0831.jpg | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:Funchal_(Madeira,_Portugal),_Rua_de_Santa_Maria_39_--_2025_--_0831.jpg | CC BY-SA 4.0 |
+| how/h01-antenna-2 | Omnidirectional antenna - horizontal and vertical radiation patterns.png | Department of the US Army | https://commons.wikimedia.org/wiki/File:Omnidirectional_antenna_-_horizontal_and_vertical_radiation_patterns.png | Public domain |
+| how/h02-cpu | Intel i9-14900KF CPU.jpg | Pstrahl | https://commons.wikimedia.org/wiki/File:Intel_i9-14900KF_CPU.jpg | CC BY-SA 4.0 |
+| how/h01-antenna-4 | Radio mast and timber hut on Seceda - 2026-09-22 - DSC00102.jpg | Norbert Nagel | https://commons.wikimedia.org/wiki/File:Radio_mast_and_timber_hut_on_Seceda_-_2026-09-22_-_DSC00102.jpg | CC BY-SA 4.0 |
+| how/h02-cpu-2 | Pound cake recipe card - Handwritten 2024-05-21 103943 page 1.jpg | SJGW | https://commons.wikimedia.org/wiki/File:Pound_cake_recipe_card_-_Handwritten_2024-05-21_103943_page_1.jpg | CC BY-SA 4.0 |
+| how/h02-cpu-3 | Unijuction transistor KT117 (open).jpg | [Tycho]  talk , http://shansov.net | https://commons.wikimedia.org/wiki/File:Unijuction_transistor_KT117_(open).jpg | CC BY-SA 4.0 |
+| how/h01-cloud-2 | Data Center Fish Eye View (noirlab-racks-155).jpg | International Gemini Observatory/NOIRLab/NSF/AURA/Manuel Paredes | https://commons.wikimedia.org/wiki/File:Data_Center_Fish_Eye_View_(noirlab-racks-155).jpg | CC BY 4.0 |
+| how/h01-https-2 | The Sealed Envelope (1919) - 2.jpg | Universal Film Manufacturing Company | https://commons.wikimedia.org/wiki/File:The_Sealed_Envelope_(1919)_-_2.jpg | Public domain |
+| how/h01-dns-3 | Phone box book library - geograph.org.uk - 4879767.jpg | Dave Thompson | https://commons.wikimedia.org/wiki/File:Phone_box_book_library_-_geograph.org.uk_-_4879767.jpg | CC BY-SA 2.0 |
+| how/h01-dns-4 | 139 Server Room 01.jpg | Indrajit Das | https://commons.wikimedia.org/wiki/File:139_Server_Room_01.jpg | CC BY-SA 3.0 |
+| how/h01-https-3 | Caesar Shift Cipher Wheel.png | Armchair | https://commons.wikimedia.org/wiki/File:Caesar_Shift_Cipher_Wheel.png | CC BY-SA 4.0 |
+| how/h01-https-5 | US old and new passport booklet cover versions.png | Department of State | https://commons.wikimedia.org/wiki/File:US_old_and_new_passport_booklet_cover_versions.png | Public domain |
+| how/h01-dns-6 | Spiralbinderücken -- 2022 -- 9739 (bw).jpg | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:Spiralbinder%C3%BCcken_--_2022_--_9739_(bw).jpg | CC BY-SA 4.0 |
+| how/h02-ssd | NVMe SSd.jpg | User5515 | https://commons.wikimedia.org/wiki/File:NVMe_SSd.jpg | CC0 |
+| how/h02-ram | Swissbit 2GB PC2-5300U-555.jpg | An-d | https://commons.wikimedia.org/wiki/File:Swissbit_2GB_PC2-5300U-555.jpg | CC BY-SA 3.0 |
+| how/h02-ssd-2 | Nand flash structure-ru.svg | Д.Ильин: vectorization | https://commons.wikimedia.org/wiki/File:Nand_flash_structure-ru.svg | CC0 |
+| how/h02-ssd-3 | Samsung SSD 860 Pro internal bottom.jpg | Michael Bemmerl | https://commons.wikimedia.org/wiki/File:Samsung_SSD_860_Pro_internal_bottom.jpg | CC BY 3.0 de |
+| how/h02-ssd-5 | M.2 2230 M-key SSD in comparison with Micro-SD card.jpg | Phiarc | https://commons.wikimedia.org/wiki/File:M.2_2230_M-key_SSD_in_comparison_with_Micro-SD_card.jpg | CC BY-SA 4.0 |
+| how/h02-hdd | ST3320620AS.jpg | User5515 | https://commons.wikimedia.org/wiki/File:ST3320620AS.jpg | CC0 |
+| how/h02-hdd-2 | Groß und klein 001 2022 07 12.jpg | Friedrich Haag | https://commons.wikimedia.org/wiki/File:Gro%C3%9F_und_klein_001_2022_07_12.jpg | CC BY-SA 4.0 |
+| how/h02-ram-2 | Dinamic memory cell image.svg | Fylfot | https://commons.wikimedia.org/wiki/File:Dinamic_memory_cell_image.svg | Public domain |
+| how/h02-hdd-3 | Seagate Cheetah 10K.7 Disk Read Write Head details 01.jpg | Mister rf | https://commons.wikimedia.org/wiki/File:Seagate_Cheetah_10K.7_Disk_Read_Write_Head_details_01.jpg | CC BY-SA 4.0 |
+| how/h01-antenna-5 | Erdfunkstelle Raisting 2.jpg | Richard Bartz, Munich aka Makro Freak | https://commons.wikimedia.org/wiki/File:Erdfunkstelle_Raisting_2.jpg | CC BY-SA 2.5 |
+| how/h02-cpu-4 | Quartz Watch Mechanism Closeup.jpg | Glosome | https://commons.wikimedia.org/wiki/File:Quartz_Watch_Mechanism_Closeup.jpg | CC BY-SA 4.0 |
+| how/h02-cloud | Cloud computing.svg | Sam Johnston | https://commons.wikimedia.org/wiki/File:Cloud_computing.svg | CC BY-SA 3.0 |
+| how/h02-ram-5 | Laptop-hard-drive-exposed.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Laptop-hard-drive-exposed.jpg | CC BY-SA 3.0 |
+| how/h01-fiber-5 | Natural Spectrum (22605479).jpeg | 明穎 江 | https://commons.wikimedia.org/wiki/File:Natural_Spectrum_(22605479).jpeg | CC BY 3.0 |
+| how/h02-cloud-2 | RibbonCutout1.jpg | Infestor | https://commons.wikimedia.org/wiki/File:RibbonCutout1.jpg | CC BY-SA 4.0 |
+| how/h02-cloud-3 | Duga-1 radar data center inside empty server racks 2018.jpg | Joël van der Loo | https://commons.wikimedia.org/wiki/File:Duga-1_radar_data_center_inside_empty_server_racks_2018.jpg | CC BY-SA 4.0 |
+| how/h02-encryption | Defence & Aerospace SES 2025, Bangalore International Exhibition Centre 76.jpg | Gpkp | https://commons.wikimedia.org/wiki/File:Defence_%26_Aerospace_SES_2025,_Bangalore_International_Exhibition_Centre_76.jpg | CC BY-SA 4.0 |
+| how/h02-encryption-2 | Caesar Shift Cipher Wheel.png | Armchair | https://commons.wikimedia.org/wiki/File:Caesar_Shift_Cipher_Wheel.png | CC BY-SA 4.0 |
+| how/h01-cloud-5 | Man with smartphone and laptop (Unsplash).jpg | Alejandro Escamilla alejandroescamilla | https://commons.wikimedia.org/wiki/File:Man_with_smartphone_and_laptop_(Unsplash).jpg | CC0 |
+| how/h02-passwords | Mediawiki 1.25 sign in form.png | The Mediawiki developers | https://commons.wikimedia.org/wiki/File:Mediawiki_1.25_sign_in_form.png | Public domain |
+| how/h02-ram-7 | Loading screen.png | Lipi62 | https://commons.wikimedia.org/wiki/File:Loading_screen.png | Public domain |
+| how/h02-search | Google search result for Magic Flute opera.png | Mplungjan | https://commons.wikimedia.org/wiki/File:Google_search_result_for_Magic_Flute_opera.png | CC BY-SA 4.0 |
+| how/h02-search-2 | WebCrawlerArchitecture.svg | Vector version by dnet based on image by User:ChaTo | https://commons.wikimedia.org/wiki/File:WebCrawlerArchitecture.svg | CC BY-SA 3.0 |
+| how/h02-cpu-5 | Pluto-01 Stern 03 Pluto Color TXT.jpg | NASA / Johns Hopkins University Applied Physics Laboratory / Southwest Research Institute | https://commons.wikimedia.org/wiki/File:Pluto-01_Stern_03_Pluto_Color_TXT.jpg | Public domain |
+| how/h02-cpu-6 | Lego Brick Events in Brisbane (27717521870).jpg | Visions of Domino | https://commons.wikimedia.org/wiki/File:Lego_Brick_Events_in_Brisbane_(27717521870).jpg | CC BY 2.0 |
+| how/h02-search-3 | Novus Atlas Sinensis - First page of the index.jpg | Image editing by User:Waldyrious | https://commons.wikimedia.org/wiki/File:Novus_Atlas_Sinensis_-_First_page_of_the_index.jpg | Public domain |
+| how/h01-fiber-6 | Submarine cable repeater SVG.svg | Watanabe; Osamu, Harald82 (talk) | https://commons.wikimedia.org/wiki/File:Submarine_cable_repeater_SVG.svg | Public domain |
+| how/h02-email | Evolution 36 mail.png | AlexanderVanLoon | https://commons.wikimedia.org/wiki/File:Evolution_36_mail.png | CC BY-SA 3.0 |
+| how/h02-search-6 | Screenshot of a Bing Ads error message directed from Ecosia (06 D. 06 M. 2019 A.).png | The Microsoft Corporation. | https://commons.wikimedia.org/wiki/File:Screenshot_of_a_Bing_Ads_error_message_directed_from_Ecosia_(06_D._06_M._2019_A.).png | Public domain |
+| how/h02-cpu-7 | Silicon Wafer Fabrication Process.jpg | OpenAI ChatGPT (GPT-6) | https://commons.wikimedia.org/wiki/File:Silicon_Wafer_Fabrication_Process.jpg | Public domain |
+| how/h02-cookies | HTTP logo.svg | IETF HTTP Working Group (HTTPbis) | https://commons.wikimedia.org/wiki/File:HTTP_logo.svg | Public domain |
+| how/h02-cookies-3 | Ticket Booth and Cloakroom - Red Fort Complex - Delhi 2014-05-13 3150.JPG | Biswarup Ganguly | https://commons.wikimedia.org/wiki/File:Ticket_Booth_and_Cloakroom_-_Red_Fort_Complex_-_Delhi_2014-05-13_3150.JPG | CC BY 3.0 |
+| how/h02-cookies-4 | Abandoned shopping cart on silt, Parque das Nações, Lisbon, Portugal julesvernex2.jpg | Jules Verne Times Two | https://commons.wikimedia.org/wiki/File:Abandoned_shopping_cart_on_silt,_Parque_das_Na%C3%A7%C3%B5es,_Lisbon,_Portugal_julesvernex2.jpg | CC BY-SA 4.0 |
+| how/h02-vpn | Virtual Private Network overview.svg | Ludovic.ferre (talk · contribs) | https://commons.wikimedia.org/wiki/File:Virtual_Private_Network_overview.svg | CC BY-SA 4.0 |
+| how/h02-email-2 | JADE keyboard at National Cryptologic Museum.agr.jpg | ArnoldReinhold | https://commons.wikimedia.org/wiki/File:JADE_keyboard_at_National_Cryptologic_Museum.agr.jpg | CC BY-SA 4.0 |
+| how/h02-encryption-4 | Orange blue public key cryptography uk.svg | Orange_blue_public_key_cryptography_en.svg: Bananenfalter
+derivative work: Юрій Булка | https://commons.wikimedia.org/wiki/File:Orange_blue_public_key_cryptography_uk.svg | CC0 |
+| how/h02-vpn-2 | Blocking an IP address in en.wp.png | Wikipedia developers | https://commons.wikimedia.org/wiki/File:Blocking_an_IP_address_in_en.wp.png | CC BY-SA 4.0 |
+| how/h02-vpn-3 | Tunnel View, Yosemite Valley, Yosemite NP - Diliff.jpg | Diliff | https://commons.wikimedia.org/wiki/File:Tunnel_View,_Yosemite_Valley,_Yosemite_NP_-_Diliff.jpg | CC BY-SA 3.0 |
+| how/h02-chatbot | ELIZA conversation.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:ELIZA_conversation.png | Public domain |
+| how/h02-passwords-2 | Hash function long.svg | ? | https://commons.wikimedia.org/wiki/File:Hash_function_long.svg | Public domain |
+| how/h02-passwords-4 | Gastronomie- Eiskarte- Gläser.jpg | CherryX | https://commons.wikimedia.org/wiki/File:Gastronomie-_Eiskarte-_Gl%C3%A4ser.jpg | CC BY-SA 3.0 |
+| how/h02-passwords-5 | KWallet Interface.PNG | ? | https://commons.wikimedia.org/wiki/File:KWallet_Interface.PNG | GPL |
+| how/h02-encryption-6 | Door key for lock type BKS Janus on keyring.jpg | Pittigrilli | https://commons.wikimedia.org/wiki/File:Door_key_for_lock_type_BKS_Janus_on_keyring.jpg | CC BY-SA 4.0 |
+| how/h02-autocorrect | Spell checker.jpg | Jerrold H. Zar | https://commons.wikimedia.org/wiki/File:Spell_checker.jpg | CC BY-SA 4.0 |
+| how/h02-autocorrect-2 | "Political Dictionary" book cover - «Քաղաքական բառարան» գրքի շապիկ.jpg | GeoO | https://commons.wikimedia.org/wiki/File:%22Political_Dictionary%22_book_cover_-_%C2%AB%D5%94%D5%A1%D5%B2%D5%A1%D6%84%D5%A1%D5%AF%D5%A1%D5%B6_%D5%A2%D5%A1%D5%BC%D5%A1%D6%80%D5%A1%D5%B6%C2%BB_%D5%A3%D6%80%D6%84%D5%AB_%D5%B7%D5%A1%D5%BA%D5%AB%D5%AF.jpg | CC BY-SA 4.0 |
+| how/h02-chatbot-2 | Giuseppe Maria Crespi - Bookshelves - WGA05755.jpg | Giuseppe Maria Crespi | https://commons.wikimedia.org/wiki/File:Giuseppe_Maria_Crespi_-_Bookshelves_-_WGA05755.jpg | Public domain |
+| how/h02-email-3 | The ASF Rack.jpg | Garrett Rooney | https://commons.wikimedia.org/wiki/File:The_ASF_Rack.jpg | CC BY 2.0 |
+| how/h02-passwords-6 | Pattern Combination Lock.jpg | محسن عسکری | https://commons.wikimedia.org/wiki/File:Pattern_Combination_Lock.jpg | CC BY-SA 4.0 |
+| how/h02-chatbot-4 | Simplified neural network model example.svg | Mikael Häggström, M.D. Author info - Reusing images- Conflicts of interest:  None
+Mikael Häggström, M.D. | https://commons.wikimedia.org/wiki/File:Simplified_neural_network_model_example.svg | CC0 |
+| how/h02-chatbot-7 | ChatGPT Glitch Token Example Japanese.png | ChatGPT (GPT-6.3 Astra Light) | https://commons.wikimedia.org/wiki/File:ChatGPT_Glitch_Token_Example_Japanese.png | Public domain |
+| how/h02-screenshot | QEMU 6.2 screenshot (cropped).png | Software:
+The OpenIndiana Project, KDE developers, MATE developers, htop developers, and QEMU team
+Wallpaper:
+Ken Vermette (KDE), The OpenIndiana Project (MATE)
+Screenshot: 
+
+VulcanSphere | https://commons.wikimedia.org/wiki/File:QEMU_6.2_screenshot_(cropped).png | CDDL |
+| how/h02-screenshot-2 | Pixels 20211026 184942.jpg | HunterRSC | https://commons.wikimedia.org/wiki/File:Pixels_20211026_184942.jpg | CC0 |
+| how/h02-screenshot-5 | Image File Icon (Google).png | Google | https://commons.wikimedia.org/wiki/File:Image_File_Icon_(Google).png | Public domain |
+| how/h02-gpu | Generic block diagram of a GPU.svg | ScotXW | https://commons.wikimedia.org/wiki/File:Generic_block_diagram_of_a_GPU.svg | CC0 |
+| how/h02-qr | Datamatrix.svg | Original:  Guigui13parent Vector:  Stannered | https://commons.wikimedia.org/wiki/File:Datamatrix.svg | Public domain |
+| how/h02-email-5 | Mailpile-inbox.png | BrennanNovak | https://commons.wikimedia.org/wiki/File:Mailpile-inbox.png | CC BY-SA 3.0 |
+| how/h02-feed | Re Social Media Images- Vancouver PR Team (33161339265).jpg | Leadnow Canada from Canada | https://commons.wikimedia.org/wiki/File:Re_Social_Media_Images-_Vancouver_PR_Team_(33161339265).jpg | CC BY-SA 2.0 |
+| how/h02-feed-3 | Stumble Upon Collaborative Filtering Diagram.png | Honpinglin | https://commons.wikimedia.org/wiki/File:Stumble_Upon_Collaborative_Filtering_Diagram.png | CC BY-SA 3.0 |
+| how/h02-email-7 | Fodboldspillere. Sofus header..jpg | Harald Giersing | https://commons.wikimedia.org/wiki/File:Fodboldspillere._Sofus_header..jpg | Public domain |
+| how/h02-qr-2 | Endless Ones and Zeros, Computer Style, Educator57 made.jpg | Educator57 | https://commons.wikimedia.org/wiki/File:Endless_Ones_and_Zeros,_Computer_Style,_Educator57_made.jpg | CC BY-SA 4.0 |
+| how/h02-qr-3 | Rectangular Micro QR Code Finder Corner Patterns.png | Alexandr.gavriluk | https://commons.wikimedia.org/wiki/File:Rectangular_Micro_QR_Code_Finder_Corner_Patterns.png | CC0 |
+| how/h02-crypto-2 | Blockchain-Process.png | B140970324 | https://commons.wikimedia.org/wiki/File:Blockchain-Process.png | CC BY-SA 4.0 |
+| how/h02-autocorrect-4 | QWERTY keyboard.jpg | MichaelMaggs | https://commons.wikimedia.org/wiki/File:QWERTY_keyboard.jpg | CC BY-SA 3.0 |
+| how/h02-usb | SanDisk-Cruzer-USB-4GB-ThumbDrive.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:SanDisk-Cruzer-USB-4GB-ThumbDrive.jpg | Public domain |
+| how/h02-usb-2 | Two USB-C connectors being held.jpg | Logant547 | https://commons.wikimedia.org/wiki/File:Two_USB-C_connectors_being_held.jpg | CC BY 4.0 |
+| how/h02-usb-4 | USB 40Gbps logo 01.svg | megamasterbloc | https://commons.wikimedia.org/wiki/File:USB_40Gbps_logo_01.svg | Public domain |
+| how/h02-bluetooth | AirPods 5.jpg | Arnaud | https://commons.wikimedia.org/wiki/File:AirPods_5.jpg | CC0 |
+| how/h02-gpu-2 | 20210508 Warming stripes - hexagons - global warming.svg | RCraig09 | https://commons.wikimedia.org/wiki/File:20210508_Warming_stripes_-_hexagons_-_global_warming.svg | CC BY-SA 4.0 |
+| how/h02-gpu-3 | ATI Radeon HD 5970 Graphics Card-oblique view.jpg | Advanced Micro Devices, Inc. (AMD) | https://commons.wikimedia.org/wiki/File:ATI_Radeon_HD_5970_Graphics_Card-oblique_view.jpg | Attribution |
+| how/h02-twofa | U2F Hardware Authentication Security Keys (Yubico Yubikey 4 and Feitian MultiPass FIDO) (42286852310).jpg | Tony Webster from Minneapolis, Minnesota, United States | https://commons.wikimedia.org/wiki/File:U2F_Hardware_Authentication_Security_Keys_(Yubico_Yubikey_4_and_Feitian_MultiPass_FIDO)_(42286852310).jpg | CC BY 2.0 |
+| how/h02-bluetooth-2 | Radio Transmission Diagram en.svg | Radio_transmition_diagram_en.png: LadyofHats
+derivative work: Gregors (talk) 16:30, 7 March 2011 (UTC) | https://commons.wikimedia.org/wiki/File:Radio_Transmission_Diagram_en.svg | Public domain |
+| how/h02-twofa-2 | A padlock with hasps on a door at Fort Reis Magos.jpg | iMahesh | https://commons.wikimedia.org/wiki/File:A_padlock_with_hasps_on_a_door_at_Fort_Reis_Magos.jpg | CC BY-SA 4.0 |
+| how/h02-twofa-4 | Authenticator App by 2Stable.svg | Ariesikel | https://commons.wikimedia.org/wiki/File:Authenticator_App_by_2Stable.svg | Public domain |
+| how/h02-twofa-5 | FIDO2 USB token.png | Yubinerd123 | https://commons.wikimedia.org/wiki/File:FIDO2_USB_token.png | CC BY-SA 4.0 |
+| how/h02-fingerprint | Biometric Facial Recognition at Houston International Airport (26902931678).jpg | CBP Photography | https://commons.wikimedia.org/wiki/File:Biometric_Facial_Recognition_at_Houston_International_Airport_(26902931678).jpg | Public domain |
+| how/h02-crypto-4 | Digital signature attacker.svg | Sn KGS | https://commons.wikimedia.org/wiki/File:Digital_signature_attacker.svg | CC BY-SA 4.0 |
+| how/h02-crypto-5 | Mining rig-a61ELON.jpg | Vysulo | https://commons.wikimedia.org/wiki/File:Mining_rig-a61ELON.jpg | CC BY-SA 4.0 |
+| how/h02-datacenter | Utah Data Center Panorama (cropped).jpg | Swilsonmc | https://commons.wikimedia.org/wiki/File:Utah_Data_Center_Panorama_(cropped).jpg | CC BY-SA 3.0 |
+| how/h02-fingerprint-3 | Fingerprint Patterns and Minutiae Patterns.png | A-human1 | https://commons.wikimedia.org/wiki/File:Fingerprint_Patterns_and_Minutiae_Patterns.png | CC BY-SA 4.0 |
+| how/h02-dns | Wave Browser Logo with Text.png | StrawberryMiku-Chan | https://commons.wikimedia.org/wiki/File:Wave_Browser_Logo_with_Text.png | CC0 |
+| how/h02-dns-2 | Internet Assigned Numbers Authority.jpg | Irmaguru | https://commons.wikimedia.org/wiki/File:Internet_Assigned_Numbers_Authority.jpg | Public domain |
+| how/h02-qr-5 | QR Code Structure number fa ar.svg | Own work | https://commons.wikimedia.org/wiki/File:QR_Code_Structure_number_fa_ar.svg | CC BY-SA 3.0 |
+| how/h02-browser | Safari 15.png | Wikipedia home page: Wikimedia Foundation
+Safari: Apple Inc. | https://commons.wikimedia.org/wiki/File:Safari_15.png | Public domain |
+| how/h02-datacenter-2 | CSIRO ScienceImage 2042 A row of computer servers in a server rack.jpg | , CSIRO | https://commons.wikimedia.org/wiki/File:CSIRO_ScienceImage_2042_A_row_of_computer_servers_in_a_server_rack.jpg | CC BY 3.0 |
+| how/h02-browser-3 | HTML source code example.svg | Html-source-code3.png: Reisio
+derivative work: Rehua (talk) | https://commons.wikimedia.org/wiki/File:HTML_source_code_example.svg | Public domain |
+| how/h02-datacenter-4 | Data center cooling tower.jpg | Rsparks3 | https://commons.wikimedia.org/wiki/File:Data_center_cooling_tower.jpg | CC0 |
+| how/h02-browser-4 | Yellowstone National Park (WY, USA), Lower Geyser Basin -- 2022 -- 2401.jpg | Dietmar Rabich | https://commons.wikimedia.org/wiki/File:Yellowstone_National_Park_(WY,_USA),_Lower_Geyser_Basin_--_2022_--_2401.jpg | CC BY-SA 4.0 |
+| how/h02-facelock | Facial login as password using laptop camera.jpg | Intel Free Press | https://commons.wikimedia.org/wiki/File:Facial_login_as_password_using_laptop_camera.jpg | CC BY-SA 2.0 |
+| how/h02-zip | Paomedia small-n-flat file-zip.svg | paomedia | https://commons.wikimedia.org/wiki/File:Paomedia_small-n-flat_file-zip.svg | CC0 |
+| how/h02-facelock-2 | Dlib-face landmark detection.jpg | MTheiler | https://commons.wikimedia.org/wiki/File:Dlib-face_landmark_detection.jpg | CC BY-SA 4.0 |
+| how/h02-facelock-4 | Apple Face ID infrared dot projector.jpg | Phiarc | https://commons.wikimedia.org/wiki/File:Apple_Face_ID_infrared_dot_projector.jpg | CC BY-SA 4.0 |
+| how/h02-keyboard | Typing example.ogv | NotFromUtrecht | https://commons.wikimedia.org/wiki/File:Typing_example.ogv | CC BY-SA 3.0 |
+| how/h02-datacenter-5 | Fujikura optic fiber at Science Museum.jpg | Syced | https://commons.wikimedia.org/wiki/File:Fujikura_optic_fiber_at_Science_Museum.jpg | CC0 |
+| how/h02-mouse | Microsoft-wireless-mouse.jpg | Evan-Amos | https://commons.wikimedia.org/wiki/File:Microsoft-wireless-mouse.jpg | Public domain |
+| how/h02-keyboard-3 | Keyboard circuit diagram -- conductive.svg | Daniel beardsmore | https://commons.wikimedia.org/wiki/File:Keyboard_circuit_diagram_--_conductive.svg | Public domain |
+| how/h02-printer | Canon PIXMA TS207 Printer picture.jpg | Paowee | https://commons.wikimedia.org/wiki/File:Canon_PIXMA_TS207_Printer_picture.jpg | CC BY-SA 4.0 |
+| how/h02-printer-2 | Ink-jet printer inside-cartridges.jpg | Julo | https://commons.wikimedia.org/wiki/File:Ink-jet_printer_inside-cartridges.jpg | Public domain |
+| how/h02-zip-4 | Huffman coding visualisation.svg | Cmglee | https://commons.wikimedia.org/wiki/File:Huffman_coding_visualisation.svg | CC BY-SA 4.0 |
+| how/h02-mouse-2 | Logitech LS1 Laser mouse.jpg | Cjp24 | https://commons.wikimedia.org/wiki/File:Logitech_LS1_Laser_mouse.jpg | CC BY-SA 3.0 |
+| how/h02-mouse-3 | CMOS image sensor chip-scale package oblique.jpg | Phiarc | https://commons.wikimedia.org/wiki/File:CMOS_image_sensor_chip-scale_package_oblique.jpg | CC BY-SA 4.0 |
+| how/h02-printer3d | Prusa i3 3D Printer - Reprap - Completed.jpg | John Abella | https://commons.wikimedia.org/wiki/File:Prusa_i3_3D_Printer_-_Reprap_-_Completed.jpg | CC BY 2.0 |
+| how/h02-translate | WordLensDemo5Feb2012.jpg | Quest Visual, Inc.
+
+ZTebaykina at en.wikipedia | https://commons.wikimedia.org/wiki/File:WordLensDemo5Feb2012.jpg | CC BY-SA 3.0 |
+| how/h02-translate-2 | BilingualDictionaries.jpg | w:User:LinguistAtLarge | https://commons.wikimedia.org/wiki/File:BilingualDictionaries.jpg | CC BY-SA 3.0 |
+| how/h02-translate-4 | Suffix automaton.svg | Qwertyus | https://commons.wikimedia.org/wiki/File:Suffix_automaton.svg | CC BY-SA 4.0 |
+| how/h02-spam | Spammed-mail-folder.png | The original uploader was Ascánder at  Wikimedia Commons. | https://commons.wikimedia.org/wiki/File:Spammed-mail-folder.png | GPL |
+| how/h02-voiceassistant | Harman Kardon Invoke Speaker - aerial.jpg | Jdubman | https://commons.wikimedia.org/wiki/File:Harman_Kardon_Invoke_Speaker_-_aerial.jpg | CC BY-SA 4.0 |
+| how/h02-voiceassistant-3 | Waveform of Habana syndrome sound.png | Phoenix7777 | https://commons.wikimedia.org/wiki/File:Waveform_of_Habana_syndrome_sound.png | CC BY-SA 4.0 |
+| how/h02-spam-3 | Malaysia Traffic-signs Warning-sign-17a.jpg | CEphoto, Uwe Aranas | https://commons.wikimedia.org/wiki/File:Malaysia_Traffic-signs_Warning-sign-17a.jpg | CC BY-SA 3.0 |
+| how/h02-voiceassistant-4 | Science et Vie ancêtre spectrographe ou paroles visibles de Bell téléphones sept 1946 N°348 page 139.jpg | Fil22plm | https://commons.wikimedia.org/wiki/File:Science_et_Vie_anc%C3%AAtre_spectrographe_ou_paroles_visibles_de_Bell_t%C3%A9l%C3%A9phones_sept_1946_N%C2%B0348_page_139.jpg | CC BY-SA 4.0 |
+| how/h02-os | Operating system placement.svg | Golftheman | https://commons.wikimedia.org/wiki/File:Operating_system_placement.svg | CC BY-SA 3.0 |
+| how/h02-printer3d-2 | Cura previewing sliced 3D model.png | Keanu Dölle | https://commons.wikimedia.org/wiki/File:Cura_previewing_sliced_3D_model.png | CC BY-SA 4.0 |
+| how/h02-printer-5 | Paper rollers of inkjet printer stripped.JPG | Klosito | https://commons.wikimedia.org/wiki/File:Paper_rollers_of_inkjet_printer_stripped.JPG | CC BY-SA 3.0 |
+| how/h02-dns-4 | DNS schema.svg | TilmannR | https://commons.wikimedia.org/wiki/File:DNS_schema.svg | CC BY-SA 2.5 |
+| how/h02-pixels | Nexus one screen microscope.jpg | Matthew Rollings at English Wikipedia | https://commons.wikimedia.org/wiki/File:Nexus_one_screen_microscope.jpg | CC BY 3.0 |
+| how/h02-antivirus | ClamTk 6.18.1 screenshot.webp | Software: Cisco Talos and dave_mScreenshot: VulcanSphere | https://commons.wikimedia.org/wiki/File:ClamTk_6.18.1_screenshot.webp | Artistic 1.0 |
+| how/h02-pixels-2 | Subpixel Rendering LCD photo 3is composite.jpg | ALexL33 | https://commons.wikimedia.org/wiki/File:Subpixel_Rendering_LCD_photo_3is_composite.jpg | CC BY-SA 3.0 |
+| how/h02-os-3 | VERSAbus memory card.agr.jpg | ArnoldReinhold | https://commons.wikimedia.org/wiki/File:VERSAbus_memory_card.agr.jpg | CC BY-SA 3.0 |
+| how/h02-pixels-4 | Mosaic Tiles at 28th Street IRT Lexington Avenue.jpg | CoolGuy (talk) (Uploads) | https://commons.wikimedia.org/wiki/File:Mosaic_Tiles_at_28th_Street_IRT_Lexington_Avenue.jpg | CC BY-SA 3.0 |
+| how/h02-pixels-5 | Pixel Art Cat with Zoom-in Detail.svg | Original:  ReffPixels Vector:  OmegaFallon | https://commons.wikimedia.org/wiki/File:Pixel_Art_Cat_with_Zoom-in_Detail.svg | CC BY-SA 4.0 |
+| how/h02-delete | Farm-Fresh bin recycle.png | FatCow | https://commons.wikimedia.org/wiki/File:Farm-Fresh_bin_recycle.png | CC BY 3.0 |
+| how/h02-delete-2 | Novus Atlas Sinensis - First page of the index.jpg | Image editing by User:Waldyrious | https://commons.wikimedia.org/wiki/File:Novus_Atlas_Sinensis_-_First_page_of_the_index.jpg | Public domain |
+| how/h02-antivirus-4 | SmartScreen warning in Internet Explorer 10.png | Brent Geuens. | https://commons.wikimedia.org/wiki/File:SmartScreen_warning_in_Internet_Explorer_10.png | CC0 |
+| how/h02-clipboard | Body painting - Copy-paste.jpg | Exey Panteleev | https://commons.wikimedia.org/wiki/File:Body_painting_-_Copy-paste.jpg | CC BY 2.0 |
+| how/h02-clipboard-2 | EFTA00001338 - Cluttered office desk features a coiled telephone cord papers a sticky note reading XEU NDP and various bottles and equipment.jpg | Federal Bureau of Investigation | https://commons.wikimedia.org/wiki/File:EFTA00001338_-_Cluttered_office_desk_features_a_coiled_telephone_cord_papers_a_sticky_note_reading_XEU_NDP_and_various_bottles_and_equipment.jpg | Public domain |
+| how/h02-clipboard-5 | 16 GiB-DDR4-RAM-Riegel RAM019FIX Small Crop 90 PCNT.png | PantheraLeo1359531 | https://commons.wikimedia.org/wiki/File:16_GiB-DDR4-RAM-Riegel_RAM019FIX_Small_Crop_90_PCNT.png | CC BY 4.0 |
+| how/h02-videocall | Teliris VL Modular.JPG | Fuelrefuel | https://commons.wikimedia.org/wiki/File:Teliris_VL_Modular.JPG | CC BY-SA 3.0 |
+| how/h02-videocall-2 | Fancy webcam on computer screen.jpg | Peter Placzek | https://commons.wikimedia.org/wiki/File:Fancy_webcam_on_computer_screen.jpg | CC BY-SA 4.0 |
+| how/h02-os-4 | LM39xx bloques.jpg | Victor M. Acuña Vmsa | https://commons.wikimedia.org/wiki/File:LM39xx_bloques.jpg | CC BY-SA 3.0 |
+| how/h02-videocall-4 | IPv4 Packet-en.svg | Michel Bakni | https://commons.wikimedia.org/wiki/File:IPv4_Packet-en.svg | CC BY-SA 4.0 |
+| how/h02-videocall-5 | Fujikura optic fiber at Science Museum.jpg | Syced | https://commons.wikimedia.org/wiki/File:Fujikura_optic_fiber_at_Science_Museum.jpg | CC0 |
+| how/h02-fan | 80mm fan.jpg | cappie2000 | https://commons.wikimedia.org/wiki/File:80mm_fan.jpg | Public domain |
+| how/h02-fan-2 | COBBA Close up (Chip art, US Flag).jpg | cole8888 | https://commons.wikimedia.org/wiki/File:COBBA_Close_up_(Chip_art,_US_Flag).jpg | CC BY-SA 2.0 |
+| how/h02-fan-4 | Heatsink with heat pipes.jpg | Hustvedt | https://commons.wikimedia.org/wiki/File:Heatsink_with_heat_pipes.jpg | CC BY-SA 3.0 |
+| how/h02-os-5 | Noto Emoji Pie 1f4c1.svg | Google | https://commons.wikimedia.org/wiki/File:Noto_Emoji_Pie_1f4c1.svg | Apache License 2.0 |
+| how/h02-jpeg | Felis silvestris silvestris small gradual decrease of quality - JPEG compression.jpg | AzaToth | https://commons.wikimedia.org/wiki/File:Felis_silvestris_silvestris_small_gradual_decrease_of_quality_-_JPEG_compression.jpg | CC BY 3.0 |
+| how/h02-jpeg-2 | JPEG colour block noise.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:JPEG_colour_block_noise.png | Public domain |
+| how/h02-firewall | Firewall Symbol.svg | Michel Bakni | https://commons.wikimedia.org/wiki/File:Firewall_Symbol.svg | CC BY-SA 4.0 |
+| how/h02-fan-5 | Laptop overheating due to dust-clogged internal heatsinks in 2.5 year old laptop.jpg | DMahalko, Dale Mahalko, Gilman, WI, USA -- Email: dmahalko@gmail.com | https://commons.wikimedia.org/wiki/File:Laptop_overheating_due_to_dust-clogged_internal_heatsinks_in_2.5_year_old_laptop.jpg | CC BY-SA 3.0 |
+| how/h02-emoji | Popular Emoji Groups Noto Color Emoji.svg | Google | https://commons.wikimedia.org/wiki/File:Popular_Emoji_Groups_Noto_Color_Emoji.svg | OFL |
+| how/h02-jpeg-4 | Eye iris.jpg | che (Please credit as "Petr Novák, Wikipedia" in case you use this outside Wikimedia projects.) | https://commons.wikimedia.org/wiki/File:Eye_iris.jpg | CC BY-SA 2.5 |
+| how/h02-printer3d-5 | Watercolor - Susan Lin (close-up of diptych, art) (22830255778).jpg | NASA's James Webb Space Telescope from Greenbelt, MD, USA | https://commons.wikimedia.org/wiki/File:Watercolor_-_Susan_Lin_(close-up_of_diptych,_art)_(22830255778).jpg | CC BY 2.0 |
+| how/h02-delete-4 | Seagate ST33232A hard disk inner view.jpg | Eric Gaba (Sting - fr:Sting)
+
+ This  image was created with CombineZP by 11  ( It was created out of 11 single images.). | https://commons.wikimedia.org/wiki/File:Seagate_ST33232A_hard_disk_inner_view.jpg | CC BY-SA 3.0 |
+| how/h02-emoji-2 | Unicode block 0700 Syriac.svg | Person or Persons Unknown | https://commons.wikimedia.org/wiki/File:Unicode_block_0700_Syriac.svg | CC BY-SA 4.0 |
+| how/h02-streaming | Apple TV Plus Logo.svg | Original logo by Apple Inc. | https://commons.wikimedia.org/wiki/File:Apple_TV_Plus_Logo.svg | Public domain |
+| how/h02-streaming-2 | Twemoji2 1f39e.svg | Twitter | https://commons.wikimedia.org/wiki/File:Twemoji2_1f39e.svg | CC BY 4.0 |
+| how/h02-jpeg-5 | 01 JPEG JPG compression image quality degradation - comparison of photo quality and file size saved with different quality settings.png | Marek Ślusarczyk (Tupungato) Photo portfolio | https://commons.wikimedia.org/wiki/File:01_JPEG_JPG_compression_image_quality_degradation_-_comparison_of_photo_quality_and_file_size_saved_with_different_quality_settings.png | CC BY 3.0 |
+| how/h02-hyperlink | Hyperlink example.svg | Belbury, cursor by Dub | https://commons.wikimedia.org/wiki/File:Hyperlink_example.svg | CC BY 4.0 |
+| how/h02-bits | Code BCD.svg | RosarioVanTulpe | https://commons.wikimedia.org/wiki/File:Code_BCD.svg | Public domain |
+| how/h02-hyperlink-2 | Uniform Resource Locator without scheme of English Wikipedia on Google Chrome 142.png | Google LLC / Wikipedia (English) Contributers | https://commons.wikimedia.org/wiki/File:Uniform_Resource_Locator_without_scheme_of_English_Wikipedia_on_Google_Chrome_142.png | Public domain |
+| how/h02-hyperlink-5 | Spider web Luc Viatour.jpg | Luc Viatour | https://commons.wikimedia.org/wiki/File:Spider_web_Luc_Viatour.jpg | CC BY-SA 3.0 |
+| how/h02-bits-2 | Switches 20201003 110916.jpg | Ka23 13 | https://commons.wikimedia.org/wiki/File:Switches_20201003_110916.jpg | CC BY-SA 4.0 |
+| how/h02-bits-3 | Binary and generalized Fibonacci numbers - no composition addend divisible by 2 (Fibonacci numbers).svg | WatchduckYou can name the author as "T. Piesk", "Tilman Piesk" or "Watchduck". | https://commons.wikimedia.org/wiki/File:Binary_and_generalized_Fibonacci_numbers_-_no_composition_addend_divisible_by_2_(Fibonacci_numbers).svg | Public domain |
+| how/h02-streaming-4 | Resolution comparison SAR 4 3 Video.png | PantheraLeo1359531 | https://commons.wikimedia.org/wiki/File:Resolution_comparison_SAR_4_3_Video.png | CC0 |
+| how/h03-aircon | MITSUBISHI ELECTRIC WINDOW TYPE AIR CONDITIONER OUTDOOR UNIT.jpg | Dinkun Chen | https://commons.wikimedia.org/wiki/File:MITSUBISHI_ELECTRIC_WINDOW_TYPE_AIR_CONDITIONER_OUTDOOR_UNIT.jpg | CC BY-SA 4.0 |
+| how/h02-bits-5 | ASCII7bits.png | Klaas van Buiten | https://commons.wikimedia.org/wiki/File:ASCII7bits.png | CC BY-SA 4.0 |
+| how/h03-dishwasher | Dishwasher with dishes.JPG | No machine-readable author provided. Piotrus assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Dishwasher_with_dishes.JPG | CC BY-SA 3.0 |
+| how/h03-fridge | Open refrigerator with food at night.jpg | W.carter | https://commons.wikimedia.org/wiki/File:Open_refrigerator_with_food_at_night.jpg | CC BY-SA 4.0 |
+| how/h03-microwave | Panasonic NN-SD69LS 20220410.jpg | Mrbeastmodeallday | https://commons.wikimedia.org/wiki/File:Panasonic_NN-SD69LS_20220410.jpg | CC BY-SA 4.0 |
+| how/h02-battery | Comparison of three Lithium-ion batteries.jpg | Biopilz | https://commons.wikimedia.org/wiki/File:Comparison_of_three_Lithium-ion_batteries.jpg | CC BY-SA 3.0 |
+| how/h02-battery-2 | Lithium ion battery.png | Walter Davison | https://commons.wikimedia.org/wiki/File:Lithium_ion_battery.png | CC BY-SA 4.0 |
+| how/h03-aircon-2 | Panasonic AIR CONDITIONER INDOOR UNIT CS-C10KJ2 (2).jpg | Dinkun Chen | https://commons.wikimedia.org/wiki/File:Panasonic_AIR_CONDITIONER_INDOOR_UNIT_CS-C10KJ2_(2).jpg | CC BY-SA 4.0 |
+| how/h03-microwave-2 | Magnetron detail.jpg | Schrauber5 | https://commons.wikimedia.org/wiki/File:Magnetron_detail.jpg | CC BY-SA 4.0 |
+| how/h02-battery-4 | Mobile phone charger plug - Siemens - 2004.jpg | Tobias ToMar Maier | https://commons.wikimedia.org/wiki/File:Mobile_phone_charger_plug_-_Siemens_-_2004.jpg | CC BY-SA 3.0 |
+| how/h03-washer | LG 드럼세탁기와 식기세척기, 영국서 물사용 효율 최우수 제품 수상.jpg | LG전자 | https://commons.wikimedia.org/wiki/File:LG_%EB%93%9C%EB%9F%BC%EC%84%B8%ED%83%81%EA%B8%B0%EC%99%80_%EC%8B%9D%EA%B8%B0%EC%84%B8%EC%B2%99%EA%B8%B0,_%EC%98%81%EA%B5%AD%EC%84%9C_%EB%AC%BC%EC%82%AC%EC%9A%A9_%ED%9A%A8%EC%9C%A8_%EC%B5%9C%EC%9A%B0%EC%88%98_%EC%A0%9C%ED%92%88_%EC%88%98%EC%83%81.jpg | CC BY 2.0 |
+| how/h02-firewall-5 | Router on a stick.png | Anatoly099 | https://commons.wikimedia.org/wiki/File:Router_on_a_stick.png | CC BY-SA 4.0 |
+| how/h03-toaster | Consumer Reports - Hamilton Beach Digital toaster.tiff | Consumer Reports | https://commons.wikimedia.org/wiki/File:Consumer_Reports_-_Hamilton_Beach_Digital_toaster.tiff | CC BY-SA 4.0 |
+| how/h03-toaster-2 | Toaster-quartz element.JPG | Cyungbluth | https://commons.wikimedia.org/wiki/File:Toaster-quartz_element.JPG | CC BY-SA 4.0 |
+| how/h03-toaster-3 | Clear Quartz Element Example.jpg | Syncmedia | https://commons.wikimedia.org/wiki/File:Clear_Quartz_Element_Example.jpg | CC0 |
+| how/h03-washer-2 | Soap Molecule.png | MsKDinh | https://commons.wikimedia.org/wiki/File:Soap_Molecule.png | CC BY-SA 4.0 |
+| how/h03-washer-3 | Drum of a washing machine (Bosch Maxx WFO 2440).jpg | Petar Milošević | https://commons.wikimedia.org/wiki/File:Drum_of_a_washing_machine_(Bosch_Maxx_WFO_2440).jpg | CC BY-SA 4.0 |
+| how/h03-aircon-4 | Air conditioning unit-en.svg | Pbroks13 | https://commons.wikimedia.org/wiki/File:Air_conditioning_unit-en.svg | CC BY 3.0 |
+| how/h03-toaster-4 | Toast-2.jpg | Rainer Z ... | https://commons.wikimedia.org/wiki/File:Toast-2.jpg | CC BY-SA 3.0 |
+| how/h03-fridge-3 | Evaporator.jpg | Harald the Bard | https://commons.wikimedia.org/wiki/File:Evaporator.jpg | CC BY-SA 4.0 |
+| how/h03-fridge-4 | Screw compressor 1.jpg | Endora6398 | https://commons.wikimedia.org/wiki/File:Screw_compressor_1.jpg | CC BY-SA 4.0 |
+| how/h03-microwave-3 | 2006-01-21 Detaching drop.jpg | Roger McLassus | https://commons.wikimedia.org/wiki/File:2006-01-21_Detaching_drop.jpg | CC BY-SA 3.0 |
+| how/h03-aircon-5 | Condenser unit for central air conditioning.JPG | H Padleckas | https://commons.wikimedia.org/wiki/File:Condenser_unit_for_central_air_conditioning.JPG | CC BY-SA 3.0 |
+| how/h03-aircon-7 | Condensation droplets on glass surface.jpg | Dreamora96x | https://commons.wikimedia.org/wiki/File:Condensation_droplets_on_glass_surface.jpg | CC BY 4.0 |
+| how/h03-kettle | Bernadotte Wasserkessel.jpg | Holger Ellgaard | https://commons.wikimedia.org/wiki/File:Bernadotte_Wasserkessel.jpg | CC BY-SA 3.0 |
+| how/h03-vacuum | Numatic Henry vacuum cleaner (3308986870) (cropped).jpg | Tnarik Innael from London | https://commons.wikimedia.org/wiki/File:Numatic_Henry_vacuum_cleaner_(3308986870)_(cropped).jpg | CC BY-SA 2.0 |
+| how/h03-microwave-4 | Diagram of a gyrotron for the Wendelstein 7-X experiment.jpg | Siarhei Besarab | https://commons.wikimedia.org/wiki/File:Diagram_of_a_gyrotron_for_the_Wendelstein_7-X_experiment.jpg | Public domain |
+| how/h03-microwave-5 | GE Turntable Microwave Oven.jpg | Billy Mabray | https://commons.wikimedia.org/wiki/File:GE_Turntable_Microwave_Oven.jpg | CC BY 2.0 |
+| how/h03-vacuum-2 | Vacuum cleaner.jpg | ? | https://commons.wikimedia.org/wiki/File:Vacuum_cleaner.jpg | CC BY-SA 2.5 |
+| how/h03-vacuum-3 | Eight drinking straws (4273846588).jpg | Horia Varlan from Bucharest, Romania | https://commons.wikimedia.org/wiki/File:Eight_drinking_straws_(4273846588).jpg | CC BY 2.0 |
+| how/h03-induction | Kookplaat inductie.JPG | Erik1980 at Dutch Wikipedia | https://commons.wikimedia.org/wiki/File:Kookplaat_inductie.JPG | CC BY-SA 3.0 |
+| how/h03-induction-2 | Induction Cooker.JPG | Twostaricebox | https://commons.wikimedia.org/wiki/File:Induction_Cooker.JPG | Public domain |
+| how/h03-induction-3 | Electromagnetic induction network.png | Gepsimos | https://commons.wikimedia.org/wiki/File:Electromagnetic_induction_network.png | CC BY-SA 3.0 |
+| how/h03-vacuum-4 | Portrait of a mistreated vacuum cleaner 8e10759v.jpg | Ann Rosener | https://commons.wikimedia.org/wiki/File:Portrait_of_a_mistreated_vacuum_cleaner_8e10759v.jpg | Public domain |
+| how/h03-vacuum-5 | PHILIPS HEPA H10 air filter for vacuum cleaner.JPG | Dmitry G | https://commons.wikimedia.org/wiki/File:PHILIPS_HEPA_H10_air_filter_for_vacuum_cleaner.JPG | CC BY-SA 3.0 |
+| how/h03-induction-4 | Eddy current brake diagram.svg | Chetvorno | https://commons.wikimedia.org/wiki/File:Eddy_current_brake_diagram.svg | CC0 |

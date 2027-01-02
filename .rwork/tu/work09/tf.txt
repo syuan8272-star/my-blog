@@ -1,0 +1,63 @@
+Shakespeare wrote Hamlet. ## T
+The English alphabet has 26 letters. ## T
+A palindrome reads the same forwards and backwards. ## T
+Mandarin Chinese has more native speakers than English. ## T
+Roald Dahl wrote Matilda. ## T
+In Spanish, gato means cat. ## T
+The main language of Brazil is Portuguese. ## T
+A traditional haiku has three lines. ## T
+Jane Austen wrote Emma. ## T
+Dr. Seuss wrote Green Eggs and Ham. ## T
+The Hobbit was published before The Lord of the Rings. ## T
+Ciao is an Italian word. ## T
+Lewis Carroll wrote Through the Looking Glass. ## T
+Sherlock Holmes was created by Arthur Conan Doyle. ## T
+The Brothers Grimm collected fairy tales. ## T
+A synonym is a word with a similar meaning. ## T
+Arabic is written from right to left. ## T
+The Odyssey is attributed to Homer. ## T
+Hans Christian Andersen was Danish. ## T
+Ernest Hemingway wrote The Old Man and the Sea. ## T
+A sonnet has 14 lines. ## T
+Latin is the ancestor of Spanish, French and Italian. ## T
+J. R. R. Tolkien was born in South Africa. ## T
+Louisa May Alcott wrote Little Women. ## T
+In British English, the boot of a car is the trunk. ## T
+The word robot comes from the Czech language. ## T
+The word alphabet comes from the first two Greek letters. ## T
+Mark Twain was a pen name. ## T
+George Orwell was a pen name. ## T
+Lewis Carroll was a pen name. ## T
+The English alphabet has 27 letters. ## F
+Charles Dickens wrote Pride and Prejudice. ## F
+Mark Twain wrote Moby Dick. ## F
+Dr. Seuss wrote Charlie and the Chocolate Factory. ## F
+People in Brazil mainly speak Spanish. ## F
+Sherlock Holmes says Elementary, my dear Watson in the original books. ## F
+Frankenstein is the name of the monster in Mary Shelley's novel. ## F
+Tolkien wrote The Lion, the Witch and the Wardrobe. ## F
+Harry Potter was written by Roald Dahl. ## F
+Hamlet is set in Italy. ## F
+Romeo and Juliet is set in Paris. ## F
+Bonjour is a Spanish word. ## F
+Gracias is an Italian word. ## F
+Japanese is written in the Cyrillic alphabet. ## F
+Arabic is written from left to right. ## F
+Spanish is the most spoken native language in the world. ## F
+A metaphor always uses the word like. ## F
+A haiku has five lines. ## F
+An antonym is a word with the same meaning. ## F
+Homophones are words that look the same but sound different. ## F
+A limerick has 14 lines. ## F
+Latin is the official language of Italy. ## F
+The Little Prince was originally written in English. ## F
+Peter Pan was written by A. A. Milne. ## F
+Lewis Carroll's real name was Charles Lamb. ## F
+Dracula was written by Mary Shelley. ## F
+The Odyssey was written by Virgil. ## F
+Don Quixote was originally written in French. ## F
+In British English, pants means trousers. ## F
+Emily Bronte wrote Wuthering Heights. ## T
+Rudyard Kipling wrote The Jungle Book. ## T
+Beatrix Potter wrote The Tale of Peter Rabbit. ## T
+Homophones are words that sound alike. ## T

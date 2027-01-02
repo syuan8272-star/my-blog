@@ -1,0 +1,60 @@
+T|The Beatles came from Liverpool.
+F|Elvis Presley was born in Memphis.
+T|A standard piano has 88 keys.
+T|Mozart wrote the opera The Magic Flute.
+F|The Rolling Stones formed in Liverpool.
+T|Michael Jackson was a member of the Jackson 5.
+F|Madonna is British.
+T|Bob Marley was born in Jamaica.
+F|A violin has six strings.
+T|Ringo Starr was the drummer of the Beatles.
+F|Taylor Swift is from Australia.
+T|Adele is from England.
+F|Shakira is from Spain.
+T|Celine Dion is from Canada.
+T|Jimi Hendrix played at Woodstock.
+F|Elvis Presley was born in the 1950s.
+F|ABBA is from Norway.
+T|U2 is an Irish band.
+T|The Spice Girls had five members.
+F|Oasis were formed in London.
+T|Johnny Cash was known as the Man in Black.
+F|Frank Sinatra was born in Italy.
+F|Ringo Starr played lead guitar in the Beatles.
+T|Bob Dylan won a Nobel Prize in Literature.
+F|The flute is a brass instrument.
+T|The trumpet is a brass instrument.
+T|A cello is bigger than a violin.
+T|Tchaikovsky was Russian.
+F|Mozart was born in Germany.
+T|Chopin was a famous Polish pianist.
+T|Prince was born in Minnesota.
+T|Eminem's real name is Marshall Mathers.
+F|Lady Gaga's birth name is Lady Gaga.
+T|Elton John was born with the name Reginald Dwight.
+T|Sting was once a school teacher.
+F|The Grammy Awards honour film.
+F|Kurt Cobain was the singer of Pearl Jam.
+T|Marilyn Monroe sang Happy Birthday to President Kennedy.
+T|Audrey Hepburn was born in Belgium.
+F|Tom Cruise was born in Canada.
+F|Jackie Chan is from Japan.
+T|Arnold Schwarzenegger was born in Austria.
+T|Bruce Lee was born in San Francisco.
+F|Pink Floyd wrote Thriller.
+T|Coldplay's lead singer is Chris Martin.
+F|The Sound of Music is set in Switzerland.
+T|Louis Armstrong played the trumpet.
+F|Mozart lived to be over 60.
+T|Beyonce was a member of Destiny's Child.
+T|Justin Bieber was discovered on YouTube.
+T|The Bee Gees were brothers.
+F|Whitney Houston wrote I Will Always Love You.
+F|Ed Sheeran is Irish.
+T|Bjork is from Iceland.
+F|Bob Marley sang Jolene.
+T|A saxophone is in the woodwind family.
+T|Elvis Presley served in the US Army.
+T|Michael Jackson was born in Gary, Indiana.
+T|Harry Styles was in One Direction.
+T|Dolly Parton wrote I Will Always Love You.

@@ -107,7 +107,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     const esc = (s: string) => s.replace(/[&<>"]/g, (c) => ({ '&': '&amp;', '<': '&lt;', '>': '&gt;', '"': '&quot;' })[c]!);
 
     type Slide = { img?: string; h?: string; k?: string; cover?: boolean; c?: boolean; t: string; cut?: { sep: string; min: number } };
-    type Item = { id: string; k: 's' | 'b' | 'c' | 'p' | 'l' | 'h'; slug: string; sub?: string; st?: string[]; pl?: string[][]; arc?: string[][]; ops?: string[]; tl?: string[]; pb?: string[]; ex?: string; why?: string; apply?: string[]; hook: string; title?: string; desc: string; body?: string; concepts?: any[]; takeaways?: string[]; action?: string[]; short?: string; img: string; user: string; _s?: Slide[] };
+    type Item = { id: string; k: 's' | 'b' | 'c' | 'p' | 'l' | 'h'; slug: string; sub?: string; dt?: string; st?: string[]; pl?: string[][]; arc?: string[][]; ops?: string[]; tl?: string[]; pb?: string[]; ex?: string; why?: string; apply?: string[]; hook: string; title?: string; desc: string; body?: string; concepts?: any[]; takeaways?: string[]; action?: string[]; short?: string; img: string; user: string; _s?: Slide[] };
 
     const seen = new Set<string>(get('dl_seen', []));
     const liked = new Set<string>(get('dl_liked', []));
@@ -163,7 +163,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       ? it.pl!.map(([h, t, img]) => ({ h, t, img }))
       : it.k === 'c'
       ? [{ h: 'What it is', t: it.desc }, { h: 'In real life', t: `${it.ex}\n\nWhy it counts: ${it.why}` }, { h: 'Use it', t: it.apply!.map((x, n) => `${n + 1}. ${x}`).join('\n') }]
-      : [{ t: it.desc },
+      : [{ h: it.dt || undefined, t: it.desc },
          ...it.concepts!.map((c) => { const ps = [c.p, c.e, c.x].filter(Boolean); return { h: c.t, t: ps.join('\n\n'), cut: { sep: '\n\n', min: Math.max(1, ps.length - 1) } }; }),
          ...(it.takeaways?.length ? [{ h: 'Key takeaways', ...list(it.takeaways, (x) => '• ' + x) }] : []),]);
     const slideHtml = (s: Slide) => `${s.img ? `<img class="simg" src="${s.img}" alt="" loading="lazy" />` : ''}${s.h ? `<h4>${esc(s.h)}</h4>` : ''}${s.k ? `<h5>${esc(s.k)}</h5>` : ''}<p${s.cut ? ` data-sep="${s.cut.sep === '\n' ? 'l' : 'p'}" data-min="${s.cut.min}"` : ''}>${esc(s.t)}</p>`;
@@ -340,7 +340,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         busy = false;
         let img = '', q = '', ch: string[], right: string;
         if (!flags.length) flags = shuf(Object.keys(flagMap));
-        if (Math.random() < 0.3 || !bank.length) { // flag question: name the country
+        if (Math.random() < 0.12 || !bank.length) { // flag question: name the country
           const c = flags.pop()!; right = flagMap[c]; img = `<img class="tflag" src="/assets/trivia/flags/${c}.png" alt="" />`; q = 'Which country does this flag belong to?';
           ch = shuf([right, ...shuf(Object.values(flagMap).filter((n) => n !== right)).slice(0, 3)]);
         } else {
@@ -500,8 +500,8 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         id: 's' + slug, k: 's', slug, hook, title, desc, body, st, img: `/assets/stories/${slug}.jpg`,
         user: uname(slug.replace(/^\d+-/, '').split('-'), slug),
       }));
-      const B: Item[] = br.filter((b: any) => covers.has(b[0])).map(([slug, short, author, hook, desc, concepts, takeaways, sub]: any[]) => ({
-        id: 'b' + slug, k: 'b', slug, short, hook, desc, concepts, takeaways, sub, img: `/assets/books/${slug}.jpg`,
+      const B: Item[] = br.filter((b: any) => covers.has(b[0])).map(([slug, short, author, hook, desc, concepts, takeaways, sub, dt]: any[]) => ({
+        id: 'b' + slug, k: 'b', slug, short, hook, desc, concepts, takeaways, sub, dt, img: `/assets/books/${slug}.jpg`,
         user: uname(author.split(/\s+(?:with|and|&)\s+|,/i)[0].split(/\s+/), slug),
       }));
       const C: Item[] = cr.map(([slug, short, topic, hook, desc, ex, why, apply]: any[]) => ({
