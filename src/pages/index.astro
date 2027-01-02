@@ -10,6 +10,7 @@ const I = {
   comment: '<path d="M20.656 17.008a9.993 9.993 0 1 0-3.59 3.615L22 22Z"/>',
   share: '<path d="M22 3 9.218 10.083"/><path d="M11.698 20.334 22 3.001H2l7.218 7.083z"/>',
   save: '<path d="M20 21 12 13.44 4 21V3h16z"/>',
+  trivia: '<circle cx="12" cy="12" r="10"/><path d="M9.1 9a3 3 0 0 1 5.8 1c0 2-3 3-3 3"/><path d="M12 17h.01"/>',
   plus: '<rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8M8 12h8"/>',
   user: '<circle cx="12" cy="8" r="4"/><path d="M4 21a8 8 0 0 1 16 0"/>',
   more: '<path d="M3 6h18M3 12h18M3 18h18"/>',
@@ -22,7 +23,7 @@ const ic = (n: keyof typeof I, s = 24) => `<svg viewBox="0 0 24 24" width="${s}"
 const nav: [string, keyof typeof I, string, boolean][] = [
   ['home', 'home', 'Home', true], ['reels', 'reels', 'Reels', true],
   ['books', 'book', 'Books', true], ['notif', 'heart', 'Notifications', false], ['create', 'plus', 'Create', false],
-  ['saved', 'save', 'Saved', true], ['profile', 'user', 'Profile', true],
+  ['saved', 'trivia', 'Trivia', true], ['profile', 'user', 'Profile', true],
 ];
 ---
 <!doctype html>
@@ -63,7 +64,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         </section>
         <section class="view" id="v-reels" hidden><h2>Reels</h2><div class="grid tall" id="g-reels"></div></section>
         <section class="view" id="v-books" hidden><h2>Books</h2><div class="grid tall" id="g-books"></div></section>
-        <section class="view" id="v-saved" hidden><h2>Saved</h2><button class="tcover" id="tcover"><em>Trivia</em><b id="tscore">Tap to play</b></button><div class="grid tall" id="g-saved"></div></section>
+        <section class="view" id="v-saved" hidden><div class="thome"><div class="thero"><div class="tmark">?</div><h2>Trivia</h2><p>The questions street interviewers ask. One point for every right answer.</p></div><div class="tbest"><span>Your best score</span><b id="tbest">0</b><small id="tlast">Not played yet</small></div><div class="tgo"><span>Choose your time and start</span><div class="tpick">{[1, 3, 5, 10].map((m) => <button class="tmin" data-m={m}><b>{m}</b> min</button>)}</div></div></div></section>
         <section class="view" id="v-profile" hidden>
           <div class="prof"><div class="pav"></div><div><h3 class="pn" id="pname">dooomlearner</h3><p id="pstats"></p><button class="btn" id="edit">Edit profile</button></div></div>
           <h2>Liked</h2><div class="grid tall" id="g-profile"></div>
@@ -200,7 +201,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
         <div class="bars">${s.map((_, n) => `<i class="${n <= V!.j ? 'on' : ''}"></i>`).join('')}</div>
         <div class="vh"><img src="${it.img}" alt="" /><b>${esc(it.user)}</b><span>${kindLabel(it)}</span>
           <button class="vx" aria-label="Close">${ICONS.x}</button></div>
-        <div class="vt ${V.j === 0 ? 'big' : ''}${sl.cover ? ' cvr' : ''}${sl.cover && it.k === 'b' ? ' bk' : ''}${sl.c ? ' ctr' : ''}">${slideHtml(sl)}${sl.cover ? `<img class="cimg" src="${it.img}" alt="" />` : ''}</div>
+        <div class="vt ${V.j === 0 ? 'big' : ''}${sl.cover ? ' cvr' : ''}${sl.cover && it.k === 'b' ? ' bk' : ''}${sl.cover && it.k === 'p' ? ' pv' : ''}${sl.c ? ' ctr' : ''}">${slideHtml(sl)}${sl.cover ? `<img class="cimg" src="${it.img}" alt="" />` : ''}</div>
         <div class="vf"><span>Send message</span>${ICONS.heart}${ICONS.share}</div>
       </div>`;
       fitSlide(vEl.querySelector('.vt')!);
@@ -296,6 +297,13 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       } else if (t.closest('.cap.clamp')) p.querySelector('.cap')!.classList.remove('clamp');
       else if (t.closest('.ph b, .ph .av')) openV([it], 0);
     });
+    // double click / double tap on a post's picture likes it (never unlikes)
+    feed.addEventListener('dblclick', (e) => {
+      const t = e.target as HTMLElement, p = t.closest('.post');
+      if (!p || !t.closest('.car') || t.closest('.arr')) return;
+      const b = p.querySelector('.like') as HTMLElement;
+      if (!b.classList.contains('on')) b.click();
+    });
     // swipe position -> dots and arrows
     feed.addEventListener('scroll', (e) => {
       const car = e.target as HTMLElement;
@@ -313,15 +321,12 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     const trv = $('#trv');
     let bank: TQ[] = [], flagMap: Record<string, string> = {};
     let tscore: { last: number | null; best: number } = get('dl_trivia', { last: null, best: 0 });
-    const drawScore = () => ($('#tscore').textContent = tscore.last === null ? 'Tap to play' : `Last ${tscore.last} · Best ${tscore.best}`);
+    const drawScore = () => { $('#tbest').textContent = String(tscore.best); $('#tlast').textContent = tscore.last === null ? 'Not played yet' : `Last game: ${tscore.last} ${tscore.last === 1 ? 'point' : 'points'}`; };
     drawScore();
     const shuf = <T,>(a: T[]) => { a = [...a]; for (let i = a.length - 1; i > 0; i--) { const j = Math.floor(Math.random() * (i + 1)); [a[i], a[j]] = [a[j], a[i]]; } return a; };
     let tm: number | undefined;
     const tClose = () => { clearInterval(tm); trv.hidden = true; document.body.style.overflow = ''; };
-    const tPick = () => {
-      clearInterval(tm);
-      trv.innerHTML = `<button class="tx" aria-label="Close">×</button><div class="tbox"><h3>Trivia</h3><p class="dim">Street-interview questions. One point for every right answer. How long do you want to play?</p>${[1, 3, 5, 10].map((m) => `<button class="tmin" data-m="${m}">${m} min</button>`).join('')}</div>`;
-    };
+    const tPick = tClose; // the time picker lives on the Trivia page itself
     const tPlay = (min: number) => {
       const end = Date.now() + min * 60000;
       let pts = 0, qs = shuf(bank), flags = shuf(Object.keys(flagMap)), busy = false;
@@ -361,12 +366,12 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       }, 250);
       ask();
     };
-    const tOpen = async () => {
+    const tOpen = async (min: number) => {
+      if (!bank.length) { try { const d = await (await fetch('/trivia.json')).json(); bank = d.q; flagMap = d.f; } catch { return; } }
       trv.hidden = false; document.body.style.overflow = 'hidden';
-      if (!bank.length) { try { const d = await (await fetch('/trivia.json')).json(); bank = d.q; flagMap = d.f; } catch {} }
-      tPick();
+      tPlay(min);
     };
-    $('#tcover').addEventListener('click', tOpen);
+    $('#v-saved').addEventListener('click', (e) => { const m = (e.target as HTMLElement).closest('.tmin') as HTMLElement | null; if (m) tOpen(+m.dataset.m!); });
     trv.addEventListener('click', (e) => {
       const t = e.target as HTMLElement;
       if (t.closest('.tx')) return tClose();
@@ -398,7 +403,6 @@ const nav: [string, keyof typeof I, string, boolean][] = [
       document.querySelectorAll('.ni[data-v]').forEach((b) => b.classList.toggle('on', (b as HTMLElement).dataset.v === v));
       if (v === 'reels') grid('reels', items);
       if (v === 'books') grid('books', items.filter((i) => i.k === 'b'));
-      if (v === 'saved') grid('saved', ids(saved));
       if (v === 'profile') {
         $('#pstats').textContent = `${liked.size} liked · ${saved.size} saved · ${seen.size} viewed`;
         grid('profile', ids(liked));
@@ -562,7 +566,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     .ni em{display:none;font-style:normal;font-size:16px}
     .ni.n-notif,.ni.n-create,.ni.n-more{display:none}
     .ni.on i svg{fill:currentColor}.ni.on em{font-weight:700}
-    .ni.n-reels.on i svg,.ni.n-books.on i svg,.ni.n-profile.on i svg{fill:none;stroke-width:3}
+    .ni.n-reels.on i svg,.ni.n-books.on i svg,.ni.n-saved.on i svg,.ni.n-profile.on i svg{fill:none;stroke-width:3}
     .wrap{display:flex;justify-content:center;padding-bottom:60px}
     main{width:100%;max-width:470px;min-width:0}
     .side{display:none}
@@ -591,6 +595,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     .sl.txt h4{margin:0 0 10px;font-size:18px}.sl.txt p{margin:0;white-space:pre-line}
     .sl.txt.ctr{display:flex;flex-direction:column;justify-content:center;text-align:center;padding:32px;font-size:22px;line-height:32px;font-weight:700}
     .vt.ctr{text-align:center}
+    .car{touch-action:manipulation}
     .sl.cov{display:flex;flex-direction:column;gap:6px;padding:22px 18px 18px;text-align:center;background:var(--card)}
     .sl.cov h3{margin:0;font-size:25px;line-height:30px}.sl.cov p{margin:0;font-size:14px;line-height:19px;color:var(--dim)}
     .sl.cov img{flex:1;min-height:0;width:100%;height:auto;margin-top:8px;border-radius:10px;object-fit:cover}
@@ -603,7 +608,7 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     .sl.txt.pp{font-size:19px;line-height:27px}.sl.txt.pp h4{margin:0 0 8px;font-size:12px;letter-spacing:.09em;text-transform:uppercase;color:#0095f6}.sl.txt.pp h5{margin:0 0 12px;font-size:25px;line-height:31px}
     .vt h5{margin:0 0 12px;font-size:24px;line-height:30px}
     .sl.txt.cc{font-size:20px;line-height:29px}.sl.txt.cc h4{margin:0 0 12px;font-size:13px;letter-spacing:.09em;text-transform:uppercase;color:#0095f6}
-    .vt h4{margin:0 0 12px}.vt.cvr{text-align:center}.vt.cvr h4{font-size:28px;line-height:34px;text-transform:none;letter-spacing:0;color:inherit}.vt.big.cvr p{font-size:16px;line-height:23px;font-weight:400}
+    .vt h4{margin:0 0 12px}.vt.cvr{text-align:center}.vt.cvr h4{font-size:28px;line-height:34px;text-transform:none;letter-spacing:0;color:inherit}.vt.pv h4{font-size:18px;line-height:27px;font-weight:400}.vt.big.cvr p{font-size:16px;line-height:23px;font-weight:400}
     .vt .cimg{width:100%;height:42%;margin-top:16px;border-radius:12px;object-fit:cover}
     .arr{position:absolute;top:50%;translate:0 -50%;width:28px;height:28px;border-radius:50%;background:rgba(26,26,26,.8);display:none;align-items:center;justify-content:center}
     .arr.l{left:8px}.arr.r{right:8px}
@@ -619,7 +624,14 @@ const nav: [string, keyof typeof I, string, boolean][] = [
     .vc{margin-top:6px}
     /* grids and pages */
     .grid{display:grid;grid-template-columns:repeat(3,1fr);gap:2px}
-    .tcover{display:flex;flex-direction:column;justify-content:flex-end;gap:4px;width:calc(100% - 24px);margin:0 12px 12px;padding:18px;height:120px;border-radius:12px;background:linear-gradient(135deg,#833ab4,#fd1d1d 60%,#fcb045);color:#fff;text-align:left}.tcover em{font-style:normal;font-size:24px;font-weight:700}.tcover b{font-size:14px;font-weight:600}
+    .thome{min-height:calc(100vh - 110px);display:flex;flex-direction:column;gap:18px;padding:16px 16px 24px}
+    .thero{position:relative;overflow:hidden;border-radius:20px;padding:28px 22px 24px;color:#fff;background:linear-gradient(135deg,#833ab4,#fd1d1d 60%,#fcb045)}
+    .tmark{position:absolute;right:-10px;top:-34px;font-size:190px;line-height:1;font-weight:800;opacity:.22;transform:rotate(12deg)}
+    .thero h2{position:relative;margin:0;font-size:42px;line-height:46px;font-weight:800;letter-spacing:-1px}.thero p{position:relative;margin:8px 0 0;font-size:15px;line-height:21px;max-width:260px;opacity:.95}
+    .tbest{flex:1;justify-content:center;display:flex;flex-direction:column;align-items:center;gap:2px;padding:22px;border-radius:20px;background:var(--card);border:1px solid var(--bd)}
+    .tbest span{font-size:12px;letter-spacing:1.5px;text-transform:uppercase;color:var(--dim)}.tbest b{font-size:84px;line-height:92px;font-weight:800;background:linear-gradient(135deg,#833ab4,#fd1d1d 60%,#fcb045);-webkit-background-clip:text;background-clip:text;color:transparent}.tbest small{font-size:14px;color:var(--dim)}
+    .tgo{display:flex;flex-direction:column;gap:10px}.tgo>span{font-size:14px;font-weight:600}.tpick{display:grid;grid-template-columns:repeat(4,1fr);gap:10px}
+    .tpick .tmin{display:flex;flex-direction:column;align-items:center;padding:16px 4px;font-size:13px;color:var(--dim)}.tpick .tmin b{font-size:28px;line-height:32px;color:var(--fg)}
     .trv{position:fixed;inset:0;z-index:70;background:var(--bg);display:flex;align-items:center;justify-content:center;overflow:auto}.trv[hidden]{display:none}.trv .tx{position:absolute;top:10px;left:14px;font-size:32px;line-height:1;padding:6px 10px}.tbox{width:min(460px,100%);padding:56px 20px 24px;display:flex;flex-direction:column;gap:10px}.tbox h3{margin:0;font-size:22px;line-height:28px}.tbox .big{font-size:80px;line-height:88px;text-align:center}.tbox p{margin:0}
     .thead{display:flex;justify-content:space-between;font-size:18px}.tflag{width:100%;max-height:210px;object-fit:contain;border-radius:8px;background:var(--card)}.tq{font-weight:600}
     .tmin,.tch{padding:14px;border-radius:12px;background:var(--btn);font-size:16px;font-weight:600;text-align:center}.tch.ok{background:#1e8e3e;color:#fff}.tch.no{background:#d93025;color:#fff}.tch.dim{opacity:.4}

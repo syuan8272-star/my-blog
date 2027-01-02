@@ -10503,3 +10503,165 @@ As with all my work if you require other licenses please let me know and I'll se
 | places/p07-maison-carree-1 | Maison Carree in Nimes (11).jpg | Krzysztof Golik | https://commons.wikimedia.org/wiki/File:Maison_Carree_in_Nimes_(11).jpg | CC BY-SA 4.0 |
 | places/p07-roman-baths-bath-3 | The Curse Tablets - Roman Baths (Bath).jpg | Joyofmuseums | https://commons.wikimedia.org/wiki/File:The_Curse_Tablets_-_Roman_Baths_(Bath).jpg | CC BY-SA 4.0 |
 | places/p07-roman-baths-bath-4 | Roman baths temple pediment 04.JPG | Ad Meskens | https://commons.wikimedia.org/wiki/File:Roman_baths_temple_pediment_04.JPG | CC BY-SA 3.0 |
+| places/p07-hegra-qasr-al-farid-5 | Elephant rock, Al-'Ula.jpg | Uhooep | https://commons.wikimedia.org/wiki/File:Elephant_rock,_Al-%27Ula.jpg | CC BY-SA 4.0 |
+| places/p08-machu-picchu | Machu Picchu, 2023 (012).jpg | Draceane | https://commons.wikimedia.org/wiki/File:Machu_Picchu,_2023_(012).jpg | CC BY-SA 4.0 |
+| places/p08-machu-picchu-1 | Machu Picchu with Huayna Picchu Pérou (3).jpg | PIERRE ANDRE LECLERCQ | https://commons.wikimedia.org/wiki/File:Machu_Picchu_with_Huayna_Picchu_P%C3%A9rou_(3).jpg | CC BY-SA 4.0 |
+| places/p07-porta-nigra-4 | Trier Konstantinbasilika BW 1.JPG | Berthold Werner | https://commons.wikimedia.org/wiki/File:Trier_Konstantinbasilika_BW_1.JPG | Public domain |
+| places/p08-machu-picchu-2 | Machu Picchu, Overlook 1.jpg | Steve FUNG | https://commons.wikimedia.org/wiki/File:Machu_Picchu,_Overlook_1.jpg | CC BY-SA 4.0 |
+| places/p08-machu-picchu-3 | Machu Picchu.png | Hiram Bingham III | https://commons.wikimedia.org/wiki/File:Machu_Picchu.png | Public domain |
+| places/p08-machu-picchu-4 | Inca Trail, near Dead Woman's Pass.jpg | Mx._Granger | https://commons.wikimedia.org/wiki/File:Inca_Trail,_near_Dead_Woman%27s_Pass.jpg | CC0 |
+| places/p07-maison-carree-3 | Maison Carrée (49215955698).jpg | Jorge Láscar from Melbourne, Australia | https://commons.wikimedia.org/wiki/File:Maison_Carr%C3%A9e_(49215955698).jpg | CC BY 2.0 |
+| places/p07-maison-carree-4 | Arenes de Nimes (18).jpg | Krzysztof Golik | https://commons.wikimedia.org/wiki/File:Arenes_de_Nimes_(18).jpg | CC BY-SA 4.0 |
+| places/p08-machu-picchu-5 | Llama on Machu Picchu's terraces (Unsplash).jpg | Antón Jáuregui antonjau | https://commons.wikimedia.org/wiki/File:Llama_on_Machu_Picchu%27s_terraces_(Unsplash).jpg | CC0 |
+| places/p08-ollantaytambo | Ollantaytambo - Heiliges Tal.jpg | FLASHPACKER TRAVELGUIDE | https://commons.wikimedia.org/wiki/File:Ollantaytambo_-_Heiliges_Tal.jpg | CC BY-SA 2.0 |
+| places/p07-maison-carree-5 | Jardins de la Fontaine in Nimes 05.jpg | Krzysztof Golik | https://commons.wikimedia.org/wiki/File:Jardins_de_la_Fontaine_in_Nimes_05.jpg | CC BY-SA 4.0 |
+| places/p08-caral | Mayor Pyramid and circular enclosure. Caral, Peru.jpg | Jon Gudorf Photography | https://commons.wikimedia.org/wiki/File:Mayor_Pyramid_and_circular_enclosure._Caral,_Peru.jpg | CC BY-SA 2.0 |
+| places/p07-roman-baths-bath-5 | Grand Pump Room, Bath, England.JPG | Runner1928 | https://commons.wikimedia.org/wiki/File:Grand_Pump_Room,_Bath,_England.JPG | CC BY-SA 4.0 |
+| places/p07-porta-nigra-5 | The valley of the Mosel, view to Mehring.jpg | Dguendel | https://commons.wikimedia.org/wiki/File:The_valley_of_the_Mosel,_view_to_Mehring.jpg | CC BY 3.0 |
+| places/p08-caral-1 | PeruCaral24.jpg | Håkan Svensson Xauxa | https://commons.wikimedia.org/wiki/File:PeruCaral24.jpg | CC BY 2.5 |
+| places/p08-nazca-lines | Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 49.JPG | Diego Delso | https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_49.JPG | CC BY-SA 4.0 |
+| places/p07-pyramids-of-meroe-3 | Wall of Meroe Pyramid chapel Amanitenmomide 1988.jpg | Udimu | https://commons.wikimedia.org/wiki/File:Wall_of_Meroe_Pyramid_chapel_Amanitenmomide_1988.jpg | CC BY-SA 2.0 |
+| places/p07-amphitheatre-of-el-jem-3 | El Jem, Tunisia.jpg | Hugh Llewelyn | https://commons.wikimedia.org/wiki/File:El_Jem,_Tunisia.jpg | CC BY-SA 2.0 |
+| places/p08-el-castillo-chichen-itza | Chichen Itza 3.jpg | Daniel Schwen | https://commons.wikimedia.org/wiki/File:Chichen_Itza_3.jpg | CC BY-SA 4.0 |
+| places/p08-nazca-lines-1 | Líneas de Nazca, Nazca, Perú, 2015-07-29, DD 52.JPG | Diego Delso | https://commons.wikimedia.org/wiki/File:L%C3%ADneas_de_Nazca,_Nazca,_Per%C3%BA,_2015-07-29,_DD_52.JPG | CC BY-SA 4.0 |
+| places/p08-nazca-lines-2 | Mirador, Nazca, Peru.JPG | User: (WT-shared) Shoestring at  wts wikivoyage | https://commons.wikimedia.org/wiki/File:Mirador,_Nazca,_Peru.JPG | CC BY-SA 1.0 |
+| places/p08-nazca-lines-3 | VW-Bus Wreck, Maria-Reiche-Museum near Nazca, Peru.jpg | 5snake5 | https://commons.wikimedia.org/wiki/File:VW-Bus_Wreck,_Maria-Reiche-Museum_near_Nazca,_Peru.jpg | CC0 |
+| places/p08-nazca-lines-4 | Nazca Desert & Ancient Geoglyphs, Peru (33785458554).jpg | O.V.E.R.V.I.E.W. | https://commons.wikimedia.org/wiki/File:Nazca_Desert_%26_Ancient_Geoglyphs,_Peru_(33785458554).jpg | CC BY 2.0 |
+| places/p08-ollantaytambo-1 | Peru - Sacred Valley & Incan Ruins 229 - Ollantaytambo ruins (8115044255).jpg | McKay Savage from London, UK | https://commons.wikimedia.org/wiki/File:Peru_-_Sacred_Valley_%26_Incan_Ruins_229_-_Ollantaytambo_ruins_(8115044255).jpg | CC BY 2.0 |
+| places/p08-caral-3 | The uncivilized races of men in all countries of the world; being a comprehensive account of their manners and customs, and of their physical, social, mental, moral and religious characteristics. By (14581543987).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:The_uncivilized_races_of_men_in_all_countries_of_the_world;_being_a_comprehensive_account_of_their_manners_and_customs,_and_of_their_physical,_social,_mental,_moral_and_religious_characteristics._By_(14581543987).jpg | No restrictions |
+| places/p08-el-castillo-chichen-itza-1 | Chichen Itza, El Castillo (14180679857).jpg | Arian Zwegers from Brussels, Belgium | https://commons.wikimedia.org/wiki/File:Chichen_Itza,_El_Castillo_(14180679857).jpg | CC BY 2.0 |
+| places/p08-el-castillo-chichen-itza-2 | Pyramid of Kukulkan Chichen Itza 2012 (8952118044).jpg | Kirt Edblom from Albany, Oregon, United States | https://commons.wikimedia.org/wiki/File:Pyramid_of_Kukulkan_Chichen_Itza_2012_(8952118044).jpg | CC BY-SA 2.0 |
+| places/p08-ollantaytambo-2 | The sun temple (Archaeological site of Ollantaytambo 10.jpg | Nina Reicer | https://commons.wikimedia.org/wiki/File:The_sun_temple_(Archaeological_site_of_Ollantaytambo_10.jpg | CC BY-SA 4.0 |
+| places/p08-el-castillo-chichen-itza-3 | Chichen Itza 2.jpg | Daniel Schwen | https://commons.wikimedia.org/wiki/File:Chichen_Itza_2.jpg | CC BY-SA 4.0 |
+| places/p07-pyramids-of-meroe-5 | White Nile, Sudan ESA23823958.jpeg | European Space Agency | https://commons.wikimedia.org/wiki/File:White_Nile,_Sudan_ESA23823958.jpeg | Attribution |
+| places/p08-pyramid-of-the-sun | 2020-02-11 Teotihuacan la Avenida de los Muertos y la Pirámide del Sol.jpg | Burkhard Mücke | https://commons.wikimedia.org/wiki/File:2020-02-11_Teotihuacan_la_Avenida_de_los_Muertos_y_la_Pir%C3%A1mide_del_Sol.jpg | CC BY-SA 4.0 |
+| places/p07-amphitheatre-of-el-jem-5 | El Jem Museum Roman mosaics.jpg | Jean-Pierre Dalbéra | https://commons.wikimedia.org/wiki/File:El_Jem_Museum_Roman_mosaics.jpg | CC BY 2.0 |
+| places/p08-temple-of-the-inscriptions | Tumba de pakal, Chiapas.JPG | Lousanroj | https://commons.wikimedia.org/wiki/File:Tumba_de_pakal,_Chiapas.JPG | CC BY-SA 3.0 |
+| places/p08-ollantaytambo-3 | Ollantaytambo, Temple Hill (Fortress).jpg | Steve FUNG | https://commons.wikimedia.org/wiki/File:Ollantaytambo,_Temple_Hill_(Fortress).jpg | CC BY-SA 4.0 |
+| places/p08-temple-of-the-inscriptions-1 | Tête de Pakal adolescent, Palenque, exposition "Mayas", Musée du Quai Branly, Paris.jpg | Jebulon | https://commons.wikimedia.org/wiki/File:T%C3%AAte_de_Pakal_adolescent,_Palenque,_exposition_%22Mayas%22,_Mus%C3%A9e_du_Quai_Branly,_Paris.jpg | CC0 |
+| places/p08-temple-of-the-inscriptions-2 | Jade Mask of Pakal - National Museum of Antropology - Mexico 2024.jpg | José Luiz | https://commons.wikimedia.org/wiki/File:Jade_Mask_of_Pakal_-_National_Museum_of_Antropology_-_Mexico_2024.jpg | CC BY-SA 4.0 |
+| places/p08-nazca-lines-5 | The Condor (226411781).jpeg | Roger Canals | https://commons.wikimedia.org/wiki/File:The_Condor_(226411781).jpeg | CC0 |
+| places/p08-pyramid-of-the-magician | Pyramid of the Magician (8264902976).jpg | Rob Young from United Kingdom | https://commons.wikimedia.org/wiki/File:Pyramid_of_the_Magician_(8264902976).jpg | CC BY 2.0 |
+| places/p08-pyramid-of-the-sun-1 | Tourists climbing lower stairs of Pyramid of the Sun at Teotihuacan.jpg | Daniel Case | https://commons.wikimedia.org/wiki/File:Tourists_climbing_lower_stairs_of_Pyramid_of_the_Sun_at_Teotihuacan.jpg | CC BY-SA 3.0 |
+| places/p08-ollantaytambo-4 | Inca Stone, Ollantaytambo (7232554214).jpg | Rod Waddington from Kergunyah, Australia | https://commons.wikimedia.org/wiki/File:Inca_Stone,_Ollantaytambo_(7232554214).jpg | CC BY-SA 2.0 |
+| places/p08-ollantaytambo-5 | 09-Ollantaytambo-Train-Station-nX-1.jpg | PsamatheM | https://commons.wikimedia.org/wiki/File:09-Ollantaytambo-Train-Station-nX-1.jpg | CC BY-SA 4.0 |
+| places/p08-templo-mayor | Model of Tenochtitlan Ceremonial Center Great Temple (9755406755).jpg | Gary Todd from Xinzheng, China | https://commons.wikimedia.org/wiki/File:Model_of_Tenochtitlan_Ceremonial_Center_Great_Temple_(9755406755).jpg | CC0 |
+| places/p08-cliff-palace | Cliff Palace-Colorado-Mesa Verde NP.jpg | Tobi 87 | https://commons.wikimedia.org/wiki/File:Cliff_Palace-Colorado-Mesa_Verde_NP.jpg | CC BY-SA 4.0 |
+| places/p08-templo-mayor-1 | Danza en el Zócalo.jpg | David Cabrera | https://commons.wikimedia.org/wiki/File:Danza_en_el_Z%C3%B3calo.jpg | CC BY-SA 4.0 |
+| places/p08-el-castillo-chichen-itza-4 | Warriors relief carving Great Ball Court Chichen Chichen Itza 03 2011 1425.jpg | Mariordo (Mario Roberto Durán Ortiz) | https://commons.wikimedia.org/wiki/File:Warriors_relief_carving_Great_Ball_Court_Chichen_Chichen_Itza_03_2011_1425.jpg | CC BY-SA 4.0 |
+| places/p08-temple-of-the-inscriptions-5 | Misol-Ha Waterfall - Chiapas - Mexico - 2021.jpg | Adam Jones | https://commons.wikimedia.org/wiki/File:Misol-Ha_Waterfall_-_Chiapas_-_Mexico_-_2021.jpg | CC BY 2.0 |
+| places/p08-serpent-mound | Serpent Mound, Peebles, Ohio 04.jpg | Stephanie A. Terry | https://commons.wikimedia.org/wiki/File:Serpent_Mound,_Peebles,_Ohio_04.jpg | CC BY-SA 4.0 |
+| places/p08-serpent-mound-1 | Serpent Mound (aerial view).jpg | Timothy A. Price and Nichole I.; uploaded by the authors. | https://commons.wikimedia.org/wiki/File:Serpent_Mound_(aerial_view).jpg | CC BY 2.5 |
+| places/p08-cliff-palace-1 | Mesa-Verde---Cliff-Palace-in 1891 - edit1.jpg | Gustaf Nordenskiöld, edit of en:Image:Mesa Verde - Cliff Palace in 1891.jpg by Andrew c to reduce dust/noise, and adjust curves in the dark range. | https://commons.wikimedia.org/wiki/File:Mesa-Verde---Cliff-Palace-in_1891_-_edit1.jpg | Public domain |
+| places/p08-pyramid-of-the-magician-2 | Uxmal-mexico.jpg | ? | https://commons.wikimedia.org/wiki/File:Uxmal-mexico.jpg | CC BY-SA 3.0 |
+| places/p08-pyramid-of-the-magician-3 | Overview of the Nunnery Quadrangle Uxmal, 1913.jpg | Wilhelm Schirp Laabs (d. 1948) | https://commons.wikimedia.org/wiki/File:Overview_of_the_Nunnery_Quadrangle_Uxmal,_1913.jpg | Public domain |
+| places/p08-pyramid-of-the-sun-2 | Right border sun temple.jpg | Cvmontuy | https://commons.wikimedia.org/wiki/File:Right_border_sun_temple.jpg | CC BY-SA 4.0 |
+| places/p08-cliff-palace-2 | The Imposing Alcove Above Cliff Palace, Mesa Verde National Park (4848100195).jpg | Ken Lund from Las Vegas, Nevada, USA | https://commons.wikimedia.org/wiki/File:The_Imposing_Alcove_Above_Cliff_Palace,_Mesa_Verde_National_Park_(4848100195).jpg | CC BY-SA 2.0 |
+| places/p08-pyramid-of-the-magician-4 | Uxmal-light-n-sound.jpg | ? | https://commons.wikimedia.org/wiki/File:Uxmal-light-n-sound.jpg | CC BY-SA 3.0 |
+| places/p08-el-castillo-chichen-itza-5 | Cenote Ik Kil, Yucatan, Dec 2011 - 06.jpg | Shinya Suzuki | https://commons.wikimedia.org/wiki/File:Cenote_Ik_Kil,_Yucatan,_Dec_2011_-_06.jpg | CC BY 2.0 |
+| places/p08-pueblo-bonito | Pueblo Bonito Aerial.JPG | Bob Adams, Albuquerque, NM | https://commons.wikimedia.org/wiki/File:Pueblo_Bonito_Aerial.JPG | CC BY-SA 3.0 |
+| places/p08-pyramid-of-the-sun-3 | Teotihuacan Pyramid of the sun 8.jpg | Polimerek | https://commons.wikimedia.org/wiki/File:Teotihuacan_Pyramid_of_the_sun_8.jpg | CC BY-SA 3.0 |
+| places/p08-templo-mayor-2 | Templo Mayor 2015 007.jpg | Photograph by Mike Peel (www.mikepeel.net). | https://commons.wikimedia.org/wiki/File:Templo_Mayor_2015_007.jpg | CC BY-SA 4.0 |
+| places/p08-pyramid-of-the-sun-4 | Globos en Teotihuacán Nov 2021 - 2.jpg | Jorge Castro Ruso | https://commons.wikimedia.org/wiki/File:Globos_en_Teotihuac%C3%A1n_Nov_2021_-_2.jpg | CC BY-SA 2.0 |
+| places/p08-serpent-mound-2 | Gann Santa Rita Maya late Postclassic mural plate XXIX.png | Thomas Gann (tracings); unknown Postclassic Maya artist(s) from Santa Rita, Corozal (depicted murals) | https://commons.wikimedia.org/wiki/File:Gann_Santa_Rita_Maya_late_Postclassic_mural_plate_XXIX.png | Public domain |
+| places/p08-pyramid-of-the-sun-5 | Temple of Feathered Serpent view from top of Adosada platform Teotihuacan.jpg | Peachseltzer | https://commons.wikimedia.org/wiki/File:Temple_of_Feathered_Serpent_view_from_top_of_Adosada_platform_Teotihuacan.jpg | CC BY-SA 4.0 |
+| places/p08-monks-mound | Great River Road - An Aerial View of Monks Mound - NARA - 7718947.jpg | Unknown authorUnknown author or not provided | https://commons.wikimedia.org/wiki/File:Great_River_Road_-_An_Aerial_View_of_Monks_Mound_-_NARA_-_7718947.jpg | Public domain |
+| places/p08-monks-mound-1 | Monks Mound in July.JPG | Skubasteve834 | https://commons.wikimedia.org/wiki/File:Monks_Mound_in_July.JPG | CC BY-SA 3.0 |
+| places/p08-templo-mayor-4 | Offering 102 replica(?) display case, Museo del Templo Mayor, front photo by Ichkaansiho.jpg | Ichkaansiho | https://commons.wikimedia.org/wiki/File:Offering_102_replica(%3F)_display_case,_Museo_del_Templo_Mayor,_front_photo_by_Ichkaansiho.jpg | CC BY 4.0 |
+| places/p08-cliff-palace-4 | Kiva (ancient building for community council meetings) at Cliff Palace, Mesa Verde, Colorado.jpg | Hartmut Schmidt Heidelberg | https://commons.wikimedia.org/wiki/File:Kiva_(ancient_building_for_community_council_meetings)_at_Cliff_Palace,_Mesa_Verde,_Colorado.jpg | CC BY-SA 4.0 |
+| places/p08-pueblo-bonito-1 | Pueblo Bonito Aerial Chaco Canyon.jpg | ? | https://commons.wikimedia.org/wiki/File:Pueblo_Bonito_Aerial_Chaco_Canyon.jpg | CC BY-SA 2.5 |
+| places/p08-pyramid-of-the-magician-5 | Kabah Codz-Poop, Maya Site in Puuc Hills.jpg | Gary Todd | https://commons.wikimedia.org/wiki/File:Kabah_Codz-Poop,_Maya_Site_in_Puuc_Hills.jpg | CC0 |
+| places/p08-pumapunku | Puma Punku14.JPG | Brattarb | https://commons.wikimedia.org/wiki/File:Puma_Punku14.JPG | CC BY-SA 3.0 |
+| places/p08-pueblo-bonito-2 | Chaco Canyon - Back wall of Pueblo Bonito.JPG | SkybirdForever | https://commons.wikimedia.org/wiki/File:Chaco_Canyon_-_Back_wall_of_Pueblo_Bonito.JPG | CC BY-SA 3.0 |
+| places/p08-pueblo-bonito-3 | Chaco Canyon roads.jpg | See below | https://commons.wikimedia.org/wiki/File:Chaco_Canyon_roads.jpg | Public domain |
+| places/p08-monks-mound-2 | Monk's mound panorama.jpg | TimVickers | https://commons.wikimedia.org/wiki/File:Monk%27s_mound_panorama.jpg | Public domain |
+| places/p08-cliff-palace-5 | Mesa Verde-Spruce Tree House-04-halb-1982-gje.jpg | Gerd Eichmann | https://commons.wikimedia.org/wiki/File:Mesa_Verde-Spruce_Tree_House-04-halb-1982-gje.jpg | CC BY-SA 4.0 |
+| places/p08-ta-prohm | Ta Prohm (III).jpg | This Photo was taken by Supanut Arunoprayote.
+
+Feel free to use any of my images, but please mention me as the author and may send me a message.  (สามารถใช้ภาพได้อิสระ แต่กรุณาใส่เครดิตผู้ถ่ายและอาจส่งข้อความบอกกล่าวด้วย) 
+
+
+
+Please do not upload an updated image here without consultation with the Author. The author would like to make corrections only at his own source. This ensures that the changes are preserved.Please if you think that any changes should be required, please inform the author.Otherwise you can upload a new image with a new name. Please use one of the templates derivative or extract. | https://commons.wikimedia.org/wiki/File:Ta_Prohm_(III).jpg | CC BY 4.0 |
+| places/p08-serpent-mound-4 | Serpent Mound tower lg.jpg | Wilson44691 | https://commons.wikimedia.org/wiki/File:Serpent_Mound_tower_lg.jpg | CC0 |
+| places/p08-ta-prohm-1 | Ta Prohm Buddha image in a tree, Cambodia, January 2009.jpg | Pierre André Leclercq | https://commons.wikimedia.org/wiki/File:Ta_Prohm_Buddha_image_in_a_tree,_Cambodia,_January_2009.jpg | CC BY 4.0 |
+| places/p08-ta-prohm-2 | Angkor Ta Prohm Sept2009.jpg | Allie Caulfield | https://commons.wikimedia.org/wiki/File:Angkor_Ta_Prohm_Sept2009.jpg | CC BY 2.0 |
+| places/p08-ta-prohm-3 | Large Tree in Ta Prohm Temple.png | Childish7ammadi | https://commons.wikimedia.org/wiki/File:Large_Tree_in_Ta_Prohm_Temple.png | CC0 |
+| places/p08-monks-mound-3 | Cahokia Mounds -- UNESCO reconstruction.jpg | Thank You (24 Millions ) views | https://commons.wikimedia.org/wiki/File:Cahokia_Mounds_--_UNESCO_reconstruction.jpg | CC BY 2.0 |
+| places/p08-monks-mound-4 | Cahokia Woodhenge at Sunrise HRoe 2017sm.jpg | Herb Roe | https://commons.wikimedia.org/wiki/File:Cahokia_Woodhenge_at_Sunrise_HRoe_2017sm.jpg | CC BY-SA 4.0 |
+| places/p08-ta-prohm-4 | Cambodia 08 - 081 - Ta Prohm (3227691697).jpg | McKay Savage from London, UK | https://commons.wikimedia.org/wiki/File:Cambodia_08_-_081_-_Ta_Prohm_(3227691697).jpg | CC BY 2.0 |
+| places/p08-ta-prohm-5 | Dinosaur carving at Ta Prohm temple, Siem Reap, Cambodia (5534467622).jpg | Harald Hoyer from Schwerin, Germany | https://commons.wikimedia.org/wiki/File:Dinosaur_carving_at_Ta_Prohm_temple,_Siem_Reap,_Cambodia_(5534467622).jpg | CC BY-SA 2.0 |
+| places/p08-pumapunku-1 | Interlock 1.jpg | Pacal | https://commons.wikimedia.org/wiki/File:Interlock_1.jpg | CC BY-SA 3.0 |
+| places/p08-pueblo-bonito-5 | Data mosaic shows "all sky" brightness measurements from celestial and outdoor light sources at Chaco Culture National (e0427315-1dd8-b71b-0b49-ad8337a6e692).jpg | NPS | https://commons.wikimedia.org/wiki/File:Data_mosaic_shows_%22all_sky%22_brightness_measurements_from_celestial_and_outdoor_light_sources_at_Chaco_Culture_National_(e0427315-1dd8-b71b-0b49-ad8337a6e692).jpg | Public domain |
+| places/p08-ajanta-caves | Ajanta (63).jpg | No machine-readable author provided. Soman assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Ajanta_(63).jpg | CC BY 2.5 |
+| places/p08-sigiriya | Sigiriya (141688197).jpeg | Wrobell | https://commons.wikimedia.org/wiki/File:Sigiriya_(141688197).jpeg | CC BY-SA 3.0 |
+| places/p08-sigiriya-1 | Sigiriya 0168.jpg | Michael Gunther | https://commons.wikimedia.org/wiki/File:Sigiriya_0168.jpg | CC BY-SA 4.0 |
+| places/p08-sigiriya-2 | Frescoes at Sigiriya-at cobra cave, Sri lanka.jpg | Prof Ranga Sai | https://commons.wikimedia.org/wiki/File:Frescoes_at_Sigiriya-at_cobra_cave,_Sri_lanka.jpg | CC BY-SA 4.0 |
+| places/p08-serpent-mound-5 | Serpent Mound Crater.jpg | TTMR1986 | https://commons.wikimedia.org/wiki/File:Serpent_Mound_Crater.jpg | CC BY 3.0 |
+| places/p08-mohenjo-daro | Mohenjodaro - view of the stupa mound.JPG | Saqib Qayyum | https://commons.wikimedia.org/wiki/File:Mohenjodaro_-_view_of_the_stupa_mound.JPG | CC BY-SA 3.0 |
+| places/p08-gal-vihara | උත්තරාරාමය කළු ගල නෙලා.jpg | Singhalawap | https://commons.wikimedia.org/wiki/File:%E0%B6%8B%E0%B6%AD%E0%B7%8A%E0%B6%AD%E0%B6%BB%E0%B7%8F%E0%B6%BB%E0%B7%8F%E0%B6%B8%E0%B6%BA_%E0%B6%9A%E0%B7%85%E0%B7%94_%E0%B6%9C%E0%B6%BD_%E0%B6%B1%E0%B7%99%E0%B6%BD%E0%B7%8F.jpg | CC BY-SA 3.0 |
+| places/p08-gal-vihara-1 | Gal Vihara- Reclining image(js).jpg | Jerzy Strzelecki | https://commons.wikimedia.org/wiki/File:Gal_Vihara-_Reclining_image(js).jpg | CC BY 3.0 |
+| places/p08-mohenjo-daro-1 | Mohenjo-daro complex entrance gate.JPG | Saqib Qayyum | https://commons.wikimedia.org/wiki/File:Mohenjo-daro_complex_entrance_gate.JPG | CC BY-SA 3.0 |
+| places/p08-sigiriya-3 | Sigiriya mirror wall 01.JPG | Cherubino | https://commons.wikimedia.org/wiki/File:Sigiriya_mirror_wall_01.JPG | CC BY-SA 3.0 |
+| places/p08-kailasa-temple-ellora | Courtyard and Mahabharata Reliefs at the Kailasa Temple, Ellora 01.jpg | Rohit Sharma | https://commons.wikimedia.org/wiki/File:Courtyard_and_Mahabharata_Reliefs_at_the_Kailasa_Temple,_Ellora_01.jpg | CC BY-SA 4.0 |
+| places/p08-mohenjo-daro-2 | Mohenjo-daro.jpg | Saqib Qayyum | https://commons.wikimedia.org/wiki/File:Mohenjo-daro.jpg | CC BY-SA 3.0 |
+| places/p08-sigiriya-4 | Sigiriya summit ruins1.jpg | Shoka at English Wikipedia | https://commons.wikimedia.org/wiki/File:Sigiriya_summit_ruins1.jpg | CC BY-SA 3.0 |
+| places/p08-sigiriya-5 | Sigiriya WaterGardens.JPG | ? | https://commons.wikimedia.org/wiki/File:Sigiriya_WaterGardens.JPG | CC BY-SA 3.0 |
+| places/p08-buddhas-of-bamiyan | Buddha of Bamiyan.jpg | James Gordon | https://commons.wikimedia.org/wiki/File:Buddha_of_Bamiyan.jpg | CC BY 4.0 |
+| places/p08-kailasa-temple-ellora-1 | Small temple in side the Kailasa Temple, Ellora, cave (16).jpg | K.Venkataramana | https://commons.wikimedia.org/wiki/File:Small_temple_in_side_the_Kailasa_Temple,_Ellora,_cave_(16).jpg | CC0 |
+| places/p08-buddhas-of-bamiyan-1 | Bamiyan Western Buddha, Niche, ceiling, east section E1 and E2.jpg | Undetermined, Huntington archives | https://commons.wikimedia.org/wiki/File:Bamiyan_Western_Buddha,_Niche,_ceiling,_east_section_E1_and_E2.jpg | Public domain |
+| places/p08-mohenjo-daro-4 | Bronze "Dancing Girl," Mohenjo-daro, c. 2500 BC.jpg | Gary Todd | https://commons.wikimedia.org/wiki/File:Bronze_%22Dancing_Girl,%22_Mohenjo-daro,_c._2500_BC.jpg | CC0 |
+| places/p08-ajanta-caves-1 | Murals painting at Ajanta caves by Shagil.jpeg | Shagil Muzhappilangad | https://commons.wikimedia.org/wiki/File:Murals_painting_at_Ajanta_caves_by_Shagil.jpeg | CC BY-SA 4.0 |
+| places/p08-ajanta-caves-2 | Bodhisattva Padmapani, cave 1, Ajanta, India.jpg | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Bodhisattva_Padmapani,_cave_1,_Ajanta,_India.jpg | Public domain |
+| places/p08-mohenjo-daro-5 | The Unicorn and Pipal Tree Seal found from Mohenjo-Daro in 1920 by Sir Mortimer Wheeler, Indus Valley Civilisation, National Museum, New Delhi.jpg | SpeakingArch | https://commons.wikimedia.org/wiki/File:The_Unicorn_and_Pipal_Tree_Seal_found_from_Mohenjo-Daro_in_1920_by_Sir_Mortimer_Wheeler,_Indus_Valley_Civilisation,_National_Museum,_New_Delhi.jpg | CC BY-SA 4.0 |
+| places/p08-terracotta-army | 51714-Terracota-Army.jpg | xiquinhosilva | https://commons.wikimedia.org/wiki/File:51714-Terracota-Army.jpg | CC BY 2.0 |
+| places/p08-terracotta-army-1 | Qin Terracotta Army, Pit 1 03.jpg | Gary Lee Todd, Ph.D. | https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Army,_Pit_1_03.jpg | CC0 |
+| places/p08-ajanta-caves-3 | Ajanta, cave 19, chaitya-griha, Buddha (9842265455).jpg | Arian Zwegers from Brussels, Belgium | https://commons.wikimedia.org/wiki/File:Ajanta,_cave_19,_chaitya-griha,_Buddha_(9842265455).jpg | CC BY 2.0 |
+| places/p08-terracotta-army-2 | Qin Terracotta Army, Pit 1 16.jpg | Gary Lee Todd, Ph.D. | https://commons.wikimedia.org/wiki/File:Qin_Terracotta_Army,_Pit_1_16.jpg | CC0 |
+| places/p08-buddhas-of-bamiyan-2 | Ploughing beneath the Buddhas of Bamiyan.jpg | Wendy Tanner | https://commons.wikimedia.org/wiki/File:Ploughing_beneath_the_Buddhas_of_Bamiyan.jpg | CC BY 2.0 |
+| places/p08-kailasa-temple-ellora-2 | Aerial view of Ellora Caves, Maharashtra.jpg | Ankur22Oct | https://commons.wikimedia.org/wiki/File:Aerial_view_of_Ellora_Caves,_Maharashtra.jpg | CC BY-SA 4.0 |
+| places/p08-buddhas-of-bamiyan-3 | Bamiyan, Cave 111, devotee in right-lapel caftan.jpg | Painting: 5th century CE (2-Dimensional painting in the Public Domain)
+
+Photographer: undetermined | https://commons.wikimedia.org/wiki/File:Bamiyan,_Cave_111,_devotee_in_right-lapel_caftan.jpg | Public domain |
+| places/p08-kailasa-temple-ellora-3 | Ellora cave, Kailasa Temple - multiple elephants at base.jpg | Prof Ranga Sai | https://commons.wikimedia.org/wiki/File:Ellora_cave,_Kailasa_Temple_-_multiple_elephants_at_base.jpg | CC BY-SA 4.0 |
+| places/p08-gal-vihara-3 | Gal Vihara, Seated image(js).jpg | Jerzy Strzelecki | https://commons.wikimedia.org/wiki/File:Gal_Vihara,_Seated_image(js).jpg | CC BY 3.0 |
+| places/p08-gal-vihara-4 | Vatadage Polonnaruwa 1.jpg | Philip Nalangan | https://commons.wikimedia.org/wiki/File:Vatadage_Polonnaruwa_1.jpg | CC BY 4.0 |
+| places/p08-gal-vihara-5 | Toque Macaque Polonnaruwa 1.jpg | Philip Nalangan | https://commons.wikimedia.org/wiki/File:Toque_Macaque_Polonnaruwa_1.jpg | CC BY 4.0 |
+| places/p08-leshan-giant-buddha | Leshan Buddha Statue View.JPG | Ariel Steiner | https://commons.wikimedia.org/wiki/File:Leshan_Buddha_Statue_View.JPG | CC BY-SA 2.5 |
+| places/p08-ajanta-caves-4 | Reclining Buddha at cave no. 26.jpg | Nandanupadhyay | https://commons.wikimedia.org/wiki/File:Reclining_Buddha_at_cave_no._26.jpg | CC BY-SA 3.0 |
+| places/p08-kailasa-temple-ellora-4 | Ravana Shaking Mount Kailash, Cave no 21, Ellora Caves, Maharashtra, India 09.jpg | Amitabha Gupta | https://commons.wikimedia.org/wiki/File:Ravana_Shaking_Mount_Kailash,_Cave_no_21,_Ellora_Caves,_Maharashtra,_India_09.jpg | CC BY 4.0 |
+| places/p08-terracotta-army-3 | Western Han Terracotta Army of Yangjiawan 11.jpg | Gary Lee Todd, Ph.D. | https://commons.wikimedia.org/wiki/File:Western_Han_Terracotta_Army_of_Yangjiawan_11.jpg | CC0 |
+| places/p08-leshan-giant-buddha-1 | Leshan seen from the giant Buddha statue in 1988.jpg | Jan Kranendonk (https://www.jankranendonk.nl) | https://commons.wikimedia.org/wiki/File:Leshan_seen_from_the_giant_Buddha_statue_in_1988.jpg | CC0 |
+| places/p08-kailasa-temple-ellora-5 | Ellora Caves, India, Religious meeting inside ancient Buddhist cave temple.jpg | Vyacheslav Argenberg | https://commons.wikimedia.org/wiki/File:Ellora_Caves,_India,_Religious_meeting_inside_ancient_Buddhist_cave_temple.jpg | CC BY 4.0 |
+| places/p08-my-son-sanctuary | Xã Mỹ Sơn, Ninh Sơn.jpg | Nguyenthuanduc | https://commons.wikimedia.org/wiki/File:X%C3%A3_M%E1%BB%B9_S%C6%A1n,_Ninh_S%C6%A1n.jpg | CC0 |
+| places/p08-my-son-sanctuary-1 | Mỹ Sơn tower 5.jpg | Khương Việt Hà | https://commons.wikimedia.org/wiki/File:M%E1%BB%B9_S%C6%A1n_tower_5.jpg | Public domain |
+| places/p08-terracotta-army-4 | Xian, 1987 (24807541832).jpg | Nathan Hughes Hamilton from Sacramento, California, USA | https://commons.wikimedia.org/wiki/File:Xian,_1987_(24807541832).jpg | CC BY 2.0 |
+| places/p08-terracotta-army-5 | Xi'an Muslim Quarter.jpg | Qianeal | https://commons.wikimedia.org/wiki/File:Xi%27an_Muslim_Quarter.jpg | CC BY-SA 4.0 |
+| places/p08-mogao-caves | Jiucenglou of Mogao Caves.jpg | 慕尼黑啤酒 | https://commons.wikimedia.org/wiki/File:Jiucenglou_of_Mogao_Caves.jpg | CC BY-SA 3.0 |
+| places/p08-great-zimbabwe | Conical Tower - Great Enclosure III (33736918448).jpg | Andrew Moore from Johannesburg, South Africa | https://commons.wikimedia.org/wiki/File:Conical_Tower_-_Great_Enclosure_III_(33736918448).jpg | CC BY-SA 2.0 |
+| places/p08-mogao-caves-1 | Mural - Mogao Caves, Dunhuang.jpg | G41rn8 | https://commons.wikimedia.org/wiki/File:Mural_-_Mogao_Caves,_Dunhuang.jpg | CC BY-SA 4.0 |
+| places/p08-lalibela-church-of-saint-george | Lalibela, san giorgio, esterno 24.jpg | Sailko | https://commons.wikimedia.org/wiki/File:Lalibela,_san_giorgio,_esterno_24.jpg | CC BY 3.0 |
+| places/p08-great-zimbabwe-1 | Great-zim-aerial-looking-West.JPG | Janice Bell | https://commons.wikimedia.org/wiki/File:Great-zim-aerial-looking-West.JPG | CC BY-SA 4.0 |
+| places/p08-great-zimbabwe-2 | Huge conical tower now 7 meters shorter destroyed by treasure hunters Great Zimbabwe.jpg | amanderson2 | https://commons.wikimedia.org/wiki/File:Huge_conical_tower_now_7_meters_shorter_destroyed_by_treasure_hunters_Great_Zimbabwe.jpg | CC BY 2.0 |
+| places/p08-leshan-giant-buddha-2 | Leshan-Giant-Buddha and Min-River.jpg | Kounosu | https://commons.wikimedia.org/wiki/File:Leshan-Giant-Buddha_and_Min-River.jpg | CC BY-SA 3.0 |
+| places/p08-my-son-sanctuary-3 | Bomb craters, Mỹ Sơn.jpg | [Tycho]  talk , http://shansov.net | https://commons.wikimedia.org/wiki/File:Bomb_craters,_M%E1%BB%B9_S%C6%A1n.jpg | CC BY 3.0 |
+| places/p08-leshan-giant-buddha-3 | Head of the giant Buddha of Leshan.jpg | Jan Kranendonk (https://www.jankranendonk.nl) | https://commons.wikimedia.org/wiki/File:Head_of_the_giant_Buddha_of_Leshan.jpg | CC0 |
+| places/p08-buddhas-of-bamiyan-5 | Lake Band-e-Amir.jpg | Carl Montgomery | https://commons.wikimedia.org/wiki/File:Lake_Band-e-Amir.jpg | CC BY 2.0 |
+| places/p08-obelisk-of-axum | Rome Stele.jpg | Ondřej Žváček | https://commons.wikimedia.org/wiki/File:Rome_Stele.jpg | CC BY 2.5 |
+| places/p08-obelisk-of-axum-1 | Axum obelisk in Rome unveiling 1937.png | Unknown authorUnknown author | https://commons.wikimedia.org/wiki/File:Axum_obelisk_in_Rome_unveiling_1937.png | Public domain |
+| places/p08-lalibela-church-of-saint-george-2 | Ethiopia - sunset at Church of Saint George, Lalibela 01.jpg | Thomas Fuhrmann | https://commons.wikimedia.org/wiki/File:Ethiopia_-_sunset_at_Church_of_Saint_George,_Lalibela_01.jpg | CC BY-SA 4.0 |
+| places/p08-lalibela-church-of-saint-george-3 | Tunnel linking Bet Medhane Alem with Bet Maryam, Lalibela - panoramio.jpg | MarcD. | https://commons.wikimedia.org/wiki/File:Tunnel_linking_Bet_Medhane_Alem_with_Bet_Maryam,_Lalibela_-_panoramio.jpg | CC BY-SA 3.0 |
+| places/p08-leshan-giant-buddha-4 | Leshan giant buddah - stairs.jpg | Dudva | https://commons.wikimedia.org/wiki/File:Leshan_giant_buddah_-_stairs.jpg | CC0 |
+| places/p08-leshan-giant-buddha-5 | Golden Summit, Mount Emei, China, August 2016.jpg | 王计 | https://commons.wikimedia.org/wiki/File:Golden_Summit,_Mount_Emei,_China,_August_2016.jpg | CC BY 2.5 |
+| places/p08-my-son-sanctuary-4 | Male dancer My Son E1 pedestal.jpg | DoktorMax at en.wikipedia | https://commons.wikimedia.org/wiki/File:Male_dancer_My_Son_E1_pedestal.jpg | Public domain |
+| places/p08-mogao-caves-2 | Dunhuang Cave 16.jpg | Aurel Stein | https://commons.wikimedia.org/wiki/File:Dunhuang_Cave_16.jpg | Public domain |
+| places/p08-mogao-caves-3 | Buddha flanked by bodhisattvas with flying apsaras. Dunhuang mural. Cave 428, Northern Zhou dynasty..jpg | AnonymousUnknown author | https://commons.wikimedia.org/wiki/File:Buddha_flanked_by_bodhisattvas_with_flying_apsaras._Dunhuang_mural._Cave_428,_Northern_Zhou_dynasty..jpg | Public domain |
+| places/p08-abu-simbel | Ramsis, Aswan Governorate, Egypt - panoramio.jpg | youssef_alam | https://commons.wikimedia.org/wiki/File:Ramsis,_Aswan_Governorate,_Egypt_-_panoramio.jpg | CC BY 3.0 |
+| places/p08-great-zimbabwe-3 | Great Zimbabwe Ruins.jpg | Trinapee | https://commons.wikimedia.org/wiki/File:Great_Zimbabwe_Ruins.jpg | CC BY-SA 4.0 |
+| places/p08-my-son-sanctuary-5 | 2024-12-20 Hoi An Old Town at night 6.jpg | Alexkom000 | https://commons.wikimedia.org/wiki/File:2024-12-20_Hoi_An_Old_Town_at_night_6.jpg | CC BY 4.0 |
+| places/p08-leptis-magna | Leptis Magna (29) (8288918733).jpg | joepyrek from Richmond, Va, USA | https://commons.wikimedia.org/wiki/File:Leptis_Magna_(29)_(8288918733).jpg | CC BY-SA 2.0 |
+| places/p08-leptis-magna-1 | George Hayter - The Ruins from Leptis Magna as they Appeared in the Royal Park at Virginia Water - B1975.3.1232 - Yale Center for British Art.jpg | George Hayter | https://commons.wikimedia.org/wiki/File:George_Hayter_-_The_Ruins_from_Leptis_Magna_as_they_Appeared_in_the_Royal_Park_at_Virginia_Water_-_B1975.3.1232_-_Yale_Center_for_British_Art.jpg | CC0 |
+| places/p08-lalibela-church-of-saint-george-5 | Ethiopian Coffee Ceremony Set.jpg | Khajitdadddy | https://commons.wikimedia.org/wiki/File:Ethiopian_Coffee_Ceremony_Set.jpg | CC BY-SA 4.0 |
+| places/p08-great-zimbabwe-4 | The Great Zimbabwe Hill Complex.jpg | Andrew Moore | https://commons.wikimedia.org/wiki/File:The_Great_Zimbabwe_Hill_Complex.jpg | CC BY-SA 2.0 |
+| places/p08-volubilis | Volubilis Longshot II.jpg | Subhros | https://commons.wikimedia.org/wiki/File:Volubilis_Longshot_II.jpg | CC BY-SA 3.0 |
+| places/p08-volubilis-1 | The Roman Ruins of Volubilis - Morocco.jpg | Mustang Joe | https://commons.wikimedia.org/wiki/File:The_Roman_Ruins_of_Volubilis_-_Morocco.jpg | CC0 |

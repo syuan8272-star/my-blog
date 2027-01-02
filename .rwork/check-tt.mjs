@@ -1,0 +1,22 @@
+import { readFileSync } from 'node:fs';
+const nn = process.argv[2];
+const ins = readFileSync(`.rwork/tt/in${nn}.txt`, 'utf8').split('\n').filter(Boolean).map((l) => l.split(' || '));
+const outs = readFileSync(`.rwork/tt/out${nn}.tsv`, 'utf8').split('\n').filter(Boolean).map((l) => l.split('\t'));
+const bad = [];
+if (ins.length !== outs.length) bad.push(`count ${outs.length} want ${ins.length}`);
+const starts = new Map(), seen = new Set();
+ins.forEach((r, i) => {
+  const o = outs[i];
+  if (!o || o[0] !== r[0]) return bad.push(`line ${i + 1}: slug ${o?.[0]} want ${r[0]}`);
+  const t = (o[1] || '').trim(), w = t.split(/\s+/).filter(Boolean), id = r[0];
+  if (w.length < 9 || w.length > 15) bad.push(`${id}: ${w.length} words: ${t}`);
+  if (t.length > 95) bad.push(`${id}: ${t.length} chars`);
+  if (/[–—]|\s-\s|\?|:|["“”]/.test(t)) bad.push(`${id}: banned punctuation: ${t}`);
+  if (t === t.toUpperCase()) bad.push(`${id}: caps`);
+  if (t === r[1]) bad.push(`${id}: unchanged`);
+  const k = w.slice(0, 3).join(' ').toLowerCase();
+  starts.set(k, (starts.get(k) || 0) + 1);
+  if (seen.has(t.toLowerCase())) bad.push(`${id}: duplicate title`); seen.add(t.toLowerCase());
+});
+for (const [k, n] of starts) if (n > 1) bad.push(`3-word start repeated ${n}x: ${k}`);
+console.log(bad.length ? bad.slice(0, 40).join('\n') + `\n${bad.length} problems` : `ok (${outs.length})`);
