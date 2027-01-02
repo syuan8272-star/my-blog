@@ -1,0 +1,188 @@
+@ h04-combo-lock
+# A lock with no key
+A combination lock has no keyhole. You turn a dial to a few numbers in the right order, and the lock pops open. You only need to remember the numbers. It can be on a bike, a locker, or a suitcase. Nobody can open it unless they know the secret. How does a lock know the right numbers?
+# Stacked discs
+Inside the lock is a stack of thin round discs on one shaft, like a stack of coins. Each disc has a small notch cut in its edge, like a bite taken out of a cookie. The notches sit at different places on each disc. The dial on the front is joined to the first disc.
+# A bar that wants to drop
+Along the edge of the stack lies a small metal bar. A spring pushes it toward the discs. The bar wants to drop into the notches. But it can only drop in if every notch is right under it at the same time. If even one disc has its solid edge under the bar, the bar stays up.
+# Turning picks up discs
+When you turn the dial, the first disc turns with it. Each disc has a small pin. After a full turn, the pin on one disc bumps the pin on the next and takes it along. Turn the dial a few times. Soon all the discs spin together. That clears the old numbers and resets the lock.
+# Stopping at the numbers
+Now you turn the dial the other way, and stop at the first number. One disc stops with it, and the notch of that disc stops under the bar. Next you turn the dial the other way and stop at the second number. The second disc moves into place. You turn again to the third number, and the last notch moves under the bar.
+# The bar falls in
+When all the notches line up under the bar, it drops in, like a key falling into a keyhole. Now the bar no longer blocks the latch. You pull the shackle, the U shaped bar, and it slides up and out. The lock opens. Any other numbers leave the notches in different places. Then the bar stays up.
+# Why it stays secret
+Someone who does not know the numbers would have to guess. With three numbers on a dial of forty, there are tens of thousands of combinations. You cannot see the notches inside the lock. It is shut in a steel case. Good locks also make it hard to feel the notches by touch. That is why a lock with numbers keeps its secret.
+# Putting it all together
+You turn the dial of your locker a few times, and all the discs are picked up. You turn right to your first number. Then left past it to the second, and right to the third. Each stop puts one notch under the bar. When the third notch arrives, the bar drops in and frees the latch. You pull, and the locker opens.
+@ h04-eraser
+# Undoing a line
+You draw a line by mistake. You rub it with a pink eraser, and the line fades away. The paper is clean again, as if nothing happened. A plain finger cannot do that. It just smudges. What does the eraser do to get rid of the mark?
+# A pencil mark is dust
+A pencil line is not paint. It is made of very tiny pieces of a soft black stuff, called graphite, pressed into the paper. The pieces are so small that you cannot see them. They sit on top of the paper like dust. They are only held there by a weak grip. A line is a path of dust.
+# Paper is a bit rough
+Look closely at paper, and it is not smooth. It is a tangle of small fibers, like a very thin mat of hair. The fibers have tiny bumps and gaps. The graphite dust sits on the fibers, and in the gaps. It is not glued in. It is just resting there. That is why it can be removed.
+# A sticky grab
+The eraser is made of a soft, rubbery stuff. It is a little bit sticky to the graphite dust. Rub it across the paper. The dust sticks to the eraser better than it sticks to the paper. The eraser pulls the dust out of the gaps. The bits of dust cling to it instead.
+# Crumbs carry it away
+As you rub, the eraser wears down, a little at a time. It peels off into tiny rolls, like crumbs. The crumbs hold the graphite dust that the eraser picked up. You blow or brush them away. That takes the dust away with them. The eraser is sacrificing itself. It gets smaller and smaller every time.
+# Why ink is harder
+Ink is different from pencil. It is a liquid that soaks into the paper fibers. It does not sit on top. Once it has soaked in, it is inside the paper, and the eraser cannot reach it. Rubbing hard just wears away the paper itself. That is why people use pencils when they expect to make mistakes.
+# Putting it all together
+You write a wrong answer in pencil. The graphite dust sits on top of the paper fibers, held only a little. You rub it with the pink eraser. The sticky rubber pulls the dust off the fibers. The eraser sheds small crumbs that carry the dust with them. You brush the crumbs away. The paper is clean, and you write the right answer.
+@ h04-pencil
+# A wooden stick that writes
+A pencil is a wooden stick with a black line down its middle. Drag the tip across a page, and it leaves a dark mark behind. You do not need ink or a tube. You can sharpen it when it gets dull. How can a stick of wood leave a line on paper?
+# The black core
+The black part in the middle is called the lead, but there is no lead in it. It is made of graphite, a soft, slippery black stuff mixed with clay. Graphite is a form of carbon, the same stuff as coal, and diamond. The writer chooses how soft or hard to make it. The core runs through the whole pencil.
+# Layers that slide
+Graphite is made of very thin flat sheets, stacked like pages in a book. The pages are not stuck together very firmly. They slide over each other very easily, like cards in a deck. That is why graphite feels slippery and smooth. It is also why it is so easy to rub off in tiny flakes.
+# Rubbing off on the page
+When you press the pencil tip on paper, the paper is rough. Its tiny fibers catch little flakes of graphite and rub them off the tip. The flakes stay behind on the paper. As you move the pencil, more and more flakes are left. A line is a trail of tiny black flakes, too small to see one by one.
+# Hard and soft pencils
+The clay mixed in the core decides how hard the pencil is. More clay makes a hard pencil. It leaves a thin, light line. Less clay makes a soft pencil. It leaves a dark, thick line. The letters on the pencil tell you. H stands for hard, and B stands for black, a softer and darker pencil. An ordinary school pencil is in the middle.
+# The wood coat
+The wood around the core has two jobs. It keeps the fragile core from breaking, and it gives your fingers something to hold. The wood is soft enough to sharpen. A sharpener cuts away the wood, and shapes the core into a point. The most common wood is cedar, which is light, smooth, and easy to cut.
+# Putting it all together
+You sharpen your pencil, and the core is bare at the tip. You press it on the page and drag. The paper's rough fibers catch flakes of graphite. The flakes slide off the tip because the layers slip. They pile up as a dark line. The wood holds it all steady in your fingers. When the tip is dull, you sharpen again.
+@ h04-whistle
+# A small tube that screams
+You put a whistle in your mouth and blow. A loud, sharp sound comes out. It is much louder than your voice. The whistle is only a small bit of metal or plastic. It has no battery, and no moving parts. How does blowing into a whistle make such a sharp sound?
+# Air with nowhere to go
+When you blow into a whistle, the air goes through a narrow slot. It shoots out as a thin fast stream, like water from a squeezed garden hose. The stream rushes toward a hole in the top of the whistle. On the far side of the hole there is a sharp edge, like the edge of a knife.
+# The air splits
+The fast stream of air hits the sharp edge. The air must split, and some goes up and out, some goes down and into the whistle's hollow body. The air in the hollow body is trapped. It pushes back against the stream. So the stream is pushed away from the edge. It goes out. Then it swings back in. Again and again.
+# A push and a pull
+The stream flips in and out, very fast, hundreds of times each second. Each time it goes in, it pushes the air inside the whistle. Each time it goes out, the air inside springs back. It is like a child on a swing who gets a small push at just the right time. The air in the whistle shakes back and forth.
+# Sound is shaking air
+Sound is just air that is shaking back and forth. When the air in the whistle shakes, it shakes the air outside, too. The shaking spreads out in every direction, like ripples in a pond. The ripples reach your ear, and your ear hears sound. The faster the shaking, the higher the note is. A whistle shakes very fast, so it sounds sharp.
+# The size of the room
+The size of the hollow space decides the note. A small space shakes faster, and makes a high note. A big space shakes slower, and makes a low note. That is why a small toy whistle is shrill, and a big train whistle is deep. It is like the difference between a little flute and a big one.
+# The little pea
+Many whistles have a little ball inside, called a pea. The pea is light, and the air stream makes it roll around inside the chamber. It covers the opening now and then, and cuts the sound off for a moment. Then the sound comes back. That makes the whistle trill, with a warble, rather than a steady note.
+# Putting it all together
+A referee blows a whistle on the soccer field. Air rushes through the slot in a thin fast stream. It hits the sharp edge, splits, and flips in and out of the hollow body. The air inside shakes back and forth very fast, and shakes the air outside, too. The ripples reach your ear as a shrill note. The pea makes the note warble. Everyone stops.
+@ h04-iron
+# A hot metal smoother
+You have a wrinkled shirt. You slide a hot iron over it, and the wrinkles vanish. The shirt is flat and neat. It does not use water or glue. It only uses heat and a little weight. How does a hot flat plate smooth out wrinkles?
+# Why cloth wrinkles
+Cloth is woven from thin strands, called fibers. In cotton, these are long chains of tiny pieces, held to each other by weak links. When you crumple the shirt, the strands bend, and the links hold them in their new shape. The folds stay, even after you stop squeezing. That is a wrinkle.
+# Heat makes strands loose
+When cloth gets hot, the weak links loosen up. The strands can slip and slide. A little water or steam helps, too. Now the fibers are no longer held tight in their bent shape. They are soft and willing to move. It is a bit like warming a piece of wax, so that it can change shape.
+# The plate and its weight
+The bottom of the iron is a heavy flat metal plate, called the soleplate. It is smooth. You press it on the cloth. The weight of the iron pushes the fibers flat. The smooth plate drags along them and makes them lie straight. The heat lets the strands move, and the press tells them where to go.
+# The hot wire inside
+Inside the iron, there is a coil of wire, like the wire in a toaster. Electricity goes through it, and it gets very hot. The wire is pressed against the soleplate, so it heats the plate. The plate spreads the heat all over, so the whole bottom is evenly hot.
+# A dial with a strip
+A dial sets how hot the iron should be. Inside is a thermostat, a switch that turns itself on and off. It has a strip made of two metals glued together. When it gets hot, one metal grows more than the other, and the strip bends. It bends far enough to open the switch, and cut off the power. Then it cools.
+# Cooling sets the shape
+After the iron passes, the cloth cools. As it cools, the weak links grab hold again. This time, they grab the fibers in their new, flat shape. The shirt stays smooth. If you put on the shirt while it is still warm and damp, it may wrinkle again. Wait for the cloth to cool first.
+# Putting it all together
+You set the dial to cotton and wait for the iron to get hot. Electricity heats the coil, and the coil heats the flat plate. The bimetal strip bends and clicks off the power when the plate is hot enough. You glide it over the shirt. The heat frees the fibers, and the weight presses them flat. As the cloth cools, the links hold the smooth shape.
+@ h04-faucet
+# A handle that controls a river
+Water waits in the pipes behind the wall, and it is pushing to get out. You turn the tap, and out it comes. Turn the other way, and it stops. A small handle holds back a river. The trick is simple, and it is hiding under the handle. How does a tap stop water from rushing out?
+# Water under pressure
+The water in the pipes is squeezed. A pump or a water tower pushes it, so that it is always trying to move forward. If there is a hole, it gushes out. That is why you get a strong stream when you open a tap. The pipes are full, and the water is always pressing on the inside of the tap.
+# A plug in the way
+Inside the tap, there is a small rubber washer, like a little rubber coin. It sits over the hole where the water would come out. The washer is pressed tight against the hole, and it blocks the water. It acts like a cork in a bottle. Water pushes on it, but it cannot get past.
+# A screw that lifts
+The handle is connected to a long screw, called the stem. When you turn the handle, the stem turns. It moves up or down, like a screw in a jar lid. Turn it one way, and it goes down and presses the washer on the hole. Turn the other way, and it rises and lifts the washer up.
+# Water comes through
+When the washer lifts up, a gap opens. The pressurized water rushes through the gap, and flows out of the spout. The more you turn the handle, the higher the washer lifts, and the bigger the gap. A wide gap makes a strong flow. A narrow gap makes a trickle. So your hand decides how much water comes out.
+# Why a tap drips
+Over many years, the rubber washer gets hard and worn. It no longer fits snugly on the hole. Even when the tap is tightly closed, a little water squeezes by. It forms a drop that grows and falls. Drip, drip, drip. It wastes a lot of water over time. A new washer fixes the drip.
+# The screen at the end
+At the end of the spout, there is a little metal or plastic screen, called an aerator. The water goes through tiny holes, and mixes with air. The stream becomes soft and smooth, instead of a hard splash. It also catches little bits of dirt. It is like a shower head, in a tiny size, and it saves water.
+# Putting it all together
+You turn the handle to wash your hands. The screw lifts the rubber washer from its seat. Water that was pushing from the pipes rushes through the gap and out the spout. The screen at the end softens the stream. You turn the handle back, and the screw lowers the washer. It plugs the hole, and the water stops. A worn washer would make the tap drip.
+@ h04-bike-bell
+# A ding that carries
+You press a little lever with your thumb, and the bell goes ring ring. The sound is loud, and people ahead on the path step aside. The bell is a small piece of metal, smaller than an apple. How can such a small bell be so loud?
+# A dome of metal
+The bell is a round dome of thin, hard metal, like a little upside down bowl. It is fixed to the handlebar by a bracket. When the metal is hit, it rings, as a cymbal does. The dome shape and the hard thin metal help it ring for a long time. It does not stop at once.
+# The lever and the hammer
+Under the dome, there is a little hammer, called a striker. It is attached to a small lever that sticks out where your thumb is. Push the lever, and the striker is pulled back. A small spring is stretched. Let go of the lever, and the spring snaps. The striker flies forward and hits the dome.
+# The metal shakes
+When the striker hits the dome, it gives the metal a sharp knock. The metal is hard and springy. It does not stay dented. It springs back, overshoots, and springs back again. The dome wobbles in and out many times each second. It is like a bowl of jelly that has been bumped, only much faster.
+# Shaking air is sound
+The dome pushes the air beside it as it wobbles. It pushes the air out, then pulls it back. The shaking in the air spreads out in all directions, like ripples from a stone in a pond. The ripples reach people's ears. They hear a ring. A big dome pushes a lot of air, so it is loud.
+# Why a finger stops it
+If you touch the dome with a finger while it rings, the ringing stops right away. The finger is soft, and it takes away the shaking. The metal can no longer wobble. That is why bell makers hang bells with nothing touching them. And why the bracket on a bike bell grips it only at one small spot.
+# Putting it all together
+You ride toward a crowd of walkers and flick the lever with your thumb. The striker is pulled back, and a spring stretches. You let go, and the spring flings the striker against the dome. The thin hard metal wobbles in and out very fast. It shakes the air, and the ripples travel down the path to the walkers. They hear the ring and step aside.
+@ h04-light-switch
+# A click and a glow
+You flip a switch on the wall. Click, and the light turns on. Flip it back, click, and the light turns off. The light is far away, up on the ceiling, and it knows what you did. What is happening inside the wall to make this work?
+# A loop of wire
+Electricity needs a full loop to flow, like a racetrack with no gaps. The loop goes from the power source, through a wire to the switch, on to the light, and back. If any part of the loop is broken, the electricity stops. The bulb gets no power. It stays dark. It is like a missing bridge in the track.
+# Two bits of metal
+Inside the switch, there are two small pieces of metal, called contacts. When they touch, the loop is complete. Electricity can flow from one piece to the other. When they are apart, there is a gap, and the flow stops. The flip of the switch pushes the two bits together, or pulls them apart. That is all.
+# The snap
+The switch does not move slowly. It has a spring that makes it snap, in a tiny moment, from one side to the other. It is like a seesaw with a spring. You push it past the middle, and then it jumps the rest of the way by itself. So the contacts always come together quickly and firmly, or go apart quickly.
+# Why sparks are bad
+If the contacts moved apart slowly, electricity would leap across the small gap as a tiny spark. Sparks are very hot, and they burn the metal little by little. The contacts would wear out fast. A quick snap makes the gap open wide at once, and the spark dies. That is why a switch makes a sharp click.
+# Two switches, one light
+In a long hall, there may be a switch at each end. Either one can turn the light on or off. Each switch has two wires leading to the other one, instead of one. Flipping either switch changes which wire the electricity takes. The light turns on when the wires connect. It turns off when they do not.
+# Putting it all together
+You walk into a dark room and flip the switch. Inside the wall, a spring snaps a metal contact against another. The loop of wire is complete, and electricity flows through the bulb or lamp. It lights up. You flip it back. The contacts snap apart, the gap breaks the loop, and the electricity stops. The room goes dark again. Sparks stay tiny, because the snap is fast.
+@ h04-kaleidoscope
+# A tube full of snowflakes
+You look through a small hole at one end of a tube. You see a glowing circle of shapes, like a flower made of glass. You turn the tube a little, and the flower changes into a new one. Each look is different. There are only a few pieces of glass in the tube. How can so few bits make so many patterns?
+# A few loose bits
+At the far end of the tube, there is a small chamber. It holds a handful of tiny pieces of colored glass, beads, and bits of plastic. They are loose. When you turn the tube, they tumble and slide into new spots. Each turn makes a new heap. A few bits are all that you need.
+# Light from the window
+The bits are lit from behind. The end of the tube is open, or covered by a cloudy glass. Light from the window shines in. The colored bits let the light through and glow like stained glass. Without light, they would look dark. You point the tube toward a bright place so the colors glow.
+# Mirrors in a triangle
+Inside the tube, there are three long mirror strips, joined to form a triangle. It is like a tunnel with mirror walls. The mirrors run from the eye end to the bits. Look down the tunnel, and you do not just see the bits. You see them reflected in the mirrors, as well.
+# Bouncing again and again
+Light bounces off a mirror, and then off the next one, and the next. It is like a ball bouncing from wall to wall. Each bounce makes a new copy of the bits. Your eye sees the bits, and the copy, and the copy of the copy. The picture repeats many times. It fills the whole circle.
+# A circle of copies
+Because the mirrors make a triangle, the copies fit together around the middle, like slices of a pie. The copies are flipped, so the edges match, and the pattern looks like a snowflake or a flower. Turn the tube, and the bits tumble, so the whole pattern changes. You could look all day, and not see the same one twice.
+# Putting it all together
+You point the kaleidoscope toward the window, and look in. Light shines through the colored bits at the end. It travels down the tube and bounces between the three mirrors, making copies of the bits. The copies fit together like slices of a pie into a glowing flower. You twist the tube, and the bits tumble. A new flower appears.
+@ h04-stapler
+# A metal bite
+Press down on a stapler, and it makes a loud snap. A small metal pin has gone through the paper, and it holds the pages together. The pin went in straight, and came out folded. There is no glue and no tape. How does a stapler push a metal pin through a stack of paper?
+# A stack of staples
+Inside the stapler is a channel with a long strip of staples, all stuck together side by side. Each staple is a small piece of bent wire, shaped like a letter U, with two sharp legs. The strip is held together with a thin glue. You can break off one staple at a time.
+# A spring pushes forward
+Behind the strip, there is a little pusher held by a spring. The spring always pushes the strip forward toward the front. So whenever a staple is used up, the next one slides into place at the front. It is ready to go. That is why you can keep on stapling without loading a staple each time.
+# The blade hits
+Press down on the top of the stapler. A flat metal blade, called the driver, slams down. It hits the staple at the front of the strip and snaps it off the rest. The driver pushes the staple down with a strong hit. The two sharp legs go through the paper, like nails through wood.
+# The anvil bends it
+Under the paper, there is a flat metal plate, called the anvil. It has two small grooves, shaped like curved ramps. The legs of the staple come out of the paper and hit these ramps. The ramps bend each leg inward, toward the middle, and the tips curl over. The staple is now folded flat against the back of the paper.
+# Why it holds
+Once the legs are folded, the staple makes a tight loop around the stack of paper. The pages are squeezed between the bent wire on the back and the flat part of the staple on the front. To pull the pages apart, you would have to tear them. Or you would have to straighten the wire. So staples hold strongly.
+# Putting it all together
+You put three pages under the stapler and press down. The driver hits the front staple and snaps it free. It shoots the staple's two sharp legs through the paper. The legs hit the curved grooves on the anvil below, and bend inward. The spring behind the strip slides the next staple into place. Your pages are bound. You did it with a single push.
+@ h04-clothespin
+# A tiny clip that grips
+A clothespin is a small clip that holds a wet sock on a line. The wind blows, and the sock flaps, but the clip does not let go. You squeeze it, and it opens. You let go, and it closes. It has only three parts. How does it grip so well?
+# Two levers in one
+A clothespin is made of two flat pieces of wood or plastic. Each one is a lever, a stick that turns around a point. They lie side by side and are joined in the middle. Like the two halves of scissors, when one end goes one way, the other end goes the other way.
+# The spring in the middle
+In the middle, between the two pieces, is a metal spring, a wire that is coiled up. It is bent so that it pushes the two handle ends apart. That squeezes the two jaw ends together. The spring always wants to return to its shape. Because of that, the mouth of the clip is always squeezed shut.
+# Squeezing opens the mouth
+When you squeeze the handle end, the two pieces turn around the middle, like a seesaw. As the handle ends go closer together, the jaw ends go farther apart. The mouth opens. You have to work against the spring, so you feel it push back on your fingers. Now you can slip the clothes and the line in.
+# Letting go grips
+When you let go of the handle, the spring pushes the handle ends apart. The jaws come together, with a snap, and squeeze the cloth and the line. The spring keeps pushing, as long as the clip is on. So the grip is constant, and the wind cannot shake the wet shirt loose.
+# Teeth and grooves
+The faces of the jaws are not smooth. They have tiny ridges and grooves, or little teeth, that bite into the cloth. They help hold the fabric, like the tread on a shoe. Some clips also have a groove, so that the line fits snugly. Rough jaws make it hard for the cloth to slip out.
+# Putting it all together
+You hang wet laundry on the line. You squeeze the clothespin's handle, and the jaws swing open. You slide the sleeve over the line, and let go. The spring in the middle snaps the jaws shut. The teeth bite the cloth. The wind blows and the sleeve flaps, but the spring keeps squeezing. When the shirt is dry, you squeeze again to free it.
+@ h04-door-handle
+# A door that holds itself
+You push a door shut, and it stays closed. You do not need to lock it. Turn the knob, and it opens. You let go, and it is ready again. A small metal part inside makes this happen. How does turning a doorknob open a shut door?
+# A bolt in the edge
+On the edge of the door, there is a small metal piece that sticks out. It is called the latch bolt. You can see it when the door is open. When the door is shut, the bolt sits in a hole in the door frame. It stops the door from swinging open. The door cannot move while the bolt is in the hole.
+# A spring pushes it out
+A spring inside the door pushes the bolt outward, all the time. That is why the bolt always sticks out when you hold the door open. The spring is a little stiff, but you can push the bolt in with your finger. When you let go, it springs out again. It is always ready to pop into a hole.
+# The knob pulls it in
+The knob is joined to a small rod that goes through the door. Inside, the rod is connected to a tiny cam, a piece with a bump. When you turn the knob, the cam turns. It pulls the latch bolt back into the door, against the spring. Now the bolt is out of the hole, and the door is free to swing.
+# The curved slope
+One side of the bolt is cut at a slant, like a playground slide. When you close the door, this slope hits the door frame first. The frame pushes the bolt in as the door swings shut. Then, when the door is fully shut, the bolt reaches the hole. The spring pushes it out into the hole with a click.
+# Locking the knob
+The knob often has a little button or a key slot. When you press the button, a small piece inside jams the parts that turn. Now the knob cannot turn, and the bolt cannot be pulled in. Someone outside cannot turn the knob, and the door stays shut. It is a gentle lock, but it keeps out people who do not have the key.
+# Putting it all together
+You walk to a shut door and turn the knob. The cam pulls the bolt in against its spring, and the door swings open. You walk through, and push it shut behind you. The slanted bolt hits the frame and slides in. When the door is flush, the spring pops the bolt into the hole. Click. It stays shut until someone turns the knob again.

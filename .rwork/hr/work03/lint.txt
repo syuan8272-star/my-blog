@@ -1,0 +1,40 @@
+h03-fridge#5 [23] The kitchen air is cooler than the gas, so heat slides out of the pipes, like warm water spreading into a cold bath.
+h03-fridge#8 [26] That is why the back feels warm, why the motor hums on and off, and why a door left open makes the fridge work very hard.
+h03-microwave#2 [26] The waves shoot into the box, bounce off the metal walls like a ball in a hallway, and keep bouncing until your food soaks them up.
+h03-microwave#4 [19] The molecules twist and wiggle to keep up, like people in a crowded hallway being shoved from both sides.
+h03-microwave#5 [21] The waves are strong in some spots and weak in others, like ripples that pile up and cancel on a pond.
+h03-microwave#6 [19] The holes are smaller than the waves, so the waves stay in, but your eyes can still see through.
+h03-microwave#8 [20] That is why a wet potato heats fast, why a dry cup stays cool, and why soup needs a stir.
+h03-aircon#2 [21] The heat jumps from the air into the cold metal, and the air that comes out the other side is cooler.
+h03-aircon#3 [30] In the cold pipes it turns into a gas, and boiling needs heat, so it soaks the heat out of the room air like a sponge soaking up spilled water.
+h03-aircon#5 [24] The pipes are hotter than the air, so the heat flows out into the breeze, like a hot drink cooling on a windy porch.
+h03-aircon#7 [20] When it touches a cold pipe, the water turns into drops, like the drops on a cold glass of lemonade.
+h03-aircon#8 [21] A pump squeezes the gas so it gets hot, and the outside fan lets that heat escape into the open air.
+h03-aircon#8 [19] That is why the room feels dry, why water drips outside, and why the outdoor box blows warm air.
+h03-dishwasher#2 [22] Hot water melts greasy bits and loosens stuck food far better than cold water can, like butter softening in a warm pan.
+h03-dishwasher#3 [19] So the water can pull the grease off the plate and carry it away, which plain water cannot do.
+h03-dishwasher#5 [22] Bits of food fall to the bottom of the machine and get caught by a filter, a bit like a tea strainer.
+h03-dishwasher#6 [23] A special rinse liquid makes water slide off in sheets instead of beading into drops, so there are fewer spots on your glasses.
+h03-dishwasher#7 [25] That is why dishes come out hot, why you should not block the arms, and why it can use less water than washing by hand.
+h03-washer#1 [19] You drop in muddy socks and a little soap, press start, and after a while the clothes are clean.
+h03-washer#2 [20] Water alone cannot lift grease off cloth, because oil and water do not mix, like oil floating on a puddle.
+h03-washer#4 [21] When you press start, a valve opens and lets water in from the tap pipe, like a garden tap turning on.
+h03-washer#4 [20] A toilet tank works in a similar way, using a float that rises with the water and closes the valve.
+h03-washer#6 [28] The clothes are pressed against the wall, and the water is flung out through the little holes, just like water flying off a wet dog when it shakes.
+h03-washer#7 [22] A pump drains the dirty water, clean water rinses the clothes, and then a fast spin throws most of the water out.
+h03-washer#7 [21] That is why heavy towels make the machine wobble, why too much soap leaves bubbles, and why clothes come out damp.
+h03-toaster#2 [20] When electricity flows through them, they get very hot and glow orange, just like the rings on an electric stove.
+h03-toaster#3 [19] They send out heat as invisible rays, much like the warmth you feel from the sun on your face.
+h03-toaster#4 [19] When the surface of the bread gets hot enough, sugar and other tiny parts of the flour react together.
+h03-toaster#5 [21] Under the tray sits a spring that wants to push the tray back up, like a squashed sponge wanting to grow.
+h03-toaster#7 [21] That is why the slot glows red, why dry bread toasts faster, and why the dial sets how dark it gets.
+h03-kettle#2 [19] That is why a kettle boils water faster than a pot on a stove, which also warms the room.
+h03-kettle#7 [22] That is why it clicks off, why it is loud when it boils, and why you should never switch it on empty.
+h03-vacuum#1 [20] A vacuum cleaner pulls crumbs, dust and hair off the floor and keeps them in a bag or a bin.
+h03-vacuum#3 [23] You lower the pressure inside the straw, and the air pressing on the top of your drink pushes it up into your mouth.
+h03-vacuum#3 [20] The air in the room pushes toward the low pressure in the hose, and it carries dust along with it.
+h03-vacuum#4 [21] A spinning brush with stiff bristles flicks the dirt out of the carpet, like a comb lifting crumbs from a rug.
+h03-vacuum#6 [21] The heavy dust is flung out to the wall and falls to the bottom, like mud flying off a spinning wheel.
+h03-induction#4 [21] The metal does not let electricity flow easily, so the swirls rub against it as they move, and rubbing makes heat.
+h03-induction#5 [21] The pan must be made of a kind of metal that a magnet sticks to, such as iron or some steel.
+h03-induction#7 [26] That is why you need a pan a magnet sticks to, why water boils quickly, and why the top cools soon after you lift the pan.

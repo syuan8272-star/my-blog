@@ -1,0 +1,109 @@
+## h18-hydraulic-jack | How can one person lift a whole car with a small jack? | Hydraulic jack
+- A small arm, a huge lift: A garage worker pumps a short handle up and down, and a car slowly rises off the ground. A whole car weighs more than a thousand kilograms. How can a small pump lift it?
+- Liquid cannot be squashed: Liquid, such as oil, cannot be squeezed smaller, unlike air. If you push on it in a closed space, the push goes out in all directions at once. It is like pressing a full water balloon.
+- A small and a big piston: A hydraulic jack has two tubes joined together, a skinny one and a wide one. Each has a plug called a piston. Both are full of oil. You push on the skinny plug, and the wide plug rises.
+- Same push everywhere: The push on the oil is the same in every part of the same size. But a wide plug has a lot more area for the oil to push on. So the same pressure gives a much bigger force on the wide plug.
+- The price to pay: You pay for this gain by moving the small plug a long way to move the big plug a short way. That is why you must pump many times before the car rises a little.
+- Valves hold it: A one way valve lets oil flow to the big tube but never back. So when you lift the handle to pump again, the car does not drop. A release knob lets the oil go back slowly.
+- Putting it all together: Pushing on a small piston makes pressure in the oil, and the oil pushes on a big piston with a much bigger force. You pump many times, because the big piston moves only a little each time. A one way valve holds the car up. That is why brakes and diggers also use oil, and why a jack seems to do magic.
+## h18-thermometer | How does a thermometer know how hot it is? | Glass thermometer
+- Reading the heat: A thermometer in your mouth tells you if you have a fever. A small line of liquid moves up the tube. It seems to read the heat. How does a little tube know how warm you are?
+- Heat makes things grow: Most things get a tiny bit bigger when they get warm. Their tiny bits move around more and need more room. They shrink a little when cooled. This is called thermal expansion.
+- Liquid in a narrow tube: An old style thermometer has a bulb full of liquid connected to a long, very thin tube. When the liquid gets warm, it grows. Since the tube is very narrow, a small growth makes a long climb.
+- Marks on the side: The tube has a scale beside it. People marked where the liquid stands in icy water and in boiling water. Then they divided the space between into equal steps. Those steps are degrees.
+- Digital ones: A digital thermometer has a tiny part whose electrical resistance changes with heat. A chip measures that change and shows a number. It is quick, and has no glass to break.
+- A crooked one, a bend: Some thermometers use a coil of two metals stuck together. The two metals grow by different amounts, so the coil bends. A needle shows how much. Ovens often use this kind.
+- Putting it all together: Most things grow a little when warm. A thermometer uses a liquid in a very thin tube, so the tiny growth becomes a long climb along a scale. Digital ones measure a change in electricity instead. That is why the reading needs a minute to settle, why hot water cannot go in the mouth, and why a fever test is quick.
+## h18-fire-extinguisher | How does a fire extinguisher put out flames so fast? | Fire extinguisher
+- A red can against fire: A tiny red cylinder hangs on the wall. Squeeze the handle and a burst of white spray knocks out a blaze in seconds. How can something so small beat a fire?
+- Fire needs three things: A fire needs fuel to burn, heat to start it, and oxygen from the air. It is called the fire triangle. Take away any one of the three, and the fire goes out.
+- Smothering the flames: Some extinguishers spray foam or powder. It covers the fuel like a blanket and keeps oxygen out. The fire starves of air and stops. It is like putting a lid on a pot of soup.
+- Gas that pushes air away: Other extinguishers hold carbon dioxide. It shoots out very cold and pushes the air away from the fire. It also cools things. It is good for electrical fires because it leaves no mess.
+- Water cools: Water takes away heat, which is why it is good on wood and paper. But water on a grease fire or electrical fire can make it worse. So there are different kinds of extinguisher for different fires.
+- Pushed out by pressure: Inside the can, the extinguishing stuff is pressed by gas. When you squeeze the handle, a valve opens and the pressure pushes the stuff up a tube and out through the nozzle.
+- Remember PASS: The rule is pull the pin, aim low at the base of the fire, squeeze the handle, and sweep side to side. If the fire is big, get out and call for help instead of trying.
+- Putting it all together: Fire needs fuel, heat and oxygen. An extinguisher takes one away by covering the fuel, pushing away the air or cooling the heat. Pressure inside pushes the stuff out when you squeeze the handle. Different fires need different kinds. That is why water must not go on a grease fire, and why you aim at the base.
+## h18-shadow | Why do you have a shadow that follows you around? | Shadow on pavement
+- Your dark copy: On a sunny day, a dark shape of you lies on the ground and copies every move. It gets long in the evening and short at noon. What is this thing that walks with you?
+- Light goes straight: Light travels in straight lines and cannot bend around corners. If something solid is in the way, light stops there. Think of a garden hose of water hitting a big rock. The rock blocks the flow.
+- A shadow is a missing place: Your body blocks the sunlight. The spot behind you gets no direct light, so it looks dark. A shadow is not a thing. It is just the place where light cannot go.
+- Why the size changes: When the sun is low, its rays hit the ground at a flat angle. Your shadow is stretched long, like a torch beam shone on a wall from the side. At noon the rays come from above, so the shadow is short.
+- Soft or sharp edges: A small bright light, like the sun, makes a sharp shadow. A big or many lights make a fuzzy edge, because the light wraps slightly around from different sides. On a cloudy day, shadows nearly vanish.
+- Shadows tell time: A stick in the ground has a shadow that moves as the sun moves across the sky. People used this as a clock, called a sundial. The shadow points to the hour.
+- Eclipses are shadows too: When the moon passes in front of the sun, its shadow falls on Earth. If you stand in it, the day turns dark for a few minutes. That is a solar eclipse.
+- Putting it all together: Light goes in straight lines, and your body blocks some of it. The place behind you that gets no light is your shadow. It is long when the sun is low and short at noon, and sharp when the light is small and bright. That is why shadows vanish on cloudy days, why sundials work, and why an eclipse is just a giant shadow.
+## h18-striking-match | How does rubbing a match on a box make fire? | Safety match
+- A spark from a scratch: Drag a match across the side of the box and a flame appears. Nothing was lit before that. It takes one quick scratch. How does rubbing make fire?
+- Rubbing makes heat: Rub your hands together fast and they get warm. Rubbing, called friction, turns movement into heat. The match head rubbing on the box gets much hotter at one tiny spot.
+- Two special ingredients: The match head has a chemical that gives out oxygen when it gets hot, and a fuel that burns easily. They are mixed together and waiting, like a sleeping fire.
+- The box helps: The striking strip on the box has red phosphorus, a powder that catches fire easily when heated. The scratch heats a small bit of it and it lights.
+- Small fire, bigger fire: The burning bit of phosphorus is hot enough to set the match head alight. The match head burns and its heat lights the wooden stick. That is why it is a chain of small fires.
+- Why safety matches: These matches light only on the special strip, so they do not go off in a pocket. The ingredients are split between the match head and the box. Neither is likely to start a fire alone.
+- A drip of history: Before safety matches, people used matches that could light on almost any rough surface. They were dangerous and could catch fire by accident. Today's version is much safer.
+- Putting it all together: Scratching makes friction, friction makes heat, and heat wakes up the red phosphorus on the strip. That lights the match head, which has fuel and a chemical that gives out oxygen. Then the wood catches fire. That is why the match needs the strip, why a damp match will not light, and why safety matches never go off in a pocket.
+## h18-spring | Why does a spring bounce back after you squash it? | Coil spring
+- The bouncy coil: Push down on a pen's spring and it pushes back up. Let go and it pops to its old shape. A piece of bent metal can be so lively. Why does it bounce back?
+- Metal is made of atoms: Metal is a tight pack of tiny atoms, joined to their neighbours by invisible links. Each atom sits at a comfortable distance from the next one, a bit like beads held together by rubber bands.
+- Squash and stretch: When you squash a spring, you push the atoms a tiny bit closer or pull them apart. They do not like being off their comfortable spots. They push and pull to return to them.
+- Returns to shape: When you let go, the atoms snap back to their resting spots, and the whole spring springs back. This kind of bounce back is called being elastic. Rubber bands are elastic too.
+- A coil spreads the bend: A straight wire barely stretches before it is bent for good. A coil spreads a small twist over a long length of wire, so the whole spring can squash a lot without harm.
+- Push more, push back more: A spring pushes back harder the more you squash it. Twice the squash gives twice the push. That is why a scale with a spring can tell how heavy something is.
+- Too far breaks it: If you stretch or squash a spring too far, the atoms slip to new places and cannot go back. The spring stays bent, or even breaks. That is why springs have a limit.
+- Putting it all together: A spring is a coil of metal whose atoms are held in comfortable places. Squeezing or stretching moves them, and they pull back to the old spots when you let go. The coil shape lets it move a lot. That is why a mattress is bouncy, why a spring scale weighs things, and why a pulled out slinky never fits again.
+## h18-lever | How does a crowbar let you lift something too heavy? | Crowbar lifting a stone
+- A stick that lifts: A long metal bar slipped under a heavy rock lets one person move it with a push. You cannot lift the rock by hand, yet the bar does it easily. How does a stick help?
+- A bar and a pivot: A lever is a bar that turns around a fixed point called the pivot. Rest the bar on a small stone near the rock. The rock sits on one end, and you push down on the other end.
+- Like a seesaw: On a seesaw, a light child far from the middle can balance a heavier child sitting close to the middle. The farther from the pivot, the more turning effect a push has.
+- Long arm, small push: The long end of the bar moves a big distance, while the short end moves only a little. The short end pushes up with a big force. You swap a long, easy push for a short, strong one.
+- No free lunch: You must push down much farther than the rock rises. You get more force, but you pay with more distance. A lever does not give you free energy, it just trades distance for force.
+- Levers are all around: Scissors, bottle openers, wheelbarrows, door handles and even your forearm are levers. The pivot, the load and the push are in different places, but the idea is the same.
+- Putting it all together: A lever is a bar that turns on a pivot. Push on the long side and the short side lifts a heavy load with a strong force. You trade a long push for a strong, short one. That is why a crowbar opens crates, why a door handle is far from the hinge, and why pushing near the hinge of a door is so hard.
+## h18-pulley | How can a few ropes and wheels help you lift a piano? | Pulley system
+- A rope that makes you strong: A worker pulls a rope and a heavy load rises. With a few wheels, a person can raise something that would be too heavy to lift with bare hands. How do ropes and wheels help?
+- One wheel changes direction: A single pulley is a wheel with a groove for a rope. It does not make the load lighter. It only lets you pull down instead of up, which is easier, because you can use your own weight to pull.
+- Add a moving wheel: Hang the load on a second wheel that moves, and loop the rope around it. Now two pieces of rope hold the load. Each rope carries half the weight, so you need only half the pull.
+- More ropes, less pull: With four ropes holding the load, each carries a quarter. You pull with a quarter of the weight. A system of many wheels like this is called a block and tackle.
+- The price of more ropes: To lift the load one metre with four ropes, you must pull four metres of rope. You get strength by giving up distance, just as with a lever. The work you do stays the same.
+- Hidden pulleys: Cranes, elevators, window blinds, flagpoles and gym machines all use pulleys. Old sailing ships used dozens of them, so that a small crew could still handle huge heavy sails in the wind.
+- Putting it all together: A pulley is a wheel that guides a rope. With a moving wheel, several ropes share the weight, so each carries only part of it. You pull less hard, but you must pull more rope. The work is the same. That is why a crane can lift steel beams, why sailors hoisted sails with ease, and why a gym machine feels lighter.
+## h18-glue | Why does glue make two things stick together for good? | Glue bottle
+- Sticky stuff: Put a drop of glue between two pieces of paper and press. After a while, you cannot pull them apart. Glue is just a gooey liquid. How does it hold things together?
+- Surfaces are rough: Even smooth paper or wood has tiny hills and holes when you look closely. Glue is a thin liquid that flows into all of those holes, the way water fills cracks in a pavement.
+- Liquid then solid: The glue then hardens as the water or liquid dries out, or as a chemical reaction sets it. It turns from runny to firm, with the hills and holes locked in. It is like a key in a lock.
+- Molecules pull: Tiny pulls also exist between the glue and the surface, because all matter has small attractions between its tiny bits. Close contact lets these weak pulls add up to a strong hold.
+- Different glues: White school glue dries as water leaves. Super glue sets using water in the air. Two part epoxy hardens when you mix its two tubes. Each kind suits different surfaces.
+- Why some things will not stick: Greasy or dusty surfaces keep the glue from getting close. Some plastics are so slippery that glue cannot hold on at all. That is why people clean and lightly roughen surfaces before they glue them.
+- Putting it all together: Glue flows into tiny holes in two surfaces and then hardens, locking them together. Small pulls between its tiny bits and the surfaces add to the grip. Some glues dry, and some set by a reaction. That is why you should clean things first, why a thin layer works best, and why glue sticks to your fingers.
+## h18-fireworks | What gives fireworks their bang and their colours? | Fireworks display
+- Boom, then bloom: A firework shoots into the night with a whistle, then bursts into a huge ball of colour with a bang. It is a paper shell full of powder and little pellets. How does it work?
+- Gunpowder launches: At the bottom of the shell is a charge of black powder. When lit, it burns so fast it makes a lot of hot gas at once. The gas pushes the shell out of its tube and up into the sky.
+- A delayed fuse: Another fuse burns slowly inside while the shell rises. It is timed so that the shell reaches high in the air before the fuse reaches the main load. Then it bursts.
+- The burst: The main charge in the middle explodes and throws the pellets, called stars, in all directions. They form a sphere. The way they are packed inside decides the shape, like a ring or a heart.
+- Metal makes colour: Each star has a metal salt. When heated, each metal gives out its own colour. Strontium gives red, copper gives blue, barium gives green, and sodium gives yellow.
+- Why the bang: The burst pushes air out so fast that it makes a shock wave, which we hear as a loud bang. Light travels faster than sound, so you see the flash first and hear the boom after.
+- Putting it all together: A launch charge pushes the shell up, and a fuse delays the burst until it is high. The main charge throws out stars that glow in colours set by metal salts. The burst makes the bang. That is why you see a flash before the sound, why shapes depend on packing, and why the colours look so pure.
+## h18-spinning-top | Why does a spinning top stay up when it would fall still? | Spinning top
+- The top that will not fall: A top lying on its side is just a toy. But spin it and it stands on its tip, balanced. When it slows, it wobbles and falls. Why does spinning keep it up?
+- Spinning things resist: A spinning object keeps pointing the same way unless something pushes it hard. The faster it spins, the more it resists being tipped. This is called the gyroscope effect.
+- The mass is whirling: Think of every bit of the top flying round in a circle. Each bit wants to keep going in its own path. To tip the top, you must force all these bits to change their path.
+- Gravity tries to tip it: When the top leans a little, gravity pulls on it. Rather than falling, the top slowly swings around in a circle, like a slow dance. This slow circling is called precession.
+- Friction slows it: The tip rubs on the floor and the air pushes on the top. They take away some spin each second. As it slows, it resists less, wobbles more, and finally it lies down.
+- Bikes do it too: A moving bike wheel is a spinning wheel, and it helps keep the bike upright. Ships and planes use spinning wheels in their gyroscopes to know which way is up.
+- Putting it all together: A spinning object keeps its direction and resists tipping, and the faster it spins, the stronger this is. A leaning top does not fall, but slowly circles. Rubbing and air slow it, so in the end it lies down. That is why a fast top stands so straight, why a bike is steadier when moving, and why a thrown ball spins.
+## h18-guitar-string | How does a plucked string turn into a musical note? | Guitar
+- A string that sings: Pluck a guitar string and it gives a clear note. The string is thin and makes almost no noise alone. Yet the guitar sounds rich and loud. How does a string make music?
+- A shake in the string: Plucking pulls the string to the side and lets go. It snaps back, overshoots and goes back and forth very fast. This fast shake is called a vibration, and it sets the air around moving.
+- Shakes per second: How many times the string shakes each second decides the note. Fast shakes give a high note, and slow shakes give a low note. The count is called the frequency.
+- Tight, short and thin: A tighter string shakes faster, so it sounds higher. A shorter string does too, and so does a thinner one. That is why guitars have thick strings for low notes and thin ones for high notes.
+- Fingers shorten the string: When you press a string against the neck of the guitar, you make the shaking part shorter. The note goes up. Each fret is a step to a higher note.
+- The body is a loudspeaker: A thin string moves little air. It passes its shake to the guitar's wooden body, which is big and hollow. The body shakes too and pushes lots of air, so the sound is much louder.
+- Putting it all together: A plucked string shakes back and forth, and how fast it shakes sets the note. Tight, short or thin strings shake faster and sound higher. The hollow wooden body shakes with the string and moves much more air, making it loud. That is why a tuning peg changes the note, and why a guitar without a body sounds faint.
+## h18-lightning | What makes lightning flash and thunder boom? | Lightning storm
+- Fire from a cloud: In a storm, a bright crooked line flashes from the sky. A moment later, a deep boom shakes the windows. What is lightning, and why does the boom come later?
+- Ice bumps in clouds: Inside a storm cloud, tiny bits of ice and water drops crash into each other as they are tossed up and down. The bumps move tiny electric charges from one piece to another.
+- Charges pile up: Light ice bits carry positive charge to the top. Heavier bits carry negative charge to the bottom. The cloud becomes like a giant battery, with the charges pulling toward each other.
+- The ground joins in: The negative charge at the bottom of the cloud pushes negative charges away from the ground below. The ground becomes positive. Now there is a big difference between cloud and ground.
+- A spark jumps: When the difference gets too big, the air cannot hold it back. A path of charge snaps across the gap, and a huge spark jumps. This is lightning. It heats the air to hotter than the surface of the sun.
+- Hot air goes boom: The heat makes the air around the bolt swell at once, so it pushes out fast like a blast. This shock wave is the thunder. Light is much faster than sound, so you see the flash first.
+- Count the seconds: Count seconds from the flash to the boom. Every three seconds is about one kilometre away. Stay indoors when it is close, and keep away from tall trees and open fields.
+- Putting it all together: Ice bumping in a storm cloud separates charges, building up a huge push between cloud and ground. The air gives way and a giant spark flashes. It heats the air so fast that it booms. Light outruns sound, so you see first and hear later. That is why the delay tells the distance, and why tall points attract the strike.

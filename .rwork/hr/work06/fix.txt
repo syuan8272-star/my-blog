@@ -1,0 +1,159 @@
+
+## h06-disc-brakes5
+At the wheel, the liquid pushes on a piston that is much wider than the one at your pedal. A wider piston gets a bigger push from the same liquid pressure, just as a big hand feels more push than a fingertip in the same water. Your small press becomes a great squeeze on the disc.
+
+## h06-disc-brakes LONG
+2|20|Behind each wheel is a shiny metal disc, about the size of a dinner plate, that spins with the wheel.
+2|19|Next to it sits a clamp called a caliper, which holds flat pads on both sides of the disc.
+2|19|When you brake, the pads squeeze the spinning disc, a bit like pinching a spinning coin between two fingers.
+5|19|At the wheel, the liquid pushes on a piston that is much wider than the one at your pedal.
+5|27|A wider piston gets a bigger push from the same liquid pressure, just as a big hand feels more push than a fingertip in the same water.
+
+## h06-abs-brakes LONG
+1|22|Slam the brakes on a wet road and a wheel can lock, which means it stops turning while the car still slides.
+2|19|Think of pushing a box across the floor, which is harder to start than rolling a ball along it.
+2|22|So the goal is to keep each wheel turning while it slows down, because a turning wheel can still grip the road.
+3|20|If one wheel suddenly slows far more than the others, the computer knows that wheel is about to lock up.
+5|19|On very slippery ground ABS may not make the stop shorter, but it keeps the car under your control.
+
+## h06-car-airbag LONG
+1|19|An airbag is a folded cloth bag hidden inside the steering wheel and in other places in the car.
+1|19|In a bad crash it swells into a big round pillow in a tiny moment, then goes soft again.
+3|23|The powder burns in a flash and makes a great deal of harmless gas, the way a fizzy tablet makes bubbles, only faster.
+3|19|The gas rushes into the folded bag and fills it in less time than a blink of an eye.
+4|20|The bag meets you and spreads the push over a wide part of your body instead of one small spot.
+
+## h06-motorbike3
+A spinning wheel resists being tipped over, just like a spinning top. Fast wheels add a little extra steadiness. They help, though most of the balance comes from the steering. That is also why a faster bike feels more stable than a slow one.
+
+## h06-self-driving-car1
+A self driving car steers, speeds up and brakes without a person doing it. To manage this it has to see the road, understand what it sees, and choose what to do. Just like a driver does. How can a machine do all that?
+
+## h06-car-battery2
+Inside the battery are plates of lead standing in a liquid made of water and acid. The plates and the liquid change each other chemically. That change pushes electricity out of the battery when you turn the key, just as a squeezed water balloon pushes water out when you poke it.
+
+## h06-spark-plug5
+The spark must come just before the piston reaches the top of its squeeze. A computer decides the exact moment. If it is too early or too late, the engine loses power or rattles. It is like clapping exactly in time with a song.
+
+## h06-car-differential1
+When a car turns a corner, the wheels on the outside must travel farther than the wheels on the inside. So they must spin faster. But one engine drives them both through a single shaft. How can one shaft give two wheels different speeds?
+
+## h06-speedometer LONG
+2|19|Count how many turns it makes in one second and you can work out how far the car goes.
+2|20|It is like counting your steps to know how far you walked, if you know the length of a step.
+6|20|The car counts how fast its wheels spin, turns that count into a speed using the size of the wheel.
+6|20|It is also why a car on ice with spinning wheels can show a speed it is not really going.
+
+## h06-bicycle-balance1
+A bicycle stands on two thin tyres, yet a moving rider stays upright. Parked, the same bike topples in a moment. Speed seems to make it steady, as if movement itself held it up. What is the trick?
+
+## h06-bicycle-balance6
+A moving bike stays up because the front wheel steers under any lean and catches it, with a small help from the way the fork is built and from spinning wheels. The rider makes the tiny moves without thinking. That is why a bike cannot stand alone. It is also why going faster feels steadier. It is also why training wheels help a beginner at first.
+
+## h06-regenerative-braking1
+A normal brake turns a moving car's energy into wasted heat. Some cars can save part of it instead. They turn braking into charging, like catching rain in a bucket. How can slowing down fill a battery?
+
+## h06-regenerative-braking3
+When you lift your foot, the car's own speed keeps the wheels spinning. The wheels turn the motor, and the motor now makes electricity. Turning it is hard work, just like pedalling a dynamo uphill. So it slows the car like a gentle brake.
+
+## h06-regenerative-braking5
+Some cars are set so that lifting your foot slows the car strongly. You can then drive mostly with one pedal. The car still has normal friction brakes for hard stops. And for times when the battery is full and cannot take any more.
+
+## h06-parking-sensors1
+When you reverse toward a wall, your car starts to beep faster and faster. It seems to feel the wall without touching it. Small round discs on the bumper do this job. How do they work?
+
+## h06-cats-eyes1
+On dark country roads, small bright spots light up ahead, marking the middle of the road. They have no wires and no batteries. They simply glow when your car's lights hit them, like a mirror catching the sun. How is that possible?
+
+## h06-roundabout1
+At a roundabout, cars go around a circle and leave at their exit. There are no red lights at most of them. Yet traffic keeps moving and there are fewer bad crashes. Why does a simple circle work so well?
+
+## h06-roundabout2
+All cars in a roundabout circle in the same direction, like horses on a merry go round. So no car ever drives straight toward another. The worst kind of crash, a head on one, is simply not possible inside the circle.
+
+## h06-roundabout5
+A normal crossing has many places where paths cross and cars could meet. A roundabout turns them into simple merges, where cars join and leave side by side. Think of streams flowing into a river. Fewer meeting points means fewer crashes.
+
+## h06-car-jack3
+A hydraulic jack has two pistons joined by oil. The pump piston is thin, and the lifting piston is wide. The same pressure on a wide piston gives a much bigger push, just as a wide hand feels more push than a fingertip in the same water. A small push at the handle becomes a large one under the car.
+
+## h06-car-headlights1
+At night, a car's headlights show the road ahead, but they can dazzle people coming the other way. So cars have two beams, a strong main beam and a lower dipped one. How can one lamp give both?
+
+## h06-car-clutch1
+In a manual car, you press the left pedal every time you change gear. Without it, the gears would grind. The pedal works a part called the clutch, which sits between the engine and the gearbox. What does the clutch do?
+
+## h06-car-clutch3
+Think of holding hands with a friend while spinning around. If you grip tightly, your friend spins with you. If you let go, your friend stops. The clutch plates do exactly this, only they use the rub of friction instead of fingers.
+
+## h06-car-clutch5
+Lifting your foot lets the spring push the plates together again, slowly at first. They slip for a moment, then grip. That gentle slipping is what lets the car pull away smoothly, without jerking or stalling. Think of a handshake that tightens by degrees.
+
+## h06-crumple-zone1
+Crash a car and the front folds up like paper. It looks terrible, but it is designed that way. The crumpling protects the people inside. How can a wrecked front help them stay unharmed?
+
+## h06-crumple-zone3
+Folding metal takes a lot of work, and that work uses up the car's motion energy. The front of the car is built to collapse in a planned way, crushing piece by piece, like an accordion. Each fold takes away some of the speed.
+
+## h06-crumple-zone5
+Makers crash cars into walls with test dummies inside. Sensors on the dummies measure the force on heads, chests and legs. They use the results to make the design safer, crash after crash. Each test teaches them where the car could still hurt someone.
+
+## h06-rear-view-mirror4
+Flipping the tab tilts the wedge, so the weak front surface reflection now points at your eyes instead. The silver one points up to the roof. You see a dimmer picture, and the harsh headlights look gentler. You still see the road, only softer.
+
+## h06-car-charger4
+Rapid chargers at motorway stops have a big converter in the charger itself. They send DC straight to the battery. This lets them push in power much faster, often filling most of the battery in a short break, about as long as a meal stop.
+
+## h06-hydrogen-car2
+Hydrogen is stored in strong tanks, as a gas squeezed to very high pressure. The tank is made of tough carbon fibre. Filling takes only a few minutes, much like at a petrol pump. So the driver can be on the road again quickly.
+
+## h06-asphalt-road1
+A road looks like a flat black ribbon, but it is built in layers, like a cake. It has to carry heavy trucks for years, in sun, rain and frost. What lies beneath the top that lets it last so long?
+
+## h06-asphalt-road3
+Next come layers of larger crushed rock packed tightly together. The stones lock against each other, so they do not slide, like bricks in a wall. They also let rainwater drain away, because water left in the road is the road's worst enemy.
+
+## h06-asphalt-road4
+The top layers are called asphalt. It is a mix of small stones and a thick, black, sticky stuff called bitumen, made from oil. The bitumen glues the stones together like jam between biscuits. It is mixed hot and spread while still soft.
+
+## h06-asphalt-road5
+A big heavy roller drives over the hot asphalt and squashes it into a smooth, tight layer. Pressing squeezes out air gaps. A tightly packed road is stronger and lets in less water, like a well rolled piece of dough.
+
+## h06-carburettor1
+Before computers, cars mixed petrol with air using a simple metal part called a carburettor. It had no sensors or electronics. Yet the mix was close enough to run an engine. How did it do that?
+
+## h06-carburettor4
+A tiny tube from a small bowl of petrol opens into the narrow part. The lower pressure pulls petrol up the tube, as you draw a drink up a straw. The fuel mixes with the rushing air as a fine mist.
+
+## h06-car-silencer1
+An engine's exhaust would be as loud as a gunshot, many times a second. Yet a car rolls along with a soft hum. A metal box under the car, the silencer, tames the noise. How can a box make sound smaller?
+
+## h06-car-silencer3
+Inside the silencer are walls with holes and tubes, making the gas zigzag through chambers. Sound waves bounce back and forth inside, and lose energy as they do. Think of a ball bouncing in a small room that slowly stops. Less reaches the outside.
+
+## h06-car-silencer5
+In some silencers, the holes are wrapped in fibre such as glass wool. The fibre soaks up the sound, like a thick curtain muffles a room. The heat of the gas does not bother it, so it lasts for years.
+
+## h06-car-silencer6
+Bursts of gas from the engine make loud pulses, and the silencer forces them through zigzag chambers, tuned spaces that cancel waves, and soft stuffing. The sound loses energy, and what leaves is a gentle hum. That is why a rusty car with a hole in its silencer is so loud. It is also why sports cars rumble. It is also why the pipe stays hot.
+
+## h06-car-air-conditioning1
+On a hot day, cold air blows from the dashboard. Where does the cold come from? The car does not make cold. It moves heat from inside the cabin to the outside, just like a fridge does. How does it move heat?
+
+## h06-car-air-conditioning4
+The gas then goes to a compressor, driven by the engine, which squeezes it. Squeezing heats the gas, like pumping up a bicycle tyre. Now it is much hotter than the outside air, so the heat can flow out into the air.
+
+## h06-remote-car-key1
+Press a button on a small plastic key and the car unlocks from across the car park. There is no wire between them. They talk by radio. How does the car know it is your key and not just any signal?
+
+## h06-reversing-camera1
+When you reverse, a screen on the dashboard shows the view behind the car, even the bit low down that you cannot see over the boot. A small camera at the back does this. How does it get that picture to your dashboard?
+
+## h06-reversing-camera5
+Coloured lines are drawn over the picture to show the path the car will take as you turn the wheel. They also show distances to an obstacle. The computer adds them using the steering sensor, like painted tracks on a toy map.
+
+## h06-reversing-camera LONG
+1|26|When you reverse, a screen on the dashboard shows the view behind the car, even the bit low down that you cannot see over the boot.
+3|21|The lens is very wide so it can see the whole area behind the car, including the ground near the bumper.
+5|20|Coloured lines are drawn over the picture to show the path the car will take as you turn the wheel.
+6|21|A small wide lens camera at the back sends its picture along a wire to the screen whenever you select reverse.

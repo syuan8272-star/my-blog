@@ -1,0 +1,42 @@
+{
+"h20-kite":[
+["Tied to the ground","A kite is a light frame covered with cloth or paper. You hold a string and run into the wind. The kite leaps up and hangs in the sky like a bird. It is heavier than air, and it is tied down. How can a thing held by a string rise instead of fall?"],
+["Wind pushes it up","A kite is tilted a little toward the wind. The wind hits the bottom of the kite and gets pushed downward. In return, the kite is pushed up and back. It is like holding your hand out of a car window, tilted a bit, and feeling it lift."],
+["The string holds it","The string pulls the kite back toward you. The wind pushes the kite away and up. Gravity pulls it down. The kite stops where these three pulls balance, the wind, the string and its weight. That balanced spot is where it floats in the sky."],
+["The tail keeps it steady","Many kites have a long tail. The tail adds a little weight and drag at the back, the way feathers do on an arrow. It keeps the kite pointed up into the wind, with its nose toward the sky. A kite with no tail may spin and dive."],
+["How much wind","More wind gives a stronger push, so the kite climbs higher. But too much wind can tear the kite or snap the string. With no wind, the kite falls. You can run to make your own wind for a moment, which is how you get it started."],
+["Putting it together","A kite is tilted into the wind, so the wind pushes it up and back. The string pulls against that, and the kite stops where all the pushes balance. The tail keeps it facing the right way. That is why kites fly best on breezy days. Running helps start them. A kite without a tail may spin and crash."]
+],
+"h20-3d-printer":[
+["Printing in the air","A normal printer puts ink on a flat sheet of paper. A 3D printer makes a real object you can hold, like a toy or a cup. It builds the thing out of almost nothing. How does it make something solid?"],
+["Start with a design","First someone draws a shape on a computer. The computer cuts the shape into many thin slices, like slices of bread. Each slice is a flat picture. The printer will make these slices one at a time, from the bottom to the top."],
+["Melted plastic string","Most home printers use a long string of plastic called filament. It goes into a hot nozzle and melts. The soft plastic comes out in a thin line, like toothpaste squeezed from a tube. Then it cools and turns hard again."],
+["Moving the nozzle","Small motors move the nozzle left, right, forward and back. The nozzle draws the first slice onto the flat bed, just like a pen drawing on paper. It fills the shape with plastic lines. Then the first layer is done."],
+["Layer on layer","Next the nozzle moves up by a tiny step, or the bed moves down. It draws the second slice on top of the first. The new plastic is still warm, so it sticks to the old layer. Hundreds of layers pile up like pancakes to make the object."],
+["Putting it together","A computer slices a shape into thin layers. The printer melts plastic, moves a nozzle in lines to draw one layer, then steps up and draws the next on top. The layers stick and harden. Thin supports hold any floating parts, and you snap them off at the end. That is why prints show fine lines. Small details take time. Odd shapes are easy."]
+],
+"h20-jukebox":[
+["Music for a coin","In an old diner, you drop a coin in a big glowing box. You press two buttons, and your song starts to play. Somewhere inside, a machine picks the right record out of many. How does it find your song?"],
+["Records in a rack","Inside the box is a stack of black vinyl records, standing on their edges in a rack. Each record has its own place. A code number is written beside each slot. The buttons you press are linked to these code numbers."],
+["Picking a code","When you press a letter and a number, a set of switches moves. This tells the machine which slot holds your record. Later machines did this with a computer chip instead of switches. Either way, the code points to one place in the rack."],
+["The arm picks it","A mechanical arm slides along the rack to the right slot. It grabs the record and lifts it out. It places the record flat on a turntable. Then the arm moves away to make room for the needle."],
+["A needle reads the groove","The record has a long groove that winds in a spiral, like a tiny road. A needle rides in the groove and shakes as it goes over tiny bumps. The shaking is turned into electric signals. Then an amplifier makes them stronger, so the music fills the room."],
+["Putting it together","A jukebox keeps records in a rack with a code for each slot. Pressing buttons tells the machine which slot to use, and an arm lifts the record onto a turntable. A needle reads the groove, and an amplifier makes the sound loud enough for the room. That is why there was a short wait. Records wore out. Modern jukeboxes use digital files."]
+],
+"h20-carousel":[
+["Round and round","On a carousel the painted horses go round in a circle. You feel like something pulls you to the outside. You hold the pole tight. Nothing is grabbing you, yet you feel the pull. What is going on?"],
+["Things go straight","Anything that moves wants to keep going in a straight line. This is called inertia. A ball rolling on a table goes straight until something pushes it. You are the same. Your body wants a straight path, and it does not want to turn."],
+["The ride turns you","The floor and the horse keep pushing you sideways into a circle. The push points toward the middle of the carousel. Without it, you would fly off in a straight line. The pole and the seat give you this push all the time."],
+["The outward feeling","Your body wants to go straight, but the ride keeps turning you. So you feel pressed against the outside of the turn. It feels like a pull toward the outside. It is really your body resisting the turn, like coins sliding to the side of a tray."],
+["Faster or farther","If the carousel spins faster, the push needed is bigger. Riders on the outside horses also go faster, since they travel a bigger circle in the same time. So riders on the outer horses feel a bigger push, and they must hold on tighter."],
+["Putting it together","Your body wants to move in a straight line, but a carousel keeps turning you into a circle. The seat and pole push you toward the middle. You feel this as a pull outward, because your body resists turning. Faster spins and outer horses make the feeling stronger. That is why you hold on. A car leans you sideways in a turn. A spinning ride presses you to the wall."]
+],
+"h20-bumper-cars":[
+["Crash for fun","At a fair, little cars glide around a flat floor and bump into each other. Each car has a long pole going up to the ceiling. There is no gas tank and no big battery. How does a bumper car get its power?"],
+["A pole to the ceiling","The pole touches a metal grid on the ceiling. The grid carries electricity. The pole brings that electricity down into a motor in the car. The pole slides along the grid as the car moves about, like a finger dragging along a wire."],
+["The floor finishes the loop","Electricity needs a full loop to flow, like a race track that has to come back to the start. The floor is made of metal strips that carry the other half of the current. A brush under the car touches the floor. So power flows down the pole and back through the floor."],
+["Low and safe","The electricity used is low, so it is safe for riders to touch. The seat is made of plastic and rubber, where a person sits. A rubber bumper goes all around the car, so the bumps feel soft instead of hard. Nobody gets hurt."],
+["Steering and going","A pedal sets how much power goes to the motor. The steering wheel turns the front wheel, or the whole motor. Because that wheel is free to turn, a bump can spin you around. That is half the fun of the ride."],
+["Putting it together","The ceiling grid and the floor carry two sides of an electric loop. The pole and a brush under the car join the car to both, so current flows through the motor. Rubber bumpers and low voltage keep riders safe. That is why an old style car stops if the pole loses contact. The ceiling sometimes sparks. A bump can spin the car."]
+]
+}

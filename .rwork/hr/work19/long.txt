@@ -1,0 +1,107 @@
+camera-sensor#1 24 | A digital camera is a small dark box with one job: to catch the light from the world and keep it as a photo.
+camera-sensor#2 20 | The lens bends the light from the whole scene so it lands in one small flat spot at the back.
+camera-sensor#4 19 | When you press the button, the shutter, a little door in front of the sensor, opens and then shuts.
+camera-sensor#5 24 | The camera then looks at the neighbors around it and works out the two colors it missed, so every spot gets a full color.
+camera-sensor#6 19 | In a dim room, a long wait collects more light, but anything that moves will smear into a blur.
+camera-sensor#6 19 | In bright sun, a very short wait is enough, and it can freeze a running dog in the air.
+autofocus#2 24 | Light from one tiny point on a flower should come back together at one tiny point, like many people walking to the same door.
+autofocus#2 20 | When the lens is in the right place, they all arrive at the sensor together and the flower looks crisp.
+autofocus#2 22 | When the lens is off, the people spread out into a crowd in the hall, and the flower becomes a soft blob.
+autofocus#3 24 | One way to find the meeting spot is to look at an edge, like the line between a dark coat and a white wall.
+autofocus#4 23 | The size of the gap tells the camera how far to move, and the side the gap leans to tells it which way.
+autofocus#5 22 | Either way the move is smooth and quick, about as fast as a blink, and the quiet kinds are good for video.
+autofocus#6 24 | The camera checks whether light from her face meets exactly on the sensor, by looking for crisp edges or by comparing two small views.
+portrait-blur#1 19 | Big cameras can make a person look crisp while the trees and cars behind turn into soft glowing blobs.
+portrait-blur#2 20 | Anything nearer or farther spreads out into soft round blobs, the way a drop of paint spreads on wet paper.
+portrait-blur#3 22 | Hold up a finger and look with one eye, then the other: the finger jumps sideways more than the wall behind does.
+portrait-blur#4 23 | So it can tell which parts of the map belong to the person and which parts are just the wall and trees behind.
+portrait-blur#6 25 | When you take a portrait of your friend by a garden fence, the phone first compares two views to learn how far each thing is.
+portrait-blur#6 19 | That is why thin wispy hair or the rim of glasses can look odd, where the map guessed wrong.
+film-photo#1 20 | Film is a long strip of plastic with a special coat on one side, about as thin as a hair.
+film-photo#2 19 | When light hits a crystal, it knocks a few of its atoms loose and leaves a tiny secret mark.
+film-photo#3 20 | The picture is in there, but hidden, and it is called the latent image, which just means not yet visible.
+film-photo#4 20 | The liquid finds every marked crystal and turns it into little black specks of silver, like a wet sponge swelling.
+instant-photo#5 21 | In the spots that light marked, the marks catch the dyes and hold them in place, so they stay hidden beneath.
+instant-photo#6 19 | Two rollers squeeze the goo across it, and the goo lets the dyes creep up where no light hit.
+instant-photo#6 22 | A cold room slows the goo down, and a very warm one speeds it up, so the colors can come out different.
+camera-flash#1 19 | A camera flash lights a dark room with a white flash, and it lasts far less than a blink.
+camera-flash#1 20 | Where does so much light come from so suddenly, when a small battery could hardly light a bulb that brightly?
+camera-flash#2 30 | But if you give it a very strong push of electricity, it breaks, and a stream of electricity can suddenly zip through, like a crack of lightning through a cloud.
+camera-flash#3 19 | That is why you hear a rising whine as it charges, and why you must wait a few seconds.
+camera-flash#4 23 | But the power drains out very quickly, in a tiny fraction of a second, so the flash is gone before you can blink.
+camera-flash#5 23 | In a dark room, the dark circle in the middle of your eye, called the pupil, opens wide to let in more light.
+camera-flash#6 22 | When you press the button, all the power rushes through a tube of gas and makes a short, very bright white flash.
+camera-flash#6 24 | The flash can need a few seconds to be ready again, and far away things stay dark because the light fades as it travels.
+lcd-screen#1 22 | A flat LCD television shows a picture made of millions of tiny dots, and each dot can be any color at all.
+lcd-screen#3 28 | If you mix red, green and blue light in different amounts, you can make any color: a bit of each looks white, and red plus green looks yellow.
+lcd-screen#4 21 | Behind each window sits a drop of special liquid crystal, with tiny rods that can turn, like a field of pencils.
+lcd-screen#5 20 | So a gate can be shut, wide open, or anywhere in between, like a door you open just a crack.
+oled-screen#2 25 | The middle layers are made of a special stuff that is built from carbon, the same kind of material that is in your own body.
+oled-screen#4 20 | On a screen with a lamp behind it, some glow always leaks through the black, and the black looks gray.
+oled-screen#5 25 | Since there is no lamp and no thick box behind the dots, the whole screen can be as thin as a few sheets of paper.
+oled-screen#5 19 | Plastic can bend without snapping, which is how some phones can fold in half or curl around a corner.
+oled-screen#6 19 | Where the sky is black, the dots are off, so the black is deep and the stars shine bright.
+e-reader-ink#3 22 | Put a charge on the glass just above a capsule, and the specks that are pulled by it float to the top.
+e-reader-ink#5 23 | Once the specks have floated where they are needed, they stay there, like sand that has settled at the bottom of a jar.
+e-reader-ink#5 19 | It sips a little battery only at the moment you turn the page and the specks have to move.
+video-projector#1 28 | A projector is a small box, not much bigger than a loaf of bread, yet it can throw a picture on a wall as wide as a door.
+video-projector#2 25 | Spreading it out is like pouring a cup of juice into a big bathtub: it gets thin, and dim, unless you start with a lot.
+video-projector#3 20 | It blocks some of the light and lets other light through, so the beam carries the shape of the picture.
+video-projector#4 22 | To add color, some projectors spin a small wheel with red, green and blue pieces of glass in front of the light.
+video-projector#4 20 | Other projectors use three chips, one for each color, and then combine the three beams into one before the lens.
+video-projector#5 19 | At the front, a lens bends the light so that it spreads out wider and wider as it travels.
+video-projector#5 25 | The tiny picture grows into a huge one on the wall, like a shadow that gets bigger the farther your hand is from the lamp.
+video-projector#6 19 | The lamp makes strong white light, and it shines through or off a small chip that holds each picture.
+video-projector#6 22 | In a bright room, the weak light is washed out, so you need a dark room, and a faraway screen looks dimmer.
+crt-tv#2 26 | All the air is pumped out of the bottle, so that the specks can fly straight, just as a ball rolls well on an empty road.
+crt-tv#3 20 | The inside of the wide front glass is painted with thousands of tiny dots of a special stuff called phosphor.
+crt-tv#3 19 | When the beam hits a dot, that dot glows for a moment, like a glow stick being flicked on.
+crt-tv#4 24 | They swing it across the screen to one side, then the other, then down a little, like your eyes reading lines of a book.
+crt-tv#6 19 | That is why the TV had to be so deep, and why it could make a faint high hum.
+touchscreen#1 19 | When you tap a phone, it knows exactly where your finger landed, even in a crowd of tiny icons.
+touchscreen#2 23 | You may have felt this when you walk across a carpet in socks and then get a tiny zap from a door handle.
+touchscreen#2 20 | Your skin is a good partner for electricity because it is a little bit wet inside, and water carries charge.
+touchscreen#3 19 | Under the glass lies a grid of very thin wires, so thin and clear that you cannot see them.
+touchscreen#4 21 | When your finger comes close to the glass, it steals a tiny bit of charge from the field near the spot.
+touchscreen#5 23 | A woolly glove or a plastic pen does not carry charge the way your skin does, so it does not change the field.
+touchscreen#6 23 | A plain glove or a plastic stick changes nothing, and a drop of water can confuse the screen, because water carries charge too.
+remote-control#1 21 | A TV remote can change the channel from across the room, and there is no wire joining it to the TV.
+remote-control#2 20 | It shines light that your eyes cannot see, just like a dog whistle makes a sound that people cannot hear.
+remote-control#2 23 | Point the remote at a phone camera and press a button, and you will see a small purple flash on the phone screen.
+remote-control#3 24 | When you press one, the remote blinks the invisible light on and off very fast, in a special pattern of short and long flashes.
+remote-control#3 21 | It is a lot like Morse code, or like knocking on a door in a secret way only your friend knows.
+remote-control#5 21 | That is why you must aim the remote at the TV, and why a hand held over the front stops it.
+loudspeaker#1 22 | So how can a box of wire and paper make the air wiggle in exactly the way that sounds like a song?
+loudspeaker#2 19 | When you pluck a guitar string, the air next to it is pushed and then pulled, again and again.
+loudspeaker#2 20 | When the ripple reaches your ear, it pushes on a thin skin inside, and your brain hears it as sound.
+loudspeaker#3 22 | Inside the speaker is a coil, which is a long thin wire wound into a circle, and a strong magnet close by.
+loudspeaker#4 19 | A song sends electricity that goes up and down, up and down, in the same pattern as the music.
+loudspeaker#5 21 | A small cone can wiggle very fast but moves only a little air, so it makes high sounds like a bird.
+loudspeaker#5 22 | Many speakers hold both a big one and a small one for this reason, one for low notes and one for high.
+loudspeaker#6 21 | The coil shakes the paper cone, and the cone pushes and pulls the air, making the same wiggles as the music.
+microphone#2 21 | When your voice pushes on the air, the air pushes on the sheet, and the sheet moves gently in and out.
+microphone#3 20 | In one kind of microphone, the sheet moves a coil of wire near a magnet, like a speaker run backward.
+microphone#3 21 | In another kind, the sheet moves close to a metal plate, and the small change in the gap changes the electricity.
+microphone#6 19 | The sheet moves a coil or a plate, and that makes a small electric signal that copies the sound.
+microphone#6 20 | If you point the microphone at the speaker, the speaker's sound goes around and around again, making a loud squeal.
+noise-cancelling#6 19 | The speaker plays that wave, and when the noise and its opposite meet at your ear, they cancel out.
+vinyl-record#1 20 | Look closely and you can see one long groove that curls round and round like the path of a snail.
+vinyl-record#2 20 | It wiggles from side to side, and a bit up and down, in tiny ways that your eyes cannot see.
+vinyl-record#5 20 | The shaking needle moves a tiny magnet near a coil of wire, and that makes a very weak electric signal.
+gramophone#3 24 | As the record spun, the wiggles in the groove wall shook the needle from side to side, like a car on a bumpy road.
+gramophone#3 20 | But it was very weak, far too small to hear if you just held the needle up to your ear.
+gramophone#4 21 | The needle was joined to a thin round sheet called a diaphragm, a lot like the skin of a tiny drum.
+gramophone#5 20 | The horn then guides the shaking to spread out smoothly into the room, so more air is moved than before.
+gramophone#6 19 | A needle in the groove shakes with the wiggles of the music, and that shaking moves a thin sheet.
+gramophone#6 25 | That is why old players needed winding, why the sound came out of a big horn, and why you could not turn the volume up.
+acoustic-guitar#2 25 | The string is thin, like a piece of thread, so it pushes very little air and makes only a faint sound when it is alone.
+acoustic-guitar#4 20 | The bridge is glued to the thin wooden top of the guitar, so it passes the shaking into the wood.
+acoustic-guitar#4 23 | A wide board is much bigger than a thin string, so it pushes a lot more air, like a paddle does in water.
+acoustic-guitar#5 20 | It works a bit like the body of a drum, where the air in the drum helps make the boom.
+acoustic-guitar#7 20 | Its shaking goes through the bridge into the thin wooden top, which is wide and pushes a lot of air.
+electric-guitar#2 23 | A pickup is a little magnet with a lot of very thin wire wound round and round it, like thread on a spool.
+electric-guitar#3 21 | When a steel string shakes near the magnet, it pulls and pushes the magnet's invisible field in time with its swing.
+electric-guitar#3 21 | So the signal goes up and down in the very same pattern as the shaking string, and it is a copy.
+electric-guitar#5 20 | Little boxes on the floor, called pedals, can change the shape of the signal before it goes to the amplifier.
+electric-guitar#5 21 | The string plays just the same, but you change the electric signal, so the same string can sound like many things.
+electric-guitar#6 22 | An electric guitar with no amplifier is very quiet, and nylon strings do not work, because magnets do not pull on them.

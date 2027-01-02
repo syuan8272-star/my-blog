@@ -1,0 +1,49 @@
+@ h04-thermometer
+# A number for your fever
+A digital thermometer shows a number when you put it under your tongue. If the number is about 37 degrees Celsius, you are fine. If it is much higher, you have a fever. There is no liquid in it and no glass. How can a little stick with a screen know how hot your body is?
+# Things swell when warm
+Most things grow a tiny bit when they get warm. They shrink when they get cold. Think of a balloon left in a hot car. It gets puffier. Metal, glass, and liquids do this too. The change is very small, so you cannot see it. But it is always the same for the same heat. That is the secret idea behind every thermometer.
+# The old glass tube
+The old kind of thermometer was a thin glass tube with a bulb at the bottom. The bulb held a silvery liquid, or colored alcohol. Warm liquid swells, and it has nowhere to go but up the narrow tube. Like juice rising in a straw, it climbs higher and higher. The hotter the room, the higher the liquid goes.
+# Numbers on the side
+Along the tube, there are lines and numbers. A doctor or a parent checks where the top of the liquid stops. If it stops at the line labeled 37, the heat is about 37 degrees. Each little line is a small step in heat. The tube is thin, so even a tiny swelling of liquid climbs far enough to read.
+# The electric kind
+A digital thermometer has no liquid. At its tip sits a tiny part that lets electricity pass more easily when it is warm. Warm it, and the flow changes a little. A small chip inside the stick measures this flow. It does the math in a flash. Then it shows a number on the screen.
+# Why you wait a moment
+The tip must become as warm as your body first. Heat flows slowly from your mouth into the metal tip. It is like warmth spreading into a cold spoon in hot soup. At first, the number is low and climbs upward. When the tip stops getting warmer, the number stops too. Then the thermometer beeps.
+# Putting it all together
+You feel hot, so you put the thermometer under your tongue. The metal tip warms up from your body. The small part inside changes how electricity flows through it. The chip measures the change and turns it into a number. After a little while, it beeps. If the screen says about 39, you have a fever. Then you should stay home and rest.
+@ h04-pendulum-clock
+# A swing that counts seconds
+A pendulum clock is a tall clock with a rod that swings back and forth. Tick, tock, tick, tock. Each swing is the same length of time. The swing never gets faster and never gets slower. Because of that steady swing, the hands around the clock face can move at exactly the right speed. How does a swinging rod keep time so well?
+# The swinging pendulum
+The pendulum is a rod with a heavy disc at the bottom. It hangs from a hook at the top and swings like a child on a swing. Give it a push and it sways from side to side. It goes out, slows down, stops for a blink, and comes back. Each trip out and back takes the same amount of time.
+# Swing time and length
+A long pendulum swings slowly, and a short one swings fast. The length decides how long a swing takes. Surprisingly, how far it swings does not matter much, and how heavy it is does not matter either. A pendulum about one meter long takes about one second to swing one way. Clock makers choose the length to get the right tick.
+# The falling weight
+The pendulum would stop because of friction, which is the rubbing that slows everything down. So the clock needs a push. The push comes from a heavy weight hanging from a chain. The weight wants to fall, like a stone. It pulls on a string wrapped around a wheel. The slow fall of the weight gives the clock its power.
+# The escapement
+But if the weight fell freely, it would drop all at once. The escapement is a little rocker shaped like an anchor. It sits on top of a toothed wheel. With each swing of the pendulum, the anchor lets one tooth slip past, and then catches the next. The wheel moves one step, and the anchor gives the pendulum a tiny push.
+# Gears turn the hands
+The toothed wheel is connected to other wheels, called gears. Each gear has teeth that fit into the next one. The sizes are chosen with care. One gear turns once for every sixty steps. The next turns once for every sixty of those. The gears are linked to the hands. So the minute hand and the hour hand move at the right speed.
+# Winding it up
+Every day or week, someone must wind the clock. Winding lifts the heavy weight back up to the top, using a key or a chain. The weight has stored energy, the way a ball on a high shelf is ready to fall. As it slowly sinks, it gives the clock its energy again. Without winding, the weight sits on the bottom and the clock stops.
+# Putting it all together
+In a hallway stands a tall clock. Its heavy weight sinks slowly. The weight turns a toothed wheel, but the escapement lets only one tooth pass with each swing. Tick, then tock. Each step gives the pendulum a tiny push so it keeps swinging. The gears turn the hands at the right speed. Once a week, someone lifts the weight back up to the top.
+@ h04-mirror
+# The other you in the glass
+You walk up to a mirror and there you are. You wave, and the other you waves back. It looks like a window into another room. But the room is not real. There is only a flat piece of glass. How can a flat piece of glass show a whole copy of you?
+# Light bounces off you
+You can see yourself because light bounces off you. The light comes from the sun or a lamp, and it hits your face. Some of it bounces off and flies in every direction. The bounced light goes into your eyes, and you see things. It works like this for a tree, a ball, and for your own face too.
+# A smooth shiny back
+A mirror is a piece of glass. On its back is a thin layer of shiny metal. The glass is very flat and smooth. The metal layer is smooth too. Its bumps are much smaller than a speck of dust. The glass in front protects the metal from scratches.
+# Bouncing like a ball
+Throw a ball at a wall from an angle. It bounces off at the same angle, on the other side. Light does the same thing on a smooth surface. Light from your nose hits the mirror and bounces back to your eye. Every part of your face does this. All the beams stay in order, so they make a neat picture.
+# Why the picture looks behind
+Your brain thinks light always travels in straight lines. The bounced light seems to come from behind the glass. So your brain draws a line back, straight through the mirror. It decides that the you that you see stands behind it. That other you is as far behind the glass as you are in front. Step back, and it steps back too.
+# Left and right
+The you in the mirror faces you. The mirror flips front and back. It does not really swap left and right. Raise your right hand. The picture raises a hand on the same side of the glass. But the picture faces you, so it seems to be its left hand. Words look backwards for this reason.
+# A wall is no mirror
+A white wall also bounces light. But a wall is bumpy if you look very close. Each bump sends light to a different place. The beams scatter, like marbles thrown on a rough floor. The light is not kept in order, so no picture forms. That is why a smooth mirror shows you, and a rough wall does not.
+# Putting it all together
+You stand in front of the bathroom mirror. A lamp lights your face, and light bounces from you toward the glass. The shiny back layer is so smooth that every beam bounces off at the same angle. The beams keep their order. They reach your eyes. Your brain follows them back in a straight line. So it sees you standing behind the glass, just as far away as you are in front.

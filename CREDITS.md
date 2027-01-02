@@ -11064,3 +11064,71 @@ File:Hooded dryer for hair drying at hair salon, from 2010s.jpeg: Pittigrilli
 derivative work: Pittigrilli | https://commons.wikimedia.org/wiki/File:Hooded_dryer_for_infrared_hair_drying_at_hair_salon_-_shown_from_three_perspectives.jpg | CC BY-SA 3.0 |
 | how/h03-hairdryer-3 | Electrical news and engineering (1922) (14758962836).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Electrical_news_and_engineering_(1922)_(14758962836).jpg | No restrictions |
 | how/h03-hairdryer-4 | Marakkanam Salt Pans.JPG | Dey.sandip | https://commons.wikimedia.org/wiki/File:Marakkanam_Salt_Pans.JPG | CC BY 3.0 |
+| how/h03-hairdryer-6 | HITACHI HAIR DRYER HD-1650.jpg | Dinkun Chen | https://commons.wikimedia.org/wiki/File:HITACHI_HAIR_DRYER_HD-1650.jpg | CC BY-SA 4.0 |
+| how/h03-blender | Splashscreen Blender 4.2 LTS – Gold (8000×4500).png | Datei: Blender-Studio
+Kleine Anpassungen (wie Auflösung)+Rendering: PantheraLeo1359531 😺 (talk) | https://commons.wikimedia.org/wiki/File:Splashscreen_Blender_4.2_LTS_%E2%80%93_Gold_(8000%C3%974500).png | CC BY 4.0 |
+| how/h03-smoke-4 | Heimrauchmelder.jpg | No machine-readable author provided. Nordelch assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Heimrauchmelder.jpg | CC BY-SA 3.0 |
+| how/h03-ricecooker-3 | Steam-boiling green asparagus.jpg | W.carter | https://commons.wikimedia.org/wiki/File:Steam-boiling_green_asparagus.jpg | CC0 |
+| how/h03-dryer-3 | The Art of Science 2018 finalists (27870917398).jpg | Oak Ridge National Laboratory | https://commons.wikimedia.org/wiki/File:The_Art_of_Science_2018_finalists_(27870917398).jpg | CC BY 2.0 |
+| how/h03-thermostat-2 | Bobina Bimetálica termostato.jpg | Shorenster | https://commons.wikimedia.org/wiki/File:Bobina_Bimet%C3%A1lica_termostato.jpg | CC BY-SA 3.0 |
+| how/h03-thermostat-3 | Bimetallic strip from RA-20 overload relay.JPG | Dmitry G | https://commons.wikimedia.org/wiki/File:Bimetallic_strip_from_RA-20_overload_relay.JPG | CC BY-SA 3.0 |
+| how/h03-dryer-4 | Home clothes dryer outside vent showing 3 flaps back side.png | Vick648 | https://commons.wikimedia.org/wiki/File:Home_clothes_dryer_outside_vent_showing_3_flaps_back_side.png | CC BY-SA 4.0 |
+| how/h03-blender-2 | BgeCarSc.jpg | ? | https://commons.wikimedia.org/wiki/File:BgeCarSc.jpg | GPL |
+| how/h03-smoke-5 | System Sensor 6500 Beam Smoke Detector.jpg | Dunn17 | https://commons.wikimedia.org/wiki/File:System_Sensor_6500_Beam_Smoke_Detector.jpg | CC0 |
+| how/h03-drip | Moka Express sideview.png | photograph by Hans Chr. R., derivative work by Saibo | https://commons.wikimedia.org/wiki/File:Moka_Express_sideview.png | CC BY-SA 3.0 |
+| how/h03-thermostat-4 | Thermostat-fuer-Infrarotheizung.jpg | Infrarotheizung kaufen - Thomas Schirmer | https://commons.wikimedia.org/wiki/File:Thermostat-fuer-Infrarotheizung.jpg | CC BY-SA 4.0 |
+| how/h03-thermostat-6 | Digital thermostat wall.JPG | Dvortygirl | https://commons.wikimedia.org/wiki/File:Digital_thermostat_wall.JPG | CC BY-SA 3.0 |
+| how/h03-espresso | Rocket silver metal espresso machine on table.jpg | HungryHuy | https://commons.wikimedia.org/wiki/File:Rocket_silver_metal_espresso_machine_on_table.jpg | CC BY 2.0 |
+| how/h03-espresso-2 | Cobalt ray-tracing, high-end coffee tamper.jpg | Greg L at English Wikipedia | https://commons.wikimedia.org/wiki/File:Cobalt_ray-tracing,_high-end_coffee_tamper.jpg | CC BY-SA 3.0 |
+| how/h03-espresso-3 | Espresso Technic Kazempour - disassembled La Cimbali espresso machine with copper boiler and pipes.jpg | Espresso Technic Kazempour | https://commons.wikimedia.org/wiki/File:Espresso_Technic_Kazempour_-_disassembled_La_Cimbali_espresso_machine_with_copper_boiler_and_pipes.jpg | CC BY-SA 4.0 |
+| how/h03-blender-3 | Blender-blades.jpg | HAL-Guandu | https://commons.wikimedia.org/wiki/File:Blender-blades.jpg | CC BY-SA 4.0 |
+| how/h03-robotvac-7 | Robot vacuum in charge dock (176405578).jpg | Kai Hendry from Singapore, Malaysia | https://commons.wikimedia.org/wiki/File:Robot_vacuum_in_charge_dock_(176405578).jpg | CC BY 2.0 |
+| how/h03-espresso-4 | Wigomat-espresso-kaffeemaschine.jpg | Acosta.eu | https://commons.wikimedia.org/wiki/File:Wigomat-espresso-kaffeemaschine.jpg | CC BY-SA 3.0 |
+| how/h03-espresso-5 | Pulling a triple espresso shot with a naked portafilter.jpg | massage-techniques | https://commons.wikimedia.org/wiki/File:Pulling_a_triple_espresso_shot_with_a_naked_portafilter.jpg | CC BY-SA 2.0 |
+| how/h03-ceilingfan | Ventilatore a soffitto (3).png | Antonio Mette | https://commons.wikimedia.org/wiki/File:Ventilatore_a_soffitto_(3).png | CC BY-SA 4.0 |
+| how/h03-espresso-6 | Crema Gourmet Espresso Bar Downtown Miami.jpg | Phillip Pessar | https://commons.wikimedia.org/wiki/File:Crema_Gourmet_Espresso_Bar_Downtown_Miami.jpg | CC BY 2.0 |
+| how/h03-blender-6 | Old Osterizer blender parts - lid and pitcher.jpg | Infrogmation | https://commons.wikimedia.org/wiki/File:Old_Osterizer_blender_parts_-_lid_and_pitcher.jpg | CC BY-SA 4.0 |
+| how/h03-waterheater | Heatingsystem for wood.jpg | Boatbuilder | https://commons.wikimedia.org/wiki/File:Heatingsystem_for_wood.jpg | CC BY-SA 3.0 |
+| how/h03-dryer-5 | Lehorgailua-115.jpg | Luistxo | https://commons.wikimedia.org/wiki/File:Lehorgailua-115.jpg | CC BY-SA 4.0 |
+| how/h03-waterheater-2 | Cutaway diagram of an electric water heater.jpg | Apfel's Systems and Electric Heating | https://commons.wikimedia.org/wiki/File:Cutaway_diagram_of_an_electric_water_heater.jpg | Public domain |
+| how/h03-ricecooker-4 | Meshi 001.jpg | Ocdp | https://commons.wikimedia.org/wiki/File:Meshi_001.jpg | CC0 |
+| how/h03-drip-2 | Trojan Room coffee pot xcoffee.png | Quentin Stafford-Fraser | https://commons.wikimedia.org/wiki/File:Trojan_Room_coffee_pot_xcoffee.png | CC BY-SA 3.0 |
+| how/h03-drip-3 | Coffee percolator & accoutrements.jpg | Matthew Dawkins | https://commons.wikimedia.org/wiki/File:Coffee_percolator_%26_accoutrements.jpg | CC BY 2.0 |
+| how/h03-waterheater-3 | Askoheat 3 kW electric water heater.jpg | Phiarc | https://commons.wikimedia.org/wiki/File:Askoheat_3_kW_electric_water_heater.jpg | CC BY-SA 4.0 |
+| how/h03-waterheater-4 | Catalogue and price list- Page volunteer and monarch steam and hot water heating boilers and specialties (1916) (14594226047).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Catalogue_and_price_list-_Page_volunteer_and_monarch_steam_and_hot_water_heating_boilers_and_specialties_(1916)_(14594226047).jpg | No restrictions |
+| how/h03-humidifier | Furnace humidifier.jpg | Needforspeed888 | https://commons.wikimedia.org/wiki/File:Furnace_humidifier.jpg | CC0 |
+| how/h03-dehumidifier | Maytag dehumidifier1.jpg | Dchristle at English Wikipedia | https://commons.wikimedia.org/wiki/File:Maytag_dehumidifier1.jpg | Public domain |
+| how/h03-pressurecooker | Pressure cooker.jpg | ? | https://commons.wikimedia.org/wiki/File:Pressure_cooker.jpg | CC BY-SA 3.0 |
+| how/h03-airfryer | Tabletop convection oven.jpg | Bagoto | https://commons.wikimedia.org/wiki/File:Tabletop_convection_oven.jpg | CC BY-SA 4.0 |
+| how/h03-ledbulb | LED filament lamp.png | Henk.muller at English Wikipedia | https://commons.wikimedia.org/wiki/File:LED_filament_lamp.png | CC BY-SA 3.0 |
+| how/h03-disposal | Waste disposer.JPG | Flammingo | https://commons.wikimedia.org/wiki/File:Waste_disposer.JPG | CC BY-SA 3.0 |
+| how/h03-lavalamp | Lava lamps (16136876840).jpg | Dean Hochman from Overland Park, Kansas, U.S. | https://commons.wikimedia.org/wiki/File:Lava_lamps_(16136876840).jpg | CC BY 2.0 |
+| how/h03-garagedoor | Garage door opener.jpg | Oleg Alexandrov 21:31, 9 February 2008 (UTC) | https://commons.wikimedia.org/wiki/File:Garage_door_opener.jpg | Public domain |
+| how/h03-remote | Television remote control - black 01.jpg | Dmitry Makeev | https://commons.wikimedia.org/wiki/File:Television_remote_control_-_black_01.jpg | CC BY-SA 4.0 |
+| how/h03-slowcooker | Crock pot.jpg | Janine from Mililani, Hawaii, United States | https://commons.wikimedia.org/wiki/File:Crock_pot.jpg | CC BY 2.0 |
+| how/h03-canopener | Empty tin can2009-01-19.jpg | Sun Ladder | https://commons.wikimedia.org/wiki/File:Empty_tin_can2009-01-19.jpg | CC BY-SA 3.0 |
+| how/h03-scale | Balance à tabac 1850.JPG | Photographie personnelle User:Poussin jean | https://commons.wikimedia.org/wiki/File:Balance_%C3%A0_tabac_1850.JPG | CC BY-SA 3.0 |
+| how/h03-blanket | Electricblanket.jpg | Limetolime at English Wikipedia | https://commons.wikimedia.org/wiki/File:Electricblanket.jpg | Public domain |
+| how/h03-sewing | Lockstitch - Anthony Atkielski.png | Agateller (Anthony Atkielski) | https://commons.wikimedia.org/wiki/File:Lockstitch_-_Anthony_Atkielski.png | Public domain |
+| how/h03-breadmaker | Breadmaker 7988.jpg | Ashley Pomeroy | https://commons.wikimedia.org/wiki/File:Breadmaker_7988.jpg | CC BY-SA 4.0 |
+| how/h03-heater | Carbon heater.jpg | aquila2664 | https://commons.wikimedia.org/wiki/File:Carbon_heater.jpg | CC BY 2.5 |
+| how/h03-juicer | Karottensaft.JPG | Claus Ableiter | https://commons.wikimedia.org/wiki/File:Karottensaft.JPG | CC BY-SA 3.0 |
+| how/h03-icemaker | Grimsby Ice Factory - Slab Ice - geograph.org.uk - 1191556.jpg | David Vinter | https://commons.wikimedia.org/wiki/File:Grimsby_Ice_Factory_-_Slab_Ice_-_geograph.org.uk_-_1191556.jpg | CC BY-SA 2.0 |
+| how/h03-flashlight | MagLiteFlashlight.jpg | KMJ, Nordelch | https://commons.wikimedia.org/wiki/File:MagLiteFlashlight.jpg | CC BY-SA 3.0 |
+| how/h03-pedometer | Pedometer-OA 3045-IMG 3553.JPG | Rama | https://commons.wikimedia.org/wiki/File:Pedometer-OA_3045-IMG_3553.JPG | CC BY-SA 3.0 fr |
+| how/h03-motionlight | Motion detector.jpg | CHG | https://commons.wikimedia.org/wiki/File:Motion_detector.jpg | Public domain |
+| how/h03-codetector | Carbon monoxide detector 1 2018-03-01.jpg | FASTILY | https://commons.wikimedia.org/wiki/File:Carbon_monoxide_detector_1_2018-03-01.jpg | CC BY-SA 4.0 |
+| how/h03-speaker | Man at Dundas subway station, Toronto, 2008-05-06.jpg | Radomianin | https://commons.wikimedia.org/wiki/File:Man_at_Dundas_subway_station,_Toronto,_2008-05-06.jpg | CC BY-SA 4.0 |
+| how/h03-thermometer | CelsiusKelvinThermometer.jpg | Martinvl | https://commons.wikimedia.org/wiki/File:CelsiusKelvinThermometer.jpg | CC BY-SA 3.0 |
+| how/h04-zipper | Coil plastic and metal zippers.jpg | Woodbine9 | https://commons.wikimedia.org/wiki/File:Coil_plastic_and_metal_zippers.jpg | CC BY-SA 4.0 |
+| how/h04-velcro | Velcro Hooks.jpg | Alexander Klink | https://commons.wikimedia.org/wiki/File:Velcro_Hooks.jpg | CC BY 3.0 |
+| how/h04-lock-key | Solex 99 30 padlock with keys (DSCF2659).jpg | Trougnouf | https://commons.wikimedia.org/wiki/File:Solex_99_30_padlock_with_keys_(DSCF2659).jpg | CC BY 4.0 |
+| how/h03-doorbell | Doorbell.JPG | Albertyanks  Albert Jankowski | https://commons.wikimedia.org/wiki/File:Doorbell.JPG | Public domain |
+| how/h04-ballpoint | 03-BICcristal2008-03-26.jpg | Trounce | https://commons.wikimedia.org/wiki/File:03-BICcristal2008-03-26.jpg | CC BY 3.0 |
+| how/h04-toilet | Toilet photo.jpg | Amin | https://commons.wikimedia.org/wiki/File:Toilet_photo.jpg | CC BY-SA 4.0 |
+| how/h04-scissors | Standard household scissors.jpg | Doggerelblogger | https://commons.wikimedia.org/wiki/File:Standard_household_scissors.jpg | CC BY-SA 4.0 |
+| how/h04-bulb | Gluehlampe 01 KMJ.png | KMJ, alpha masking by Edokter | https://commons.wikimedia.org/wiki/File:Gluehlampe_01_KMJ.png | CC BY-SA 3.0 |
+| how/h04-led | RBG-LED.jpg | PiccoloNamek | https://commons.wikimedia.org/wiki/File:RBG-LED.jpg | CC BY-SA 3.0 |
+| how/h04-candle | LA2 Skultuna kontorsljusstake.jpg | LA2 | https://commons.wikimedia.org/wiki/File:LA2_Skultuna_kontorsljusstake.jpg | CC BY-SA 3.0 |
+| how/h04-umbrella | M0354 000727-005 1.jpg | MONNIN Jacques | https://commons.wikimedia.org/wiki/File:M0354_000727-005_1.jpg | CC BY-SA 3.0 |
+| how/h04-safety-pin | Safety Pin.jpg | Haragayato | https://commons.wikimedia.org/wiki/File:Safety_Pin.jpg | CC BY-SA 3.0 |

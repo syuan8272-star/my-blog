@@ -63,10 +63,10 @@ async function doOne(p) {
       }
     }
   } catch (e) { fails.push(`${p.slug}\tcover\t${e.message}`); console.log('fail', p.slug, e.message); }
-  for (const [k, s] of p.slides.entries()) {
+  for (const [k, s] of [].entries()) { // shortcut: slides carry no pictures any more, covers only
     const name = `${p.slug}-${k + 1}`;
     if (existsSync(out + name + '.jpg')) continue;
-    try { if (!s.q) continue; const f = await search(s.q, used); await save(name, f.i.thumburl || f.i.url); used.add(f.t); credit(name, f.t.replace('File:', ''), f.i.extmetadata || {}, f.i.descriptionurl); }
+    try { const f = await search(s.q, used); await save(name, f.i.thumburl || f.i.url); used.add(f.t); credit(name, f.t.replace('File:', ''), f.i.extmetadata || {}, f.i.descriptionurl); }
     catch (e) { fails.push(`${name}\t${e.message}`); console.log('fail', name, e.message); }
     await sleep(50);
   }

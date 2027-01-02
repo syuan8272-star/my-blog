@@ -1,0 +1,150 @@
+@ h04-glasses
+# Fixing blurry eyes
+Some people see the world as a fuzzy smudge. Far away signs look like blobs. Then they put on glasses, and everything snaps into sharp lines. The glass did not change the world. It changed how light gets to the eye. How can two clear pieces of glass make blurry things clear?
+# The eye is a camera
+An eye works like a camera. Light from a tree enters through a clear front window. Then it passes through a small lens inside. The lens bends the light. It makes the light meet at one point on the back wall of the eye, called the retina. The retina sends a message to the brain. The brain sees a picture.
+# When the picture misses
+In a blurry eye, the lens bends light a bit too much or too little. The light meets in front of the back wall, or behind it. By the time it reaches the retina, it is spread into a blob. Each point of the tree becomes a fuzzy circle, like a drop of paint on wet paper. The brain sees a smudge.
+# A lens bends light
+A lens is a piece of clear glass or plastic with curved sides. Light slows down when it goes into glass. A curved shape makes it slow down on one side first, so the beam turns. A lens that bulges in the middle bends beams together. A lens that is thin in the middle spreads them apart. Both tricks are useful.
+# Helping the eye
+Glasses add a second lens in front of the eye. If the eye bends light too much, the glasses spread the light a bit first. If the eye bends light too little, the glasses squeeze it together first. Then the eye finishes the job, and the light meets right on the retina. The spot becomes sharp, and the picture becomes clear.
+# Measuring the right lens
+An eye doctor finds the right lens by testing. You look at letters on a wall. The doctor flips different lenses in front of your eyes, one at a time. You say which looks sharper. When the letters look crisp, the doctor knows how much bending your eye needs. The lens is made to match, so it fits you, not just anyone.
+# Putting it all together
+You walk into class and look at the board. Without glasses, the light from each letter lands as a blob on your retina. With glasses, the curved lenses bend the light first. Then your eye bends it again. The two bends together land the light on one sharp point. Each letter becomes clear, and your brain reads the board easily.
+@ h04-contact-lens
+# A lens that floats
+A contact lens is a thin, clear dish of soft plastic that sits right on your eye. It is smaller than a coin and thinner than a sheet of paper. It helps you see clearly, just like glasses. But it floats on your eye and does not fall out. You can blink, run, and jump. How does it stay there?
+# Like glasses, but closer
+A contact lens does the same job as a glasses lens. It bends light before the eye finishes bending it. So the picture lands sharp on the back of the eye. The difference is where it sits. It sits on the front of the eye, on the clear dome called the cornea. Being close, it moves with your eye.
+# Soft and wet
+Most contact lenses are soft and full of water. They feel a bit like a tiny piece of jelly. The water lets some air pass through, and your eye needs air to stay healthy. A soft lens bends a little, so it is comfortable. You hardly feel it. It must stay wet, because a dry lens would stick and hurt.
+# The tear film
+Your eye is always covered with a thin layer of tears, thinner than a hair. When you put in a lens, it floats on this wet layer. The tears spread under and around the lens. The wet film holds the lens by a gentle pull. Think of two wet pieces of glass that stick together. It is hard to slide them apart, but easy to slide them over each other.
+# The curve matches
+The front of the eye is not flat. It is a round dome, like the top of a ball. A contact lens is made as a tiny matching dome. It fits the eye like a lid fits a bowl. The fit has to be just right. If it is too flat or too steep, it slides around or presses too hard on the eye.
+# Why it moves with you
+When your eye turns, the lens turns with it, because it sits on the eye. You look left and the lens looks left. That is better than glasses in one way. With glasses, you sometimes look past the edge, where the glass does not help. A contact lens is always in front of your pupil, the dark hole in the middle.
+# Putting it all together
+In the morning, you wash your hands and place a soft, wet lens on your eye. It settles onto the tear film, and the dome fits the dome of your eye. Now light from the world bends through the lens first. Your own eye then finishes the job. The picture lands sharp. You blink, and the lens stays put. At night, you take it out.
+@ h04-hearing-aid
+# Turning up the world
+A hearing aid is a tiny machine that sits behind or in the ear. It makes sounds louder so that a person can hear them. Some people cannot hear a soft voice, or the birds, or the TV. The hearing aid turns up the world. It is smaller than a finger. How does such a tiny thing make sounds bigger?
+# A tiny microphone
+The first part is a tiny microphone, a little hole where sound comes in. Sound is shaking air. It reaches a thin skin inside the microphone and shakes it, like wind making a flag wave. The shaking skin turns the motion into a weak, wobbling electric signal. The shape of the signal matches the sound. A loud sound makes a big wobble.
+# A small computer
+The signal goes to a small computer chip. The chip makes the wobbles bigger. It also decides what to make louder. Many people struggle to hear high voices, for example, so the chip may boost those more. It can also make loud noises softer, so that they do not hurt. The chip is the brain of the hearing aid.
+# A speaker in the ear
+The bigger signal goes to a tiny speaker, called the receiver. Inside is a thin skin that moves back and forth as the electric wobbles pass through. When the skin moves, it pushes the air in the ear and makes sound. It is the microphone in reverse. The ear gets a stronger copy of the sound.
+# A small battery
+All this needs power. A hearing aid has a small battery, shaped like a button. Some are disposable and last a few days. Others can be charged each night, like a phone. Without the battery, the chip cannot make the sound bigger, and the speaker has nothing to push with. The tiny battery is the food that keeps the hearing aid working.
+# Why it can whistle
+Sometimes a hearing aid makes a high whistle. This happens when sound from the speaker leaks out and gets back into the microphone. Then it gets made bigger again, and leaks out again. It goes round and round, growing louder each time, like a shout bouncing in a canyon. A snug fit keeps the sound in.
+# Putting it all together
+Grandpa wears a hearing aid, and you say hello. Your voice shakes the air and the skin in the microphone. The chip makes the signal bigger. The speaker in his ear turns it back into sound, louder than before. A little battery powers it all. Now he hears you clearly. If the aid does not fit snugly, the sound leaks out, and it whistles.
+@ h04-toaster
+# Bread that gets golden
+Drop a slice of bread in a toaster and push the lever down. Wait a little, and up it pops, crisp and golden. The bread never touched a flame. So where does the heat come from? How does a box with slots turn soft bread into crunchy toast?
+# Glowing wires
+Inside the toaster, on both sides of each slot, are thin wires. They are stretched out in a zigzag, like a fence. When you push the lever, electricity flows through them. The wires are made of a metal that resists electricity, so they get hot. They glow orange, like a stove burner. That is the heat for the toast.
+# The heat reaches the bread
+The glowing wires send out heat as invisible warm rays. You can feel these rays on your face when you hold it near a campfire. The rays shoot out from the wires and travel across the slot in the toaster. They hit the bread on both sides. The surface of the bread soaks up the heat and gets hot fast.
+# Why it turns brown
+Bread has sugars and a kind of food called protein. When the surface gets very hot, they change and join into new stuff. The new stuff is brown, crisp, and smells delicious. That is why toast tastes different from soft bread. The heat also dries the bread, so it gets crunchy. The longer the heat lasts, the darker the toast gets.
+# The lever and the spring
+When you push the lever down, it lowers a small tray that holds the bread. A spring is pulled tight. A latch, a little hook, holds the tray down so it does not spring back. At the same time, the lever switches on the electricity. The bread sits down between the wires, and the spring is waiting to push it back up.
+# The timer pops it up
+A timer inside decides when the toast is done. The dial sets how long the toaster waits. When time runs out, the timer frees the latch. The spring snaps back and pushes the tray up. The toast pops out. At the same moment, the electricity switches off, and the wires slowly cool down.
+# Putting it all together
+You put a slice in the slot and push the lever down. The tray drops, the latch catches, and the wires start to glow orange. They send warm rays to both sides of the bread. The sugars turn brown, and the bread dries crisp. The timer counts down, frees the latch, and the spring pops up your golden toast. Butter melts on it right away.
+@ h04-can-opener
+# Opening a sealed tin
+A can of beans is sealed tight, with a metal lid. You cannot pull it off with your fingers. But you can use a can opener. Squeeze, turn, and the lid comes free. The opener has only a few parts, and none of them is big. How does a small gadget cut a whole metal lid?
+# A sharp wheel
+The cutting part is a small round blade, like a tiny pizza cutter. It has a very sharp edge. When you squeeze the handles, the blade is pressed into the top of the can, near the rim. It pokes a little hole through the thin metal of the lid. Once it is in, the blade is ready to cut along.
+# A wheel that grips
+Next to the blade is a second wheel with small bumps, like teeth. It grips the rim of the can from the outside. When you turn the knob, this wheel spins, and it pulls the can along in a circle. It works like a car tire on the road. Without it, the blade would stay in one place, and no line would be cut.
+# Two handles work like a lever
+The two handles make a lever. The hinge between them is the pivot. You squeeze the long ends together. The short ends, near the hinge, press the blade down into the lid. Just like with scissors, long handles turn a weak squeeze into a strong push. That push is enough to get through metal. Without the lever, the blade would just bounce off.
+# The blade goes around
+Now turn the knob. The toothed wheel pulls the can around, and the blade cuts along as the can moves. The blade is like a knife that slices through cardboard as you slide the box. Around and around it goes, making a cut in a circle. When you get back to the start, the lid is free.
+# Pull tabs
+Many cans now have a metal ring on top. These lids are already scored. That means a thin line is pressed into the metal, and the metal is weak along that line. The ring is a small lever. When you lift it, it pulls up the lid at one point. The metal breaks along the line. Then you peel the lid back.
+# Putting it all together
+You hold a can of soup and clamp the opener on its rim. You squeeze the handles, and the lever pushes the sharp wheel through the lid. Then you turn the knob. The toothed wheel grips the rim and rolls the can around, and the blade slices a circle. After one turn, the lid is loose. You lift it off, and dinner is ready.
+@ h04-match
+# A flame in your pocket
+A match is a thin stick of wood with a colored blob on the end. Scratch it on the box, and a flame appears. It does not need a light or a fire. It makes its own. How can a small stick make fire from a scratch, when a plain stick of wood does not?
+# The head of the match
+The blob on the end is the head. It is a mix of different powders stuck together with glue. One powder is a fuel that burns easily, like sulfur. Another powder gives off oxygen, a gas that helps things burn, when it gets hot. Together they are ready to burn fast, as soon as they get warm enough.
+# The strip on the box
+The rough strip on the side of the box is not just rough. It has a special powder, red phosphorus, mixed with tiny bits of glass. The powder catches fire at a low heat. The glass bits make the strip gritty, so the match head rubs hard on it. The strip and the match head are a team.
+# Scratching makes heat
+Rub your hands together fast. They get warm. This is friction, the rubbing between two things. Drag the match across the strip. The gritty surface grinds against the head and makes heat in a tiny spot. The harder and faster you scratch, the more heat is made. The spot is so tiny that it gets very hot.
+# A small spark starts
+The heat turns a little of the red powder on the strip into a gas. The gas catches fire right away. It makes a tiny flash. That flash lands on the match head, which is packed with fuel and oxygen makers. The head bursts into flame. Now you have a real flame on the end of a stick.
+# Why the wood keeps burning
+The burning head gives off a lot of heat. The wood next to it gets hot enough to burn. The wood has been treated so that it burns slowly and does not glow after. It works like a little candle. The flame creeps down the stick as the wood burns. So you should drop a match before the flame reaches your fingers.
+# Putting it all together
+You take a match and drag it across the strip on the box. The gritty strip makes heat. A bit of red powder flashes, and lights the head. The head has fuel and a chemical that gives off oxygen, so it bursts into a bright flame. The wood catches fire and burns slowly, long enough to light a candle. Blow it out, and the flame goes away.
+@ h04-lighter
+# A flame at your thumb
+A pocket lighter makes a flame when you press with your thumb. It does not need matches. It works again and again. Let go, and the flame disappears. It fits in a pocket. What is inside a tiny plastic lighter that can make fire on demand, so many times?
+# Liquid gas in a tiny tank
+Inside is a small tank of butane. It is a gas that turns into a liquid when it is squeezed into a small space. The liquid sits at the bottom of the tank. It wants to be a gas again, like a tight spring wants to uncoil. So the tank is under pressure. The butane is ready to burst out when you open the tank.
+# The valve lets it out
+On the top is a small valve, like a very tiny door. Normally it is shut tight by a spring. When you press the lever or button, the valve opens, a little. Some of the butane escapes through it. As soon as it leaves the tank, it turns from a liquid into a gas. The gas flows up into the nozzle, ready to burn.
+# The spark maker
+To light the gas, you need a spark. In some lighters, you spin a small rough wheel with your thumb. It scrapes against a small metal stick called a flint, and flicks off a tiny, hot spark. In other lighters, you press a button that taps a special crystal. It makes a spark by electricity. Both methods do the same job.
+# Spark meets gas
+You press the valve and make the spark at the same time. The butane gas streams out, and mixes with air. The spark jumps through the gas. The gas catches fire, and a flame appears. As long as you keep the valve open, more gas comes, and the flame keeps burning. It is like a gas stove burner.
+# Why it goes out
+When you let go of the lever, the spring pushes the valve shut. No more gas comes out. The flame has nothing to eat, so it goes out. That is a safe design, because the flame stops when you stop pressing. If a lighter runs out of butane, you can still make sparks. But there is no gas for them to set on fire.
+# Putting it all together
+You take a lighter to light a birthday candle. You press the lever, and the valve opens. Liquid butane turns into gas and flows out. At the same moment, your thumb spins the wheel and a spark jumps. The spark lights the gas, and a small flame stands up. When you let go, the valve closes. The gas stops, and the flame dies.
+@ h04-doorbell
+# A ring from far away
+A friend is at your door. She presses a button on the wall outside. Inside, somewhere in the house, a chime rings, "ding dong". The button and the bell are far apart. Only two thin wires connect them. How does a push on a button far away make a bell ring in your home?
+# A circuit with a gap
+Electricity can only flow in a loop, a full circle, like a race track. In a doorbell, the loop starts at the power source. It goes along a wire to the button, on to the chime, and back home. But the button leaves a small gap in the track. The electricity stops at the gap, like a train at a broken bridge.
+# Press to close the gap
+When someone presses the button, a little metal piece touches another. The gap closes. Now the loop is complete. Electricity rushes all the way around, through the button, along the wire, and into the chime box. When the person lets go, the spring lifts the metal piece and the gap opens again. The electricity stops.
+# The magnet made of wire
+Inside the chime box there is a coil, a wire wrapped around many times. When electricity flows through the coil, it becomes a magnet. It is called an electromagnet. It is strong only while the electricity flows. Switch off the electricity, and the magnet switches off too. This is a magnet you can turn on with a button.
+# The pull and the strike
+Inside the coil sits a metal rod, called a plunger. When the coil becomes a magnet, it pulls the rod. The rod shoots forward and hits a metal bar. Ding. The bar shakes and rings, like a bell. Then a spring pushes the rod back the other way, and it hits a second bar. Dong. Two different bars make two different notes.
+# Other kinds
+Not every doorbell has a chime with bars. Some have a little hammer that hits a round metal bell again and again. It rings for as long as you press. Newer doorbells are wireless. The button sends a radio message to a speaker inside, which plays a song. But the core idea is the same. A press makes a signal.
+# Putting it all together
+A friend pushes the button. The metal pieces touch, and the gap in the circuit closes. Electricity flows to the chime box and turns the coil into a magnet. The magnet pulls the rod, and the rod hits the first bar. Ding. The spring pushes it back, and it hits the second bar. Dong. You hear it all the way upstairs and run to the door.
+@ h04-battery
+# Power in a small package
+A battery is a small can that holds electricity. Put it in a toy, and the toy moves. Put it in a clock, and the clock runs for a year. It has no wires plugged into a wall. How can a little can of chemicals make electricity, and where does the electricity come from?
+# Two different metals
+Inside a battery there are two different materials. One might be zinc, a soft gray metal. The other is a different kind of stuff. They are kept apart, but both are wet with a special paste made of chemicals. The two materials are the two ends of the battery. You see them as the plus and the minus.
+# Electrons want to move
+Electrons are tiny bits of electricity found in everything. In a battery, the chemicals work like a hill. The zinc has many electrons that want to leave. The other end wants to collect them. They are like children at the top of a slide. They want to go down, but a gate is blocking the way.
+# A path for the electrons
+The paste lets no electrons through. The only way from the zinc end to the other end is along a wire outside. When you connect a wire to both ends, the electrons go down the slide. They run through the wire from one end to the other. This flow of electrons is electricity. It keeps going as long as the wire is connected.
+# Work along the way
+On the way, the electrons pass through something, like a bulb or a motor. They push the motor to spin, or they heat the wire in the bulb. The electrons give up their energy to do that work. Then they arrive at the other end. The battery is like a pump that keeps the slide busy. The bulb is like a little water wheel.
+# Running out
+The chemicals slowly change as electrons flow. Zinc is used up, and the paste is transformed. When there are no more changes to make, the battery is dead, and no electrons will flow. Some batteries, called rechargeable, can be plugged in to reverse the change. The energy goes in, and the chemicals go back to their starting places.
+# Putting it all together
+You put two batteries in a toy car and flip the switch. Inside each battery, the chemicals make the zinc end crowded with eager electrons. The switch completes the path. The electrons run through the wire and the little motor. They turn the motor, which turns the wheels. The car drives across the floor. After a while, the chemicals are used up, and it slows to a stop.
+@ h04-flashlight
+# A beam in the dark
+You click a button on a flashlight and a beam shoots out in the dark. It lights up a tree far away. A plain bulb lights the whole room, but a flashlight aims its light in one direction. It fits in your hand. How does a small tube send light in one direction?
+# Batteries push electricity
+The handle of a flashlight is a tube with batteries in it. They are stacked on top of each other, like coins in a roll. The batteries push electricity, like a pump pushes water. One end of the stack is the plus end, and the other is the minus end. Electricity wants to flow from one end to the other through the lamp.
+# The switch, a little bridge
+Between the batteries and the lamp there is a gap. The switch is a tiny bridge that can close it. When you slide or click the switch, a piece of metal touches both sides of the gap. Now electricity can cross. When you click it off, the bridge lifts. The electricity stops, like cars stopping at a raised drawbridge.
+# The lamp makes light
+Electricity runs through the lamp, and the lamp lights up. An older flashlight has a tiny bulb with a thin glowing wire. A newer one has an LED, a tiny chip that makes light. Either way, light goes out in all directions, like ripples from a stone in a pond. Only some of it goes straight ahead.
+# The bowl that aims it
+Behind the lamp sits a bowl, shaped like a round dish. The inside of the bowl is shiny, like a mirror. The light that goes backward or sideways hits the bowl and bounces forward. The bowl is curved in a special way, so all the bounced light heads the same way. Now the light is not a scattered glow. It is a beam.
+# The front glass
+In front of the lamp is a clear window of glass or plastic. It protects the lamp from dust and water. Some flashlights have a lens that is a little curved. That helps to bend the light a bit more, and make the beam tight. By sliding the head, you can make the beam wide or narrow, like turning a hose nozzle.
+# Putting it all together
+You are camping and it is dark. You slide the switch. The bridge closes, and electricity flows from the batteries to the lamp. The lamp lights. The shiny bowl bounces all the light forward. The front window keeps the lamp safe. A narrow beam shoots across the field and lands on the tent. You turn the switch off, and the bridge opens again.

@@ -1,0 +1,194 @@
+## h06-electric-car tot=31 allow=4 long=2
+21|3|A ring of them, switching on and off in turn, keeps chasing a rod around so it spins again and again.
+25|7|The battery stores electricity, the inverter sets how much goes out when the driver presses the pedal, and the motor turns that electricity into spinning.
+## h06-hybrid-car tot=26 allow=3 long=4
+20|2|A hybrid battery is much smaller than the one in a fully electric car, roughly the size of a suitcase.
+19|2|It holds just enough power to help out for short stretches, like a small water bottle on a walk.
+20|4|When you speed up or climb a hill, the engine and motor push together, like two people pushing a cart.
+21|6|It uses the motor at low speeds, adds the engine for more push, and refills the battery when you slow down.
+## h06-disc-brakes tot=25 allow=3 long=7
+19|1|The brakes must get rid of it, and your foot is nowhere near strong enough to do that alone.
+20|2|Behind each wheel is a shiny metal disc, about the size of a dinner plate, that spins with the wheel.
+19|2|Next to it sits a clamp called a caliper, which holds flat pads on both sides of the disc.
+19|2|When you brake, the pads squeeze the spinning disc, a bit like pinching a spinning coin between two fingers.
+20|4|Liquid cannot be squashed into a smaller space, so the push travels along the tubes to every wheel at once.
+19|5|At the wheel, the liquid pushes on a piston that is much wider than the one at your pedal.
+27|5|A wider piston gets a bigger push from the same liquid pressure, just as a big hand feels more push than a fingertip in the same water.
+## h06-abs-brakes tot=25 allow=3 long=6
+22|1|Slam the brakes on a wet road and a wheel can lock, which means it stops turning while the car still slides.
+19|2|Think of pushing a box across the floor, which is harder to start than rolling a ball along it.
+22|2|So the goal is to keep each wheel turning while it slows down, because a turning wheel can still grip the road.
+20|3|If one wheel suddenly slows far more than the others, the computer knows that wheel is about to lock up.
+30|5|On very slippery ground ABS may not make the stop shorter, but it keeps the car under your control, so you can still point it where you want to go.
+25|6|Sensors count how fast each wheel spins, a computer spots a wheel about to lock, and it releases and squeezes that brake again and again.
+## h06-car-airbag tot=25 allow=3 long=7
+19|1|An airbag is a folded cloth bag hidden inside the steering wheel and in other places in the car.
+19|1|In a bad crash it swells into a big round pillow in a tiny moment, then goes soft again.
+23|3|The powder burns in a flash and makes a great deal of harmless gas, the way a fizzy tablet makes bubbles, only faster.
+19|3|The gas rushes into the folded bag and fills it in less time than a blink of an eye.
+20|4|The bag meets you and spreads the push over a wide part of your body instead of one small spot.
+24|5|The belt holds you in the right place, so the bag meets you in the right way, like a catcher's mitt meeting a ball.
+29|6|A crash sensor feels the sudden stop, a spark lights a small pack of powder, and gas rushes into the folded bag so it swells before you move far.
+## h06-traffic-light tot=26 allow=3 long=5
+24|1|A traffic light gives each road a turn to cross a busy junction, like a teacher calling one line of children at a time.
+21|2|It works, but it wastes time when nobody is waiting on one road and a long line is waiting on another.
+23|3|When a big metal car rolls over, it changes a small electric signal in the loop, as a coin changes a metal detector.
+22|5|It picks the next road based on who is waiting, and it keeps each green on long enough to clear the cars.
+19|6|The box follows safe rules, giving each road a green turn and never letting two crossing roads go together.
+## h06-speed-camera tot=24 allow=3 long=7
+19|1|A speed camera is a box by the road that takes a photo of any car going too fast.
+19|2|It finds out how far a car moves in a short time, then divides the distance by the time.
+21|3|They send out invisible radio waves that bounce off the car and come back, like a ball thrown at a wall.
+20|3|If the car is moving toward the camera, the returning waves are squeezed a little, like a crowd packed closer.
+19|4|The camera takes a picture as the car crosses the first line and another as it crosses the second.
+23|5|If the trip was too quick, the car must have been going fast, and slowing down for just a stretch cannot fool it.
+22|6|A speed camera measures how far a car goes in a short time, using radar, painted lines, or two cameras far apart.
+## h06-catalytic-converter tot=24 allow=3 long=4
+20|2|Inside the converter is a ceramic block full of tiny channels, like a honeycomb or a bundle of drinking straws.
+26|2|The many channels give the gas a huge surface to touch in a small space, like a crumpled sheet of paper that covers a big area.
+19|5|The coating works only when it is hot, like a frying pan that cooks best once it heats up.
+19|5|So the converter is placed close to the hot engine, and engines are built so it warms up quickly.
+## h06-car-tyre tot=23 allow=3 long=6
+21|2|The push on the patch touching the ground is what holds the car up, like a balloon under a heavy book.
+23|3|The cords keep the shape, and steel rings on the edges hold the tyre tightly on the wheel so it cannot slip off.
+19|4|When the road is wet, the water squirts into the grooves and the rubber can still touch the road.
+19|5|Rubber is sticky and soft, so it grips tiny bumps in the road, like fingers holding a rough wall.
+19|5|The bits of the tyre on the ground stay still for a moment while the rest rolls over them.
+26|6|The air holds the weight, the cords give the tyre its shape, and the tread clears water so the soft rubber can cling to the road.
+## h06-cruise-control tot=25 allow=3 long=4
+20|1|Cruise control lets you press a button and lift your foot, while the car keeps going at the same speed.
+22|2|Then it compares the target with the real speed, again and again, like someone glancing at a clock to stay on time.
+26|4|In small steps, it keeps going a bit wider and a bit narrower, like a hand easing a tap, so the speed hardly moves at all.
+19|5|When the road clears, it goes back to the speed you set, like a polite driver in a line.
+## h06-power-steering tot=23 allow=3 long=5
+19|1|Try turning a parked car's wheels with the engine off and you will feel how strong you must be.
+29|2|As the pinion turns, it slides the rack left or right, like a little wheel running along a ladder, and the bar pushes the front wheels to one side.
+21|3|The oil then does most of the pushing for you, like a strong friend who helps you push a heavy door.
+27|5|It can give lots of help in a car park, and only a little help at high speed, so the car feels steady on a fast road.
+20|6|A helper, either oil pressure or an electric motor, adds most of the force, guided by how hard you turn.
+## h06-car-battery tot=22 allow=3 long=4
+26|2|That change pushes electricity out of the battery when you turn the key, just as a squeezed water balloon pushes water out when you poke it.
+27|3|It is like six small waterfalls stacked on top of each other, so that the water drops farther and has more push when it reaches the bottom.
+25|4|Then the engine runs by itself and the starter switches off, like a helper who gives a big push to a swing and steps aside.
+22|6|The battery stores energy in lead plates and acid, and gives a big burst to the starter when you turn the key.
+## h06-spark-plug tot=23 allow=3 long=5
+24|2|That is far too weak to make a spark jump across a gap in squeezed air, as air is a bad carrier of electricity.
+22|3|When the current in the first coil is switched off suddenly, the second coil gives a huge kick of thousands of volts.
+20|4|The plug's centre rod ends a tiny gap away from a bent metal arm, about as thin as a coin.
+22|4|The electricity tears through the air and makes a bright, hot spark, like a very small bolt of lightning in a box.
+22|6|That big push jumps the gap in the plug, and the spark lights the squeezed fuel and air at the perfect moment.
+## h06-engine-cooling tot=23 allow=3 long=8
+20|1|An engine burns fuel hundreds of times a minute, and much of that energy turns into heat instead of motion.
+21|1|Without a way to get rid of the heat, the metal could melt, like a pan left on a hot stove.
+19|2|The liquid soaks up heat from the metal, just like water in a pot on a stove warms up.
+21|2|Then it flows away to be cooled, carrying the heat with it like a bucket passed along a line of helpers.
+21|3|Air rushing past takes the heat off the fins, and the liquid cools down before it goes back to the engine.
+21|4|So an electric fan blows air through the radiator instead, as a hand fan cools your face on a hot day.
+19|5|A valve called a thermostat stays shut when the engine is cold, so the liquid cannot cool too soon.
+19|6|The radiator then lets air pull the heat away, and a thermostat and fan keep the temperature just right.
+## h06-car-differential tot=24 allow=3 long=5
+20|1|When a car turns a corner, the wheels on the outside must travel farther than the wheels on the inside.
+26|3|Inside, small gears connect the left wheel's shaft to the right one, like a seesaw that lets one end go up while the other goes down.
+25|4|They let one wheel speed up while the other slows down, and the two still share the push fairly, like two people pulling a cart.
+23|5|If one wheel is on ice, it spins wildly while the other gets almost nothing, like a bicycle wheel spinning in the air.
+21|6|The gears hand out the push to the two wheels, yet let them spin at different speeds when the car turns.
+## h06-windscreen-wipers tot=22 allow=3 long=5
+25|2|A small electric motor turns a short arm called a crank, which goes round in a full circle, like the handle of a music box.
+19|3|Each full turn of the motor makes one sweep there and back, like a fan waving side to side.
+26|4|The blade tilts as it moves, so it squeegees the water away instead of smearing it, just as you clear a steamy mirror with your sleeve.
+19|5|Some cars even have a sensor that sees raindrops on the glass and speeds the wipers up by themselves.
+27|6|A motor spins a crank, linked bars turn the spinning into a back and forth swing, and a springy rubber blade squeegees the water off the glass.
+## h06-speedometer tot=23 allow=3 long=5
+20|1|The car is not looking at the road to work it out, like a person watching the trees go by.
+19|2|Count how many turns it makes in one second and you can work out how far the car goes.
+20|2|It is like counting your steps to know how far you walked, if you know the length of a step.
+26|6|The car counts how fast its wheels spin, turns that count into a speed using the size of the wheel, and shows it on the dial.
+20|6|It is also why a car on ice with spinning wheels can show a speed it is not really going.
+## h06-fuel-injection tot=23 allow=3 long=5
+20|1|Modern cars use small sprayers called injectors to get the mix just right, like the spray bottle on a plant.
+24|2|The petrol is kept under pressure so that it can spray out fast, like water from a hose with a thumb over the end.
+22|3|When the computer sends it a short pulse, a magnet lifts a small plug and fuel sprays out as a fine mist.
+19|6|Short pulses give a lean mix with little fuel, and long pulses give a rich mix with more fuel.
+20|6|That is why modern cars start easily in the cold, use less petrol than old ones, and need no choke.
+## h06-car-suspension tot=24 allow=3 long=4
+21|1|The wheels jump up and down, but the cabin stays fairly calm, as if the car floats on top of them.
+20|2|The wheel moves up while the body barely moves, like your knees bending when you land from a small jump.
+22|3|The car would bob up and down long after each bump, and it would feel like a boat on a choppy sea.
+23|6|Springs soak up the bump, shock absorbers calm the bounce, and a twisty bar called an anti roll bar limits leaning in corners.
+## h06-bicycle-balance tot=23 allow=3 long=3
+21|3|That is why learning to ride is hard at first, but once your body knows it, the skill never leaves you.
+20|4|The front fork tilts forward, so the front wheel touches the ground slightly behind where the steering line meets it.
+31|6|A moving bike stays up because the front wheel steers under any lean and catches it, with a small help from the way the fork is built and from spinning wheels.
+## h06-regenerative-braking tot=24 allow=3 long=4
+19|2|But if something spins it from outside, it makes electricity instead, like a bicycle dynamo that lights a lamp.
+20|3|Turning it is hard work, just like pedalling a dynamo uphill, so it slows the car like a gentle brake.
+23|5|The car still has normal friction brakes for hard stops, and for times when the battery is full and cannot take any more.
+19|6|The spinning wheels make electricity, which goes into the battery, and the effort of making it slows the car.
+## h06-parking-sensors tot=26 allow=3 long=4
+20|2|The sound travels out, hits a wall, and bounces back to the disc, which also works as a tiny ear.
+20|4|Some cars also show bars on the screen to tell you which corner of the car is nearest the wall.
+19|5|The sensors also cannot see very low objects under the bumper, so it is smart to look as well.
+19|6|The time taken shows the distance to the obstacle, and the computer turns that into faster and faster beeps.
+## h06-roundabout tot=21 allow=3 long=3
+25|3|Slower speed gives more time to see others, and any crash is much gentler, like bumping into a friend who is walking instead of running.
+28|4|At a roundabout you give way to cars already in the circle and go when there is a gap, like stepping into a moving game of skipping rope.
+21|5|A roundabout turns them into simple merges, where cars join and leave side by side, like streams flowing into a river.
+## h06-car-jack tot=24 allow=3 long=3
+21|1|The jack must be using a trick that magnifies a small push, a bit like a seesaw with a long arm.
+23|2|So if you push on liquid in a closed tube, the push travels all through it, like pushing on a water filled balloon.
+27|3|The same pressure on a wide piston gives a much bigger push, just as a wide hand feels more push than a fingertip in the same water.
+## h06-car-headlights tot=19 allow=2 long=6
+24|2|The bulb sits at its centre, and the mirror gathers the light and throws it forward in a beam, much like a torch does.
+19|3|A dipped beam needs the light to fall on the road and not into the eyes of other drivers.
+34|3|A small shield or a carefully shaped reflector blocks the upward rays and leaves a sharp edge at the top of the beam, like a hand held above your eyes on a sunny day.
+23|4|The lower wire gives the dipped beam with the shield above it, and the upper wire gives the main beam with no shield.
+24|5|Some cars use this to darken only the part of the beam that would dazzle another driver, like shading one spot with a finger.
+26|6|A shield or the shape of the mirror trims the top of the beam for dipped light, and a switch picks the main or dipped setting.
+## h06-tyre-pressure-sensor tot=22 allow=3 long=5
+27|2|The sensor has a tiny battery and sends out the number by radio many times each minute, like a little messenger that speaks up every few seconds.
+19|3|Some cars show the exact pressure of each tyre on the screen, like four little gauges in a row.
+28|4|A flat tyre is a bit smaller, so it spins slightly faster than the others to cover the same road, like a small wheel on a toy car.
+27|5|Cold weather makes air squeeze tighter, so tyres often lose pressure on a cold morning, like a balloon that shrinks when you put it in the fridge.
+23|6|Either a sensor in each wheel radios the air pressure, or the car notices that a flat tyre spins faster than the rest.
+## h06-crumple-zone tot=23 allow=3 long=4
+27|2|If it takes a little longer, the push is much smaller, like catching an egg by letting your hand move back with it instead of holding still.
+20|3|The front of the car is built to collapse in a planned way, crushing piece by piece, like an accordion.
+23|4|So the front soaks up the hit, like a soft bumper, while the cabin keeps its shape like a shell around an egg.
+23|6|The front and back of a car fold in a planned way, using up the crash energy and making the stop last longer.
+## h06-rear-view-mirror tot=22 allow=3 long=3
+24|2|The mirror is a piece of glass shaped like a wedge, thicker at the top than at the bottom, like a slice of cheese.
+22|3|Light hits both surfaces, and both reflect, but the silver is much brighter, like a loud voice drowning out a soft one.
+30|5|A thin layer between the glass panes darkens when given a small electric current, so that less light gets through, like sunglasses that switch on when the sun gets bright.
+## h06-car-charger tot=26 allow=3 long=6
+21|2|Sockets in homes give alternating current, or AC, which swings back and forth many times a second like a saw blade.
+19|2|A car battery can only store direct current, or DC, which flows steadily in one direction like a river.
+20|3|Slow chargers send AC to the car, and a box inside called the on board charger turns it into DC.
+25|4|This lets them push in power much faster, often filling most of the battery in a short break, about as long as a meal stop.
+25|6|A battery takes power fast when it is empty and more slowly when nearly full, like filling a glass and slowing down near the top.
+31|7|Electricity from the socket is changed from AC to DC, either by a box in the car or in the charger, and the car and charger agree how much to send.
+## h06-hydrogen-car tot=26 allow=3 long=5
+22|2|Filling takes only a few minutes, much like at a petrol pump, so the driver can be on the road again quickly.
+26|3|In between lies a special film that lets through only tiny charged pieces of hydrogen, like a doorman who lets in some guests and stops others.
+28|4|The electrons must take a path around through wires, and that moving flow of electrons is the electricity, just as water flowing around a mill wheel turns it.
+20|5|On the air side, the hydrogen pieces, the electrons and oxygen from the air meet and join to make water.
+29|7|Hydrogen from the tank meets oxygen from the air inside a stack of thin layers, and the electrons are forced around a wire to make electricity for a motor.
+## h06-bicycle-chain tot=21 allow=3 long=3
+25|3|As the sprocket turns, a tooth pushes the roller, and the roller pulls the chain forward, like a hand pulling a rope hand over hand.
+27|4|So the top of the chain is tight, and the bottom part hangs loose and comes back slack, like a washing line that sags on its return.
+20|6|Your legs turn the front sprocket, the chain pulls the back one, and the wheel spins with little wasted effort.
+## h06-asphalt-road tot=22 allow=3 long=2
+23|2|This layer spreads the load out, like a snowshoe spreads a walker's weight, so the ground is not pressed hard in one spot.
+25|6|A road is a stack of layers, with firm soil, crushed stone, and a sticky top of stones and bitumen squashed flat by a roller.
+## h06-car-silencer tot=21 allow=3 long=4
+24|3|Sound waves bounce back and forth inside, and lose energy as they do, like a ball bouncing in a small room that slowly stops.
+23|4|Some parts are tuned so that a wave bounces back and meets the next wave just as it is going the opposite way.
+20|4|When a push meets a pull, they cancel each other out, like two children pushing a door from opposite sides.
+25|6|Bursts of gas from the engine make loud pulses, and the silencer forces them through zigzag chambers, tuned spaces that cancel waves, and soft stuffing.
+## h06-reversing-camera tot=21 allow=3 long=7
+26|1|When you reverse, a screen on the dashboard shows the view behind the car, even the bit low down that you cannot see over the boot.
+21|2|It has a small lens and a chip that turns light into electric signals, like the tiny eye in a phone.
+21|3|The lens is very wide so it can see the whole area behind the car, including the ground near the bumper.
+21|3|This wide view bends the picture, so straight lines look curved near the edges, like a picture in a shiny spoon.
+26|4|The screen shows the picture straight away, and switches back to normal when you change gear, like a window that opens only when you need it.
+20|5|Coloured lines are drawn over the picture to show the path the car will take as you turn the wheel.
+21|6|A small wide lens camera at the back sends its picture along a wire to the screen whenever you select reverse.

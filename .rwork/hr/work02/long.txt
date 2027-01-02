@@ -1,0 +1,115 @@
+h02-cpu 4/37 need<=5
+  #3 (21) A few switches wired together can add two numbers, like a small row of dominoes that fall in a set way.
+  #6 (21) Each block is easy to place, but millions of blocks, put in just the right order, make something tall and wonderful.
+  #7 (25) Like a robot that follows a map one street at a time, it will happily walk you in a circle if the map says so.
+  #8 (23) The processor reads tiny steps from the video program, and its billions of switches do each step on every tick of the clock.
+h02-ssd 4/26 need<=3
+  #3 (24) It does this for millions of cells at once, like a teacher glancing across a whole class to see who has a hand up.
+  #4 (28) Each time the drive pushes electrons in or out, the thin wall of the cage gets a tiny bit worn, like a paper clip bent back and forth.
+  #5 (21) It decides which cells to use and keeps a map of where every file sits, like the catalog in a library.
+  #6 (19) That is why SSD laptops start fast, stay quiet and survive a tumble better than ones with spinning drives.
+h02-cloud 4/26 need<=3
+  #2 (20) The packets travel over the internet, each one a little like a letter in the mail, to the company computers.
+  #3 (20) If one drive fails, another still has the same photo, like a spare house key kept with a trusted neighbor.
+  #4 (22) It says which files belong to you and where each one is stored, like a library catalog that points to a shelf.
+  #5 (19) Good companies also scramble the files, so that a stranger who got hold of them would see only nonsense.
+h02-passwords 3/31 need<=4
+  #2 (22) But you can never turn the jumble back into the password, just as you cannot turn a smoothie back into whole strawberries.
+  #7 (28) When you log in to a game, the site blends what you type into a jumble, adds its pinch of salt, and compares it with the saved jumble.
+  #7 (20) That is why long and unusual passwords are safer, and why using the same password everywhere is a bad idea.
+h02-email 4/26 need<=3
+  #1 (21) You press send, and a few seconds later it appears in a friend's inbox on the other side of the world.
+  #3 (24) It acts like the sorting desk at a post office, where a worker looks at each envelope and puts it in the right bag.
+  #6 (21) Your app hands the message to a server, which reads the address and sends it in small pieces across the internet.
+  #6 (21) The cousin's company puts the pieces back together and keeps the message in a mailbox until the cousin opens the app.
+h02-captcha 5/21 need<=3
+  #1 (19) Its job is to tell real people apart from programs that fill in forms thousands of times a minute.
+  #2 (19) For many years, computers were poor at reading wavy, squashed letters, or spotting a bus in a blurry photo.
+  #2 (21) So a site could show a messy picture, and a simple program would get it wrong while you got it right.
+  #4 (21) A simple program moves in a perfectly straight line at a perfectly steady pace, like a toy train on a track.
+  #5 (19) That is why the pictures can look blurry and odd, and why you are sometimes asked to try again.
+h02-vpn 5/20 need<=3
+  #1 (20) That computer then talks to the websites for you, like a friend who makes a phone call on your behalf.
+  #2 (19) When you visit a website, your request carries a number that tells the site where to send the answer.
+  #2 (22) That number is called an IP address, and it points to your home, a bit like the return address on an envelope.
+  #3 (20) People on the way, such as the owner of the cafe Wi-Fi, only see scrambled data heading to one place.
+  #4 (19) The VPN computer then sends your request on to the website, using its own number as the return address.
+h02-chatbot 6/29 need<=4
+  #1 (22) You type a question, and it writes an answer in plain words, a bit like a friend who replies by text message.
+  #2 (26) Reading so much, the program picks up how words usually go together, the way you learn the sound of a language by hearing it all day.
+  #4 (20) While it learns, the program hides a word, guesses it, checks the real word, and adjusts tiny dials inside itself.
+  #5 (20) The program learns to give replies that are clear, polite and useful, not just any words that happen to fit.
+  #6 (22) Usually they are right, but sometimes they are not, and it can say a made up thing in a very sure voice.
+  #7 (24) It learned from a huge pile of writing by guessing the next word over and over, and nudging tiny dials until it guessed well.
+h02-feed 6/27 need<=4
+  #1 (19) It has been built just for you, like a shelf that moves its books around when you walk in.
+  #2 (19) A video you watch to the end tells the app much more than one you leave after two seconds.
+  #4 (19) Each video is like a jar with a label, and the app picks jars with the labels you like.
+  #5 (19) For each video, the app makes a guess, called a score, of how likely you are to watch it.
+  #6 (30) A feed watches your taps and watching time, compares them with people who have similar tastes, and gives every video a score for how likely you are to enjoy it.
+  #6 (22) That is why your feed changes after you watch something new, and why two friends see different videos on the same app.
+h02-autocorrect 6/22 need<=3
+  #1 (19) When you type very fast on a phone, it often fixes a word for you before you even notice.
+  #2 (24) When you finish typing a word, the phone looks it up on the list, a bit like checking a name on a class register.
+  #4 (22) If you meant to press one letter but your thumb landed on the key beside it, that is a very likely slip.
+  #4 (23) So a word that differs by a neighboring key is a better guess than a word that differs by a key far away.
+  #5 (26) It looks for real words a few changes away, favors letters next to the ones you hit, and picks the word that fits the sentence best.
+  #5 (20) That is why it fixes most typos, and why it sometimes changes a name or slang word into something silly.
+h02-crypto 4/27 need<=4
+  #2 (20) If one person cheated in their own copy, it would not match the others, and it would be thrown out.
+  #3 (21) Then every page after it would no longer fit, like a tower of blocks where you pull one from the bottom.
+  #4 (28) To spend your money, you sign the payment with a secret key that only you hold, like signing your name with a pen no one else can copy.
+  #5 (23) Before a new page is accepted, many computers check that the payments are real, and that nobody is spending the same money twice.
+h02-touchscreen 4/26 need<=3
+  #3 (20) At every spot where the wires cross, the phone keeps a small electric field, a bit like an invisible bubble.
+  #4 (19) When your finger comes near, it soaks up a little of the field at the crossings right below it.
+  #4 (19) The spot with the biggest change is the place you touched, and the phone knows exactly where to react.
+  #6 (21) Your finger takes away a little of the field where it lands, and the tablet finds the spot that changed most.
+h02-facelock 4/24 need<=3
+  #2 (19) Instead, a program measures your face, such as the space between your eyes and the shape of your nose.
+  #2 (20) These measures become a long list of numbers, like a secret recipe for your face that no one can see.
+  #6 (19) Face unlock turns your face into a list of numbers, and compares it with a saved list each time.
+  #6 (21) That is why the phone knows you in the dark, and why it may fail if your look changes a lot.
+h02-datacenter 5/28 need<=4
+  #1 (19) Behind every app and website there are computers, and many of them live in huge buildings called data centers.
+  #3 (20) Many buildings also get their power from two or more separate lines, so one broken cable is not a disaster.
+  #6 (21) It is like keeping a spare copy of your homework at your grandmother's house, in case the first one gets lost.
+  #7 (19) A data center is a building of computers in racks, with backup power, strong cooling, many cables and guards.
+  #7 (20) That is why your apps work at night and in a storm, and why these buildings use so much electricity.
+h02-pixels 2/27 need<=4
+  #1 (19) Look very closely at a screen with a magnifying glass and you will see a grid of tiny dots.
+  #5 (27) That is why a phone, which you hold close, needs many more pixels for its size than a big TV that you watch from across the room.
+h02-printer 4/25 need<=3
+  #1 (21) An inkjet printer makes letters and pictures out of drops of ink that are too small to see one by one.
+  #2 (20) A bit of yellow beside a bit of cyan looks green from a distance, and your eyes blend the dots.
+  #5 (20) Line after line, the page fills up, just like you color in a page row by row with a crayon.
+  #6 (21) The head slides across the page and spits out tiny drops at the right places, while rollers move the paper forward.
+h02-translate 5/21 need<=3
+  #3 (24) The program has seen huge piles of text that exist in two languages, such as books and news stories with a translation beside them.
+  #3 (27) It learns which words and phrases match by seeing them together a great many times, just as you learn a word by hearing it again and again.
+  #4 (19) It is like giving each word a spot on a map, with close friends living on the same street.
+  #5 (19) Each time, it picks the word that fits best with the meaning and with the words it already wrote.
+  #6 (20) It changes words into numbers for their meaning, reads the whole sentence, and writes a new one word by word.
+h02-spam 4/23 need<=3
+  #1 (24) A helper on the mail computer sorts them into a spam folder, like a mail carrier who throws away junk flyers before the door.
+  #2 (21) It has learned from millions of messages which words show up mostly in junk and which show up in real mail.
+  #3 (20) Real senders can prove who they are with special stamps, a bit like a teacher's signature on a school note.
+  #6 (23) A spam filter reads each message, looks for words common in junk, checks who really sent it and learns from what people report.
+h02-os 5/28 need<=4
+  #2 (20) It is like a teacher giving each child a turn on the slide, so quickly that no one waits long.
+  #3 (19) When a program closes, the manager takes the piece back and gives it to the next program that asks.
+  #5 (19) Without it, every file would be a heap of loose pieces, like a jigsaw puzzle poured on the floor.
+  #7 (24) It shares the processor in tiny turns, gives each program its own memory, talks to every part with drivers, and keeps files in order.
+  #7 (20) That is why many programs can run at the same time, and why a restart often fixes a stuck computer.
+h02-antivirus 4/23 need<=3
+  #1 (20) A computer virus is a harmful program that hides and spreads, a bit like a cold spreading through a classroom.
+  #2 (20) If a file has a match, the guard locks it away, like a shop owner who spots a known thief.
+  #5 (22) Some guards run an odd program inside a closed box first, a bit like a sandbox in a playground with high walls.
+  #6 (23) An antivirus compares files with a list of known virus patterns, watches what programs do, and tests odd programs in a closed box.
+h02-jpeg 3/24 need<=3
+  #2 (23) This makes the job much easier, because each block is small and simple, like solving a big puzzle one corner at a time.
+  #6 (26) A JPEG cuts a picture into small blocks, describes smooth blocks with a few numbers, and throws away fine detail that your eyes would hardly see.
+  #6 (19) That is why photos are small files, and why a picture saved again and again gets blurry and blocky.
+h02-emoji 2/25 need<=3
+  #3 (19) It is like telling a friend to look at picture number forty two in the album you both own.
+  #6 (27) That is why one emoji can look different on another phone, and why a brand new emoji may appear as an empty box on an old one.
