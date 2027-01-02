@@ -11031,3 +11031,36 @@ ZTebaykina at en.wikipedia | https://commons.wikimedia.org/wiki/File:WordLensDem
 | how/h03-vacuum-4 | Portrait of a mistreated vacuum cleaner 8e10759v.jpg | Ann Rosener | https://commons.wikimedia.org/wiki/File:Portrait_of_a_mistreated_vacuum_cleaner_8e10759v.jpg | Public domain |
 | how/h03-vacuum-5 | PHILIPS HEPA H10 air filter for vacuum cleaner.JPG | Dmitry G | https://commons.wikimedia.org/wiki/File:PHILIPS_HEPA_H10_air_filter_for_vacuum_cleaner.JPG | CC BY-SA 3.0 |
 | how/h03-induction-4 | Eddy current brake diagram.svg | Chetvorno | https://commons.wikimedia.org/wiki/File:Eddy_current_brake_diagram.svg | CC0 |
+| how/h03-smoke | Smoke detector.JPG | Tumi-1983 | https://commons.wikimedia.org/wiki/File:Smoke_detector.JPG | CC BY-SA 3.0 |
+| how/h03-vacuum-6 | Fujitek handheld cyclone vacuum cleaner (model FT-VC301).jpg | Mk2010 | https://commons.wikimedia.org/wiki/File:Fujitek_handheld_cyclone_vacuum_cleaner_(model_FT-VC301).jpg | CC BY-SA 4.0 |
+| how/h03-thermostat | Nest Diamond Thermostat.jpg | grantsewell | https://commons.wikimedia.org/wiki/File:Nest_Diamond_Thermostat.jpg | CC BY-SA 2.0 |
+| how/h03-fridge-6 | CapillaryTube.jpg | Bruce Kutter | https://commons.wikimedia.org/wiki/File:CapillaryTube.jpg | Public domain |
+| how/h03-kettle-3 | Bubbles inside boiling water.jpg | Snehit Jamere | https://commons.wikimedia.org/wiki/File:Bubbles_inside_boiling_water.jpg | CC BY-SA 4.0 |
+| how/h03-fridge-7 | ATEA refridgerator thermostat.JPG | Nillerdk (talk) | https://commons.wikimedia.org/wiki/File:ATEA_refridgerator_thermostat.JPG | CC BY-SA 3.0 |
+| how/h03-robotvac | Reinigungsroboter tcm 100.JPG | Stephan M. Höhne.
+
+Original uploader was Stephanhoehne at German Wikipedia | https://commons.wikimedia.org/wiki/File:Reinigungsroboter_tcm_100.JPG | CC BY-SA 2.0 de |
+| how/h03-robotvac-2 | Ouster OS1-64 lidar point cloud of intersection of Folsom and Dore St, San Francisco.png | Daniel L. Lu | https://commons.wikimedia.org/wiki/File:Ouster_OS1-64_lidar_point_cloud_of_intersection_of_Folsom_and_Dore_St,_San_Francisco.png | CC BY 4.0 |
+| how/h03-robotvac-3 | Robotic vacuum cleaner in the Church of the Visitation in Trakai 02.jpg | Андрей Романенко | https://commons.wikimedia.org/wiki/File:Robotic_vacuum_cleaner_in_the_Church_of_the_Visitation_in_Trakai_02.jpg | CC BY-SA 4.0 |
+| how/h03-kettle-4 | Boilingkettle.jpg | Plorpy2 | https://commons.wikimedia.org/wiki/File:Boilingkettle.jpg | CC BY-SA 4.0 |
+| how/h03-induction-6 | Wooden Cooking Spoon.jpg | Gre123gr | https://commons.wikimedia.org/wiki/File:Wooden_Cooking_Spoon.jpg | CC BY-SA 4.0 |
+| how/h03-hairdryer | Hairdryer 20101109.jpg | Batholith (talk) | https://commons.wikimedia.org/wiki/File:Hairdryer_20101109.jpg | Public domain |
+| how/h03-kettle-5 | Bimetallic strip from RA-20 overload relay.JPG | Dmitry G | https://commons.wikimedia.org/wiki/File:Bimetallic_strip_from_RA-20_overload_relay.JPG | CC BY-SA 3.0 |
+| how/h03-toothbrush | Electric toothbrush on a white background.jpg | Curpharar | https://commons.wikimedia.org/wiki/File:Electric_toothbrush_on_a_white_background.jpg | CC BY-SA 4.0 |
+| how/h03-robotvac-5 | TPS sensor, model Hot Disk 4922.jpg | TehCliff | https://commons.wikimedia.org/wiki/File:TPS_sensor,_model_Hot_Disk_4922.jpg | CC BY-SA 3.0 |
+| how/h03-toothbrush-2 | Oral-B toothbrush with TP3 screw head.jpg | Andy Dingley | https://commons.wikimedia.org/wiki/File:Oral-B_toothbrush_with_TP3_screw_head.jpg | CC BY-SA 3.0 |
+| how/h03-toothbrush-3 | Electric Toothbrush Head (11694299396).jpg | William Warby from London, England | https://commons.wikimedia.org/wiki/File:Electric_Toothbrush_Head_(11694299396).jpg | CC BY 2.0 |
+| how/h03-smoke-2 | Residential smoke detector 2.jpg | Oleg Alexandrov | https://commons.wikimedia.org/wiki/File:Residential_smoke_detector_2.jpg | Public domain |
+| how/h03-smoke-3 | Xeltys smoke detector - board - photoelectric sensor-8615.jpg | Raimond Spekking | https://commons.wikimedia.org/wiki/File:Xeltys_smoke_detector_-_board_-_photoelectric_sensor-8615.jpg | CC BY-SA 4.0 |
+| how/h03-toothbrush-4 | Plaque-Tooth.jpg | Jost Jahn | https://commons.wikimedia.org/wiki/File:Plaque-Tooth.jpg | CC BY-SA 4.0 |
+| how/h03-washer-7 | Washing machine- motor.JPG | No machine-readable author provided. Poo~commonswiki assumed (based on copyright claims). | https://commons.wikimedia.org/wiki/File:Washing_machine-_motor.JPG | Public domain |
+| how/h03-dryer | Whirlpool Cabrio Dryer.jpg | Baron Maddock | https://commons.wikimedia.org/wiki/File:Whirlpool_Cabrio_Dryer.jpg | CC BY 4.0 |
+| how/h03-toothbrush-5 | 2010-12-08-Sonicare-1.JPG | R-E-AL (talk / contribs / Gallery)  (German Wikipedia) | https://commons.wikimedia.org/wiki/File:2010-12-08-Sonicare-1.JPG | CC BY-SA 3.0 |
+| how/h03-ricecooker | Rice Cooker 1.png | Quiet Hut | https://commons.wikimedia.org/wiki/File:Rice_Cooker_1.png | CC BY 2.0 |
+| how/h03-hairdryer-2 | Hooded dryer for infrared hair drying at hair salon - shown from three perspectives.jpg | File:Hooded dryer for infrared hair drying at hair salon - combined side view and front view.jpg: * File:Hooded dryer for hair drying at hair salon.jpeg: Pittigrilli
+File:Hooded dryer for hair drying at hair salon 2.jpeg: Pittigrilli
+derivative work: Pittigrilli
+File:Hooded dryer for hair drying at hair salon, from 2010s.jpeg: Pittigrilli
+derivative work: Pittigrilli | https://commons.wikimedia.org/wiki/File:Hooded_dryer_for_infrared_hair_drying_at_hair_salon_-_shown_from_three_perspectives.jpg | CC BY-SA 3.0 |
+| how/h03-hairdryer-3 | Electrical news and engineering (1922) (14758962836).jpg | Internet Archive Book Images | https://commons.wikimedia.org/wiki/File:Electrical_news_and_engineering_(1922)_(14758962836).jpg | No restrictions |
+| how/h03-hairdryer-4 | Marakkanam Salt Pans.JPG | Dey.sandip | https://commons.wikimedia.org/wiki/File:Marakkanam_Salt_Pans.JPG | CC BY 3.0 |
